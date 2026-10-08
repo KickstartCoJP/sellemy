@@ -36,6 +36,22 @@ class UnitAIRouterTests(unittest.TestCase):
             with self.assertRaisesRegex(UnitAIRouterError, 'not enabled'):
                 router.execute('x', schema={'type':'object','properties':{}}, prompt='x')
 
+    def test_sol_to_astra_quality_escalation_is_codex_only(self):
+        import os
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            config=root/'routing.json'
+            config.write_text(json.dumps({'api':{'enabled':False},'stages':{'text':{
+                'provider':'codex','codex_surface':'bu-codex-sellemy-purpose-qa',
+                'model':'gpt-6.1-sol','quality_escalation':{'after_failures':1,'model':'gpt-6-astra'}
+            }}}))
+            router=UnitAIRouter(root=root,config_path=config)
+            with patch('unit_ai_router.generate_persistent',return_value=({'pass':True},{'session_id':'abc'})) as invoke:
+                router.execute('text',schema={'type':'object','properties':{}},prompt='first')
+                self.assertEqual(invoke.call_args.args[1],'gpt-6.1-sol')
+                router.execute('text',schema={'type':'object','properties':{}},prompt='retry',quality_failures=1)
+                self.assertEqual(invoke.call_args.args[1],'gpt-6-astra')
+
     def test_codex_route_uses_dedicated_surface(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

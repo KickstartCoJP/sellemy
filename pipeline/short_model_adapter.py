@@ -46,7 +46,7 @@ def creative_authoring(brief: dict[str, Any]) -> tuple[dict, dict]:
         'Sellemy ShortのCreative Specを作成してください。1商品を主役とし、Evidence外の事実や権利状態を捏造しないでください。\nINPUT:\n' +
         json.dumps(brief, ensure_ascii=False, sort_keys=True)
     )
-    return ROUTER.execute('creative_authoring', schema=CREATIVE_SCHEMA, prompt=prompt, usage_key=str(brief.get('video_id') or brief.get('job_id') or ''))
+    return ROUTER.execute('creative_authoring', schema=CREATIVE_SCHEMA, prompt=prompt, usage_key=str(brief.get('video_id') or brief.get('job_id') or ''), quality_failures=int(brief.get('quality_failures', 0)))
 
 
 def independent_creative_qa(review_input: dict[str, Any]) -> tuple[dict, dict]:
@@ -54,4 +54,4 @@ def independent_creative_qa(review_input: dict[str, Any]) -> tuple[dict, dict]:
         'Sellemy Shortの独立Creative QAを実施してください。Creative Authoringを追認せず、exact assetとEvidenceから判定してください。\nINPUT:\n' +
         json.dumps(review_input, ensure_ascii=False, sort_keys=True)
     )
-    return ROUTER.execute('independent_creative_qa', schema=QA_SCHEMA, prompt=prompt, usage_key=str(review_input.get('video_id') or review_input.get('job_id') or ''))
+    return ROUTER.execute('independent_creative_qa', schema=QA_SCHEMA, prompt=prompt, usage_key=str(review_input.get('video_id') or review_input.get('job_id') or ''), quality_failures=int(review_input.get('quality_failures', 0)))

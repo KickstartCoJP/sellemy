@@ -30,7 +30,7 @@ def run_stage(stage, job_id, payload, *, data_root=DATA, author=creative_authori
     if stage == 'creative_authoring':
         if not payload.get('source_evidence') or not payload.get('featured_product'):
             raise ValueError('product and source evidence required')
-        result, meta = author({**payload, 'job_id':job_id, 'feedback':state.get('qa_feedback')})
+        result, meta = author({**payload, 'job_id':job_id, 'feedback':state.get('qa_feedback'), 'quality_failures':state['revision']})
         state.update({'creative_spec':result, 'creative_meta':meta, 'stage':'render_required'})
     elif stage == 'independent_creative_qa':
         asset = Path(payload.get('asset_path','')).resolve()
@@ -44,7 +44,7 @@ def run_stage(stage, job_id, payload, *, data_root=DATA, author=creative_authori
             raise ValueError('actual perceptual review evidence required')
         result, meta = reviewer({'job_id':job_id, 'creative_spec':state['creative_spec'],
                                  'asset_path':str(asset), 'exact_asset_sha256':digest,
-                                 'perceptual_review_evidence':payload['perceptual_review_evidence']})
+                                 'perceptual_review_evidence':payload['perceptual_review_evidence'], 'quality_failures':state['revision']})
         required = ('hook_pass','pacing_pass','audio_pass','visual_editorial_pass','rights_pass','publish_suitability_pass')
         passed = result.get('pass') is True and result.get('exact_asset_sha256') == digest and all(result.get(k) is True for k in required)
         state.update({'qa':result,'qa_meta':meta,'asset_sha256':digest,

@@ -65,6 +65,10 @@ CONTEXT_ROTATION_DEFAULTS = {
     PLANNING_SURFACE: {'enabled': True, 'input_threshold': 120000, 'hard_threshold': 180000, 'streak': 3},
     'bu-codex-sellemy-writer': {'enabled': True, 'input_threshold': 140000, 'hard_threshold': 200000, 'streak': 3},
     DESIGNER_SURFACE: {'enabled': True, 'input_threshold': 120000, 'hard_threshold': 180000, 'streak': 3},
+    'bu-codex-sellemy-short-creative': {'enabled': True, 'input_threshold': 120000, 'hard_threshold': 180000, 'streak': 3},
+    'bu-codex-sellemy-short-qa': {'enabled': True, 'input_threshold': 120000, 'hard_threshold': 180000, 'streak': 3},
+    'bu-codex-sellemy-purpose-semantic': {'enabled': True, 'input_threshold': 120000, 'hard_threshold': 180000, 'streak': 3},
+    'bu-codex-sellemy-purpose-qa': {'enabled': True, 'input_threshold': 120000, 'hard_threshold': 180000, 'streak': 3},
 }
 
 BRIEF_FIXED = """# Sellemy Codex Brief
