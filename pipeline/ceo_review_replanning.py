@@ -16,7 +16,8 @@ def replan_one(slug: str) -> dict:
 
     state = load_job(slug)
     marker = read_artifact(slug, 'planning-restart-required.json', {}) or {}
-    decision = read_artifact(slug, 'ceo-review-decision.json', {}) or {}
+    from unified_article_review import current_result
+    decision = current_result(slug)
     if not (state.get('source') == 'runtime'
             and state.get('status') == 'ACTIVE'
             and state.get('current_stage') in {'PLANNING_PENDING', 'PLANNING_HOLD'}

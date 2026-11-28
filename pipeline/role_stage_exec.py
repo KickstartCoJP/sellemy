@@ -86,14 +86,12 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
             return {**details, 'action': 'continue'}
         return {**details, 'action': 'product'}
     stage = state.get('current_stage')
-    if stage == 'CEO_EDIT_QA_PENDING':
-        return {**details, 'action': 'resume_approved_edit'}
     if stage in {'WRITER_PENDING', 'QA_FAILED'}:
         # Product acceptance, not the availability of six detailed excerpts,
         # is the sole product selection gate before Writer.
         return {**details, 'action': 'writer'}
-    if stage in {'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING'}:
-        return {**details, 'action': 'coo_review'}
+    if stage in {'CEO_REVIEW_PENDING'}:
+        return {**details, 'action': 'ceo_review'}
     if stage == 'PUBLISHED':
         return {**details, 'action': 'published', 'commit': str(state.get('published_commit') or '')}
     raise GrowthRuntimeError(f'non-retryable recovery state for {slug}: {stage}')
@@ -281,7 +279,8 @@ def _commit_planning(slug: str, *, provider: dict | None, admission: dict | None
 def _ceo_reconcile(*, published: bool) -> dict:
     from growth_role_business import _reconcile_ceo_audit_delivery
     from growth_recovery import all_jobs, read_artifact, write_artifact
-    result = {}
+    from unified_article_review import reconcile_pending
+    result = {'review_projection':reconcile_pending()}
     if published:
         try:
             from operating_profile import normal_profile
@@ -325,7 +324,7 @@ def _ceo_reconcile(*, published: bool) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument('--role', choices=(
-        'writer', 'reviewer', 'resume_approved_edit', 'review_reset', 'product', 'inspect', 'designer', 'publish', 'postpublish', 'ceo_reconcile',
+        'writer', 'reviewer', 'review_reset', 'product', 'inspect', 'designer', 'publish', 'postpublish', 'ceo_reconcile',
         'planning', 'planning_commit', 'fresh_create', 'product_hold_recheck', 'quality_control_recovery', 'product_qa_disposition', 'already_published', 'slot_compensation', 'recovery', 'report', 'state_queue', 'scheduler', 'legacy_admit', 'legacy_replan', 'ceo_replan', 'legacy_precheck', 'legacy_review_finish'), required=True)
     parser.add_argument('--slug', default='')
     parser.add_argument('--cache-only', action='store_true')
@@ -338,9 +337,6 @@ def main() -> None:
         if args.role == 'writer':
             from role_execution_writer import writer
             result = writer(args.slug)
-        elif args.role == 'resume_approved_edit':
-            from ceo_article_edit import resume_approved_edit
-            result = resume_approved_edit(args.slug)
         elif args.role == 'review_reset':
             from role_execution_writer import reset_review_artifacts
             result = reset_review_artifacts(args.slug)
@@ -441,7 +437,7 @@ def main() -> None:
             due = eligible_job(lane=request.get('lane'))
             unfinished = [job for job in all_jobs() if job.get('status') == 'ACTIVE'
                           and job.get('current_stage') not in {
-                              'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
+                              'CEO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
             result = {'eligible': due, 'unfinished': unfinished}
         elif args.role == 'already_published':
             result = {'slugs': _reconcile_already_published_jobs()}

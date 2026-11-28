@@ -19,7 +19,7 @@ EVENTS_PATH = STATE_ROOT / 'events.jsonl'
 EXECUTION_EVENTS_PATH = STATE_ROOT / 'execution-events.jsonl'
 
 TERMINAL_STATUSES = {'PUBLISHED', 'DISCARDED', 'FAILED', 'RETIRED'}
-RETRYABLE_STAGES = {'PLANNING_PENDING', 'WRITER_PENDING', 'QA_FAILED', 'EYECATCH_PENDING', 'PUBLISH_PENDING', 'CEO_EDIT_QA_PENDING'}
+RETRYABLE_STAGES = {'PLANNING_PENDING', 'WRITER_PENDING', 'QA_FAILED', 'EYECATCH_PENDING', 'PUBLISH_PENDING'}
 WRITER_MAX_ATTEMPTS = int(os.environ.get('SELLEMY_WRITER_MAX_ATTEMPTS_PER_SLUG', '10'))
 
 
@@ -244,7 +244,7 @@ def recover_legacy_failed_jobs() -> list[str]:
     """
     recovered = []
     for row in all_jobs():
-        if row.get('status') not in {'ACTIVE', 'FAILED'} or row.get('current_stage') in {'STATE_HOLD', 'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'EYECATCH_PENDING', 'PUBLISH_PENDING', 'CEO_EDIT_QA_PENDING'}:
+        if row.get('status') not in {'ACTIVE', 'FAILED'} or row.get('current_stage') in {'STATE_HOLD', 'CEO_REVIEW_PENDING', 'EYECATCH_PENDING', 'PUBLISH_PENDING'}:
             continue
         # Approved legacy published articles are being repaired using their
         # original evidence and current independent QA; never discard this
@@ -281,7 +281,8 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None) -> dic
         explicit_ceo_replan = False
         if row.get('current_stage') == 'PLANNING_HOLD' and row.get('source') == 'runtime' and not row.get('published_commit'):
             marker = read_artifact(row['slug'], 'planning-restart-required.json', {}) or {}
-            decision = read_artifact(row['slug'], 'ceo-review-decision.json', {}) or {}
+            from unified_article_review import current_result
+            decision = current_result(row['slug'])
             explicit_ceo_replan = (marker.get('required_stage') == 'PLANNING'
                 and marker.get('retain_slug') == row['slug']
                 and marker.get('retain_category') == row.get('category')
@@ -299,7 +300,7 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None) -> dic
             eligible.append(row)
     # A CEO-approved article must finish its eyecatch/publication independently
     # of upstream Writer work and product-reselection holds.
-    priority = {'PUBLISH_PENDING': 0, 'EYECATCH_PENDING': 1, 'CEO_EDIT_QA_PENDING': 1,
+    priority = {'PUBLISH_PENDING': 0, 'EYECATCH_PENDING': 1,
                 'QA_FAILED': 2, 'WRITER_PENDING': 3, 'PLANNING_PENDING': 4, 'PLANNING_HOLD': 4}
     eligible.sort(key=lambda row: (priority.get(row.get('current_stage'), 9),
                                    row.get('updated_at') or row.get('created_at') or '',
@@ -354,18 +355,25 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
     if passed:
         _update_quality_streak(slug=slug, failed=False)
         state['consecutive_quality_failures'] = 0
-        from operating_profile import normal_profile
         approval = certify(payload, read_artifact(slug, 'evidence.json'), qa, read_artifact(slug, 'acceptance.json'))
         write_artifact(slug, 'qa-certification.json', approval)
-        state['current_stage'] = 'COO_REVIEW_PENDING'
+        state['current_stage'] = 'CEO_REVIEW_PENDING'
         state['next_retry_at'] = None
         state['last_failure_class'] = None
         state['last_failure_code'] = None
         state['last_failure_reason'] = None
-        saved = _save_state(state, event='WRITER_QA_PASSED', detail={'reviewer_role': 'coo'})
-        from adaptive_publish import AdaptivePublishController
         from comparison_acceptance import digest
-        AdaptivePublishController(ROOT).record_ceo_review_arrival(slug, digest(payload), source=state.get('source'))
+        payload_sha=digest(payload)
+        from unified_article_review import submit_article
+        import uuid
+        # A new submission is created for each new review round. Persist the
+        # identity before the insert so a retry cannot create a duplicate.
+        review_id=state.get('review_id') or 'unified:BU002-'+uuid.uuid4().hex
+        state['review_id']=review_id
+        saved = _save_state(state, event='WRITER_QA_PASSED', detail={'review_id': review_id})
+        submit_article(slug,payload,read_artifact(slug,'evidence.json'),review_id)
+        from adaptive_publish import AdaptivePublishController
+        AdaptivePublishController(ROOT).record_ceo_review_arrival(slug, payload_sha, source=state.get('source'))
         return saved
     return _save_state(state, event='WRITER_RESULT_SAVED', detail={'passed': False})
 
@@ -596,7 +604,7 @@ def replace_product_evidence(slug: str, evidence: dict, selection: dict) -> dict
     write_artifact(slug, 'evidence.json', evidence)
     write_artifact(slug, 'selection.json', selection)
     for name in ('payload.json', 'acceptance.json', 'qa.json', 'qa-certification.json', 'gate-feedback.json',
-                 'eyecatch-receipt.json', 'chat-publish-approval.json'):
+                 'eyecatch-receipt.json'):
         write_artifact(slug, name, {})
     write_artifact(slug, 'product-blocker.json', {})
     _update_quality_streak(slug=slug, failed=False)
@@ -610,8 +618,8 @@ def materialize_for_publish(slug: str, repo: Path = ROOT) -> None:
     payload = read_artifact(slug, 'payload.json')
     if not isinstance(evidence, dict) or not isinstance(payload, dict):
         raise RuntimeError(f'recovery artifacts incomplete for publish: {slug}')
-    from chat_publish_approval import require_chat_publish_approval
-    require_chat_publish_approval(read_artifact(slug, 'chat-publish-approval.json'), payload=payload, evidence=evidence)
+    from unified_article_review import require_article_approval
+    require_article_approval(slug,payload=payload,evidence=evidence)
     # QA artifacts are retained as historical data, not release authorization.
     acceptance = read_artifact(slug, 'acceptance.json', {}) or {}
     image = job_dir(slug) / 'eyecatch.png'

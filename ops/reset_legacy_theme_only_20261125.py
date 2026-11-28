@@ -26,7 +26,7 @@ INVALIDATE = (
     'product-attempt-fingerprint.json', 'product-qa.json', 'acceptance.json',
     'qa.json', 'qa-certification.json', 'review-findings.json', 'gate-feedback.json',
     'editorial-plan.json', 'editorial-plan-review.json', 'independent-quality-receipts.json',
-    'claim-qa-reuse.json', 'chat-publish-approval.json', 'ceo-review-decision.json',
+    'claim-qa-reuse.json',
     'eyecatch-receipt.json', 'eyecatch.png', 'writer-blocked.json',
     'product-selection.json', 'product-acceptance.json',
 )

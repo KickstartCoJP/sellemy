@@ -3,7 +3,7 @@
 Uses existing Task/Event, not a second Role delivery or an article publication gate.
 """
 from __future__ import annotations
-import hashlib,os,json,subprocess
+import hashlib,os,json,subprocess,sys
 from pathlib import Path
 
 
@@ -23,6 +23,16 @@ def submit_failed_ten_inspection(receipt:dict,*,ai_os_root:Path|None=None,ai_os_
     ai_os_python=ai_os_python or os.environ.get('SELLEMY_AI_OS_PYTHON',str(ai_os_root/'.venv/bin/python'))
     canonical=Path(os.environ.get('SELLEMY_AI_OS_CANONICAL_ROOT',str(Path.home()/'Library/Application Support/AIManagementOS/canonical')))
     folder=canonical/'tasks'/task_id
+    def register():
+        # Tests operate on their explicit isolated canonical root.
+        if str(ai_os_root) not in sys.path:sys.path.insert(0,str(ai_os_root))
+        from ai_management_os.local.unified_ceo_review import submit
+        return submit(canonical,submission_id='BU002-INSPECTION-'+signature,
+            scope='BU-002',producer_kind='sellemy-inspection',source_role_id='sellemy-ops',
+            task_id=task_id,title='Sellemy品質検査｜'+', '.join(slugs),
+            summary='連続品質失敗の原因分析と回復判断',failed_slugs=slugs,
+            failure_count=receipt['failure_count'],
+            review_points=['原因分析・品質回復判断'])
     def call(module,payload):
         completed=subprocess.run([ai_os_python,'-m',module],cwd=ai_os_root,input=json.dumps(payload,ensure_ascii=False),text=True,capture_output=True,timeout=180)
         if completed.returncode:
@@ -37,7 +47,7 @@ def submit_failed_ten_inspection(receipt:dict,*,ai_os_root:Path|None=None,ai_os_
     for path in (folder/'history').glob('*.json'):
         try:
             if json.loads(path.read_text()).get('message_id')=='FAILED10-'+signature:
-                return {'required':True,'duplicate':True,'task_id':task_id}
+                return {'required':True,'duplicate':True,'task_id':task_id,'review_id':register()['review_id']}
         except (OSError,ValueError):continue
     history_dir=folder/'history'
     if not list(history_dir.glob('*.json')):
@@ -54,4 +64,4 @@ def submit_failed_ten_inspection(receipt:dict,*,ai_os_root:Path|None=None,ai_os_
         'role_id':'os-chief','status':'user_decision_required','detail':detail})
     if result.get('message_id')!='FAILED10-'+signature:
         raise CEOFailureBridgeError('failed inspection Task/Event readback')
-    return {'required':True,'duplicate':False,'task_id':task_id,'message_id':result['message_id']}
+    return {'required':True,'duplicate':False,'task_id':task_id,'message_id':result['message_id'],'review_id':register()['review_id']}
