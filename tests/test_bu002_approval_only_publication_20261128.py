@@ -9,17 +9,23 @@ import role_execution_publish as publication
 import role_stage_exec as stages
 import publish_payload as publish
 from quality_fixtures import accepted_fixture
-from chat_publish_approval import make_chat_approval
+from unified_article_review import submit_article,prepare_result,apply_result,_registry
 
 
 def seed(tmp, *, role=None, receipt=True):
     payload,evidence,_=accepted_fixture()
     slug=payload['slug']; folder=tmp/'jobs'/slug; folder.mkdir(parents=True)
-    approval=make_chat_approval(payload=payload,evidence=evidence,decision='CERTIFIED',publish_allowed=True,reason='offline test only',reviewer_role=role)
-    values={'state.json':{'slug':slug,'category':payload['category'],'current_stage':'PUBLISH_PENDING','status':'ACTIVE'},'payload.json':payload,'evidence.json':evidence,'chat-publish-approval.json':approval,'acceptance.json':{'obsolete':'receipt'},'product-blocker.json':{'needs_product_reselection':True}}
+    rid='unified:BU002-test'
+    values={'state.json':{'slug':slug,'category':payload['category'],'current_stage':'CEO_REVIEW_PENDING','status':'ACTIVE','review_id':rid},'payload.json':payload,'evidence.json':evidence,'acceptance.json':{'obsolete':'receipt'},'product-blocker.json':{'needs_product_reselection':True}}
     if receipt: values['eyecatch-receipt.json']={'generation_method':'generative_ai','provider':'legacy'}
     for name,data in values.items(): (folder/name).write_text(json.dumps(data))
     (folder/'eyecatch.png').write_bytes(b'existing-image-data')
+    with patch.object(recovery,'JOBS_ROOT',tmp/'jobs'),patch.object(recovery,'EVENTS_PATH',tmp/'events.jsonl'):
+        db,root=_registry();submit_article(slug,payload,evidence,rid)
+        item=db.read_one(root,rid);data=prepare_result(item,'承認',None)
+        db.decide(root,rid,'承認','offline test',reviewer_role=role or 'ceo',reviewer_identity='test-only',decision_data=data)
+        apply_result(rid)
+        recovery.set_stage(slug,'PUBLISH_PENDING')
     return slug,folder,payload,evidence
 
 
@@ -63,7 +69,8 @@ def test_approved_article_materializes_and_applies_without_any_repeat_qa(tmp_pat
 @pytest.mark.parametrize('fault',['no_approval','stale_payload','no_image','empty_image','wrong_stage'])
 def test_release_refuses_only_missing_data_or_invalid_approval_and_stage(tmp_path,fault):
     slug,folder,payload,evidence=seed(tmp_path)
-    if fault=='no_approval': (folder/'chat-publish-approval.json').unlink()
+    if fault=='no_approval':
+        state=json.loads((folder/'state.json').read_text());state.pop('review_id');(folder/'state.json').write_text(json.dumps(state))
     elif fault=='stale_payload': (folder/'payload.json').write_text(json.dumps({**payload,'h1':'not approved'}))
     elif fault=='no_image': (folder/'eyecatch.png').unlink()
     elif fault=='empty_image': (folder/'eyecatch.png').write_bytes(b'')
@@ -110,11 +117,11 @@ def test_recovery_production_does_not_consult_publish_controls_or_queue():
             assert kw['request']=={'lane':'production'}
             return {'eligible':{'slug':'draft'},'unfinished':[]}
         if name=='legacy_admit':return {'admitted':False}
-        if name=='inspect':return {'action':'coo_review'}
+        if name=='inspect':return {'action':'ceo_review'}
         raise AssertionError(name)
-    with patch.object(runtime,'execute_role',side_effect=role),patch.object(runtime,'require_publishing_enabled',side_effect=AssertionError('publication stop consulted')),patch.object(runtime,'load_job',return_value={'status':'ACTIVE','current_stage':'COO_REVIEW_PENDING'}):
+    with patch.object(runtime,'execute_role',side_effect=role),patch.object(runtime,'require_publishing_enabled',side_effect=AssertionError('publication stop consulted')),patch.object(runtime,'load_job',return_value={'status':'ACTIVE','current_stage':'CEO_REVIEW_PENDING'}):
         result=runtime.run(publish=True,lane='production',recovery_only=True,report_path=None)
-    assert result['status']=='awaiting_coo_final_review'
+    assert result['status']=='awaiting_chatgpt_final_review'
     assert 'scheduler' not in calls and 'publish' not in calls and 'ceo_reconcile' not in calls
 
 

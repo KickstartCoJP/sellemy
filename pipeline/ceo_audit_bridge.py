@@ -24,6 +24,9 @@ def submit_postpublish_audit(*, sample: dict, category: str, product_evidence_re
     ai_os_root=Path(ai_os_root or os.environ.get('SELLEMY_AI_OS_ROOT','/Users/kickstart/ai-management-os'))
     ai_os_python=ai_os_python or os.environ.get('SELLEMY_AI_OS_PYTHON',str(ai_os_root/'.venv/bin/python'))
     canonical=Path(os.environ.get('SELLEMY_AI_OS_CANONICAL_ROOT',str(Path.home()/'Library/Application Support/AIManagementOS/canonical')))
+    live_canonical=(Path.home()/'Library/Application Support/AIManagementOS/canonical').resolve()
+    live_registration=(not os.environ.get('PYTEST_CURRENT_TEST') and canonical.resolve()==live_canonical
+                       and ai_os_root.resolve()==Path('/Users/kickstart/ai-management-os').resolve())
     task_dir=canonical/'tasks'/task_id
     url=f'https://www.sellemy.jp/article/{category}/{slug}.html'
     evidence_path=Path(product_evidence_ref) if product_evidence_ref else None
@@ -64,7 +67,21 @@ def submit_postpublish_audit(*, sample: dict, category: str, product_evidence_re
                 return True
         return False
     if already_seen('CEO-AUDIT-'+fingerprint):
-        return {'required':True,'duplicate':True,'task_id':task_id,'article_url':url}
+        # Retried completed audits are history, never new CEO review submissions.
+        if any((lambda row: row.get('status') == 'completed')(
+            json.loads(f.read_text(encoding='utf-8'))) for f in (task_dir/'history').glob('*.json')):
+            return {'required':True,'duplicate':True,'task_id':task_id,'article_url':url}
+        # Exactly the same submission identity, regardless of retry or origin.
+        if not live_registration:
+            return {'required':True,'duplicate':True,'task_id':task_id,'article_url':url}
+        import sys
+        if str(ai_os_root) not in sys.path:sys.path.insert(0,str(ai_os_root))
+        from ai_management_os.local.ceo_review_producer import publish
+        registration=publish('BU002-CHECK-'+fingerprint,scope='BU-002',task_id=task_id,
+                title='Sellemy公開後チェック｜'+slug,summary='公開済み記事の事後品質確認',
+                source_role_id='sellemy-ops',producer_kind='sellemy-check',
+                article_url=url,links=[{'label':'公開記事を開く','url':url}])
+        return {'required':True,'duplicate':True,'task_id':task_id,'article_url':url,'review_id':registration['review_id']}
     # TaskFiles enforces the canonical lifecycle, not a new audit queue.
     if not already_seen('CEO-AUDIT-PREP-'+fingerprint):
         act('ai_management_os.actions.task_append',{'task_id':task_id,
@@ -82,4 +99,13 @@ def submit_postpublish_audit(*, sample: dict, category: str, product_evidence_re
         'role_id':'sellemy-ops','status':'review_required','detail':detail})
     if result.get('message_id')!='CEO-AUDIT-'+fingerprint:
         raise CEOAuditBridgeError('audit Task/Event readback mismatch')
-    return {'required':True,'duplicate':False,'task_id':task_id,'article_url':url,'message_id':result['message_id']}
+    registration={}
+    if live_registration:
+        import sys
+        if str(ai_os_root) not in sys.path:sys.path.insert(0,str(ai_os_root))
+        from ai_management_os.local.ceo_review_producer import publish
+        registration=publish('BU002-CHECK-'+fingerprint,scope='BU-002',task_id=task_id,
+            title='Sellemy公開後チェック｜'+slug,summary='公開済み記事の事後品質確認',
+            source_role_id='sellemy-ops',producer_kind='sellemy-check',
+            article_url=url,links=[{'label':'公開記事を開く','url':url}])
+    return {'required':True,'duplicate':False,'task_id':task_id,'article_url':url,'message_id':result['message_id'],**({'review_id':registration['review_id']} if registration else {})}

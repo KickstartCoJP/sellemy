@@ -27,7 +27,8 @@ def reset_review_artifacts(slug: str) -> dict:
     write_artifact(slug, 'claim-qa-reuse.json', snapshot)
     write_artifact(slug, 'qa-certification.json', {})
     write_artifact(slug, 'independent-quality-receipts.json', {})
-    write_artifact(slug, 'chat-publish-approval.json', {})
+    from growth_recovery import load_job,state_path,_atomic_json
+    state=load_job(slug);state.pop('review_id',None);_atomic_json(state_path(slug),state)
     return {'review_authorizations_revoked': True}
 
 
@@ -120,7 +121,8 @@ def reviewer(slug: str, metadata: dict) -> dict:
     # Old QA/approval must never be reused for a new writer draft.
     write_artifact(slug, 'qa-certification.json', {})
     write_artifact(slug, 'independent-quality-receipts.json', {})
-    write_artifact(slug, 'chat-publish-approval.json', {})
+    from growth_recovery import load_job,state_path,_atomic_json
+    state=load_job(slug);state.pop('review_id',None);_atomic_json(state_path(slug),state)
 
     policy = active_policy() or {}
     local_mode = policy.get('qa_provider') == 'ollama_split'

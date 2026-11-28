@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'pipeline'))
 
 from comparison_acceptance import (
-    blocked, product_issues, receipt_issues, require_acceptance, load_receipt,
+    blocked, product_issues, receipt_issues,
 )
 from semantic_review import independent_review
 from responses_provider import ResponsesError
@@ -29,7 +29,7 @@ from eyecatch_router import EyecatchRoutingError, ensure_routed_eyecatch
 from codex_provider import DESIGNER_SURFACE, PLANNING_SURFACE, context_session_id, record_context_quality
 from payload_schema import validate_evidence, validate_payload, match_refs
 from planning_runtime import PlanningError, discover_candidates, rank_candidates
-from chat_publish_approval import require_chat_publish_approval
+from unified_article_review import require_article_approval
 from publish_gate import (
     require_publishing_enabled, PublishGate, PublishGateError, recover_unpublished_commit_after_remote_race, sync_clean_main,
 )
@@ -521,7 +521,7 @@ def _parse_porcelain_paths(output: str) -> set[str]:
 def _publish(slug: str, category: str, *, update: bool = False) -> str:
     payload = json.loads((ROOT / 'data' / 'payloads' / f'{slug}.json').read_text())
     evidence = json.loads((ROOT / 'data' / 'evidence' / f'{slug}.json').read_text())
-    require_chat_publish_approval(read_artifact(slug, 'chat-publish-approval.json'), payload=payload, evidence=evidence)
+    approved=require_article_approval(slug,payload=payload,evidence=evidence)
     expected = _expected_update_paths(slug, category) if update else _expected_publish_paths(slug, category)
     changed = _parse_porcelain_paths(subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True))
     article_file = f'article/{category}/{slug}.html'
@@ -534,9 +534,7 @@ def _publish(slug: str, category: str, *, update: bool = False) -> str:
     head = _git('rev-parse', 'HEAD')
     from article_release import ArticleReleaseError, release
     try:
-        approved = read_artifact(slug, 'chat-publish-approval.json', {}) or {}
         if approved.get('reviewer_role') == 'coo':
-            require_chat_publish_approval(approved, payload=payload, evidence=evidence)
             deployed_commit = release(ROOT, slug, head, reviewer_role='coo')
         else:
             deployed_commit = release(ROOT, slug, head)
@@ -635,10 +633,10 @@ def _existing_publish_commit(slug: str, category: str) -> str | None:
         require_publishing_enabled(ROOT)
         payload = json.loads((ROOT / 'data' / 'payloads' / f'{slug}.json').read_text())
         evidence = json.loads((ROOT / 'data' / 'evidence' / f'{slug}.json').read_text())
-        require_acceptance(payload, evidence, load_receipt(ROOT, slug))
+        approval=require_article_approval(slug,payload=payload,evidence=evidence)
         from article_release import ArticleReleaseError, release
         try:
-            deployed_commit = release(ROOT, slug, commit)
+            deployed_commit = release(ROOT, slug, commit, reviewer_role=approval['reviewer_role'])
             verify_production_deploy(slug, category, deployed_commit)
             return deployed_commit
         except (ArticleReleaseError, ProductionDeployError):
@@ -654,19 +652,17 @@ def _reconcile_already_published_jobs() -> list[str]:
     for row in _unfinished_jobs():
         # Only publishing that already passed CEO approval may be reconciled.
         # A previously live slug is not proof that a newly rewritten version
-        # was approved; do not clear CHAT_REVIEW_PENDING or QA_FAILED.
+        # was approved; do not clear CEO_REVIEW_PENDING or QA_FAILED.
         if row.get('current_stage') != 'PUBLISH_PENDING':
             continue
         # A published baseline is not proof that its updated content is live.
         if row.get('published_commit'):
             continue
         slug = row['slug']; category = row['category']
-        approval = read_artifact(slug, 'chat-publish-approval.json', {}) or {}
         payload = read_artifact(slug, 'payload.json', {}) or {}
         evidence = read_artifact(slug, 'evidence.json', {}) or {}
-        from chat_publish_approval import approval_issues
-        if approval_issues(approval, payload=payload, evidence=evidence):
-            continue
+        try: require_article_approval(slug,payload=payload,evidence=evidence)
+        except (ValueError,OSError): continue
         commit = _existing_publish_commit(slug, category)
         if commit:
             mark_published(slug, commit)

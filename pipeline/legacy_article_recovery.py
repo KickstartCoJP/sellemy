@@ -298,7 +298,7 @@ def import_one(root: Path | None = None) -> dict:
         _backup_original(slug)
         for old in ('payload.json', 'evidence.json', 'selection.json',
                     'acceptance.json', 'qa.json', 'qa-certification.json',
-                    'independent-quality-receipts.json', 'chat-publish-approval.json',
+                    'independent-quality-receipts.json',
                     'gate-feedback.json', 'editorial-plan.json',
                     'editorial-plan-review.json', 'claim-qa-reuse.json'):
             path = job_dir(slug) / old
