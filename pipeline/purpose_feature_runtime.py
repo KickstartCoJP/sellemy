@@ -219,7 +219,7 @@ def render_related_features(features: list[dict[str, str]]) -> str:
 
 
 def replace_related_features_block(text: str, features: list[dict[str, str]]) -> str:
-    block = render_related_features(features)
+    block = render_related_features_ui(features)
     if START in text and END in text:
         before, rest = text.split(START, 1)
         _old, after = rest.split(END, 1)
@@ -374,9 +374,8 @@ def _ensure_css() -> None:
 @media screen and (max-width:700px){.feature-index main,.feature-detail main{padding:1.25rem}.feature-card-list{grid-template-columns:1fr;gap:1.1rem}.feature-card-copy{padding:1rem 2.8rem 1.05rem 1rem}.feature-card-copy h2{font-size:1.08rem}.feature-card-copy p{font-size:.86rem}.feature-hero-image{border-radius:9px}.feature-index-heading{margin:1.7rem auto 1.3rem}}
 '''
     if marker in text:
-        text = text.split(marker,1)[0].rstrip() + '\n\n' + marker + '\n' + block.strip() + '\n'
-    else:
-        text = text.rstrip() + '\n\n' + marker + '\n' + block.strip() + '\n'
+        return  # Other site-level CSS follows this block; never truncate it.
+    text = text.rstrip() + '\n\n' + marker + '\n' + block.strip() + '\n'
     css.write_text(text, encoding='utf-8')
 
 

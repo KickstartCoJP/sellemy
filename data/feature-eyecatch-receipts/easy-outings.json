@@ -1,0 +1,49 @@
+{
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "thread_id": "01a222d1-2610-7ac0-aa58-b9e72b44173d",
+  "member_binding_revision": 20,
+  "model": "gpt-6-astra",
+  "visual_family": "editorial Japanese lifestyle photography",
+  "summary": "玄関で鍵を確認し、傘入りバッグとキャリーケースを携えて出発する自然な一場面。画像内容とPNG形式、1536x1024の寸法を確認済み。",
+  "image_sha256": "c923174601f692e2b441caf7be02f671a9b7c57e9b33f48b5225f1161418e99b",
+  "width": 1536,
+  "height": 1024,
+  "generated_at": "2026-11-29T01:16:38.349042+00:00",
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "image_generation_internal_usage_exposed": false,
+  "token_usage": {
+    "input_tokens": 229820,
+    "cached_input_tokens": 170368,
+    "cache_write_input_tokens": 0,
+    "uncached_input_tokens": 59452,
+    "output_tokens": 716,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 230536
+  },
+  "routing": {
+    "mode": "weighted_random",
+    "selected_route": "codex",
+    "codex_share": 100,
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_usage": {
+      "used_percent": 73.0,
+      "remaining_percent": 27.0,
+      "resets_at": 1796330023,
+      "window_minutes": 10080,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/29/rollout-2026-11-29T10-14-54-01a224de-8bf2-7b83-b82b-f15c249fa3b0.jsonl"
+    },
+    "reason": "weighted_random",
+    "roll": 34,
+    "remaining_percent": 27.0,
+    "total_weight": 100,
+    "fallback_from": null,
+    "executed_route": "codex",
+    "errors_before_success": []
+  },
+  "routing_recorded_at": "2026-11-29T01:16:38.350179+00:00"
+}
