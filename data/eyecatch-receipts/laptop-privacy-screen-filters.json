@@ -1,49 +1,49 @@
 {
-  "api_usage": {
-    "input_tokens": 409,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 409
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1781
-  },
-  "generated_at": "2026-10-09T03:14:07.821332+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-30T10:46:43.231645+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "17feedc344f2bcfc42321fa67d7025e520f52fd0e2e62a4b0f9bf7b95bee004c",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-laptop-privacy-screen-filters-80bfc61bccad6ff3",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "80bfc61bccad6ff338b7204025914e465e2183eca666f8ae8196bc1ce542dd4e",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "380184ef2d56fd706696bb2c7aa65876fd69d727c11de25b3da468e43904fcd0",
+  "member_binding_revision": 21,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
-    "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
-      "window_minutes": 10080
-    },
+    "codex_share": 100,
+    "codex_usage": null,
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 66,
-    "selected_route": "openai_api",
+    "remaining_percent": null,
+    "roll": 23,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T03:14:07.822032+00:00",
+  "routing_recorded_at": "2026-11-30T10:46:43.232954+00:00",
+  "summary": "外出先の共有スペースで、ノートPCに着脱式の覗き見防止フィルターを合わせる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22c0f-7b92-7b80-ab31-a73d8a427a4c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 140672,
+    "input_tokens": 151332,
+    "output_tokens": 794,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 152126,
+    "uncached_input_tokens": 10660
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "380184ef2d56fd706696bb2c7aa65876fd69d727c11de25b3da468e43904fcd0",
+    "model": "gpt-6-sol",
+    "reason": "人物が両手でノートPC用の着脱式覗き見防止フィルターを画面に取り付けており、手指や物体に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
