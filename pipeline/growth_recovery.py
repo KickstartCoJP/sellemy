@@ -610,8 +610,8 @@ def materialize_for_publish(slug: str, repo: Path = ROOT) -> None:
     payload = read_artifact(slug, 'payload.json')
     if not isinstance(evidence, dict) or not isinstance(payload, dict):
         raise RuntimeError(f'recovery artifacts incomplete for publish: {slug}')
-    from chat_publish_approval import require_chat_publish_approval
-    require_chat_publish_approval(read_artifact(slug, 'chat-publish-approval.json'), payload=payload, evidence=evidence)
+    from unified_article_review import publication_review
+    publication_review(slug, payload=payload, evidence=evidence)
     # QA artifacts are retained as historical data, not release authorization.
     acceptance = read_artifact(slug, 'acceptance.json', {}) or {}
     image = job_dir(slug) / 'eyecatch.png'

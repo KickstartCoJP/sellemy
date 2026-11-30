@@ -1,0 +1,28 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-OS-UNIFIED-CEO-REVIEW-20261128",
+  "instruction_ref": "Sentinel_2a648a2e3fa08191ae519d6b58b4d69b; Sentinel_5db509bd554081918b4c83fbd8dfc6c4; Sentinel_8bfbd8e868b08191897b312619520437",
+  "instruction": "Restore already queued Sellemy article review and normal continuation only using the exact shared CEO/COO decision.",
+  "implementer": "COO, isolated non-Codex staging",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-shared-review-recovery-20261130.json",
+    "tests/test_exact_shared_review_recovery_20261130.py",
+    "pipeline/unified_article_review.py",
+    "pipeline/growth_recovery.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/publish_payload.py",
+    "pipeline/role_execution_publish.py"
+  ],
+  "preserved_rules": [
+    "No duplicate review or persisted synthetic approval; fixed article/evidence version, identity and reviewer. No extra body QA. Existing eyecatch and protected deployment stay unchanged.",
+    "Existing legacy history and in-flight operations are not deleted in this patch; shared review IDs cannot fall back to old approvals. New topic settings and other BUs unchanged."
+  ],
+  "acceptance_tests": [
+    "tests/test_exact_shared_review_recovery_20261130.py"
+  ]
+}

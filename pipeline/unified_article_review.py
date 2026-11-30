@@ -1,0 +1,158 @@
+"""Sellemy consumes the single CEO review registry. No independent approval entry."""
+from __future__ import annotations
+import os,sys
+from pathlib import Path
+from comparison_acceptance import digest,evidence_content,TEXT_EDIT_FIELDS,GROUP_EDIT_FIELDS,PRODUCT_EDIT_FIELDS
+from payload_schema import validate_payload
+from growth_recovery import load_job,read_artifact,write_artifact,set_stage
+TEXT_FIELDS=TEXT_EDIT_FIELDS
+GROUP_FIELDS=GROUP_EDIT_FIELDS
+PRODUCT_FIELDS=PRODUCT_EDIT_FIELDS
+
+
+def _registry():
+    root=Path(os.environ.get('SELLEMY_AI_OS_ROOT','/Users/kickstart/ai-management-os'))
+    if str(root) not in sys.path:sys.path.insert(0,str(root))
+    from ai_management_os.local import unified_ceo_review
+    canonical=Path(os.environ.get('SELLEMY_AI_OS_CANONICAL_ROOT',str(Path.home()/'Library/Application Support/AIManagementOS/canonical')))
+    if os.environ.get('PYTEST_CURRENT_TEST') and canonical.resolve()==(Path.home()/'Library/Application Support/AIManagementOS/canonical').resolve():
+        raise RuntimeError('isolated review registry required for tests')
+    return unified_ceo_review,canonical
+
+
+def prepare_edit(original,edited):
+    if edited is None:return original
+    if not isinstance(edited, dict) or not edited:
+        raise ValueError('edited article fields required')
+    unknown = set(edited) - set(TEXT_FIELDS) - {'comparison_groups', 'products'}
+    if unknown:
+        raise ValueError(f'unsupported edit fields: {sorted(unknown)}')
+    revised = dict(original)
+    for key in TEXT_FIELDS:
+        if key in edited:
+            value = edited[key]
+            if not isinstance(value, str) or len(value) > 30000:
+                raise ValueError(f'invalid edit: {key}')
+            revised[key] = value
+    for list_key, allowed in (('comparison_groups', GROUP_FIELDS), ('products', PRODUCT_FIELDS)):
+        if list_key not in edited:
+            continue
+        group_edits = edited[list_key]
+        if not isinstance(group_edits, list) or len(group_edits) != len(original[list_key]):
+            raise ValueError(f'wrong {list_key} count')
+        updated = []
+        for previous, changes in zip(original[list_key], group_edits):
+            if not isinstance(changes, dict) or set(changes) - set(allowed):
+                raise ValueError(f'illegal {list_key} edit')
+            for field, value in changes.items():
+                if not isinstance(value, str) or len(value) > 30000:
+                    raise ValueError(f'invalid {list_key}.{field}')
+            updated.append({**previous, **changes})
+        revised[list_key] = updated
+    validate_payload(revised)
+    return revised
+
+
+def prepare_result(item,decision,edited):
+    if decision not in ('承認','否認','差戻し'):raise ValueError('invalid article decision')
+    slug=item['slug'];state=load_job(slug)
+    if state.get('status')!='ACTIVE' or state.get('current_stage')!='CEO_REVIEW_PENDING' or state.get('review_id')!=item['id']:
+        raise ValueError('review version is not the active job')
+    original=read_artifact(slug,'payload.json');evidence=read_artifact(slug,'evidence.json')
+    if digest(original)!=item['artifact_sha256'] or digest(evidence_content(evidence))!=item['evidence_sha256']:
+        raise ValueError('reviewed article or evidence changed')
+    if decision!='承認' and edited is not None:raise ValueError('editing requires approval')
+    revised=prepare_edit(original,edited)
+    return {'payload_sha256':digest(revised),'evidence_sha256':item['evidence_sha256'],'approved_payload':revised if decision=='承認' else None}
+
+
+def _decision(review_id):
+    registry,root=_registry()
+    item=registry.read_one(root,review_id);record=registry.status(root,review_id)
+    if item.get('scope')!='BU-002' or item.get('producer_kind')!='sellemy-prepublish':raise ValueError('not a Sellemy article review')
+    if record.get('archived') or record.get('decision') not in ('承認','否認','差戻し') or record.get('reviewer_role') not in ('ceo','coo'):
+        raise ValueError('canonical review decision missing')
+    return item,record
+
+
+def apply_result(review_id):
+    item,record=_decision(review_id);slug=item['slug'];state=load_job(slug)
+    if state.get('review_id')!=review_id:raise ValueError('review no longer current')
+    target={'承認':'EYECATCH_PENDING','差戻し':'QA_FAILED','否認':'STATE_HOLD'}[record['decision']]
+    if state.get('current_stage')!= 'CEO_REVIEW_PENDING':
+        if state.get('current_stage')==target or (record['decision']=='承認' and state.get('current_stage') in ('PUBLISH_PENDING','PUBLISHED')):
+            return {'ok':True,'already_applied':True,'slug':slug}
+        raise ValueError('review job stage changed')
+    data=record.get('decision_data') or {};payload=read_artifact(slug,'payload.json');evidence=read_artifact(slug,'evidence.json')
+    if digest(evidence_content(evidence))!=data.get('evidence_sha256'):raise ValueError('decision evidence changed')
+    if record['decision']=='承認':
+        revised=data.get('approved_payload')
+        if not isinstance(revised,dict) or digest(revised)!=data.get('payload_sha256'):raise ValueError('approved payload unavailable')
+        if digest(payload) not in (item['artifact_sha256'],data['payload_sha256']):raise ValueError('article changed after review')
+        if digest(payload)!=data['payload_sha256']:write_artifact(slug,'payload.json',revised)
+    else:
+        if digest(payload)!=item['artifact_sha256']:raise ValueError('article changed after review')
+        if record['decision']=='差戻し':write_artifact(slug,'gate-feedback.json',{'ceo_rework':record.get('handoff') or ''})
+    set_stage(slug,target,event='UNIFIED_REVIEW_RESULT_APPLIED',detail={'review_id':review_id,'decided_by':record['reviewer_role']})
+    return {'ok':True,'slug':slug,'next':target}
+
+
+def require_article_approval(slug,*,payload,evidence):
+    rid=load_job(slug).get('review_id')
+    if not isinstance(rid,str):raise ValueError('canonical review ID missing')
+    item,record=_decision(rid);data=record.get('decision_data') or {}
+    if item.get('slug')!=slug or record['decision']!='承認' or data.get('payload_sha256')!=digest(payload) or data.get('evidence_sha256')!=digest(evidence_content(evidence)) or digest(data.get('approved_payload'))!=digest(payload):
+        raise ValueError('canonical approval does not match publication data')
+    return record
+
+
+def submit_article(slug,payload,evidence,review_id):
+    registry,root=_registry();ph=digest(payload);eh=digest(evidence_content(evidence))
+    editable={k:str(payload.get(k) or '') for k in TEXT_FIELDS}
+    editable['comparison_groups']=[{k:str(g.get(k) or '') for k in GROUP_FIELDS} for g in payload['comparison_groups']]
+    editable['products']=[{k:str(p.get(k) or '') for k in PRODUCT_FIELDS} for p in payload['products']]
+    return registry.submit(root,submission_id=review_id.removeprefix('unified:'),scope='BU-002',slug=slug,artifact_sha256=ph,evidence_sha256=eh,review_type='公開前CEO承認',title='Sellemy公開前承認｜'+payload['h1'],summary='Sellemy公開前CEOレビュー',source_role_id='sellemy-ops',producer_kind='sellemy-prepublish',editable_article=editable,links=[{'label':'未公開原稿プレビュー','url':'/ceo-review-assets/sellemy-prepublish/'+slug+'/'+ph[:12]+'.html'}])
+
+
+def current_result(slug):
+    """Read a result from the registry, never from a local authorization file."""
+    rid=load_job(slug).get('review_id')
+    if not rid:return {}
+    registry,root=_registry()
+    item=registry.read_one(root,rid)
+    if item.get('slug')!=slug or item.get('scope')!='BU-002':raise ValueError('review identity mismatch')
+    return registry.status(root,rid)
+
+
+def reconcile_pending():
+    """Repair the business projection if the process died after a DB decision."""
+    from growth_recovery import all_jobs
+    result={'applied':[],'errors':[]}
+    for row in all_jobs():
+        if row.get('current_stage')!='CEO_REVIEW_PENDING':continue
+        try:
+            rid=row['review_id'];registry,root=_registry()
+            try: record=current_result(row['slug'])
+            except ValueError as exc:
+                if str(exc)!='review_not_found':raise
+                submit_article(row['slug'],read_artifact(row['slug'],'payload.json'),read_artifact(row['slug'],'evidence.json'),rid)
+                record=current_result(row['slug'])
+            if record.get('decision') is not None:
+                result['applied'].append(apply_result(rid))
+        except Exception as exc:
+            result['errors'].append({'slug':row['slug'],'error':str(exc)})
+    return result
+
+def uses_shared_review(slug):
+    rid=load_job(slug).get('review_id')
+    return isinstance(rid,str) and rid.startswith('unified:')
+
+
+def publication_review(slug, *, payload, evidence):
+    """Read a single authoritative decision; never fall back for a shared ID."""
+    if uses_shared_review(slug):
+        return require_article_approval(slug,payload=payload,evidence=evidence)
+    from chat_publish_approval import require_chat_publish_approval
+    receipt=read_artifact(slug,'chat-publish-approval.json',{}) or {}
+    require_chat_publish_approval(receipt,payload=payload,evidence=evidence)
+    return receipt

@@ -13,7 +13,7 @@ from codex_provider import (DESIGNER_SURFACE, context_session_id, record_context
 
 
 def _preflight(slug: str) -> tuple[dict, dict, dict, str]:
-    from chat_publish_approval import require_chat_publish_approval
+    from unified_article_review import publication_review
 
     state = load_job(slug)
     category = state['category']
@@ -22,8 +22,7 @@ def _preflight(slug: str) -> tuple[dict, dict, dict, str]:
     payload = read_artifact(slug, 'payload.json')
     if not isinstance(payload, dict) or not isinstance(evidence, dict):
         raise ValueError('publication data missing')
-    require_chat_publish_approval(read_artifact(slug, 'chat-publish-approval.json'),
-                                  payload=payload, evidence=evidence)
+    publication_review(slug, payload=payload, evidence=evidence)
     return topic, evidence, payload, category
 
 
