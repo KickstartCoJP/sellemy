@@ -1,27 +1,55 @@
 {
-  "generated_at": "2026-10-07T14:48:55.560730+00:00",
+  "generated_at": "2026-11-30T11:02:08.617227+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
   "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
   "image_generation_internal_usage_exposed": false,
-  "image_sha256": "1bdcc2c1b9b523c8badc3b8aaae940673e51a1d802178f0aab039521616efd99",
-  "member_binding_revision": 8,
-  "model": "gpt-6-astra",
+  "image_sha256": "d2b4993446f34162891908bd1bb67055d26162b38e617d54bae85cf717d7d6a0",
+  "member_binding_revision": 23,
+  "model": "gpt-6-sol",
   "model_reported_generation_route": "built-in_image_gen",
   "role_id": "bu-codex-sellemy-designer",
-  "summary": "自宅の木製テーブルで手挽きミルを支え、ハンドルを回す単一シーン。ファイルの存在、PNG形式、1536×1024を検証済み。",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T19-58-59-01a22c1b-a7b5-7781-a9b1-6f2130fae506.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 42,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T11:02:08.618324+00:00",
+  "summary": "狭いキッチンで手挽きミルの粉受けをブラシで掃除する生活シーン。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a22c1b-a7b5-7781-a9b1-6f2130fae506",
   "token_usage": {
     "cache_write_input_tokens": 0,
-    "cached_input_tokens": 834560,
-    "input_tokens": 845579,
-    "output_tokens": 802,
+    "cached_input_tokens": 173824,
+    "input_tokens": 183798,
+    "output_tokens": 749,
     "reasoning_output_tokens": 0,
-    "total_tokens": 846381,
-    "uncached_input_tokens": 11019
+    "total_tokens": 184547,
+    "uncached_input_tokens": 9974
   },
   "token_usage_source": "codex_rollout.turn_token_usage",
-  "visual_family": "Close-up / Texture",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "d2b4993446f34162891908bd1bb67055d26162b38e617d54bae85cf717d7d6a0",
+    "model": "gpt-6-sol",
+    "reason": "手元とコーヒーミルに明らかな形状の破綻はなく、狭いキッチンでの手挽きミルの掃除という記事内容に合っている。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }

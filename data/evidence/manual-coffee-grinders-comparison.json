@@ -4,165 +4,387 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "grind_adjustment",
+      "id": "popular",
       "keywords": [
-        "段階調整",
-        "無段階調整",
-        "調整位置",
-        "対応する挽き目"
+        "人気"
       ],
-      "label": "挽き目の調整方法と対応範囲"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "capacity_handling",
+      "id": "compact_storage",
       "keywords": [
-        "豆容量",
-        "ハンドル長",
-        "本体径",
-        "据え置き型"
+        "本体寸法",
+        "収納時の形状",
+        "ハンドルの収納方法"
       ],
-      "label": "豆容量と回し方に関わる構造"
+      "label": "狭いキッチンに収めやすい形"
     },
     {
-      "id": "burr_maintenance",
+      "id": "daily_cleaning",
       "keywords": [
-        "セラミック臼",
-        "金属臼",
-        "分解範囲",
-        "水洗い可否"
+        "刃の周囲の清掃方法",
+        "分解できる部位",
+        "付属ブラシ"
       ],
-      "label": "臼の材質と清掃方法"
+      "label": "毎日の粉落としと分解清掃がしやすい構造"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/manual-coffee-grinders-comparison/manual-coffee-grinders-comparison.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "1ea8cff47e55017a6fe6d6d4493d120afffa31bd64f1186e004ad62f2f65ab2d",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 26412,
+      "listing_identity_citations_repaired": [
+        "p1"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1302,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 347,
+      "session_id": "01a22451-c43f-7e31-84be-097399627095",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "The coffee bean capacity is up to 17g, perfect for one serving"
+            }
+          ],
+          "identity_key": "HARIO(ハリオ) V60 メタルコーヒーミル コーヒー豆17g シルバー 日本製 O-VMM-1-HSV",
+          "identity_quote": "HARIO(ハリオ) V60 メタルコーヒーミル コーヒー豆17g シルバー 日本製 O-VMM-1-HSV",
+          "reason": "型番で識別できる手挽きミル。豆を一度に17gまで入れられるという記載があり、一杯分を挽く用途で紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Adjustable with approximately 36 steps"
+            }
+          ],
+          "identity_key": "TIMEMORE Chestnut C3S",
+          "identity_quote": "Model Number: Chestnut C3S",
+          "reason": "C3Sとして識別できる手挽きミル。粒度調整の記載を基に、挽き方を変えて使う候補として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "compact_storage",
+              "quote": "The coffee mill has been upgraded with the folding handle"
+            }
+          ],
+          "identity_key": "TIMEMORE C5 ESP Pro",
+          "identity_quote": "TIMEMORE C5 ESP Pro Coffee Grinder Manual",
+          "reason": "C5 ESP Proとして識別でき、C3Sとは異なるモデル。折り畳み式ハンドルの記載が収納の切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "compact_storage",
+              "quote": "The included storage pouch allows you to store the coffee mill, filter, brush, and beans (※) all together."
+            }
+          ],
+          "identity_key": "AND MYSELF コーヒーミルセット",
+          "identity_quote": "The coffee mill set includes the coffee mill body, stainless steel filter, cleaning brush, and storage bag.",
+          "reason": "ミル本体を含むセット。付属の袋にミルと抽出道具をまとめられるという記載を基に、収納方法から紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "daily_cleaning",
+              "quote": "No tools required, easy to disassemble and clean Comes with a cleaning brush"
+            }
+          ],
+          "identity_key": "KINGrinder P2",
+          "identity_quote": "KINGrinder P2 Lightweight Hand Grinding Coffee Grinder ABS Body Stainless",
+          "reason": "P2として識別できる手挽きミル。工具なしでの分解清掃と付属ブラシの記載が、手入れの切り口を支える。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "daily_cleaning",
+              "quote": "No tools are required, and can be easily disassembled for cleaning"
+            }
+          ],
+          "identity_key": "KINGrinder K2",
+          "identity_quote": "KINGrinder K2 Hand Ground Coffee Mill, Straight Handle, Stainless Steel",
+          "reason": "K2として識別でき、P2とは異なるモデル。工具なしで分解清掃できるという記載を基に紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "記事本文のない根拠情報のみの審査。6商品は掲載タイトルと各商品の検証済み掲載情報から識別でき、いずれも手挽きコーヒーミルの企画に適合する。指定された3つの紹介切り口に各2商品を割り当て、個別の用途や特徴を紹介できる。未確定の組み合わせに、同一本体や色違いのみと判断できる積極的な証拠はない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "手挽きコーヒーミル 手動 コーヒー豆挽き 挽き目調整可能 セラミック臼 ステンレス製 コンパクト 携帯用 家庭用 アウトドア キャンプ コーヒー用品",
-      "asin": "B0HHR8DX7B",
-      "brand": "Aionios",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61rBD4lX7OL._AC_SL1342_.jpg",
-      "matched_comparison_axes": [
-        "burr_maintenance"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0HHR8DX7B",
-      "ref": "p1",
-      "search_key": "手挽きコーヒーミル 手動 コーヒー豆挽き 挽き目調整可能 セラミ",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "color": "シルバー",
-        "pack_count": 1,
-        "model_number": "not supplied; selected ASIN identifies listing"
-      }
-    },
-    {
-      "amazon_title": "ハリオ コーヒーミル・セラミックスリム MSS-1B",
-      "asin": "B001804CLY",
+      "amazon_title": "HARIO(ハリオ) V60 メタルコーヒーミル コーヒー豆17g シルバー 日本製 O-VMM-1-HSV",
+      "asin": "B09SYYGFP5",
       "brand": "HARIO",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71eBibyUbvL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "burr_maintenance"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51JuE9tuTOL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B001804CLY",
+      "product_id": "AMZ-B09SYYGFP5",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p1",
+      "review_count": 205,
+      "search_key": "HARIO (ハリオ) V60 メタルコーヒーミル コーヒー豆17g シルバ",
+      "selection_reason": "毎朝一杯分だけ挽きたい人に、豆の容量が17gと明記されたHARIOのV60メタルミル。幅13.0×奥行4.7×高さ16.0cmでハンドルをコンパクトに収納でき、セラミック臼は水洗い可能とされているため、置き場所と手入れを購入前に具体的に考えられる。",
+      "sources": [
+        {
+          "brand": "HARIO",
+          "excerpt": "HARIO O-VMM-1-HSV V60 Metal Coffee Mill, Coffee Beans, 0.6 oz (17 g), Silver, Made in Japan\nAbout this item\n【HARIO OUTDOOR】 Enjoy authentic coffee both outdoors and indoors with the new V60 series 'HARIO OUTDOOR'. Not only suitable for outdoor use, this versatile item series is also great for multiple uses at home\n【Authentic Coffee at Home or Outdoors】 An easy-to-use coffee mill suitable for outdoor settings. Recommended for those who want to enjoy freshly ground coffee even outdoors. The coffee bean capacity is up to 17g, perfect for one serving\n【Features】 The compact design of the stainless steel mill is easy to carry. The handle can be compactly stored. It is easy to grind with a ceramic mortar, and it is also OK to wash with water, so it can be used cleanly\n【Easy coarseness adjustment】 Set the handle, firmly press the center of the handle and turn the coarseness adjustment knob. Turning it to the right makes it finer, and turning it to the left makes it coarser\n【Product Details】 Body Size: Width 13.0 × Depth 4.7 × Height 16.0 cm, Aperture: 4.7 cm, Capacity: Coffee beans 17 g, Body Weight: 230 g, Body Material: Body/Stainless steel, Polypropylene, Polyacetal, Iron, PTFE, Lid/Dust catcher/Stainless steel, Handle/Stainless steel, Polypropylene, Mortar/Ceramic, Band/Silicone rubber › See more product details\nBrand HARIO\nColor hairline silver\nMaterial Stainless Steel\nItem Weight 223 Grams\nRecommended Uses For Product Grinding",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "HARIO O-VMM-1-HSV V60 Metal Coffee Mill, Coffee Beans, 0.6 oz (17 g), Silver, Made in Japan",
+          "url": "https://www.amazon.co.jp/dp/B09SYYGFP5?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "タイムモア TIMEMORE 栗子C3S 手挽きコーヒーミル 手動式 コーヒーグラインダー ステンレス臼 粗さ調整可能 清掃しやすい coffee grinder 家庭用 省力性 ダイヤモンド (C3S-ブラック)",
+      "asin": "B07VZ9BD7B",
+      "brand": "TIMEMORE",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51lBlx1vq3L._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B07VZ9BD7B",
+      "provisional": false,
+      "rating": 4.6,
       "ref": "p2",
-      "search_key": "電動コーヒーミル コードレス セラミック臼式 コンパクト 静音設",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "ブラック",
-        "model_number": "MSS-1B",
-        "pack_count": 1,
-        "selected_style": "セラミックスリム",
-        "selected_pattern": "単品",
-        "grounds_capacity": "約24g（coffee grounds, not bean hopper measured capacity）"
-      }
+      "review_count": 563,
+      "search_key": "TIMEMORE タイムモア TIMEMORE 栗子C3S 手挽きコーヒーミル 手",
+      "selection_reason": "ドリップに加えてフレンチプレスなども試したい人に向くTIMEMORE C3S。本体は直径52mm・高さ147mmの握りやすい金属製で、ステンレス臼と約36段階の粒度調整を備える。小さなキッチンでも手に取って挽き方を変えながら使える定番候補として選んだ。",
+      "sources": [
+        {
+          "brand": "TIMEMORE",
+          "excerpt": "Timemore TIMEMORE Chestnut C3S Hand-crank Coffee Mill Manual Coffee Grinder Stainless Steel Burr Adjustable Coarseness Easy to Clean Coffee Grinder Home Use Labor-saving Diamond (C3S-Black)\nAbout this item\n1. Brand: TIMEMORE; Model Number: Chestnut C3S; Material: Aluminum metal + stainless steel (all metal); Blade: Stainless steel; Size: Main unit: 5.8 x 2.0 inches (147 x 52 mm)\n2. 【Excellent Blade】: A newly designed mortar blade with S2C (Spike to Cut/突き刺してから切る) design It achieves an even grind and minimizes the formation of fine powder, so you can enjoy a clear taste with fewer off-flavors\n3. 【Adjusting Function】Adjustable with approximately 36 steps With the adjustable nut, you can easily grind from fine to coarse according to your preference Enjoy various coffees such as hand drip, French press, and espresso\n4. 【Design】The main body is made entirely of metal, so it is highly durable This coffee mill is overflowing with quality and luxury The compact body is easy to hold even for small hands Its lightweight design makes it ideal not only for home use, but also for carrying outdoors or on trips\n5. 【Superior durability and labor-saving】 The stainless steel blades are harder than ceramic blades, making them more durable Additionally, with the sharp stainless steel blades, easy-to-grip handle structure, and non-slip surface treatment on the body, it also achieves excellent labor-saving (light grinding feel) › See more product details\nBrand TIMEMORE\nColor C3S-black\nMaterial Stainless Steel\nItem Weight 430 Grams\nRecommended Uses For Product Grinding\nVisit the TIMEMORE Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Timemore TIMEMORE Chestnut C3S Hand-crank Coffee Mill Manual Coffee Grinder Stainless Steel Burr Adjustable Coarseness Easy to Clean Coffee Grinder Home Use Labor-saving Diamond (C3S-Black)",
+          "url": "https://www.amazon.co.jp/dp/B07VZ9BD7B?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ポーレックス コーヒーミル2 ミニ",
-      "asin": "B082L26FLX",
-      "brand": "PORLEX",
+      "amazon_title": "TIMEMORE C5 ESP Pro コーヒーミル手動タイムモアS2C-042-III コニカルバー搭載0.015mm精密調整可能滑り止めベース＆大容量ビーンコンテナー 全金属製携帯用手挽きミルエスプレッソ/フレンチプレス/プールオーバー対応 ブラック",
+      "asin": "B0FHH9GG1M",
+      "brand": "TIMEMORE",
+      "discovery_axis_id": "compact_storage",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41IrAyKXHCL._AC_SL1200_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71pSF+GddEL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B082L26FLX",
+      "product_id": "AMZ-B0FHH9GG1M",
+      "provisional": false,
+      "rating": 4.8,
       "ref": "p3",
-      "search_key": "コーヒーミル 電動 電動コーヒーミル コードレス 臼式 コニカル",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "シルバー",
-        "model": "コーヒーミルII ミニ",
-        "pack_count": 1,
-        "bean_capacity": "約20g per official II manual"
-      }
+      "review_count": 280,
+      "search_key": "TIMEMORE C5 ESP Pro コーヒーミル手動タイムモアS2C-042-",
+      "selection_reason": "ハンドルの出っ張りまで含めて収納場所を考えたい人に。TIMEMORE C5 ESP Proは折り畳み式ハンドルを備え、本体の握る部分は直径53mmと記載されている。使い終えたらハンドルを畳んでしまえる形が、この切り口に合う。",
+      "sources": [
+        {
+          "brand": "TIMEMORE",
+          "excerpt": "TIMEMORE C5 ESP Pro Coffee Grinder Manual Timmore S2C-042-III 0.015mm Precision Adjustable Non-Slip Base & Large Capacity Bean Container for All Metal Portable Hand Grinding Mill Espresso, French Press, Poolover, Black\nAbout this item\nWhat is the C5 ESP Pro? Espresso Specific Design: Equipped with a patented S2C-042-III stainless steel bar (high precision, high efficiency). The hand ground coffee grinder allows for more precise grind adjustments and a fine tuning of 0.015mm per click makes it easy to achieve your desired grind from fine to coarse grind. From French Press to Espresso, TIMEMORE has you covered\n【Durable Hand Ground Coffee Grinder】 The Timmore C5 ESP Pro has been upgraded to an all-metal one-piece body with CNC machined stainless steel conical bar. Double bearing axis design produces uniform particles, while the 42mm bar size provides efficient grinding\nEasy Operation: Built-in bearings allow the handle to rotate smoothly even when you release your hands. The compact 2.1 inch (53 mm) body makes it easy for small hands to grasp and grind with minimal effort\n(48 Levels of Precision Adjustment) Adjustable nut allows you to set 48 levels from fine to coarse grinding. Intuitive design allows for fine and coarse adjustments in counterclockwise directions\n【Easy Clean & Carry】The coffee mill has been upgraded with the folding handle, making it perfect for carrying. Lightweight yet retains a moderate amount of weight and luxury. Ideal not only for home use, but also for outdoor and travel carry. Easily disassembles and cleans - cleans up quickly with a brush › See more product details\nBrand TIMEMORE\nColor Black\nMaterial Aluminum\nItem Weight 0.8 Kilograms\nProduct Dimensions 16.4L x 5.3W x 15.9H cm\nVisit the TIMEMORE Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TIMEMORE C5 ESP Pro Coffee Grinder Manual Timmore S2C-042-III 0.015mm Precision Adjustable Non-Slip Base & Large Capacity Bean Container for All Metal Portable Hand Grinding Mill Espresso, French Press, Poolover, Black",
+          "url": "https://www.amazon.co.jp/dp/B0FHH9GG1M?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ONE SECOND 【心地よい木目調】 コーヒーミル 手動 41段階 木目調 セラミック刃 臼式 静音 軽量 水洗い可能 コーヒーグラインダー ワンセカンド",
-      "asin": "B0GP5LTBTH",
-      "brand": "ONE SECOND",
+      "amazon_title": "【AND MYSELF】 コーヒーミルセット（ステンレスフィルター+ブラシ+ケース付）無段階調整対応 キャンプ アウトドア 25g対応",
+      "asin": "B0BHHB8M8G",
+      "brand": "AND MYSELF",
+      "discovery_axis_id": "compact_storage",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/614eY+T8yqL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71bjqLuNzKL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GP5LTBTH",
+      "product_id": "AMZ-B0BHHB8M8G",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p4",
-      "search_key": "ONE SECOND コーヒーミル 手動 41段階 木目調 セラ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "木目調",
-        "pack_count": 1,
-        "burr": "セラミック"
-      }
+      "review_count": 402,
+      "search_key": "AND MYSELF コーヒーミルセット（ステンレスフィルター+ブラシ+ケース付）無段",
+      "selection_reason": "ミルと抽出道具を棚の中でひとまとめにしたい人に。AND MYSELFのセットはミルに加え、ステンレスフィルター、清掃ブラシ、収納袋が付属し、説明ではこれらを袋にまとめて収納できる。毎朝一杯を淹れる道具が散らばりやすいキッチンで、収納方法まで用意された一品。",
+      "sources": [
+        {
+          "brand": "AND MYSELF",
+          "excerpt": "[AND MYSELF] Coffee Grinder Set (Includes Stainless Steel Filter + Brush +\nAbout this item\n【Information】 The coffee mill set includes the coffee mill body, stainless steel filter, cleaning brush, and storage bag. Additionally, you can check the Japanese operating instructions by scanning the QR code on the outer box of the main unit for the 'WEB manual'\n【Even beginners can enjoy authentic coffee with this set】 From the solo camping specialist brand AND MYSELF (And Myself), a manual coffee grinder set that allows you to start with 'just this'. The set includes a coffee grinder, stainless steel mesh filter, and a storage pouch, so you can enjoy freshly ground coffee as soon as you have coffee beans. Enjoy a 'little bit of good time' without feeling stressed, whether camping or at home\n【Grind. | Ceramic blade for enjoying the aroma】 The inside of the mill uses a ceramic blade. It is resistant to frictional heat and has no metallic odor, so it brings out the original aroma and flavor of coffee beans. The stepless adjustment screw makes it easy to adjust to your preference from fine to coarse grinding. It can be disassembled and fully washed, so it can be kept clean and used for a long time. ※You can check the assembly instructions at any time using the web manual\n[Brewing | Stainless Steel Filter that Doesn't Use Paper] Ultra-fine mesh stainless steel filter is used. Extracts even coffee oil, which tends to be absorbed by paper filters, allowing you to directly taste the richness and aroma inherent to the beans. No paper waste, making it smart for both outdoor and home use. No consumables needed, eco-friendly design for long-term use\n【Carry it around. | All together, this size】 The included storage pouch allows you to store the coffee mill, filter, brush, and beans (※) all together. It is easy to handle whether in a car or a backpack, preventing clutter during camping or outings. ※A mug is not included\n【Set Contents】 - Coffee Mill - Stainless Steel Mesh Filter - Cleaning Brush - Storage Pouch - Web Manual › See more product details\nBrand AND MYSELF\nColor Coffee Grinder Set (Mill + Filter + Brush + Case )\nMaterial Stainless Steel\nSpecific Uses For Product Coffee\nProduct Dimensions 12L x 5.2W x 18H cm\nVisit the AND MYSELF Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[AND MYSELF] Coffee Grinder Set (Includes Stainless Steel Filter + Brush +",
+          "url": "https://www.amazon.co.jp/dp/B0BHHB8M8G",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "CIRCLE JOY コーヒーミル 手動 研磨時に発熱しないセラミック臼 40段階外部調整 ダブルベアリングの 位置決め 容量30グラム 携帯性に優れ お手入れ簡単 ステンレス製コーヒーグラインダー エスプレッソ フレンチプレス プールオーバー対応 シルバー",
-      "asin": "B0G1YS6CSB",
-      "brand": "CIRCLE JOY",
+      "amazon_title": "KINGrinder P2 軽量手挽きコーヒーミル ABSボディ ステンレス刃",
+      "asin": "B0CMHYS39S",
+      "brand": "KINGrinder",
+      "discovery_axis_id": "daily_cleaning",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61xNP-aA0AL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "burr_maintenance"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/610LyHlf6jL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0G1YS6CSB",
+      "product_id": "AMZ-B0CMHYS39S",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p5",
-      "search_key": "CIRCLE JOY コーヒーミル 手動 研磨時に発熱しないセラ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "B-ステンレス",
-        "burr": "セラミック 臼式",
-        "capacity": "30g as selected listing",
-        "pack_count": 1
-      }
+      "review_count": 125,
+      "search_key": "KINGrinder P2 軽量手挽きコーヒーミル ABSボディ ステンレス刃",
+      "selection_reason": "挽いた直後に刃の周囲の粉を落とす習慣をつけたい人に。KINGrinder P2は清掃ブラシが付属し、工具なしで分解して掃除できると明記されている。一度に挽ける豆は最大20gで、一杯分を挽いて片付ける日課にも合わせやすい。",
+      "sources": [
+        {
+          "brand": "KINGrinder",
+          "excerpt": "KINGrinder P2 Lightweight Hand Grinding Coffee Grinder ABS Body Stainless\nAbout this item\n【Lightweight】A lightweight model weighing only 330g, can grind up to 20 grams at a time\n【Metal Blade】Adopts SUS420 conical metal blade, recommended for drip\n【Easy to Clean】No tools required, easy to disassemble and clean Comes with a cleaning brush\n【Uniform grinding】Equipped with 30 stages per rotation, allowing for fine adjustments of 0.0333 mm per stage You can easily adjust the grain size by simply turning the spin dial\n【Easy to handle】With a compact size of 5cm, it is perfect not only for home use but also for outdoor activities › See more product details\nBrand KINGrinder\nColor black\nMaterial Acrylonitrile Butadiene Styrene, Stainless Steel\nItem Weight 330 Grams\nSpecific Uses For Product Grinding\nVisit the KINGrinder Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "KINGrinder P2 Lightweight Hand Grinding Coffee Grinder ABS Body Stainless",
+          "url": "https://www.amazon.co.jp/dp/B0CMHYS39S",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "カリタ Kalita コーヒーミル 木製 粒度の安定性が高いアルミ製グラインダー KH-9 ac ブラウン BR 粗さ調整可能 手挽きコーヒーミル ミル グラインダー 手動 プレゼント ギフト 贈り物 #42228",
-      "asin": "B0FWR7Y26K",
-      "brand": "Kalita",
+      "amazon_title": "【シャンパンシルバー】KINGrinder K2 手挽きコーヒーミル ベントハンドル ステンレス刃",
+      "asin": "B0GRTWKHC1",
+      "brand": "KINGrinder",
+      "discovery_axis_id": "daily_cleaning",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61tns7x135L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61kpbr7QI6L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0FWR7Y26K",
+      "product_id": "AMZ-B0GRTWKHC1",
+      "provisional": false,
+      "rating": 4.6,
       "ref": "p6",
-      "search_key": "カリタ Kalita コーヒーミル 木製 粒度の安定性が高いアル",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "ブラウン",
-        "model_number": "KH-9 ac BR / #42228",
-        "pack_count": 1
-      }
+      "review_count": 103,
+      "search_key": "KINGrinder K2 手挽きコーヒーミル ベントハンドル ステンレス刃",
+      "selection_reason": "普段の粉落としに加え、ときどき内部を開けて掃除したい人に。KINGrinder K2は工具なしで分解清掃できると記載され、最大20～25gの豆を入れられる。金属製の本体と48mmのステンレス臼を備えたミルを、分解して手入れできる点で選んだ。",
+      "sources": [
+        {
+          "brand": "KINGrinder",
+          "excerpt": "KINGrinder K2 Hand Ground Coffee Mill, Straight Handle, Stainless Steel\nAbout this item\n(Excellent Cost Performance) K2 for beginners drip and espresso Made of metal, it is sturdy with a smooth grinding experience, leaving no aftertaste and providing a clean taste Recommended for those who prefer light roast\n【Achieving the ideal grinding level】The internal adjustable structure of the K2 features 40 stages per rotation, allowing for fine adjustments of 18 μm per stage You can easily adjust the grind size by simply turning the spin dial Applicable to various extraction methods such as Turkish, Espresso, Mocha Pot, AeroPress, Drip, and Siphon\n(Sturdy and Durable Design) The body is made of aluminum alloy with excellent durability and comes with a silicone anti-slip sleeve for improved grip stability The 48mm hexagonal conical stainless steel blades and double bearing design grind faster and more uniformly than ceramic burrs The mill blades are made of CNC 420 stainless steel, so you can use them with confidence and experience excellent cutting performance\nEasy to hold and easy to clean: No tools are required, and can be easily disassembled for cleaning Made of high-strength aluminum alloy overall, the body weighs 595g, giving it a sense of weight but with a compact size of 5.2 cm, it can be held with one hand The hopper capacity is up to 20-25 grams It is a great travel companion not only for home use, but also for outdoor use\n【After-Sales Service】KINGrinder provides free repair and parts replacement support for any initial defects in our products Or if the product is defective in normal use according to the instruction manual, please contact us\n(New Color Release) Completely reproduces the original silver version for a stylish look › See more product details\nBrand KINGrinder\nColor Sliver\nMaterial Aluminum Stainless Steel\nItem Weight 595 Grams\nSpecific Uses For Product Coffee Beans\nVisit the KINGrinder Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "KINGrinder K2 Hand Ground Coffee Mill, Straight Handle, Stainless Steel",
+          "url": "https://www.amazon.co.jp/dp/B0GRTWKHC1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "burr_maintenance"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B09SYYGFP5",
+            "reason": "毎朝一杯分だけ挽きたい人に、豆の容量が17gと明記されたHARIOのV60メタルミル。幅13.0×奥行4.7×高さ16.0cmでハンドルをコンパクトに収納でき、セラミック臼は水洗い可能とされているため、置き場所と手入れを購入前に具体的に考えられる。"
+          },
+          {
+            "asin": "B07VZ9BD7B",
+            "reason": "ドリップに加えてフレンチプレスなども試したい人に向くTIMEMORE C3S。本体は直径52mm・高さ147mmの握りやすい金属製で、ステンレス臼と約36段階の粒度調整を備える。小さなキッチンでも手に取って挽き方を変えながら使える定番候補として選んだ。"
+          }
+        ]
+      },
+      {
+        "axis_id": "compact_storage",
+        "products": [
+          {
+            "asin": "B0FHH9GG1M",
+            "reason": "ハンドルの出っ張りまで含めて収納場所を考えたい人に。TIMEMORE C5 ESP Proは折り畳み式ハンドルを備え、本体の握る部分は直径53mmと記載されている。使い終えたらハンドルを畳んでしまえる形が、この切り口に合う。"
+          },
+          {
+            "asin": "B0BHHB8M8G",
+            "reason": "ミルと抽出道具を棚の中でひとまとめにしたい人に。AND MYSELFのセットはミルに加え、ステンレスフィルター、清掃ブラシ、収納袋が付属し、説明ではこれらを袋にまとめて収納できる。毎朝一杯を淹れる道具が散らばりやすいキッチンで、収納方法まで用意された一品。"
+          }
+        ]
+      },
+      {
+        "axis_id": "daily_cleaning",
+        "products": [
+          {
+            "asin": "B0CMHYS39S",
+            "reason": "挽いた直後に刃の周囲の粉を落とす習慣をつけたい人に。KINGrinder P2は清掃ブラシが付属し、工具なしで分解して掃除できると明記されている。一度に挽ける豆は最大20gで、一杯分を挽いて片付ける日課にも合わせやすい。"
+          },
+          {
+            "asin": "B0GRTWKHC1",
+            "reason": "普段の粉落としに加え、ときどき内部を開けて掃除したい人に。KINGrinder K2は工具なしで分解清掃できると記載され、最大20～25gの豆を入れられる。金属製の本体と48mmのステンレス臼を備えたミルを、分解して手入れできる点で選んだ。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 4,
+    "candidate_count": 27,
+    "comparison_axes_covered": [],
+    "content_duplicates_removed": [
+      {
+        "asin": "B09SYYGFP5",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B09SYYGFP5",
+        "reason": "same_asin"
+      }
+    ],
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": [
+      "B09SYYGFP5"
+    ],
+    "targeted_replacement": true
   },
   "slug": "manual-coffee-grinders-comparison"
 }
