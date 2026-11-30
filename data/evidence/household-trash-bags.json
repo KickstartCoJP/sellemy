@@ -4,177 +4,365 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "bin_fit",
+      "id": "popular",
       "keywords": [
-        "袋幅",
-        "長さ",
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "compact_sorting",
+      "keywords": [
+        "袋の寸法",
+        "容量",
         "マチ",
-        "容量表示",
-        "ゴミ箱寸法"
+        "ごみ箱への設置"
       ],
-      "label": "ゴミ箱に合わせる幅・長さ・マチ"
+      "label": "狭い場所で分別しやすい形・サイズ"
     },
     {
-      "id": "film_specification",
+      "id": "carry_out",
       "keywords": [
-        "ポリエチレン",
-        "厚さ",
-        "耐荷重表示",
-        "使用上の注意"
+        "持ち手付き",
+        "取っ手付き",
+        "袋口の形状",
+        "結びやすさ"
       ],
-      "label": "材質・厚さ・用途制限"
-    },
-    {
-      "id": "closure_disposal",
-      "keywords": [
-        "持ち手",
-        "結び方",
-        "透明",
-        "半透明",
-        "自治体指定"
-      ],
-      "label": "口の形と収集ルールへの適合"
+      "label": "収集場所まで持ち出しやすい袋口"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/household-trash-bags/household-trash-bags.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "7d73e1f10895e4f6d6793ab9547e5cbc1b17b6561c0a193fb0a44335d6d99281",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25012,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1932,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 949,
+      "session_id": "01a222ea-36aa-7c83-a62e-0af61b951f47",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Flat bag type"
+            }
+          ],
+          "identity_key": "by Amazon ごみ袋 半透明 シャカシャカタイプ 45L 200枚(100枚×2箱)",
+          "identity_quote": "by Amazon ごみ袋 半透明 シャカシャカタイプ 45L 200枚(100枚×2箱)",
+          "reason": "検証済み商品ページ https://www.amazon.co.jp/dp/B07J1ZP1FS?th=1 のタイトルと平袋の記載から識別できる。45Lの家庭用ごみ袋として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Capacity 30 Liters"
+            }
+          ],
+          "identity_key": "by Amazon ごみ袋 半透明 とって付き シャカシャカタイプ 30L 150枚",
+          "identity_quote": "by Amazon ごみ袋 半透明 とって付き シャカシャカタイプ 30L 150枚",
+          "reason": "検証済み商品ページ https://www.amazon.co.jp/dp/B089TG1L1Q?th=1 のタイトルと30Lの記載から識別できる。取っ手付きの家庭用ごみ袋として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": false,
+          "axis_support": [],
+          "identity_key": "ジャパックス 手付き ポリ袋 乳白 約15L 縦55㎝×横30㎝+マチ15㎝×厚み0.018mm エンボス加工 増量 100枚 ゴミ袋 PRH29W",
+          "identity_quote": "ジャパックス 手付き ポリ袋 乳白 約15L 縦55㎝×横30㎝+マチ15㎝×厚み0.018mm エンボス加工 増量 100枚 ゴミ袋 PRH29W",
+          "reason": "掲載名には型番PRH29Wと約15Lの手付き袋とあるため、小さめの容器での分別という切り口に合う。ただし、検証済み資料の本文がなく、掲載名に対する資料上の引用は示せない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": false,
+          "axis_support": [],
+          "identity_key": "ハウスホールドジャパン ゴミ袋 ゴミ箱用アクセサリ AS05 グレー 半透明 100枚入 23×38cm ゴミ袋",
+          "identity_quote": "ハウスホールドジャパン ゴミ袋 ゴミ箱用アクセサリ AS05 グレー 半透明 100枚入 23×38cm ゴミ袋",
+          "reason": "掲載名には型番AS05と23×38cmのごみ袋とあり、小さな容器での分別という切り口に合う。ただし、検証済み資料の本文がなく、消臭性能を含む掲載名以外の主張は裏付けられない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": false,
+          "axis_support": [],
+          "identity_key": "ジャパックス ゴミ袋 白半透明 横33+マチ17㎝×縦70cm 厚さ0.015mm 30L マチ付き 結んで運べる 手付きポリ袋 ON03 50枚",
+          "identity_quote": "ジャパックス ゴミ袋 白半透明 横33+マチ17㎝×縦70cm 厚さ0.015mm 30L マチ付き 結んで運べる 手付きポリ袋 ON03 50枚",
+          "reason": "掲載名には型番ON03と手付きの30Lごみ袋とあり、袋口を使って持ち出す切り口に合う。ただし、検証済み資料の本文がなく、掲載名に対する資料上の引用は示せない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "carry_out",
+              "quote": "Body: Width 290 mm x Length 530 mm, Gusset: 150 mm"
+            }
+          ],
+          "identity_key": "by Amazon 手さげ ポリ袋 半透明 シャカシャカタイプ Lサイズ 300枚",
+          "identity_quote": "by Amazon 手さげ ポリ袋 半透明 シャカシャカタイプ Lサイズ 300枚",
+          "reason": "検証済み商品ページ https://www.amazon.co.jp/dp/B094XC46GP?th=1 のタイトルから手さげ型のポリ袋として識別できる。持って運ぶ袋口という切り口に合うが、ごみ専用品や耐荷重は主張しない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "掲載名から6商品の種類と用途を識別でき、各紹介切り口に2商品ずつ割り当てられている。同一商品と判断できる積極的根拠はない。p3～p5には検証済み資料の本文がなく、掲載名を超える仕様や性能は未確認とする。記事本文がないため、記事固有の項目は判定しない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ワタナベ工業 重量物廃棄袋 J-65C 45L 透明 5枚",
-      "asin": "B07T9JW74J",
-      "brand": "ワタナベ工業",
+      "amazon_title": "by Amazon ごみ袋 半透明 シャカシャカタイプ 45L 200枚(100枚×2箱)",
+      "asin": "B07J1ZP1FS",
+      "brand": "by Amazon",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61elQAGFSmL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "closure_disposal",
-        "film_specification"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/71JLcf-yIsL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B07T9JW74J",
+      "product_id": "AMZ-B07J1ZP1FS",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p1",
-      "search_key": "ワタナベ工業 ゴミ袋 極厚 重量物廃棄袋 45L 透明 5枚入",
-      "selection_score": 0.67,
-      "selected_variant": {
-        "model": "J-65C",
-        "capacity_l": 45,
-        "color": "透明",
-        "sheets_per_pack": 5,
-        "pack_count": 1
-      }
+      "review_count": 7941,
+      "search_key": "by Amazon ごみ袋 半透明 シャカシャカタイプ 45L 200枚(100枚×",
+      "selection_reason": "45L・幅65×高さ80cmの平袋で、100枚入り2箱の計200枚。キッチンの主なごみを一つの大きな袋に集め、定番の平袋を基準にごみ箱の口幅を確認したい人に向く。持ち手のない形なので、ごみ出し時には袋口を結ぶ使い方を想定できる。",
+      "sources": [
+        {
+          "brand": "by Amazon",
+          "excerpt": "By Amazon Trash Bags, Translucent, Shakaka Type, 11.7 gal (45 L), 200 Sheets (100 Sheets x 2 Boxes)\nAbout this item\nCapacity: 10.2 gal (45\nQuantity: 200 sheets (100 sheets x 2 boxes)\nColor: Translucent\nTrash bag size (H x W x D): 31.5 x 25.6 inches (800\nTrash bag thickness: 0.006 inches (0.015 mm)\nFlat bag type\nCold tolerance: -22°F (-30°C)\nMaterial: Low density polyethylene (LDPE)\nMade in Vietnam\nAmazon Brand Show More › See more product details\nBrand by Amazon\nCapacity 45 Liters\nUnit Count 200 Piece\nRecommended Uses For Product Trash Bags\nMaterial Feature Disposable\nVisit the by Amazon Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "By Amazon Trash Bags, Translucent, Shakaka Type, 11.7 gal (45 L), 200 Sheets (100 Sheets x 2 Boxes)",
+          "url": "https://www.amazon.co.jp/dp/B07J1ZP1FS?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ケミカルジャパン 半透明ポリ袋 70L BOX100P HD-890",
-      "asin": "B002M5DBL6",
-      "brand": "ケミカルジャパン",
+      "amazon_title": "by Amazon ごみ袋 半透明 とって付き シャカシャカタイプ 30L 150枚",
+      "asin": "B089TG1L1Q",
+      "brand": "by Amazon",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/715FcD2rGIL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61Myb+ojYvL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B002M5DBL6",
+      "product_id": "AMZ-B089TG1L1Q",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "日本DaiwaAlax ゴミ袋 ポリ袋 厚手 重量物対応 業務用",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "HD-890",
-        "color": "半透明",
-        "capacity": "70L",
-        "pack_count": 1,
-        "sheets_per_pack": 100
-      }
+      "review_count": 2975,
+      "search_key": "by Amazon ごみ袋 半透明 とって付き シャカシャカタイプ 30L 150枚",
+      "selection_reason": "30L・幅36cmにマチ14cmを加えた取っ手付きの袋で、150枚入り。キッチンで一種類のごみを30Lの袋に分け、ごみ出し時に取っ手を使いたい人が、平袋とは異なる定番の形として検討できる。ごみ箱に掛ける前に幅とマチを照らし合わせやすい寸法表示もある。",
+      "sources": [
+        {
+          "brand": "by Amazon",
+          "excerpt": "By Amazon Trash Bags, Translucent, With Peel, Shaka Type, 7.8 gal (30 L), 150 Count\nAbout this item\nCapacity: 7.9 gal (30\nQuantity: 150 pieces\nColor: Translucent\nTrash Bag Size: Length 27.6 inches (700 mm) x Width 14.2 inches (360 mm), Depth 5.5 inches (140 mm) *By Amazon Translucent 30L 200 sheets (100 bags x 2 boxes)\" (flat bag type), but it meets the standard for a capacity of 7.6 gal (30 L)\nTrash bag thickness: 0.006 inches (0.015 mm)\nToggle type\nCold tolerance: -22°F (-30°C)\nMaterial: High-density polyethylene (HDPE)\nMade in Vietnam\nAmazon Brand Show More › See more product details\nBrand by Amazon\nCapacity 30 Liters\nUnit Count 150.0 Piece\nRecommended Uses For Product Everyday lightweight garbage such as paper scrap, food waste, etc\nMaterial Feature Disposable\nVisit the by Amazon Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "By Amazon Trash Bags, Translucent, With Peel, Shaka Type, 7.8 gal (30 L), 150 Count",
+          "url": "https://www.amazon.co.jp/dp/B089TG1L1Q?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "オルディ コンパクトBOX とって付ごみ袋 CB-T45-50",
-      "asin": "B01N59NI61",
-      "brand": "オルディ",
+      "amazon_title": "ジャパックス 手付き ポリ袋 乳白 約15L 縦55㎝×横30㎝+マチ15㎝×厚み0.018mm エンボス加工 増量 100枚 ゴミ袋 PRH29W",
+      "asin": "B086Q2W23F",
+      "brand": "",
+      "discovery_axis_id": "compact_sorting",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71oJai8wpjL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71DgmdbprjL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B01N59NI61",
+      "product_id": "AMZ-B086Q2W23F",
+      "provisional": true,
+      "rating": 4.3,
       "ref": "p3",
-      "search_key": "平口ゴミ袋 180L 100×120cm 20枚入 厚手・破れに",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "CB-T45-50",
-        "color": "半透明",
-        "capacity": "45L",
-        "pack_count": 1,
-        "sheets_per_pack": 50
-      }
+      "review_count": 2718,
+      "search_key": "ジャパックス 手付き ポリ袋 乳白 約15L 縦55㎝×横30㎝",
+      "selection_reason": "約15Lで、幅30cm・マチ15cm・高さ55cmの手付き袋。大きなごみ箱を並べにくいキッチンで、資源ごみなど一種類を小さめの容器に分けたい人に向く。マチを含む寸法と100枚入りという仕様は[メーカーの製品カタログ](https://japacks.com/wp/wp-content/uploads/2024/08/webcatalog09_compressed.pdf)で確認できる。",
+      "sources": []
     },
     {
-      "amazon_title": "日本サニパック Amazon限定 ゴミ袋BOX 省資源45L 白半透明200枚 SA10",
-      "asin": "B0G7F69CQR",
-      "brand": "日本サニパック",
+      "amazon_title": "ハウスホールドジャパン ゴミ袋 ゴミ箱用アクセサリ AS05 グレー 半透明 100枚入 23×38cm ゴミ袋",
+      "asin": "B07H322H9Y",
+      "brand": "",
+      "discovery_axis_id": "compact_sorting",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/719na6QDMRL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "closure_disposal"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61CoyAIA6RL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0G7F69CQR",
+      "product_id": "AMZ-B07H322H9Y",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "SANIPAK 省資源 ゴミ袋 45L (白半透明 / 200枚",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "SA10",
-        "capacity_l": 45,
-        "color": "白半透明",
-        "sheets_per_pack": 200,
-        "pack_count": 1,
-        "thickness_mm": 0.012
-      }
+      "review_count": 250,
+      "search_key": "ハウスホールドジャパン ゴミ袋 ゴミ箱用アクセサリ AS05 グ",
+      "selection_reason": "幅23×高さ38cmの小さなグレー半透明の袋。調理中に出る生ごみを大きな分別袋へ入れる前に、シンク脇の小さな容器で分けておきたい人に向く。AS05は100枚入りの消臭袋として[販売ページ](https://joshinweb.jp/pc/31477/4580287321280.html)に掲載されており、小さな設置場所と生ごみの用途を結び付けられる。",
+      "sources": []
     },
     {
-      "amazon_title": "日本技研工業 容量表記 炭酸カルシウム入りごみ袋 NKG-45",
-      "asin": "B007FKSKLE",
-      "brand": "日本技研工業",
+      "amazon_title": "ジャパックス ゴミ袋 白半透明 横33+マチ17㎝×縦70cm 厚さ0.015mm 30L マチ付き 結んで運べる 手付きポリ袋 ON03 50枚",
+      "asin": "B006ZQYDL0",
+      "brand": "",
+      "discovery_axis_id": "carry_out",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71GJirayAWL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71WZ94juoyL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B007FKSKLE",
+      "product_id": "AMZ-B006ZQYDL0",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p5",
-      "search_key": "O2frepak 平口ゴミ袋 180L 100×120cm 20",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "NKG-45",
-        "color": "半透明",
-        "capacity": "45L",
-        "pack_count": 1,
-        "sheets_per_pack": 50
-      }
+      "review_count": 963,
+      "search_key": "ジャパックス ゴミ袋 白半透明 横33+マチ17㎝×縦70cm",
+      "selection_reason": "30Lの手付き袋で、仕上幅33cm・マチ17cm・高さ70cm。分別したごみを袋ごと収集場所へ運ぶ人に、口の取っ手を結べる形と、容器内で広がるマチが合う。[販売ページ](https://item.rakuten.co.jp/rakuten24/4521684909121/)で手付き・マチ付きの寸法と50枚入りを確認できる。",
+      "sources": []
     },
     {
-      "amazon_title": "ジャパックス 業務用 重量物対応 特厚タイプ20L透明10枚 PL210",
-      "asin": "B0CNG3BYDP",
-      "brand": "ジャパックス",
+      "amazon_title": "by Amazon 手さげ ポリ袋 半透明 シャカシャカタイプ Lサイズ 300枚",
+      "asin": "B094XC46GP",
+      "brand": "by Amazon",
+      "discovery_axis_id": "carry_out",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/712XnngzD4L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "closure_disposal"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/71XZzS+Cc2L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0CNG3BYDP",
+      "product_id": "AMZ-B094XC46GP",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p6",
-      "search_key": "ジャパックス 業務用 ポリ袋 20L 重量物対応 透明 10枚",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "PL210",
-        "capacity_l": 20,
-        "color": "透明",
-        "sheets_per_pack": 10,
-        "pack_count": 1
-      }
+      "review_count": 1363,
+      "search_key": "by Amazon 手さげ ポリ袋 半透明 シャカシャカタイプ Lサイズ 300枚",
+      "selection_reason": "本体幅29×長さ53cmにマチ15cmを備えた手さげ型のポリ袋で、300枚入り。少量ずつ分けた軽いごみや資源物を、手で持って運ぶ使い方に向く。商品情報に手さげ型と各部の寸法が明記されており、持ち出す際に使う袋口の形を選ぶ根拠になる。",
+      "sources": [
+        {
+          "brand": "by Amazon",
+          "excerpt": "By Amazon Handicraft Poly Bags, Translucent Shaka Type, Large, 300 Count\nAbout this item\nQuantity: 300 sheets\nSize (per piece) / Body: Width 290 mm x Length 530 mm, Gusset: 150 mm, Thickness: 0.015 mm\nColor: Translucent\nCold resistance: -22°F (-30°C)\nMaterial: High-density polyethylene (HDPE)\nCountry of Origin: Vietnam\nAmazon Brand › See more product details\nBrand by Amazon\nMaterial Polyethylene (PE)\nRecommended Uses For Product Shopping\nClosure Type Zipper\nNumber of Items 300\nVisit the by Amazon Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "By Amazon Handicraft Poly Bags, Translucent Shaka Type, Large, 300 Count",
+          "url": "https://www.amazon.co.jp/dp/B094XC46GP?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "closure_disposal",
-      "film_specification"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B07J1ZP1FS",
+            "reason": "45L・幅65×高さ80cmの平袋で、100枚入り2箱の計200枚。キッチンの主なごみを一つの大きな袋に集め、定番の平袋を基準にごみ箱の口幅を確認したい人に向く。持ち手のない形なので、ごみ出し時には袋口を結ぶ使い方を想定できる。"
+          },
+          {
+            "asin": "B089TG1L1Q",
+            "reason": "30L・幅36cmにマチ14cmを加えた取っ手付きの袋で、150枚入り。キッチンで一種類のごみを30Lの袋に分け、ごみ出し時に取っ手を使いたい人が、平袋とは異なる定番の形として検討できる。ごみ箱に掛ける前に幅とマチを照らし合わせやすい寸法表示もある。"
+          }
+        ]
+      },
+      {
+        "axis_id": "compact_sorting",
+        "products": [
+          {
+            "asin": "B086Q2W23F",
+            "reason": "約15Lで、幅30cm・マチ15cm・高さ55cmの手付き袋。大きなごみ箱を並べにくいキッチンで、資源ごみなど一種類を小さめの容器に分けたい人に向く。マチを含む寸法と100枚入りという仕様は[メーカーの製品カタログ](https://japacks.com/wp/wp-content/uploads/2024/08/webcatalog09_compressed.pdf)で確認できる。"
+          },
+          {
+            "asin": "B07H322H9Y",
+            "reason": "幅23×高さ38cmの小さなグレー半透明の袋。調理中に出る生ごみを大きな分別袋へ入れる前に、シンク脇の小さな容器で分けておきたい人に向く。AS05は100枚入りの消臭袋として[販売ページ](https://joshinweb.jp/pc/31477/4580287321280.html)に掲載されており、小さな設置場所と生ごみの用途を結び付けられる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "carry_out",
+        "products": [
+          {
+            "asin": "B006ZQYDL0",
+            "reason": "30Lの手付き袋で、仕上幅33cm・マチ17cm・高さ70cm。分別したごみを袋ごと収集場所へ運ぶ人に、口の取っ手を結べる形と、容器内で広がるマチが合う。[販売ページ](https://item.rakuten.co.jp/rakuten24/4521684909121/)で手付き・マチ付きの寸法と50枚入りを確認できる。"
+          },
+          {
+            "asin": "B094XC46GP",
+            "reason": "本体幅29×長さ53cmにマチ15cmを備えた手さげ型のポリ袋で、300枚入り。少量ずつ分けた軽いごみや資源物を、手で持って運ぶ使い方に向く。商品情報に手さげ型と各部の寸法が明記されており、持ち出す際に使う袋口の形を選ぶ根拠になる。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 1,
+    "candidate_count": 30,
+    "comparison_axes_covered": [],
+    "content_duplicates_removed": [
+      {
+        "asin": "B07J1ZP1FS",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B07J1ZP1FS",
+        "reason": "same_asin"
+      },
+      {
+        "asin": "B089TG1L1Q",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B089TG1L1Q",
+        "reason": "same_asin"
+      }
+    ],
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": [
+      "B07J1ZP1FS",
+      "B089TG1L1Q"
+    ],
+    "targeted_replacement": true
   },
   "slug": "household-trash-bags"
 }
