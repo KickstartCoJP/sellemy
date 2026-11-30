@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 348,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 348
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1720
-  },
-  "generated_at": "2026-10-09T07:36:46.755551+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-30T21:45:58.247138+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "8123d60ca5d2e3ff2b2189429594e53649351ec40b84bef4a2ad86ff3334d913",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-under-bed-storage-boxes-1404f9ab8f615152",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "1404f9ab8f6151527481791b6c901e8a580a1482331212ebdd985d06f4fec2d8",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "193fe31381ac73fa402f214fdedd82e3b42ff27217fc66c4fddca731d5a13fa1",
+  "member_binding_revision": 31,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 83.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T06-43-06-01a22e69-59fa-7090-ada2-5015a709b4a6.jsonl",
+      "used_percent": 17.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 8,
-    "selected_route": "openai_api",
+    "remaining_percent": 83.0,
+    "roll": 79,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T07:36:46.756207+00:00",
+  "routing_recorded_at": "2026-11-30T21:45:58.260887+00:00",
+  "summary": "狭い寝室でベッド下の収納ケースを引き出し、衣類を取り出す場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a22e69-59fa-7090-ada2-5015a709b4a6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 160896,
+    "input_tokens": 166916,
+    "output_tokens": 781,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 167697,
+    "uncached_input_tokens": 6020
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "193fe31381ac73fa402f214fdedd82e3b42ff27217fc66c4fddca731d5a13fa1",
+    "model": "gpt-6-sol",
+    "reason": "ベッド下の収納ケースから衣類を取り出す場面が自然に描かれており、明らかな手足の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
