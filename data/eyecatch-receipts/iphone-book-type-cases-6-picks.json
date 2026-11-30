@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-iphone-book-type-cases-6-picks-c7beeccc982ebef3",
-  "request_sha256": "c7beeccc982ebef3fe2fd441903d0acd7a3b68a366ce28db352d0e13fdf193d1",
-  "image_sha256": "d1e619e5d63e56dbff7106f7ae7d191114524842382ae75719a6aa7a3f2bddb1",
-  "width": 1536,
+  "generated_at": "2026-11-30T11:38:55.899079+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T22:35:43.183729+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "865dafbf67ceb69788b5b1dab67ebf5ad866371261d7898479b1f86e3e2e857a",
+  "member_binding_revision": 28,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T20-36-00-01a22c3d-8c36-7c00-80df-b4d155627659.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 80,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T11:38:55.900500+00:00",
+  "summary": "カード収納と横置きスタンドを一場面で示す手帳型ケースの写真。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22c3a-2a3a-7463-b50d-b10ffbe4265a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 132224,
+    "input_tokens": 142335,
+    "output_tokens": 684,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 143019,
+    "uncached_input_tokens": 10111
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "865dafbf67ceb69788b5b1dab67ebf5ad866371261d7898479b1f86e3e2e857a",
+    "model": "gpt-6-sol",
+    "reason": "手帳型ケースにカード収納と横置きスタンドが見え、手やケースに明らかな形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
