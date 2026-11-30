@@ -4,134 +4,334 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "container_fit",
+      "id": "popular",
       "keywords": [
-        "容器の深さ",
-        "固定方式",
-        "最低水位",
-        "最大水量"
+        "人気"
       ],
-      "label": "容器への取付条件と水量"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "temperature_timer",
+      "id": "existing_pot_small_batch",
       "keywords": [
-        "設定温度範囲",
-        "設定刻み",
-        "タイマー開始条件",
-        "本体操作"
+        "必要水深",
+        "固定方法",
+        "鍋への取り付け",
+        "少量調理"
       ],
-      "label": "温度・時間の設定と操作"
+      "label": "手持ちの鍋で始める少量調理"
     },
     {
-      "id": "care_instructions",
+      "id": "weekend_batch_prep",
       "keywords": [
-        "分解可能部品",
-        "洗浄方法",
-        "説明書",
-        "食材の厚さと加熱条件"
+        "対応水量",
+        "複数袋",
+        "まとめ仕込み",
+        "容器の深さ"
       ],
-      "label": "洗える範囲と調理条件の確認資料"
+      "label": "週末のまとめ仕込みに合わせる"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/immersion-sous-vide-cookers/immersion-sous-vide-cookers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "fff481a0d4ee14e6bebcf961345421eef3f1d1a1b834a7fbbf7cd9c11b8e125f",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 25455,
+      "listing_identity_citations_repaired": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1785,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 803,
+      "session_id": "01a22353-101c-7360-bbf6-06814e5182ef",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "BONIQ 3.0 低温調理器・専用コンテナセット",
+          "identity_quote": "",
+          "reason": "掲載名でBONIQ 3.0本体を含むセットと識別でき、容器もそろえて始める候補として紹介できる。セット内容の細部や調理量を述べるには、リンク先の記載との照合が必要。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Brand Beemyi"
+            }
+          ],
+          "identity_key": "低温調理器 真空調理器 スロークッカーbeemyi 24時間 予約機能 保温機能付き 低温調理機 Sous vide 日本向けに設計 1000Wハイパワー 水温精確制御クッカー コ",
+          "identity_quote": "低温調理器 真空調理器 スロークッカーbeemyi 24時間 予約機能 保温機能付き 低温調理機 Sous vide 日本向けに設計 1000Wハイパワー 水温精確制御クッカー コンパクト軽量 家庭用(Black, 低温調理器本体のみ)",
+          "reason": "検証済みの商品掲載情報が低温調理器本体とブランドを示す。ねじ式スタンドや時間設定も記載されており、容器への取り付け方を含む候補として紹介できる。調理結果や精度の宣伝文句は性能の証明として扱わない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "低温調理器  低温調理機 1100W ハイパワー IPX7 防水 低温調理器具 24 時間予約機能 タイマー温度設定",
+          "identity_quote": "低温調理器  低温調理機 1100W ハイパワー IPX7 防水 低温調理器具 24 時間予約機能 タイマー温度設定",
+          "reason": "掲載名は低温調理器本体を示し、手持ちの鍋で使う候補として扱える。選定理由にあるクリップの構造は検証済みの出典本文が収録されておらず、具体的な商品特徴としては未確認。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "Hismile 低温調理器 コンパクト軽量IPX7防水 1100W 家庭用 正規品 国内品質サポート プレミアム真空調理器 ‎HS-SVPRO1",
+          "identity_quote": "Hismile 低温調理器 コンパクト軽量IPX7防水 1100W 家庭用 正規品 国内品質サポート プレミアム真空調理器 ‎HS-SVPRO1",
+          "reason": "掲載名のブランドと型番で本体を識別でき、手持ちの鍋で始める切り口に合う。必要な鍋の深さと最低水位については、リンク先の説明書本文が収録されていないため数値を未確認として扱う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "低温調理器 スリム LTC-02-W ホワイト",
+          "identity_quote": "低温調理器 スリム LTC-02-W ホワイト",
+          "reason": "掲載名の型番で低温調理器本体を識別でき、まとめ仕込みに使う鍋を選ぶ候補として紹介できる。鍋の寸法や容量の制限は、リンク先の説明書本文が収録されていないため未確認。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "低温調理器 APP遠隔操作 1100Wハイパワー 低温調理器具  真空調理器 スロークッカー レシピ付き 低温調理 IPX7防水 タッチパネル",
+          "identity_quote": "低温調理器 APP遠隔操作 1100Wハイパワー 低温調理器具  真空調理器 スロークッカー レシピ付き 低温調理 IPX7防水 タッチパネル",
+          "reason": "掲載名はアプリ遠隔操作を掲げる低温調理器本体を示し、仕込み時の操作方法という切り口に合う。アプリの動作、クリップの構造、対応水量は検証済みの出典本文が収録されておらず未確認。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6件の掲載名はいずれも低温調理器本体を示し、各紹介切り口に2件ずつ割り当てられている。同一本体である積極的な証拠はない。p2以外には検証済みの出典本文が収録されていないため、その5件のidentity_quoteとaxis_supportは空とし、選定理由にある具体的な仕様は未確認として扱う。記事は未提出のため、本文に関する項目は判定していない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "BRUNO ブルーノ コンパクト 低温調理器 低温加熱 ヘルシー しっとり スライド式クリップ 鍋 深鍋 浅鍋 スタンド ローストビーフ サラダチキン チャコール 防水規格IPX7 BOE099-CH",
-      "asin": "B0H2V2LKSQ",
-      "brand": "BRUNO",
+      "amazon_title": "BONIQ 3.0 低温調理器・専用コンテナセット 日本メーカー 全食材対応 専用アプリ 防水 レシピガイドブック ハイパワー ブラック7L ボニーク",
+      "asin": "B0DRHT9THM",
+      "brand": "",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51IWuEXtppL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71uhL1awoBL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H2V2LKSQ",
+      "product_id": "AMZ-B0DRHT9THM",
+      "provisional": true,
+      "rating": 4.5,
       "ref": "p1",
-      "search_key": "BRUNO ブルーノ コンパクト 低温調理器 低温加熱 ヘルシー",
-      "selection_score": 0.31,
-      "model": "BOE099-CH",
-      "selected_variant": "チャコール・本体1台"
+      "review_count": 100,
+      "search_key": "BONIQ 3.0 低温調理器・専用コンテナセット 日本メーカー",
+      "selection_reason": "鍋や容器選びに迷う読者が、定番ブランドの道具を一式そろえて始められる。BONIQ 3.0本体と7Lの専用コンテナ、袋を沈めるラック・メッシュトレーなどがセットで、メーカーは7L容器の同時調理量を鶏むね肉約6枚分と示している。平日の一食から週末の仕込みまで、容器を別途探さず使い方を考えられる点が魅力。[BONIQ公式](https://boniq.store/products/boniq-30-set)",
+      "sources": []
     },
     {
-      "amazon_title": "BONIQ 3.0 ブラック 本体単品",
-      "asin": "B0DQ1D5KLB",
-      "brand": "BONIQ",
+      "amazon_title": "低温調理器 真空調理器 スロークッカーbeemyi 24時間 予約機能 保温機能付き 低温調理機 Sous vide 日本向けに設計 1000Wハイパワー 水温精確制御クッカー コンパクト軽量 家庭用(Black, 低温調理器本体のみ)",
+      "asin": "B0C7ZV1LDR",
+      "brand": "Beemyi",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51XnWBLGW5L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51OfsZ8L3rL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0DQ1D5KLB",
+      "product_id": "AMZ-B0C7ZV1LDR",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "SKK 低温調理器 1100W ハイパワー レシピ付き スリム設",
-      "selection_score": 0.31,
-      "model": "BNQ-29",
-      "selected_variant": "ブラック・本体1台、容器・真空パック器なし"
+      "review_count": 2516,
+      "search_key": "Beemyi 低温調理器 真空調理器 スロークッカーbeemyi 24時間 予",
+      "selection_reason": "手持ちの容器を使い、鍋の縁にねじ式スタンドで固定したい読者に向く。商品説明には1000Wの加熱と360°の水循環、1分から99時間59分までの時間設定が記載されており、鶏むね肉など普段の食材を一定温度で調理する使い方を想像しやすい。購入前には手持ちの鍋で本体の最低水位を満たせるか確認したい。[商品情報](https://cloudse.n-generations.com/items/B0C7ZV1LDR)",
+      "sources": [
+        {
+          "brand": "Beemyi",
+          "excerpt": "Low-Temperature Cooker, Vacuum Cooker, Slow Cooker, 24-Hour Reservation Function, Keep Warm Feature, Sous Vide, Designed for Japan, 1000W High Power, Precise Water Temperature Control Cooker\nAbout this item\nLow Temperature Cooking & High Quality Restaurants: The low temperature cooker allows you to heat ingredients that are difficult to control the heat level at a certain temperature, so you can make food that you usually use at home. Even if you are not good at cooking, you can reproduce the taste of a Michelin chef. Vacuum cooking maintains the moisture of the meat and softens the meat and provides a rich flavor. Low temperature cooking is the secret to bringing out the original taste of the ingredients\n24-Hour Timer Reservation & Hot Cooking: The timer reserve function allows you to set the time temperature and the low temperature cooker automatically starts when the set time is reached. Make a reservation before bedtime or before commuting to work, and eat immediately after waking up or coming home. Compared to traditional cookings that require constant attention, this low temperature cooker also features a smart metal temperature sensor so you don't have to worry about overcooking, and heats your food with precise temperature and accurate time. No need to worry about burning your food to preserve maximum nutrients and flavors. You can also use the heat setting from 1 minute to 99 hours and 59 minutes, so you can keep hot cooking even without the need for a hot pot\n(1,000 W High Power & 360 ° Water Circulation) 1,000 W high power for high preheating efficiency and low power consumption. In addition, 360° water circulation allows for even heating in all directions. The charm point of cold cooking is to keep the food fresh without destroying the nutritional value of the food\nHigh Precision Temperature and Time Control System: This low temperature cooker is equipped with a smart metal temperature sensor, so you don't have to worry about overcooking, and it can preserve the maximum amount of nutrients and flavor. (️ Even those hard-to-reach menus, you can keep the temperature to bring out the delicious flavor of your food, so you can keep it without failure. Temperature settings range from 79.7 - 199.5 °F (25 - 92.5 °C), and accuracy is ±0.1 °C(0.1 The time can be set between 1 minute and 99 hours in 1 minute increments\nScrew-type stand & compact, lightweight design: The screw-type stand is more stable than a clip. The bass cooker also comes with a detachable clip holder so you can easily handle different height cookware. The compact and lightweight design makes it easy for women to easily store and store it in a convenient place in the kitchen\n3-color display light & easy to operate: The 3-color indicator light function allows you to see the cooking state of the food at a glance, so you can cook at a low temperature while cooking other dishes at the same time. (Heating: Red Light; Heat Retention: Green Light; Finish: Blue Light); Only 3 steps to use. Simply set the temperature and timer to make delicious meals easier\n(Reliable 1 Year Warranty & Easy Care) We inspect every number before shipping in accordance with the Electrical Appliances Safety Act. If by any chance, if you are unsure about initial defects or other low temperature cooking, please contact the support center. In addition, the removable and washable design makes it easy to maintain, so you can use it every day without any hassle. Remove the 304 stainless steel cover and easy to clean with just water\nBenefits of low-temperature cooking: 1. Can be used while cooking without flame. 2. Prevents oxidation of food. Suppresses the production of carcinogens 3. Easy to make meals that won't fail easily. 4. Even amateur chefs can make a notch above the competition. 5. Cooking at low temperatures increases nutritional value and results in deliciousness. Easy to clean up › See more product details\nProduct Dimensions 7.2D x 7.2W x 38.3H cm\nWattage 1000 W\nVoltage 100 Volts\nItem Weight 1.4 Kilograms\nBrand Beemyi\nVisit the Beemyi Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Low-Temperature Cooker, Vacuum Cooker, Slow Cooker, 24-Hour Reservation Function, Keep Warm Feature, Sous Vide, Designed for Japan, 1000W High Power, Precise Water Temperature Control Cooker",
+          "url": "https://www.amazon.co.jp/dp/B0C7ZV1LDR?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "アイリスオーヤマ LTC-04-W",
-      "asin": "B0DVSN9PF9",
-      "brand": "アイリスオーヤマ",
+      "amazon_title": "低温調理器  低温調理機 1100W ハイパワー IPX7 防水 低温調理器具 24 時間予約機能 タイマー温度設定",
+      "asin": "B0D12C181W",
+      "brand": "",
+      "discovery_axis_id": "existing_pot_small_batch",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/412C6xOSMOL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/81+Wk2AoavL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0DVSN9PF9",
+      "product_id": "AMZ-B0D12C181W",
+      "provisional": true,
+      "rating": 4.5,
       "ref": "p3",
-      "search_key": "アイリスオーヤマ 低温調理器 挟みやすいクリップ式 タッチパネル",
-      "selection_score": 0.31,
-      "model": "LTC-04-W",
-      "selected_variant": "オフホワイト・本体1台"
+      "review_count": 465,
+      "search_key": "低温調理器 低温調理機 1100W ハイパワー IPX7 防水",
+      "selection_reason": "平日の一袋を手持ちの鍋で調理する際、取り付け位置を調整したい読者に向く。販売ページには、シリコン製の滑り止めパッドを備えたクリップを3段階の高さに調整できると記載されている。鍋の縁に固定し、食材を入れた後も水面が本体の必要水位に収まるか確かめて使える。[販売ページ](https://ymall.jp/store/mlymall/b0d12c181w-20261014/)",
+      "sources": []
     },
     {
-      "amazon_title": "貝印 KaiHouse aio The Sousvide Machine DK5129",
-      "asin": "B07B8FQNL1",
-      "brand": "貝印",
+      "amazon_title": "Hismile 低温調理器 コンパクト軽量IPX7防水 1100W 家庭用 正規品 国内品質サポート プレミアム真空調理器 ‎HS-SVPRO1",
+      "asin": "B095L8PZK3",
+      "brand": "",
+      "discovery_axis_id": "existing_pot_small_batch",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/515FCajRYLL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51LSwtNC93L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B07B8FQNL1",
+      "product_id": "AMZ-B095L8PZK3",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "アイリスオーヤマ 低温調理器 袋型 ポケットシェフ 火も水も鍋も",
-      "selection_score": 0.31,
-      "model": "DK5129 / 000DK5129",
-      "selected_variant": "本体＋専用シーラー＋収納スタンド＋専用袋M10枚・L10枚"
+      "review_count": 426,
+      "search_key": "Hismile 低温調理器 コンパクト軽量IPX7防水 1100",
+      "selection_reason": "鍋の深さを実寸で確認してから一食分の調理を始めたい読者に向く。Hismileの取扱説明書は、クリップで取り付ける際の容器の深さを13.5cm以上と示し、水面がMINを下回ると運転しないと明記している。手持ちの鍋で必要な水位を確保できるか、購入前に判断しやすい。[Hismile取扱説明書](https://www.hismile.co.jp/pdf/products02.pdf)",
+      "sources": []
     },
     {
-      "amazon_title": "ANABAS 低温調理器 ALTC-SD01",
-      "asin": "B08FYCBFLN",
-      "brand": "ANABAS",
+      "amazon_title": "低温調理器 スリム LTC-02-W ホワイト",
+      "asin": "B09G2MQYBC",
+      "brand": "",
+      "discovery_axis_id": "weekend_batch_prep",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51STIG2EfxL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/419lMmLHTJL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B08FYCBFLN",
+      "product_id": "AMZ-B09G2MQYBC",
+      "provisional": true,
+      "rating": 4.4,
       "ref": "p5",
-      "search_key": "電気鍋 一人用 1L 600W 一人鍋 煮る/焼く/炒める/温め",
-      "selection_score": 0.31,
-      "model": "ALTC-SD01",
-      "selected_variant": "ブラック・本体1台/固定クリップ"
+      "review_count": 328,
+      "search_key": "低温調理器 スリム LTC-02-W ホワイト",
+      "selection_reason": "週末に複数の袋を並べるため、手持ちの大きめの鍋を使いたい読者に向く。アイリスオーヤマの説明書は、深さ10cm以上・内径20cm以上・容量12L以下の鍋を指定し、クリップで固定してMINとMAXの間まで水を入れるよう求めている。対応する鍋の寸法と水量を具体的に照合できる一台。[アイリスオーヤマ取扱説明書](https://www.matsuyoshi.co.jp/assets/pdf/manual/man_00892569.pdf)",
+      "sources": []
     },
     {
-      "amazon_title": "Emperor Tamarin 家庭用低温調理器 1200W 強化樹脂ボディ",
-      "asin": "B09TVQ2SB3",
-      "brand": "Emperor Tamarin",
+      "amazon_title": "低温調理器 APP遠隔操作 1100Wハイパワー 低温調理器具  真空調理器 スロークッカー レシピ付き 低温調理 IPX7防水 タッチパネル",
+      "asin": "B0CFF69WDB",
+      "brand": "",
+      "discovery_axis_id": "weekend_batch_prep",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/6124K3WRrLL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51UWsrIQc-L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B09TVQ2SB3",
+      "product_id": "AMZ-B0CFF69WDB",
+      "provisional": true,
+      "rating": 4.5,
       "ref": "p6",
-      "search_key": "低温調理器 ケース 容器 スリーブカー 低温調理用フードコンテナ",
-      "selection_score": 0.31,
-      "model": "E-L（Amazon登録型番）",
-      "selected_variant": "家庭用1200W・シルバー/ホワイト・本体1台"
+      "review_count": 465,
+      "search_key": "低温調理器 APP遠隔操作 1100Wハイパワー 低温調理器具",
+      "selection_reason": "週末に食材ごとの仕込みを繰り返し、鍋のそばを離れた場所から設定を確認したい読者に向く。販売ページに記載されたWi-Fi対応のアプリ操作と内蔵レシピが、この商品の特徴。クリップは水量に合わせて3段階に調整できる。対応する最大水量は掲載情報で確認できないため、複数袋を入れる容器は本体の水位表示と水の循環を確認して選ぶ。[販売ページ](https://ymall.jp/store/usakuma/b0cff69wdb-20250616/)",
+      "sources": []
     }
   ],
   "selection": {
-    "brand_count": 0,
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0DRHT9THM",
+            "reason": "鍋や容器選びに迷う読者が、定番ブランドの道具を一式そろえて始められる。BONIQ 3.0本体と7Lの専用コンテナ、袋を沈めるラック・メッシュトレーなどがセットで、メーカーは7L容器の同時調理量を鶏むね肉約6枚分と示している。平日の一食から週末の仕込みまで、容器を別途探さず使い方を考えられる点が魅力。[BONIQ公式](https://boniq.store/products/boniq-30-set)"
+          },
+          {
+            "asin": "B0C7ZV1LDR",
+            "reason": "手持ちの容器を使い、鍋の縁にねじ式スタンドで固定したい読者に向く。商品説明には1000Wの加熱と360°の水循環、1分から99時間59分までの時間設定が記載されており、鶏むね肉など普段の食材を一定温度で調理する使い方を想像しやすい。購入前には手持ちの鍋で本体の最低水位を満たせるか確認したい。[商品情報](https://cloudse.n-generations.com/items/B0C7ZV1LDR)"
+          }
+        ]
+      },
+      {
+        "axis_id": "existing_pot_small_batch",
+        "products": [
+          {
+            "asin": "B0D12C181W",
+            "reason": "平日の一袋を手持ちの鍋で調理する際、取り付け位置を調整したい読者に向く。販売ページには、シリコン製の滑り止めパッドを備えたクリップを3段階の高さに調整できると記載されている。鍋の縁に固定し、食材を入れた後も水面が本体の必要水位に収まるか確かめて使える。[販売ページ](https://ymall.jp/store/mlymall/b0d12c181w-20261014/)"
+          },
+          {
+            "asin": "B095L8PZK3",
+            "reason": "鍋の深さを実寸で確認してから一食分の調理を始めたい読者に向く。Hismileの取扱説明書は、クリップで取り付ける際の容器の深さを13.5cm以上と示し、水面がMINを下回ると運転しないと明記している。手持ちの鍋で必要な水位を確保できるか、購入前に判断しやすい。[Hismile取扱説明書](https://www.hismile.co.jp/pdf/products02.pdf)"
+          }
+        ]
+      },
+      {
+        "axis_id": "weekend_batch_prep",
+        "products": [
+          {
+            "asin": "B09G2MQYBC",
+            "reason": "週末に複数の袋を並べるため、手持ちの大きめの鍋を使いたい読者に向く。アイリスオーヤマの説明書は、深さ10cm以上・内径20cm以上・容量12L以下の鍋を指定し、クリップで固定してMINとMAXの間まで水を入れるよう求めている。対応する鍋の寸法と水量を具体的に照合できる一台。[アイリスオーヤマ取扱説明書](https://www.matsuyoshi.co.jp/assets/pdf/manual/man_00892569.pdf)"
+          },
+          {
+            "asin": "B0CFF69WDB",
+            "reason": "週末に食材ごとの仕込みを繰り返し、鍋のそばを離れた場所から設定を確認したい読者に向く。販売ページに記載されたWi-Fi対応のアプリ操作と内蔵レシピが、この商品の特徴。クリップは水量に合わせて3段階に調整できる。対応する最大水量は掲載情報で確認できないため、複数袋を入れる容器は本体の水位表示と水の循環を確認して選ぶ。[販売ページ](https://ymall.jp/store/usakuma/b0cff69wdb-20250616/)"
+          }
+        ]
+      }
+    ],
+    "brand_count": 1,
+    "candidate_count": 7,
     "comparison_axes_covered": [],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "content_duplicates_removed": [
+      {
+        "asin": "B0DRHT9THM",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B0DRHT9THM",
+        "reason": "same_asin"
+      },
+      {
+        "asin": "B09G2MQYBC",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B09G2MQYBC",
+        "reason": "same_asin"
+      }
+    ],
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": [
+      "B09G2MQYBC",
+      "B0DRHT9THM"
+    ],
+    "targeted_replacement": true
   },
   "slug": "immersion-sous-vide-cookers"
 }
