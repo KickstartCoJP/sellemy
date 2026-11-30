@@ -1,27 +1,55 @@
 {
-  "generated_at": "2026-10-07T16:56:31.041922+00:00",
+  "generated_at": "2026-11-28T15:27:15.827613+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
   "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
   "image_generation_internal_usage_exposed": false,
-  "image_sha256": "58beb02ce3a4224e5977a5382a287ff490b6adc4de5722d25a8b363e46cf2ae4",
-  "member_binding_revision": 8,
-  "model": "gpt-6-astra",
+  "image_sha256": "fe994c0ee5bf01341bce2e4aa9ac428380985510fa4b7232e8df072e0f977c04",
+  "member_binding_revision": 17,
+  "model": "gpt-6-sol",
   "model_reported_generation_route": "built-in_image_gen",
   "role_id": "bu-codex-sellemy-designer",
-  "summary": "身支度の台ですきばさみに手を伸ばす準備場面。櫛状の刃・支点・指穴を明瞭に表現。PNG形式・1536×1024と画像内容を検証済み。",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 48.0,
+      "resets_at": 1796330023,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/29/rollout-2026-11-29T00-24-15-01a222c1-c976-7652-9758-5ecf86ba5da4.jsonl",
+      "used_percent": 52.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 48.0,
+    "roll": 81,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-28T15:27:15.828712+00:00",
+  "summary": "前髪を少量ずつ整える場面を、すきばさみの刃が見える洗面台の自然な一場面で表現。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a222c3-997d-7d30-8936-585c6b825a28",
   "token_usage": {
     "cache_write_input_tokens": 0,
-    "cached_input_tokens": 367872,
-    "input_tokens": 377545,
-    "output_tokens": 795,
+    "cached_input_tokens": 113024,
+    "input_tokens": 123028,
+    "output_tokens": 832,
     "reasoning_output_tokens": 0,
-    "total_tokens": 378340,
-    "uncached_input_tokens": 9673
+    "total_tokens": 123860,
+    "uncached_input_tokens": 10004
   },
   "token_usage_source": "codex_rollout.turn_token_usage",
-  "visual_family": "Close-up / Texture",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "fe994c0ee5bf01341bce2e4aa9ac428380985510fa4b7232e8df072e0f977c04",
+    "model": "gpt-6-sol",
+    "reason": "鏡の前で前髪を指でつまみ、すきばさみで少しずつ整えている様子が見える。明らかな手指の異常や道具の破綻はない。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }

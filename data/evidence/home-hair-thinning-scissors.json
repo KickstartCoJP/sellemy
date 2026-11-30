@@ -4,167 +4,311 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "thinning_amount",
+      "id": "popular",
       "keywords": [
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "low_thinning_rate",
+      "keywords": [
+        "すき率",
         "カット率",
-        "スキ率",
-        "使用方法",
-        "毛束量"
+        "毛量調整"
       ],
-      "label": "すく量の表示と使用条件"
+      "label": "一度に切る量を抑えたい人向けの低すき率"
     },
     {
-      "id": "blade_structure",
+      "id": "short_blade",
       "keywords": [
-        "刃長",
-        "くし刃",
-        "刃材",
-        "全長"
+        "刃の長さ",
+        "短刃",
+        "前髪"
       ],
-      "label": "刃の構造と寸法"
-    },
-    {
-      "id": "grip_maintenance",
-      "keywords": [
-        "指穴",
-        "指掛け",
-        "利き手",
-        "保管方法"
-      ],
-      "label": "持ち手と手入れ"
+      "label": "前髪や顔まわりの狭い範囲に使う短めの刃"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/home-hair-thinning-scissors/home-hair-thinning-scissors.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "536b813ee43d5cfd0e7b5664777956cb074adca0d5bc9158f5e082ff015f25b7",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25291,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p4",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1896,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 1034,
+      "session_id": "01a221e2-4ba4-7dd0-b438-01cc1261c8cd",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "This set includes a thinning scissors and hair cutting scissors, along with a simple hair cut manual"
+            }
+          ],
+          "identity_key": "KAI Kai Hair Cut Set with Self-Cut Manual, Stainless Cutlery Steel, Men's Haircut Scissors",
+          "identity_quote": "KAI Kai Hair Cut Set with Self-Cut Manual, Stainless Cutlery Steel, Men's Haircut Scissors, Shaving Scissors KQ3205",
+          "reason": "検証済み販売ページのタイトルで型番を確認できる。すきばさみ、カットはさみ、マニュアルを含むセットとして紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Accessories: Storage case, hair clip, comb, original guide (instruction manual)"
+            }
+          ],
+          "identity_key": "Haircut Scissors Set Stainless Steel Adjustable Self Hair Cut Scissors Thinning Shears Kid",
+          "identity_quote": "Haircut Scissors Set Stainless Steel Adjustable Self Hair Cut Scissors Thinning Shears Kids Hair Beauty Grooming",
+          "reason": "検証済み販売ページでブランドとモデル名を確認できる。セット内容を使い、家庭でのセルフカットという用途に沿って紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "単品 すき率10％ すきばさみ",
+          "identity_quote": "",
+          "reason": "掲載タイトルで単品のすきばさみとして識別でき、少しずつ毛量を整えたい用途に合う。10％という数値は検証済み出典がないため、記事の確認済み仕様にはできない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "(現役プロ美容師が総監修) すきばさみ 低すき率 スキバサミ 散髪 セルフカット セニングシザー ホームカット すきバサミ",
+          "identity_quote": "(現役プロ美容師が総監修) すきばさみ 低すき率 スキバサミ 散髪 セルフカット セニングシザー ホームカット すきバサミ",
+          "reason": "掲載タイトルで低すき率を訴求するセルフカット用すきばさみとして識別できる。具体的なすき率や刃の構造は未確認。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "貝印 セルフ用散髪セット",
+          "identity_quote": "",
+          "reason": "掲載タイトルで貝印のすきばさみを含むセルフ用セットとして識別でき、前髪を整える用途に合う。短い刃であることや刃長の数値は未確認。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "富士山 シザー 日本のハサミメーカー カットシザー セニングシザー 2丁セット プロ仕様 家庭用 ハサミ セルフカット セニング スキバサミ 散髪 はさみ CR (カット&セニング",
+          "identity_quote": "富士山 シザー 日本のハサミメーカー カットシザー セニングシザー 2丁セット プロ仕様 家庭用 ハサミ セルフカット セニング スキバサミ 散髪 はさみ CR (カット&セニング)",
+          "reason": "掲載タイトルでカットシザーとセニングシザーの家庭用セットとして識別でき、前髪を小束に分けて整える用途に合う。短い刃であることや刃長の数値は未確認。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6件はいずれもすきばさみ、またはすきばさみを含むセルフカット用セットとして掲載タイトルから識別でき、3つの紹介切り口に各2件を配置できる。同一商品であることを示す積極的な証拠はない。検証済みの出典がない商品の刃長、すき率、材質などは、記事で確認済みの事実として扱わない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "貝印 KQ3201 セルフ用スキバサミ",
-      "asin": "B06WRXGGFS",
-      "brand": "貝印",
+      "amazon_title": "KAI Kai Hair Cut Set with Self-Cut Manual, Stainless Cutlery Steel, Men's Haircut Scissors, Shaving Scissors KQ3205",
+      "asin": "B0CTQ8MMG5",
+      "brand": "KAI",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81J5GarNCIL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61uHmc+e90L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B06WRXGGFS",
+      "product_id": "AMZ-B0CTQ8MMG5",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p1",
-      "search_key": "UPBEATLIFE すきばさみ 髪用 散髪用ハサミ セット 低",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "KQ3201",
-        "style": "セルフ用スキバサミ",
-        "pack_count": 1
-      }
+      "review_count": 552,
+      "search_key": "KAI Kai Hair Cut Set with Self-Cut M",
+      "selection_reason": "前髪の長さも毛量も自宅で整えたい人向け。カットはさみ、すきばさみ、セルフカットマニュアルがそろう。販売ページには、前髪を小束にして数回に分けて切り、毛量は一度切るごとにバランスを見る手順まで記載されている。[出典](https://item.rakuten.co.jp/dragondash/b0ctq8mmg5/)",
+      "sources": [
+        {
+          "brand": "KAI",
+          "excerpt": "KAI Kai Hair Cut Set with Self-Cut Manual, Stainless Cutlery Steel, Men's Haircut Scissors, Shaving Scissors KQ3205\nAbout this item\nThis set includes a thinning scissors and hair cutting scissors, along with a simple hair cut manual\nUtilizes stainless blade steel to achieve a sharp and light touch cut\nA set of hair cutting scissors with micro-serration processing to prevent hair slippage and smooth cutting, and easy-to-use thinning scissors for adjusting hair volume Ergonomic handle design with finger rest for easy grip\nBlade: Stainless steel cutlery; Handle: ABS resin\nSize: 6.1 x 3.3 x 0.2 inches (155 x 83 x 6 mm), Weight: 2.85 oz (81 g) › See more product details\nRecommended Uses For Product Head\nColor Silver\nBrand KAI\nPower Source Manual\nSpecial Feature Self-cutting manual included\nBlade Material Stainless Steel\nTarget Audience Men\nBatteries Required? No\nSpecific Uses For Product Self hair cutting, men's hair styling\nNumber of Packs 1 See more\nVisit the KAI Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "KAI Kai Hair Cut Set with Self-Cut Manual, Stainless Cutlery Steel, Men's Haircut Scissors, Shaving Scissors KQ3205",
+          "url": "https://www.amazon.co.jp/dp/B0CTQ8MMG5?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "DEEDS 日本の鋏専門メーカー DP-02 セニング 6.0インチ 高級鍛造仕上 15% 前後 ガタガタにならない スキ鋏 美容師 散髪 すきばさみ ハサミ",
-      "asin": "B07JBHY49L",
-      "brand": "DEEDS",
+      "amazon_title": "Haircut Scissors Set Stainless Steel Adjustable Self Hair Cut Scissors Thinning Shears Kids Hair Beauty Grooming",
+      "asin": "B08BHYPS6B",
+      "brand": "Corecio",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51aWcBiqCjL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/714MMKHzACL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B07JBHY49L",
+      "product_id": "AMZ-B08BHYPS6B",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p2",
-      "search_key": "散髪用ハサミ すきばさみ セット 髪切りハサミ 毛量調整 セルフ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "DP-02",
-        "type": "セニング単品",
-        "size_inches": 6.0,
-        "manufacturer_thinning_rate": "15%前後; actual result depends on use",
-        "length_mm": 173,
-        "blade_length_mm": 71,
-        "weight_g": 51,
-        "quantity": 1
-      }
+      "review_count": 1459,
+      "search_key": "Corecio Haircut Scissors Set Stainless S",
+      "selection_reason": "家族の前髪や顔まわりも整えたい人向け。すき率25～30％のすきばさみとカットはさみを備え、左右どちらの手でも使える仕様。付属のクリップで切る部分を分け、ガイドを見ながら小束ずつ作業できる。すき率は低くないため、一度に挟む毛束を少なくしたい。[出典](https://japanil.com/product/%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%9D-%D7%9C%D7%AA%D7%A1%D7%A4%D7%95%D7%A8%D7%AA-%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%9D-%D7%9C%D7%93%D7%99%D7%9C%D7%95%D7%9C-%D7%A1%D7%98-%D7%9C%D7%A9%D7%99%D7%A2%D7%A8-%D7%9C%D7%AA%D7%A1%D7%A4%D7%95%D7%A8%D7%AA-%D7%A2%D7%A6%D7%9E%D7%99%D7%AA-%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%9D-%D7%9C%D7%A4%D7%95%D7%9F/)",
+      "sources": [
+        {
+          "brand": "Corecio",
+          "excerpt": "Haircut Scissors Set Stainless Steel Adjustable Self Hair Cut Scissors Thinning Shears Kids Hair Beauty Grooming\nAbout this item\nA professional hairdresser describes cutting bangs. How to do your bangs become unnatural ? How to use a pair of shears? You can look at the \"House-Cut Basics\" to simulate it. Cut well. I have received many joys. Easy to cut at home: 1. Just cut a little bit to go to the beauty salon. 2. It is hard to bring children or babies to the beauty salon. 3. It is difficult to bring grandpa or grandma to hairdressing. Solve these problems! For those who are looking for a set of scissors that are safe for beginners. Cut at home. Great as a gift or for your pets\nSelected with a hairdresser In order to deliver comfortable scissors to our customers, we actually tried cutting bangs, tops, sides, collar legs, etc., and adjusting the volume with a pair of scissors. We have produced a product that is functional and sharp enough for home use\nArtisans have been taught by professional scissors and aesthetics. We have learned how to adjust the scissors, maintain and test the sharpness of the scissors, inspect them one by one, and adjust them to a smooth feel before shipping. It is sized to fit the standard size of Japanese hands and fingers, and can be used by both right and left handed, with a simple and timeless design\nSet contents: Product details: Cutting scissors, scissors (25-30% clearance rate); Material: High hardness 4CR13 stainless steel (total length 6.7 inches (17 cm), blade length 2.8 inches (7 cm)); Accessories: Storage case, hair clip, comb, original guide (instruction manual)\nAfter sales service: With the motto of \"Making products that satisfy our customers\", we improve every day. Please be aware that product packaging, design and accessories may change without prior notice. We inspect and adjust each item in Japan, but if there is any mistakes, please contact us and we will provide a 30-day warranty › See more product details\nBrand Corecio\nModel Name Standard\nIncluded Components Case, Scissors\nUnit Count 1.00 Count\nBlade Material Stainless Steel\nBrand: Corecio",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Haircut Scissors Set Stainless Steel Adjustable Self Hair Cut Scissors Thinning Shears Kids Hair Beauty Grooming",
+          "url": "https://www.amazon.co.jp/dp/B08BHYPS6B",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "貝印 関孫六 スキハサミ(オールステンレス) HC3519",
-      "asin": "B018RTMM3S",
-      "brand": "貝印",
+      "amazon_title": "単品 すき率10％ すきばさみ ヘアカット 美容師 散髪 セニング セルフカット 錆びにくい 高級材質 SUS440C を採用 (10％スキバサミ)",
+      "asin": "B0841N8V7H",
+      "brand": "",
+      "discovery_axis_id": "low_thinning_rate",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61UL3OAawIL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/41PfvfVQ3AL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B018RTMM3S",
+      "product_id": "AMZ-B0841N8V7H",
+      "provisional": true,
+      "rating": 4.4,
       "ref": "p3",
-      "search_key": "ヘアカットはさみセット 散髪シザー 前髪カット対応 すきばさみ＆",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "HC3519",
-        "style": "スキハサミ・オールステンレス",
-        "pack_count": 1
-      }
+      "review_count": 193,
+      "search_key": "単品 すき率10％ すきばさみ ヘアカット 美容師 散髪 セニン",
+      "selection_reason": "前髪の重い箇所を少量ずつ確かめたい人向けの、すき率10％の単品すきばさみ。一度の開閉で切る割合を抑える仕様で、カットはさみを追加せず毛量調整用の一本を選べる。SUS440C製で、ねじの調整具と日本語説明書が付く。[出典](https://store.shopping.yahoo.co.jp/moum/bmd17137359357653.html)",
+      "sources": []
     },
     {
-      "amazon_title": "グリーンベル 匠の技 ステンレス製 スキはさみ G-5002 単品 1個 (x 1)",
-      "asin": "B000FQS9C0",
-      "brand": "グリーンベル",
+      "amazon_title": "(現役プロ美容師が総監修) すきばさみ 低すき率 スキバサミ 散髪 セルフカット セニングシザー ホームカット すきバサミ",
+      "asin": "B0B54W48FR",
+      "brand": "",
+      "discovery_axis_id": "low_thinning_rate",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81m2CsVdSdL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71lzaFTitVL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B000FQS9C0",
+      "product_id": "AMZ-B0B54W48FR",
+      "provisional": true,
+      "rating": 4.4,
       "ref": "p4",
-      "search_key": "seathestars 散髪 ハサミ すきばさみ セット 低すき",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "G-5002",
-        "pack_count": 1
-      }
+      "review_count": 631,
+      "search_key": "(現役プロ美容師が総監修) すきばさみ 低すき率 スキバサミ 散",
+      "selection_reason": "顔まわりの毛束を少しずつ整え、すきばさみの扱い方も確認したい初心者向け。すき率15％に加え、髪の引っ掛かりを抑えるための溝なしフラット刃とカーブ刃を採用。コーム、調整具、美容師監修のマニュアルが付く。[出典](https://item.rakuten.co.jp/sakulife/01-20250525-230710/)",
+      "sources": []
     },
     {
-      "amazon_title": "すきばさみ 髪用 ヘアカットハサミ 子供 セルフカット すきバサミ 家族で使える 毛量調整 右利き 調整工具 (スキばさみ)",
-      "asin": "B08941FJL1",
-      "brand": "LICEL",
+      "amazon_title": "貝印 セルフ用 散髪セット ( 髪切りハサミ すきばさみ クシ ) 散髪 ハサミ ヘアカット カットはさみ (美容師監修マニュアル付) 3個アソート",
+      "asin": "B08XJ9MSGQ",
+      "brand": "",
+      "discovery_axis_id": "short_blade",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/517bG2FvEuL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61AOKqoE6sL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B08941FJL1",
+      "product_id": "AMZ-B08XJ9MSGQ",
+      "provisional": true,
+      "rating": 4.0,
       "ref": "p5",
-      "search_key": "すきばさみ セルフカット ハイランク 散髪 はさみ セット 切れ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "colour": "シルバー",
-        "hand": "右手",
-        "quantity": 1,
-        "style": "すきばさみ単品",
-        "exclusions": [
-          "カットばさみ無し",
-          "保管ケース無し"
-        ]
-      }
+      "review_count": 401,
+      "search_key": "貝印 セルフ用 散髪セット ( 髪切りハサミ すきばさみ クシ",
+      "selection_reason": "鏡を見ながら前髪の狭い部分を整えたい人向け。約4.5cmのショート刃は視界を遮りにくく、一度に刃を当てる範囲を小さくしやすい。すきばさみ、長さ調整用はさみ、コームに美容師監修マニュアルが付く。[出典](https://ymall.jp/store/luckycart/b08xj9msgq-20251105/)",
+      "sources": []
     },
     {
-      "amazon_title": "ベビースマイル ヘアカットセット S-935",
-      "asin": "B0F12Y8JKY",
-      "brand": "ベビースマイル",
+      "amazon_title": "富士山 シザー 日本のハサミメーカー カットシザー セニングシザー 2丁セット プロ仕様 家庭用 ハサミ セルフカット セニング スキバサミ 散髪 はさみ CR (カット&セニング)",
+      "asin": "B009KWUV62",
+      "brand": "",
+      "discovery_axis_id": "short_blade",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51fD7XM1bBL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61Fk6g8dyAL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0F12Y8JKY",
+      "product_id": "AMZ-B009KWUV62",
+      "provisional": true,
+      "rating": 4.4,
       "ref": "p6",
-      "search_key": "スキバサミ 10% プロ仕様 散髪用ハサミ 髪切り ヘアカットす",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "S-935",
-        "color": "ミントグリーン",
-        "pack_count": 1,
-        "included_pieces": [
-          "cut scissors",
-          "thinning scissors",
-          "comb",
-          "case"
-        ]
-      }
+      "review_count": 552,
+      "search_key": "富士山 シザー 日本のハサミメーカー カットシザー セニングシザ",
+      "selection_reason": "前髪の一部を小束に分け、刃を当てる位置を意識して毛量と長さを整えたい人向け。すきばさみとカットはさみの刃の部分は各7cmで、すきばさみは30目・カット率20％。4.5cmほどのショート刃ではないため、狭い範囲には刃先側を使って少しずつ当てたい。[出典](https://jp.mercari.com/shops/product/USZdAsxCYMXCVqHpWH8BWG)",
+      "sources": []
     }
   ],
   "selection": {
-    "brand_count": 0,
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0CTQ8MMG5",
+            "reason": "前髪の長さも毛量も自宅で整えたい人向け。カットはさみ、すきばさみ、セルフカットマニュアルがそろう。販売ページには、前髪を小束にして数回に分けて切り、毛量は一度切るごとにバランスを見る手順まで記載されている。[出典](https://item.rakuten.co.jp/dragondash/b0ctq8mmg5/)"
+          },
+          {
+            "asin": "B08BHYPS6B",
+            "reason": "家族の前髪や顔まわりも整えたい人向け。すき率25～30％のすきばさみとカットはさみを備え、左右どちらの手でも使える仕様。付属のクリップで切る部分を分け、ガイドを見ながら小束ずつ作業できる。すき率は低くないため、一度に挟む毛束を少なくしたい。[出典](https://japanil.com/product/%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%9D-%D7%9C%D7%AA%D7%A1%D7%A4%D7%95%D7%A8%D7%AA-%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%9D-%D7%9C%D7%93%D7%99%D7%9C%D7%95%D7%9C-%D7%A1%D7%98-%D7%9C%D7%A9%D7%99%D7%A2%D7%A8-%D7%9C%D7%AA%D7%A1%D7%A4%D7%95%D7%A8%D7%AA-%D7%A2%D7%A6%D7%9E%D7%99%D7%AA-%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%9D-%D7%9C%D7%A4%D7%95%D7%9F/)"
+          }
+        ]
+      },
+      {
+        "axis_id": "low_thinning_rate",
+        "products": [
+          {
+            "asin": "B0841N8V7H",
+            "reason": "前髪の重い箇所を少量ずつ確かめたい人向けの、すき率10％の単品すきばさみ。一度の開閉で切る割合を抑える仕様で、カットはさみを追加せず毛量調整用の一本を選べる。SUS440C製で、ねじの調整具と日本語説明書が付く。[出典](https://store.shopping.yahoo.co.jp/moum/bmd17137359357653.html)"
+          },
+          {
+            "asin": "B0B54W48FR",
+            "reason": "顔まわりの毛束を少しずつ整え、すきばさみの扱い方も確認したい初心者向け。すき率15％に加え、髪の引っ掛かりを抑えるための溝なしフラット刃とカーブ刃を採用。コーム、調整具、美容師監修のマニュアルが付く。[出典](https://item.rakuten.co.jp/sakulife/01-20250525-230710/)"
+          }
+        ]
+      },
+      {
+        "axis_id": "short_blade",
+        "products": [
+          {
+            "asin": "B08XJ9MSGQ",
+            "reason": "鏡を見ながら前髪の狭い部分を整えたい人向け。約4.5cmのショート刃は視界を遮りにくく、一度に刃を当てる範囲を小さくしやすい。すきばさみ、長さ調整用はさみ、コームに美容師監修マニュアルが付く。[出典](https://ymall.jp/store/luckycart/b08xj9msgq-20251105/)"
+          },
+          {
+            "asin": "B009KWUV62",
+            "reason": "前髪の一部を小束に分け、刃を当てる位置を意識して毛量と長さを整えたい人向け。すきばさみとカットはさみの刃の部分は各7cmで、すきばさみは30目・カット率20％。4.5cmほどのショート刃ではないため、狭い範囲には刃先側を使って少しずつ当てたい。[出典](https://jp.mercari.com/shops/product/USZdAsxCYMXCVqHpWH8BWG)"
+          }
+        ]
+      }
+    ],
+    "brand_count": 2,
+    "candidate_count": 20,
     "comparison_axes_covered": [],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "home-hair-thinning-scissors"
 }
