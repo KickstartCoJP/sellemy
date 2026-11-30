@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from codex_eyecatch import CodexEyecatchError, ensure_codex_eyecatch
+from codex_provider import CodexCompactionBootstrapError
 from eyecatch_adapter import EyecatchGenerationError, EyecatchGenerator
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -161,6 +162,7 @@ def ensure_routed_eyecatch(*, slug: str, title: str, category: str, evidence: di
     }
 
     errors: list[str] = []
+    bootstrap_errors: list[CodexCompactionBootstrapError] = []
 
     def run_codex() -> dict:
         return ensure_codex_eyecatch(
@@ -185,9 +187,14 @@ def ensure_routed_eyecatch(*, slug: str, title: str, category: str, evidence: di
             return _stamp_receipt(slug, receipt, routing, receipt_path)
         except (CodexEyecatchError, EyecatchGenerationError, RuntimeError) as exc:
             errors.append(f'{route}:{type(exc).__name__}:{exc}')
+            if isinstance(exc.__cause__, CodexCompactionBootstrapError):
+                bootstrap_errors.append(exc.__cause__)
             continue
 
-    raise EyecatchRoutingError('all eyecatch routes failed: ' + ' | '.join(errors))
+    failure = EyecatchRoutingError('all eyecatch routes failed: ' + ' | '.join(errors))
+    if bootstrap_errors and len(bootstrap_errors) == len(errors):
+        raise failure from bootstrap_errors[0]
+    raise failure
 
 
 def ensure_routed_feature_eyecatch(*, feature_slug: str, title: str, summary: str, cues: list[str]) -> dict:

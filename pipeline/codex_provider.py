@@ -18,6 +18,11 @@ class CodexProviderError(RuntimeError):
     pass
 
 
+class CodexCompactionBootstrapError(CodexProviderError):
+    """Failed before the compact role thread could run its task."""
+    pass
+
+
 
 MEMBER_CANON_DB = Path(os.environ.get(
     'SELLEMY_MEMBER_CANON_DB',
@@ -436,15 +441,28 @@ def _start_compacted_thread(command: tuple[str, ...], model: str, root: Path,
             check=False, cwd=str(root),
         )
     except (OSError, subprocess.TimeoutExpired) as exc:
-        raise CodexProviderError(f'Codex compact thread creation failed: {type(exc).__name__}') from exc
+        raise CodexCompactionBootstrapError(f'Codex compact thread creation failed: {type(exc).__name__}') from exc
     if completed.returncode:
-        diagnostic = (completed.stderr or completed.stdout or '').strip()[-1000:]
-        raise CodexProviderError(f'Codex compact thread creation failed: {diagnostic or completed.returncode}')
+        # A transport advisory may be printed on stderr even when the actual
+        # failure is a structured turn event. Report signals without dumping
+        # prompts, account data, OAuth headers, or raw provider output.
+        terminal = set()
+        for line in (completed.stdout or '').splitlines():
+            try:
+                event = json.loads(line)
+            except ValueError:
+                continue
+            if isinstance(event, dict) and event.get('type') in {'error', 'turn.failed', 'thread.started', 'turn.completed'}:
+                terminal.add(event['type'])
+        auth_hint = 'mcp-auth-required' if 'AuthRequired' in (completed.stderr or '') else 'none'
+        raise CodexCompactionBootstrapError(
+            f'Codex compact thread creation failed: exit={completed.returncode}; '
+            f'events={",".join(sorted(terminal)) or "none"}; stderr_hint={auth_hint}')
     thread_id = _thread_id(completed.stdout)
     try:
         thread_id = str(uuid.UUID(str(thread_id)))
     except (ValueError, TypeError, AttributeError) as exc:
-        raise CodexProviderError('Codex compact thread creation returned no canonical thread UUID') from exc
+        raise CodexCompactionBootstrapError('Codex compact thread creation returned no canonical thread UUID') from exc
     return thread_id, _latest_completed_turn_usage(thread_id) or _usage(completed.stdout)
 
 
