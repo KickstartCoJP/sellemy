@@ -4,170 +4,416 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "playback_operation",
+      "id": "popular",
       "keywords": [
-        "フルオート",
-        "マニュアル",
-        "回転数",
-        "レコードサイズ"
+        "人気"
       ],
-      "label": "再生操作と対応レコード"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "audio_connection",
+      "id": "wired_headphones",
       "keywords": [
-        "フォノイコライザー",
-        "PHONO出力",
-        "LINE出力",
+        "ヘッドホン端子",
+        "有線接続",
+        "夜間の視聴"
+      ],
+      "label": "有線ヘッドホンを本体につないで聴く"
+    },
+    {
+      "id": "bluetooth_transmit",
+      "keywords": [
         "Bluetooth送信",
-        "スピーカー内蔵"
+        "ワイヤレスヘッドホン",
+        "接続方式"
       ],
-      "label": "手持ちの音響機器との接続"
-    },
-    {
-      "id": "setup_maintenance",
-      "keywords": [
-        "本体寸法",
-        "針圧調整",
-        "交換針",
-        "カートリッジ",
-        "ダストカバー"
-      ],
-      "label": "設置とメンテナンス"
+      "label": "Bluetoothヘッドホンへ音を送って聴く"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/home-record-players/home-record-players.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "28201780a0376e72ed828ebf52f954226e8b056eba51ab7083b58a9d235cfb88",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25530,
+      "member_binding_revision": 4,
+      "output_tokens": 1234,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 245,
+      "session_id": "01a2226e-7291-7cc3-86c7-ccd75a93e812",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Simply press the start button to play and stop the record, a full auto turntable compatible with 33/45 RPM"
+            }
+          ],
+          "identity_key": "Audio-Technica AT-LP60XBT",
+          "identity_quote": "Audio Technica AT-LP60XBT Fully Automatic Record Player Bluetooth Compatible Gloss Black",
+          "reason": "フルオート再生とBluetoothヘッドホンへの送信を確認でき、初めての一台を探す読者に紹介できる実機。ほかの選定品とは基本型番が異なる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "It supports Bluetooth wireless connectivity, USB output, and analog output"
+            }
+          ],
+          "identity_key": "Audio-Technica AT-LP120XBT-USB",
+          "identity_quote": "Audio-Technica AT-LP120XBT-USB Direct Drive Record Player Bluetooth Wired",
+          "reason": "Bluetooth送信に加え、USB出力と78回転への対応を確認できる。p1、p6とは基本型番と構成が異なる実機として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wired_headphones",
+              "quote": "Equipped with standard RCA output terminals and headphone output terminals"
+            }
+          ],
+          "identity_key": "ION Audio Max LP",
+          "identity_quote": "ION Audio Max LP | 3-Speed Belt Drive Turntable with Built-In Speakers & 1/8\" Aux Input (Natural Wood)",
+          "reason": "ヘッドホン出力と内蔵スピーカーを確認でき、有線ヘッドホンを本体につないで聴く用途に合う。据え置き型のMax LPとしてp4とは区別できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wired_headphones",
+              "quote": "Equipped with standard RCA output terminals and headphone output terminals"
+            }
+          ],
+          "identity_key": "ION Audio Vinyl Motion",
+          "identity_quote": "ION Audio Vinyl Motion | Portable 3-Speed Belt-Drive Suitcase Turntable with Built-In Speakers (Black)",
+          "reason": "ヘッドホン出力を備えた充電式のスーツケース型実機。持ち運びや収納を重視する用途で紹介でき、p3のMax LPとは商品系列と構造が異なる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "bluetooth_transmit",
+              "quote": "Connect to Bluetooth (R) compatible wireless speakers, soundbars, headphones, etc. to enjoy the sound of records wirelessly"
+            }
+          ],
+          "identity_key": "Sony PS-LX310BT",
+          "identity_quote": "Sony PS-LX310BT Stereo Record Player, Bluetooth Compatible, USB Output Terminal",
+          "reason": "Bluetooth対応ヘッドホンへの送信とUSB録音を確認でき、ワイヤレスで聴きたい読者に紹介できる独立した実機。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "bluetooth_transmit",
+              "quote": "You can hear the sound of the record with your wireless speaker/headphone"
+            }
+          ],
+          "identity_key": "Audio-Technica AT-LP70XBT",
+          "identity_quote": "Audio Technica AT-LP70XBT BS Wireless Full Auto Record Player Bluetooth Compatible",
+          "reason": "Bluetoothヘッドホンへの送信と交換針の選択肢を確認できる。p1、p2とは基本型番が異なり、独立した実機として紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも掲載タイトルから異なる実機として識別でき、レコードプレーヤーという企画に適合する。各紹介切り口に2商品ずつ割り当てられ、確認できた機能に基づいて個別に紹介できる。記事本文がないため、記事固有の判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "デノン Denon DP-200USB レコードプレーヤー フォノイコライザー付 フルオート カートリッジ付属 ブラック DP-200USBK",
-      "asin": "B001IZ6UDC",
-      "brand": "Denon",
+      "amazon_title": "オーディオテクニカ AT-LP60XBT ワイヤレス レコードプレーヤー グロスブラック",
+      "asin": "B07QJFZB4W",
+      "brand": "Audio-Technica",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/618L-g4bq0L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "audio_connection",
-        "playback_operation",
-        "setup_maintenance"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/7123FjdLSdL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B001IZ6UDC",
+      "product_id": "AMZ-B07QJFZB4W",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p1",
-      "search_key": "デノン Denon DP-200USB レコードプレーヤー フォ",
-      "selection_score": 0.865,
-      "selected_variant": {
-        "model": "DP-200USBK",
-        "color": "ブラック",
-        "set": "本体のみ"
-      }
+      "review_count": 621,
+      "search_key": "Audio-Technica オーディオテクニカ AT-LP60XBT ワイヤレス レコードプ",
+      "selection_reason": "初めての一台を、夜はBluetoothヘッドホンで聴きたい人に向く。AT-LP60XBTはレコードの音を対応ヘッドホンへ送信でき、スタートボタンで再生から停止まで行うフルオート式。33・45回転に対応し、フォノイコライザーも内蔵する。",
+      "sources": [
+        {
+          "brand": "Audio-Technica",
+          "excerpt": "Audio Technica AT-LP60XBT Fully Automatic Record Player Bluetooth Compatible Gloss Black\nAbout this item\nWirelessly transmit the sound of your record to Bluetooth enabled speakers and headphones\nSupports aptX codec for high sound quality and low latency\nSimply press the start button to play and stop the record, a full auto turntable compatible with 33/45 RPM\nDedicated tonearm base/headshell improves tracking performance and reduces unwanted vibrations\nBuilt-in phono equalizer, selectable PHONO/LINE output › See more product details\nBrand Audio-Technica\nMaximum Rotational Speed 45 RPM\nIncluded Components No\nSpecial Feature Dust Cover\nMaterial Aluminum\nVisit the Audio Technica(オーディオテクニカ) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Audio Technica AT-LP60XBT Fully Automatic Record Player Bluetooth Compatible Gloss Black",
+          "url": "https://www.amazon.co.jp/dp/B07QJFZB4W?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "オーディオテクニカ AT-LP60X DGM フルオート レコードプレーヤー ダークガンメタリック",
-      "asin": "B07QKTWB6H",
-      "brand": "audio-technica",
+      "amazon_title": "オーディオテクニカ AT-LP120XBT-USB ダイレクトドライブ レコードプレーヤー Bluetooth 有線 ブラック",
+      "asin": "B0BG277QNW",
+      "brand": "Audio-Technica",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71pIcGZzOZL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "audio_connection",
-        "playback_operation"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/71kJWUYwQgL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B07QKTWB6H",
+      "product_id": "AMZ-B0BG277QNW",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "オーディオテクニカ レコードプレーヤー AT-LP60X DGM",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "AT-LP60X DGM",
-        "color": "ダークガンメタリック",
-        "style": "有線",
-        "package": "単品",
-        "pack_count": 1
-      }
+      "review_count": 467,
+      "search_key": "Audio-Technica オーディオテクニカ AT-LP120XBT-USB ダイレクトド",
+      "selection_reason": "夜はワイヤレスヘッドホンで聴き、集めた盤を後でデータにも残したい人に向く。AT-LP120XBT-USBはBluetooth送信に加え、PCへ接続するUSB出力を備える。ダイレクトドライブ式で33・45・78回転に対応し、付属カートリッジはAT-VM95E。",
+      "sources": [
+        {
+          "brand": "Audio-Technica",
+          "excerpt": "Audio-Technica AT-LP120XBT-USB Direct Drive Record Player Bluetooth Wired\nAbout this item\nTechnical Standards Mark Certified Product (Frequency Band: 2.4 GHz)\nIt supports Bluetooth wireless connectivity, USB output, and analog output, giving you the convenience you wouldn't find on a turntable. Pair your wireless headphones or wireless speakers to listen anywhere you like, or turn your record source into digital data via USB. The built-in phono equalizer allows you to directly connect the speaker with the included audio cable. In addition, the direct drive system and high-precision DC motor make it fast to start with strong torque, and there is less uneven rotation for very stable operation, and it is equipped with anti-skating with excellent record follow. In addition, it can not only play 33/45 turns, but also play SP records at 78 turns to enjoy playback. It also comes with a full range of accessories, including a VM cartridge AT-VM95E, headshell ATHS6, detachable audio output cable and dust cover\nSupports aptX Adaptive Audio for stable connection and high quality sound\nEquipped with a USB port that allows you to convert the source of your record to digital data. Use the USB cable to connect to your PC and download the free Mac/PC compatible Audacity recording software (or your favorite software) to convert your record into a digital audio file. By transferring data to your digital audio player, you can also listen to the audio source outside\nBuilt-in phonoequalizer (PHONO/LINE) for connecting active speakers and enjoying records. You can easily enjoy the sound of records, as well as wireless. Built-in phono equalizer, simply plug it into your active speaker with the included audio cable and you're ready to go › See more product details\nBrand Audio-Technica\nMaximum Rotational Speed 78 RPM\nIncluded Components Dust Cover, Felt Mat, Platter, Dust Cover Hinge, Counter Weight, Headshell (AT-HS6 BK) with VM Type Stereo Cartridge (AT-VM95E), EP Adapter, Target Light, USB Cable (Approx. 5.2 ft), Audio Cable (Approx. 4.3 ft), AC AdapterDust Cover, Felt Mat, Platter, Dust Cover Hinge, Counter Weight, Headshell (AT-HS6 BK) with VM Type Stereo Cartridge (AT-VM… See more\nSpecial Feature Direct-Drive\nMaterial Aluminum\nVisit the Audio Technica(オーディオテクニカ) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Audio-Technica AT-LP120XBT-USB Direct Drive Record Player Bluetooth Wired",
+          "url": "https://www.amazon.co.jp/dp/B0BG277QNW?th=1",
+          "verified": true
+        }
+      ]
     },
     {
       "amazon_title": "ION Audioレコードプレーヤー スピーカー内蔵 USB ヘッドホン端子 レコードの音をUSB接続でPCに録音可能 33-1/3、45、78回転対応 アイオン Max LP 木目",
       "asin": "B00COC61LO",
-      "brand": "ION Audio",
+      "brand": "ION",
+      "discovery_axis_id": "wired_headphones",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71JFdYFphNL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "audio_connection"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/71JFdYFphNL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B00COC61LO",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p3",
-      "search_key": "VOKSUN レコードプレーヤー Bluetooth送信と受信",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "Max LP",
-        "color": "木目",
-        "package": "スピーカー内蔵プレーヤー本体セット",
-        "pack_count": 1
-      }
+      "review_count": 8888,
+      "search_key": "ION Audioレコードプレーヤー スピーカー内蔵 USB ヘッドホン",
+      "selection_reason": "ベッドや机の近くに据え置き、手持ちの有線ヘッドホンを本体につないで聴きたい人に向く。Max LPにはヘッドホン出力と内蔵スピーカーがあり、夜はヘッドホン、昼は本体だけで再生できる。USB接続によるPCへの録音にも対応する。",
+      "sources": [
+        {
+          "brand": "ION",
+          "excerpt": "ION Audio Max LP | 3-Speed Belt Drive Turntable with Built-In Speakers & 1/8\" Aux Input (Natural Wood)\nAbout this item\nRecord player with built-in stereo speakers Enjoy the sound of records easily with just this one device With a dust cover to prevent dust, it is also easy to clean\nEnjoy your music even more Ideal for your first record/Play nostalgic records/Enjoy records with your smartphone/Recommended for interior decor\nThis device has a USB port on the back, and you can connect it with the included USB cable to digitally record the sound of playing records Additionally, you can record audio from external sources such as smartphones, CDs, and cassettes through the AUX input\nEquipped with standard RCA output terminals and headphone output terminals that can be connected to your existing stereo system\nChoose the playback speed according to the song genre and your preference (compatible with 33-1/3, 45, and 78 RPM) (separate purchase of a needle is required for 78 RPM only)\nEquipped with headphone jack\nEquipped with a stereo mini jack input terminal, enabling digitization of external sources such as cassette decks\nSupports 33-1/3, 45, and 78 RPM\nRecording is possible on iOS devices using the Apple iPad Camera Connection Kit\nPower supply: AC adapter included (12V DC, 1A, center+); Cartridge type: Ceramic; Size: Approx. 16.4 x 4.1 x 15.3 inches (418 x 103 x 387 mm); Weight: Approx. 7.7 lbs (3.5 kg) Show More › See more product details\nBrand ION\nMaximum Rotational Speed 78 RPM\nIncluded Components Max LP\nSpecial Feature AUX Input, Built In Speaker, Dust Cover, Headphone Jack Output, RCA Output\nMaterial Engineered Wood\nVisit the ION Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ION Audio Max LP | 3-Speed Belt Drive Turntable with Built-In Speakers & 1/8\" Aux Input (Natural Wood)",
+          "url": "https://www.amazon.co.jp/dp/B00COC61LO?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ソニー レコードプレーヤー Bluetooth対応 PS-LX3BT",
-      "asin": "B0GGLJ6PQ1",
-      "brand": "SONY",
+      "amazon_title": "ION Audio ポータブルレコードプレーヤー スーツケース型 スピーカー内蔵 USB端子 レコードの音をUSB接続でPCに録音 Mac PC Vinyl Motion",
+      "asin": "B00WG3OXRA",
+      "brand": "ION",
+      "discovery_axis_id": "wired_headphones",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/4109iGn9nVL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71IiJTBeTgL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GGLJ6PQ1",
+      "product_id": "AMZ-B00WG3OXRA",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p4",
-      "search_key": "木製レトロレコードプレーヤー Bluetooth 5.0搭載 3",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "PS-LX3BT",
-        "pack_count": 1
-      }
+      "review_count": 451,
+      "search_key": "ION Audio ポータブルレコードプレーヤー スーツケース型 スピー",
+      "selection_reason": "聴く場所を部屋の中で変えたり、使わないときはしまったりしたい人に向く。Vinyl Motionはヘッドホン出力を備えたスーツケース型で、充電式電池で最大4時間再生できる。内蔵スピーカーとUSB経由のPC録音機能もある。",
+      "sources": [
+        {
+          "brand": "ION",
+          "excerpt": "ION Audio Vinyl Motion | Portable 3-Speed Belt-Drive Suitcase Turntable with Built-In Speakers (Black)\nAbout this item\nPortable trunk-style turntable with built-in speakers, allowing you to enjoy records with just this one unit\nEquipped with a rechargeable lithium battery that can play music for up to 4 hours. Recommended for those who want to take it outside or store it when not in use\nThis device has a USB port on the back, and you can connect it with the included USB cable to digitally record the sound of playing records Additionally, audio from external sources such as smartphones, CDs, and cassettes can be recorded through the AUX input\nEquipped with standard RCA output terminals and headphone output terminals that can be connected to your existing stereo system\nChoose the playback speed of the turntable according to the song genre and your preference (supports 33-1/3, 45, and 78 RPM) › See more product details\nBrand ION\nMaximum Rotational Speed 78 RPM\nIncluded Components Vinyl Motion\nSpecial Feature Built In Speaker, Portable\nMaterial Plastic\nVisit the ION Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ION Audio Vinyl Motion | Portable 3-Speed Belt-Drive Suitcase Turntable with Built-In Speakers (Black)",
+          "url": "https://www.amazon.co.jp/dp/B00WG3OXRA",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "オーディオテクニカ AT-LP7X レコードプレーヤー マニュアル ベルトドライブ ターンテーブル 有線",
-      "asin": "B0GHMJZ8XJ",
-      "brand": "audio-technica",
+      "amazon_title": "ソニー ステレオレコードプレーヤー Bluetooth対応 USB出力端子搭載 PS-LX310BT",
+      "asin": "B07PQ7MD9S",
+      "brand": "Sony",
+      "discovery_axis_id": "bluetooth_transmit",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61ZMebCH5UL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "playback_operation"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51hxuAOOpCL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GHMJZ8XJ",
+      "product_id": "AMZ-B07PQ7MD9S",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p5",
-      "search_key": "オーディオテクニカ AT-LP7X レコードプレーヤー マニュア",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "AT-LP7X",
-        "pack_count": 1
-      }
+      "review_count": 428,
+      "search_key": "Sony ソニー ステレオレコードプレーヤー Bluetooth対応 US",
+      "selection_reason": "夜はBluetoothヘッドホンで聴き、手持ちのレコードをPCにも保存したい人に向く。PS-LX310BTは対応ヘッドホンへ音を送信でき、背面USB端子から再生音をデジタル録音できる。スタート操作からアームの戻り、停止まで自動で行い、出力音量は3段階で調整できる。",
+      "sources": [
+        {
+          "brand": "Sony",
+          "excerpt": "Sony PS-LX310BT Stereo Record Player, Bluetooth Compatible, USB Output Terminal\nAbout this item\nConnect to Bluetooth (R) compatible wireless speakers, soundbars, headphones, etc. to enjoy the sound of records wirelessly\nSimply press the START button to connect with paired devices and automatically stop record playback (Auto Start, Auto Return, Auto Stop)\nThis device features a USB port on the back Connect to a PC and digitally record the playback sound of records (2ch 44.1kHz, 48kHz/16bit)\nEquipped with a gain select function that allows you to adjust the output volume in three stages: LOW, MID, HIGH, according to the audio level of the record and your preference\nNewly designed high-rigidity aluminum tonearm provides stable tracking performance and clear mid and high tones, as well as powerful low tones\nA fully automatic player with a built-in phono equalizer Can be connected to stereo systems without a phono equalizer via LINE output\nThe platter uses die-cast aluminum platter with a balance of strength and weight (the drive method is a belt drive mechanism)\nA simple, flat design unified in black Simple geometric shapes allow it to blend into a variety of spaces\nThe dust cover is made of a thick, high-rigidity dust cover Show More › See more product details\nBrand Sony\nIncluded Components Dust Cover, Cartridge/Needle, Power Cord\nSpecial Feature Auto Return, Dust Cover\nMaterial Aluminum\nItem Weight 3.5 Kilograms",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Sony PS-LX310BT Stereo Record Player, Bluetooth Compatible, USB Output Terminal",
+          "url": "https://www.amazon.co.jp/dp/B07PQ7MD9S",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Technics SL-50C-K ダイレクトドライブターンテーブルシステム テクニクス ブラック",
-      "asin": "B0FWHNSJ2L",
-      "brand": "Technics",
+      "amazon_title": "オーディオテクニカ AT-LP70XBT BS ワイヤレス フルオートレコードプレーヤー Bluetooth対応 アルミニウム合金ダイキャスト VM 型カートリッジ フォノイコライザー内蔵 33/45回転対応 ベルトドライブ aptX Adaptive Audio 【国内正規品】ブラックシルバー 【直販モデル】",
+      "asin": "B0D9448Y82",
+      "brand": "Audio-Technica",
+      "discovery_axis_id": "bluetooth_transmit",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61T5dOZazCL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61W3nxRT1CL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0FWHNSJ2L",
+      "product_id": "AMZ-B0D9448Y82",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "オーディオテクニカ レコードプレーヤー&スピーカーセット ブラッ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "SL-50C-K",
-        "color": "ブラック",
-        "pack_count": 1
-      }
+      "review_count": 145,
+      "search_key": "Audio-Technica オーディオテクニカ AT-LP70XBT BS ワイヤレス フル",
+      "selection_reason": "ワイヤレスヘッドホンで聴き始め、後から針の選択も楽しみたい人に向く。AT-LP70XBTはBluetooth送信とaptX Adaptiveに対応するフルオート機。付属のVM型カートリッジAT-VM95Cは、対応するAT-VM95シリーズの交換針に替えられる。",
+      "sources": [
+        {
+          "brand": "Audio-Technica",
+          "excerpt": "Audio Technica AT-LP70XBT BS Wireless Full Auto Record Player Bluetooth Compatible Aluminum Alloy Die-Cast VM Type Cartridge Phono Equalizer Built-in 33/45 Rotation Compatible Belt Drive aptX Adaptive\nAbout this item\nTechnical Standards Compliance Mark Certified Product (Frequency Band: 2.4 G Band); You can hear the sound of the record with your wireless speaker/headphone: You can listen to the recordings with your normal wireless speaker or wireless headphones You can freely enjoy the sound of your records in any relaxing spot in your room, as long as you are within the Bluetooth signal range Supports aptX Adaptive Audio, which adjusts the bit rate in real-time according to the surrounding radio wave environment and music data transfer status, ensuring a consistently stable connection for enjoying record sound\nSimply press the start button for fully automatic playback from start to stop: Full auto record player. Pressing the start button begins playback of the record When the playback is finished, the record stops automatically, and the tone arm returns to its original position If you want to stop the record in the middle, pressing the stop button will safely halt it\nIncludes a VM type stereo cartridge with years of technology: Equipped with our VM cartridge \"AT-VM95C\" The technology and experience that Audio Technica has dedicated to phono cartridges for over 60 years, along with their attention to sound, are greatly reflected in the quality of their products The included cartridge \"AT-VM95C\" with a 0.6 mil bonded round tip is compatible with the tip of the \"AT-VM95\" series (excluding \"AT-VM95SP\"), so you can also switch to your preferred replacement needle\nAdopts a traditional J-shaped tonearm: By adopting a relatively long tonearm with an angle in the shape of a J to the record groove that rotates from the outside to the inside, the range where the needle tip is as vertical as possible is widened This allows the needle to trace the record disc more accurately\nBuilt-in phono equalizer, selectable PHONO/LINE output: With the built-in phono equalizer, simply connect the included audio cable to your active speakers or amplifier to get started With simple connections, you can easily reproduce sound without purchasing additional equipment › See more product details\nBrand Audio-Technica\nMaximum Rotational Speed 45 RPM\nIncluded Components AC Adapter, Dust Cover, EP Adapter, Felt Mat, RCA Cable\nSpecial Feature Built-In Bluetooth Receiver, Built-In Cartridge, Die-Cast Aluminum Platter, RCA Output\nMaterial Aluminum\nVisit the Audio Technica(オーディオテクニカ) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Audio Technica AT-LP70XBT BS Wireless Full Auto Record Player Bluetooth Compatible Aluminum Alloy Die-Cast VM Type Cartridge Phono Equalizer Built-in 33/45 Rotation Compatible Belt Drive aptX Adaptive",
+          "url": "https://www.amazon.co.jp/dp/B0D9448Y82?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "audio_connection",
-      "playback_operation",
-      "setup_maintenance"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B07QJFZB4W",
+            "reason": "初めての一台を、夜はBluetoothヘッドホンで聴きたい人に向く。AT-LP60XBTはレコードの音を対応ヘッドホンへ送信でき、スタートボタンで再生から停止まで行うフルオート式。33・45回転に対応し、フォノイコライザーも内蔵する。"
+          },
+          {
+            "asin": "B0BG277QNW",
+            "reason": "夜はワイヤレスヘッドホンで聴き、集めた盤を後でデータにも残したい人に向く。AT-LP120XBT-USBはBluetooth送信に加え、PCへ接続するUSB出力を備える。ダイレクトドライブ式で33・45・78回転に対応し、付属カートリッジはAT-VM95E。"
+          }
+        ]
+      },
+      {
+        "axis_id": "wired_headphones",
+        "products": [
+          {
+            "asin": "B00COC61LO",
+            "reason": "ベッドや机の近くに据え置き、手持ちの有線ヘッドホンを本体につないで聴きたい人に向く。Max LPにはヘッドホン出力と内蔵スピーカーがあり、夜はヘッドホン、昼は本体だけで再生できる。USB接続によるPCへの録音にも対応する。"
+          },
+          {
+            "asin": "B00WG3OXRA",
+            "reason": "聴く場所を部屋の中で変えたり、使わないときはしまったりしたい人に向く。Vinyl Motionはヘッドホン出力を備えたスーツケース型で、充電式電池で最大4時間再生できる。内蔵スピーカーとUSB経由のPC録音機能もある。"
+          }
+        ]
+      },
+      {
+        "axis_id": "bluetooth_transmit",
+        "products": [
+          {
+            "asin": "B07PQ7MD9S",
+            "reason": "夜はBluetoothヘッドホンで聴き、手持ちのレコードをPCにも保存したい人に向く。PS-LX310BTは対応ヘッドホンへ音を送信でき、背面USB端子から再生音をデジタル録音できる。スタート操作からアームの戻り、停止まで自動で行い、出力音量は3段階で調整できる。"
+          },
+          {
+            "asin": "B0D9448Y82",
+            "reason": "ワイヤレスヘッドホンで聴き始め、後から針の選択も楽しみたい人に向く。AT-LP70XBTはBluetooth送信とaptX Adaptiveに対応するフルオート機。付属のVM型カートリッジAT-VM95Cは、対応するAT-VM95シリーズの交換針に替えられる。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 3,
+    "candidate_count": 20,
+    "comparison_axes_covered": [],
+    "content_duplicates_removed": [
+      {
+        "asin": "B07QJFZB4W",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B07QJFZB4W",
+        "reason": "same_asin"
+      },
+      {
+        "asin": "B07PQ7MD9S",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B07PQ7MD9S",
+        "reason": "same_asin"
+      },
+      {
+        "asin": "B0D9448Y82",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B0D9448Y82",
+        "reason": "same_asin"
+      }
+    ],
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": [
+      "B07PQ7MD9S",
+      "B07QJFZB4W",
+      "B0D9448Y82"
+    ],
+    "targeted_replacement": true
   },
   "slug": "home-record-players"
 }
