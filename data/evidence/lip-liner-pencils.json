@@ -4,134 +4,391 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "color_matching",
+      "id": "popular",
       "keywords": [
-        "色展開",
-        "公式色見本",
-        "仕上がり",
-        "使用範囲"
+        "人気"
       ],
-      "label": "手持ちの口紅との色合わせ"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "tip_and_application",
+      "id": "precise_outline",
       "keywords": [
-        "芯径",
-        "芯の形",
-        "繰り出し式",
-        "鉛筆式"
+        "細芯",
+        "先端の形状",
+        "口角",
+        "輪郭線"
       ],
-      "label": "輪郭を描く芯の形と操作"
+      "label": "口角や輪郭の細部を描き足す"
     },
     {
-      "id": "maintenance",
+      "id": "soft_blending",
       "keywords": [
-        "シャープナー",
-        "芯の戻し方",
-        "キャップ",
-        "付属ブラシ"
+        "ぼかし",
+        "塗り広げやすさ",
+        "唇全体",
+        "口紅との重ね使い"
       ],
-      "label": "削り方と付属品"
+      "label": "口紅との境目を自然になじませる"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/lip-liner-pencils/lip-liner-pencils.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "781b43787663a0ce434fe3d05926971025b7490edda763826623e69694df62c8",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25640,
+      "member_binding_revision": 4,
+      "output_tokens": 1411,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 318,
+      "session_id": "01a223d0-0409-7640-8e7c-aa6c6dbf7d8e",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "SEZANNE Shadow Color Lip Maker",
+          "identity_quote": "SEZANNE Shadow Color Lip Maker 02 Cool Pink 0.25g Lip Liner Face Contour Makeup",
+          "reason": "検証済み掲載タイトル（https://www.amazon.co.jp/dp/B0DCFZXFQF）で商品を識別できる。細芯を使うリップライナーとして紹介可能。人気の程度は提示された評価・レビュー件数を超えて断定しない。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "rom&nd Lip Mate Pencil",
+          "identity_quote": "rom&nd Lip Mate Pencil Lip Mate Pencil (03 Kaya Beige)",
+          "reason": "検証済み掲載タイトル（https://www.amazon.co.jp/dp/B0C8H7LWJF?th=1）でp1とは異なる商品系列を識別できる。芯と付属ブラシの記載に基づき紹介可能。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "precise_outline",
+              "quote": "The smooth texture prevents smudging of lipsticks, glosses, and more to create crisp contours"
+            }
+          ],
+          "identity_key": "Noah KOSE Corse Lip Liner N",
+          "identity_quote": "Noah KOSE Corse Lip Liner N 03 (1.1g) N03g (x1)",
+          "reason": "検証済み掲載タイトル（https://www.amazon.co.jp/dp/B002G12DVU?th=1）に商品系列と色番が明記され、輪郭を描く切り口に合う。内容量はタイトルと説明文で食い違うため断定できない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "Chifure Lip Liner Lipstick",
+          "identity_quote": "Chifure Lip Liner Lipstick 240 Rose Series",
+          "reason": "検証済み掲載タイトル（https://www.amazon.co.jp/dp/B08DQWWRVG?th=1）にリップライナーの商品名と240ローズ系の色が明記され、輪郭を描く切り口に合う。芯の扱い方は掲載抜粋だけでは確認できない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "soft_blending",
+              "quote": "Airbrush-like soft blurring effect to naturally blend the edges of the lips"
+            }
+          ],
+          "identity_key": "SHEGLAM Cloud Line Blur Lip Liner",
+          "identity_quote": "SHEGLAM Cloud Line Blur Lip Liner (Forest Fairy)",
+          "reason": "検証済み掲載タイトル（https://www.amazon.co.jp/dp/B0F7XJ73MD?th=1）で商品を識別できる。掲載説明に唇の縁をぼかす用途があり、割り当てられた切り口に合う。持続性などの宣伝文句は実証済みの性能として扱わない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "soft_blending",
+              "quote": "A lip pencil optimized for overlip & lip base"
+            },
+            {
+              "axis_id": "soft_blending",
+              "quote": "The soft texture smoothly merges even on the curves of the lips"
+            }
+          ],
+          "identity_key": "Heart Percent's Dot On Mood Lip Pencil",
+          "identity_quote": "Heart Percent's Dot On Mood Lip Pencil Lip Liner + Lip Base + Shading + Cheek Multi 4 in 1 Lip Pencil, Mouth Liner (21.Rosy Lips|ROSY LIPS)",
+          "reason": "検証済み掲載タイトル（https://www.amazon.co.jp/dp/B0DZC3VZB9?th=1）でp5とは異なる商品系列を識別できる。掲載説明にリップベースとぼかす用途があり、割り当てられた切り口に合う。密着性や持続性は実証済みの性能として扱わない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。検証済みの掲載タイトルから6つの異なるリップライナー商品系列を識別でき、既存の3つの紹介切り口に各2商品が適合する。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "セザンヌ 影色リップメイカー02 クールピンク 0.25g リップライナー 小顔メイク",
+      "amazon_title": "SEZANNE Shadow Color Lip Maker 02 Cool Pink 0.25g Lip Liner Face Contour Makeup",
       "asin": "B0DCFZXFQF",
-      "brand": "CEZANNE",
+      "brand": "Cezanne",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51sywyq+MwL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "tip_and_application"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51sywyq+MwL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B0DCFZXFQF",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p1",
-      "search_key": "リップライナー ペンシル 3in1 口紅ライナー 自動繰り出し式",
-      "selection_score": 0.48,
-      "selected_variant": "02クールピンク・0.25g・1本"
+      "review_count": 429,
+      "search_key": "Cezanne SEZANNE Shadow Color Lip Maker 0",
+      "selection_reason": "口角や唇の山にも当てやすい3mmの細芯と、唇になじむ影色が特徴。ピンクやローズ系の手持ちの口紅に、まず輪郭を少し描き足したい人に向く。02クールピンクの色味、芯の太さ、口紅との組み合わせは[セザンヌ公式](https://www.cezanne.co.jp/lineup/4939553043423/)で確認できる。",
+      "sources": [
+        {
+          "brand": "Cezanne",
+          "excerpt": "SEZANNE Shadow Color Lip Maker 02 Cool Pink 0.25g Lip Liner Face Contour Makeup\nAbout this item\nA lip liner that allows you to freely design the shape of your lips › See more product details\nBrand Cezanne\nColor 02 cool pink\nItem Form Pencil\nFinish Type Matte\nProduct Benefits Rust formula resists water, sweat and sebum A 0.1 inch (3 mm) fine core type that is easy to apply to the pile of your lips and lip cornersRust formula resists water, sweat and sebum A 0.1 inch (3 mm) fine core type that is easy to apply to th… See more\nSkin Tone All\nNumber of Items 1\nManufacturer セザンヌ化粧品\nIs heat sensitive? No See more\nVisit the セザンヌ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SEZANNE Shadow Color Lip Maker 02 Cool Pink 0.25g Lip Liner Face Contour Makeup",
+          "url": "https://www.amazon.co.jp/dp/B0DCFZXFQF",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "マキアージュ スムース＆ステイリップライナー N (カートリッジ) BE303 0.2g リップライナー 無香料 リップケア MAQUILLAGE",
-      "asin": "B01KTELUWS",
-      "brand": "MAQUILLAGE",
+      "amazon_title": "rom&nd Lip Mate Pencil Lip Mate Pencil (03 Kaya Beige)",
+      "asin": "B0C8H7LWJF",
+      "brand": "rom&nd",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51TnfMGi1aL._AC_SL1300_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/41xn4wnCuML._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B01KTELUWS",
+      "product_id": "AMZ-B0C8H7LWJF",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p2",
-      "search_key": "輪郭を描き、はっきりとした色の外観を実現するリップ ペンシル セ",
-      "selection_score": 0.3,
-      "selected_variant": "BE303・0.2g・カートリッジ1本・ホルダー別売"
+      "review_count": 706,
+      "search_key": "rom&nd Lip Mate Pencil Lip Mate Pencil",
+      "selection_reason": "4.5mmのやや太めの芯で輪郭を描き、付属のフィンガーブラシで線をぼかせる。くっきり線を残すのが不安で、落ち着いたピーチベージュを口紅へなじませたい初心者に向く。芯・ブラシ・03カヤベージュの仕様は[販売ページ](https://voi.0101.co.jp/voi/wsg/wrt-5_mcd-CE016_cpg-815_pno-02_ino-01.html)に記載されている。",
+      "sources": [
+        {
+          "brand": "rom&nd",
+          "excerpt": "rom&nd Lip Mate Pencil Lip Mate Pencil (03 Kaya Beige)\nAbout this item\nMy own lip shape that anyone can easily create naturally\n🧡A color chart with tones that naturally create a tone for any lips\n🧡Covers flaws and enhances charm points\n4.5mm Easy Writing Pencil & Natural Blur Finger Brush\n🧡 Soft and smooth application, long-lasting, and keeps the line firmly\n🧡 Kaya Beige: A peach beige that creates a calm mood with a toned-down color › See more product details\nBrand rom&nd\nColor 03 Kaya, Beige\nItem Form Pencil\nFinish Type Semi-Matte\nAge Range (Description) Adult\nSkin Tone All\nItem Weight 0.02 Pounds\nItem dimensions L x W x H 12.8 x 3.1 x 1.7 cm\nNumber of Items 1\nManufacturer ROMAND See more\nVisit the rom&nd Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "rom&nd Lip Mate Pencil Lip Mate Pencil (03 Kaya Beige)",
+          "url": "https://www.amazon.co.jp/dp/B0C8H7LWJF?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Visee AVANT(ヴィセ アヴァン) リップ&アイカラー ペンシル 010 GRACEFUL 1.2g",
-      "asin": "B07VWPN8QK",
-      "brand": "Visee AVANT",
+      "amazon_title": "Noah KOSE Corse Lip Liner N 03 (1.1g) N03g (x1)",
+      "asin": "B002G12DVU",
+      "brand": "ノア",
+      "discovery_axis_id": "precise_outline",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51u-V3jW9EL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61-EQ5F+kTL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B07VWPN8QK",
+      "product_id": "AMZ-B002G12DVU",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p3",
-      "search_key": "Visee(ヴィセ) ネンマクフェイク プランピング リップライ",
-      "selection_score": 0.3,
-      "selected_variant": "010 GRACEFUL・ベージュレッド・1.2g・1本"
+      "review_count": 140,
+      "search_key": "ノア Noah KOSE Corse Lip Liner N 03 (",
+      "selection_reason": "なめらかな描き心地で、口紅やグロスのにじみを防ぎながら輪郭をくっきり描くリップライナー。赤茶系の口紅を使い、ぼやけた口角から輪郭線をつなぎ直したい人に向く。03のレッドブラウン系という色と用途は[販売ページ](https://sundrug-online.com/products/4971710313963)で確認できる。",
+      "sources": [
+        {
+          "brand": "ノア",
+          "excerpt": "Noah KOSE Corse Lip Liner N 03 (1.1g) N03g (x1)\nAbout this item\nMade in Japan\nContent: 0.06 oz (1.7 g)\nProduct size (width x depth x height): 18 mm x 12 mm x 132 mm\nColor: Red - Brown\nThe smooth texture prevents smudging of lipsticks, glosses, and more to create crisp contours › See more product details\nBrand ノア\nColor N03\nItem Form Pencil\nFinish Type Natural\nProduct Benefits Mocrow\nMaterial Type Free Unscented\nAge Range (Description) Adult\nSkin Tone All\nCountry/Region Of Origin Japan\nTarget Audience Unisex-Adults See more\nBrand: ノア",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Noah KOSE Corse Lip Liner N 03 (1.1g) N03g (x1)",
+          "url": "https://www.amazon.co.jp/dp/B002G12DVU?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ちふれ リップライナー 口紅 143ピンク系 無香料 1 個",
-      "asin": "B08DQTFS2B",
-      "brand": "ちふれ",
+      "amazon_title": "Chifure Lip Liner Lipstick 240 Rose Series",
+      "asin": "B08DQWWRVG",
+      "brand": "Chifure",
+      "discovery_axis_id": "precise_outline",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61sNrMdTdRL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "tip_and_application"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61cidRyAeYL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B08DQTFS2B",
+      "product_id": "AMZ-B08DQWWRVG",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p4",
-      "search_key": "リップライナー ペンシル 3in1 口紅ライナー 自動繰り出し式",
-      "selection_score": 0.3,
-      "selected_variant": "143ピンク系・本体1本"
+      "review_count": 377,
+      "search_key": "Chifure Lip Liner Lipstick 240 Rose Seri",
+      "selection_reason": "芯を約2mm出して使い、使い始めに芯先を整えられる繰り出し式。口角から輪郭を少しずつ描き足し、青みのあるローズ系の口紅に合わせたい人に向く。芯の扱い方、240の色味、口紅のにじみを防ぐ用途は[ちふれの製品資料](https://www.chifure.co.jp/wp/wp-content/uploads/2019/12/57adff398f6e78fa0655c7ff3da6cce8.pdf)に記載されている。",
+      "sources": [
+        {
+          "brand": "Chifure",
+          "excerpt": "Chifure Lip Liner Lipstick 240 Rose Series\nAbout this item\nColor: 240 rose series\nSize:-\nContent: -- › See more product details\nBrand Chifure\nColor 240 Rose Series\nItem Form lipstick\nFinish Type Semi-Matte\nMaterial Type Free Fragrance Free, Mineral Oil Free, Preservative Free, Silicone Free, Surfactant free\nAge Range (Description) Adult\nSkin Tone All\nCountry/Region Of Origin Japan\nItem Weight 8.6 Grams\nPackage Type Name Main unit See more\nVisit the ちふれ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Chifure Lip Liner Lipstick 240 Rose Series",
+          "url": "https://www.amazon.co.jp/dp/B08DQWWRVG?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Laka (ラカ) ステインリップライナー (＃02スウェードピンク)ㅣ長時間キープㅣ小顔メイクㅣ色移りしにくいㅣ韓国コスメㅣ0.7g",
-      "asin": "B0GKGGSG3V",
-      "brand": "Laka",
+      "amazon_title": "SHEGLAM Cloud Line Blur Lip Liner (Forest Fairy)",
+      "asin": "B0F7XJ73MD",
+      "brand": "SHEGLAM",
+      "discovery_axis_id": "soft_blending",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51csp8VMH9L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/41Ib8An-pcL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GKGGSG3V",
+      "product_id": "AMZ-B0F7XJ73MD",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p5",
-      "search_key": "Laka (ラカ) ステインリップライナー (＃02スウェードピ",
-      "selection_score": 0.3,
-      "selected_variant": "スウェードピンク・0.7g・1本"
+      "review_count": 1166,
+      "search_key": "SHEGLAM Cloud Line Blur Lip Liner (Fores",
+      "selection_reason": "唇の縁をエアブラシ風にぼかす仕上がりが特徴。口紅を塗った後の境目を強い線に見せず、やわらかな輪郭に整えたい人に向く。商品説明には縁のぼかしに加え、グラデーションやグロスの下地にも使えると記載されている。[公式販売ページ](https://m.sheglam.com/en/product/Cloudline-Blur-Lip-Liner-Forest-Fairy-11191989761262400)も確認できる。",
+      "sources": [
+        {
+          "brand": "SHEGLAM",
+          "excerpt": "SHEGLAM Cloud Line Blur Lip Liner (Forest Fairy)\nAbout this item\n【Soft Blur Finish】Airbrush-like soft blurring effect to naturally blend the edges of the lips\nLong Lasting & Smudge Prevention: Does not fade all day and maintains clear lines without feathering\n【Moisture Lip Care Ingredients Included】Keeps lips soft and moisturized while preventing dryness\n[Easy to Use] Can be used for a variety of purposes from highlighting contours to creating gradations, as a base for gloss or lips\n【Animal Test-Free】International Leaping Bunny certification obtained (no animal testing), for those who pursue ethical beauty › See more product details\nBrand SHEGLAM\nColor Forest Fairy\nItem Form Pencil\nFinish Type Matte\nProduct Benefits Hypoallergenic, Moisturizing, Smoothening, Waterproof\nAge Range (Description) Adult\nSkin Tone All\nItem Weight 0.07 Kilograms\nItem dimensions L x W x H 25 x 116 x 17 mm\nSpecial Feature Lightweight, Long Lasting, Portable, Quick Dry, Transfer Proof See more\nVisit the SHEGLAM Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SHEGLAM Cloud Line Blur Lip Liner (Forest Fairy)",
+          "url": "https://www.amazon.co.jp/dp/B0F7XJ73MD?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ＭＡＣ(マック) リップペンシル マホガニー [並行輸入品]",
-      "asin": "B06X42GNV2",
-      "brand": "M・A・C",
+      "amazon_title": "Heart Percent's Dot On Mood Lip Pencil Lip Liner + Lip Base + Shading + Cheek Multi 4 in 1 Lip Pencil, Mouth Liner (21.Rosy Lips|ROSY LIPS)",
+      "asin": "B0DZC3VZB9",
+      "brand": "Heart Percent",
+      "discovery_axis_id": "soft_blending",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/315FtACF0ML._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/615jZicFkdL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B06X42GNV2",
+      "product_id": "AMZ-B0DZC3VZB9",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "リップペンシル リップライナー 落ちにくい 口角ライナー 高密着",
-      "selection_score": 0.3,
-      "selected_variant": "マホガニー・1.45g・1本・並行輸入品"
+      "review_count": 789,
+      "search_key": "Heart Percent 's Dot On Mood Lip Pencil Lip Li",
+      "selection_reason": "輪郭線だけでなくリップベースにも使え、やわらかな質感を唇の曲面に沿ってぼかせる。手持ちの口紅を重ねる前に、唇全体の色をニュートラルなピンクで整えて境目をなじませたい人に向く。21ロージーリップスの色味、リップベース用途、ぼかしやすさは候補の商品説明に記載され、[販売ページ](https://tokyofinemarket.com/en-us/collections/2f0f727b8cc14bffad69180950e9f580/products/3f69c999540044849e43dc1cf8d425e2)も確認できる。",
+      "sources": [
+        {
+          "brand": "Heart Percent",
+          "excerpt": "Heart Percent's Dot On Mood Lip Pencil Lip Liner + Lip Base + Shading + Cheek Multi 4 in 1 Lip Pencil, Mouth Liner (21.Rosy Lips|ROSY LIPS)\nAbout this item\n[21. Rosy Lips] Soft Mood Neutral Pink Light Tone Base Color\n[Overlip Pencil] Color matches skin tone A lip pencil optimized for overlip & lip base, with color shades that take personal color into consideration\n【Easy Smudging/Perfect Adhesion】 Smudge-free blending! Adherent texture The soft texture smoothly merges even on the curves of the lips No Smudge! Drying NO! Corneum Floatation NO! Fits the moment you apply it! Perfect adherence, long-lasting\n[4 in 1 Multi Pencil] Lip Liner + Lip Base + Shading + Blush Natural lip line: 5.5 thickness lip liner Perfect color correction: A custom lip base that corrects the tone of dull lips Natural for different skin tones: shadow shading Like watercolors: stained teak\nCertified vegan, Heart Percent's Lip Pencil Slim is a product that has obtained vegan certification from \"eve VEGAN\", a French organization that considers the environment and sustainability › See more product details\nBrand Heart Percent\nColor 21. Rosy Lips\nItem Form Pencil\nFinish Type Matte\nAge Range (Description) Adult\nNumber of Items 1\nUnit Count 1.0 Count\nManufacturer Heart Percent\nIs heat sensitive? No See more\nVisit the Heart Percent Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Heart Percent's Dot On Mood Lip Pencil Lip Liner + Lip Base + Shading + Cheek Multi 4 in 1 Lip Pencil, Mouth Liner (21.Rosy Lips|ROSY LIPS)",
+          "url": "https://www.amazon.co.jp/dp/B0DZC3VZB9?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "tip_and_application"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0DCFZXFQF",
+            "reason": "口角や唇の山にも当てやすい3mmの細芯と、唇になじむ影色が特徴。ピンクやローズ系の手持ちの口紅に、まず輪郭を少し描き足したい人に向く。02クールピンクの色味、芯の太さ、口紅との組み合わせは[セザンヌ公式](https://www.cezanne.co.jp/lineup/4939553043423/)で確認できる。"
+          },
+          {
+            "asin": "B0C8H7LWJF",
+            "reason": "4.5mmのやや太めの芯で輪郭を描き、付属のフィンガーブラシで線をぼかせる。くっきり線を残すのが不安で、落ち着いたピーチベージュを口紅へなじませたい初心者に向く。芯・ブラシ・03カヤベージュの仕様は[販売ページ](https://voi.0101.co.jp/voi/wsg/wrt-5_mcd-CE016_cpg-815_pno-02_ino-01.html)に記載されている。"
+          }
+        ]
+      },
+      {
+        "axis_id": "precise_outline",
+        "products": [
+          {
+            "asin": "B002G12DVU",
+            "reason": "なめらかな描き心地で、口紅やグロスのにじみを防ぎながら輪郭をくっきり描くリップライナー。赤茶系の口紅を使い、ぼやけた口角から輪郭線をつなぎ直したい人に向く。03のレッドブラウン系という色と用途は[販売ページ](https://sundrug-online.com/products/4971710313963)で確認できる。"
+          },
+          {
+            "asin": "B08DQWWRVG",
+            "reason": "芯を約2mm出して使い、使い始めに芯先を整えられる繰り出し式。口角から輪郭を少しずつ描き足し、青みのあるローズ系の口紅に合わせたい人に向く。芯の扱い方、240の色味、口紅のにじみを防ぐ用途は[ちふれの製品資料](https://www.chifure.co.jp/wp/wp-content/uploads/2019/12/57adff398f6e78fa0655c7ff3da6cce8.pdf)に記載されている。"
+          }
+        ]
+      },
+      {
+        "axis_id": "soft_blending",
+        "products": [
+          {
+            "asin": "B0F7XJ73MD",
+            "reason": "唇の縁をエアブラシ風にぼかす仕上がりが特徴。口紅を塗った後の境目を強い線に見せず、やわらかな輪郭に整えたい人に向く。商品説明には縁のぼかしに加え、グラデーションやグロスの下地にも使えると記載されている。[公式販売ページ](https://m.sheglam.com/en/product/Cloudline-Blur-Lip-Liner-Forest-Fairy-11191989761262400)も確認できる。"
+          },
+          {
+            "asin": "B0DZC3VZB9",
+            "reason": "輪郭線だけでなくリップベースにも使え、やわらかな質感を唇の曲面に沿ってぼかせる。手持ちの口紅を重ねる前に、唇全体の色をニュートラルなピンクで整えて境目をなじませたい人に向く。21ロージーリップスの色味、リップベース用途、ぼかしやすさは候補の商品説明に記載され、[販売ページ](https://tokyofinemarket.com/en-us/collections/2f0f727b8cc14bffad69180950e9f580/products/3f69c999540044849e43dc1cf8d425e2)も確認できる。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 6,
+    "candidate_count": 16,
+    "comparison_axes_covered": [],
+    "content_duplicates_removed": [
+      {
+        "asin": "B0DCFZXFQF",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B0DCFZXFQF",
+        "reason": "same_asin"
+      },
+      {
+        "asin": "B0F7XJ73MD",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B0F7XJ73MD",
+        "reason": "same_asin"
+      }
+    ],
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": [
+      "B0DCFZXFQF",
+      "B0F7XJ73MD"
+    ],
+    "targeted_replacement": true
   },
   "slug": "lip-liner-pencils"
 }
