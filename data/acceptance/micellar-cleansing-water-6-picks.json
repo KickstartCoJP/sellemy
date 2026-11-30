@@ -1,0 +1,112 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "77feeb7fabb4f542b5438ff0205eb973ddc6a877324655255fe80be78b23918c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 26397,
+    "member_binding_revision": 4,
+    "output_tokens": 1207,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 225,
+    "reused_product_qa": true,
+    "session_id": "01a22502-ec36-7380-afa3-b80b04998e0f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9f6212628a136dd8fd8b451ca2c80b2bd0dd8bb709b263ef23b0f3ed092316d2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "identity_key": "Bioderma Sensibio H2O D",
+        "identity_quote": "Bioderma Sensibio H2O D (H2O) 16.9 fl oz (500 ml) Cleansing Water for Sensitive Skin",
+        "reason": "敏感肌向けの拭き取り式クレンジングウォーターとして識別できる。コットンで拭き取る使い方と洗い流し不要の掲載情報があり、定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "identity_key": "Chacott Cleansing Water Pump Type",
+        "identity_quote": "Chacott Cleansing Water, Pump Type, All-in-One Type, 16.9 fl oz (500 ml)",
+        "reason": "ポンプ式のクレンジングウォーターとして識別できる。コットンに含ませて目元のメイクを拭き取る使い方が掲載されており、日常使いの候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wash_step",
+            "quote": "No need for a separate face wash"
+          }
+        ],
+        "identity_key": "SISI I'm Your Hero Balancer",
+        "identity_quote": "SISI I'm Your Hero Balancer (Rosemary Scent) Cleansing Water",
+        "reason": "ローズマリーの香りのクレンジングウォーターとして識別できる。別の洗顔が不要という掲載情報が、洗顔工程を減らしたい用途に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wash_step",
+            "quote": "After wiping off makeup, you can go straight to bed"
+          }
+        ],
+        "identity_key": "Bioderma Hydrabio H2O",
+        "identity_quote": "Bioderma (Bioderma) Hydrabio H2O (H2O) 100mL Cleansing Water for Dry Skin",
+        "reason": "p1のSensibioとは異なるHydrabio系列として識別できる。メイクを拭き取った後に洗顔工程を増やさない使い方が掲載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "eye_makeup",
+            "quote": "stubborn makeup around the eyes and mouth, such as waterproof mascara and lipstick"
+          }
+        ],
+        "identity_key": "Hanaji Cleansing Water",
+        "identity_quote": "Hanaji Cleansing Water, 12.8 fl oz (380 ml) x 2 Bottles, Wipe-Up",
+        "reason": "掲載タイトルで識別できるクレンジングウォーター。2本セットという販売数量を別商品の根拠にはしていない。目元と口元のメイクに関する掲載情報が、この紹介切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "eye_makeup",
+            "quote": "it can be used on the eye and mouth areas where irritation is a concern"
+          }
+        ],
+        "identity_key": "Canadel All-in-One Cleansing Water",
+        "identity_quote": "Pleasure Canadel All-in-One Cleansing Water, 4.1 fl oz (148 ml)",
+        "reason": "クレンジングウォーターとして識別できる。ポイントメイクと目元・口元への使用に関する掲載情報が、一本で使いたいという切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。掲載タイトルと商品説明から6商品をそれぞれ識別でき、3つの紹介切り口に各2商品が適合する。p1とp4は同一ブランドだが、掲載タイトルではSensibioとHydrabioという異なる系列であり、同一商品の色・容量違いを示す根拠はない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
