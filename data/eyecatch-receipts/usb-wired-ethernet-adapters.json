@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 341,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 341
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1713
-  },
-  "generated_at": "2026-10-09T03:54:20.846704+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-30T21:52:07.330044+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "d1701597c561228ac8f08041bb5e514b4088f00bb3412b9d6897b14e05cc0444",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-usb-wired-ethernet-adapters-bbe9e0a5d5fd33cb",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "bbe9e0a5d5fd33cbe3e5105cb9c287bd866f568a5b5691ff55e4f3ee4d16f464",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "617d17e3bf4edc91e880fb32a47665b9b8419253018b6ee1baeb14156c7f32fa",
+  "member_binding_revision": 32,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 83.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T06-50-30-01a22e70-20af-7db0-91a3-c95715d22177.jsonl",
+      "used_percent": 17.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 86,
-    "selected_route": "openai_api",
+    "remaining_percent": 83.0,
+    "roll": 43,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T03:54:20.847487+00:00",
+  "routing_recorded_at": "2026-11-30T21:52:07.331101+00:00",
+  "summary": "ノートPCの端子、USB有線LANアダプター、LANケーブルの接続を一場面で表現。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22e6e-db4b-7e51-bfd8-bec332cbe385",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 154496,
+    "input_tokens": 160275,
+    "output_tokens": 713,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 160988,
+    "uncached_input_tokens": 5779
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial desk close-up",
+  "visual_qa": {
+    "image_sha256": "617d17e3bf4edc91e880fb32a47665b9b8419253018b6ee1baeb14156c7f32fa",
+    "model": "gpt-6-sol",
+    "reason": "ノートPCにUSB有線LANアダプターとLANケーブルが接続されており、手や機器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
