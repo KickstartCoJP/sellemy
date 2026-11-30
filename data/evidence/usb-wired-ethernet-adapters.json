@@ -4,138 +4,364 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "host_connection",
+      "id": "popular",
       "keywords": [
-        "USB-A",
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "desk_multigig",
+      "keywords": [
+        "2.5GbE",
+        "USB端子の規格",
+        "NAS",
+        "据え置き利用"
+      ],
+      "label": "自宅の作業机でNASなどへの大容量転送を見据える"
+    },
+    {
+      "id": "mobile_wired_access",
+      "keywords": [
+        "携帯性",
+        "ケーブル形状",
         "USB-C",
-        "USB規格",
-        "ケーブル長"
+        "外出先の有線LAN"
       ],
-      "label": "パソコン側の端子とUSB規格"
-    },
-    {
-      "id": "ethernet_conditions",
-      "keywords": [
-        "対応通信規格",
-        "LANポート",
-        "ケーブル要件",
-        "接続先の規格"
-      ],
-      "label": "LAN側の規格と接続条件"
-    },
-    {
-      "id": "os_and_setup",
-      "keywords": [
-        "対応OS",
-        "OSバージョン",
-        "ドライバー",
-        "設定手順"
-      ],
-      "label": "対応OSと導入手順"
+      "label": "出先でLANポートのないノートPCを有線接続する"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/usb-wired-ethernet-adapters/usb-wired-ethernet-adapters.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "e74548f79a8914a9f3bd55001988e27033a2b904601f84146fe09bb189c1d740",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 26164,
+      "member_binding_revision": 4,
+      "output_tokens": 1632,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 516,
+      "session_id": "01a22d12-8f82-7462-af39-36f14a171b15",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "Buffalo LUA6-U3-AGTE-NBK",
+          "identity_quote": "Buffalo LUA6-U3-AGTE-NBK",
+          "reason": "型番で識別できるUSB Type-A接続の有線LANアダプター。掲載情報には1000Mbps、約26g、通信状態を示すLEDの記載があり、基本的な有線接続を求める読者に紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "TP-Link Wired LAN Adapter Gigabit Ethernet Compatible with Nintendo Switch/Windows/Linux/macOS UE306",
+          "identity_quote": "TP-Link Wired LAN Adapter Gigabit Ethernet Compatible with Nintendo Switch/Windows/Linux/macOS UE306",
+          "reason": "UE306として識別できる有線LANアダプター。掲載情報にはUSB 3.0、最大1000Mbps、折りたたみ式との記載があり、p1とは別の商品として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "desk_multigig",
+              "quote": "Supports network speeds of 10Mbps, 1000Mbps, 2500Mbps Backwards compatible with existing Gigabit LAN environments as well as 2.5GbE environments"
+            }
+          ],
+          "identity_key": "Belkin USB-C Wired LAN Adapter",
+          "identity_quote": "Belkin USB-C Wired LAN Adapter",
+          "reason": "BelkinのUSB-C接続有線LANアダプター。掲載情報に2.5Gbps対応と既存のギガビットLAN環境への対応が明記され、作業机での大容量転送を見据える切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "desk_multigig",
+              "quote": "To achieve up to 5000Mbps (5Gbps), the USB-C port supports USB 3.2 Gen 2 (10Gbps) or higher, use Cat6 or higher (recommended Cat6a), install the latest Realtek USB 5G Ethernet Controller (RTL8157) drivers, and a network environment that supports 5Gbps"
+            }
+          ],
+          "identity_key": "Cable Matters USB-C 5GbE LAN Adapter",
+          "identity_quote": "Cable Matters USB-C 5GbE LAN Adapter",
+          "reason": "5GbE対応のUSB-C有線LANアダプターとして識別できる。掲載情報には最大速度を使うためのUSB端子、ネットワーク、LANケーブル、ドライバーの条件があり、5GbE環境を整える用途に沿って紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "mobile_wired_access",
+              "quote": "Ready to use right out of the box No external power adapter is required\nCompact size and lightweight aluminum housing make it convenient to carry around"
+            }
+          ],
+          "identity_key": "Amazon Basic USB 3.1 Type-C to RJ45 Gigabit Aluminum Ethernet Adapter",
+          "identity_quote": "Amazon Basic USB 3.1 Type-C to RJ45 Gigabit Aluminum Ethernet Adapter",
+          "reason": "USB-CからRJ45へ変換するギガビット対応品として識別できる。掲載情報には外部電源アダプターが不要な小型の製品とあり、外出先での有線接続という切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "mobile_wired_access",
+              "quote": "A LAN adapter that converts USB-C / Thunderbolt 3 port on your laptop or tablet to a wired Gigabit LAN."
+            },
+            {
+              "axis_id": "mobile_wired_access",
+              "quote": "Uses a durable nylon (braided) cable and an aluminum case with high heat dissipation."
+            }
+          ],
+          "identity_key": "ICZI USB-C LAN Wired LAN Adapter",
+          "identity_quote": "ICZI USB-C LAN Wired LAN Adapter",
+          "reason": "ICZIのUSB-C有線LANアダプターとして識別できる。掲載情報にはギガビットLANへの変換と編み込みケーブルの記載があり、持ち歩いて使う切り口に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "確認済みの商品掲載情報により、6商品はいずれも有線LANアダプターとして識別でき、担当する紹介切り口に沿って個別に紹介できる。明白な重複や対象外の商品はない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
-    {
-      "amazon_title": "UGREEN USB C 有線LANアダプター 6-in-1 LAN ハブ LANポート付き RJ45 ギガビットイーサネット USB-Cポート拡張",
-      "asin": "B0D1XLP7T5",
-      "brand": "UGREEN",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61QWEFzrV7L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "ethernet_conditions",
-        "host_connection"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0D1XLP7T5",
-      "ref": "p1",
-      "search_key": "UGREEN USB C 有線LANアダプター 6-in-1 L",
-      "selection_score": 0.67,
-      "selected_variant": "グレー／USB C LAN ハブ"
-    },
-    {
-      "amazon_title": "USB C 有線LANアダプター 6-in-1 (USB-C 3.2+USB-A 3.2 拡張) 2500Mbps LAN ハブ",
-      "asin": "B0HCNHJFF6",
-      "brand": "YERENN",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51glht4MCeL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "host_connection"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0HCNHJFF6",
-      "ref": "p2",
-      "search_key": "USB C 有線LANアダプター 6-in-1 (USB-C 3",
-      "selection_score": 0.31,
-      "selected_variant": "グレー／USB3.2+2500MbpsLAN"
-    },
-    {
-      "amazon_title": "Acer USB C 有線LANアダプター 6-in-1 タイプC ハブ 10Gbps USB-A & USB-C LAN 1000Mbps",
-      "asin": "B0H981R9GT",
-      "brand": "Acer",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71c-VWW87BL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0H981R9GT",
-      "ref": "p3",
-      "search_key": "Recycled Claim Standard Blended",
-      "selection_score": 0.31,
-      "selected_variant": "スペースグレー／6-in-1 1000Mbps"
-    },
-    {
-      "amazon_title": "Cable Matters USB-C 5GbE LANアダプター 5Gbps有線LAN タイプC",
-      "asin": "B0D3FM7Z4L",
-      "brand": "Cable Matters",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/718tDSk1yjL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "host_connection"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0D3FM7Z4L",
-      "ref": "p4",
-      "search_key": "USB-C 10Gbps LANアダプター 10GbE対応 US",
-      "selection_score": 0.31,
-      "selected_variant": "グレー／5GbE"
-    },
     {
       "amazon_title": "バッファロー 有線LANアダプター Giga Type-A USB3.2(Gen1)対応 ブラック LUA6-U3-AGTE-NBK",
       "asin": "B0GFNDZR6X",
-      "brand": "バッファロー",
+      "brand": "BUFFALO",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/518-kEk6hCL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/518-kEk6hCL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B0GFNDZR6X",
-      "ref": "p5",
-      "search_key": "バッファロー 有線LANアダプター Giga Type-A US",
-      "selection_score": 0.31,
-      "selected_variant": "ブラック／2026年モデル／USB Type-A"
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p1",
+      "review_count": 178,
+      "search_key": "BUFFALO バッファロー 有線LANアダプター Giga Type-A US",
+      "selection_reason": "USB Type-A端子のあるノートPCで、まず有線LANを使えるようにしたい人向け。商品説明ではUSB 3.2 Gen 1接続、最大1GbpsのLAN、ドライバーを別途インストールせずに使える対応環境を案内している。約26gの本体とLAN端子部の通信状態LEDは、持ち歩き先で接続を確かめたい場面にも合う。",
+      "sources": [
+        {
+          "brand": "BUFFALO",
+          "excerpt": "Buffalo LUA6-U3-AGTE-NBK Giga Type-A Wired LAN Adapter for USB 3.2 (Gen1\nAbout this item\nGiga Compatible Type-A Connection LAN Adapter: This LAN adapter can be connected to a USB Type-A port on PCs or gaming consoles without LAN port, and can be connected via wired LAN With 1000Mbps high-speed & stable communication, important web conferences are less likely to be interrupted and more secure ※The stated transfer speed is the standard value\n【Nintendo Switch operability confirmed】Compared to wireless LAN, where communication speed may be affected by the environment and surrounding devices, wired LAN allows for more stable communication, making online battles more enjoyable\n【Easy Setup with Just Plugging In】Since no installer is required, it can be immediately used by simply plugging it into various devices such as Windows, Mac, and Nintendo Switch Compatible with Windows 10 or later, macOS 13 or later For Windows, you can download the latest drivers by running Windows Update after connecting\n【Portable and compact design】Weighing only 26g The compact design fits in the palm of your hand, so it won't be bulky even when traveling or on business trips\n【LED lamp shows communication status at a glance】Since an LED lamp is installed in the LAN port connection part, the communication status can be seen at a glance\n【Amazon Exclusive】Includes wallpaper download › See more product details\nBrand BUFFALO\nHardware Interface USB 3.2 Gen 1\nColor Black\nCompatible Devices Desktop, Game Console, Laptop\nProduct Dimensions 6.8L x 2.6W x 1.5H cm\nData Link Protocol USB\nData Transfer Rate 1000 Megabits Per Second\nItem Weight 26 Grams\nNumber of Packs 1\nCompatible Operating System Family Windows See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Buffalo LUA6-U3-AGTE-NBK Giga Type-A Wired LAN Adapter for USB 3.2 (Gen1",
+          "url": "https://www.amazon.co.jp/dp/B0GFNDZR6X?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "バッファロー 有線LANアダプター Giga Type-C USB3.2(Gen1)対応 ブラック LUA6-U3-CGTE-NBK",
-      "asin": "B0GFMXZ3L3",
-      "brand": "バッファロー",
+      "amazon_title": "TP-Link 有線LANアダプタ ギガビット イーサネット Nintendo Switch/windows/Linux/macOS 対応 UE306",
+      "asin": "B09FDRMZ73",
+      "brand": "TP-Link",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51nRjed3QnL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61FfornmFFL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GFMXZ3L3",
+      "product_id": "AMZ-B09FDRMZ73",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 4811,
+      "search_key": "TP-Link 有線LANアダプタ ギガビット イーサネット Nintendo",
+      "selection_reason": "USB Type-A端子を使い、出張先ではアダプターを小さく収納したい人向け。UE306は折りたたみ式で、USB 3.0接続と最大1Gbpsの有線LANに対応する。商品説明にはWindows、Linux、Nintendo Switchへの対応も記載されており、ノートPC以外にも使う予定がある人が端子と対応機器を照合しやすい。",
+      "sources": [
+        {
+          "brand": "TP-Link",
+          "excerpt": "TP-Link Wired LAN Adapter Gigabit Ethernet Compatible with Nintendo Switch/Windows/Linux/macOS UE306\nAbout this item\n[Features] Allows you to connect to a wired network via USB USB 3.0 compatible Compatible with Nintendo Switch\n[USB 3.0 Compatible] Compatible with the latest USB 3.0 standard\nGigabit Wired LAN Port: Equipped with a Gigabit port that supports standard values up to 1,000 Mbps\n[Compact Design] Foldable and easy to carry\nCompatible Devices: Compatible with Windows 10/8.1, Linux, Nintendo Switch › See more product details\nCompatible Devices Gaming Console\nColor Black\nItem dimensions L x W x H 18.3 x 8.5 x 1.8 cm\nBrand TP-Link\nItem Weight 30 Grams\nVisit the TP-Link Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TP-Link Wired LAN Adapter Gigabit Ethernet Compatible with Nintendo Switch/Windows/Linux/macOS UE306",
+          "url": "https://www.amazon.co.jp/dp/B09FDRMZ73",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Belkin USB-C Wired LAN Adapter, Supports 2.5Gbps, USB-IF Certified",
+      "asin": "B0BMQRTWHC",
+      "brand": "Belkin",
+      "discovery_axis_id": "desk_multigig",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61XOZHgKwLL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0BMQRTWHC",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p3",
+      "review_count": 880,
+      "search_key": "Belkin USB-C Wired LAN Adapter, Support",
+      "selection_reason": "USB-C端子のあるノートPCを、2.5GbE対応の宅内ネットワークにつないで大きなファイルを扱いたい人向け。最大2.5Gbpsの有線LANに対応し、既存の1GbE環境でも使えると商品説明にある。USB-IF認証と約90mmの一体型ケーブルも、作業机に置く機器として選ぶ際の具体的な判断材料になる。",
+      "sources": [
+        {
+          "brand": "Belkin",
+          "excerpt": "Belkin USB-C Wired LAN Adapter, Supports 2.5Gbps, USB-IF Certified\nAbout this item\n【USB-C 2.5Gbps Wired LAN Adapter】 Allows 2.5Gbps wired LAN connection to laptops and tablets with USB-C ports. Supports high-speed communication up to 2.5x of 1GbE, ideal for online gaming, watching videos, web conferencing, streaming, high-capacity data transfer\n【Broad Network Compatible】Supports network speeds of 10Mbps, 1000Mbps, 2500Mbps Backwards compatible with existing Gigabit LAN environments as well as 2.5GbE environments, supporting stable communication according to the network environment in use\nUSB-IF Certified, Safe to Use: This certified model has undergone testing based on USB-IF standards. Supports a stable connection with USB-C enabled devices, so you can use it with peace of mind during daily business work, remote work, online conferencing, video streaming, etc\nCompact Design + Integrated Cable: Lightweight and compact design allows you to carry it in your bag or pouch. Comes with an integrated cable of approximately 3.5 inches (90 mm), making it easy to set up in a variety of locations, such as on the go, on business trips, hotels, offices,\nEquipped with LED indicator, check connection status at a glance: The main unit is equipped with an LED indicator so you can easily check the connection status of wired LAN › See more product details\nBrand Belkin\nHardware Interface USB Type C\nColor Black\nCompatible Devices Desktop, Tablet\nProduct Dimensions 6.8L x 3W x 1.7H cm\nData Link Protocol Ethernet\nData Transfer Rate 2500 Megabits Per Second\nItem Weight 60 Grams\nNumber of Packs 1\nUnit Count 1.0 Count See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Belkin USB-C Wired LAN Adapter, Supports 2.5Gbps, USB-IF Certified",
+          "url": "https://www.amazon.co.jp/dp/B0BMQRTWHC?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Cable Matters USB-C 5GbE LAN Adapter 5Gbps Wired LAN Type C",
+      "asin": "B0D3FM7Z4L",
+      "brand": "Cable Matters",
+      "discovery_axis_id": "desk_multigig",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/718tDSk1yjL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0D3FM7Z4L",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 407,
+      "search_key": "Cable Matters USB-C 5GbE LAN Adapter 5Gbps Wir",
+      "selection_reason": "NASなどへの大容量転送に向けて5GbE環境を組む人向け。最大5Gbpsで使う条件として、商品説明はUSB-C側のUSB 3.2 Gen 2以上、5Gbps対応ネットワーク、Cat6以上のLANケーブル、最新のRTL8157ドライバーを明記している。手元のPCと宅内機器がその条件を満たすか確認して選べる。",
+      "sources": [
+        {
+          "brand": "Cable Matters",
+          "excerpt": "Cable Matters USB-C 5GbE LAN Adapter 5Gbps Wired LAN Type C\nAbout this item\n【Maximum Speed Usage Required】To achieve up to 5000Mbps (5Gbps), the USB-C port supports USB 3.2 Gen 2 (10Gbps) or higher, use Cat6 or higher (recommended Cat6a), install the latest Realtek USB 5G Ethernet Controller (RTL8157) drivers, and a network environment that supports 5Gbps\n【Super High Speed 5Gbps Wired LAN Adapter】The USB C LAN converter adapter allows you to achieve ultra-fast wired network connections up to 5000Mbps (5Gbps). Ideal for UHD/8K/4K streaming, online gaming, transferring large files, eliminating Wi-Fi delays and bottlenecks, providing a stable and fast internet experience\nHigh Performance Chip & Stable Communication: This Type-C LAN adapter (USB LAN conversion adapter 5 gbps) uses a high-performance chipset that reduces heat generation and power consumption. Provides a more stable connection than Wi-Fi and improves communication reliability. Provides smooth online conference and file sync\n【Robust Design and Excellent Heat Dissipation】This 5Gbps wired LAN adapter adopts durable aluminum housing and flexible high strength braided cable. Resistant to wear and tear, safe to carry. In addition, it has excellent heat dissipation and maintains stable operation even after long periods of use\n【EASY SETUP AND OPTIMAL PERFORMANCE】Support plug and play, just connect the 5Gbps LAN adapter USB C to automatically recognize on most OS and ready to use. Provides stable wired connection. We recommend installing the latest Realtek USB 5G Ethernet Controller (RTL8157) drivers for maximum speed and stability (especially required for older OS and some Linux environments) › See more product details\nBrand Cable Matters\nHardware Interface Ethernet, USB Type C\nColor gray\nCompatible Devices Laptop, Desktop, Tablet\nData Link Protocol Ethernet\nData Transfer Rate 5 Gigabits Per Second\nItem Weight 0.04 Kilograms\nNumber of Packs 1\nUnit Count 1.0 Count\nUPC 810115185765 See more\nVisit the Cable Matters Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Cable Matters USB-C 5GbE LAN Adapter 5Gbps Wired LAN Type C",
+          "url": "https://www.amazon.co.jp/dp/B0D3FM7Z4L?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Amazonベーシック イーサネットアダプター USB3.1 Type-C - RJ45 ギガビット アルミニウム製 5.2×2.1×1.5cm グレー",
+      "asin": "B08989MYQ2",
+      "brand": "Amazon Basics",
+      "discovery_axis_id": "mobile_wired_access",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61fwpiCiOIL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B08989MYQ2",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 3454,
+      "search_key": "Amazon Basics Amazonベーシック イーサネットアダプター USB3.1 T",
+      "selection_reason": "USB-C端子のあるノートPCを訪問先のLANケーブルにつなぐため、荷物を小さくまとめたい人向け。本体は約5.3×2.1×1.5cmのアルミ製で、USB-CをRJ45の最大1Gbps有線LAN端子に変換する。外部電源アダプターが不要と商品説明にあり、持参する機器を増やさず接続できる。",
+      "sources": [
+        {
+          "brand": "Amazon Basics",
+          "excerpt": "Amazon Basic USB 3.1 Type-C to RJ45 Gigabit Aluminum Ethernet Adapter 5.2x2.1x1.5cm Gray\nAbout this item\nAdapter for converting a USB 3.1 Type-C port to an RJ45 Gigabit Ethernet port\nThe Ethernet port supports bandwidths of 10M/100M/1000M Provides immediate internet connection to the host\nUSB-C input allows for reversible plug-in Provides compatibility with computers and devices Compatible with Nintendo Switch\nReady to use right out of the box No external power adapter is required\nCompact size and lightweight aluminum housing make it convenient to carry around › See more product details\nCompatible Devices Desktop\nConnector Type RJ45\nColor gray\nItem dimensions L x W x H 5.3 x 2.1 x 1.5 cm\nBrand Amazon Basics\nVisit the Amazonベーシック(Amazon Basics) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Amazon Basic USB 3.1 Type-C to RJ45 Gigabit Aluminum Ethernet Adapter 5.2x2.1x1.5cm Gray",
+          "url": "https://www.amazon.co.jp/dp/B08989MYQ2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ICZI USB-C LAN 有線LANアダプター 1000Mbps高速 編み糸 Type-C to RJ45 ギガビットイーサネット Thunderbolt4/3搭載 iPhone15/MacBook/iPad/Switchなど幅広く対応",
+      "asin": "B0FX3KXZFM",
+      "brand": "ICZI",
+      "discovery_axis_id": "mobile_wired_access",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71+sHOAwicL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0FX3KXZFM",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p6",
-      "search_key": "バッファロー 有線LANアダプター Giga Type-C US",
-      "selection_score": 0.31,
-      "selected_variant": "ブラック／2026年モデル／USB Type-C"
+      "review_count": 1189,
+      "search_key": "ICZI USB-C LAN 有線LANアダプター 1000Mbps高速",
+      "selection_reason": "USB-CまたはThunderbolt 3端子のノートPCを持ち歩き、出先でLANケーブルを接続する人向け。最大1Gbpsの有線LANに対応し、ナイロン編みのケーブルとアルミ製の筐体を採用している。バッグから出し入れしてケーブルを取り回す使い方に、商品説明にある素材と端子構成が合う。",
+      "sources": [
+        {
+          "brand": "ICZI",
+          "excerpt": "ICZI USB-C LAN Wired LAN Adapter, 1000 Mbps High Speed Braided Thread, Type-C to RJ45, Gigabit Ethernet, Equipped with Thunderbolt 4/3, Compatible with a Wide Range of iPhone 15/MacBook/iPad/Switch, and More\nAbout this item\n【USB Type-C Wired LAN Adapter】 We are a qualified bill provider. A LAN adapter that converts USB-C / Thunderbolt 3 port on your laptop or tablet to a wired Gigabit LAN. Achieve fast and reliable wired connections without worrying about Wi-Fi instabilities or speed restrictions\nUltra High Speed Gigabit Communication: Compatible with USB 3.0 standards, delivering a transmission speed of up to 1000 Mbps. For transferring large files and streaming high-definition videos. Stable communication for online meetings and games\n【WIDE COMPATIBILITY & EASY CONNECTION】 Compatible with a variety of devices including MacBook series, iPad Pro, Windows laptops, game consoles (Switch), smartphones (iPhone 15 Pro Max, etc). Uses a high-performance chip that automatically recognizes just by connecting to a dedicated driver (Mac OS/Windows 10/Chrome OS)\nDurable Design and Compact: Uses a durable nylon (braided) cable and an aluminum case with high heat dissipation. Durable for long term use, tangle free, easy to carry\nAll products come with a 24-month long-term warranty. Safe to use › See more product details\nBrand ICZI\nHardware Interface Ethernet, USB Type C\nColor gray\nCompatible Devices Game Console, Laptop, Smartphone, Tablet, iMac\nData Link Protocol Ethernet, Gigabit Ethernet\nData Transfer Rate 1000 Megabits Per Second\nCompatible Operating System Family MacOS\nNumber of Items 1\nManufacturer ICZI See more\nVisit the ICZI Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ICZI USB-C LAN Wired LAN Adapter, 1000 Mbps High Speed Braided Thread, Type-C to RJ45, Gigabit Ethernet, Equipped with Thunderbolt 4/3, Compatible with a Wide Range of iPhone 15/MacBook/iPad/Switch, and More",
+          "url": "https://www.amazon.co.jp/dp/B0FX3KXZFM",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0GFNDZR6X",
+            "reason": "USB Type-A端子のあるノートPCで、まず有線LANを使えるようにしたい人向け。商品説明ではUSB 3.2 Gen 1接続、最大1GbpsのLAN、ドライバーを別途インストールせずに使える対応環境を案内している。約26gの本体とLAN端子部の通信状態LEDは、持ち歩き先で接続を確かめたい場面にも合う。"
+          },
+          {
+            "asin": "B09FDRMZ73",
+            "reason": "USB Type-A端子を使い、出張先ではアダプターを小さく収納したい人向け。UE306は折りたたみ式で、USB 3.0接続と最大1Gbpsの有線LANに対応する。商品説明にはWindows、Linux、Nintendo Switchへの対応も記載されており、ノートPC以外にも使う予定がある人が端子と対応機器を照合しやすい。"
+          }
+        ]
+      },
+      {
+        "axis_id": "desk_multigig",
+        "products": [
+          {
+            "asin": "B0BMQRTWHC",
+            "reason": "USB-C端子のあるノートPCを、2.5GbE対応の宅内ネットワークにつないで大きなファイルを扱いたい人向け。最大2.5Gbpsの有線LANに対応し、既存の1GbE環境でも使えると商品説明にある。USB-IF認証と約90mmの一体型ケーブルも、作業机に置く機器として選ぶ際の具体的な判断材料になる。"
+          },
+          {
+            "asin": "B0D3FM7Z4L",
+            "reason": "NASなどへの大容量転送に向けて5GbE環境を組む人向け。最大5Gbpsで使う条件として、商品説明はUSB-C側のUSB 3.2 Gen 2以上、5Gbps対応ネットワーク、Cat6以上のLANケーブル、最新のRTL8157ドライバーを明記している。手元のPCと宅内機器がその条件を満たすか確認して選べる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "mobile_wired_access",
+        "products": [
+          {
+            "asin": "B08989MYQ2",
+            "reason": "USB-C端子のあるノートPCを訪問先のLANケーブルにつなぐため、荷物を小さくまとめたい人向け。本体は約5.3×2.1×1.5cmのアルミ製で、USB-CをRJ45の最大1Gbps有線LAN端子に変換する。外部電源アダプターが不要と商品説明にあり、持参する機器を増やさず接続できる。"
+          },
+          {
+            "asin": "B0FX3KXZFM",
+            "reason": "USB-CまたはThunderbolt 3端子のノートPCを持ち歩き、出先でLANケーブルを接続する人向け。最大1Gbpsの有線LANに対応し、ナイロン編みのケーブルとアルミ製の筐体を採用している。バッグから出し入れしてケーブルを取り回す使い方に、商品説明にある素材と端子構成が合う。"
+          }
+        ]
+      }
+    ],
+    "brand_count": 6,
+    "candidate_count": 24,
     "comparison_axes_covered": [
-      "ethernet_conditions",
-      "host_connection"
+      "desk_multigig",
+      "mobile_wired_access"
     ],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "usb-wired-ethernet-adapters"
 }
