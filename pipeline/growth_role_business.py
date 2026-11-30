@@ -521,7 +521,8 @@ def _parse_porcelain_paths(output: str) -> set[str]:
 def _publish(slug: str, category: str, *, update: bool = False) -> str:
     payload = json.loads((ROOT / 'data' / 'payloads' / f'{slug}.json').read_text())
     evidence = json.loads((ROOT / 'data' / 'evidence' / f'{slug}.json').read_text())
-    require_chat_publish_approval(read_artifact(slug, 'chat-publish-approval.json'), payload=payload, evidence=evidence)
+    from unified_article_review import publication_review
+    approved = publication_review(slug, payload=payload, evidence=evidence)
     expected = _expected_update_paths(slug, category) if update else _expected_publish_paths(slug, category)
     changed = _parse_porcelain_paths(subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=all'], cwd=ROOT, text=True))
     article_file = f'article/{category}/{slug}.html'
@@ -534,9 +535,8 @@ def _publish(slug: str, category: str, *, update: bool = False) -> str:
     head = _git('rev-parse', 'HEAD')
     from article_release import ArticleReleaseError, release
     try:
-        approved = read_artifact(slug, 'chat-publish-approval.json', {}) or {}
         if approved.get('reviewer_role') == 'coo':
-            require_chat_publish_approval(approved, payload=payload, evidence=evidence)
+            publication_review(slug, payload=payload, evidence=evidence)
             deployed_commit = release(ROOT, slug, head, reviewer_role='coo')
         else:
             deployed_commit = release(ROOT, slug, head)
@@ -635,10 +635,18 @@ def _existing_publish_commit(slug: str, category: str) -> str | None:
         require_publishing_enabled(ROOT)
         payload = json.loads((ROOT / 'data' / 'payloads' / f'{slug}.json').read_text())
         evidence = json.loads((ROOT / 'data' / 'evidence' / f'{slug}.json').read_text())
-        require_acceptance(payload, evidence, load_receipt(ROOT, slug))
+        from unified_article_review import publication_review, uses_shared_review
+        shared = uses_shared_review(slug)
+        if shared:
+            approved = publication_review(slug, payload=payload, evidence=evidence)
+        else:
+            require_acceptance(payload, evidence, load_receipt(ROOT, slug))
         from article_release import ArticleReleaseError, release
         try:
-            deployed_commit = release(ROOT, slug, commit)
+            if shared and approved.get('reviewer_role') == 'coo':
+                deployed_commit = release(ROOT, slug, commit, reviewer_role='coo')
+            else:
+                deployed_commit = release(ROOT, slug, commit)
             verify_production_deploy(slug, category, deployed_commit)
             return deployed_commit
         except (ArticleReleaseError, ProductionDeployError):
@@ -661,11 +669,12 @@ def _reconcile_already_published_jobs() -> list[str]:
         if row.get('published_commit'):
             continue
         slug = row['slug']; category = row['category']
-        approval = read_artifact(slug, 'chat-publish-approval.json', {}) or {}
         payload = read_artifact(slug, 'payload.json', {}) or {}
         evidence = read_artifact(slug, 'evidence.json', {}) or {}
-        from chat_publish_approval import approval_issues
-        if approval_issues(approval, payload=payload, evidence=evidence):
+        from unified_article_review import publication_review
+        try:
+            publication_review(slug, payload=payload, evidence=evidence)
+        except ValueError:
             continue
         commit = _existing_publish_commit(slug, category)
         if commit:

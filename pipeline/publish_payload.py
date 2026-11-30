@@ -319,10 +319,10 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
         qa = run_qa(rendered, payload, evidence, acceptance=acceptance)
         return {'slug': slug, 'review_findings': [repr(f) for f in findings], 'qa': qa, 'applied': False}
     from growth_recovery import read_artifact, load_job
-    from chat_publish_approval import require_chat_publish_approval
+    from unified_article_review import publication_review
     if load_job(slug).get('current_stage') != 'PUBLISH_PENDING':
         raise RuntimeError('article is not pending publication')
-    require_chat_publish_approval(read_artifact(slug, 'chat-publish-approval.json'), payload=payload, evidence=evidence)
+    publication_review(slug, payload=payload, evidence=evidence)
     eyecatch_path = ROOT / 'img' / slug / f'{slug}.png'
     _require_article_eyecatch(eyecatch_path)
     rendered = render_article(payload, evidence, related_features=article_related_features(slug), validate=False)

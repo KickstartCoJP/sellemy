@@ -4,6 +4,7 @@ import json
 import hashlib
 import os
 import shutil
+import sys
 import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -269,9 +270,22 @@ def recover_legacy_failed_jobs() -> list[str]:
 
 
 def eligible_job(*, now: datetime | None = None, lane: str | None = None) -> dict | None:
-    current = now or utcnow()
     eligible = []
-    for row in all_jobs():
+    rows = all_jobs()
+    if any(row.get('status') == 'ACTIVE' and row.get('current_stage') in
+           {'COO_REVIEW_PENDING', 'CEO_REVIEW_PENDING'} for row in rows):
+        from unified_article_review import reconcile_pending
+        try:
+            recovered = reconcile_pending(rows, register_missing=False)
+        except Exception as exc:
+            print(f'Shared article decision recovery unavailable: {exc}', file=sys.stderr)
+        else:
+            for item in recovered['errors']:
+                print(f"Shared article decision recovery failed for {item['slug']}: {item['error']}", file=sys.stderr)
+            if recovered['applied']:
+                rows = all_jobs()
+    current = now or utcnow()
+    for row in rows:
         if row.get('status') in TERMINAL_STATUSES:
             continue
         if lane == 'publication' and row.get('current_stage') != 'PUBLISH_PENDING':
@@ -321,8 +335,14 @@ def _backoff(stage: str, attempt: int, failure_class: str) -> timedelta:
     return timedelta(minutes=minutes)
 
 
-def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: dict | None = None) -> dict:
+def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: dict | None = None,
+              resume_review_id: str | None = None, expected_review_stage: str | None = None) -> dict:
     state = load_job(slug)
+    if resume_review_id is not None:
+        if (not resume_review_id.startswith('unified:') or state.get('status')!='ACTIVE'
+            or state.get('current_stage')!=expected_review_stage or state.get('review_id') not in (None,resume_review_id)):
+            raise ValueError('review binding changed before stage continuation')
+        state['review_id'] = resume_review_id
     state['current_stage'] = stage
     state['status'] = 'ACTIVE'
     state['next_retry_at'] = _iso()
@@ -610,8 +630,8 @@ def materialize_for_publish(slug: str, repo: Path = ROOT) -> None:
     payload = read_artifact(slug, 'payload.json')
     if not isinstance(evidence, dict) or not isinstance(payload, dict):
         raise RuntimeError(f'recovery artifacts incomplete for publish: {slug}')
-    from chat_publish_approval import require_chat_publish_approval
-    require_chat_publish_approval(read_artifact(slug, 'chat-publish-approval.json'), payload=payload, evidence=evidence)
+    from unified_article_review import publication_review
+    publication_review(slug, payload=payload, evidence=evidence)
     # QA artifacts are retained as historical data, not release authorization.
     acceptance = read_artifact(slug, 'acceptance.json', {}) or {}
     image = job_dir(slug) / 'eyecatch.png'
