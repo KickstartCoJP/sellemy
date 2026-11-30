@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-makeup-setting-sprays-6-picks-4a91e1f7186b0842",
-  "request_sha256": "4a91e1f7186b0842496e7cb57e28674600f321dd4e66f0b8e23f75b5fb096bb8",
-  "image_sha256": "68ea9660d4a0854f2239898b30a1207a07ce9aee253d2f7b9e1161e7ab7d37de",
-  "width": 1536,
+  "generated_at": "2026-11-30T11:25:30.400782+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-29T11:26:25.672783+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5e06cc770009d0cd9fd776df1b37c9e561ac5d6acdd139e6218f91203eb017d7",
+  "member_binding_revision": 27,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T20-22-26-01a22c31-1f3a-7ee0-b46d-fc03987720ee.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T11:25:30.402341+00:00",
+  "summary": "マスクを着ける前、洗面台でメイクキープミストを使う一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22c31-1f3a-7ee0-b46d-fc03987720ee",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 123264,
+    "input_tokens": 129082,
+    "output_tokens": 623,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 129705,
+    "uncached_input_tokens": 5818
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "5e06cc770009d0cd9fd776df1b37c9e561ac5d6acdd139e6218f91203eb017d7",
+    "model": "gpt-6-sol",
+    "reason": "女性が顔にミストを吹きかけ、そばにマスクが置かれている。明らかな解剖学的異常や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
