@@ -321,8 +321,14 @@ def _backoff(stage: str, attempt: int, failure_class: str) -> timedelta:
     return timedelta(minutes=minutes)
 
 
-def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: dict | None = None) -> dict:
+def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: dict | None = None,
+              resume_review_id: str | None = None, expected_review_stage: str | None = None) -> dict:
     state = load_job(slug)
+    if resume_review_id is not None:
+        if (not resume_review_id.startswith('unified:') or state.get('status')!='ACTIVE'
+            or state.get('current_stage')!=expected_review_stage or state.get('review_id') not in (None,resume_review_id)):
+            raise ValueError('review binding changed before stage continuation')
+        state['review_id'] = resume_review_id
     state['current_stage'] = stage
     state['status'] = 'ACTIVE'
     state['next_retry_at'] = _iso()

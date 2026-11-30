@@ -53,18 +53,40 @@ def prepare_edit(original,edited):
     return revised
 
 
+def _job_gate(state, item):
+    if (item.get('scope')!='BU-002' or item.get('producer_kind')!='sellemy-prepublish'
+        or state.get('status')!='ACTIVE' or state.get('slug')!=item.get('slug')):
+        raise ValueError('not an active matching article review')
+    old=(state.get('current_stage')=='COO_REVIEW_PENDING' and not state.get('review_id'))
+    bound=(state.get('current_stage')=='CEO_REVIEW_PENDING' and state.get('review_id')==item.get('id'))
+    if not old and not bound:
+        raise ValueError('review version is not the active job')
+    return old
+
+
 def prepare_result(item,decision,edited):
     if decision not in ('承認','否認','差戻し'):raise ValueError('invalid article decision')
     slug=item['slug'];state=load_job(slug)
-    if state.get('status')!='ACTIVE' or state.get('current_stage')!='CEO_REVIEW_PENDING' or state.get('review_id')!=item['id']:
-        raise ValueError('review version is not the active job')
+    legacy=_job_gate(state,item)
     original=read_artifact(slug,'payload.json');evidence=read_artifact(slug,'evidence.json')
-    if digest(original)!=item['artifact_sha256'] or digest(evidence_content(evidence))!=item['evidence_sha256']:
-        raise ValueError('reviewed article or evidence changed')
+    evidence_sha=digest(evidence_content(evidence))
+    if digest(original)!=item['artifact_sha256']:raise ValueError('reviewed article changed')
+    if legacy:
+        registry,root=_registry()
+        matching=[r['id'] for r in registry.items(root)
+                  if r.get('scope')=='BU-002' and r.get('producer_kind')=='sellemy-prepublish' and r.get('slug')==slug]
+        if matching!=[item['id']]:raise ValueError('existing article review is not unique')
+        from qa_certification import require_certification
+        certification=read_artifact(slug,'qa-certification.json')
+        require_certification(certification,original,evidence,read_artifact(slug,'qa.json'),read_artifact(slug,'acceptance.json'))
+        if item.get('evidence_sha256') not in (None,evidence_sha):raise ValueError('reviewed evidence changed')
+    elif evidence_sha!=item.get('evidence_sha256'):
+        raise ValueError('reviewed evidence changed')
     if decision!='承認' and edited is not None:raise ValueError('editing requires approval')
     revised=prepare_edit(original,edited)
-    return {'payload_sha256':digest(revised),'evidence_sha256':item['evidence_sha256'],'approved_payload':revised if decision=='承認' else None}
-
+    data={'payload_sha256':digest(revised),'evidence_sha256':evidence_sha,'approved_payload':revised if decision=='承認' else None}
+    if legacy:data['existing_qa_certification_sha256']=digest(certification)
+    return data
 
 def _decision(review_id):
     registry,root=_registry()
@@ -77,14 +99,20 @@ def _decision(review_id):
 
 def apply_result(review_id):
     item,record=_decision(review_id);slug=item['slug'];state=load_job(slug)
-    if state.get('review_id')!=review_id:raise ValueError('review no longer current')
     target={'承認':'EYECATCH_PENDING','差戻し':'QA_FAILED','否認':'STATE_HOLD'}[record['decision']]
-    if state.get('current_stage')!= 'CEO_REVIEW_PENDING':
-        if state.get('current_stage')==target or (record['decision']=='承認' and state.get('current_stage') in ('PUBLISH_PENDING','PUBLISHED')):
-            return {'ok':True,'already_applied':True,'slug':slug}
-        raise ValueError('review job stage changed')
+    if (state.get('review_id')==review_id
+        and (state.get('current_stage')==target or (record['decision']=='承認' and state.get('current_stage') in ('PUBLISH_PENDING','PUBLISHED')))):
+        return {'ok':True,'already_applied':True,'slug':slug}
+    legacy=_job_gate(state,item)
     data=record.get('decision_data') or {};payload=read_artifact(slug,'payload.json');evidence=read_artifact(slug,'evidence.json')
     if digest(evidence_content(evidence))!=data.get('evidence_sha256'):raise ValueError('decision evidence changed')
+    if legacy:
+        cert=read_artifact(slug,'qa-certification.json')
+        if (not isinstance(cert,dict) or digest(cert)!=data.get('existing_qa_certification_sha256')
+            or cert.get('payload_sha256')!=item['artifact_sha256'] or cert.get('evidence_sha256')!=data['evidence_sha256']
+            or cert.get('qa_sha256')!=digest(read_artifact(slug,'qa.json'))
+            or cert.get('acceptance_sha256')!=digest(read_artifact(slug,'acceptance.json'))):
+            raise ValueError('original certification changed')
     if record['decision']=='承認':
         revised=data.get('approved_payload')
         if not isinstance(revised,dict) or digest(revised)!=data.get('payload_sha256'):raise ValueError('approved payload unavailable')
@@ -93,7 +121,8 @@ def apply_result(review_id):
     else:
         if digest(payload)!=item['artifact_sha256']:raise ValueError('article changed after review')
         if record['decision']=='差戻し':write_artifact(slug,'gate-feedback.json',{'ceo_rework':record.get('handoff') or ''})
-    set_stage(slug,target,event='UNIFIED_REVIEW_RESULT_APPLIED',detail={'review_id':review_id,'decided_by':record['reviewer_role']})
+    set_stage(slug,target,event='UNIFIED_REVIEW_RESULT_APPLIED',detail={'review_id':review_id,'decided_by':record['reviewer_role']},
+              resume_review_id=review_id,expected_review_stage=state['current_stage'])
     return {'ok':True,'slug':slug,'next':target}
 
 

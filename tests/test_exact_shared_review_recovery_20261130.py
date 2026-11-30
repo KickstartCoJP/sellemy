@@ -102,3 +102,31 @@ def test_real_designer_and_materialization_intake_uses_approved_shared_bytes(tmp
         gr.write_artifact(slug,'payload.json',{**new,'h1':'post-approval drift'})
         with pytest.raises(ValueError): graph._preflight(slug)
         with pytest.raises(ValueError): gr.materialize_for_publish(slug,repo)
+
+@pytest.mark.parametrize('failure',[None,'conflict','cert-drift','evidence-drift','state-bound-elsewhere'])
+def test_existing_queue_identity_without_rewriting_the_card(tmp_path,failure):
+    from qa_certification import certify
+    p,e,a=accepted_fixture();slug=p['slug'];rid='unified:BU002-existing-queue'
+    root=tmp_path/'registry'; jobs=tmp_path/'jobs'; (jobs/slug).mkdir(parents=True)
+    with patch.object(gr,'JOBS_ROOT',jobs),patch.object(gr,'EVENTS_PATH',tmp_path/'events.jsonl'),patch.object(review,'_registry',return_value=(db,root)):
+        qa={'overall_pass':True}; cert=certify(p,e,qa,a)
+        if failure=='cert-drift':cert={}
+        data={'slug':slug,'category':p['category'],'status':'ACTIVE','current_stage':'COO_REVIEW_PENDING'}
+        if failure=='state-bound-elsewhere':data['review_id']='unified:BU002-not-this-card'
+        for name, value in [('payload',p),('evidence',e),('acceptance',a),('qa',qa),('qa-certification',cert),('state',data)]:
+            gr.write_artifact(slug,name+'.json',value)
+        metadata={'scope':'BU-002','producer_kind':'sellemy-prepublish','slug':slug,'artifact_sha256':review.digest(p)}
+        db.submit(root,submission_id=rid.removeprefix('unified:'),**metadata)
+        if failure=='conflict':db.submit(root,submission_id='BU002-competing',**metadata)
+        if failure=='evidence-drift':gr.write_artifact(slug,'evidence.json',{**e,'items':[]})
+        before=db.read_one(root,rid)
+        if failure:
+            with pytest.raises(ValueError):
+                dispatch.complete(root,rid,'承認','',{},reviewer_role='coo',reviewer_identity='coo-test')
+            assert db.status(root,rid)['decision'] is None and gr.load_job(slug)==data
+        else:
+            result=dispatch.complete(root,rid,'承認','',{'editedSellemy':{'h1':'restored'}},reviewer_role='coo',reviewer_identity='coo-test')
+            assert result['native_result']['next']=='EYECATCH_PENDING'
+            assert gr.load_job(slug)['review_id']==rid
+            assert review.publication_review(slug,payload=gr.read_artifact(slug,'payload.json'),evidence=e)['reviewer_role']=='coo'
+            assert db.read_one(root,rid)==before
