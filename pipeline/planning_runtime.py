@@ -212,7 +212,35 @@ def _invoke_planning(kind: str, command: list[str], model: str, prompt: str, tim
     return value
 
 
-def discover_candidates() -> list[dict]:
+def discover_candidates(*, candidate_first=False, fixed=None) -> list[dict]:
+    if candidate_first:
+        from copy import deepcopy
+        schema=deepcopy(PLANNING_SCHEMA)
+        item=schema['properties']['candidates']['items']
+        item['required'].remove('comparison_axes')
+        item['properties'].pop('comparison_axes')
+        item['required'].append('discovery_queries')
+        item['properties']['discovery_queries']={'type':'array','minItems':1,'maxItems':2,
+                                                'items':{'type':'string','minLength':2}}
+        prompt = (
+          'Sellemyの通常記事の企画を1件だけ作る。商品カテゴリ、購入目的、自然な日本語の検索意図を定義する。'
+          'タイトル・比較軸・価格帯・細かい用途の指定は作らない。discovery_queriesは商品カテゴリ全体を'
+          '拾う一般名や同義の検索語を1〜2個、特殊な機能・安全条件・ブランドは入れない。'
+          '構造化JSONだけを返す。')
+        if fixed:
+            prompt+=' 引き継ぐ既存slug・カテゴリ・商品テーマは完全一致させる。\n'+json.dumps(fixed,ensure_ascii=False)
+        else:
+            prompt+=' 既出の商品カテゴリは除外する。\n'+json.dumps(_context(),ensure_ascii=False)
+        def local():
+            batch=_discover_local_candidates(prompt,schema=schema)
+            return {'candidates':list(batch)},batch.provider_metadata
+        value,metadata=route('planner',schema,prompt,local)
+        rows=[{**r,'comparison_axes':[dict(POPULAR_AXIS)],'candidate_first':True} for r in value['candidates']]
+        for row in rows:
+            if fixed and any(row.get(k)!=v for k,v in fixed.items()):
+                raise PlanningError('candidate-first replan changed article identity')
+            validate_candidate(row)
+        return CandidateBatch(rows,metadata)
     prompt = CONTRACT + '\n' + (
         "企画候補は、商品選定・根拠情報の審査に合格するまで暫定的なものとして扱ってください。\n"
         "各候補には、具体的な想定読者、事前知識、購入目的、適切な説明の深さを含む `reader_persona` を設定してください。\n"
@@ -234,7 +262,7 @@ def discover_candidates() -> list[dict]:
     return CandidateBatch([_with_popular_axis(row) for row in value['candidates']], metadata)
 
 
-def _discover_local_candidates(prompt: str) -> list[dict]:
+def _discover_local_candidates(prompt: str, *, schema=None) -> list[dict]:
     timeout = int(os.environ.get('SELLEMY_PLANNING_TIMEOUT_SECONDS', '300'))
     pkind, pcommand, pmodel, _ = _planning_provider('primary')
     skind, scommand, smodel, scertified = _planning_provider('secondary')
@@ -242,12 +270,12 @@ def _discover_local_candidates(prompt: str) -> list[dict]:
     metadata = {'planning_provider_requested': requested, 'planning_provider_used': requested,
                 'fallback_used': False, 'fallback_reason': None, 'planning_attempt_count': 1}
     try:
-        value = _invoke_planning(pkind, pcommand, pmodel, prompt, timeout)
+        value = (_invoke_planning(pkind,pcommand,pmodel,prompt,timeout,schema=schema) if schema else _invoke_planning(pkind,pcommand,pmodel,prompt,timeout))
     except PlanningError as primary_error:
         if not scommand or not smodel or not scertified:
             raise PlanningError(f'{primary_error}; certified Secondary Planning unavailable') from primary_error
         LOG.warning('stage=planner provider=codex fallback=claude reason=local_provider_error')
-        value = _invoke_planning(skind, scommand, smodel, prompt, timeout)
+        value = (_invoke_planning(skind,scommand,smodel,prompt,timeout,schema=schema) if schema else _invoke_planning(skind,scommand,smodel,prompt,timeout))
         metadata.update({'planning_provider_used': f'{skind}:{smodel}',
                          'fallback_used': True, 'fallback_reason': 'primary_provider_error',
                          'planning_attempt_count': 2})
@@ -260,12 +288,16 @@ def _discover_local_candidates(prompt: str) -> list[dict]:
 
 
 
-def replan_published_topic(*, slug: str, category: str, product_theme_name: str) -> tuple[dict, dict]:
+def replan_published_topic(*, slug: str, category: str, product_theme_name: str, candidate_first=False) -> tuple[dict, dict]:
     """Run real Planning for the same published article, not fresh-topic ranking.
 
     A published slug must remain stable. Fresh topic ranking intentionally
     rejects existing slugs and therefore must never be used for this route.
     """
+    if candidate_first:
+        result=discover_candidates(candidate_first=True,fixed={'slug':slug,'category':category,'product_theme':product_theme_name})
+        if len(result)!=1:raise PlanningError('candidate-first replan must return one topic')
+        return result[0],result.provider_metadata
     import copy
     schema = copy.deepcopy(PLANNING_SCHEMA)
     schema['properties']['candidates'].update(minItems=1, maxItems=1)
@@ -311,7 +343,12 @@ def validate_candidate(candidate: dict) -> None:
         raise PlanningError('reader_persona requires reader, knowledge_level, purchase_goal and editorial_depth')
     if candidate['category'] not in CATEGORIES:
         raise PlanningError(f'candidate category outside canon: {candidate["category"]}')
-    if not isinstance(candidate['comparison_axes'], list) or len(candidate['comparison_axes']) != 3:
+    if candidate.get('candidate_first') is True:
+        queries=candidate.get('discovery_queries')
+        if (candidate['comparison_axes'] != [POPULAR_AXIS] or not isinstance(queries,list)
+                or not 1<=len(queries)<=2 or any(not isinstance(q,str) or not q.strip() or len(q)>60 for q in queries)):
+            raise PlanningError('candidate-first plan requires only popular benchmark and category queries')
+    elif not isinstance(candidate['comparison_axes'], list) or len(candidate['comparison_axes']) != 3:
         raise PlanningError('candidate requires exactly three topic-specific comparison axes')
     axis_ids = set()
     for axis in candidate['comparison_axes']:

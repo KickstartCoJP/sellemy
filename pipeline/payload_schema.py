@@ -5,6 +5,7 @@ import unicodedata
 from urllib.parse import urlsplit, urlunsplit
 
 from category_metadata import CATEGORIES
+from candidate_first import group_sizes, validate_group_evidence
 
 REQUIRED_ARTICLE_FIELDS = ('slug', 'category', 'h1', 'lead', 'summary', 'how_to_choose', 'comparison_groups', 'products', 'conclusion')
 REQUIRED_GROUP_FIELDS = ('id', 'title', 'angle', 'product_refs')
@@ -67,8 +68,10 @@ def validate_payload(payload: dict) -> None:
         seen_refs.add(product['ref'])
 
     groups = payload['comparison_groups']
-    if not isinstance(groups, list) or len(groups) != 3:
-        raise PayloadValidationError('payload.comparison_groups must contain exactly 3 groups')
+    if not isinstance(groups,list) or any(not isinstance(g,dict) for g in groups):
+        raise PayloadValidationError('payload.comparison_groups must contain valid groups')
+    try: sizes=group_sizes([g.get('id') for g in groups])
+    except ValueError as exc: raise PayloadValidationError(str(exc)) from exc
     group_ids, grouped_refs = set(), []
     for i, group in enumerate(groups):
         for field in REQUIRED_GROUP_FIELDS:
@@ -80,8 +83,8 @@ def validate_payload(payload: dict) -> None:
             raise PayloadValidationError(f'duplicate comparison group id: {group["id"]}')
         group_ids.add(group['id'])
         refs = group['product_refs']
-        if not isinstance(refs, list) or len(refs) != 2:
-            raise PayloadValidationError(f'payload.comparison_groups[{i}].product_refs must contain exactly 2 refs')
+        if not isinstance(refs, list) or len(refs) != sizes[i]:
+            raise PayloadValidationError(f'payload.comparison_groups[{i}].product_refs must contain exactly {sizes[i]} refs')
         grouped_refs.extend(refs)
     if len(grouped_refs) != len(set(grouped_refs)):
         raise PayloadValidationError('a product ref appears in more than one comparison group')
@@ -146,16 +149,21 @@ def validate_evidence(evidence: dict) -> None:
         seen_refs.add(product['ref'])
     selection_groups = (evidence.get('selection') or {}).get('axes') or []
     if selection_groups:
-        if len(selection_groups) != 3 or len(axes) != 3:
-            raise PayloadValidationError('selected axes must contain exactly three groups')
+        try: sizes=group_sizes([a['id'] for a in axes])
+        except ValueError as exc: raise PayloadValidationError(str(exc)) from exc
+        if len(selection_groups)!=len(axes) or (len(sizes)==1 and (evidence['selection'].get('method')!='candidate_first_v1' or evidence['selection'].get('grouping_mode')!='standard')):
+            raise PayloadValidationError('selected groups do not match the verified grouping mode')
         expected = []
-        for axis, group in zip(axes, selection_groups):
-            if group.get('axis_id') != axis['id'] or len(group.get('products') or []) != 2:
+        for axis, group, size in zip(axes,selection_groups,sizes):
+            if group.get('axis_id') != axis['id'] or len(group.get('products') or []) != size:
                 raise PayloadValidationError('selection axis identity or size mismatch')
             expected.extend((entry['asin'], axis['id']) for entry in group['products'])
         actual = [(p['asin'], p.get('discovery_axis_id')) for p in products]
         if expected != actual:
             raise PayloadValidationError('selection ASIN or axis mismatch with evidence product refs')
+        if evidence['selection'].get('method')=='candidate_first_v1':
+            try: validate_group_evidence(axes,evidence['selection'],products)
+            except (ValueError,KeyError,TypeError) as exc: raise PayloadValidationError(str(exc)) from exc
 
 
 def match_refs(payload: dict, evidence: dict) -> None:
@@ -169,8 +177,8 @@ def match_refs(payload: dict, evidence: dict) -> None:
         raise PayloadValidationError('payload.category does not match evidence.category')
     selected_groups = (evidence.get('selection') or {}).get('axes') or []
     if selected_groups:
-        if len(selected_groups) != 3 or len(payload['comparison_groups']) != 3:
-            raise PayloadValidationError('article groups must match selected three axes')
+        if len(selected_groups)!=len(payload['comparison_groups']):
+            raise PayloadValidationError('article groups must match selected axes')
         by_asin = {p['asin']: p['ref'] for p in evidence['products']}
         for article_group, selected_group in zip(payload['comparison_groups'], selected_groups):
             expected = [by_asin[p['asin']] for p in selected_group['products']]

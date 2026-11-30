@@ -1,0 +1,36 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-CANDIDATE-FIRST-20261201",
+  "instruction_ref": "Sentinel_75467d3737808191ba275e21e5621e91; Sentinel_1d9d443381ec8191b0a9b08e96367059; Sentinel_2d46fad9c9908191916501d6412f1f34",
+  "instruction": "Sellemy通常記事は候補を最大30商品まで先に収集し、確認できる特徴に基づき切り口と掲載6商品を確定。通常は定番2・特徴別各2、成立しなければ同条件の価格帯別各2、それも成立せず記事品質を保てる場合のみ定番6件とする。",
+  "implementer": "COO, isolated non-Codex staging",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-candidate-first-20261201.json",
+    "pipeline/candidate_first.py",
+    "pipeline/discovery_adapters.py",
+    "pipeline/editorial_plan.py",
+    "pipeline/editorial_qa.py",
+    "pipeline/growth_recovery.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/legacy_article_recovery.py",
+    "pipeline/local_semantic_review.py",
+    "pipeline/payload_schema.py",
+    "pipeline/planning_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "pipeline/semantic_review.py",
+    "pipeline/writer_runtime.py",
+    "tests/test_candidate_first_20261201.py"
+  ],
+  "preserved_rules": [
+    "既存URL・テーマ・公開版、広告除外・評価条件・商品重複除外、安全・Product・本文・画像QA、共通承認と公開ルート、停止設定・課金設定を維持する。",
+    "対象は新規企画と今後の既存記事の通常再企画。進行中の記事、過去レビュー、Purpose・他BUは変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_candidate_first_20261201.py"
+  ]
+}
