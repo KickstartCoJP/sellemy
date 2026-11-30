@@ -4,160 +4,389 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "capture_format",
+      "id": "popular",
       "keywords": [
-        "入力解像度",
-        "録画解像度",
-        "フレームレート",
-        "対応映像形式"
+        "人気"
       ],
-      "label": "入力映像と実際に取り込める画質"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "passthrough_and_audio",
+      "id": "gameplay_passthrough",
       "keywords": [
-        "パススルー",
-        "出力条件",
-        "音声入力",
-        "ヘッドセット接続"
+        "HDMIパススルー",
+        "ゲーム機",
+        "モニター表示",
+        "収録"
       ],
-      "label": "別画面への映像出力と音声経路"
+      "label": "ゲーム画面を別モニターに映しながら収録する"
     },
     {
-      "id": "computer_compatibility",
+      "id": "camera_live_input",
       "keywords": [
-        "USB規格",
-        "対応OS",
-        "対応ソフト",
-        "ドライバー",
-        "HDCP制約"
+        "HDMIカメラ",
+        "UVC",
+        "ビデオ会議",
+        "ライブ配信"
       ],
-      "label": "USB接続・OS・ソフトの対応条件"
+      "label": "HDMIカメラの映像をPC配信に取り込む"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/usb-hdmi-video-capture-devices/usb-hdmi-video-capture-devices.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "73b788045cd46d68e59058ba5ce5cfde9569e51a4d986d0cf948967635210c6f",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 27936,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 2011,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 479,
+      "session_id": "01a22cf5-bdef-7063-8cf1-45f7ade9064c",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "USB-A and USB-C dual interface design"
+            }
+          ],
+          "identity_key": "UGREEN HDMI キャプチャーボードSwitch対応 4K＠30Hz入力 Type C&USB1080P@60Hz キャプチャ",
+          "identity_quote": "UGREEN HDMI キャプチャーボードSwitch対応 4K＠30Hz入力 Type C&USB1080P@60Hz キャプチャ",
+          "reason": "出典 https://www.amazon.co.jp/dp/B0CFQ2BMPZ?th=1 の掲載タイトルで商品を識別できる。掲載本文にはUSB-AとUSB-Cの両端子、1080p/60HzのMJPEG取り込みが明記され、接続端子と取り込み条件から紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "supports PD 3.0 up to 100W pass-through charging for compatible USB-C host devices"
+            }
+          ],
+          "identity_key": "GUERMOK キャプチャーボード USB3.0 HDMI to USB-A/C PD100W対応 1080P60FPS録画 Type-Cアダプター",
+          "identity_quote": "GUERMOK キャプチャーボード USB3.0 HDMI to USB-A/C PD100W対応 1080P60FPS録画 Type-Cアダプター",
+          "reason": "出典 https://www.amazon.co.jp/dp/B0DQDBBXVX?th=1 の掲載タイトルで商品を識別できる。掲載本文には対応するUSB-C端末への最大100WのPD給電と、モニターへの直接出力には非対応であることが明記され、給電しながらの映像取り込みとして紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "gameplay_passthrough",
+              "quote": "Supports 2K 120p pass-through"
+            },
+            {
+              "axis_id": "gameplay_passthrough",
+              "quote": "I/O Ports: HDMI (Input x 1 / Output x 1)"
+            }
+          ],
+          "identity_key": "アイ・オー・データ IODATA HDMI キャプチャー 4K対応 2K120pパススルー・録画対応 PS5 ゲーム録画 実況 録画・編集ソフト付き 日本メーカー GV-USB3H",
+          "identity_quote": "アイ・オー・データ IODATA HDMI キャプチャー 4K対応 2K120pパススルー・録画対応 PS5 ゲーム録画 実況 録画・編集ソフト付き 日本メーカー GV-USB3HDS/E",
+          "reason": "出典 https://www.amazon.co.jp/dp/B09S64DXFD の掲載タイトルに型番があり、商品を識別できる。掲載本文にはHDMI入力・出力各1端子と2K 120pパススルーが明記され、ゲーム画面を別モニターに映しながら収録する切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "gameplay_passthrough",
+              "quote": "supports HDMI input and loop out (up to 4K@60Hz, YUV 4:2:0), USB 3.0 for 1080p capture"
+            }
+          ],
+          "identity_key": "PORTTA HDMI キャプチャーボード パススルー, 1080P60 低遅延, ストリーミングと録画、4K HD MI入力/ループ出力、USB 3.0 - PCビデオカメラ、P",
+          "identity_quote": "PORTTA HDMI キャプチャーボード パススルー, 1080P60 低遅延, ストリーミングと録画、4K HD MI入力/ループ出力、USB 3.0 - PCビデオカメラ、PS4、PS5、Xbox、Nintendo Switch 2、OBSに対応",
+          "reason": "出典 https://www.amazon.co.jp/dp/B0FDVHWJ6W の掲載タイトルで商品を識別できる。掲載本文にはHDMIループ出力、USB 3.0による1080p取り込み、マイク入力と音声出力端子が明記され、ゲーム画面の別モニター表示とPC収録を扱える。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "camera_live_input",
+              "quote": "Supports up to 4K input, 1080P 60Hz YUY2 format output"
+            },
+            {
+              "axis_id": "camera_live_input",
+              "quote": "usable with live streaming and recording software such as OBS, XSplit, Zoom"
+            }
+          ],
+          "identity_key": "HDMI ビデオキャプチャ USB3.0 4K入力 1080P@60Hz YUY2出力 USB Type A&Type C 2in1 PCゲーム/Switch/PS5,4/Xbox",
+          "identity_quote": "HDMI ビデオキャプチャ USB3.0 4K入力 1080P@60Hz YUY2出力 USB Type A&Type C 2in1 PCゲーム/Switch/PS5,4/Xbox/カメラ/TVの映像を録画・ライブ配信用 キャプチャーボード Windows/Mac OS/Android対応",
+          "reason": "出典 https://www.amazon.co.jp/dp/B0CMQBXDHH の掲載タイトルと本文で商品を識別できる。掲載本文にはカメラのHDMI映像の取り込み、1080p/60HzのYUY2出力、OBSとZoomへの対応が明記され、カメラ映像をPC配信に取り込む切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "camera_live_input",
+              "quote": "Supports MJPEG, YUY2, NV12, and XRGB"
+            },
+            {
+              "axis_id": "camera_live_input",
+              "quote": "Compatible with OBS Studio, Zoom"
+            }
+          ],
+          "identity_key": "Guermok HDMI キャプチャーボード USB3.0 4K60FPS・2K120FPS録画 USB-C/A Switch対応 低遅延 配信用",
+          "identity_quote": "Guermok HDMI キャプチャーボード USB3.0 4K60FPS・2K120FPS録画 USB-C/A Switch対応 低遅延 配信用",
+          "reason": "出典 https://www.amazon.co.jp/dp/B0FHJTJ2QS?th=1 の掲載タイトルで商品を識別できる。掲載本文にはカメラからの取り込み、MJPEG・YUY2・NV12・XRGB形式、OBSとZoomへの対応が明記され、映像形式を選ぶPC配信用途として紹介できる。p2との同一本体を示す根拠は提示されていない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6件はいずれもHDMI映像をUSB経由で取り込む商品として識別でき、既存の3つの紹介切り口に各2件が適合する。p2とp6は同一ブランドだが、同一本体や色・包装のみの違いを示す肯定的な根拠はない。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Guermok HDMI キャプチャーボード USB3.0 1080P60FPS・2K30FPS録画 4Kパススルー Switch対応 低遅延録画",
-      "asin": "B0H4SXF15W",
-      "brand": "Guermok",
+      "amazon_title": "UGREEN HDMI キャプチャーボードSwitch対応 4K＠30Hz入力 Type C&USB1080P@60Hz キャプチャ",
+      "asin": "B0CFQ2BMPZ",
+      "brand": "UGREEN",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71zwpHy7S-L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "passthrough_and_audio"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61YYkY3FY-L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H4SXF15W",
+      "product_id": "AMZ-B0CFQ2BMPZ",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p1",
-      "search_key": "Guermok HDMI キャプチャーボード USB3.0 10",
-      "selection_score": 0.48,
-      "selected_variant": {
-        "model_context": "Guermok USB3.0 HDMIキャプチャー",
-        "color_name": "ブラック"
-      }
+      "review_count": 1981,
+      "search_key": "UGREEN HDMI キャプチャーボードSwitch対応 4K＠30Hz入力",
+      "selection_reason": "HDMI入力を1080p/60fpsのMJPEG映像としてPCに取り込み、USB-AとUSB-Cの両方に接続できる。手持ちのPCの端子に合わせてカメラ映像やゲーム映像の配信を始めたい読者に、接続と収録の基本条件が分かりやすい一台。商品説明には4K/30Hz入力、ドライバー不要、カメラを使ったライブ配信への対応が記載されている。",
+      "sources": [
+        {
+          "brand": "UGREEN",
+          "excerpt": "UGREEN HDMI Capture Board Support Switch 4K@30Hz Input Type C & USB1080P\nAbout this item\n4K Input & 1080P @ 60Hz High Resolution Capture: This product complies with HDMI 1.4 standard, achieving high definition input up to 4K@30Hz, and smooth video capture up to 1080P@60Hz (MJPEG format). Maintains high-definition video even in situations where high frame rates are required, such as video meetings, recording meetings, and live distribution\nDUAL INTERFACE & WIDE COMPATIBILITY: USB-A and USB-C dual interface design, this deployment capture board is compatible with most devices like today's mainstream laptops, tablets, smartphones, cameras, webcams, and Kindles. Perfect for DSLR camera live broadcasting, mobile game live streaming, home gaming consoles live streaming, PC live streaming. Note: When using with an iPad OS device, please update the OS to 17 or higher. PS4/PS5 should be configured on the main unit, and AMD PC should turn off HDCP with a graphic driver\nPLUG & PLAY & DRIVER REQUIRED: No messy driver installation or external power supply. Just plug it in, and you can instantly start playing high definition videos. Aluminum alloy housing for added durability. This 4K capture card weighs only 19.9g and is lightweight and easy to carry. Note: When using with Switch / Switch 2 / Xbox / PS5 / PS4, please turn off the \"HDCP\" from the unit settings beforehand\nHDMI LOW DELAY & HIGH DEFINITION SCREEN SHARING: Equipped with a smart chip, the transmission speed is up to 480 Mbps, low latency to reduce image stiffness. Record and collect important meetings and lectures in real time and easy to review later. The latest 4K capture board design provides ultra-low latency when streaming games live and video recording, preventing freeze and blue screen\n24 MONTHS WARRANTY: We offer 24 months warranty for products purchased from our store. We guarantee the delivery date after 24 months from the date of purchase. Note: If you recognize accidentally damaged by you or a third party, it will not be covered by the warranty › See more product details\nConnectivity Technology HDMI\nCompatible Devices Switch PS5 Xbox OBS Studio XSplit QuickTime Potplayer Compatible with iPad OS17, Mac, Windows, Linux, Android 5.0 or laterSwitch PS5 Xbox OBS Studio XSplit QuickTime Potplayer Compatible with iPad OS17, Mac, Windows, Linux, Android 5.0 o… See more\nProduct Dimensions 7.8L x 2.4W x 1H cm\nBrand UGREEN\nItem Weight 30 Grams",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "UGREEN HDMI Capture Board Support Switch 4K@30Hz Input Type C & USB1080P",
+          "url": "https://www.amazon.co.jp/dp/B0CFQ2BMPZ?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "HDMI キャプチャーボード USB Type-C/USB-A両対応 4K入力 1080P/60fps録画 HDMI ビデオキャプチャー UVC/UAC ドライバー不要 低遅延 ゲーム実況 ライブ配信 OBS/Switch/PS5/Xbox/Windows/MacOS/Android対応",
-      "asin": "B0H44SQVC9",
-      "brand": "ORIVISION",
+      "amazon_title": "GUERMOK キャプチャーボード USB3.0 HDMI to USB-A/C PD100W対応 1080P60FPS録画 Type-Cアダプター",
+      "asin": "B0DQDBBXVX",
+      "brand": "Guermok",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61NC1cfWw1L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "computer_compatibility"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61lJQ1-G3PL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H44SQVC9",
+      "product_id": "AMZ-B0DQDBBXVX",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p2",
-      "search_key": "HDMI キャプチャーボード USB Type-C/USB-A両",
-      "selection_score": 0.48,
-      "selected_variant": {
-        "model_context": "ORIVISION USB2.0 A/Cキャプチャー",
-        "set_name": "標準版"
-      }
-    },
-    {
-      "amazon_title": "HDMI キャプチャーボード USB3.0 Type-C/USB-A両対応",
-      "asin": "B0H44Q5J4G",
-      "brand": "ORIVISION",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/613YsynVFmL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0H44Q5J4G",
-      "ref": "p3",
-      "search_key": "HDMI キャプチャーボード USB3.0 Type-C/USB",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model_context": "ORIVISION USB3.0 A/Cキャプチャー",
-        "set_name": "高速版"
-      }
-    },
-    {
-      "amazon_title": "HDMIキャプチャーボード 4K Switch PS5対応 1080p60fps USB3.0",
-      "asin": "B0GZ217M7G",
-      "brand": "Wasachi",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81lTWZUTOZL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0GZ217M7G",
-      "ref": "p4",
-      "search_key": "HDMIキャプチャーボード 4K Switch PS5対応 10",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model_context": "Wasachi HDMIキャプチャー",
-        "color_name": "ブルー"
-      }
+      "review_count": 3656,
+      "search_key": "Guermok キャプチャーボード USB3.0 HDMI to USB-A/C",
+      "selection_reason": "USB-C接続のPCやタブレットを充電しながらHDMI映像を取り込める、最大100WのPD給電端子が特徴。電源端子が限られる端末で長時間配信する読者に向く。商品説明では4K/30Hz入力、最大1080p/60Hzまたは1440p/30Hzの取り込みに対応すると明記し、モニターへの直接出力には対応しないとも説明している。",
+      "sources": [
+        {
+          "brand": "Guermok",
+          "excerpt": "GUERMOK Capture Board USB3.0 HDMI to USB-A/C PD100W Support 1080P60FPS\nAbout this item\n【HDMI Video Capture Card Support 4K@30Hz】This HDMI video capture card is equipped with USB 3.0 high speed port and supports up to 4K@30Hz input. Supports output resolution up to 2560x1440@30Hz or 1920x1080@60Hz With Type-C and USB interface, you can connect to most devices and more for online capture, real-time recording, online meeting, gaming distribution, etc. Provides a smooth and comfortable video experience and supports PD 3.0 up to 100W pass-through charging for compatible USB-C host devices. This product is for capturing purposes only and does not support direct video output to a monitor or TV\n【Ultra Low Latency with No Compression】This HDMI to USB-C capture card supports high quality audio and video capture, supports YUY2 and MJPEG video formats. Recording, live distribution, and edit videos in high resolution and low latency while maintaining the original image quality. If it is connected to USB 3.0 or higher ports, it is recognized as 1080P, please rotate the USB-C connector on the unit 180° and reconnect it\n[PD 100W Fast Charging] Supports PD 3.0 up to 100W pass-through charging, plug and play for high-speed capture. Delivers stable power to USB-C host devices running capturing software even during live streaming or long recording. (Does not charge via USB-A adapter. PD charging is only available with USB-C port that supports charging. 100W compatible PD charger is required to use 100W rapid charging. Capture card may be slightly hot while charging, but it is normal\n【EASY TO CARRY & EXCELLENT HEAT DISSIPATION】HDMI video capture card is designed with convenience in mind, plug and play without any drivers. Adopts a high-quality aluminum alloy body with excellent heat dissipation performance to reduce overheating when used for a long time. The compact and lightweight design makes it convenient to carry around and allows you to easily record and distribute while on the go\n【Wide Compatibility】This HDMI to USB C/USB A capture card supports live streaming to Facebook, YouTube, TikTok, Twitch, etc. Compatible with a wide range of devices including Windows 7/8/10/11, Mac OS, Android 5.0 and later, Linux, Laptops, Xbox One, PS3/PS4/PS5, Cameras, Webcam, DSLR, Switch/Switch 2, TV Box, HDTV, Quest 3/3S and more. Software like OBS Studio, PotPlayer, VLC, vMix, and more for high definition live distribution, recording, editing and video transfer. This product is for one-way capturing from HDMI to USB-C only. Please disable HDCP if video does not appear on PS5. We recommend using USB 3.0 or higher ports for stable operation › See more product details\nBrand Guermok\nHardware Interface USB 3.0\nVideo Capture Resolution 1080p\nOperating System Windows\nRecommended Uses For Product Video Recording\nVisit the Guermok Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "GUERMOK Capture Board USB3.0 HDMI to USB-A/C PD100W Support 1080P60FPS",
+          "url": "https://www.amazon.co.jp/dp/B0DQDBBXVX?th=1",
+          "verified": true
+        }
+      ]
     },
     {
       "amazon_title": "アイ・オー・データ IODATA HDMI キャプチャー 4K対応 2K120pパススルー・録画対応 PS5 ゲーム録画 実況 録画・編集ソフト付き 日本メーカー GV-USB3HDS/E",
       "asin": "B09S64DXFD",
-      "brand": "アイオーデータ",
+      "brand": "I-O DATA",
+      "discovery_axis_id": "gameplay_passthrough",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81+akG4Jy7L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "computer_compatibility"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/81+akG4Jy7L._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B09S64DXFD",
-      "ref": "p5",
-      "search_key": "2026年新登場 USB-A HDMIキャプチャーボード 4K入",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model": "GV-USB3HDS/E",
-        "jan": "4957180155630",
-        "quantity": 1,
-        "status": "EXACT_ASIN_PRIMARY_BOUND"
-      }
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 176,
+      "search_key": "I-O DATA アイ・オー・データ IODATA HDMI キャプチャー 4K対",
+      "selection_reason": "HDMI入力と出力を各1端子備え、2K/120pのパススルーに対応する。PS5の高フレームレート映像を別モニターで見ながらPCで収録したい読者に合う。商品説明に2K/120pパススルーとPS5でのプレイ用途、対応OSが明記されており、収録側も120fpsと決めつけずに選べる。",
+      "sources": [
+        {
+          "brand": "I-O DATA",
+          "excerpt": "I-O DATA IODATA HDMI Capture, 4K Compatible, 2K 120p Pass-Through Recording, PS5, Game Recording, Live Commentary Recording/Editing Software Included, Japanese Manufacturer GV-USB3HDS/E\nAbout this item\nFeatures: Supports 2K 120p pass-through, so you can play PS5 games without worrying about delay\nSupported OS: Win 11 / Win 10 / macOS 10.14~12\nI/O Ports: HDMI (Input x 1 / Output x 1)\nSize (W x D x H) / Weight: approx. 3.1 x 4.5 x 1.1 inches (80 x 115 x 27 mm) / approx. 6.0 oz. (170 g) › See more product details\nBrand I-O DATA\nHardware Interface USB\nVideo Capture Resolution 4K, 2K\nOperating System MacOS, Windows 10, Windows 11\nRecommended Uses For Product Video Recording\nVisit the アイオーデータ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "I-O DATA IODATA HDMI Capture, 4K Compatible, 2K 120p Pass-Through Recording, PS5, Game Recording, Live Commentary Recording/Editing Software Included, Japanese Manufacturer GV-USB3HDS/E",
+          "url": "https://www.amazon.co.jp/dp/B09S64DXFD",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "キャプチャーボード Switch 1/2 対応, 4K HDMI パススルー 1080P 60FPS 録画",
-      "asin": "B0G1BMVC2P",
-      "brand": "Fonestuff",
+      "amazon_title": "PORTTA HDMI キャプチャーボード パススルー, 1080P60 低遅延, ストリーミングと録画、4K HD MI入力/ループ出力、USB 3.0 - PCビデオカメラ、PS4、PS5、Xbox、Nintendo Switch 2、OBSに対応",
+      "asin": "B0FDVHWJ6W",
+      "brand": "Portta",
+      "discovery_axis_id": "gameplay_passthrough",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81LOUKQIVqL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "passthrough_and_audio"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/71etzNp75iL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0G1BMVC2P",
+      "product_id": "AMZ-B0FDVHWJ6W",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p4",
+      "review_count": 699,
+      "search_key": "Portta HDMI キャプチャーボード パススルー, 1080P60 低遅",
+      "selection_reason": "ゲーム機の映像をHDMIでモニターへループ出力しつつ、USB 3.0でPCへ1080p/60fpsを取り込める。SwitchやPS5の画面を手元のモニターで見ながら実況を録りたい読者に向く。商品説明には最大4K/60Hz・YUV 4:2:0のループ出力に加え、マイク入力と音声出力端子、OBSなどのUVC/UAC対応アプリでの利用が記載されている。",
+      "sources": [
+        {
+          "brand": "Portta",
+          "excerpt": "PORTTA HDMI Capture Board Pass-through, 1080P60 Low Latency, Streaming and Recording, 4K HD MI Input/Loop Output, USB 3.0 - PC Camcorder, PS4, PS5, Xbox, Nintendo Switch 2, OBS Compatible\nAbout this item\n【HDMI Video Capture】PORTTA HDMI Video Capture supports HDMI input and loop out (up to 4K@60Hz, YUV 4:2:0), USB 3.0 for 1080p capture, and includes 3.5mm audio output and microphone input. Ideal for game streaming, live broadcasting, and content creation. Note: Headphones (TRS only)/Speakers and HDMI OUT cannot receive microphone audio\n【4K HDMI Input & Loop Out】Supports 4K@60Hz (YUV 4:2:0), 3D, HDCP 1.4 (input only). Compatible with PS4/PS5/Xbox Series X/PC. Note: Not compatible with HDR or CEC\n【1080p 60Hz Capture Quality】Enjoy smooth, high-quality recording with 1080p 60fps capture via USB 3.0. Perfect for streaming gameplay, tutorials, and video conferencing. Compatible with OBS Studio and other UVC/UAC compliant applications (not included)\n【Wide Compatibility】Plug and play, no driver installation required. The 4K HDMI video capture is compatible with Windows 7/8/10/11 and later, macOS 10.8+(Intel/Apple Silicon, Metal support recommended), and Linux (Kernel 2.6.38+, e.g., Ubuntu 18.04+, X11/Wayland). 【System Requirements】CPU: Quad-core Intel Core i5 / Ryzen 5 or above Memory: 8GB RAM or more Graphics: DirectX 10.1 or OpenGL 3.3 compatible GPU (DirectX 11/Metal recommended) 【Storage】Recommended SSD for high bitrate recording. Works with OBS Studio and UVC/UAC apps (not included in the product)\n【Contents】 PORTTA HDMI Video Capture x 1, USB-C Male to USB 3.0 Female Adapter x 1, USB-A to USB-A 3.0 Data Cable x 1, HDMI Cable x 1, User Manual x 1. If you have any questions, please feel free to contact our friendly customer service › See more product details\nCompatible Devices Gaming Console, PC, Television\nConnector Type HDMI, USB 3.0\nColor Black\nItem dimensions L x W x H 10.2 x 6.9 x 1.2 cm\nBrand Portta\nVisit the Portta Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "PORTTA HDMI Capture Board Pass-through, 1080P60 Low Latency, Streaming and Recording, 4K HD MI Input/Loop Output, USB 3.0 - PC Camcorder, PS4, PS5, Xbox, Nintendo Switch 2, OBS Compatible",
+          "url": "https://www.amazon.co.jp/dp/B0FDVHWJ6W",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "HDMI ビデオキャプチャ USB3.0 4K入力 1080P@60Hz YUY2出力 USB Type A&Type C 2in1 PCゲーム/Switch/PS5,4/Xbox/カメラ/TVの映像を録画・ライブ配信用 キャプチャーボード Windows/Mac OS/Android対応",
+      "asin": "B0CMQBXDHH",
+      "brand": "DigiZaru",
+      "discovery_axis_id": "camera_live_input",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51WGOmc5dHL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0CMQBXDHH",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p5",
+      "review_count": 120,
+      "search_key": "DigiZaru HDMI ビデオキャプチャ USB3.0 4K入力 1080P@",
+      "selection_reason": "HDMI出力のあるカメラをPCのUSB-AまたはUSB-C端子につなぎ、1080p/60HzのYUY2映像として取り込める。オンライン授業や配信でカメラの動きを滑らかに見せたい読者に向く。商品説明には最大4K入力、非圧縮のYUY2出力、OBS・Zoom対応、ドライバー不要と記載されている。",
+      "sources": [
+        {
+          "brand": "DigiZaru",
+          "excerpt": "HDMI Video Capture USB3.0 4K Input 1080P@60Hz YUY2 Output USB Type A & Type C 2in1, Capture Board for Recording and Live Streaming PC Games/Switch/PS5,4/Xbox/Camera/TV Video, Compatible with\nAbout this item\n❶【HDMI Video Capture】This product is a video capture card that converts HDMI output images from devices (PC/Switch/PS5,4/Xbox/camera/TV box, etc.) into digital format and allows recording or live streaming on a computer Online meetings and classrooms are also available\n❷【USB3.0 2in1 Connector】Complies with USB3.0 standard, with a transfer speed up to 10 times faster than USB2.0, providing a foundation for outputting high-quality video Saves you the trouble of searching for a conversion adapter with USB Type A and Type C 2in1 connectors that can connect to any computer\n❸ [High-quality 4K 1080P@60Hz] Equipped with a new high-performance chip designed for video capture, achieving a compact size while processing high-quality video Supports up to 4K input, 1080P 60Hz YUY2 format output YUY2 is a high-resolution video format with uncompressed streaming that excels in color expression\n❹【Easy to Use & Highly Compatible】No driver required, simply plug it in and you can start using it immediately Compatible with Windows/Mac OS/Android/Linux systems, usable with live streaming and recording software such as OBS, XSplit, Zoom, Potplayer, QuickTime Player, etc\n❺【Warranty & Service】This product comes with a 12-month warranty period from the date of purchase, so if you have any quality issues with the product, feel free to contact us at any time If there is any dissatisfaction due to quality, we offer a free exchange or refund › See more product details\nCompatible Devices PC, Smartphone, Tablet\nConnector Type HDMI, USB Type-C, USB Type-A\nBrand DigiZaru\nItem Weight 28 Grams\nItem Package Quantity 1\nVisit the DigiZaru Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "HDMI Video Capture USB3.0 4K Input 1080P@60Hz YUY2 Output USB Type A & Type C 2in1, Capture Board for Recording and Live Streaming PC Games/Switch/PS5,4/Xbox/Camera/TV Video, Compatible with",
+          "url": "https://www.amazon.co.jp/dp/B0CMQBXDHH",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Guermok HDMI キャプチャーボード USB3.0 4K60FPS・2K120FPS録画 USB-C/A Switch対応 低遅延 配信用",
+      "asin": "B0FHJTJ2QS",
+      "brand": "Guermok",
+      "discovery_axis_id": "camera_live_input",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61MYhgP9c2L._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0FHJTJ2QS",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "キャプチャーボード Switch 1/2 対応, 4K HDMI",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model_context": "Fonestuff HDMIキャプチャー",
-        "selection_basis": "ASIN-specific listing; no selectable variation block in retrieved source"
-      }
+      "review_count": 514,
+      "search_key": "Guermok HDMI キャプチャーボード USB3.0 4K60FPS・2K",
+      "selection_reason": "HDMI出力のある一眼カメラなどをUSB 3.0経由で取り込み、配信ソフト側でMJPEG・YUY2・NV12・XRGBから映像形式を選べる。カメラ映像の解像度と形式を配信環境に合わせて設定したい読者に向く。商品説明にはMJPEGで最大4K/60fps、XRGBで1080p/60fps、OBS・Zoom対応が記載され、モニターへの直接出力はできないとも明記されている。",
+      "sources": [
+        {
+          "brand": "Guermok",
+          "excerpt": "Guermok USB 3.0 Capture Board 4K60FPS 2K120FPS Recording, USB-C/A Switch\nAbout this item\n【4K 60FPS Input/Output・Ultra Low Latency】This HDMI 4K capture card supports up to 4K@60Hz input/output via USB 3.0, allowing smooth display of gameplay, VR capture, and iPad content. It is ideal for streaming, recording, and live broadcasting. Comes with a USB-A Male to USB-C Female adapter, compatible with USB-A/USB-C ports. MJPEG: 4K/60Hz, YUY2: 4K/25Hz, XRGB: 1080P/60Hz. Dedicated for capture use, requires capture software. Not for direct display on a monitor/TV\n【Supports a variety of formats and resolutions】MJPEG supports up to 4096×2160/3840×2160@60FPS, 2560×1440@120FPS, 1920×1080@120FPS. YUY2/NV12 supports up to 2560×1440@50FPS, 1920×1080@120FPS. Supports MJPEG, YUY2, NV12, and XRGB, allowing flexible use for streaming and editing. Please use a USB 3.0 or higher port. USB 2.0 supports up to 1080P. If USB 3.0 also results in 1080P, rotate the USB-C port 180° and reconnect\n【Wide System Compatibility・No Drivers Required】Plug and play compatible with Windows 7/8/10/11, macOS, Linux, Android 5.0+, iPadOS 17+. No drivers or external power supply needed. Connect to your laptop, PC, or tablet and start capturing immediately\n【Wide device support for streaming scenarios】Compatible with iPad, MacBook, Switch/Switch 2, PS3/4/5, Xbox One, DSLR, webcams, cameras, Quest 3/3s, TV boxes, HDTVs, and DVDs. As a 4K@60Hz HDMI capture card, it can be used for game recording, online meetings, live streaming, event broadcasting, online classes, and studio production\n【Compatible with Major Streaming Apps】Compatible with OBS Studio, Zoom, Streamlabs, YouTube Live, Twitch, VLC, PotPlayer, Vmix, HDMI Link, MoniCon, QuickTime, and more. It can be integrated into various workflows such as game streaming, remote lectures, content recording, and online meetings\n【Please Note】Exclusive for one-way transmission from HDMI to USB-C. Signal loss may occur when using USB-C to HDMI input. If you encounter a black screen on PS5, please turn off HDCP. USB 3.0 is recommended. Video decoding may cause low latency, and the supported resolutions for MJPEG/YUY2 are different. If the signal is interrupted, please reconnect or reset › See more product details\nBrand Guermok\nHardware Interface HDMI, USB 3.0, USB 3.0 Type A, USB 3.0 Type C\nVideo Capture Resolution 1080p, 4k\nOperating System Linux, Mac OS, Windows 10, Windows 11\nRecommended Uses For Product Game Delivery, Image Capture, Live delivery, Video Recording\nVisit the Guermok Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Guermok USB 3.0 Capture Board 4K60FPS 2K120FPS Recording, USB-C/A Switch",
+          "url": "https://www.amazon.co.jp/dp/B0FHJTJ2QS?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0CFQ2BMPZ",
+            "reason": "HDMI入力を1080p/60fpsのMJPEG映像としてPCに取り込み、USB-AとUSB-Cの両方に接続できる。手持ちのPCの端子に合わせてカメラ映像やゲーム映像の配信を始めたい読者に、接続と収録の基本条件が分かりやすい一台。商品説明には4K/30Hz入力、ドライバー不要、カメラを使ったライブ配信への対応が記載されている。"
+          },
+          {
+            "asin": "B0DQDBBXVX",
+            "reason": "USB-C接続のPCやタブレットを充電しながらHDMI映像を取り込める、最大100WのPD給電端子が特徴。電源端子が限られる端末で長時間配信する読者に向く。商品説明では4K/30Hz入力、最大1080p/60Hzまたは1440p/30Hzの取り込みに対応すると明記し、モニターへの直接出力には対応しないとも説明している。"
+          }
+        ]
+      },
+      {
+        "axis_id": "gameplay_passthrough",
+        "products": [
+          {
+            "asin": "B09S64DXFD",
+            "reason": "HDMI入力と出力を各1端子備え、2K/120pのパススルーに対応する。PS5の高フレームレート映像を別モニターで見ながらPCで収録したい読者に合う。商品説明に2K/120pパススルーとPS5でのプレイ用途、対応OSが明記されており、収録側も120fpsと決めつけずに選べる。"
+          },
+          {
+            "asin": "B0FDVHWJ6W",
+            "reason": "ゲーム機の映像をHDMIでモニターへループ出力しつつ、USB 3.0でPCへ1080p/60fpsを取り込める。SwitchやPS5の画面を手元のモニターで見ながら実況を録りたい読者に向く。商品説明には最大4K/60Hz・YUV 4:2:0のループ出力に加え、マイク入力と音声出力端子、OBSなどのUVC/UAC対応アプリでの利用が記載されている。"
+          }
+        ]
+      },
+      {
+        "axis_id": "camera_live_input",
+        "products": [
+          {
+            "asin": "B0CMQBXDHH",
+            "reason": "HDMI出力のあるカメラをPCのUSB-AまたはUSB-C端子につなぎ、1080p/60HzのYUY2映像として取り込める。オンライン授業や配信でカメラの動きを滑らかに見せたい読者に向く。商品説明には最大4K入力、非圧縮のYUY2出力、OBS・Zoom対応、ドライバー不要と記載されている。"
+          },
+          {
+            "asin": "B0FHJTJ2QS",
+            "reason": "HDMI出力のある一眼カメラなどをUSB 3.0経由で取り込み、配信ソフト側でMJPEG・YUY2・NV12・XRGBから映像形式を選べる。カメラ映像の解像度と形式を配信環境に合わせて設定したい読者に向く。商品説明にはMJPEGで最大4K/60fps、XRGBで1080p/60fps、OBS・Zoom対応が記載され、モニターへの直接出力はできないとも明記されている。"
+          }
+        ]
+      }
+    ],
+    "brand_count": 5,
+    "candidate_count": 24,
     "comparison_axes_covered": [
-      "computer_compatibility",
-      "passthrough_and_audio"
+      "camera_live_input"
     ],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "usb-hdmi-video-capture-devices"
 }
