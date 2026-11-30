@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-home-hot-plates-6-picks-6f8367e7d5325f74",
-  "request_sha256": "6f8367e7d5325f74940a2e702ce475a0a9dad1f824a6b6767d59fef40737691d",
-  "image_sha256": "3a4597e8ac93c0aabd8b653afb1f5ae0f40d3341f8478113e3e14b50947c9481",
-  "width": 1536,
+  "generated_at": "2026-11-28T15:29:14.413339+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-22T21:38:25.686636+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b1f0badebab53aeaabf77dd7ec77751d8fd415536aef7fb52ddf13535a3a7b25",
+  "member_binding_revision": 17,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 48.0,
+      "resets_at": 1796330023,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/29/rollout-2026-11-29T00-26-13-01a222c3-997d-7d30-8936-585c6b825a28.jsonl",
+      "used_percent": 52.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 48.0,
+    "roll": 73,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-28T15:29:14.414436+00:00",
+  "summary": "二人分の食卓に収まるホットプレートと餃子、二組の食器を一場面で表現。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a222c3-997d-7d30-8936-585c6b825a28",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152064,
+    "input_tokens": 158049,
+    "output_tokens": 745,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 158794,
+    "uncached_input_tokens": 5985
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern dining lifestyle",
+  "visual_qa": {
+    "image_sha256": "b1f0badebab53aeaabf77dd7ec77751d8fd415536aef7fb52ddf13535a3a7b25",
+    "model": "gpt-6-sol",
+    "reason": "二人分の食器と料理が並ぶ食卓の中央にホットプレートがあり、明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
