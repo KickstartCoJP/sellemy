@@ -254,7 +254,10 @@ def recover_legacy_failed_jobs() -> list[str]:
             # A live published article cannot be discarded by legacy schema migration.
             continue
         selection = read_artifact(row['slug'], 'selection.json', {}) or {}
-        if len(selection.get('axes') or []) != 3:
+        axes=selection.get('axes') or []
+        flat=(selection.get('method')=='candidate_first_v1' and selection.get('grouping_mode')=='standard'
+              and len(axes)==1 and axes[0].get('axis_id')=='popular' and len(axes[0].get('products') or [])==6)
+        if len(axes) != 3 and not flat:
             write_artifact(row['slug'], 'planning-restart-required.json', {
                 'reason': 'legacy selection lacks 3 axis groups',
                 'previous_stage': row.get('current_stage'),

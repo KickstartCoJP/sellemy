@@ -50,7 +50,7 @@ def split_local_review(evidence: dict, payload: dict) -> dict:
     )
     identity, identity_meta = generate_json(
         schema=IDENTITY_SCHEMA,
-        prompt=(CONTRACT + '\nTASK 2 ONLY: audit product identity/distinctness/topic fit and whether each of three editorial groupings can credibly introduce two distinct products using grounded Evidence. The legacy comparison_axes_ok field means valid editorial grouping, NOT head-to-head comparison. '
+        prompt=(CONTRACT + '\nTASK 2 ONLY: audit product identity/distinctness/topic fit and whether the supplied editorial groups credibly introduce their assigned distinct products using grounded Evidence. The legacy comparison_axes_ok field means valid editorial grouping, NOT head-to-head comparison. '
                 'Ignore prose wording defects. Color, quantity, bundle, seller, and listing wording are not independent products. '
                 'If product identities are demonstrably duplicate, off-topic, or grouping has no product fit, needs_product_reselection=true. Missing head-to-head comparison is not a failure. '
                 'Return JSON only.\nDATA:\n' + data),

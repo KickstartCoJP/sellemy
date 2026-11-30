@@ -30,13 +30,19 @@ class _AmazonSearchParser(HTMLParser):
  VOID_TAGS={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
  def __init__(self):
   super().__init__(convert_charrefs=True)
-  self.depth=0;self.card_depth=None;self.card=None;self.in_h2=False;self.h2_depth=None;self.title_parts=[];self.rows=[];self.in_rating=False;self.in_count=False
+  self.depth=0;self.card_depth=None;self.card=None;self.in_h2=False;self.h2_depth=None;self.title_parts=[];self.rows=[];self.in_rating=False;self.in_count=False;self.price_depth=None;self.price_text_depth=None;self.card_prices=set()
  def handle_starttag(self,tag,attrs):
   if tag not in self.VOID_TAGS:self.depth+=1
   a=dict(attrs)
   if tag=='div' and a.get('data-component-type')=='s-search-result' and re.fullmatch(r'[A-Z0-9]{10}',a.get('data-asin','')):
    self.card_depth=self.depth;self.card={'asin':a['data-asin'],'title':'','image_url':'','price':None,'rating':None,'review_count':None,'sponsored':False}
+   self.price_depth=None;self.price_text_depth=None;self.card_prices=set()
   if self.card is not None:
+   classes=(a.get('class') or '').split()
+   if tag=='span' and 'a-price' in classes and 'a-text-price' not in classes and 'a-price-fraction' not in classes:
+    self.price_depth=self.depth
+   if tag=='span' and self.price_depth is not None and 'a-offscreen' in classes:
+    self.price_text_depth=self.depth
    label=a.get('aria-label') or ''
    if re.search(r'(?i)sponsored|スポンサー|スポンサード',label):
     self.card['sponsored']=True
@@ -51,6 +57,9 @@ class _AmazonSearchParser(HTMLParser):
    if tag=='img' and 's-image' in (a.get('class') or '').split() and not self.card['image_url']:
     self.card['image_url']=(a.get('src') or '').strip()
  def handle_data(self,data):
+  if self.card is not None and self.price_text_depth is not None:
+   m=re.fullmatch(r'\s*[￥¥]([0-9][0-9,]*)\s*',data)
+   if m:self.card_prices.add(int(m.group(1).replace(',','')))
   if self.card is not None and re.fullmatch(r'(?i)sponsored|スポンサー|スポンサード',data.strip()):
    self.card['sponsored']=True
   if self.card is not None and self.in_count:
@@ -63,6 +72,8 @@ class _AmazonSearchParser(HTMLParser):
    value=data.strip()
    if value:self.title_parts.append(value)
  def handle_endtag(self,tag):
+  if tag=='span' and self.depth==self.price_text_depth:self.price_text_depth=None
+  if tag=='span' and self.depth==self.price_depth:self.price_depth=None
   if tag=='span':self.in_rating=False;self.in_count=False
   if self.card is not None and self.in_h2 and tag=='h2' and self.depth==self.h2_depth:
    title=' '.join(self.title_parts).strip()
@@ -71,6 +82,7 @@ class _AmazonSearchParser(HTMLParser):
   if self.card is not None and tag=='div' and self.depth==self.card_depth:
    if self.card['title'] and self.card['image_url'] and not self.card['sponsored']:
     self.card['item_url']=f"https://www.amazon.co.jp/dp/{self.card['asin']}"
+    if len(self.card_prices)==1:self.card['catalog_price_jpy']=next(iter(self.card_prices))
     self.rows.append(self.card)
    self.card=None;self.card_depth=None;self.in_h2=False;self.h2_depth=None;self.title_parts=[]
   if tag not in self.VOID_TAGS:self.depth=max(0,self.depth-1)

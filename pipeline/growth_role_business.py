@@ -112,7 +112,7 @@ def discover_products(topic: dict, *, cache_only: bool) -> list[dict]:
         seen.add(asin)
         candidates.append({
             'asin': asin, 'amazon_title': title, 'brand': (row.get('brand') or '').strip(),
-            'image_url': image, 'observed_price': _price(row.get('price')),
+            'image_url': image, 'observed_price': _price(row.get('catalog_price_jpy') if topic.get('candidate_first') is True and not cache_only else row.get('price')),
             'discovery_score': row.get('score', 1), 'rating': rating, 'review_count': count,
         })
         if len(candidates) >= max_products:
@@ -340,6 +340,9 @@ def select_viable_topic(
             raise error
         for topic in ranked:
             tried_slugs.add(topic['slug'])
+            if topic.get('candidate_first') is True:
+                return _select_candidate_first_topic(topic, feedback, cache_only=cache_only,
+                                                     provider=getattr(source,'provider_metadata',None))
             try:
                 products, discovery_trace = collect_unique_products(topic, cache_only=cache_only)
                 if not discovery_trace['complete']:
@@ -439,6 +442,48 @@ def select_viable_topic(
     error = PlanningError('all novel planning candidates failed independent comparison acceptance')
     error.viability_probes = probes
     raise error
+
+
+def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prior=None,excluded=()):
+    from candidate_first import collect, materialize
+    from safety_recall import unsafe_products
+    pool,trace=collect(topic,search=discover_products,verify=_verified_product,
+                       dedupe=dedupe_content_products,cache_only=cache_only,exclude=excluded,prior=prior)
+    probes=[{'slug':topic['slug'],'candidate_count':len(pool),'discovery':trace}]
+    remaining=pool
+    for _ in range(3):
+        try:
+            final,six,selection=materialize(topic,remaining)
+        except ValueError as exc:
+            raise ProductSelectionError(str(exc)) from exc
+        flags,_=unsafe_products(six)
+        if any(f['status']=='NOT_CHECKED' for f in flags):
+            from safety_government_feed import GovernmentFeedUnavailable
+            raise GovernmentFeedUnavailable('official recall register has not completed refresh')
+        if flags:
+            rejected={f['asin'] for f in flags}
+            if not rejected & {p['asin'] for p in remaining}:
+                raise ProductSelectionError('product safety check did not supply exact candidates')
+            remaining=[p for p in remaining if p['asin'] not in rejected]
+            continue
+        evidence=build_evidence(final,six,selection)
+        acceptance=independent_review(evidence)
+        issues=receipt_issues(acceptance,evidence)
+        if not issues:
+            final.update(_product_acceptance=acceptance,_accepted_selection_asins=[p['asin'] for p in six],
+                         _accepted_selection_metadata=selection,
+                         selection_reason='six products passed independent evidence acceptance')
+            if provider: final['_planning_provider_metadata']=provider
+            probes[0]['grouping_mode']=selection['grouping_mode']
+            final['_verified_candidate_pool']=remaining
+            return final,six,probes
+        by_ref={p['ref']:p['asin'] for p in evidence['products']}
+        rejected={by_ref[c['ref']] for c in (acceptance.get('review') or {}).get('products',[])
+                  if c.get('topic_fit') is False and c.get('ref') in by_ref}
+        if not rejected:
+            raise ProductSelectionError('; '.join(issues))
+        remaining=[p for p in remaining if p['asin'] not in rejected]
+    raise ProductSelectionError('candidate-first safety or product QA replacement exhausted')
 
 
 def _compact_search_key(product: dict) -> str:
@@ -725,6 +770,43 @@ def _obsolete_identity_review(artifact: dict) -> bool:
                 issue.endswith(': identity has no source anchor') for issue in issues))
 
 
+def _reselect_candidate_first(slug, topic, progress, *, cache_only):
+    from product_candidate_registry import is_ng
+    from discovery_adapters import AmazonSearchUnavailable
+    from growth_recovery import defer_provider, provider_unavailable
+    prior=progress.get('candidates') or []
+    excluded=set(progress.get('excluded_asins') or [])|{p['asin'] for p in prior if is_ng(p['asin'])}
+    old=read_artifact(slug,'evidence.json',{}) or {}
+    blocker=read_artifact(slug,'product-qa-remediation.json',{}) or {}
+    excluded.update(blocker.get('needs_remediation_asins') or [])
+    first_product_pass=not progress.get('complete') and progress.get('reuse_previous_products') is False
+    if not first_product_pass and not (excluded & {p['asin'] for p in old.get('products',[])}):
+        message='candidate-first replacement requires an exact rejected product or changed evidence'
+        request_product_reselection(slug,[message])
+        raise GrowthRuntimeError(message)
+    try:
+        final, six, _ = _select_candidate_first_topic(topic,{},cache_only=cache_only,prior=prior,excluded=excluded)
+        pool=final.pop('_verified_candidate_pool')
+        selection=final.pop('_accepted_selection_metadata')
+        final.pop('_accepted_selection_asins',None)
+        evidence=build_evidence(final,six,selection)
+        final.pop('_product_acceptance',None)
+        write_artifact(slug,'product-search-progress.json',
+                       {'candidates':pool,'excluded_asins':sorted(excluded),'complete':True})
+        write_artifact(slug,'topic.json',final)
+        replace_product_evidence(slug,evidence,selection)
+    except ProductSelectionError as exc:
+        request_product_reselection(slug,[str(exc)])
+        raise GrowthRuntimeError(f'candidate-first replacement unavailable for {slug}: {exc}') from exc
+    except Exception as exc:
+        if provider_unavailable(exc):
+            defer_provider(slug,role='product',reason=str(exc))
+        elif isinstance(exc,AmazonSearchUnavailable):
+            mark_failure(slug,stage='product',failure_class='runtime_infrastructure',
+                         failure_code='AMAZON_SEARCH_UNAVAILABLE',reason=str(exc),role='planning')
+        raise
+
+
 def _reselect_products(slug: str, *, cache_only: bool) -> None:
     """Keep a durable candidate pool; only return after six products pass QA.
 
@@ -734,6 +816,8 @@ def _reselect_products(slug: str, *, cache_only: bool) -> None:
     topic = dict(read_artifact(slug, 'topic.json'))
     topic.pop('_product_acceptance', None)
     progress = read_artifact(slug, 'product-search-progress.json', {}) or {}
+    if topic.get('candidate_first') is True:
+        return _reselect_candidate_first(slug,topic,progress,cache_only=cache_only)
     from product_candidate_registry import is_ng, set_ng
     pool = [p for p in (progress.get('candidates') or []) if not is_ng(p.get('asin'))]
     excluded = set(progress.get('excluded_asins') or [])

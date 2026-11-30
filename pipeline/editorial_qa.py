@@ -39,7 +39,7 @@ def article_text(payload):
     if any(not isinstance(payload.get(k),str) or not payload[k].strip() for k in FIELDS):raise ValueError('article prose incomplete')
     groups=payload.get('comparison_groups')
     products=payload.get('products')
-    if not isinstance(groups,list) or len(groups)!=3 or not isinstance(products,list) or len(products)!=6:raise ValueError('article groups/products incomplete')
+    if not isinstance(groups,list) or len(groups) not in (1,3) or not isinstance(products,list) or len(products)!=6:raise ValueError('article groups/products incomplete')
     return {'h1':payload['h1'],'lead':payload['lead'],'summary':payload['summary'],
             'comparison_groups':[{'title':g['title'],'angle':g['angle']} for g in groups],
             'products':[{'ref':p['ref'],'h3':p['h3'],'description':p['description']} for p in products],

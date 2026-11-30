@@ -107,7 +107,7 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
     from planning_runtime import PlanningError, discover_candidates, rank_candidates
     from analytics_feedback import load_feedback
     feedback = load_feedback()
-    source = provided if provided is not None else discover_candidates()
+    source = provided if provided is not None else discover_candidates(candidate_first=True)
     candidates = [c for c in rank_candidates(source, feedback)
                   if c.get('slug') not in set(exclude)]
     # Preserve one-topic-per-run ownership and avoid immediately retrying a failed
@@ -141,7 +141,7 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
     from growth_role_business import (_git, select_viable_topic,
                                       select_six, build_evidence)
     from analytics_feedback import load_feedback
-    from growth_recovery import create_job, STATE_ROOT, _append_jsonl, utcnow
+    from growth_recovery import create_job, STATE_ROOT, _append_jsonl, utcnow, read_artifact, write_artifact
     base_head = _git('rev-parse', 'HEAD')
     feedback = load_feedback()
     if not candidates:
@@ -152,7 +152,8 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
     _append_jsonl(STATE_ROOT / 'fresh-topic-attempts.jsonl', {
         'at': utcnow().isoformat(), 'slug': candidate['slug'],
         'status': 'STARTED', 'candidate_count': len(candidates),
-        'searches_per_axis_limit': 2})
+        'searches_per_axis_limit': None if candidate.get('candidate_first') else 2,
+        'candidate_pool_limit': 30 if candidate.get('candidate_first') else None})
     try:
         topic, products, probes = select_viable_topic(
             [candidate], feedback, cache_only=cache_only,
@@ -167,6 +168,7 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
         'at': utcnow().isoformat(), 'slug': candidate['slug'],
         'status': 'PRODUCT_QA_ACCEPTED', 'viability_probes': probes})
     topic.pop('_planning_provider_metadata', None)
+    candidate_pool=topic.pop('_verified_candidate_pool',None)
     accepted_asins = topic.pop('_accepted_selection_asins', None)
     accepted_selection = topic.pop('_accepted_selection_metadata', None)
     if accepted_asins and accepted_selection:
@@ -184,6 +186,8 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
                      planning_provider=provider, viability_probes=probes,
                      save_planning_provider=True)
     slug = job['slug']
+    if candidate_pool is not None and not read_artifact(slug,'product-search-progress.json',None):
+        write_artifact(slug,'product-search-progress.json',{'candidates':candidate_pool,'complete':True})
     return {'slug': slug, 'base_head': base_head,
             'planning_provider': provider, 'viability_probes': probes,
             'topic': topic,
