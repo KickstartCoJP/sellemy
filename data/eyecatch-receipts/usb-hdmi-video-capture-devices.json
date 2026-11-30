@@ -1,48 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 393,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 393
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1765
-  },
-  "generated_at": "2026-10-09T15:07:09.039773+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-30T21:54:07.398244+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "4257e3c0da7337cebea9287c642c114aff793b0af2825e07d4e0ad247ce3af5a",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-usb-hdmi-video-capture-devices-efff49fcae531f04",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "efff49fcae531f04f03c3d1bbf8852d3092c7ab62f304d09e9ffc90eab422ad9",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "664271637a9cb37cca350c92abfa05749cd59658a801a574b56544371e4e5da2",
+  "member_binding_revision": 32,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 20.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/09/28/rollout-2026-09-28T18-23-07-01a0e753-400f-7742-addc-09e42523b98c.jsonl",
-      "used_percent": 80.0,
+      "remaining_percent": 83.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T06-52-56-01a22e72-5b4e-7972-9cec-327fcc671d2c.jsonl",
+      "used_percent": 17.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
-    "reason": "codex_reserve_threshold",
-    "remaining_percent": 20.0,
-    "roll": null,
-    "selected_route": "openai_api"
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 34,
+    "selected_route": "codex",
+    "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T15:07:09.040393+00:00",
+  "routing_recorded_at": "2026-11-30T21:54:07.399579+00:00",
+  "summary": "カメラ、HDMIキャプチャーデバイス、ノートPCの接続を一場面で表現。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22e6e-db4b-7e51-bfd8-bec332cbe385",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 184448,
+    "input_tokens": 190547,
+    "output_tokens": 690,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 191237,
+    "uncached_input_tokens": 6099
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial connection scene",
+  "visual_qa": {
+    "image_sha256": "664271637a9cb37cca350c92abfa05749cd59658a801a574b56544371e4e5da2",
+    "model": "gpt-6-sol",
+    "reason": "カメラとノートPCをキャプチャー機器で接続する場面が写っており、手指や機器に明らかな視覚的欠陥はありません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
