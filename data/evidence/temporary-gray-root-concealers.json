@@ -4,196 +4,297 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "application_area",
+      "id": "popular",
       "keywords": [
-        "生え際",
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "part_precision",
+      "keywords": [
         "分け目",
+        "こめかみ",
+        "細部",
         "ブラシ",
-        "パフ",
-        "スティック"
+        "筆"
       ],
-      "label": "生え際・分け目と塗布部の形"
+      "label": "細い分け目やこめかみを狙って塗る"
     },
     {
-      "id": "formula_and_shade",
+      "id": "hairline_area",
       "keywords": [
-        "一時着色",
+        "顔周り",
+        "生え際",
+        "広い範囲",
         "パウダー",
-        "マスカラ",
-        "色展開"
+        "ファンデーション"
       ],
-      "label": "剤型と髪色に合わせる色展開"
-    },
-    {
-      "id": "use_and_removal",
-      "keywords": [
-        "乾いた髪",
-        "乾燥時間",
-        "シャンプー",
-        "使用上の注意"
-      ],
-      "label": "使用前後の手順と洗い落とす条件"
+      "label": "顔周りの生え際を広めに整える"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/temporary-gray-root-concealers/temporary-gray-root-concealers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "baef72ea7cf5243d0e86668e82dfe3b18ec308cde902ece8375a689245d72a99",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23777,
+      "listing_identity_citations_repaired": [
+        "p1"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1726,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 789,
+      "session_id": "01a22c92-1a28-7060-b00a-047e8f2658f2",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "プリオール ヘアカラー ヘア ファンデーション ダークブラウン 3.6g 暗褐色 白髪かくし 白髪用ファンデ 生え際 分け目 PRIOR",
+          "identity_quote": "プリオール ヘアカラー ヘア ファンデーション ダークブラウン 3.6g 暗褐色 白髪かくし 白髪用ファンデ 生え際 分け目 PRIOR",
+          "reason": "掲載名の「プリオール ヘアカラー ヘア ファンデーション」と「白髪かくし」から商品と用途を識別できる。レビュー件数も人気・定番の切り口に沿う。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "サロンドプロ 白髪かくし カラーオンスプレー",
+          "identity_quote": "",
+          "reason": "掲載名の「サロンドプロ 白髪かくし カラーオンスプレー」から商品と用途を識別できる。レビュー件数があり、人気・定番の候補として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "シエロ ワンデー 1Day 白髪かくし",
+          "identity_quote": "",
+          "reason": "掲載名の「シエロ ワンデー 1Day 白髪かくし」から一日用の白髪隠しと識別できる。選定理由に示された分け目への使い方は細部向けの切り口に合うが、具体的な構造や使用方法を記事で述べる際は根拠との照合が必要。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "part_precision",
+              "quote": "ブローネヘアマスカラ"
+            }
+          ],
+          "identity_key": "ブローネ ヘアマスカラ",
+          "identity_quote": "",
+          "reason": "掲載名の「ブローネヘアマスカラ」と「白髪かくし」から商品と用途を識別できる。マスカラ型は細部を狙う切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "hairline_area",
+              "quote": "根元の白髪を自然にカバーするヘア用パウダー"
+            }
+          ],
+          "identity_key": "セザンヌ ヘアメイクパウダー",
+          "identity_quote": "",
+          "reason": "掲載名の「セザンヌ ヘアメイクパウダー 02」と「根元の白髪を自然にカバーするヘア用パウダー」から商品と用途を識別できる。パウダーという形状が生え際を広めに整える切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "hairline_area",
+              "quote": "頭皮ファンデーション"
+            }
+          ],
+          "identity_key": "ジュモン 彩髪メーク",
+          "identity_quote": "",
+          "reason": "掲載名の「頭皮ファンデーション」と「ジュモン 彩髪メーク」から商品を識別でき、「白髪隠し 薄毛隠し」から用途も確認できる。顔周りの生え際を扱う切り口に合い、他の5商品とも商品系列が異なる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "記事未提出のため商品根拠のみを審査した。掲載名から6商品の商品系列と白髪を一時的に隠す用途を識別でき、既存の3つの紹介切り口に各2商品を配置できる。色や容量だけが異なる同一商品と判断できる組み合わせはない。使用方法や性能に関する具体的な記述は、記事で使用する際に根拠との照合が必要。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Yvonne 白髪隠しスティック コーム一体型 生え際・根元カバー 一時着色 手を汚しにくい 携帯用 20g (#03 コーヒーブラウン)",
-      "asin": "B0HHHPSFPB",
-      "brand": "Yvonne",
+      "amazon_title": "プリオール ヘアカラー ヘア ファンデーション ダークブラウン 3.6g 暗褐色 白髪かくし 白髪用ファンデ 生え際 分け目 PRIOR",
+      "asin": "B073XMN2TR",
+      "brand": "",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61OsldxdGbL._AC_SL1254_.jpg",
-      "matched_comparison_axes": [
-        "application_area",
-        "formula_and_shade"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61ybmR0b5PL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0HHHPSFPB",
+      "product_id": "AMZ-B073XMN2TR",
+      "provisional": true,
+      "rating": 4.1,
       "ref": "p1",
-      "search_key": "Yvonne 白髪隠しスティック コーム一体型 生え際・根元カバ",
-      "selection_score": 0.67,
-      "selected_variant": {
-        "color": "#03 コーヒーブラウン",
-        "size": "20g",
-        "capacity": "20g",
-        "pack_and_contents": "コーム一体型スティック1本",
-        "selected_variations": {
-          "color_name": "#03 コーヒーブラウン"
-        }
-      }
+      "review_count": 2132,
+      "search_key": "プリオール ヘアカラー ヘア ファンデーション ダークブラウン",
+      "selection_reason": "分け目の白髪が数本からまとまって目立つまで、朝の身支度で同じ特製ブラシを使いたい人に。ブラシを立てれば顔周り、寝かせれば広い部分に塗れる。資生堂はシャンプーで落とせると案内し、2025年の@cosmeベストヘアカラー第1位も掲載している。出典：https://www.shiseido.co.jp/pr/product/haircare/hair-foundation/",
+      "sources": []
     },
     {
-      "amazon_title": "綺和美 白髪隠し 白髪かくし 白髪染め スティック ダークブラウン 部分染め 生え際",
-      "asin": "B00EPYLGMS",
-      "brand": "綺和美",
+      "amazon_title": "サロンドプロ 白髪かくし カラーオンスプレー ナチュラルブラウン 82g",
+      "asin": "B00MUAL8ZY",
+      "brand": "",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61ocaoZonAL._AC_SL1200_.jpg",
-      "matched_comparison_axes": [
-        "application_area",
-        "formula_and_shade"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61m-+ewgetL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B00EPYLGMS",
+      "product_id": "AMZ-B00MUAL8ZY",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p2",
-      "search_key": "Yvonne 白髪隠しスティック コーム一体型 生え際・根元カバ",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "ダークブラウン",
-        "size": "1本 (20グラム)",
-        "capacity": "20g",
-        "pack_and_contents": "ポンプ式カラーリングブラシ1本",
-        "selected_variations": {
-          "size_name": "1本 (20グラム)",
-          "color_name": "ダークブラウン"
-        }
-      }
+      "review_count": 656,
+      "search_key": "サロンドプロ 白髪かくし カラーオンスプレー ナチュラルブラウン",
+      "selection_reason": "根元の白髪が一帯に見え、外出前に広い範囲をまとめて整えたい人に。82gのスプレー式で、椿オイル配合による艶のある仕上がりと、シャンプーで洗い流せることが販売情報に明記されている。長く扱われている定番商品で、現在も販売先を確認できる。出典：https://shopping.jreast.co.jp/products/detail/s248/s248-4904651181780",
+      "sources": []
     },
     {
-      "amazon_title": "Yvonne ヘアカラーパウダー 白髪・生え際カバー パフ一体型 ミラー付き 物理着色 自然な仕上がり 12g (#01 ブラック)",
-      "asin": "B0HHHKFCLB",
-      "brand": "Yvonne",
+      "amazon_title": "シエロ ワンデー 1Day 白髪かくし ダークブラウン お出かけ前 1日だけ染める 白髪染め ホーユー",
+      "asin": "B09C28HBZ2",
+      "brand": "",
+      "discovery_axis_id": "part_precision",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61XqVnoAYFL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "application_area",
-        "formula_and_shade"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/411W96DJq3L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0HHHKFCLB",
+      "product_id": "AMZ-B09C28HBZ2",
+      "provisional": true,
+      "rating": 4.0,
       "ref": "p3",
-      "search_key": "Yvonne ヘアカラーパウダー 白髪・生え際カバー パフ一体型",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "#01 ブラック",
-        "size": "12g",
-        "capacity": "12g",
-        "pack_and_contents": "粉末本体＋パフ＋ミラー1点",
-        "selected_variations": {
-          "color_name": "#01 ブラック"
-        }
-      }
+      "review_count": 499,
+      "search_key": "シエロ ワンデー 1Day 白髪かくし ダークブラウン お出かけ",
+      "selection_reason": "細く続く分け目の根元を、髪をとかす動作でたどりたい人に。肌にマーカー部分が直接つきにくいクシ型で、根元をとかして色をのせる設計。ダークブラウンは落ち着いた髪色向けで、当日シャンプーで落とせる。出典：https://www.cielo.jp/lineup/1day/",
+      "sources": []
     },
     {
-      "amazon_title": "ヘアラインシャドウ 3色 防水 生え際 分け目 カバー 薄毛 隠し ナチュラル",
-      "asin": "B0HH87CLC6",
-      "brand": "Qin Derdom",
+      "amazon_title": "ブローネヘアマスカラ ダークブラウン 12ml 白髪かくし ウォータープルーフ シャンプーで落とせます 約50回使用可能 自然な仕上がり",
+      "asin": "B075DXWSR7",
+      "brand": "",
+      "discovery_axis_id": "part_precision",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/613w6kGQfBL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "application_area"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/718xb6594nL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0HH87CLC6",
+      "product_id": "AMZ-B075DXWSR7",
+      "provisional": true,
+      "rating": 4.0,
       "ref": "p4",
-      "search_key": "ヘアラインシャドウ 3色 防水 生え際 分け目 カバー 薄毛 隠",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "#03 ライトブラウン",
-        "size": "1本",
-        "capacity": "N/A（販売単位は1本、グラム量での選択なし）",
-        "pack_and_contents": "スポンジヘッド付き1本",
-        "selected_variations": {
-          "color_name": "#03 ライトブラウン",
-          "size_name": "1本"
-        }
-      }
+      "review_count": 1049,
+      "search_key": "ブローネヘアマスカラ ダークブラウン 12ml 白髪かくし ウォ",
+      "selection_reason": "こめかみや顔周りに点在する白髪を、先端で狙って塗りたい人に。花王はブラシのカーブした先端を細かい部分に使う方法を示している。1日タイプで、汗・水に強く、シャンプーで落とせる。出典：https://www.kao.co.jp/blaune/products/mascara/ 、https://www.kao-kirei.com/ja/item/khg/blaune/4901301343512/",
+      "sources": []
     },
     {
-      "amazon_title": "One. ワンドット クイックヘアカバーショット ヘアファンデーション 白髪隠し 分け目・生え際カバー 浮き毛ケア パフ付き 6g ダークブラウン 1点",
-      "asin": "B0H1W1CCK2",
-      "brand": "One.",
+      "amazon_title": "セザンヌ ヘアメイクパウダー 02 明るめブラウン 4.0g 薄毛・根元の白髪を自然にカバーするヘア用パウダー",
+      "asin": "B0FBV282QM",
+      "brand": "",
+      "discovery_axis_id": "hairline_area",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51UCEgaGyCL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "application_area"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51yH7-QOnvL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H1W1CCK2",
+      "product_id": "AMZ-B0FBV282QM",
+      "provisional": true,
+      "rating": 4.1,
       "ref": "p5",
-      "search_key": "One. ワンドット クイックヘアカバーショット ヘアファンデー",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "ダークブラウン",
-        "size": "1点",
-        "capacity": "6g",
-        "pack_and_contents": "本体＋パフ1点",
-        "selected_variations": {
-          "color_name": "ダークブラウン",
-          "size_name": "1点"
-        }
-      }
+      "review_count": 129,
+      "search_key": "セザンヌ ヘアメイクパウダー 02 明るめブラウン 4.0g 薄",
+      "selection_reason": "明るめの髪色で、おでこ沿いの生え際を面としてぼかしたい人に。02は細い髪や明るい髪色になじむ『うぶげブラウン』で、パウダーをぽんぽんとのせて生え際と根元の白髪を補正する設計。単品使用なら石けん・洗顔料・シャンプーで落とせる。出典：https://www.cezanne.co.jp/lineup/4939553042969/ 、https://www.cezanne.co.jp/topics/241115/",
+      "sources": []
     },
     {
-      "amazon_title": "最新【正規品】ララチュー ヘアファンデーション プレミアムEX レフィル ダークブラウン lalachuu 白髪隠し ボリュームアップ 薄毛隠し 増毛 抜け毛 円形脱毛症 生え際 (ダークブラウン, 9g)",
-      "asin": "B0GRTDS8F7",
-      "brand": "ララチュー",
+      "amazon_title": "白髪隠し 薄毛隠し 頭皮ファンデーション 頭皮 カバー ジュモン 彩髪メーク(ダークブラウン)",
+      "asin": "B002UNCJFY",
+      "brand": "",
+      "discovery_axis_id": "hairline_area",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61lwjL1eQvL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "application_area"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/81WivamcjHL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GRTDS8F7",
+      "product_id": "AMZ-B002UNCJFY",
+      "provisional": true,
+      "rating": 4.0,
       "ref": "p6",
-      "search_key": "最新 ララチュー ヘアファンデーション プレミアムEX レフィル",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "ダークブラウン",
-        "size": "レフィル",
-        "capacity": "9g",
-        "pack_and_contents": "詰替レフィル1個",
-        "selected_variations": {}
-      }
+      "review_count": 201,
+      "search_key": "白髪隠し 薄毛隠し 頭皮ファンデーション 頭皮 カバー ジュモン",
+      "selection_reason": "顔周りの生え際の白髪に加え、髪の間から見える頭皮も気になる人に。髪と頭皮の両方に塗れるクリーミーなファンデーションで、販売店はパフで塗り、生え際は前から徐々にぼかす使い方と、シャンプーで落とせることを案内している。出典：https://item.rakuten.co.jp/atbeautyplus/atbeauty-006935/",
+      "sources": []
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "application_area",
-      "formula_and_shade"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B073XMN2TR",
+            "reason": "分け目の白髪が数本からまとまって目立つまで、朝の身支度で同じ特製ブラシを使いたい人に。ブラシを立てれば顔周り、寝かせれば広い部分に塗れる。資生堂はシャンプーで落とせると案内し、2025年の@cosmeベストヘアカラー第1位も掲載している。出典：https://www.shiseido.co.jp/pr/product/haircare/hair-foundation/"
+          },
+          {
+            "asin": "B00MUAL8ZY",
+            "reason": "根元の白髪が一帯に見え、外出前に広い範囲をまとめて整えたい人に。82gのスプレー式で、椿オイル配合による艶のある仕上がりと、シャンプーで洗い流せることが販売情報に明記されている。長く扱われている定番商品で、現在も販売先を確認できる。出典：https://shopping.jreast.co.jp/products/detail/s248/s248-4904651181780"
+          }
+        ]
+      },
+      {
+        "axis_id": "part_precision",
+        "products": [
+          {
+            "asin": "B09C28HBZ2",
+            "reason": "細く続く分け目の根元を、髪をとかす動作でたどりたい人に。肌にマーカー部分が直接つきにくいクシ型で、根元をとかして色をのせる設計。ダークブラウンは落ち着いた髪色向けで、当日シャンプーで落とせる。出典：https://www.cielo.jp/lineup/1day/"
+          },
+          {
+            "asin": "B075DXWSR7",
+            "reason": "こめかみや顔周りに点在する白髪を、先端で狙って塗りたい人に。花王はブラシのカーブした先端を細かい部分に使う方法を示している。1日タイプで、汗・水に強く、シャンプーで落とせる。出典：https://www.kao.co.jp/blaune/products/mascara/ 、https://www.kao-kirei.com/ja/item/khg/blaune/4901301343512/"
+          }
+        ]
+      },
+      {
+        "axis_id": "hairline_area",
+        "products": [
+          {
+            "asin": "B0FBV282QM",
+            "reason": "明るめの髪色で、おでこ沿いの生え際を面としてぼかしたい人に。02は細い髪や明るい髪色になじむ『うぶげブラウン』で、パウダーをぽんぽんとのせて生え際と根元の白髪を補正する設計。単品使用なら石けん・洗顔料・シャンプーで落とせる。出典：https://www.cezanne.co.jp/lineup/4939553042969/ 、https://www.cezanne.co.jp/topics/241115/"
+          },
+          {
+            "asin": "B002UNCJFY",
+            "reason": "顔周りの生え際の白髪に加え、髪の間から見える頭皮も気になる人に。髪と頭皮の両方に塗れるクリーミーなファンデーションで、販売店はパフで塗り、生え際は前から徐々にぼかす使い方と、シャンプーで落とせることを案内している。出典：https://item.rakuten.co.jp/atbeautyplus/atbeauty-006935/"
+          }
+        ]
+      }
     ],
+    "brand_count": 0,
+    "candidate_count": 16,
+    "comparison_axes_covered": [],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "temporary-gray-root-concealers"
 }
