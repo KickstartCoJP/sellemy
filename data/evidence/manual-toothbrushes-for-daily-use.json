@@ -4,152 +4,358 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "head",
+      "id": "popular",
       "keywords": [
-        "ヘッド幅",
-        "ヘッド長",
-        "薄型ヘッド"
+        "人気"
       ],
-      "label": "ヘッドの大きさと厚み"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "bristles",
+      "id": "compact_reach",
       "keywords": [
-        "ラウンド毛",
-        "テーパード毛",
-        "毛の硬さ"
+        "コンパクトヘッド",
+        "薄型ヘッド",
+        "細いネック"
       ],
-      "label": "毛先の形状と硬さ"
+      "label": "奥歯に届かせやすい小さめヘッド"
     },
     {
-      "id": "handle",
+      "id": "gentle_gumline",
       "keywords": [
-        "ネック形状",
-        "グリップ",
-        "ハンドル長"
+        "やわらかめ",
+        "毛先形状",
+        "歯ぐきの際"
       ],
-      "label": "ネックと握り部分の形状"
+      "label": "歯ぐきへの当たり方を考えた毛の仕様"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/manual-toothbrushes-for-daily-use/manual-toothbrushes-for-daily-use.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "68a16e647b7b7c2ae27655fc462baa468cd2f29706ae41fd53c4415d3cb454c5",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25487,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1976,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 1034,
+      "session_id": "01a224a9-67e3-75e2-a47d-7fe79697fb25",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "This toothbrush is not sold at pharmacies or drugstores, but is sold at dentist offices"
+            }
+          ],
+          "identity_key": "Ruscello P-20 (Pisera) Toothbrush, Set of 5, Medium (Regular), with Dedicated Cap, Dental",
+          "identity_quote": "Ruscello P-20 (Pisera) Toothbrush, Set of 5, Medium (Regular), with Dedicated Cap, Dental Exclusive",
+          "reason": "検証済みの商品掲載本文で型番と歯科医院での販売を確認できる。毛の構造に関する詳細は、この出典本文では裏付けられない。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Winner of the Good Design Award"
+            }
+          ],
+          "identity_key": "Easy-to-clean toothbrush that reaches the back of molars | Holes promote drying and hygien",
+          "identity_quote": "Easy-to-clean toothbrush that reaches the back of molars | Holes promote drying and hygiene [Good Design Award Winner] Regular 2-pack (color cannot be selected)",
+          "reason": "検証済みの商品掲載本文で穴のある歯ブラシと受賞表記を確認でき、人気・定番の切り口で紹介できる。乾燥や衛生上の効果は実証済みの性能として扱わない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "compact_reach",
+              "quote": "This toothbrush has an ultra-thin head"
+            }
+          ],
+          "identity_key": "Clinica Advantage Toothbrush, 4 Rows, Ultra Compact, Soft, 6 Pieces + Floss, Bulk Buy, Ult",
+          "identity_quote": "Clinica Advantage Toothbrush, 4 Rows, Ultra Compact, Soft, 6 Pieces + Floss, Bulk Buy, Ultra Thin Head",
+          "reason": "検証済みの商品掲載タイトルで超コンパクト、やわらかめの歯ブラシと識別できる。付属のフロスは比較対象に含めない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "compact_reach",
+              "quote": "The head is small"
+            }
+          ],
+          "identity_key": "Crossfield TePe Select Compact Toothbrush x 5, Compact Extra Soft",
+          "identity_quote": "Crossfield TePe Select Compact Toothbrush x 5, Compact Extra Soft",
+          "reason": "検証済みの商品掲載タイトルで商品系列と仕様を識別でき、小さめヘッドの切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "gentle_gumline",
+              "quote": "Item Firmness Description Soft"
+            }
+          ],
+          "identity_key": "システマハグキプラスハブラシ超コンやわらかめ",
+          "identity_quote": "システマハグキプラスハブラシ超コンやわらかめ",
+          "reason": "検証済みの商品掲載タイトルと本文で、超コンパクトでやわらかめの歯ブラシと確認できる。段差植毛やヘッドの厚さは、この出典本文では未確認。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": false,
+          "axis_support": [],
+          "identity_key": "ディープクリーン ハブラシ ぎっしりプレミアム 超やわらかめ",
+          "identity_quote": "",
+          "reason": "掲載タイトル上は対象に合う手用歯ブラシだが、検証済みの出典がなく、商品識別の引用と毛の構造に関する詳細を裏付けられない。根拠不足だけを理由に商品再選定は求めない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6件の掲載タイトルから、互いに異なる手用歯ブラシとして識別でき、既存の3つの紹介切り口に各2件が合う。p6には検証済みの出典がないため、商品名と超やわらかめという掲載タイトル上の情報を超える説明は未確認として扱う。記事未提出のため記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": false
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ソラデー SOLADEY 5 手磨き歯ブラシ ロゴグリーン 水だけ 電源・電池不要 防災 TiO₂半導体 ソーラーパネル内蔵 替ブラシ交換式(シケン)",
-      "asin": "B0H32P4ZDZ",
-      "brand": "シケン",
+      "amazon_title": "Ruscello P-20 (Pisera) Toothbrush, Set of 5, Medium (Regular), with Dedicated Cap, Dental Exclusive",
+      "asin": "B004JZND88",
+      "brand": "ジーシー",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51susKmUOfL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/313ddTWKDoL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H32P4ZDZ",
+      "product_id": "AMZ-B004JZND88",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p1",
-      "search_key": "ソラデー SOLADEY 5 手磨き歯ブラシ ロゴグリーン 水だ",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "colour": "ロゴグリーン",
-        "count": 1
-      }
+      "review_count": 375,
+      "search_key": "ジーシー Ruscello P-20 (Pisera) Toothbrus",
+      "selection_reason": "歯科医院で扱われる定番を基準に選びたい人に。ジーシーのP-20 ピセラは、短いラウンド毛で歯面を磨き、長いテーパー毛を歯と歯ぐきの境目に当てる段差植毛が特徴。口が小さく、奥歯まわりも歯ぐきの際も一本で丁寧に磨きたい人に向く。メーカーは歯科医院等での購入を案内している。[ジーシー製品情報](https://www.gc.dental/japan/education/public/products/toothbrush/%E3%83%AB%E3%82%B7%E3%82%A7%E3%83%AD%E6%AD%AF%E3%83%96%E3%83%A9%E3%82%B7-p-20-%E3%83%94%E3%82%BB%E3%83%A9)",
+      "sources": [
+        {
+          "brand": "ジーシー",
+          "excerpt": "Ruscello P-20 (Pisera) Toothbrush, Set of 5, Medium (Regular), with Dedicated Cap, Dental Exclusive\nAbout this item\nThis toothbrush is not sold at pharmacies or drugstores, but is sold at dentist offices Many people, such as those who have finished their hospital visits, are using it › See more product details\nBrand ジーシー\nAge Range (Description) Adult\nSpecial Feature Compact\nPower Source No\nItem Firmness Description Medium\nColor Blue, Green, Navy, Orange, Pink\nToothbrush Head Shape Rectangle\nUnit Count 5 本\nIncluded Components Cover\nBristle Material Nylon See more\nBrand: ジーシー",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Ruscello P-20 (Pisera) Toothbrush, Set of 5, Medium (Regular), with Dedicated Cap, Dental Exclusive",
+          "url": "https://www.amazon.co.jp/dp/B004JZND88",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "GUM(ガム) 歯周プロケア デンタル 歯ブラシ#488 ハグキケア [4列超コンパクトヘッド ふつう ハグキケア毛 (極細毛先) ] 単品 ※色は選べません (× 3)",
-      "asin": "B0GZX1FC2K",
-      "brand": "サンスター",
+      "amazon_title": "Easy-to-clean toothbrush that reaches the back of molars | Holes promote drying and hygiene [Good Design Award Winner] Regular 2-pack (color cannot be selected)",
+      "asin": "B09SG15VRF",
+      "brand": "坂部ブラシ",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61lNxfbil7L._AC_SL1065_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/41ZXHWV2CcL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GZX1FC2K",
+      "product_id": "AMZ-B09SG15VRF",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p2",
-      "search_key": "GUM(ガム) 歯周プロケア デンタル 歯ブラシ#488 ハグキ",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "hardness": "ふつう",
-        "head": "4列超コンパクト",
-        "count": 3,
-        "colour": "選択不可"
-      }
+      "review_count": 142,
+      "search_key": "坂部ブラシ Easy-to-clean toothbrush that re",
+      "selection_reason": "受賞歴を手掛かりに、形に理由のある一本を試したい人に。坂部ブラシの穴あきハブラシは、奥歯の裏に向けたスリムなヘッドとカーブした柄に加え、中央の穴でブラシを乾きやすくする設計が個性的。奥歯の裏を磨きにくく、使用後の乾き方も気になる人の日常使いに合う。メーカーは2021年グッドデザイン賞受賞を公表している。[坂部ブラシ製品情報](https://sakabe-brush.co.jp/products/)",
+      "sources": [
+        {
+          "brand": "坂部ブラシ",
+          "excerpt": "Easy-to-clean toothbrush that reaches the back of molars | Holes promote drying and hygiene [Good Design Award Winner] Regular 2-pack (color cannot be selected)\nAbout this item\nThorough care for the back of hard to reach teeth: The compact and slim head design allows you to brush the back of your teeth and narrow gaps that are hard to reach with regular toothbrushes. Take your daily toothbrushing to the next level\nPerforated Construction with Exceptional Breathability: The \"hole design\" has ventilation holes on the head for easy drainage and drying. Prevents the growth of bacteria, so you can use it every day\nWinner of the Good Design Award: It has been recognized for functionality and design. It won the Japanese Good Design Award. Ergonomically designed to fit your hand for a long time brushing without fatigue\nCost Performance 2-Piece Set: This easy-to-use 2-piece set allows you to easily replace it on a regular basis. Also recommended for family sharing and stocking up for office and travel › See more product details\nBrand 坂部ブラシ\nAge Range (Description) Adult\nSpecial Feature Handle and bristles are the same color, Paper package to reduce plastic, Slotted Toothbrush\nPower Source No\nItem Firmness Description Medium\nColor Assorted\nMaterial Feature Recyclable\nNumber of Items 2\nToothbrush Head Shape Round\nUnit Count 2 Count See more\nVisit the 坂部ブラシ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Easy-to-clean toothbrush that reaches the back of molars | Holes promote drying and hygiene [Good Design Award Winner] Regular 2-pack (color cannot be selected)",
+          "url": "https://www.amazon.co.jp/dp/B09SG15VRF?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Rerum (リラム) 歯ブラシ ワインレッド 超極細毛 口腔ケア Toothbrush 日本製 平形ブラシ 極細毛 歯科医院専売品 歯医者用 スリムヘッド 手磨き 歯茎ケア",
-      "asin": "B0FC5KTDF6",
-      "brand": "Rerum",
+      "amazon_title": "Clinica Advantage Toothbrush, 4 Rows, Ultra Compact, Soft, 6 Pieces + Floss, Bulk Buy, Ultra Thin Head",
+      "asin": "B0BRZFXZRV",
+      "brand": "クリニカ",
+      "discovery_axis_id": "compact_reach",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61eOBfSXUDL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/81b6kK+EzBL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0FC5KTDF6",
+      "product_id": "AMZ-B0BRZFXZRV",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p3",
-      "search_key": "Rerum (リラム) 歯ブラシ ワインレッド 超極細毛 口腔ケ",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "colour": "ワインレッド",
-        "count": 1
-      }
+      "review_count": 592,
+      "search_key": "クリニカ Clinica Advantage Toothbrush, 4",
+      "selection_reason": "奥歯のさらに奥へヘッドを入れる動きが窮屈な人に。クリニカアドバンテージの4列超コンパクト・やわらかめは、極薄ヘッドと極細ネックを組み合わせた設計。小さなヘッドだけでなく、ネックの細さも重視して奥歯を磨きたい人に向く。[ライオン製品情報](https://clinica.lion.co.jp/product/advantage_brush.htm)",
+      "sources": [
+        {
+          "brand": "クリニカ",
+          "excerpt": "Clinica Advantage Toothbrush, 4 Rows, Ultra Compact, Soft, 6 Pieces + Floss, Bulk Buy, Ultra Thin Head\nAbout this item\nThis toothbrush has an ultra-thin head that reaches deeper into the back of your teeth with a dentist recommended design\nColor: 2x White x Pink, 2x White x Blue, 2x Pink x Pink\nProduct recommended by the Dental Association\nMade in Japan\nContents: 6 pieces + 1 floss › See more product details\nBrand クリニカ\nAge Range (Description) Adult\nSpecial Feature Cleaning, Prevents cavities\nPower Source Manual\nItem Firmness Description Soft\nColor White X Pink, White X Blue, Pink X Pink\nMaterial Feature Recyclable\nNumber of Items 6\nToothbrush Head Shape Rectangle\nUnit Count 6 本 See more\nVisit the クリニカ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Clinica Advantage Toothbrush, 4 Rows, Ultra Compact, Soft, 6 Pieces + Floss, Bulk Buy, Ultra Thin Head",
+          "url": "https://www.amazon.co.jp/dp/B0BRZFXZRV?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "【Amazon.co.jp限定】システマ ハブラシ ふつう 超コンパクト しっかり毛腰タイプ 6本セット+ フロス付き 薄型ヘッド 超極細毛 歯ブラシ 歯周病",
-      "asin": "B07XLS1CMR",
-      "brand": "ライオン システマ",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81WM8kaWXGL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B07XLS1CMR",
-      "ref": "p4",
-      "search_key": "超極細毛先の竹製歯ブラシ 1本、20000本の柔らかい毛束、敏感",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "head": "超コンパクト",
-        "type": "しっかり毛腰",
-        "hardness": "ふつう",
-        "count": 6,
-        "extra": "フロス1本（おまけは変更の場合あり）",
-        "colour": "指定不可"
-      }
-    },
-    {
-      "amazon_title": "無印良品 ヘッドが交換できる歯ブラシ 部分みがき用ヘッド グレー 全長 184 mm ふつう OAM04A3S",
-      "asin": "B0D44CP829",
-      "brand": "無印良品",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41LyCZ-5+4L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0D44CP829",
-      "ref": "p5",
-      "search_key": "無印良品 ヘッドが交換できる歯ブラシ 部分みがき用ヘッド グレー",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "colour": "グレー",
-        "style": "ヘッド交換式/部分みがき用ヘッド付き",
-        "hardness": "ふつう",
-        "count": 1
-      }
-    },
-    {
-      "amazon_title": "TePe テペ チョイス 歯ブラシ ハンドル＋3ヘッド ソフト ピンク【正規品】【公式】",
-      "asin": "B0CCJJ9GTZ",
+      "amazon_title": "Crossfield TePe Select Compact Toothbrush x 5, Compact Extra Soft",
+      "asin": "B009ZQRM24",
       "brand": "TePe",
+      "discovery_axis_id": "compact_reach",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61d6nwEo1sL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/41tNPBYIWQL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0CCJJ9GTZ",
+      "product_id": "AMZ-B009ZQRM24",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p4",
+      "review_count": 283,
+      "search_key": "TePe Crossfield TePe Select Compact T",
+      "selection_reason": "奥歯の横や歯列の狭いところへ、先端を向けて細かく動かしたい人に。TePe Select Compactは小さく先細りしたヘッドが特徴で、この候補はエクストラソフト仕様。メーカーは毛先を丸く加工した毛と、小さめのヘッドを好む成人にも適した設計を示している。[TePe製品カタログ](https://prod.tepe.com/globalassets/documents/uk-docs/for-professionals/catalogue/uk-product-catalogue-2025.pdf)",
+      "sources": [
+        {
+          "brand": "TePe",
+          "excerpt": "Crossfield TePe Select Compact Toothbrush x 5, Compact Extra Soft\nAbout this item\nHigh-density bristles allow for thorough brushing\nThe head is small, and the user-friendly handle is easy to grip even for women with small hands\nThe tapered brush head efficiently cleans hard-to-brush areas\nTepe products are made with the cooperation of dental universities, actual dentists, and dental hygienists. Designed in Sweden, they emphasize functionality, ease of use, and eco-friendliness\n※Color cannot be selected › See more product details\nBrand TePe\nAge Range (Description) Adult\nSpecial Feature Compact\nPower Source No\nItem Firmness Description Soft\nColor Assorted\nNumber of Items 1\nToothbrush Head Shape Diamond Shaped\nUnit Count 5 本\nBristle Material Polyamide See more\nVisit the Tepe Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Crossfield TePe Select Compact Toothbrush x 5, Compact Extra Soft",
+          "url": "https://www.amazon.co.jp/dp/B009ZQRM24?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "システマハグキプラスハブラシ超コンやわらかめ",
+      "asin": "B07H39ZFDL",
+      "brand": "システマ",
+      "discovery_axis_id": "gentle_gumline",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61UQLS+QinL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B07H39ZFDL",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p5",
+      "review_count": 244,
+      "search_key": "システマ ハグキプラスハブラシ超コンやわらかめ",
+      "selection_reason": "歯と歯ぐきの境目を狙うときの毛の当たりが気になる人に。システマ ハグキプラスの超コンパクト・やわらかめは、段差植毛の内側の超極細毛を歯周ポケットへ、外側の高密度な毛束を歯ぐきへ当てる設計。薄さ3mmのヘッドで奥歯にも届かせやすく、境目を意識して磨きたい人に向く。[ライオン製品情報](https://www.lion.co.jp/ja/products/show.php?id=86)",
+      "sources": [
+        {
+          "brand": "システマ",
+          "excerpt": "システマハグキプラスハブラシ超コンやわらかめ\nAbout this item\nContents: 1 piece\nIngredients: (Handle material) Body: Polyacetal, Rubber part: SBC, TPC (Bristle material) Saturated polyester resin (bristle hardness) Soft (heat resistance) 176°F (80°C)\nCountry of Origin: China › See more product details\nBrand システマ\nAge Range (Description) Adult\nSpecial Feature Set\nItem Firmness Description Soft\nColor Red\nNumber of Items 1\nUnit Count 1 Count\nModel Name Systema Huggi Plus Hagki Brush Super Cons Soft\nBristle Material Polyester\nHandle Material Plastic See more\nVisit the システマ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "システマハグキプラスハブラシ超コンやわらかめ",
+          "url": "https://www.amazon.co.jp/dp/B07H39ZFDL?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ディープクリーン ハブラシ ぎっしりプレミアム 超やわらかめ (1本・色は選べません)",
+      "asin": "B075M62D9J",
+      "brand": "",
+      "discovery_axis_id": "gentle_gumline",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81JoB7rhXhL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B075M62D9J",
+      "provisional": true,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "TePe テペ チョイス 歯ブラシ ハンドル＋3ヘッド ソフト",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "colour": "ピンク",
-        "hardness": "ソフト",
-        "pack": "ハンドル1本+3ヘッド"
-      }
+      "review_count": 123,
+      "search_key": "ディープクリーン ハブラシ ぎっしりプレミアム 超やわらかめ (",
+      "selection_reason": "広めの毛束を歯ぐきに当てる感触と、ブリッジや部分入れ歯まわりの磨き方が気になる人に。ディープクリーン ぎっしりプレミアムの超やわらかめは、極細毛束を密に植え、中央が高いカーブフィット植毛を採用。メーカーは歯ぐきを包み込むような当たり方と、義歯まわりのすき間への届きやすさを説明している。[花王製品情報](https://www.kao.co.jp/deepclean/products/pre_haburashi/)",
+      "sources": []
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [],
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B004JZND88",
+            "reason": "歯科医院で扱われる定番を基準に選びたい人に。ジーシーのP-20 ピセラは、短いラウンド毛で歯面を磨き、長いテーパー毛を歯と歯ぐきの境目に当てる段差植毛が特徴。口が小さく、奥歯まわりも歯ぐきの際も一本で丁寧に磨きたい人に向く。メーカーは歯科医院等での購入を案内している。[ジーシー製品情報](https://www.gc.dental/japan/education/public/products/toothbrush/%E3%83%AB%E3%82%B7%E3%82%A7%E3%83%AD%E6%AD%AF%E3%83%96%E3%83%A9%E3%82%B7-p-20-%E3%83%94%E3%82%BB%E3%83%A9)"
+          },
+          {
+            "asin": "B09SG15VRF",
+            "reason": "受賞歴を手掛かりに、形に理由のある一本を試したい人に。坂部ブラシの穴あきハブラシは、奥歯の裏に向けたスリムなヘッドとカーブした柄に加え、中央の穴でブラシを乾きやすくする設計が個性的。奥歯の裏を磨きにくく、使用後の乾き方も気になる人の日常使いに合う。メーカーは2021年グッドデザイン賞受賞を公表している。[坂部ブラシ製品情報](https://sakabe-brush.co.jp/products/)"
+          }
+        ]
+      },
+      {
+        "axis_id": "compact_reach",
+        "products": [
+          {
+            "asin": "B0BRZFXZRV",
+            "reason": "奥歯のさらに奥へヘッドを入れる動きが窮屈な人に。クリニカアドバンテージの4列超コンパクト・やわらかめは、極薄ヘッドと極細ネックを組み合わせた設計。小さなヘッドだけでなく、ネックの細さも重視して奥歯を磨きたい人に向く。[ライオン製品情報](https://clinica.lion.co.jp/product/advantage_brush.htm)"
+          },
+          {
+            "asin": "B009ZQRM24",
+            "reason": "奥歯の横や歯列の狭いところへ、先端を向けて細かく動かしたい人に。TePe Select Compactは小さく先細りしたヘッドが特徴で、この候補はエクストラソフト仕様。メーカーは毛先を丸く加工した毛と、小さめのヘッドを好む成人にも適した設計を示している。[TePe製品カタログ](https://prod.tepe.com/globalassets/documents/uk-docs/for-professionals/catalogue/uk-product-catalogue-2025.pdf)"
+          }
+        ]
+      },
+      {
+        "axis_id": "gentle_gumline",
+        "products": [
+          {
+            "asin": "B07H39ZFDL",
+            "reason": "歯と歯ぐきの境目を狙うときの毛の当たりが気になる人に。システマ ハグキプラスの超コンパクト・やわらかめは、段差植毛の内側の超極細毛を歯周ポケットへ、外側の高密度な毛束を歯ぐきへ当てる設計。薄さ3mmのヘッドで奥歯にも届かせやすく、境目を意識して磨きたい人に向く。[ライオン製品情報](https://www.lion.co.jp/ja/products/show.php?id=86)"
+          },
+          {
+            "asin": "B075M62D9J",
+            "reason": "広めの毛束を歯ぐきに当てる感触と、ブリッジや部分入れ歯まわりの磨き方が気になる人に。ディープクリーン ぎっしりプレミアムの超やわらかめは、極細毛束を密に植え、中央が高いカーブフィット植毛を採用。メーカーは歯ぐきを包み込むような当たり方と、義歯まわりのすき間への届きやすさを説明している。[花王製品情報](https://www.kao.co.jp/deepclean/products/pre_haburashi/)"
+          }
+        ]
+      }
+    ],
+    "brand_count": 5,
+    "candidate_count": 30,
+    "comparison_axes_covered": [
+      "gentle_gumline"
+    ],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "manual-toothbrushes-for-daily-use"
 }
