@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 381,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 381
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1753
-  },
-  "generated_at": "2026-10-09T01:29:39.732176+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-30T11:21:17.615120+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "1c79d9ea4da363d14887035ccf72b52e184cee2d0e7c64ad84fd991acf2ebeff",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-manual-vegetable-slicers-a3c18acbf357466d",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "a3c18acbf357466d8565952f7a1f7bab0fbdd577ddc7a62aa07c0a64b0a5869d",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7f70433ada031d277d9dd8dc9d16facef0b5dfb51153c351446319459197cd3e",
+  "member_binding_revision": 26,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 99.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T20-19-39-01a22c2e-931b-7882-b91c-0698d7b9f7e2.jsonl",
+      "used_percent": 1.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 88,
-    "selected_route": "openai_api",
+    "remaining_percent": 99.0,
+    "roll": 62,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T01:29:39.732877+00:00",
+  "routing_recorded_at": "2026-11-30T11:21:17.618271+00:00",
+  "summary": "A 1536x1024 PNG showing a hand-guarded vegetable slicer in use, with sliced cucumber and cut carrot in a home kitchen.",
+  "thread_id": "01a22c2b-7157-7cc3-9bd8-d6ffb0bd72fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 148352,
+    "input_tokens": 193047,
+    "output_tokens": 761,
+    "reasoning_output_tokens": 26,
+    "total_tokens": 193808,
+    "uncached_input_tokens": 44695
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "7f70433ada031d277d9dd8dc9d16facef0b5dfb51153c351446319459197cd3e",
+    "model": "gpt-6-sol",
+    "reason": "野菜スライサーでにんじんを千切りにしており、手指や器具に明らかな視覚的欠陥は見られない。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
