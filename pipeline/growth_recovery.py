@@ -4,6 +4,7 @@ import json
 import hashlib
 import os
 import shutil
+import sys
 import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -269,9 +270,22 @@ def recover_legacy_failed_jobs() -> list[str]:
 
 
 def eligible_job(*, now: datetime | None = None, lane: str | None = None) -> dict | None:
-    current = now or utcnow()
     eligible = []
-    for row in all_jobs():
+    rows = all_jobs()
+    if any(row.get('status') == 'ACTIVE' and row.get('current_stage') in
+           {'COO_REVIEW_PENDING', 'CEO_REVIEW_PENDING'} for row in rows):
+        from unified_article_review import reconcile_pending
+        try:
+            recovered = reconcile_pending(rows, register_missing=False)
+        except Exception as exc:
+            print(f'Shared article decision recovery unavailable: {exc}', file=sys.stderr)
+        else:
+            for item in recovered['errors']:
+                print(f"Shared article decision recovery failed for {item['slug']}: {item['error']}", file=sys.stderr)
+            if recovered['applied']:
+                rows = all_jobs()
+    current = now or utcnow()
+    for row in rows:
         if row.get('status') in TERMINAL_STATUSES:
             continue
         if lane == 'publication' and row.get('current_stage') != 'PUBLISH_PENDING':

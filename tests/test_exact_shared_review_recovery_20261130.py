@@ -130,3 +130,35 @@ def test_existing_queue_identity_without_rewriting_the_card(tmp_path,failure):
             assert gr.load_job(slug)['review_id']==rid
             assert review.publication_review(slug,payload=gr.read_artifact(slug,'payload.json'),evidence=e)['reviewer_role']=='coo'
             assert db.read_one(root,rid)==before
+
+@pytest.mark.parametrize('decision,stage',[('承認','EYECATCH_PENDING'),('差戻し','QA_FAILED')])
+def test_scheduler_repairs_interrupted_existing_unbound_decision(tmp_path,decision,stage):
+    from qa_certification import certify
+    p,e,a=accepted_fixture();slug=p['slug'];rid='unified:BU002-existing-queue'
+    root=tmp_path/'registry'; jobs=tmp_path/'jobs'; (jobs/slug).mkdir(parents=True)
+    with patch.object(gr,'JOBS_ROOT',jobs),patch.object(gr,'EVENTS_PATH',tmp_path/'events.jsonl'),patch.object(review,'_registry',return_value=(db,root)):
+        qa={'overall_pass':True}; cert=certify(p,e,qa,a)
+        state={'slug':slug,'category':p['category'],'schema_version':1,'status':'ACTIVE',
+               'current_stage':'COO_REVIEW_PENDING','created_at':gr._iso(),'updated_at':gr._iso()}
+        for name, value in [('payload',p),('evidence',e),('acceptance',a),('qa',qa),('qa-certification',cert),('state',state)]:
+            gr.write_artifact(slug,name+'.json',value)
+        metadata={'scope':'BU-002','producer_kind':'sellemy-prepublish','slug':slug,'artifact_sha256':review.digest(p)}
+        db.submit(root,submission_id='older-review',**metadata)
+        db.decide(root,'unified:older-review','承認','historical',reviewer_role='ceo',reviewer_identity='test')
+        db.submit(root,submission_id=rid.removeprefix('unified:'),**metadata)
+        before=db.read_one(root,rid)
+        assert gr.eligible_job(lane='production') is None and gr.load_job(slug)==state
+        edits={'editedSellemy':{'h1':'approved edit'}} if decision=='承認' else {}
+        with patch.object(review,'apply_result',side_effect=RuntimeError('simulated interruption')):
+            with pytest.raises(RuntimeError,match='simulated interruption'):
+                dispatch.complete(root,rid,decision,'reason',edits,reviewer_role='coo',reviewer_identity='test')
+        recorded=db.status(root,rid)
+        assert recorded['decision']==decision and db.items(root)==[] and gr.load_job(slug)==state
+        due=gr.eligible_job(lane='production')
+        assert due['current_stage']==stage and due['review_id']==rid
+        assert db.read_one(root,rid)==before and db.status(root,rid)==recorded
+        assert review.reconcile_pending()=={'applied':[],'errors':[]}
+        if decision=='承認':
+            assert gr.read_artifact(slug,'payload.json')['h1']=='approved edit'
+        else:
+            assert gr.read_artifact(slug,'gate-feedback.json')['ceo_rework']=='reason'

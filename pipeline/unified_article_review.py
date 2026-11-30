@@ -1,6 +1,6 @@
 """Sellemy consumes the single CEO review registry. No independent approval entry."""
 from __future__ import annotations
-import os,sys
+import json,os,sqlite3,sys
 from pathlib import Path
 from comparison_acceptance import digest,evidence_content,TEXT_EDIT_FIELDS,GROUP_EDIT_FIELDS,PRODUCT_EDIT_FIELDS
 from payload_schema import validate_payload
@@ -153,23 +153,64 @@ def current_result(slug):
     return registry.status(root,rid)
 
 
-def reconcile_pending():
+def _decided_unbound_ids(registry, root):
+    """Read only decisions prepared by the existing certified-article path."""
+    path=registry._database(root)
+    if not path.is_file():return {}
+    with sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True) as db:
+        values=db.execute("""SELECT review_id, exact_payload FROM submissions
+            WHERE archived=0 AND decision IN ('承認','否認','差戻し')
+            AND reviewer_role IN ('ceo','coo')
+            AND json_extract(exact_payload,'$.scope')='BU-002'
+            AND json_extract(exact_payload,'$.producer_kind')='sellemy-prepublish'
+            AND json_type(decision_data,'$.existing_qa_certification_sha256')='text'""").fetchall()
+    result={}
+    for rid, raw in values:
+        item=json.loads(raw)
+        result.setdefault(item.get('slug'),[]).append(rid)
+    return result
+
+
+def reconcile_pending(rows=None, *, register_missing=True):
     """Repair the business projection if the process died after a DB decision."""
     from growth_recovery import all_jobs
     result={'applied':[],'errors':[]}
-    for row in all_jobs():
-        if row.get('current_stage')!='CEO_REVIEW_PENDING':continue
-        try:
-            rid=row['review_id'];registry,root=_registry()
-            try: record=current_result(row['slug'])
-            except ValueError as exc:
-                if str(exc)!='review_not_found':raise
-                submit_article(row['slug'],read_artifact(row['slug'],'payload.json'),read_artifact(row['slug'],'evidence.json'),rid)
-                record=current_result(row['slug'])
-            if record.get('decision') is not None:
-                result['applied'].append(apply_result(rid))
-        except Exception as exc:
-            result['errors'].append({'slug':row['slug'],'error':str(exc)})
+    rows=[row for row in (all_jobs() if rows is None else rows)
+          if row.get('status')=='ACTIVE'
+          and ((row.get('current_stage')=='CEO_REVIEW_PENDING'
+                and str(row.get('review_id') or '').startswith('unified:'))
+               or (row.get('current_stage')=='COO_REVIEW_PENDING' and not row.get('review_id')))]
+    if not rows:return result
+    registry,root=_registry()
+    from ai_management_os.core.atomic_store import file_lock
+    with file_lock(root/'.locks'/'ceo-review-native-decision.lock'):
+        unbound=_decided_unbound_ids(registry,root) if any(not row.get('review_id') for row in rows) else {}
+        for row in rows:
+            slug=row['slug']
+            try:
+                state=load_job(slug)
+                if state.get('status')!='ACTIVE' or state.get('current_stage')!=row['current_stage']:
+                    continue
+                rid=state.get('review_id')
+                if state['current_stage']=='COO_REVIEW_PENDING':
+                    if rid:continue
+                    ids=unbound.get(slug,[])
+                    if not ids:continue
+                    if len(ids)!=1:raise ValueError('multiple certified decisions for unbound article')
+                    rid=ids[0]
+                    record=registry.status(root,rid)
+                else:
+                    if rid!=row['review_id']:continue
+                    try: record=current_result(slug)
+                    except ValueError as exc:
+                        if str(exc)!='review_not_found':raise
+                        if not register_missing:continue
+                        submit_article(slug,read_artifact(slug,'payload.json'),read_artifact(slug,'evidence.json'),rid)
+                        record=current_result(slug)
+                if record.get('decision') is not None and not record.get('archived'):
+                    result['applied'].append(apply_result(rid))
+            except Exception as exc:
+                result['errors'].append({'slug':slug,'error':str(exc)})
     return result
 
 def uses_shared_review(slug):
