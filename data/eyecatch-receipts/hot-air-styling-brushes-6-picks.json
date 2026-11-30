@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-hot-air-styling-brushes-6-picks-33bf3950ecd59088",
-  "request_sha256": "33bf3950ecd59088bb6af7a21756498996f0866f655ae72edb3eb6a9b582ab02",
-  "image_sha256": "8d96a12ae593abd84f8ea29a139dbddf486e5219e7c693cb1d09b26154a1cd94",
-  "width": 1536,
+  "generated_at": "2026-11-28T15:45:45.903909+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T05:36:45.360061+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7425aa46bd6de99365df2545a126ab4e2a583d2c4f710085b982e479a3707ca8",
+  "member_binding_revision": 20,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 47.0,
+      "resets_at": 1796330023,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/29/rollout-2026-11-29T00-41-55-01a222d1-f4cf-7093-8a8c-21a5bb6eb65c.jsonl",
+      "used_percent": 53.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 47.0,
+    "roll": 53,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-28T15:45:45.905027+00:00",
+  "summary": "朝の洗面台で、カールドライヤーを使って毛先を整える一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a222d1-2610-7ac0-aa58-b9e72b44173d",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 146816,
+    "input_tokens": 152800,
+    "output_tokens": 598,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 153398,
+    "uncached_input_tokens": 5984
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial beauty lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "7425aa46bd6de99365df2545a126ab4e2a583d2c4f710085b982e479a3707ca8",
+    "model": "gpt-6-sol",
+    "reason": "前髪と毛先をカールドライヤーで整える場面が写っており、手や腕、ブラシに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
