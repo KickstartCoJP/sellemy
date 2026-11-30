@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-kerosene-fan-heaters-6-picks-d5574e3889fd5b61",
-  "request_sha256": "d5574e3889fd5b61a75e52ae8070b1de3f30d646a486677f6bee4c08dc78837d",
-  "image_sha256": "5c2a7874aace896930c3280fe8ce659e855377656150f6a4a119f73f66f3b6a3",
-  "width": 1536,
+  "generated_at": "2026-11-30T11:27:40.909369+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-26T08:26:37.893564+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "913316920639d41a3b9196e437589b39a8605c4b91afb7a59651254766069562",
+  "member_binding_revision": 27,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T20-26-01-01a22c34-65b3-74a2-95a2-c7a7d956f99e.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T11:27:40.911562+00:00",
+  "summary": "冬の在宅勤務中、仕事部屋の石油ファンヒーターを確認する一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22c31-1f3a-7ee0-b46d-fc03987720ee",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 147200,
+    "input_tokens": 153192,
+    "output_tokens": 672,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 153864,
+    "uncached_input_tokens": 5992
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home-office lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "913316920639d41a3b9196e437589b39a8605c4b91afb7a59651254766069562",
+    "model": "gpt-6-sol",
+    "reason": "在宅勤務中の人物と石油ファンヒーターが写っており、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
