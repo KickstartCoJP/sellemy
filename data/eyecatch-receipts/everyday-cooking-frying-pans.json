@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 356,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 356
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1728
-  },
-  "generated_at": "2026-10-08T23:45:33.305965+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-30T21:35:53.763880+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "698eeb49e57af05263b979a11c65b76477516d91f9f2b641be5fe5437947f7cd",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-everyday-cooking-frying-pans-d5f4b4898a10f04f",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "d5f4b4898a10f04f2c4cc377aff23f78216a160a20913eba4db05b90d94c7bdc",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7e0c506171b061a7f1bbbf2ba55843b9386c02f5c4ff4823f1617a2d5063a9f0",
+  "member_binding_revision": 29,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-08-29-01a11dc6-7af3-7da0-b8be-2b243997bd9f.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 83.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T20-32-19-01a22c3a-2a3a-7463-b50d-b10ffbe4265a.jsonl",
+      "used_percent": 17.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 99,
-    "selected_route": "openai_api",
+    "remaining_percent": 83.0,
+    "roll": 73,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-08T23:45:33.306597+00:00",
+  "routing_recorded_at": "2026-11-30T21:35:53.765002+00:00",
+  "summary": "狭い一人暮らしのキッチンで、フライパンを引き出しに収める場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a22e61-e805-7853-ae0a-99e520819c83",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 167936,
+    "input_tokens": 178983,
+    "output_tokens": 905,
+    "reasoning_output_tokens": 61,
+    "total_tokens": 179888,
+    "uncached_input_tokens": 11047
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "7e0c506171b061a7f1bbbf2ba55843b9386c02f5c4ff4823f1617a2d5063a9f0",
+    "model": "gpt-6-sol",
+    "reason": "一人暮らしの狭いキッチンでフライパンを収納する場面が写っており、明らかな手足の異常や物体の破綻は見えません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
