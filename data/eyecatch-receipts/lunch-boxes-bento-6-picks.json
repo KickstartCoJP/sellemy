@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-lunch-boxes-bento-6-picks-8898748b88b2df8e",
-  "request_sha256": "8898748b88b2df8eb29593c04b56ccb32d0e2a6a1cf0da83d351c546ec27e431",
-  "image_sha256": "e3a760bb09ddba8ba9fb0eff31526a2313e3eeefede3ca15b41d9894ac8934a9",
-  "width": 1536,
+  "generated_at": "2026-11-30T11:04:36.143638+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-27T05:33:14.292035+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0b5031a6c3b11fa886433e3d9ec992d2a043debefe2b7d39c6d41e41dd35fc17",
+  "member_binding_revision": 24,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T19-58-59-01a22c1b-a7b5-7781-a9b1-6f2130fae506.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 60,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T11:04:36.163599+00:00",
+  "summary": "通勤バッグへの収まり方と、洗うふた・パッキンを一つのキッチン場面で表現。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22c1f-9296-77f2-865b-3e6b28dee0e2",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 140928,
+    "input_tokens": 151729,
+    "output_tokens": 806,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 152535,
+    "uncached_input_tokens": 10801
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "0b5031a6c3b11fa886433e3d9ec992d2a043debefe2b7d39c6d41e41dd35fc17",
+    "model": "gpt-6-sol",
+    "reason": "弁当箱をバッグに入れる場面で、見える手指や容器の形状に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
