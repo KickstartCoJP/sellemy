@@ -4,140 +4,368 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "use_conditions",
+      "id": "popular",
+      "keywords": [
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "wet_hands",
       "keywords": [
         "濡れた手",
-        "乾いた手",
-        "ウォータープルーフ",
-        "まつ毛エクステ条件"
+        "浴室",
+        "使用方法"
       ],
-      "label": "手や顔の濡れ具合と対応メイク"
+      "label": "入浴中に使いやすい、濡れた手で使えるタイプ"
     },
     {
-      "id": "washing_process",
+      "id": "single_step",
       "keywords": [
-        "使用量",
-        "乳化",
-        "すすぎ",
-        "ダブル洗顔"
+        "ダブル洗顔不要",
+        "洗顔",
+        "使用方法"
       ],
-      "label": "使用量とすすぎ・洗顔の条件"
-    },
-    {
-      "id": "formula_container",
-      "keywords": [
-        "全成分",
-        "香料",
-        "ポンプ",
-        "詰め替え適合"
-      ],
-      "label": "成分表示と容器・詰め替え仕様"
+      "label": "洗顔の手間を減らせる、ダブル洗顔不要タイプ"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/makeup-cleansing-oils/makeup-cleansing-oils.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "82c6bb2ec1c3f7f315048ecbc7052aea83f38eb4968e2633d242f8e368297a53",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 27531,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1297,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 445,
+      "session_id": "01a2242a-54e2-7a21-aebf-8bbec16c2fa4",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": true,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Amazon Bestseller"
+            }
+          ],
+          "identity_key": "オルビス(ORBIS) ORBIS ザ クレンジングオイル 120mL メイク落とし 毛穴 化粧落とし 黒ずみ クレンジング",
+          "identity_quote": "オルビス(ORBIS) ORBIS ザ クレンジングオイル 120mL メイク落とし 毛穴 化粧落とし 黒ずみ クレンジング",
+          "reason": "掲載タイトルからクレンジングオイル本体を識別できる。掲載情報のベストセラー表示は、人気・定番という紹介切り口を支える。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "ONE BY KOSE(ワンバイコーセー) クレンジング 毛穴 ポアクリア オイル 本体 180mL 角栓 黒ずみ メイク落とし",
+          "identity_quote": "ONE BY KOSE(ワンバイコーセー) クレンジング 毛穴 ポアクリア オイル 本体 180mL 角栓 黒ずみ メイク落とし",
+          "reason": "掲載タイトルから独立したクレンジングオイル本体を識別できる。人気・定番グループで紹介できる候補であり、具体的な人気順位はこの検証済み掲載情報からは判断しない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wet_hands",
+              "quote": "Wet hands OK"
+            }
+          ],
+          "identity_key": "Softymo (ソフティモ) KOSE Speedy Cleansing Oil, Eyelash Extensions OK, 240 mL, Waterproof",
+          "identity_quote": "Softymo (ソフティモ) KOSE Speedy Cleansing Oil, Eyelash Extensions OK, 240 mL, Waterproof",
+          "reason": "掲載タイトルからクレンジングオイル本体を識別でき、掲載情報は濡れた手で使えると明記している。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wet_hands",
+              "quote": "Can be used even with wet hands and faces"
+            }
+          ],
+          "identity_key": "Mio Cleansing Oil, Additive-Free, 6.1 fl oz (170 ml) x 2 Set, Includes Bonus Item, No Need",
+          "identity_quote": "Mio Cleansing Oil, Additive-Free, 6.1 fl oz (170 ml) x 2 Set, Includes Bonus Item, No Need for Face Wash, Cleansing, Makeup Removal, Natural Essential Oils, Sensitive Skin, Dry Skin, Moisturizing, Pores, Blackheads, Keratin, Corners",
+          "reason": "2本セットという販売形態を除いて商品本体を識別できる。掲載情報は濡れた手や顔で使えると明記している。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "single_step",
+              "quote": "no need for W-washing"
+            }
+          ],
+          "identity_key": "Bifesta Serum Cleansing Oil, Makeup Removal, Pore Care, No Need to Wash Face, 5.2 fl oz (1",
+          "identity_quote": "Bifesta Serum Cleansing Oil, Makeup Removal, Pore Care, No Need to Wash Face, 5.2 fl oz (160 ml)",
+          "reason": "掲載タイトルから独立したクレンジングオイルを識別でき、掲載情報はダブル洗顔不要と明記している。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "single_step",
+              "quote": "No need to wash your face"
+            }
+          ],
+          "identity_key": "Athenia Skin Clear Cleansing Oil, Aroma, 5.9 fl oz (175 ml), Pores/Cuticle, Cleansing, Mak",
+          "identity_quote": "Athenia Skin Clear Cleansing Oil, Aroma, 5.9 fl oz (175 ml), Pores/Cuticle, Cleansing, Makeup Removal, Cleansing Oil/No Double Face Wash Required, Orange",
+          "reason": "掲載タイトルからアロマタイプのクレンジングオイルを識別でき、掲載情報は追加の洗顔が不要と明記している。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみを審査した。検証済みの商品掲載情報から、異なる6つのクレンジングオイルを識別できる。各商品は指定された紹介グループに適合し、個別に紹介できる。記事本文は未提出のため、記事固有の項目は判定していない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ファンケル FANCL マイルド クレンジングオイル 120mL×2本 クレンジング メイク落とし 角栓 毛穴 黒ずみ 化粧落とし",
-      "asin": "B0GN94JPTX",
-      "brand": "FANCL",
+      "amazon_title": "オルビス(ORBIS) ORBIS ザ クレンジングオイル 120mL メイク落とし 毛穴 化粧落とし 黒ずみ クレンジング",
+      "asin": "B0F785ZK2M",
+      "brand": "",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51x-msXOi-L._AC_SL1200_.jpg",
-      "matched_comparison_axes": [
-        "washing_process"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51-hpFiFZsL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GN94JPTX",
+      "product_id": "AMZ-B0F785ZK2M",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p1",
-      "search_key": "カプセルセラム クレンジングオイル クレンジング メイク落とし",
-      "selection_score": 0.505,
-      "selected_variant": "120mL本体×2本、通常タイプ（ブラック＆スムースではない）"
+      "review_count": 1005,
+      "search_key": "オルビス(ORBIS) ORBIS ザ クレンジングオイル 12",
+      "selection_reason": "美容誌3誌と@cosmeの2025年ベストコスメでクレンジング部門などの1位を獲得した定番候補。超微粒子技術でメイクと毛穴汚れに取り組むため、毛穴も気になる人が夜の一本を選ぶ基準になる。濡れた手でも使えるが、落ちにくいメイクには乾いた手が推奨され、使用後は洗顔料での洗顔が必要。出典：オルビス公式 https://www.orbis.co.jp/small/1201053",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "Orbis ORBIS The Cleansing Oil, 4.1 fl oz (120 ml), Makeup Remover, Pores, Makeup Remover, Dark Spots, Cleansing\nAuthentic Orvis Co., Ltd. (new and unopened) are sold by the seller Amazon. This cleansing oil focuses on overwhelming cleaning power and pore problems\nWith Japan's first ultra-fine particle technology (*1), you can instantly apply it to dark makeup and remove the worry of pores, giving you a comfortable bare skin instantly. Skincare 0, we have prepared cleansing (*2) like never before\nDue to unique advanced research, Polar Chemicals has successfully incorporated ultra-fine particles (*3) into the cleansing process that are smaller than nano bubbles. Much smaller than the pores, the ultra-fine particles and oils enter between the skin and the dirt, and spread small to form a moisture veil on the skin surface. This prevents dirt from reattaching to the skin as soon as you wash it out, and helps to conceal fine pore stains! Melt melting oil (*4) dissolves clogs and blackheads, and washes off smooth skin that is invisible\nThe approach to brighten up dullness (*5) for adult skin, achieves outstanding cleansing and moisturizing power, making pores visible (*6) and care for dullness caused by dryness and makes your daily makeup enjoyable\n*1 Based on Polar-Chemise's proprietary (C12-20) alkyl glucoside (moisturizing) formed from micelles, first in Japan (based on our in-house research by J-GLOBAL) *2 Oil cleansing has never been seen in Orbis *3 PolarChemical exclusive (C12-20). Alkyl Glucosi Michelles formed in moisture (moisturizing) *4, Dicapryl Carbonate *5, Due to dryness and dirt *6, Due to disruption of texture › See more product details\nASIN B0F785ZK2M\nCustomer Reviews\n4.4 4.4 out of 5 stars\n(1,005)\n4.4 out of 5 stars\nAmazon Bestseller\n#131 in Beauty (See Top 100 in Beauty)\n#4 in Makeup Cleansing Oils\nDate First Available May 19, 2025\nPackage Dimensions\n‎16.7 x 5 x 4.4 cm; 150 g\nSpecial Features\n‎Non-comedogenic\nScent Name\n‎Unscented\nSkin Type\n‎All Skin Material:, Combination skin, Dry skin, Normal skin, Oily skin\nItem Form\n‎Oil\nTarget Gender\n‎Female\nColor Name\n‎clear\nVisit the オルビス(ORBIS) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Orbis ORBIS The Cleansing Oil, 4.1 fl oz (120 ml), Makeup Remover, Pores, Makeup Remover, Dark Spots, Cleansing",
+          "url": "https://www.amazon.co.jp/dp/B0F785ZK2M?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ナチュレリカバー アロマH2Oオイルクレンジング 150ml W洗顔不要 マツエクでも使用可 濡れた手で使用可能",
-      "asin": "B0F9WJSRFG",
-      "brand": "Natuore Recover",
+      "amazon_title": "ONE BY KOSE(ワンバイコーセー) クレンジング 毛穴 ポアクリア オイル 本体 180mL 角栓 黒ずみ メイク落とし",
+      "asin": "B0BXSHJ3XS",
+      "brand": "ONE BY KOSE(ワンバイコーセー)",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41bItKOsRsL._AC_SL1200_.jpg",
-      "matched_comparison_axes": [
-        "use_conditions"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/5129wZ+UiBL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0F9WJSRFG",
+      "product_id": "AMZ-B0BXSHJ3XS",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p2",
-      "search_key": "ナチュレリカバー アロマH2Oオイルクレンジング 150ml W",
-      "selection_score": 0.505,
-      "selected_variant": "150mL1本"
+      "review_count": 1843,
+      "search_key": "ONE BY KOSE(ワンバイコーセー) クレンジング 毛穴 ポアクリア オイル 本体 180",
+      "selection_reason": "コーセー公式の人気コスメランキングに掲載される180mLのポアクリア オイル。角栓を溶かす洗浄成分と皮脂になじむオイルを組み合わせており、毎日のメイク落としとともに小鼻の角栓汚れをケアしたい人に向く。濡れた手で使え、使用後の洗顔料も不要だが、手や顔が非常に濡れているときは水気を切る。出典：Maison KOSÉ https://maison.kose.co.jp/site/p/cosmeranking2026h2.aspx ・コーセーFAQ https://faq.kose.co.jp/inquiries/eb0d8279f504c12bce68?q=%E3%80%8E%E3%83%AF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B3%E3%83%BC%E3%82%BB%E3%83%BC%E3%80%80%E3%83%9D%E3%82%A2%E3%82%AF%E3%83%AA%E3%82%A2%E3%80%80%E3%82%AA%E3%82%A4%E3%83%AB%E3%80%8F%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&select_id=ef88c31b2ee7&select_sid=6299479",
+      "sources": [
+        {
+          "brand": "ONE BY KOSE(ワンバイコーセー)",
+          "excerpt": "ONE BY KOSE(ワンバイコーセー) クレンジング 毛穴 ポアクリア オイル 本体 180mL 角栓 黒ずみ メイク落とし\nこの商品について\n【ONE BY KOSE の革新的クレンジングオイル】頑固な毛穴角栓を溶解、うるおい守って毛穴の奥までマイクロ洗浄。 毎日のクレンジングで、手軽に徹底ケア。毛穴汚れもメイクも劇落ち。\n【ポアクリア オイルのアプローチ】 ①角栓の原因である角質の除去に効果的な洗浄成分を配合。 ②皮脂を取り除くため、皮脂へのなじみにすぐれたオイルを配合。\n【角栓クリア技術】コーセー独自技術。角栓を溶解する洗浄成分を、毛穴の約20,000分の1サイズに微細化して配合。頑固な毛穴角栓を溶解。\n【厳選したオイル】負担感レスなオイルが高いクレンジング力を発揮。皮脂やあらゆるメイクアップ料になじむオイルで、ウォータープルーフメイクも即落ち。\n【3種の植物由来の美容成分】洗いあがりしっとり、つっぱらない。保湿成分、アボカドオイル、ホホバオイル（ホホバ種子油）、スクワランを配合。 › もっと見る\nブランド ONE BY KOSE(ワンバイコーセー)\n香り グリーンフローラル\n対象年齢 大人\n肌タイプ 全肌質, 混合肌, 脂性肌\n商品パッケージ数 1\n商品特長 メイク落とし, 毛穴ケア\n特徴 汚れの除去, 角質ケア\n商品の形状 オイル\n素材の特徴 植物由来\n商品の個数 1 表示を増やす\nONE BY KOSE(ワンバイコーセー)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ONE BY KOSE(ワンバイコーセー) クレンジング 毛穴 ポアクリア オイル 本体 180mL 角栓 黒ずみ メイク落とし",
+          "url": "https://www.amazon.co.jp/dp/B0BXSHJ3XS",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "草花木果 そうかもっか メイク落とし オイル N 180mL クレンジング クレンジングオイル W洗顔不要 毛穴汚れオフ 角栓 無添加 天然香料",
-      "asin": "B0DSLCCL63",
-      "brand": "草花木果",
+      "amazon_title": "Softymo (ソフティモ) KOSE Speedy Cleansing Oil, Eyelash Extensions OK, 240 mL, Waterproof",
+      "asin": "B0CT488VKV",
+      "brand": "softymo",
+      "discovery_axis_id": "wet_hands",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41xo9BpbKxL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "formula_container"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51q-1X+riYL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0DSLCCL63",
+      "product_id": "AMZ-B0CT488VKV",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p3",
-      "search_key": "草花木果 そうかもっか メイク落とし オイル N 180mL ク",
-      "selection_score": 0.505,
-      "selected_variant": "180mL本体1本"
+      "review_count": 259,
+      "search_key": "softymo (ソフティモ) KOSE Speedy Cleansing Oi",
+      "selection_reason": "入浴中に手が濡れていても使える240mLのスピーディ クレンジングオイル。5種のオーガニック認証ボタニカルオイルと3種のボタニカルシードオイルを保湿成分として配合し、メイクになじませて洗い流した後の洗顔も不要。手や顔が非常に濡れている場合は軽く水気を切るという使い方まで明示されており、浴室で一連の手順を済ませたい人に向く。出典：Maison KOSÉ https://maison.kose.co.jp/site/softymo/g/gWSPD/",
+      "sources": [
+        {
+          "brand": "softymo",
+          "excerpt": "Softymo (ソフティモ) KOSE Speedy Cleansing Oil, Eyelash Extensions OK, 240 mL, Waterproof\nAbout this item\nFormulated with 5 types of organic certified botanical oils (moisturizing) and 3 types of botanical seed oils (moisturizing), this quick-dissolving speedy oil With speedy formulation, quickly achieve bare skin Wet hands OK, eyelash extensions OK, no need for cleansing › See more product details\nBrand softymo\nItem Weight 240 Grams\nItem dimensions L x W x H 40 x 73 x 194 mm\nScent Unscented\nAge Range (Description) Adult\nSkin Type All, Combination, Dry, Normal, Oily\nItem Package Quantity 1\nProduct Benefits Speedy oil with 5 types of certified organic botanical oils (moisturizing) and 3 types of botanical seed oils (moisturizing). Speedy formula for quick smooth skin No need to wash your hands or eyelashesSpeedy oil with 5 types of certified organic botanical oils (moisturizing) and 3 types of botanical seed oils (… See more\nSpecial Feature Dirt Removal, Moisturizes\nItem Form Oil See more\nVisit the ソフティモ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Softymo (ソフティモ) KOSE Speedy Cleansing Oil, Eyelash Extensions OK, 240 mL, Waterproof",
+          "url": "https://www.amazon.co.jp/dp/B0CT488VKV?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ハッコウパンダ 発酵クレンジングオイル175mL 発酵アルガンオイル配合 化粧落とし 毛穴 角栓 メイク 敏感肌 乾燥肌 保湿",
-      "asin": "B0HHF4RTN8",
-      "brand": "HACCO.PANDA",
+      "amazon_title": "Mio Cleansing Oil, Additive-Free, 6.1 fl oz (170 ml) x 2 Set, Includes Bonus Item, No Need for Face Wash, Cleansing, Makeup Removal, Natural Essential Oils, Sensitive Skin, Dry Skin, Moisturizing, Pores, Blackheads, Keratin, Corners",
+      "asin": "B0DT3VWDJN",
+      "brand": "ミュオ",
+      "discovery_axis_id": "wet_hands",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/614Sbp03V0L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71NR0YuXPsL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0HHF4RTN8",
+      "product_id": "AMZ-B0DT3VWDJN",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p4",
-      "search_key": "ハッコウパンダ 発酵クレンジングオイル175mL 発酵アルガンオ",
-      "selection_score": 0.325,
-      "selected_variant": "175mL1本、シトラスハーブの香り"
+      "review_count": 132,
+      "search_key": "ミュオ Mio Cleansing Oil, Additive-Free",
+      "selection_reason": "濡れた手でも使えるミュオのクレンジングオイルを170mL×2本で選べる候補。ホホバ種子油とカニナバラ果実油をクレンジング成分に用い、敏感肌だがしっかりメイクをする人を想定した商品で、柑橘とユーカリの天然精油の香りも個性。入浴中に手を完全に乾かす手間を省きたい人に向き、メーカーはクレンジング後の洗顔も不要としている。出典：クラシエ公式 https://www.kracie.co.jp/products/khp/10192151_21121.html ・FAQ https://www.kracie.co.jp/soudanshitsu/qa/10161556_4569.html",
+      "sources": [
+        {
+          "brand": "ミュオ",
+          "excerpt": "Mio Cleansing Oil, Additive-Free, 6.1 fl oz (170 ml) x 2 Set, Includes Bonus Item, No Need for Face Wash, Cleansing, Makeup Removal, Natural Essential Oils, Sensitive Skin, Dry Skin, Moisturizing, Pores, Blackheads, Keratin, Corners\nAbout this item\nRemove Skin Care for Sensitive Skin: This cleansing oil thoroughly removes makeup and dark spots from your pores while taking care of your skin\nRecommended for those with sensitive skin but firm makeup; Those who want to remove makeup but are concerned about the burden on their skin; Those with sensitive skin that feels dry; Those who want to enjoy the fragrance without additives\n(Time-Saving Cleaning) Waterproof mascara can be turned off. Can be used even with wet hands and faces; No need to wash faces; Can be used for eyelashes\n8 Additives Free: No coloring agents, No synthetic fragrances, No mineral oil, No UV absorbers, Alcohol free (ethanol free), Non-silicone, Sulfate free, Paraben free, Patch tested with the help of people with sensitive skin; Allergy tested Does not cause allergies or skin irritation\n100% Natural Essential Oils: A fresh scent of citrus and eucalyptus › See more product details\nBrand ミュオ\nScent 100% natural essential oils\nSkin Type All, Dry, Sensitive\nProduct Benefits Exfoliating, Makeup Removal, Moisturizing\nItem Form Oil\nMaterial Feature Fragrance Free\nMaterial Type Free Alcohol Free, Artificial Color Free, Paraben Free, Silicone Free\nNumber of Items 2\nUnit Count 2 Count\nUse for Face See more\nVisit the ミュオ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Mio Cleansing Oil, Additive-Free, 6.1 fl oz (170 ml) x 2 Set, Includes Bonus Item, No Need for Face Wash, Cleansing, Makeup Removal, Natural Essential Oils, Sensitive Skin, Dry Skin, Moisturizing, Pores, Blackheads, Keratin, Corners",
+          "url": "https://www.amazon.co.jp/dp/B0DT3VWDJN?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ミュオ 無添加 クレンジングオイル 170ml + ミニボトル 30ml セット",
-      "asin": "B0H8X93KWR",
-      "brand": "muo",
+      "amazon_title": "Bifesta Serum Cleansing Oil, Makeup Removal, Pore Care, No Need to Wash Face, 5.2 fl oz (160 ml)",
+      "asin": "B0D9W54R57",
+      "brand": "Bifesta",
+      "discovery_axis_id": "single_step",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61eHC3AP2kL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51RWlAO4x6L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H8X93KWR",
+      "product_id": "AMZ-B0D9W54R57",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p5",
-      "search_key": "ミュオ 無添加 クレンジングオイル 170ml + ミニボトル",
-      "selection_score": 0.325,
-      "selected_variant": "本体170mL＋ミニボトル30mLの2本セット"
+      "review_count": 116,
+      "search_key": "Bifesta Serum Cleansing Oil, Makeup Remo",
+      "selection_reason": "メイクと毛穴の黒ずみ汚れ・角栓を落とす濃密なオイルに、角質柔軟成分の発酵ハチミツエキスと保湿成分のシアバター、ホホバオイルを配合。しっかりメイクを落としつつ、洗顔を重ねずに夜の手順を終えたい人に向く160mLの一本で、メーカーがW洗顔不要と明記している。出典：マンダム公式 https://www.mandom.co.jp/products/detail.html?id=013095",
+      "sources": [
+        {
+          "brand": "Bifesta",
+          "excerpt": "Bifesta Serum Cleansing Oil, Makeup Removal, Pore Care, No Need to Wash Face, 5.2 fl oz (160 ml)\nAbout this item\nWith rich beauty oil, thoroughly removes pore dirt, blackheads, and makeup stains\nDense beauty oil protects skin moisture while leading to supple skin\nCan be used on wet hands & no need for W-washing, a daily use-friendly feel\nVolume: 5.6 fl oz (160\nMade in Japan › See more product details\nBrand Bifesta\nItem Weight 0.19 Kilograms\nScent Natural essential oil scent\nAge Range (Description) Adult\nSkin Type Normal\nItem Package Quantity 1\nProduct Benefits Makeup Removal\nSpecial Feature Dirt Removal, Exfoliating Care\nActive Ingredients Fermented Honey Extract, Shea Butter, Jojoba Oil\nItem Form Oil See more\nVisit the Bifesta(ビフェスタ) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bifesta Serum Cleansing Oil, Makeup Removal, Pore Care, No Need to Wash Face, 5.2 fl oz (160 ml)",
+          "url": "https://www.amazon.co.jp/dp/B0D9W54R57?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "クレンジングオイル TB (詰め替え 180mL) / クレンジング メイク落とし 洗顔 ダブル洗顔不要 W洗顔不要 マツエク まつエク まつ毛 エクステンション こすらず落ちる するんと落ちる かがやくコスメ 公式 日本製 Z11Z017",
-      "asin": "B0FSRRLZWL",
-      "brand": "スクワビューティ",
+      "amazon_title": "Athenia Skin Clear Cleansing Oil, Aroma, 5.9 fl oz (175 ml), Pores/Cuticle, Cleansing, Makeup Removal, Cleansing Oil/No Double Face Wash Required, Orange",
+      "asin": "B0CKDWSSKH",
+      "brand": "Attenir",
+      "discovery_axis_id": "single_step",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71N-6OeI+aL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "washing_process"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/41dZnpzsmyL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0FSRRLZWL",
+      "product_id": "AMZ-B0CKDWSSKH",
+      "provisional": false,
+      "rating": 4.6,
       "ref": "p6",
-      "search_key": "クレンジングオイル TB (詰め替え 180mL) / クレンジ",
-      "selection_score": 0.325,
-      "selected_variant": "詰替180mL1袋"
+      "review_count": 511,
+      "search_key": "Attenir Athenia Skin Clear Cleansing Oil",
+      "selection_reason": "オレンジの香りを楽しみながら夜の洗顔を一度で終えたい人に向く、175mLのスキンクリア クレンズ オイル。香りの専門企業との協業で作ったピースフルオレンジの香りが特徴で、メーカーの使用方法は約3プッシュをメイクになじませ、水かぬるま湯で流す手順。洗顔料は不要と明記され、濡れた手でも使えるが、洗髪後など肌が非常に濡れているときは水気を軽く拭き取る。出典：アテニア公式 https://www.attenir.co.jp/item/1662-00",
+      "sources": [
+        {
+          "brand": "Attenir",
+          "excerpt": "Athenia Skin Clear Cleansing Oil, Aroma, 5.9 fl oz (175 ml), Pores/Cuticle, Cleansing, Makeup Removal, Cleansing Oil/No Double Face Wash Required, Orange\nAbout this item\nFor Bright, Intimate Skin Overflowing with Transparency: \"Skin Clear Cleansing Oil\" focuses on excellent makeup removal and aging dullness. Not only does it remove \"skin stain*\", but it also has \"freeze keratin\" care that softens the skin, so it washes off bright skin with a more transparent feel. * If your skin looks dull due to age build-up of old keratin. * Old keratin stains\nFrictionless Resilient Oil: This frictionless cleansing oil is thick and cushioned. The elastic texture floats onto your makeup and removes mascara and liquid eyeliner. Combines luxurious feel and quick makeup removal. No need to wash your face, even with wet hands, and can be used for eyelash extensions\nMoist Washing: Carefully selected 8 kinds of natural plant oils. Washes off bright and soft skin. In addition to multi-directional dullness and care, it also contains meadowfoam oil for pore and corners, and Incaomega oil for moisturizing and flexible care. Recommended for those who don't like cleansing oil types. * If your skin looks dull due to age build-up of old keratin\n(Scent Specialists and Development) This fresh fragrance was born from a collaboration with fragrance professional \"@aroma\" company. Based on a blend of chamomile, neroli, and cedarwood that is loved around the world. Juicy, fresh, glamorous yet deep scent. Experience blissful makeup off time with its bouncy citrus scent\n(Product Details) Contents: 5.9 fl oz (175 ml); Approx. 2 months; Type: Peace full orange type; Product Features: No need to wash your face, can be used with wet hands. After washing hair with very wet skin, please lightly wipe dry before use. You can also use eyelash extension using common glue (cyanoacrylate) By rubbing it hard, the eyelashes will fall off easily, so please gently blend in with the flow of the extension. No dying, no mineral oil, paraben free, alcohol free. Allergy tested. Non-comedic formula (acne resistant formula). *Not all people will experience allergies and comedogs › See more product details\nBrand Attenir\nScent Orange\nAge Range (Description) Adult\nSkin Type All\nSpecial Feature Formulated with beauty oil, dull care, penetrating care, moisturizing skin, pore care, aging care, dirt removal, no need to double face washFormulated with beauty oil, dull care, penetrating care, moisturizing skin, pore care, aging care, dirt r… See more\nItem Form Oil\nMaterial Feature Allergy tested\nNumber of Items 1\nUnit Count 175.0 Milliliters\nRecommended Uses For Product Face See more\nVisit the Attenir Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Athenia Skin Clear Cleansing Oil, Aroma, 5.9 fl oz (175 ml), Pores/Cuticle, Cleansing, Makeup Removal, Cleansing Oil/No Double Face Wash Required, Orange",
+          "url": "https://www.amazon.co.jp/dp/B0CKDWSSKH?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "formula_container",
-      "use_conditions",
-      "washing_process"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0F785ZK2M",
+            "reason": "美容誌3誌と@cosmeの2025年ベストコスメでクレンジング部門などの1位を獲得した定番候補。超微粒子技術でメイクと毛穴汚れに取り組むため、毛穴も気になる人が夜の一本を選ぶ基準になる。濡れた手でも使えるが、落ちにくいメイクには乾いた手が推奨され、使用後は洗顔料での洗顔が必要。出典：オルビス公式 https://www.orbis.co.jp/small/1201053"
+          },
+          {
+            "asin": "B0BXSHJ3XS",
+            "reason": "コーセー公式の人気コスメランキングに掲載される180mLのポアクリア オイル。角栓を溶かす洗浄成分と皮脂になじむオイルを組み合わせており、毎日のメイク落としとともに小鼻の角栓汚れをケアしたい人に向く。濡れた手で使え、使用後の洗顔料も不要だが、手や顔が非常に濡れているときは水気を切る。出典：Maison KOSÉ https://maison.kose.co.jp/site/p/cosmeranking2026h2.aspx ・コーセーFAQ https://faq.kose.co.jp/inquiries/eb0d8279f504c12bce68?q=%E3%80%8E%E3%83%AF%E3%83%B3%E3%83%90%E3%82%A4%E3%82%B3%E3%83%BC%E3%82%BB%E3%83%BC%E3%80%80%E3%83%9D%E3%82%A2%E3%82%AF%E3%83%AA%E3%82%A2%E3%80%80%E3%82%AA%E3%82%A4%E3%83%AB%E3%80%8F%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&select_id=ef88c31b2ee7&select_sid=6299479"
+          }
+        ]
+      },
+      {
+        "axis_id": "wet_hands",
+        "products": [
+          {
+            "asin": "B0CT488VKV",
+            "reason": "入浴中に手が濡れていても使える240mLのスピーディ クレンジングオイル。5種のオーガニック認証ボタニカルオイルと3種のボタニカルシードオイルを保湿成分として配合し、メイクになじませて洗い流した後の洗顔も不要。手や顔が非常に濡れている場合は軽く水気を切るという使い方まで明示されており、浴室で一連の手順を済ませたい人に向く。出典：Maison KOSÉ https://maison.kose.co.jp/site/softymo/g/gWSPD/"
+          },
+          {
+            "asin": "B0DT3VWDJN",
+            "reason": "濡れた手でも使えるミュオのクレンジングオイルを170mL×2本で選べる候補。ホホバ種子油とカニナバラ果実油をクレンジング成分に用い、敏感肌だがしっかりメイクをする人を想定した商品で、柑橘とユーカリの天然精油の香りも個性。入浴中に手を完全に乾かす手間を省きたい人に向き、メーカーはクレンジング後の洗顔も不要としている。出典：クラシエ公式 https://www.kracie.co.jp/products/khp/10192151_21121.html ・FAQ https://www.kracie.co.jp/soudanshitsu/qa/10161556_4569.html"
+          }
+        ]
+      },
+      {
+        "axis_id": "single_step",
+        "products": [
+          {
+            "asin": "B0D9W54R57",
+            "reason": "メイクと毛穴の黒ずみ汚れ・角栓を落とす濃密なオイルに、角質柔軟成分の発酵ハチミツエキスと保湿成分のシアバター、ホホバオイルを配合。しっかりメイクを落としつつ、洗顔を重ねずに夜の手順を終えたい人に向く160mLの一本で、メーカーがW洗顔不要と明記している。出典：マンダム公式 https://www.mandom.co.jp/products/detail.html?id=013095"
+          },
+          {
+            "asin": "B0CKDWSSKH",
+            "reason": "オレンジの香りを楽しみながら夜の洗顔を一度で終えたい人に向く、175mLのスキンクリア クレンズ オイル。香りの専門企業との協業で作ったピースフルオレンジの香りが特徴で、メーカーの使用方法は約3プッシュをメイクになじませ、水かぬるま湯で流す手順。洗顔料は不要と明記され、濡れた手でも使えるが、洗髪後など肌が非常に濡れているときは水気を軽く拭き取る。出典：アテニア公式 https://www.attenir.co.jp/item/1662-00"
+          }
+        ]
+      }
     ],
+    "brand_count": 5,
+    "candidate_count": 29,
+    "comparison_axes_covered": [],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "makeup-cleansing-oils"
 }
