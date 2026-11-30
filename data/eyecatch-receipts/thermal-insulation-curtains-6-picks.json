@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-thermal-insulation-curtains-6-picks-e44e75c2a0f7f63d",
-  "request_sha256": "e44e75c2a0f7f63d477309f29eeb5d730544cccc9e9959d302a5640e56e9e0e2",
-  "image_sha256": "0ebccf360ee7f24a32d746ebe6fdfeceef277ce1983754bdd8af8014870cb8cc",
-  "width": 1536,
+  "generated_at": "2026-11-30T21:41:58.196386+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T05:53:13.701647+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f66b9192a3ffc11a9dbbb886c0d9b19e5d2ce6ff9feed283321d4c8569bcdda4",
+  "member_binding_revision": 30,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 83.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T06-34-58-01a22e61-e805-7853-ae0a-99e520819c83.jsonl",
+      "used_percent": 17.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 93,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T21:41:58.197773+00:00",
+  "summary": "夜勤明けの昼間の寝室で、遮光カーテンを閉めて眠る準備をする一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a22e67-681f-7b02-8ded-71c95fd398ae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 194048,
+    "input_tokens": 206821,
+    "output_tokens": 917,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 207738,
+    "uncached_input_tokens": 12773
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle bedroom",
+  "visual_qa": {
+    "image_sha256": "f66b9192a3ffc11a9dbbb886c0d9b19e5d2ce6ff9feed283321d4c8569bcdda4",
+    "model": "gpt-6-sol",
+    "reason": "寝室で人物がカーテンを引く場面が記事の内容に合い、明らかな手足の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
