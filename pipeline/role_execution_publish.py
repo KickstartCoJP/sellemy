@@ -9,7 +9,7 @@ from publish_gate import PublishGate, recover_unpublished_commit_after_remote_ra
 from growth_role_business import (
     ROOT, GrowthRuntimeError, PublishRaceError, _git,
     _existing_publish_commit, _publish, _cleanup_expected_dirty, _runtime_failure)
-from codex_provider import (DESIGNER_SURFACE, context_session_id, record_context_quality)
+from codex_provider import (CodexCompactionBootstrapError, DESIGNER_SURFACE, context_session_id, record_context_quality)
 
 
 def _preflight(slug: str) -> tuple[dict, dict, dict, str]:
@@ -57,10 +57,11 @@ def designer(slug: str) -> dict:
         record_execution(slug=slug, role='designer', event_type='success', stage='eyecatch')
         return {'eyecatch': receipt}
     except Exception as exc:
-        failure_class = 'runtime_infrastructure' if _runtime_failure(exc) else 'role_quality'
+        startup_failed = isinstance(exc.__cause__, CodexCompactionBootstrapError)
+        failure_class = 'runtime_infrastructure' if startup_failed or _runtime_failure(exc) else 'role_quality'
         role_return = failure_class == 'role_quality'
         mark_failure(slug, stage='eyecatch', failure_class=failure_class,
-                     failure_code='EYECATCH_GENERATION_FAILED',
+                     failure_code='EYECATCH_PROVIDER_BOOTSTRAP_FAILED' if startup_failed else 'EYECATCH_GENERATION_FAILED',
                      reason=f'{type(exc).__name__}: {exc}',
                      role_return=role_return, role='designer')
         owner = {}
