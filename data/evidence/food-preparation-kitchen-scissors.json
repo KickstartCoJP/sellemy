@@ -4,163 +4,319 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "food_and_blade",
+      "id": "popular",
       "keywords": [
-        "対象食材",
-        "直線刃",
-        "カーブ刃"
+        "人気"
       ],
-      "label": "対応する食材と刃の構造"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "grip_dimensions",
+      "id": "raw_meat_cutting",
       "keywords": [
-        "指穴",
-        "全長",
-        "重量"
+        "鶏肉",
+        "生肉",
+        "下ごしらえ",
+        "刃の形状",
+        "握りやすさ"
       ],
-      "label": "持ち手の形と本体寸法"
+      "label": "生肉をまな板に広げず切り分ける"
     },
     {
-      "id": "cleaning",
+      "id": "cleaning_after_raw_meat",
       "keywords": [
         "分解",
-        "食洗機対応",
-        "乾燥"
+        "刃の付け根",
+        "洗浄方法",
+        "食洗機対応"
       ],
-      "label": "分解方法と洗浄条件"
+      "label": "生肉を切った後の洗いやすさで選ぶ"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/food-preparation-kitchen-scissors/food-preparation-kitchen-scissors.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "67c27bf9df527045ae5676999e0b94e20def46a2f9394e707d0a259d9765babf",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24473,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1335,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 503,
+      "session_id": "01a22e40-80bf-70c2-91d9-aec15db781df",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Multifunctional Kitchen Scissors"
+            }
+          ],
+          "identity_key": "【抗菌ハンドル】 3M スコッチ キッチンバサミ 多機能 料理ばさみ カニ はさみ 分解できる ハサミ 食洗器対応 栓抜き機能付 ステンレス KS-DP200-J",
+          "identity_quote": "【抗菌ハンドル】 3M スコッチ キッチンバサミ 多機能 料理ばさみ カニ はさみ 分解できる ハサミ 食洗器対応 栓抜き機能付 ステンレス KS-DP200-J",
+          "reason": "検証済みの商品掲載文で型番と調理用はさみであることを確認できる。多用途型として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "プラス キッチンバサミ 料理ばさみ 分解 洗える 丸洗い 食洗機対応 ストレスのない切れ味 ステンレス フィットカットカーブ ブラック 切れ味継続 紙箱包装 35-719",
+          "identity_quote": "プラス キッチンバサミ 料理ばさみ 分解 洗える 丸洗い 食洗機対応 ストレスのない切れ味 ステンレス フィットカットカーブ ブラック 切れ味継続 紙箱包装 35-719",
+          "reason": "掲載名で系列と品番を識別できる調理用はさみ。普段使いの選択肢として切り口に合う。刃の構造など、掲載名を超える具体的な説明には追加の根拠が必要。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "貝印 関孫六 カーブキッチン鋏 DH-3313",
+          "identity_quote": "",
+          "reason": "掲載名で型番とカーブ形状の調理用はさみであることを識別できる。食材を切り分ける切り口に合う。肉の脂肪や皮への具体的な使い方は未確認。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "OXO オクソー キッチンバサミ 分解洗浄可能 ハーブストリッパー付 ブラック",
+          "identity_quote": "OXO オクソー キッチンバサミ 分解洗浄可能 ハーブストリッパー付 ブラック",
+          "reason": "掲載名で調理用はさみと識別でき、生肉の下ごしらえを扱う記事の対象から外れない。握り心地や肉を切る際の性能は未確認。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "貝印 KAI キッチンバサミ 関孫六 分解 レギュラー キッチンツール DH3353",
+          "identity_quote": "貝印 KAI キッチンバサミ 関孫六 分解 レギュラー キッチンツール DH3353",
+          "reason": "掲載名にある型番はp3と異なり、分解できる調理用はさみとして洗いやすさの切り口に合う。食洗機対応は未確認。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "ティファール キッチンバサミ 料理ばさみ 分解 錆びにくい 両利き用 「アイスフォース キッチンシザーズ」 10年保証 K18113",
+          "identity_quote": "ティファール キッチンバサミ 料理ばさみ 分解 錆びにくい 両利き用 「アイスフォース キッチンシザーズ」 10年保証 K18113",
+          "reason": "掲載名で系列と型番を識別できる分解式の調理用はさみ。使用後の洗いやすさの切り口に合う。肉の筋切りや食洗機の可否は未確認。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "掲載名から6件の異なる調理用はさみを識別でき、指定された3つの紹介切り口に各2件を割り当てられる。明白な重複や対象外の商品はない。p2〜p6には検証済みの引用元が含まれないため引用欄を空にし、掲載名を超える仕様や性能は確認済みの事実として扱わない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Aos Tavola キッチンバサミ",
-      "asin": "B0H982112X",
-      "brand": "Aos Tavola",
+      "amazon_title": "【抗菌ハンドル】 3M スコッチ キッチンバサミ 多機能 料理ばさみ カニ はさみ 分解できる ハサミ 食洗器対応 栓抜き機能付 ステンレス KS-DP200-J",
+      "asin": "B0CXXC1R1H",
+      "brand": "3M",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61pnpOfl7rL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cleaning"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/71kUrD0OAZL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H982112X",
+      "product_id": "AMZ-B0CXXC1R1H",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p1",
-      "search_key": "キッチンバサミ キッチンハサミ 料理ばさみ 食洗機対応 分解 洗",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "model": "KSH01",
-        "colour": "ブラック×グレー",
-        "pack_count": 1
-      }
+      "review_count": 282,
+      "search_key": "3M スコッチ キッチンバサミ 多機能 料理ばさみ カニ はさみ 分解",
+      "selection_reason": "定番の多用途型を探す読者に。3MのKS-DP200-Jは細かなギザ刃で肉などの食材を捉え、調理中のキャップ開けや栓抜きにも使える。生肉を切った後は刃を分解して付け根まで洗え、食洗機にも対応する。抗菌ハンドルだけに頼らず洗える点も選定理由。[商品情報](https://www.askul.co.jp/p/XX73612/)",
+      "sources": [
+        {
+          "brand": "3M",
+          "excerpt": "[Antibacterial Handle] 3M Scotch KS-DP200-J Multifunctional Kitchen Scissors, Crab Scissors, Detachable, Dishwasher Safe, Bottle Opener Function, Stainless Steel\nAbout this item\n【Product Information】Size: 210 mm x 82 mm (blade length 82 mm) / Weight: 103 g / Color: Gray / Quantity: 1 piece\n【Sharp and versatile scissors with high-quality stainless steel】 Made with high-quality stainless steel With a fine serrated blade, food materials do not slip easily and are easy to cut, allowing you to easily cut meat fibers, vegetables, crab shells, bones, seafood, dried goods, etc Can cut hard items such as used food packaging, milk cartons, and plastic bottles, making it also recommended for sorting trash\n【Multifunctional, one tool for many tasks】 Can be used as a bottle opener, cap opener aid, and nutcracker\n【Easy to clean and hygienically usable】 The blade surface, which has been electrolytic polished, is resistant to dirt and easy to clean Disassembles for thorough cleaning down to the smallest parts It is also compatible with dishwashers The handle is made of antibacterial plastic material ※ ※Antibacterial effectiveness has been confirmed by a third-party testing agency, but it does not guarantee suppression of all bacteria › See more product details\nColor gray\nMaterial Stainless Steel\nBrand 3M\nProduct Dimensions 21L x 8.2W cm\nStyle kitchen scissors\nVisit the スリーエム(3M) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[Antibacterial Handle] 3M Scotch KS-DP200-J Multifunctional Kitchen Scissors, Crab Scissors, Detachable, Dishwasher Safe, Bottle Opener Function, Stainless Steel",
+          "url": "https://www.amazon.co.jp/dp/B0CXXC1R1H?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "HENCKELS クールカット料理バサミ",
-      "asin": "B001TUTG00",
-      "brand": "ヘンケルス",
+      "amazon_title": "プラス キッチンバサミ 料理ばさみ 分解 洗える 丸洗い 食洗機対応 ストレスのない切れ味 ステンレス フィットカットカーブ ブラック 切れ味継続 紙箱包装 35-719",
+      "asin": "B0B7M6SVML",
+      "brand": "",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41mZO9LKftL._SL1000_.jpg",
-      "matched_comparison_axes": [
-        "cleaning"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61cNBAvChdL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B001TUTG00",
+      "product_id": "AMZ-B0B7M6SVML",
+      "provisional": true,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "キッチンバサミ キッチンはさみ 分解して洗える オールステンレス",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "13969-002",
-        "colour": "クリアハンドル／ステンレス刃",
-        "pack_count": 1
-      }
+      "review_count": 3869,
+      "search_key": "プラス キッチンバサミ 料理ばさみ 分解 洗える 丸洗い 食洗機",
+      "selection_reason": "鶏肉を切る普段使いの一丁を選びたい読者に。プラスの料理はさみ35-719は、カーブ刃に厚刃と細かなギザ刃を組み合わせ、食材をつかんで切る設計。刃は意図せず外れにくい分解設計で、使用後は取り外して洗え、食洗機にも対応する。[メーカー資料](https://bungu.plus.co.jp/product/cut/use/fcc_cooking/feature.html)",
+      "sources": []
     },
     {
-      "amazon_title": "コモライフ ステンレス製食事用ハサミ",
-      "asin": "B0FRR4Q26X",
-      "brand": "コモライフ",
+      "amazon_title": "貝印 関孫六 カーブキッチン鋏 DH-3313",
+      "asin": "B00J89XSTY",
+      "brand": "",
+      "discovery_axis_id": "raw_meat_cutting",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61ogXuxWLOL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cleaning"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51XVUyuqyQL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0FRR4Q26X",
+      "product_id": "AMZ-B00J89XSTY",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p3",
-      "search_key": "コモライフ ステンレス製 食事用ハサミ キッチン 料理 ばさみ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "392210",
-        "colour": "ステンレス色・ケース付き",
-        "pack_count": 1
-      }
+      "review_count": 1032,
+      "search_key": "貝印 関孫六 カーブキッチン鋏 DH-3313",
+      "selection_reason": "鶏肉の脂肪や皮を、まな板に広げずに切り落としたい読者に。貝印DH3313は食材の下へ刃を入れやすいカーブ形状と、滑りを抑えるセレーション刃を備える。メーカーも、まな板を使わないカットと肉の脂肪を切る用途を明示している。[貝印公式](https://store.kai-group.com/shop/g/g5253/)",
+      "sources": []
     },
     {
-      "amazon_title": "CANARY キッチンハサミ",
-      "asin": "B000O1PC6C",
-      "brand": "長谷川刃物",
+      "amazon_title": "OXO オクソー キッチンバサミ 分解洗浄可能 ハーブストリッパー付 ブラック",
+      "asin": "B000KILLXM",
+      "brand": "",
+      "discovery_axis_id": "raw_meat_cutting",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71oATqgWGPL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cleaning"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61WBYYGb4rL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B000O1PC6C",
+      "product_id": "AMZ-B000KILLXM",
+      "provisional": true,
+      "rating": 4.7,
       "ref": "p4",
-      "search_key": "WORKPRO キッチンハサミ 料理ばさみ 多機能ハサミ 野菜",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "EL-210",
-        "colour": "ブラック",
-        "pack_count": 1
-      }
+      "review_count": 13093,
+      "search_key": "OXO オクソー キッチンバサミ 分解洗浄可能 ハーブストリッパ",
+      "selection_reason": "鶏肉を切り分けるとき、握り心地も重視する読者に。OXOのキッチンバサミは細かなギザ刃で肉を捉え、ハンドル内側には柔らかく滑りにくいグリップを備える。刃を分解して手洗いできるため、生肉を切った後の手入れまで考えて選べる。食洗機には対応しない。[OXO公式](https://www.oxojapan.com/1072121.html)",
+      "sources": []
     },
     {
-      "amazon_title": "PLUS フィットカットカーブ 多機能料理ばさみ",
-      "asin": "B0BHKXLKL9",
-      "brand": "PLUS",
+      "amazon_title": "貝印 KAI キッチンバサミ 関孫六 分解 レギュラー キッチンツール DH3353",
+      "asin": "B08XX8HDLK",
+      "brand": "",
+      "discovery_axis_id": "cleaning_after_raw_meat",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51eU94E-+nL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cleaning"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61hTFtN1CsL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0BHKXLKL9",
+      "product_id": "AMZ-B08XX8HDLK",
+      "provisional": true,
+      "rating": 4.1,
       "ref": "p5",
-      "search_key": "厚刃 キッチンバサミ 骨切り対応 鶏骨・軟骨もカット 分解できる",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "SC-200SWM 35-709",
-        "colour": "マッシュルームホワイト",
-        "pack_count": 1
-      }
+      "review_count": 184,
+      "search_key": "貝印 KAI キッチンバサミ 関孫六 分解 レギュラー キッチン",
+      "selection_reason": "生肉を切った後、刃の合わせ目まで洗って食洗機でも片付けたい読者に。貝印DH3353は左右の刃を離せるセパレート仕様で、食器洗浄機にも対応する。手を入れやすいハンドル形状を備え、毎日の下ごしらえと洗浄を一続きで考えられる。[貝印公式](https://store.kai-group.com/shop/g/g12850/)",
+      "sources": []
     },
     {
-      "amazon_title": "貝印 関孫六 鍛造オールステンレスカーブキッチン鋏",
-      "asin": "B079Z84Z2M",
-      "brand": "貝印",
+      "amazon_title": "ティファール キッチンバサミ 料理ばさみ 分解 錆びにくい 両利き用 「アイスフォース キッチンシザーズ」 10年保証 K18113",
+      "asin": "B09RK1DN5T",
+      "brand": "",
+      "discovery_axis_id": "cleaning_after_raw_meat",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/619YkfxoydL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cleaning"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51572kP9BZL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B079Z84Z2M",
+      "product_id": "AMZ-B09RK1DN5T",
+      "provisional": true,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "キッチンバサミ 多機能 調理用はさみ ステンレス製 分解洗浄可",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "DH3346",
-        "colour": "ステンレス色",
-        "pack_count": 1
-      }
+      "review_count": 184,
+      "search_key": "ティファール キッチンバサミ 料理ばさみ 分解 錆びにくい 両利",
+      "selection_reason": "生肉を切った後は自分の手で刃の付け根を洗いたい読者に。ティファールK18113は刃を取り外して洗える構造で、メーカーは肉の筋切りにも使えると説明する。左右どちらの手でも握れる設計なので、下ごしらえをする人が変わる家庭にも向く。食洗機は不可のため手洗いする。[ティファール公式](https://www.t-fal.co.jp/kitchen-goods/kitchenknife/products/iceforce-2100126140/)",
+      "sources": []
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "cleaning"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0CXXC1R1H",
+            "reason": "定番の多用途型を探す読者に。3MのKS-DP200-Jは細かなギザ刃で肉などの食材を捉え、調理中のキャップ開けや栓抜きにも使える。生肉を切った後は刃を分解して付け根まで洗え、食洗機にも対応する。抗菌ハンドルだけに頼らず洗える点も選定理由。[商品情報](https://www.askul.co.jp/p/XX73612/)"
+          },
+          {
+            "asin": "B0B7M6SVML",
+            "reason": "鶏肉を切る普段使いの一丁を選びたい読者に。プラスの料理はさみ35-719は、カーブ刃に厚刃と細かなギザ刃を組み合わせ、食材をつかんで切る設計。刃は意図せず外れにくい分解設計で、使用後は取り外して洗え、食洗機にも対応する。[メーカー資料](https://bungu.plus.co.jp/product/cut/use/fcc_cooking/feature.html)"
+          }
+        ]
+      },
+      {
+        "axis_id": "raw_meat_cutting",
+        "products": [
+          {
+            "asin": "B00J89XSTY",
+            "reason": "鶏肉の脂肪や皮を、まな板に広げずに切り落としたい読者に。貝印DH3313は食材の下へ刃を入れやすいカーブ形状と、滑りを抑えるセレーション刃を備える。メーカーも、まな板を使わないカットと肉の脂肪を切る用途を明示している。[貝印公式](https://store.kai-group.com/shop/g/g5253/)"
+          },
+          {
+            "asin": "B000KILLXM",
+            "reason": "鶏肉を切り分けるとき、握り心地も重視する読者に。OXOのキッチンバサミは細かなギザ刃で肉を捉え、ハンドル内側には柔らかく滑りにくいグリップを備える。刃を分解して手洗いできるため、生肉を切った後の手入れまで考えて選べる。食洗機には対応しない。[OXO公式](https://www.oxojapan.com/1072121.html)"
+          }
+        ]
+      },
+      {
+        "axis_id": "cleaning_after_raw_meat",
+        "products": [
+          {
+            "asin": "B08XX8HDLK",
+            "reason": "生肉を切った後、刃の合わせ目まで洗って食洗機でも片付けたい読者に。貝印DH3353は左右の刃を離せるセパレート仕様で、食器洗浄機にも対応する。手を入れやすいハンドル形状を備え、毎日の下ごしらえと洗浄を一続きで考えられる。[貝印公式](https://store.kai-group.com/shop/g/g12850/)"
+          },
+          {
+            "asin": "B09RK1DN5T",
+            "reason": "生肉を切った後は自分の手で刃の付け根を洗いたい読者に。ティファールK18113は刃を取り外して洗える構造で、メーカーは肉の筋切りにも使えると説明する。左右どちらの手でも握れる設計なので、下ごしらえをする人が変わる家庭にも向く。食洗機は不可のため手洗いする。[ティファール公式](https://www.t-fal.co.jp/kitchen-goods/kitchenknife/products/iceforce-2100126140/)"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 1,
+    "candidate_count": 28,
+    "comparison_axes_covered": [],
+    "content_duplicates_removed": [
+      {
+        "asin": "B0CXXC1R1H",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B0CXXC1R1H",
+        "reason": "same_asin"
+      }
+    ],
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": [
+      "B0CXXC1R1H"
+    ],
+    "targeted_replacement": true
   },
   "slug": "food-preparation-kitchen-scissors"
 }
