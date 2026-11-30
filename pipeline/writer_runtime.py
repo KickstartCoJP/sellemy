@@ -38,7 +38,7 @@ WRITER_JSON_SCHEMA = {
                 'required': ['id', 'title', 'angle', 'product_refs'],
                 'properties': {
                     'id': {'type': 'string'}, 'title': {'type': 'string'}, 'angle': {'type': 'string'},
-                    'product_refs': {'type': 'array', 'minItems': 2, 'maxItems': 2, 'items': {'type': 'string'}},
+                    'product_refs': {'type': 'array', 'minItems': 2, 'maxItems': 6, 'items': {'type': 'string'}},
                 },
             },
         },

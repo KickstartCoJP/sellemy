@@ -359,7 +359,7 @@ def replan_one(slug: str) -> dict:
     write_artifact(slug, MARKER, marker)
     try:
         topic, provider = replan_published_topic(slug=slug, category=state['category'],
-                                                 product_theme_name=theme)
+                                                 product_theme_name=theme,candidate_first=True)
         if topic.get('slug') != slug or topic.get('category') != state['category']:
             raise ValueError('normalized Planning identity mismatch')
     except Exception as exc:
