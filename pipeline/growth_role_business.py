@@ -563,6 +563,9 @@ def _unfinished_jobs() -> list[dict]:
 
 
 def _runtime_failure(exc: Exception) -> bool:
+    from growth_recovery import provider_unavailable
+    if provider_unavailable(exc):
+        return True
     text = f'{type(exc).__name__}: {exc}'.lower()
     runtime_markers = (
         'unavailable', 'timeout', 'timed out', 'active writer', 'binding', 'working tree',
@@ -1026,6 +1029,11 @@ def _reselect_products(slug: str, *, cache_only: bool) -> None:
         request_product_reselection(slug, [str(exc)])
         raise GrowthRuntimeError(f'planning_restart_required for {slug}: {exc}') from exc
     except Exception as exc:
+        from growth_recovery import provider_unavailable, defer_provider
+        if provider_unavailable(exc):
+            save_progress()
+            defer_provider(slug, role='product', reason=str(exc))
+            raise GrowthRuntimeError(f'product provider temporarily unavailable for {slug}: {exc}') from exc
         from discovery_adapters import AmazonSearchUnavailable
         if isinstance(exc, AmazonSearchUnavailable):
             save_progress()

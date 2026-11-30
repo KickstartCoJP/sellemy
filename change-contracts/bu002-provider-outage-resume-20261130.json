@@ -1,0 +1,33 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "CEO-BU002-PROVIDER-OUTAGE-RECOVERY-20261130",
+  "instruction_ref": "CEO 2026-11-30: そうならないように改修しろ (prevent production stalls caused by provider exhaustion and permanent holds)",
+  "instruction": "Classify explicit provider capacity/credit/authentication transport failures as temporary infrastructure interruptions. Preserve the current job, phase, artifacts, approval version and quality/retry budgets. Share the existing next_retry_at cooldown among jobs of the same role, retry after five minutes and proceed automatically upon recovery. Recover verified prior Planning holds by source evidence, leaving genuine quality failures and unrelated holds unchanged. No new queue or provider/payment changes.",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "implementer": "BU-002 owner direct isolated Staging patch; no Codex development",
+  "allowed_paths": [
+    "change-contracts/bu002-provider-outage-resume-20261130.json",
+    "pipeline/ceo_review_replanning.py",
+    "pipeline/growth_recovery.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/growth_runtime.py",
+    "pipeline/legacy_article_recovery.py",
+    "pipeline/role_execution_writer.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_provider_outage_resume_20261130.py"
+  ],
+  "preserved_rules": [
+    "Existing QA requirements, true quality failure counting and terminal recovery authorization unchanged.",
+    "Existing CEO/COO review and publication conditions unchanged.",
+    "No new durable queue or independent process. No payment, credentials, model or provider settings changed.",
+    "Production/publication separation retained; unaffected role can continue while another role is deferred.",
+    "Existing job identity, published URL and commit, previous approval and evidence retained."
+  ],
+  "acceptance_tests": [
+    "tests/test_provider_outage_resume_20261130.py"
+  ]
+}
