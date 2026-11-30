@@ -8,6 +8,7 @@ from growth_recovery import load_job,read_artifact,write_artifact,set_stage
 TEXT_FIELDS=TEXT_EDIT_FIELDS
 GROUP_FIELDS=GROUP_EDIT_FIELDS
 PRODUCT_FIELDS=PRODUCT_EDIT_FIELDS
+WRITER_REVIEW_PREFIX='unified:BU002-writer-'
 
 
 def _registry():
@@ -58,10 +59,12 @@ def _job_gate(state, item):
         or state.get('status')!='ACTIVE' or state.get('slug')!=item.get('slug')):
         raise ValueError('not an active matching article review')
     old=(state.get('current_stage')=='COO_REVIEW_PENDING' and not state.get('review_id'))
-    bound=(state.get('current_stage')=='CEO_REVIEW_PENDING' and state.get('review_id')==item.get('id'))
+    rid=state.get('review_id') or ''
+    fresh=(state.get('current_stage')=='COO_REVIEW_PENDING' and rid.startswith(WRITER_REVIEW_PREFIX))
+    bound=((state.get('current_stage')=='CEO_REVIEW_PENDING' or fresh) and rid==item.get('id'))
     if not old and not bound:
         raise ValueError('review version is not the active job')
-    return old
+    return old or fresh
 
 
 def prepare_result(item,decision,edited):
@@ -79,7 +82,8 @@ def prepare_result(item,decision,edited):
         from qa_certification import require_certification
         certification=read_artifact(slug,'qa-certification.json')
         require_certification(certification,original,evidence,read_artifact(slug,'qa.json'),read_artifact(slug,'acceptance.json'))
-        if item.get('evidence_sha256') not in (None,evidence_sha):raise ValueError('reviewed evidence changed')
+        allowed=(None,evidence_sha) if not state.get('review_id') else (evidence_sha,)
+        if item.get('evidence_sha256') not in allowed:raise ValueError('reviewed evidence changed')
     elif evidence_sha!=item.get('evidence_sha256'):
         raise ValueError('reviewed evidence changed')
     if decision!='承認' and edited is not None:raise ValueError('editing requires approval')
@@ -143,6 +147,22 @@ def submit_article(slug,payload,evidence,review_id):
     return registry.submit(root,submission_id=review_id.removeprefix('unified:'),scope='BU-002',slug=slug,artifact_sha256=ph,evidence_sha256=eh,review_type='公開前CEO承認',title='Sellemy公開前承認｜'+payload['h1'],summary='Sellemy公開前CEOレビュー',source_role_id='sellemy-ops',producer_kind='sellemy-prepublish',editable_article=editable,links=[{'label':'未公開原稿プレビュー','url':'/ceo-review-assets/sellemy-prepublish/'+slug+'/'+ph[:12]+'.html'}])
 
 
+def _submit_certified_writer(state):
+    slug=state['slug'];rid=state['review_id']
+    payload=read_artifact(slug,'payload.json');evidence=read_artifact(slug,'evidence.json')
+    from qa_certification import require_certification
+    require_certification(read_artifact(slug,'qa-certification.json'),payload,evidence,
+                          read_artifact(slug,'qa.json'),read_artifact(slug,'acceptance.json'))
+    registry,root=_registry()
+    if any(r.get('slug')==slug and r.get('scope')=='BU-002'
+           and r.get('producer_kind')=='sellemy-prepublish' and r['id']!=rid for r in registry.items(root)):
+        raise ValueError('another article version is already under review')
+    submit_article(slug,payload,evidence,rid)
+    from adaptive_publish import AdaptivePublishController
+    from growth_recovery import ROOT
+    AdaptivePublishController(ROOT).record_ceo_review_arrival(slug,digest(payload),source=state.get('source'))
+
+
 def current_result(slug):
     """Read a result from the registry, never from a local authorization file."""
     rid=load_job(slug).get('review_id')
@@ -179,7 +199,8 @@ def reconcile_pending(rows=None, *, register_missing=True):
           if row.get('status')=='ACTIVE'
           and ((row.get('current_stage')=='CEO_REVIEW_PENDING'
                 and str(row.get('review_id') or '').startswith('unified:'))
-               or (row.get('current_stage')=='COO_REVIEW_PENDING' and not row.get('review_id')))]
+               or (row.get('current_stage')=='COO_REVIEW_PENDING'
+                   and (not row.get('review_id') or str(row['review_id']).startswith(WRITER_REVIEW_PREFIX))))]
     if not rows:return result
     registry,root=_registry()
     from ai_management_os.core.atomic_store import file_lock
@@ -192,8 +213,7 @@ def reconcile_pending(rows=None, *, register_missing=True):
                 if state.get('status')!='ACTIVE' or state.get('current_stage')!=row['current_stage']:
                     continue
                 rid=state.get('review_id')
-                if state['current_stage']=='COO_REVIEW_PENDING':
-                    if rid:continue
+                if state['current_stage']=='COO_REVIEW_PENDING' and not rid:
                     ids=unbound.get(slug,[])
                     if not ids:continue
                     if len(ids)!=1:raise ValueError('multiple certified decisions for unbound article')
@@ -204,8 +224,12 @@ def reconcile_pending(rows=None, *, register_missing=True):
                     try: record=current_result(slug)
                     except ValueError as exc:
                         if str(exc)!='review_not_found':raise
-                        if not register_missing:continue
-                        submit_article(slug,read_artifact(slug,'payload.json'),read_artifact(slug,'evidence.json'),rid)
+                        if rid.startswith(WRITER_REVIEW_PREFIX):
+                            _submit_certified_writer(state)
+                        elif register_missing:
+                            submit_article(slug,read_artifact(slug,'payload.json'),read_artifact(slug,'evidence.json'),rid)
+                        else:
+                            continue
                         record=current_result(slug)
                 if record.get('decision') is not None and not record.get('archived'):
                     result['applied'].append(apply_result(rid))

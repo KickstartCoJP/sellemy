@@ -19,6 +19,8 @@ def apply_approved_edit(slug: str, payload_sha: str, edited: dict, *, reviewer_r
     state = load_job(slug)
     if state.get('status') != 'ACTIVE' or state.get('current_stage') not in ('COO_REVIEW_PENDING', 'CHAT_REVIEW_PENDING'):
         raise ValueError('article not in a review stage')
+    if str(state.get('review_id') or '').startswith('unified:'):
+        raise ValueError('use the common CEO review for this version')
     original = read_artifact(slug, 'payload.json')
     evidence = read_artifact(slug, 'evidence.json')
     if not isinstance(original, dict) or not isinstance(evidence, dict) or digest(original) != payload_sha:
