@@ -1,27 +1,55 @@
 {
-  "generated_at": "2026-10-07T19:29:28.571936+00:00",
+  "generated_at": "2026-11-30T22:06:31.589390+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
   "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
   "image_generation_internal_usage_exposed": false,
-  "image_sha256": "fb8e6af82c85e4a7160ff99a7847f8daeccf9b311b68fd16e147502d5f499b0b",
-  "member_binding_revision": 8,
-  "model": "gpt-6-astra",
+  "image_sha256": "f1fc9e109d4a08f9efa1e5d35a1659f31c5d21a21df67ee8222c57aec09857f6",
+  "member_binding_revision": 34,
+  "model": "gpt-6-sol",
   "model_reported_generation_route": "built-in_image_gen",
   "role_id": "bu-codex-sellemy-designer",
-  "summary": "ジャケットの手入れ前に洋服ブラシを持つ場面。毛面・植毛範囲・木製の柄を明瞭に表現。PNG形式・1536×1024と画像内容を検証済み。",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T07-01-40-01a22e7a-5a97-7a81-a1f4-4f5f27f22fc1.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T22:06:31.590667+00:00",
+  "summary": "玄関で吊るしたウールコートに洋服ブラシをそっと当てる生活場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a22e7a-5a97-7a81-a1f4-4f5f27f22fc1",
   "token_usage": {
     "cache_write_input_tokens": 0,
-    "cached_input_tokens": 527360,
-    "input_tokens": 538198,
-    "output_tokens": 794,
+    "cached_input_tokens": 145024,
+    "input_tokens": 150934,
+    "output_tokens": 628,
     "reasoning_output_tokens": 0,
-    "total_tokens": 538992,
-    "uncached_input_tokens": 10838
+    "total_tokens": 151562,
+    "uncached_input_tokens": 5910
   },
   "token_usage_source": "codex_rollout.turn_token_usage",
-  "visual_family": "Close-up / Texture",
+  "visual_family": "home entryway garment care",
+  "visual_qa": {
+    "image_sha256": "f1fc9e109d4a08f9efa1e5d35a1659f31c5d21a21df67ee8222c57aec09857f6",
+    "model": "gpt-6-sol",
+    "reason": "ウールコートを洋服ブラシで手入れする場面で、手やブラシに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
