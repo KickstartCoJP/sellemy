@@ -4,171 +4,376 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "cutting_modes",
+      "id": "popular",
+      "keywords": [
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "adjustable_thin_slices",
       "keywords": [
         "薄切り",
+        "厚み調整",
+        "スライス幅",
+        "サラダ",
+        "浅漬け"
+      ],
+      "label": "サラダや浅漬けの薄切りを厚みで使い分ける"
+    },
+    {
+      "id": "julienne_prep",
+      "keywords": [
         "千切り",
-        "厚さ調節",
-        "交換刃",
-        "対応食材"
+        "細切り",
+        "刃の形状",
+        "和え物",
+        "炒め物"
       ],
-      "label": "対応する切り方と厚さの調節"
-    },
-    {
-      "id": "holding_and_support",
-      "keywords": [
-        "安全ホルダー",
-        "持ち手",
-        "滑り止め",
-        "容器への設置"
-      ],
-      "label": "食材の保持と本体の支え方"
-    },
-    {
-      "id": "cleaning_and_storage",
-      "keywords": [
-        "分解",
-        "食洗機対応",
-        "刃カバー",
-        "収納寸法"
-      ],
-      "label": "洗える部品と刃の収納"
+      "label": "和え物や炒め物の千切りをまとめて作る"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/manual-vegetable-slicers/manual-vegetable-slicers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "833a022787e3425434882c4cef44df9b711a1c878bd967bd1fe31b7afeeef803",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25881,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1994,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 917,
+      "session_id": "01a224c1-b021-75f0-94e1-482c83539d82",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "セレクト100(貝印) スライサー(厚み調整機能付) 000DH5700",
+          "identity_quote": "セレクト100(貝印) スライサー(厚み調整機能付) 000DH5700",
+          "reason": "取得済みの商品情報に型番と厚み調整機能が明記された単体スライサーで、定番の選択肢として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "下村企販 [越匠] 切れ味鋭い4種の スライサーセット 【日本製】 時短調理できる両刃仕様 2種類のおろしが作れる コンパクト収納",
+          "identity_quote": "下村企販 [越匠] 切れ味鋭い4種の スライサーセット 【日本製】 時短調理できる両刃仕様 2種類のおろしが作れる コンパクト収納",
+          "reason": "掲載タイトルから4種のスライサーセットとして識別でき、複数の切り方を備えた選択肢として紹介できる。個々のプレートの仕様や操作方法は未確認として扱う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "adjustable_thin_slices",
+              "quote": "Adjustable to 3 levels of thickness (0.5mm, 1.3mm, 2.0mm)"
+            }
+          ],
+          "identity_key": "Kyocera Made in Japan Thin Cut Slicer, Ceramic, Rust Free, Disinfecting and Bleaching OK,",
+          "identity_quote": "Kyocera Made in Japan Thin Cut Slicer, Ceramic, Rust Free, Disinfecting and Bleaching OK, 3 Levels, Thickness Adjustment Function, Protector Included, White CSN-182WHP Kyocera",
+          "reason": "型番を伴う薄切りスライサーとして識別でき、取得済みの商品情報に3段階の厚み調整が明記されている。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "adjustable_thin_slices",
+              "quote": "Thickness Adjustments: 3 levels"
+            }
+          ],
+          "identity_key": "Shimomura Kougyou Pro Grade Adjustable Thickness Slicer PG-629 Black",
+          "identity_quote": "Shimomura Kougyou Pro Grade Adjustable Thickness Slicer PG-629 Black",
+          "reason": "PG-629として識別できる厚み調整スライサーで、取得済みの商品情報に3段階の調整が示されている。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "julienne_prep",
+              "quote": "Pro Grade High-Speed Fine Shredder PG-619"
+            }
+          ],
+          "identity_key": "Shimomura Kougyou Made in Japan Pro Grade High-Speed Fine Shredder PG-619",
+          "identity_quote": "Shimomura Kougyou Made in Japan Pro Grade High-Speed Fine Shredder PG-619",
+          "reason": "PG-619として識別できる細千切り器で、千切りの下ごしらえという切り口に合う。提示情報で切り幅の数値が食い違うため、その数値は確定した事実として扱わない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "julienne_prep",
+              "quote": "Slicing Width: Approximately 3mm"
+            }
+          ],
+          "identity_key": "Kai Corporation DH3329 Julienne Shredder, Seki Sonroku, Thick, Regular",
+          "identity_quote": "Kai Corporation DH3329 Julienne Shredder, Seki Sonroku, Thick, Regular",
+          "reason": "DH3329として識別できる千切り器で、取得済みの商品情報には約3mmの切り幅が示されている。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "商品名と取得済み情報から、手動の野菜スライサー・千切り器6商品を個別に識別できる。各商品は指定された紹介切り口に適合する。p1とp6、p4とp5はそれぞれ製品型番と用途が異なり、色や数量だけの違いを示す証拠はない。p2は掲載タイトルで識別できるが、個々のプレートの仕様は未確認として扱う。記事本文がないため、本文に関する判定は行っていない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "京セラ 日本製 薄切り スライサー セラミック サビない 除菌漂白 OK 3段階 厚み調節機能 プロテクター付 ホワイト CSN-182WHP Kyocera",
-      "asin": "B001QW3YSQ",
-      "brand": "京セラ",
+      "amazon_title": "セレクト100(貝印) スライサー(厚み調整機能付) 000DH5700",
+      "asin": "B001TM6FYI",
+      "brand": "KAI",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51Lwtz0LyeL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cutting_modes",
-        "holding_and_support"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/41piOK83iwL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B001TM6FYI",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 1126,
+      "search_key": "KAI セレクト100(貝印) スライサー(厚み調整機能付) 000DH",
+      "selection_reason": "平日の副菜に使う一枚刃の定番として選定。きゅうりのサラダや大根の浅漬けなど、同じ野菜でも料理に合わせて厚みを変えたい人に向く。貝印の[商品説明](https://store.kai-group.com/shop/g/g1034/)には、裏面のスライドで約1.0〜2.5mmに調整でき、収納時は0mmにして刃を隠せるとある。",
+      "sources": [
+        {
+          "brand": "KAI",
+          "excerpt": "Select 100 Kai Seal Slicer (Thickness Adjustment) 000DH5700\nAbout this item\n【Choose from 5 levels of thickness adjustment to suit your cooking】 By simply sliding the lever on the back side of the plate, you can finely adjust the slice thickness in 5 levels from approximately 1.0mm to 2.5mm. This one machine is at your complete disposal\nWide Plate Convenient for Shredding Cabbage and Daikon Radish: The wide width of the plate allows for smooth cuts without snagging even larger ingredients. You can easily make round daikon radish slices, as well as shredded cabbage\n【Handle to Reduce Wrist Strain & Dishwasher Compatible】 Ergonomically designed for easy gripping. Also compatible with dishwashers, making cleanup simple\n【Blade-hiding safety dial storage】 When not in use, set the thickness setting to '0mm' to completely hide the blade tip under the plate for a safe design. This prevents accidental injuries when taking it out of the drawer\nCompatible with Sets: Functional design that can be set perfectly on saucers such as the \"grater\" of the same series › See more product details\nBrand KAI\nProduct Dimensions 27.8L x 9.2W x 1.9H cm\nMaterial Stainless Steel\nColor white\nSpecial Feature Adjustable Thickness\nVisit the KAI Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Select 100 Kai Seal Slicer (Thickness Adjustment) 000DH5700",
+          "url": "https://www.amazon.co.jp/dp/B001TM6FYI?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "下村企販 [越匠] 切れ味鋭い4種の スライサーセット 【日本製】 時短調理できる両刃仕様 2種類のおろしが作れる コンパクト収納",
+      "asin": "B07MKPMZ9L",
+      "brand": "",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61Hibm9nybL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B07MKPMZ9L",
+      "provisional": true,
+      "rating": 4.3,
+      "ref": "p2",
+      "review_count": 351,
+      "search_key": "下村企販 切れ味鋭い4種の スライサーセット 時短調理できる両刃",
+      "selection_reason": "夕食で薄切りと千切りを続けて準備する家庭に向く、切り方をそろえた定番のセット。下村企販の[商品説明](https://www.simomura-kihan.co.jp/products/category/detail---id-121.html)によると、スライス・千切り・細千切り・おろしの4枚を備え、千切り刃は押し引き両方向で使える。サラダ用の薄切りから炒め物用の千切りまで作り、プレートを専用ケースにまとめて収納できる。",
+      "sources": []
+    },
+    {
+      "amazon_title": "Kyocera Made in Japan Thin Cut Slicer, Ceramic, Rust Free, Disinfecting and Bleaching OK, 3 Levels, Thickness Adjustment Function, Protector Included, White CSN-182WHP Kyocera",
+      "asin": "B001QW3YSQ",
+      "brand": "KYOCERA",
+      "discovery_axis_id": "adjustable_thin_slices",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/516AN6rBt5L._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B001QW3YSQ",
-      "ref": "p1",
-      "search_key": "多機能野菜スライサー 安全ホルダー付き 人参千切りスライサー キ",
-      "selection_score": 0.685,
-      "selected_variant": {
-        "model": "CSN-182WHP",
-        "color": "ホワイト",
-        "style": "厚み調整・プロテクター付き"
-      }
-    },
-    {
-      "amazon_title": "OXO ハンディ スライサー 薄切り 食洗機(低温設定のみ)対応",
-      "asin": "B000YDO2LG",
-      "brand": "OXO（オクソー）",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51JvxpX7OWL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cutting_modes",
-        "holding_and_support"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B000YDO2LG",
-      "ref": "p2",
-      "search_key": "野菜スライサー 多機能 千切り スライサー 安全ホルダー付き 3",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "1119100",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "ベンリナー プロフェッショナルシリーズ NO.64",
-      "asin": "B01D2C09LW",
-      "brand": "ベンリナー",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41AV2Q0k4gL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "cutting_modes"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B01D2C09LW",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p3",
-      "search_key": "日本製スライサー 野菜スライサー 3WAY スライス 千切り ツ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "No.64",
-        "style": "本体64mm幅・交換平刃ではない"
-      }
+      "review_count": 4292,
+      "search_key": "KYOCERA Made in Japan Thin Cut Slicer, C",
+      "selection_reason": "玉ねぎを薄く切るサラダと、少し厚みを残すきゅうりの浅漬けを作り分けたい人に向く。京セラの[製品カタログ](https://www.kyocera.co.jp/prdct/kitchen/pdf/kyocera_kitchen_allproduct_catalog.pdf)には、セラミック刃で約0.5・1.3・2.0mmの3段階に調整でき、プロテクターが付くとある。0.5mmまで選べる点が、この切り口での具体的な魅力。",
+      "sources": [
+        {
+          "brand": "KYOCERA",
+          "excerpt": "Kyocera Made in Japan Thin Cut Slicer, Ceramic, Rust Free, Disinfecting and Bleaching OK, 3 Levels, Thickness Adjustment Function, Protector Included, White CSN-182WHP Kyocera\nAbout this item\n【Adjustable Thickness】The ceramic blade makes this slicer light, swift, and clean-cutting Adjustable to 3 levels of thickness (0.5mm, 1.3mm, 2.0mm) It can be used as needed for ingredients such as onions, cucumbers, peppers, cabbage, etc Even shredding cabbage is easy\n【Does not produce metallic taste】Does not emit metal ions, so you can slice without transferring metal odors to your ingredients, thus preserving the freshness of your ingredients\nCare Instruction: Ceramic blades do not rust, so bleaching and disinfecting is OK. *Do not use dishwasher or dryer\nSize: Body/27.7×9.2×2.4cm, Weight: 113g, Country of Manufacture: Japan\nMaterials: Blade: Fine ceramic; Body: ABS resin (heat-resistant temperature: 158°F (70°C); Adjustment bar: Polyacetal (heat-resistant temperature: 176°F (80°C); Protector: Polypropylene (heat-resistant temperature: 230°F (110°C) › See more product details\nBrand KYOCERA\nProduct Dimensions 27.7L x 9.2W x 2.4H cm\nMaterial Fine Ceramic\nColor white\nSpecial Feature Adjustable Thickness\nVisit the 京セラ(Kyocera) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Kyocera Made in Japan Thin Cut Slicer, Ceramic, Rust Free, Disinfecting and Bleaching OK, 3 Levels, Thickness Adjustment Function, Protector Included, White CSN-182WHP Kyocera",
+          "url": "https://www.amazon.co.jp/dp/B001QW3YSQ?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "サンクラフト 包丁職人が作ったキャベツスライサー 関の刃物 HS-01",
-      "asin": "B0CTJVP4SD",
-      "brand": "サンクラフト",
+      "amazon_title": "Shimomura Kougyou Pro Grade Adjustable Thickness Slicer PG-629 Black",
+      "asin": "B09RMSCV11",
+      "brand": "SHIMOMURA",
+      "discovery_axis_id": "adjustable_thin_slices",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51JQgQkOUnL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cutting_modes",
-        "holding_and_support"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51qvZQO5WvL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0CTJVP4SD",
+      "product_id": "AMZ-B09RMSCV11",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "多機能野菜スライサー 安全ホルダー付き 厚み調整可能 ステンレス",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "HS-01",
-        "color": "白",
-        "size": "本体318×116×29mm",
-        "included": "フレキシブルホルダー",
-        "pack_count": 1
-      }
+      "review_count": 218,
+      "search_key": "SHIMOMURA Kougyou Pro Grade Adjustable Thi",
+      "selection_reason": "薄いサラダ用から厚みを残す浅漬け用まで、手元のスイッチで切り替えたい人に向く。下村工業の[製品一覧](https://www.shimomura-kogyo.co.jp/products/brand-pro-grade/)と[販売店の仕様](https://www.shokubi.jp/shop/g/g101264575/)では、PG-629は約0.8・1.5・2.0mmの3段階調整で、ホルダー付き。きゅうりやにんじんの薄切りを料理ごとに使い分けられる。",
+      "sources": [
+        {
+          "brand": "SHIMOMURA",
+          "excerpt": "Shimomura Kougyou Pro Grade Adjustable Thickness Slicer PG-629 Black\nAbout this item\nUses: For juicing cabbage, slicing salads such as cucumbers and carrots, and other ingredients such as pizza and pickles\nSize (approximate): D 11.2 x W 3.5 x H 1.0 inches (285\nWeight: Approx. 4.3 oz (123 g)\nHeat Resistance: Main unit / switch: 176°F (80°C), Holder: 230°F (110°C)\nThickness Adjustments: 3 levels (0.03, 0.06, 0.08 inches (0.8, 1.5, 2 › See more product details\nBrand SHIMOMURA\nProduct Dimensions 28.5L x 9W x 2.5H cm\nMaterial Acrylonitrile Butadiene Styrene, Polypropylene, Stainless Steel\nColor Black\nSpecial Feature Adjustable Thickness\nVisit the 下村工業(Shimomura Kougyou) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Shimomura Kougyou Pro Grade Adjustable Thickness Slicer PG-629 Black",
+          "url": "https://www.amazon.co.jp/dp/B09RMSCV11?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "貝印 KAI 調理器セット SELECT100 DH3027",
-      "asin": "B000NJJ3A6",
-      "brand": "貝印",
+      "amazon_title": "Shimomura Kougyou Made in Japan Pro Grade High-Speed Fine Shredder PG-619",
+      "asin": "B098JSCNXJ",
+      "brand": "SHIMOMURA",
+      "discovery_axis_id": "julienne_prep",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71bB32IWc0L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cutting_modes",
-        "holding_and_support"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61ish5TABhL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B000NJJ3A6",
+      "product_id": "AMZ-B098JSCNXJ",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p5",
-      "search_key": "野菜スライサー 厚さ調節 千切り 薄切り みじん切り 安全ホルダ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "DH3027",
-        "pack_count": 1
-      }
+      "review_count": 522,
+      "search_key": "SHIMOMURA Kougyou Made in Japan Pro Grade",
+      "selection_reason": "にんじんなどを細い千切りにして、和え物の具をまとめて準備したい人に向く。下村工業の[製品資料](https://www.shimomura-kogyo.co.jp/media/files/_u/gallery/cc1/originalc_2024_7.pdf)では、PG-619は切り幅約1.2mmの細千切り器で、抵抗を抑えた薄い両刃を採用すると説明している。細い仕上がりを一度に作れる刃の構造が採用理由。",
+      "sources": [
+        {
+          "brand": "SHIMOMURA",
+          "excerpt": "Shimomura Kougyou Made in Japan Pro Grade High-Speed Fine Shredder PG-619\nAbout this item\nProduct Size (W x D x H): 11.4 x 3.5 x 1.2 inches (290 x 90 x 30 mm)\nProduct Weight: Approx. 3.0 oz (86 g)\nMaterial: Blade/Stainless steel, Resin part: ABS resin\nCountry of Manufacture: Japan\nCutting width: approximately 1.3 mm › See more product details\nBrand SHIMOMURA\nProduct Dimensions 9L x 28W x 3H cm\nMaterial Stainless Steel\nColor Fast Juicer 1.2mm/Black\nSpecial Feature Fast\nVisit the 下村工業(Shimomura Kougyou) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Shimomura Kougyou Made in Japan Pro Grade High-Speed Fine Shredder PG-619",
+          "url": "https://www.amazon.co.jp/dp/B098JSCNXJ?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "プログレード ミニ調理器セット PG-650",
-      "asin": "B0BYSG77R4",
-      "brand": "下村工業",
+      "amazon_title": "Kai Corporation DH3329 Julienne Shredder, Seki Sonroku, Thick, Regular",
+      "asin": "B01A68ZZTG",
+      "brand": "KAI",
+      "discovery_axis_id": "julienne_prep",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61kvI6ioBtL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cutting_modes",
-        "holding_and_support"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51flK1UJPsL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0BYSG77R4",
+      "product_id": "AMZ-B01A68ZZTG",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "野菜スライサー 多機能 交換刃式 4種類の替刃 千切りスライサー",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "PG-650",
-        "set": "ミニスライサー・千切り・薬味おろし"
-      }
+      "review_count": 375,
+      "search_key": "KAI Corporation DH3329 Julienne Shre",
+      "selection_reason": "きんぴらなどの炒め物に使う野菜を、約3mm幅でまとめて千切りにしたい人に向く。貝印の[商品説明](https://b2bstore.kai-group.com/product.php?id=745)では、押し引き両方で切れる特殊クランク刃に加え、台に置く際の滑り止めとボウルに載せる際の切り欠きを備える。切った野菜をボウルで受けながら下ごしらえする場面まで考えられた一台。",
+      "sources": [
+        {
+          "brand": "KAI",
+          "excerpt": "Kai Corporation DH3329 Julienne Shredder, Seki Sonroku, Thick, Regular\nAbout this item\nAdopts a special crank blade that allows for quick and smooth slicing in both push and pull motions\nIt has a non-slip pad to prevent slipping when the tip is placed directly on a surface during cooking, and a notch for stability when cooking with it placed on a bowl\nFood material is less likely to clog, providing a comfortable specification\nSlicing Width: Approximately 3mm\nProduct Size: 10 x 29.5 x 3 cm (3.9 x 11.6 x 1.2 inches) › See more product details\nBrand KAI\nProduct Dimensions 29.5L x 10W x 3H cm\nMaterial Stainless Steel\nColor Black\nSpecial Feature Anti-Slip\nVisit the KAI Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Kai Corporation DH3329 Julienne Shredder, Seki Sonroku, Thick, Regular",
+          "url": "https://www.amazon.co.jp/dp/B01A68ZZTG?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "cutting_modes",
-      "holding_and_support"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B001TM6FYI",
+            "reason": "平日の副菜に使う一枚刃の定番として選定。きゅうりのサラダや大根の浅漬けなど、同じ野菜でも料理に合わせて厚みを変えたい人に向く。貝印の[商品説明](https://store.kai-group.com/shop/g/g1034/)には、裏面のスライドで約1.0〜2.5mmに調整でき、収納時は0mmにして刃を隠せるとある。"
+          },
+          {
+            "asin": "B07MKPMZ9L",
+            "reason": "夕食で薄切りと千切りを続けて準備する家庭に向く、切り方をそろえた定番のセット。下村企販の[商品説明](https://www.simomura-kihan.co.jp/products/category/detail---id-121.html)によると、スライス・千切り・細千切り・おろしの4枚を備え、千切り刃は押し引き両方向で使える。サラダ用の薄切りから炒め物用の千切りまで作り、プレートを専用ケースにまとめて収納できる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "adjustable_thin_slices",
+        "products": [
+          {
+            "asin": "B001QW3YSQ",
+            "reason": "玉ねぎを薄く切るサラダと、少し厚みを残すきゅうりの浅漬けを作り分けたい人に向く。京セラの[製品カタログ](https://www.kyocera.co.jp/prdct/kitchen/pdf/kyocera_kitchen_allproduct_catalog.pdf)には、セラミック刃で約0.5・1.3・2.0mmの3段階に調整でき、プロテクターが付くとある。0.5mmまで選べる点が、この切り口での具体的な魅力。"
+          },
+          {
+            "asin": "B09RMSCV11",
+            "reason": "薄いサラダ用から厚みを残す浅漬け用まで、手元のスイッチで切り替えたい人に向く。下村工業の[製品一覧](https://www.shimomura-kogyo.co.jp/products/brand-pro-grade/)と[販売店の仕様](https://www.shokubi.jp/shop/g/g101264575/)では、PG-629は約0.8・1.5・2.0mmの3段階調整で、ホルダー付き。きゅうりやにんじんの薄切りを料理ごとに使い分けられる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "julienne_prep",
+        "products": [
+          {
+            "asin": "B098JSCNXJ",
+            "reason": "にんじんなどを細い千切りにして、和え物の具をまとめて準備したい人に向く。下村工業の[製品資料](https://www.shimomura-kogyo.co.jp/media/files/_u/gallery/cc1/originalc_2024_7.pdf)では、PG-619は切り幅約1.2mmの細千切り器で、抵抗を抑えた薄い両刃を採用すると説明している。細い仕上がりを一度に作れる刃の構造が採用理由。"
+          },
+          {
+            "asin": "B01A68ZZTG",
+            "reason": "きんぴらなどの炒め物に使う野菜を、約3mm幅でまとめて千切りにしたい人に向く。貝印の[商品説明](https://b2bstore.kai-group.com/product.php?id=745)では、押し引き両方で切れる特殊クランク刃に加え、台に置く際の滑り止めとボウルに載せる際の切り欠きを備える。切った野菜をボウルで受けながら下ごしらえする場面まで考えられた一台。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 3,
+    "candidate_count": 30,
+    "comparison_axes_covered": [],
+    "content_duplicates_removed": [
+      {
+        "asin": "B001TM6FYI",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B001TM6FYI",
+        "reason": "same_asin"
+      }
+    ],
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": [
+      "B001TM6FYI"
+    ],
+    "targeted_replacement": true
   },
   "slug": "manual-vegetable-slicers"
 }
