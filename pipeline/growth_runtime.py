@@ -40,12 +40,20 @@ def _execute_job(slug: str, result: dict, *, cache_only: bool = False, lane: str
                 continue
             if action == 'replan':
                 receipt = execute_role('legacy_replan' if state.get('source') == 'legacy_repair' else 'ceo_replan', slug)
+                if receipt.get('action') == 'deferred':
+                    result['status'] = 'provider_deferred'
+                    return None
                 if receipt.get('action') == 'hold':
                     result['status'] = 'planning_research_hold'
                     result['held_slug'] = slug
                     return None
                 if receipt.get('action') not in {'product', 'writer'}:
                     raise GrowthRuntimeError('replanning adapter did not return a common pipeline stage')
+                continue
+            if action == 'reviewer':
+                receipt = execute_role('reviewer', slug, request={'metadata': {}})
+                if receipt.get('review_passed') is not True:
+                    raise GrowthRuntimeError('reviewer omitted pass receipt')
                 continue
             if action == 'writer':
                 if state.get('current_stage') == 'WRITER_PENDING' and state.get('status') == 'ACTIVE':
@@ -255,7 +263,7 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
         # even when other due jobs exist. Otherwise a perpetually eligible
         # Writer job can starve every PLANNING_HOLD indefinitely. The queue
         # still chooses the next job with the original stage priorities.
-        if publish and not scheduled:
+        if publish and not scheduled and 'planning' not in queue.get('provider_wait_roles', []):
             admitted = execute_role('legacy_admit')
             if admitted.get('admitted'):
                 result['legacy_repair_admission'] = admitted
@@ -266,8 +274,8 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
             slug = recovery['slug']
             result.update({'recovery_mode': True, 'recovery_slug': slug})
         else:
-            if recovery_only:
-                result['status'] = 'recovery_no_eligible_job'
+            if recovery_only or 'planning' in queue.get('provider_wait_roles', []):
+                result['status'] = 'provider_deferred' if queue.get('provider_wait_roles') else 'recovery_no_eligible_job'
                 return result
             if lane == 'production' and scheduled:
                 decision = execute_role('scheduler', request={'operation':'admit_scheduled'})
@@ -296,6 +304,9 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
         try:
             commit = _execute_job(slug, result, cache_only=cache_only, lane=lane)
         except GrowthRuntimeError as exc:
+            if result.get('recovery_mode') and load_job(slug).get('provider_retry'):
+                result['status'] = 'provider_deferred'
+                return result
             if result.get('recovery_mode') and str(exc).startswith('planning_restart_required'):
                 # Existing article remains held for QA; no Runtime termination.
                 result['status'] = 'product_research_hold'
@@ -311,7 +322,7 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                     result['status'] = 'recovery_deferred'
                     return result
             raise
-        if commit is None and result.get('status') == 'planning_research_hold':
+        if commit is None and result.get('status') in {'planning_research_hold','provider_deferred'}:
             return result
         if commit is None and result.get('status') in {'awaiting_coo_final_review','awaiting_chatgpt_final_review','ready_for_publication'}:
             return result
