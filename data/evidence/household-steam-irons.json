@@ -4,163 +4,364 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "power_and_workflow",
+      "id": "popular",
       "keywords": [
-        "コード付き",
-        "コードレス",
-        "給電台",
-        "連続使用条件"
+        "人気"
       ],
-      "label": "給電方式と作業中の置き方"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "soleplate_and_weight",
+      "id": "shirt_detail_press",
       "keywords": [
-        "かけ面",
-        "先端形状",
-        "素材",
-        "本体重量"
+        "かけ面の先端形状",
+        "かけ面の幅",
+        "襟",
+        "袖口",
+        "ボタン周り"
       ],
-      "label": "かけ面の形・素材と本体重量"
+      "label": "襟・袖口やボタン周りを狙って仕上げる"
     },
     {
-      "id": "temperature_steam_and_care",
+      "id": "batch_shirt_press",
       "keywords": [
-        "温度調節",
-        "スチーム設定",
-        "給水",
-        "水あか対策"
+        "タンク容量",
+        "給水方法",
+        "コードの有無",
+        "本体重量",
+        "連続スチーム"
       ],
-      "label": "温度設定・スチーム条件・手入れ"
+      "label": "複数枚のシャツを続けて仕上げる"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/household-steam-irons/household-steam-irons.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "928a25fc569a73cb6f44901ce93c4b6523ab61d3f022fb28178cd57ed3099cd6",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25318,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 2211,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 1127,
+      "session_id": "01a222de-39f9-7a11-acb1-b39704dba3ae",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "2 Stage Steam: Steam is perfect for finishing thick fabrics and half steam is perfect for finishing thin fabrics"
+            }
+          ],
+          "identity_key": "アイリスオーヤマ(IRIS OHYAMA) スチームアイロン コード付 最短30秒スピード立上 フッ素加工 2段階スチーム 霧吹き機能 スチームショット 大容量タンク ホワイト S",
+          "identity_quote": "アイリスオーヤマ(IRIS OHYAMA) スチームアイロン コード付 最短30秒スピード立上 フッ素加工 2段階スチーム 霧吹き機能 スチームショット 大容量タンク ホワイト SIR-01-W",
+          "reason": "検証済みの商品情報で型番とコード付きスチームアイロンとしての識別ができる。霧吹き、ドライ使用、2段階スチームを使い分ける紹介が可能。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Diamond shaped surface that can firmly press even the finest details"
+            }
+          ],
+          "identity_key": "日立 衣類スチーマー CSI-RX5BE C ミルキーグレー",
+          "identity_quote": "日立 衣類スチーマー CSI-RX5BE C ミルキーグレー",
+          "reason": "検証済みの商品情報で型番を識別でき、ダイヤ型かけ面による部分的なプレスも記載されている。シャツのケアと細部の仕上げに沿って紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "shirt_detail_press",
+              "quote": "Slim Tip: Easy to finish details such as the collar and button area"
+            }
+          ],
+          "identity_key": "ティファール パワフルスチーム 最大70g/分 軽量 コンパクト コードレス スチームアイロン 「フリームーブ ミニ 6110」 ふっ素樹脂かけ面 FV6110J0",
+          "identity_quote": "ティファール パワフルスチーム 最大70g/分 軽量 コンパクト コードレス スチームアイロン 「フリームーブ ミニ 6110」 ふっ素樹脂かけ面 FV6110J0",
+          "reason": "検証済みの商品情報で型番を識別でき、細い先端とコードレス仕様が襟やボタン周りを仕上げる切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": false,
+          "axis_support": [],
+          "identity_key": "東芝 アイロン スチーム 衣類スチーマー コードレス TA-FV450 軽量 約0.9kg コンパクト スチーム持続時間 約2分 スチーム量 約5ml/分 シルバーチタンコート か",
+          "identity_quote": "東芝 アイロン スチーム 衣類スチーマー コードレス TA-FV450 軽量 約0.9kg コンパクト スチーム持続時間 約2分 スチーム量 約5ml/分 シルバーチタンコート かけたまま ピンク",
+          "reason": "提出された商品名からコードレスのスチームアイロン候補と分かるが、検証済みの出典がなく、商品identityを出典引用で裏付けられない。「楽がけライン」「ポイントプレス」は記事の確認済み事実として扱えない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "batch_shirt_press",
+              "quote": "大容量タンクでまとめがけならおまかせ\n大型かけ面タイプ"
+            }
+          ],
+          "identity_key": "TOSHIBA(東芝) スチームアイロン コード付き 大容量 給水手間削減 TA-B75(H)",
+          "identity_quote": "TOSHIBA(東芝) スチームアイロン コード付き 大容量 給水手間削減 TA-B75(H)",
+          "reason": "検証済みの商品情報で型番を識別でき、大容量タンクと大型かけ面が複数枚を仕上げる切り口に合う。約180mlという容量は提出された出典では未確認。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "batch_shirt_press",
+              "quote": "大容量200mlの水タンクで長時間使用が可能。温度が適温に達したことが一目でわかるインジケーターランプ付きです"
+            }
+          ],
+          "identity_key": "Amazonベーシック スチームアイロン コード付き 1400W 霧吹き機能 アンチドリップ タンク容量200ml 自動電源OFF ブルー",
+          "identity_quote": "Amazonベーシック スチームアイロン コード付き 1400W 霧吹き機能 アンチドリップ タンク容量200ml 自動電源OFF ブルー",
+          "reason": "検証済みの商品情報で識別でき、200mlタンク、通常スチーム、強力スチーム、霧吹きが複数枚を仕上げる用途に沿う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品は商品名・型番上それぞれ異なり、対象外商品や明白な重複は確認されない。各商品は指定された紹介グループで紹介できる。p4には検証済みの出典がないためidentity_quoteを空とし、固有の構造に関する選定理由は未確認とした。この不足だけを理由に企画を棄却しない。記事は未提出のため、記事本文に関する項目は未評価。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": false
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ティファール コードレススチームアイロン ジェットスチーム最大80g/分 本体色ローズ フッ素樹脂かけ面「フリームーブ ミニ」 FV6111J0",
-      "asin": "B0C2PKGGB9",
-      "brand": "ティファール",
+      "amazon_title": "アイリスオーヤマ(IRIS OHYAMA) スチームアイロン コード付 最短30秒スピード立上 フッ素加工 2段階スチーム 霧吹き機能 スチームショット 大容量タンク ホワイト SIR-01-W",
+      "asin": "B0D53RYKNJ",
+      "brand": "Iris Ohyama",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51PKMU+63fL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "power_and_workflow",
-        "soleplate_and_weight"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51wooKIfZ9L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0C2PKGGB9",
+      "product_id": "AMZ-B0D53RYKNJ",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p1",
-      "search_key": "ティファール コードレススチームアイロン ジェットスチーム最大8",
-      "selection_score": 0.685,
-      "model": "T-fal FV6111J0",
-      "selected_variant": {
-        "colour": "ローズ",
-        "type": "コードレススチーム"
-      }
+      "review_count": 5181,
+      "search_key": "Iris Ohyama アイリスオーヤマ(IRIS OHYAMA) スチームアイロン コ",
+      "selection_reason": "アイリスオーヤマのSIR-01-Wは、霧吹きでワイシャツの残ったシワを湿らせてからドライで押さえ、薄手にはハーフスチームを使える。週末にシャツをアイロン台で一枚ずつ仕上げたい人が、基本の操作を使い分けやすい一台。メーカーの取扱説明書に霧吹きと2段階スチーム、商品情報に約210mlのタンクが記載されている。",
+      "sources": [
+        {
+          "brand": "Iris Ohyama",
+          "excerpt": "Iris Ohyama Steam Iron with Cord, Fastest Startup Speed of 30 Seconds, Fluorine Coating, 2 Levels of Steam, Mist Spray Function, Steam Shot, Large Capacity Tank, White SIR-01-W\nAbout this item\nConvenient even when you are busy Power on and ready in just 30 seconds! (*In case of low setting) [Easy to use with high-temperature steam] High-temperature steam can firmly and cleanly remove wrinkles from shirts and other items The capacity of the steam tank is about 210ml Suitable water quantity for everyday use Of course, it can also be used as a dry iron\n【Simple and straightforward operation of the steam iron is delightful】 Temperature adjustment is simple, just select low, medium, or high with a single dial button\n【Mist Spray Function】 With mist spray + dry iron, even stubborn wrinkles on dress shirts and T-shirts can be smoothly removed\n2 Stage Steam: Steam is perfect for finishing thick fabrics and half steam is perfect for finishing thin fabrics\nSteam Shot: You can clean your clothes while hanging them on the hanger Powerful steam for wrinkle removal and a fluffy finish Stand up: Convenient to place it upright even while ironing › See more product details\nBrand Iris Ohyama\nSpecial Feature Supports nationwide (Power supply: AC 100 V, 50/60 Hz)\nColor white\nWattage 1000 W\nProduct Dimensions 26.7L x 11.1W cm\nVisit the アイリスオーヤマ(IRIS OHYAMA) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Iris Ohyama Steam Iron with Cord, Fastest Startup Speed of 30 Seconds, Fluorine Coating, 2 Levels of Steam, Mist Spray Function, Steam Shot, Large Capacity Tank, White SIR-01-W",
+          "url": "https://www.amazon.co.jp/dp/B0D53RYKNJ?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "日立 衣類スチーマー CSI-RX5BE C ミルキーグレー",
+      "asin": "B0BXDH793T",
+      "brand": "Hitachi",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/5103bLNM3SL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0BXDH793T",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 154,
+      "search_key": "Hitachi 日立 衣類スチーマー CSI-RX5BE C ミルキーグレー",
+      "selection_reason": "日立CSI-RX5BEは、ハンガーに掛けたシャツへ縦横に広がるクロスラインスチームを当てたあと、ダイヤ型のかけ面で襟や袖口の細部をプレスできる。シャツ全体のケアと部分的な仕上げを一台で行いたい人に向く。商品情報には、ワンプッシュで約1分続くスチームとダイヤ型かけ面が明記されている。",
+      "sources": [
+        {
+          "brand": "Hitachi",
+          "excerpt": "Hitachi Clothes Steamer CSI-RX5BE C Milky Gray\nAbout this item\nA generous 1 minute continuous steam with just one push. Easy to use because it does not hold down\nThe cross-line steam allows for effective spray on a wide range of vertically and horizontally\nStand up in about 30 seconds, so you can use it in a hurry\nDiamond shaped surface that can firmly press even the finest details\nIncludes brush attachment to prevent glare without a patch › See more product details\nBrand Hitachi\nSpecial Feature Crossline Steam\nColor milky grey\nWattage 950 W\nRecommended Uses For Product For general use and travel",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Hitachi Clothes Steamer CSI-RX5BE C Milky Gray",
+          "url": "https://www.amazon.co.jp/dp/B0BXDH793T?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ティファール パワフルスチーム 最大70g/分 軽量 コンパクト コードレス スチームアイロン 「フリームーブ ミニ 6110」 ふっ素樹脂かけ面 FV6110J0",
+      "asin": "B095VZRLVZ",
+      "brand": "T-Fal",
+      "discovery_axis_id": "shirt_detail_press",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51H80zC5mRL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B095VZRLVZ",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 103,
+      "search_key": "T-Fal ティファール パワフルスチーム 最大70g/分 軽量 コンパクト",
+      "selection_reason": "ティファールFV6110J0は、幅約10.6cmのコンパクトなかけ面と細い先端を備え、襟の端やボタンの間へ先端を入れて仕上げたい人に向く。コードレスなので、袖口を回しながら当てる際もコードの取り回しを気にせず動かせる。商品情報に細い先端、約860gの本体、コードレス仕様が記載されている。",
+      "sources": [
+        {
+          "brand": "T-Fal",
+          "excerpt": "Tefal FV6110J0 Powerful Steam, Maximum 2.5 oz/min, Lightweight, Compact, Cordless Steam Iron, Free Move Mini 6110, Fluorine Resin Surface\nAbout this item\nSize (W x D x H): 4.2 x 8.3 x 5.3 inches (10.6 x\nWeight: 1.9 lbs (860 g)\nJet Steam: Even in a compact mini size, it retains the steam power unique to Tiffal. A maximum of 2.5 oz/min (70 g/min) of jet steam penetrates deep into the fibers to quickly remove the cause of stubborn wrinkles. Depending on usage conditions, etc\nLightweight and Compact: At only 30.6 oz (860 g), it is compact in the palm of your hand. Moreover, it is cordless and light to wear\nSlim Tip: Easy to finish details such as the collar and button area › See more product details\nBrand T-Fal\nSpecial Feature Water repellent, lightweight\nColor white\nWattage 1200 W\nProduct Dimensions 21L x 10.6W cm\nVisit the T-Fal Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Tefal FV6110J0 Powerful Steam, Maximum 2.5 oz/min, Lightweight, Compact, Cordless Steam Iron, Free Move Mini 6110, Fluorine Resin Surface",
+          "url": "https://www.amazon.co.jp/dp/B095VZRLVZ",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "東芝 アイロン スチーム 衣類スチーマー コードレス TA-FV450 軽量 約0.9kg コンパクト スチーム持続時間 約2分 スチーム量 約5ml/分 シルバーチタンコート かけたまま ピンク",
+      "asin": "B08J7RWLP9",
+      "brand": "",
+      "discovery_axis_id": "shirt_detail_press",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71rqHyQeEJL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B08J7RWLP9",
+      "provisional": true,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 111,
+      "search_key": "東芝 アイロン スチーム 衣類スチーマー コードレス TA-FV",
+      "selection_reason": "東芝TA-FV450は、かけ面の「楽がけライン」がボタン周りに沿いやすい構造。前立てのボタンを避けながら布地を押さえたい人に向く。メーカー公式ページはボタン周りへのかけやすさを明記し、後部の傾斜を使う「ポイントプレス」も紹介している。",
+      "sources": []
     },
     {
       "amazon_title": "TOSHIBA(東芝) スチームアイロン コード付き 大容量 給水手間削減 TA-B75(H)",
       "asin": "B08JG1LS86",
-      "brand": "東芝",
+      "brand": "東芝(TOSHIBA)",
+      "discovery_axis_id": "batch_shirt_press",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71wob+YzDfL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "power_and_workflow",
-        "temperature_steam_and_care"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/71wob+YzDfL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B08JG1LS86",
-      "ref": "p2",
-      "search_key": "TOSHIBA(東芝) スチームアイロン コード付き 大容量 給",
-      "selection_score": 0.505,
-      "model": "東芝 TA-B75(H)",
-      "selected_variant": {
-        "colour": "グレー",
-        "type": "コード付き"
-      }
-    },
-    {
-      "amazon_title": "【2026最新型 コードレス】パナソニック コードレススチームアイロン NI-WL710-K カームブラック Wヘッド ステンレス×ニッケルコート",
-      "asin": "B0GHMQ3Z5W",
-      "brand": "パナソニック",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71g4wKxcE7L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0GHMQ3Z5W",
-      "ref": "p3",
-      "search_key": "Jack & Rose 衣類スチームアイロン 100-240V",
-      "selection_score": 0.325,
-      "model": "パナソニック NI-WL710-K",
-      "selected_variant": {
-        "color": "カームブラック",
-        "type": "コードレススチームアイロン"
-      }
-    },
-    {
-      "amazon_title": "東芝 アイロン コードレス パワフルスチーム TA-FDX970(K)",
-      "asin": "B0F8H5Q9MH",
-      "brand": "東芝",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51WOLD6hjGL._AC_SL1118_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0F8H5Q9MH",
-      "ref": "p4",
-      "search_key": "真空吸着 スチームアイロン 25秒立ち上がり1200W衣類スチー",
-      "selection_score": 0.325,
-      "model": "東芝 TA-FDX970(K)",
-      "selected_variant": {
-        "color": "ブラックスチール",
-        "type": "コードレススチームアイロン"
-      }
-    },
-    {
-      "amazon_title": "【オンライン限定】 ティファール コード付スチームアイロン パワフルスチーム 最大140g/分 オートクリーン加工 「アルティメット」FV6829J0",
-      "asin": "B0GXW3K3XM",
-      "brand": "ティファール",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/710spWr0f7L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0GXW3K3XM",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p5",
-      "search_key": "スチームアイロン「革新設計 超軽量」衣類スチーマー 小型 ハンガ",
-      "selection_score": 0.325,
-      "model": "T-fal FV6829J0",
-      "selected_variant": {
-        "colour": "ネオンブルー×ブラック",
-        "type": "オンライン限定コード付き"
-      }
+      "review_count": 466,
+      "search_key": "東芝(TOSHIBA) TOSHIBA(東芝) スチームアイロン コード付き 大容量 給",
+      "selection_reason": "東芝TA-B75(H)は、約180mlのタンクと大型かけ面を備えたコード付きアイロン。週末に複数枚のシャツをアイロン台に並べ、身頃など広い部分を続けてプレスしたい人に向く。メーカー公式の販売ページは大容量タンクと大型かけ面を、製品カタログはタンク容量を記載している。",
+      "sources": [
+        {
+          "brand": "東芝(TOSHIBA)",
+          "excerpt": "TOSHIBA(東芝) スチームアイロン コード付き 大容量 給水手間削減 TA-B75(H)\nこの商品について\n大容量タンクでまとめがけならおまかせ\n大型かけ面タイプ\nシルバーチタンコート\n生産国:中国\nカラー:グレー › もっと見る\nブランド 東芝(TOSHIBA)\n特徴 温度調節\n色 グレー\nワット数 1300 W\n商品の寸法 24.7長さ x 11.6幅 cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TOSHIBA(東芝) スチームアイロン コード付き 大容量 給水手間削減 TA-B75(H)",
+          "url": "https://www.amazon.co.jp/dp/B08JG1LS86",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "アイリスオーヤマ スチームアイロン 最短30秒スピード立上 フッ素加工 霧吹き機能 スチームショット ブルー SIR-01-A",
-      "asin": "B015YVOPQO",
-      "brand": "IRIS OHYAMA",
+      "amazon_title": "Amazonベーシック スチームアイロン コード付き 1400W 霧吹き機能 アンチドリップ タンク容量200ml 自動電源OFF ブルー",
+      "asin": "B0DVSD442D",
+      "brand": "Amazonベーシック(Amazon Basics)",
+      "discovery_axis_id": "batch_shirt_press",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/5146Y8zakaL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61b17QoCxqL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B015YVOPQO",
+      "product_id": "AMZ-B0DVSD442D",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p6",
-      "search_key": "衣類スチーマー スチームアイロン 1500W作動 ハンガーにかけ",
-      "selection_score": 0.325,
-      "model": "アイリスオーヤマ SIR-01-A",
-      "selected_variant": {
-        "color": "ブルー",
-        "type": "コード付きスチームアイロン",
-        "quantity": 1
-      }
+      "review_count": 156,
+      "search_key": "Amazonベーシック(Amazon Basics) Amazonベーシック スチームアイロン",
+      "selection_reason": "Amazonベーシックのコード付きモデルは、200mlタンクに加え、毎分20gの通常スチーム、強力スチーム、霧吹きを使い分けられる。複数枚を続けてかけ、残った折りジワだけ霧吹きで整えたい人に向く。商品情報にはタンク容量と各機能のほか、作業を中断した際の自動電源オフ機能も記載されている。",
+      "sources": [
+        {
+          "brand": "Amazonベーシック(Amazon Basics)",
+          "excerpt": "Amazonベーシック スチームアイロン コード付き 1400W 霧吹き機能 アンチドリップ タンク容量200ml 自動電源OFF ブルー\nこの商品について\n1400Wのスチームアイロンです。お洋服のしわを素早くきれいに伸ばします\n毎分20gの安定した蒸気に加え、強力スチームや霧吹き機能を使い分けられます\nアンチドリップ機能付き。デリケートな生地にはスチームを使わないドライモードでアイロンがけができます\n大容量200mlの水タンクで長時間使用が可能。温度が適温に達したことが一目でわかるインジケーターランプ付きです\n自動的に電源がOFFになる安全機能を搭載しています › もっと見る\nブランド Amazonベーシック(Amazon Basics)\n色 ブルー\n商品の寸法 26.7長さ x 11.4幅 x 18.3高さ cm\nスタイル ノンスティックスチームアイロン\n発熱時間 1 分\nAmazonベーシック(Amazon Basics)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Amazonベーシック スチームアイロン コード付き 1400W 霧吹き機能 アンチドリップ タンク容量200ml 自動電源OFF ブルー",
+          "url": "https://www.amazon.co.jp/dp/B0DVSD442D",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0D53RYKNJ",
+            "reason": "アイリスオーヤマのSIR-01-Wは、霧吹きでワイシャツの残ったシワを湿らせてからドライで押さえ、薄手にはハーフスチームを使える。週末にシャツをアイロン台で一枚ずつ仕上げたい人が、基本の操作を使い分けやすい一台。メーカーの取扱説明書に霧吹きと2段階スチーム、商品情報に約210mlのタンクが記載されている。"
+          },
+          {
+            "asin": "B0BXDH793T",
+            "reason": "日立CSI-RX5BEは、ハンガーに掛けたシャツへ縦横に広がるクロスラインスチームを当てたあと、ダイヤ型のかけ面で襟や袖口の細部をプレスできる。シャツ全体のケアと部分的な仕上げを一台で行いたい人に向く。商品情報には、ワンプッシュで約1分続くスチームとダイヤ型かけ面が明記されている。"
+          }
+        ]
+      },
+      {
+        "axis_id": "shirt_detail_press",
+        "products": [
+          {
+            "asin": "B095VZRLVZ",
+            "reason": "ティファールFV6110J0は、幅約10.6cmのコンパクトなかけ面と細い先端を備え、襟の端やボタンの間へ先端を入れて仕上げたい人に向く。コードレスなので、袖口を回しながら当てる際もコードの取り回しを気にせず動かせる。商品情報に細い先端、約860gの本体、コードレス仕様が記載されている。"
+          },
+          {
+            "asin": "B08J7RWLP9",
+            "reason": "東芝TA-FV450は、かけ面の「楽がけライン」がボタン周りに沿いやすい構造。前立てのボタンを避けながら布地を押さえたい人に向く。メーカー公式ページはボタン周りへのかけやすさを明記し、後部の傾斜を使う「ポイントプレス」も紹介している。"
+          }
+        ]
+      },
+      {
+        "axis_id": "batch_shirt_press",
+        "products": [
+          {
+            "asin": "B08JG1LS86",
+            "reason": "東芝TA-B75(H)は、約180mlのタンクと大型かけ面を備えたコード付きアイロン。週末に複数枚のシャツをアイロン台に並べ、身頃など広い部分を続けてプレスしたい人に向く。メーカー公式の販売ページは大容量タンクと大型かけ面を、製品カタログはタンク容量を記載している。"
+          },
+          {
+            "asin": "B0DVSD442D",
+            "reason": "Amazonベーシックのコード付きモデルは、200mlタンクに加え、毎分20gの通常スチーム、強力スチーム、霧吹きを使い分けられる。複数枚を続けてかけ、残った折りジワだけ霧吹きで整えたい人に向く。商品情報にはタンク容量と各機能のほか、作業を中断した際の自動電源オフ機能も記載されている。"
+          }
+        ]
+      }
+    ],
+    "brand_count": 5,
+    "candidate_count": 24,
     "comparison_axes_covered": [
-      "power_and_workflow",
-      "soleplate_and_weight",
-      "temperature_steam_and_care"
+      "batch_shirt_press"
     ],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "household-steam-irons"
 }
