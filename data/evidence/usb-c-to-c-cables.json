@@ -4,170 +4,391 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "power_support",
+      "id": "popular",
       "keywords": [
-        "対応電力",
-        "対応電圧",
-        "対応電流",
-        "USB PD",
-        "充電器と機器の条件"
+        "人気"
       ],
-      "label": "給電の対応範囲と必要条件"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "data_video_support",
+      "id": "display_and_power",
       "keywords": [
-        "転送規格",
-        "公称転送速度",
-        "映像対応表示",
-        "接続機器の条件"
+        "USB-Cモニター",
+        "映像出力",
+        "給電",
+        "対応条件"
       ],
-      "label": "データ転送と映像出力の対応"
+      "label": "USB-Cモニターの映像と給電をまとめる"
     },
     {
-      "id": "physical_fit",
+      "id": "external_ssd_transfer",
       "keywords": [
-        "ケーブル長",
-        "端子寸法",
-        "L字端子",
-        "被覆",
-        "曲げ条件"
+        "外付けSSD",
+        "データ転送規格",
+        "転送速度",
+        "ケーブル長"
       ],
-      "label": "長さ・端子形状・取り回し"
+      "label": "外付けSSDへの大容量データ転送を重視する"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/usb-c-to-c-cables/usb-c-to-c-cables.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "8f6b75e4f20a896be1d1bcd0723f9957872cdf787d3dc53f58f401379382339b",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 28870,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1947,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 503,
+      "session_id": "01a22ccb-8016-7b20-ae72-af96d3b961b1",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "[Ultra-fast Charging Support Up to 100W] UGREEN USB-C cable supports USB PD technology and can safely and stably output up to 100W (20V×5A)."
+            }
+          ],
+          "identity_key": "UGREEN USB Type C ケーブル 100W/5A PD3.0 超急速充電 タイプ C iPhone充電ケーブル Cタイプ機器対応 1m",
+          "identity_quote": "UGREEN USB Type C ケーブル 100W/5A PD3.0 超急速充電 タイプ C iPhone充電ケーブル Cタイプ機器対応 1m",
+          "reason": "UGREENの充電向けケーブルとして識別できる。掲載情報には最大100W、USB 2.0の最大480Mbps、映像出力非対応が記載されており、充電を中心に選ぶ際の基準として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "【USB-C Cable 2-Pack】: A 2-pack set of 2m long cables"
+            }
+          ],
+          "identity_key": "USB C ケーブル【2M/2本 PD対応 100W/5A 超急速充電】USB タイプc 断線防止 高速データ転送 ナイロン編み USBC to USBC 充電ケーブル iPhon",
+          "identity_quote": "USB C ケーブル【2M/2本 PD対応 100W/5A 超急速充電】USB タイプc 断線防止 高速データ転送 ナイロン編み USBC to USBC 充電ケーブル iPhone 17 16 15 Pro Max Samsung Galaxy S25 S24 Google Pixel MacBook Pro Air iPad Xperia Switch PS5等Type C各種対応(グレー)",
+          "reason": "Aioneusの充電向けケーブルとして識別できる。掲載情報には最大100W、USB 2.0の最大480Mbps、映像出力非対応、2mの2本組が記載されており、複数の場所に充電用ケーブルを置く用途で紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "display_and_power",
+              "quote": "Furthermore, it supports 4K (60Hz/HDR) output"
+            },
+            {
+              "axis_id": "display_and_power",
+              "quote": "Belkin Connect USB4 Cable (2m), USB-C to USB-C Cable, 240W PD Output + 20Gbps Data Transfer Support"
+            }
+          ],
+          "identity_key": "Belkin USB4 USB-Cケーブル 240W PD 20Gbps 4K/60Hz HDR USB-IF認証 2m ブラック",
+          "identity_quote": "Belkin USB4 USB-Cケーブル 240W PD 20Gbps 4K/60Hz HDR USB-IF認証 2m ブラック",
+          "reason": "Belkin ConnectのUSB4ケーブルとして識別できる。掲載情報には4K・60Hzの映像出力と最大240WのPD対応が記載されており、対応するPCとUSB-Cモニターをつなぐ用途に適合する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "display_and_power",
+              "quote": "【4K 60Hz Video Monitor】:USB C cable 3.1 provides high performance 4K@60Hz video resolution."
+            },
+            {
+              "axis_id": "display_and_power",
+              "quote": "[100W rapid charging cable] USB 3.1 cable type c with 100W electronic tag."
+            }
+          ],
+          "identity_key": "USB CからUSB C 3.1ケーブル 1m 2本、SUMPK 100W CからC型モニタビデオケーブル",
+          "identity_quote": "USB CからUSB C 3.1ケーブル 1m 2本、SUMPK 100W CからC型モニタビデオケーブル",
+          "reason": "SUMPKのモニター映像対応ケーブルとして識別できる。掲載情報には4K・60Hzの映像出力、100Wの給電対応、10Gbpsのデータ転送が記載されており、モニター接続の切り口に適合する。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "external_ssd_transfer",
+              "quote": "【Thunderbolt 4 compatible & 40Gbps data transfer】The USB-C cable is Thunderbolt 4 compatible 40Gbps data transfer is available."
+            },
+            {
+              "axis_id": "external_ssd_transfer",
+              "quote": "USB-C to C USB4 TPE Cable, 5.1 inches (13 cm)"
+            }
+          ],
+          "identity_key": "【日本国内ブランド】Luxxio 240W 急速充電 / 40Gbps データ伝送 8K@60Hz USB-C to C USB4 TPE ケーブル 13cm Thunderbol",
+          "identity_quote": "【日本国内ブランド】Luxxio 240W 急速充電 / 40Gbps データ伝送 8K@60Hz USB-C to C USB4 TPE ケーブル 13cm Thunderbolt 4対応 キーホルダー付き 防塵対応 アダプタ保護 iPhone16/15 Galaxy S24 iPad Pro スマホ モバイルバッテリー 外付け SSD カメラ (オレンジ)",
+          "reason": "Luxxioの13cmのUSB4ケーブルとして識別できる。掲載情報には40Gbpsのデータ転送対応が記載されており、PCの近くに置く外付けSSDを短いケーブルで接続する用途に適合する。実際の転送速度を保証する根拠としては扱わない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "external_ssd_transfer",
+              "quote": "Compliant with USB 3.2 Gen2x2 standard, this high-speed USBC to USBC data cable delivers bandwidth of up to 20Gbps"
+            },
+            {
+              "axis_id": "external_ssd_transfer",
+              "quote": "Connect comfortably with NVMe external SSD, docking station, USB hub, camera, external hard disk"
+            }
+          ],
+          "identity_key": "USB タイプ C データ転送ケーブル 0.5m USB3.2 Gen2x2 20Gbps 8K 4K 240W PD3.1",
+          "identity_quote": "USB タイプ C データ転送ケーブル 0.5m USB3.2 Gen2x2 20Gbps 8K 4K 240W PD3.1",
+          "reason": "掲載情報のタイトルでUSB-Cデータ転送ケーブルの規格と長さを、商品情報でCepkturfのブランドを識別できる。外付けNVMe SSDへの接続と最大20Gbpsの帯域が記載されており、外付けSSD向けの切り口に適合する。実際の転送時間を保証する根拠としては扱わない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "証拠のみの審査。6件は掲載情報からそれぞれ異なるブランドのUSB-C to USB-Cケーブルとして識別でき、既存の3つの紹介切り口に各2件が適合する。各商品の用途を説明できる記載がある。記事は未提出のため、記事本文に関する項目は判定対象外。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "エレコム MPA-CCECSS10BK",
-      "asin": "B0DBHJ31TX",
-      "brand": "エレコム",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51SU2uxrXYL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0DBHJ31TX",
-      "ref": "p1",
-      "search_key": "usb c ケーブル 4本セット CarPlayサポート PD3",
-      "selection_score": 0.292857,
-      "selected_variant": {
-        "length": "1m",
-        "colour": "ブラック",
-        "power": "PD100W",
-        "type": "USB-C to C、シリコン",
-        "data": "データ通信対応。映像出力対応とはしない"
-      }
-    },
-    {
-      "amazon_title": "UGREEN USB-C 240W 10Gbps",
-      "asin": "B0G2SBRQG4",
+      "amazon_title": "UGREEN USB Type C ケーブル 100W/5A PD3.0 超急速充電 タイプ C iPhone充電ケーブル Cタイプ機器対応 1m",
+      "asin": "B07V78HMDQ",
       "brand": "UGREEN",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71m3HJgLTZL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61DgZxJhEZL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0G2SBRQG4",
+      "product_id": "AMZ-B07V78HMDQ",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p1",
+      "review_count": 7391,
+      "search_key": "UGREEN USB Type C ケーブル 100W/5A PD3.0 超急",
+      "selection_reason": "ノートPCの充電用にも使う1mの基準として選定。商品説明はPD最大100W（20V・5A）、USB 2.0の最大480Mbpsを明記し、PD充電には機器と充電器の両方の対応が必要としている。映像出力には非対応なので、USB-C端子だけでモニターにも使えると思っていた読者が、充電用ケーブルの対応範囲を具体的に見分けられる。",
+      "sources": [
+        {
+          "brand": "UGREEN",
+          "excerpt": "UGREEN USB Type C Cable, 100W/5A, PD3.0, Super Fast Charging, Type C\nAbout this item\n[Ultra-fast Charging Support Up to 100W] UGREEN USB-C cable supports USB PD technology and can safely and stably output up to 100W (20V×5A). For PD charging to work, both the device and the adapter must support PD functionality. Supports PD rapid charging with power delivery of 100W, 87W, 61W, 45W, 30W, and 18W. [Does not support video output]\n【Broad compatibility】 The UGREEN USB C cable is compatible with various USB type-C devices such as the iPhone 15 Pro/14/13/12 series, iPhone Duo, MacBook Pro, MacBook Air, iMac, Chromebook Pixel, Dell XPS, 4k monitor, Galaxy S24, Mate 20/Mate 20 Pro/P20/P20 Pro/Mate 10/P10, HTC U11/10, and more. Not only for smartphones, but it can also significantly reduce the charging time for various tablets, laptops, and other devices that require shorter charging times\n【Durability and Flexibility Combined】 UGREEN 5A USB C cable is made of a compact and reliable aluminum housing and nylon braided cable to provide an excellent and high quality product. With a nylon fiber sheath structure that has passed more than 10,000 bend tests, it is a highly durable Type C cable that increases lifespan by over 4 times compared to common USB cables\n480 Mbps Data Transfer: Supports data transfer up to 480 Mbps based on USB 2.0 standards, and provides a transfer rate every 5 seconds for every 100 songs. The terminals are gold-plated and designed to transmit signals reliably, ensuring durability and stable transmission\n【Safety Protection】Equipped with overcurrent, overheating, and short-circuit protection and an E-marker smart chip, with built-in multi-layer shielding, to provide a safe and stable power supply. The perfect choice for fast charging and data transfer — enjoy fast charging at home or in the office\nProducts purchased from our store come with a 24-month warranty service. We guarantee the product from the date of purchase until the corresponding date 24 months later. Note: If intentional damage by the customer or a third party is confirmed, it will not be covered under the warranty › See more product details\nBrand UGREEN\nConnector Type USB Type C\nCable Type 100W (durable nylon)\nCompatible Devices Camera, Personal Computer, Smartphone, Tablet\nSpecial Feature Braided, Data Transfer, Fast Charging, High Speed, Short Circuit Protection",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "UGREEN USB Type C Cable, 100W/5A, PD3.0, Super Fast Charging, Type C",
+          "url": "https://www.amazon.co.jp/dp/B07V78HMDQ?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "USB C ケーブル【2M/2本 PD対応 100W/5A 超急速充電】USB タイプc 断線防止 高速データ転送 ナイロン編み USBC to USBC 充電ケーブル iPhone 17 16 15 Pro Max Samsung Galaxy S25 S24 Google Pixel MacBook Pro Air iPad Xperia Switch PS5等Type C各種対応(グレー)",
+      "asin": "B0FCS7LN9J",
+      "brand": "Aioneus",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81RDLTvJfXL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0FCS7LN9J",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p2",
-      "search_key": "USB-C ケーブル 7m ブラック 5Gbps データ転送 6",
-      "selection_score": 0.292857,
-      "selected_variant": {
-        "length": "2m（選択タイトル）",
-        "power": "PD3.1最大240W",
-        "data": "USB3.2 Gen2 10Gbps",
-        "video": "4K60、DP Alt Mode対応機器が必要",
-        "note": "共通説明に1m混在、選択品2mを優先"
-      }
+      "review_count": 52307,
+      "search_key": "Aioneus USB C ケーブル USB タイプc 断線防止 高速データ転送",
+      "selection_reason": "自宅と外出先に充電用ケーブルを置きたい人に向く、2mの2本組。商品説明にはPD最大100W、USB 2.0の最大480Mbps、映像出力非対応とある。コンセントから机まで距離がある場面には長さが役立つ一方、モニター接続や外付けSSDの大容量転送には仕様を確認して別のケーブルを選ぶ必要があると分かる。",
+      "sources": [
+        {
+          "brand": "Aioneus",
+          "excerpt": "USB C Cable (2M/2 PD Compatible, 100W/5A Ultra Fast Charging), USB Type C to USB C Cable, Fast Data Transfer, Nylon Braided, USBC to USBC Charging Cable, Compatible with iPhone 17, 16, 15, Pro Max, Samsung Galaxy S25, S24, Google Pixel, MacBook Pro, Air, iPad, Xperia Switch, PS5 and More Type C (Gray)\nAbout this item\n【Supports up to 100W ultra-fast charging】: The Aioneus charging cable Type-C supports USB PD (Power-Delivery) technology and can safely and stably output up to 100W (20V×5A) To achieve PD charging, the device and adapter must support PD functionality Supports 100W 87W 61W 45W 30W 18W power supply PD fast charging 【Does not support video output ]\n【SUPER LONG LASTING】: Aioneus typec to typec fast charging cable is made of tough and durable double-layer nylon material that can withstand more than 20,000 bending tests The reinforced nylon cable prevents tangling, resists daily wear and tear, and adapts to everyday use Safe to use even in households with pets\n【480 Mbps Data Transfer】: Supports USB 2.0 standard for data transfer up to 480 Mbps 1GB of data will be transferred in about 5 seconds It is also convenient for connecting to a hard drive that stores large data such as video and images Type C cable is a multi-function connector that supports charging and data transfer simultaneously\n【Safety Protection】: Equipped with over-current, overheating, and short circuit protection, and an E-marker smart chip with built-in multi-layer shield, providing a safe and stable power supply The best choice for fast charging and data transfer, enjoy fast charging at home or in the office\n【Wide Compatibility】: This product is a 100W compatible USB Type-C to USB-C (C to C) cable When used with the USB-C charger, it allows for high-speed charging for various devices such as the iPhone 16 / iPhone 16 Plus / iPhone 16 Pro / iPhone 16 Pro Max / iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max, iPad Pro (3rd generation and later), iPad Air (4th generation and later), iPad mini (6th generation), iPad (10th generation), as well as Android smartphones like Xperia, Samsung Galaxy, Huawei, Zenfone, AQUOS, and USB-C power-supported laptops\n【USB-C Cable 2-Pack】: A 2-pack set of 2m long cables, supporting your smartphone life at home, in the office, or on the go, no matter the location The charging cable has sufficient length, making it convenient for use at airports and hotels during business trips, especially recommended for those sitting in the back seat of a car Comes with an 18-month warranty, providing peace of mind in case of any issues Please feel free to contact us › See more product details\nBrand Aioneus\nConnector Type USB Type C\nCable Type USB\nCompatible Devices Laptop, Smartphone, iPhone 17 / iPhone 17 Pro / iPhone 17 Pro Max / iPhone 17 Plus / iPhone 16 / iPhone 16 Pro / iPhone 16 Pro Max / iPhone 16 Plus / iPhone 15 Pro / iPhone 15 Pro Max / iPhone 15 Plus / iPad Pro 12.9-inch (6th, 5th, 4th, 3rd, 2nd, and 1) st generation/iPad Pro 11-inch (4th, 3rd, 2nd, and 1st generation) / iPad Air (5th and 4th generation) / iPad Air (M2, 2024) / iPad (10th generation) / iPad mini (6th generation) / iPad mini (A17 Pro, 2024), iPhone Newest Series / Google Pixel 9 Pro Fold / Pixel 9 Pro / Pixel 9 / Pixel 8a / Pixel 8 / Pixel Fold / Pixel 7a / Pixel 7 Pro / Pixel 7 / Pixel 6a / Pixel 6 / Pixel 5a 5G / Pixel 4a 5G / Pixel 4a 5G / Pixel 4 / Pixel 4 / Pixelbook Go, Chromebook Pixel/Huawei Pura 7 0 Ultra/Pur a 70 Pro/Pura 70/P60 Pro/P60/P50 Pro/P50/P40 Pro+/P40 Pro/P40/P30 Pro/P30/P20 Pro/P20/P10 Plus/P10/Mate 60 Pro+/Mate 60 Pro/Mate 50 Pro/Mate 5 0/Mate 40 Pro/Mate 40/Mate 30 Pro/Mate 30/Mate 20 Pro/Mate 20/Mate 10 Pro/Mate 10/Mate X6/Mate X5/Mate X3/Mate X2/Mate Xs/Nova 12 Ultra/Nova 12 Pro/Nova 11 Pro/Nova 11/Nova 1 0 Pro/Nov. a 10/Nova 9/Nova 8/Nova 7/Nova 6 5G/MediaPad M6/MediaPad M5/MatePad Pro 13.2/MatePad Pro 11/MatePad 11/MateBook X Pro/MateBook 16/MateBook 14/MateBook 13/MateBook D/Xiaomi 14 Ultra/14 Pro. /14/1. 3 Ultra/13 Pro/13/13 Lite/12 Pro/12/12X/11 Ultra/11 Pro/11/10 Ultra/10 Pro/10/9/Mi 11 Ultra/Mi 11 Pro/Mi 11/Mi 10 Ultra/Mi 10 Pro/Mi 10 Pro/Mi 10/Mi 10/Mi 10/M i 9 Pro/ Mi 9/Mi 8/Mi MIX Fold 4/MIX Fold 3/MIX Fold 2/MIX 4/MIX 3/MIX 2S/MIX 2/Redmi K70 Pro/K70/K60 Ultra/K60 Pro/K60/K50 Pro/K50/K40 Pro+/K40 Pro/K40 Pro/K40 Pro/K40 Pro/K40 Redmi Note 13 Pro+ 5G/Note 13 Pro 5G/Note 13 5G/Note 12 Pro+/Note 12 Pro/Note 12/Note 11 Pro+ 5G/Note 11 Pro 5G/Note 11/Note 10 Pro/Note 10/Redmi 13C/13C 5G/12C/Pad 6S Pro/Pad 6/Pad 5/Pad/Book S/Mi Notebook Pro/Mi Notebook/Mi Air/Mi Gaming Laptop, iPhone Newest Series / Samsung Galaxy S24/S24+/S24 Ultra/S23/S23+/S23 Ultra/S22 5G/S22+ 5G/S22 Ultra 5G/S21 Ultra 5G/S20/S20 Plus/S20 Ultra 5G/S20 FE/S20 FE 5G/S10 /S10+/S10e/S10 lite/S9/S9+/S8/S8+/Galaxy Note8/Note9/Note10/Note20 Ultra 5G/Note FE/Galaxy Tab A 10.1 (2019)/Tab A 8.0 (2017)/Tab A 10.5 (2018)/Tab A 8.0 & S Pen (20) 19)/Tab A7 10.4 (2020)/Tab A7 Lite/Z Fold2 5G/Z Fold3 5G/Z Flip/Z Flip 5G/Z Flip3 5G/Z Fold4Laptop, Smartphone, iPhone 17 / iPhone 17 Pro / iPhone 17 Pro Max / iPhone 17 Plus / iPhone 16 / iPhone 16 Pro / iPhone 16 Pro… See more\nSpecial Feature Data Transfer, Fast Charging, Heat Resistant, Short Circuit Protection, Tangle Free\nVisit the Aioneus Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "USB C Cable (2M/2 PD Compatible, 100W/5A Ultra Fast Charging), USB Type C to USB C Cable, Fast Data Transfer, Nylon Braided, USBC to USBC Charging Cable, Compatible with iPhone 17, 16, 15, Pro Max, Samsung Galaxy S25, S24, Google Pixel, MacBook Pro, Air, iPad, Xperia Switch, PS5 and More Type C (Gray)",
+          "url": "https://www.amazon.co.jp/dp/B0FCS7LN9J?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "エレコム MPA-CCEC5GL20BK",
-      "asin": "B0GKF4B7PC",
-      "brand": "エレコム",
+      "amazon_title": "Belkin USB4 USB-Cケーブル 240W PD 20Gbps 4K/60Hz HDR USB-IF認証 2m ブラック",
+      "asin": "B0CTSX6Z3Z",
+      "brand": "Belkin",
+      "discovery_axis_id": "display_and_power",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61QiKeFgb4L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51dT8+nYxHL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GKF4B7PC",
+      "product_id": "AMZ-B0CTSX6Z3Z",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p3",
-      "search_key": "Type C to Type C ケーブル 6M 240W 急速",
-      "selection_score": 0.292857,
-      "selected_variant": {
-        "length": "2m",
-        "colour": "ブラック",
-        "power": "PD100W",
-        "data": "USB3.2 Gen1 5Gbps",
-        "type": "USB-C to C、L字",
-        "video": "映像出力対応、機器側対応が必要"
-      }
+      "review_count": 277,
+      "search_key": "Belkin USB4 USB-Cケーブル 240W PD 20Gbps 4K",
+      "selection_reason": "離れた位置のUSB-CモニターにノートPCをつなぎ、映像とモニター側からの給電を1本にまとめたい人に向く2mのUSB4ケーブル。商品説明は4K・60Hzの映像出力と最大240WのPD、20Gbpsのデータ転送を明記している。実際の映像出力と給電には、PCとモニターの各ポートも対応している必要がある。",
+      "sources": [
+        {
+          "brand": "Belkin",
+          "excerpt": "Belkin USB 4 USB-C Cable, 240W PD 20Gbps, 4K/60Hz, HDR, USB-IF Certified\nAbout this item\nBelkin Connect USB4 Cable (2m), USB-C to USB-C Cable, 240W PD Output + 20Gbps Data Transfer Support - Compliant with USB4 Standard. Compatible with MacBook, Windows, Chromebook, and more\n【Supports up to 240W output】Stable high-output charging for MacBook and some other high-output PCs. Compatible with smartphones, tablets, and devices such as laptops\nUltra-Fast Data Transfer Up to 20 Gbps: Compliant with USB4 standards, it achieves high-speed data transfer at 20Gbps, 4 times that of USB 3.0. Furthermore, it supports 4K (60Hz/HDR) output, allowing for clearer video output\nHigh Compatibility and Backward Compatibility: Backward compatible with Thuderbolt 3/Thunderbolt 4, USB2.0/USB3.0/USB3.2, etc., and capable of high-speed data transfer of up to 20 Gbps on devices that support these standards\n【High Durability】This product has passed multiple internal tests, ensuring it can be used with confidence. It also utilizes highly durable, fire-resistant material › See more product details\nBrand Belkin\nConnector Type USB Type C\nCable Type USB\nCompatible Devices Laptop, Windows, iMac, iPad Pro, iPhone15\nSpecial Feature Braided, High Speed",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Belkin USB 4 USB-C Cable, 240W PD 20Gbps, 4K/60Hz, HDR, USB-IF Certified",
+          "url": "https://www.amazon.co.jp/dp/B0CTSX6Z3Z?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Amazonベーシック USB4 240W",
-      "asin": "B0C93G2M83",
-      "brand": "Amazonベーシック",
+      "amazon_title": "USB CからUSB C 3.1ケーブル 1m 2本、SUMPK 100W CからC型モニタビデオケーブル",
+      "asin": "B0CZNCVRWL",
+      "brand": "SUMPK",
+      "discovery_axis_id": "display_and_power",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61krG1Oz-LL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61WgAKHUeLL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0C93G2M83",
+      "product_id": "AMZ-B0CZNCVRWL",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p4",
-      "search_key": "USB-C ケーブル 2m 長め ナイロン編み 80Gbps 高",
-      "selection_score": 0.292857,
-      "selected_variant": {
-        "length": "約1m、タイトル1.01m表記",
-        "colour": "ブラック",
-        "power": "最大240W、全機器EPR対応条件",
-        "data": "USB4 40Gbps",
-        "video": "8K60等はDP仕様と機器条件付き",
-        "certification": "出品者Amazon自身のUSB-IF認証取得記載。独立データベース照合は未実施"
-      }
+      "review_count": 128,
+      "search_key": "SUMPK USB CからUSB C 3.1ケーブル 1m 2本、SUMPK",
+      "selection_reason": "机上のPCとUSB-Cモニターを短く配線し、別の作業場所にも同じケーブルを用意したい人に向く1mの2本組。商品説明は4K・60Hzの映像出力、最大100Wの給電、USB 3.1 Gen 2の最大10Gbps転送を明記している。4K表示にはPCとモニター側の対応も確認する必要がある。",
+      "sources": [
+        {
+          "brand": "SUMPK",
+          "excerpt": "USB C to USB C 3.1 Cable, SUMPK 100W C to C Type Monitor Video Cable\nAbout this item\n[100W rapid charging cable] USB 3.1 cable type c with 100W electronic tag. Upgraded intelligent chip with fast charging PD power transmission protocol\n10 Gbps USB C to USB C Data Line: USB-C to USB-C Gen 2 data cable is the latest USB 3.1 generation 2 version, with 10 Gbps high speed data transfer and can transfer 10G files in just seconds\n【4K 60Hz Video Monitor】:USB C cable 3.1 provides high performance 4K@60Hz video resolution. Enjoy Ultra HD and watch TV shows, and there is no blurring on the big screen. Note: Please make sure your laptop and monitor support 4K resolution\n【WIDE COMPATIBILITY】:USB C to C data transmission is compatible with MacBook Pro 2020/2019/2018, MacBook Air 2020, MacBook 12, New iPad Pro 11/12.9, Chrome book, Compatible Samsung Galaxy S 10/S 9/S 8/Note, S 20/S 20 Plus, Compatible Google Pixel 4 3 2 XL Pixelbook, Samsung Compatible with all USB c ports such as ChromeBook Pro, Nintendo Switch, LG 65, Oculus Link Virtual Reality (VR), Compatible Oculus Rift-S Game, OculusQuest, Oculus Quest 2, tablets, action cameras, gaming devices, etc\n【What You Get】:2 USB C to USB C data transfer cable from SUMPPK provides lifetime technical support › See more product details\nBrand SUMPK\nConnector Type USB Type C\nCable Type USB\nCompatible Devices SSD\nSpecial Feature Fast Charging, High Speed\nVisit the SUMPK Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "USB C to USB C 3.1 Cable, SUMPK 100W C to C Type Monitor Video Cable",
+          "url": "https://www.amazon.co.jp/dp/B0CZNCVRWL?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "HOTUTUKI 2in1 Cケーブル",
-      "asin": "B0GT41BT7C",
-      "brand": "HOTUTUKI",
+      "amazon_title": "【日本国内ブランド】Luxxio 240W 急速充電 / 40Gbps データ伝送 8K@60Hz USB-C to C USB4 TPE ケーブル 13cm Thunderbolt 4対応 キーホルダー付き 防塵対応 アダプタ保護 iPhone16/15 Galaxy S24 iPad Pro スマホ モバイルバッテリー 外付け SSD カメラ (オレンジ)",
+      "asin": "B0GKWWKMY3",
+      "brand": "Luxxio",
+      "discovery_axis_id": "external_ssd_transfer",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71Bv+qNlZML._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61foCCTWKwL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GT41BT7C",
+      "product_id": "AMZ-B0GKWWKMY3",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p5",
-      "search_key": "usb c ケーブル 1m 2in1多機能 USB3.2 Gen",
-      "selection_score": 0.292857,
-      "selected_variant": {
-        "length": "1m",
-        "type": "USB-C to C、着脱USB-A変換付",
-        "power": "CtoC時最大100Wという記載",
-        "data": "CtoC時USB3.2 Gen2x2 20Gbpsという記載",
-        "video": "CtoC時4K60という記載",
-        "warning": "USB-A時の60Wなどの販売者記載は追加検証前に転記しない"
-      }
+      "review_count": 135,
+      "search_key": "Luxxio 240W 急速充電 / 40Gbps データ伝送 8K@60Hz",
+      "selection_reason": "外付けSSDをノートPCのすぐ横に置いて大きなファイルを移す人に向く13cmのUSB-Cケーブル。商品説明にはUSB4の最大40Gbps転送と、持ち運び用のキーホルダー、未使用時に端子を収める保護カバーが記載されている。40Gbpsで使うにはPCとSSD側も対応している必要があり、短い接続距離を生かせる場面で選びたい。",
+      "sources": [
+        {
+          "brand": "Luxxio",
+          "excerpt": "Luxxio 240 W Fast Charging/40 Gbps Data Transmission, 8K@60Hz, USB-C to C USB4 TPE Cable, 5.1 inches (13 cm), Thunderbolt 4 Compatible, Keychain, Dustproof, Adapter Protection, iPhone 16/15, Galaxy\nAbout this item\n【Fast Charging & Data Transfer USB-C Cable】Capable of 240W PD fast charging, 40Gb data transfer, and 8K video transmission\n240W Ultra Fast Charging Support & PD3.1 Standard: The USB-C cable supports PD3.1 standard, and can charge up to 240W (48V 5A) Supports fast charging for USB-C compatible devices such as mobile batteries, smartphones, tablet terminals, laptops, etc\n【Thunderbolt 4 compatible & 40Gbps data transfer】The USB-C cable is Thunderbolt 4 compatible 40Gbps data transfer is available With 40 Gbps data transfer, you can instantly transfer large files such as movies and music\n【Key Holder Included & Connector Protection】The USB-C cable comes with a key holder attached Very convenient to carry when you are out and about When not using the USB-C cable, insert the connection terminals into the protective cover to protect the cable connection terminals from water and dust › See more product details\nBrand Luxxio\nConnector Type USB Type C\nCable Type USB\nCompatible Devices Power Bank\nSpecial Feature Fast Charging\nVisit the Luxxio Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Luxxio 240 W Fast Charging/40 Gbps Data Transmission, 8K@60Hz, USB-C to C USB4 TPE Cable, 5.1 inches (13 cm), Thunderbolt 4 Compatible, Keychain, Dustproof, Adapter Protection, iPhone 16/15, Galaxy",
+          "url": "https://www.amazon.co.jp/dp/B0GKWWKMY3?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "エレコム MPA-CCEC1GS10BK",
-      "asin": "B0GKDZ2VYS",
-      "brand": "エレコム",
+      "amazon_title": "USB タイプ C データ転送ケーブル 0.5m USB3.2 Gen2x2 20Gbps 8K 4K 240W PD3.1",
+      "asin": "B0HKF97WT5",
+      "brand": "Cepkturf",
+      "discovery_axis_id": "external_ssd_transfer",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/611qNLocfHL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61ywf1Qc7uL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GKDZ2VYS",
+      "product_id": "AMZ-B0HKF97WT5",
+      "provisional": false,
+      "rating": 4.7,
       "ref": "p6",
-      "search_key": "エレコム USB Type C ケーブル 1m 240W 映像出",
-      "selection_score": 0.292857,
-      "selected_variant": {
-        "length": "1m",
-        "colour": "ブラック",
-        "power": "PD240W",
-        "data": "USB3.2 Gen2 10Gbps",
-        "type": "USB-C to C、ナイロンメッシュ",
-        "video": "映像出力対応、機器側条件あり"
-      }
+      "review_count": 100,
+      "search_key": "Cepkturf USB タイプ C データ転送ケーブル 0.5m USB3.2",
+      "selection_reason": "外付けNVMe SSDを机上でPCにつなぎ、写真や動画のバックアップに使う人に向く0.5mのUSB-Cケーブル。商品説明はUSB 3.2 Gen 2x2の最大20Gbps転送と外付けNVMe SSDへの接続を明記している。長さに少し余裕を持たせながら大容量データを扱えるが、その速度にはPCとSSDの双方が20Gbpsの規格に対応している必要がある。",
+      "sources": [
+        {
+          "brand": "Cepkturf",
+          "excerpt": "USB Type C Data Transfer Cable, 1.6 ft (0.5 m), USB3.2, Gen2x2\nAbout this item\n【20Gbps Ultra-Fast Data Transfer & USB 3.2 Gen2x2x2】 Compliant with USB 3.2 Gen2x2 standard, this high-speed USBC to USBC data cable delivers bandwidth of up to 20Gbps and boasts twice the transfer speed of traditional USB 3.1 (10Gbps). 10GB files, 4K UHD videos, music, and large amounts of RAW photo data can be backed up in about 10 seconds. Connect comfortably with NVMe external SSD, docking station, USB hub, camera, external hard disk, plug and play to streamline daily work and content production. The length is 1.6 - 16.4 ft (0.5 - 5 m), choose\n8K UHD & 4K @ 144Hz High Refresh Rate Video Output: Supports resolutions of 8K @ 30Hz, 5K@60Hz, 4K @144Hz/120Hz/60Hz, 1080P @ 240Hz, and output clear images without delay. You can mirror and expand your USB-C laptop screen to an external display or portable monitor. Compatible with ARZOPA, KYY, MNN, InnoView, ViewSonic, ASUS ZenScreen, AOC, LG UltraFine, Dell U2723QE/U2520D/S2719DC, HP EliteDisplay Provides an immersive and smooth video experience for gaming, high-fps video editing, and office multitasking. (Note: Video output requires a USB-C port that supports DP Alt Mode or Thunderbolt 4/3. )\n240W PD 3.1 Ultra Fast Charging & Smart E-Marker Chip: Equipped with advanced PD 3.1 technology, it achieves an output of up to 240W (48V/5A). Compatible with 180W/140W/100W/65W/45W/30W/18W chargers. Charge your MacBook Pro up to 88% in 35 minutes and charge your iPhone 18/17/16 Pro up to 60% in 30 minutes. Upgraded E-Marker chip automatically adjusts current and voltage in real time, protecting your device's battery with multiple protection against overvoltage, overheating, and over-current\nExcellent Durability & Anti-Interference Design: Made with 86% high-purity tinned copper core, robust aluminum alloy shell, and durable nylon braided jacket, it is designed to prevent tangling and disconnection. Passed over 30,000 bending tests and 10,000+ unplugging tests. Multi-layer shielding reduces electromagnetic interference, maintains stable 240W power supply, uninterrupted 20Gbps data transfer, and flicker-free 4K/8K video output for a long time\nWide Compatibility with USB-C Devices: Widely compatible with USB-C, USB4, Thunderbolt 4/3 devices: iPhone 18/17/16/15 Pro Max Plus, MacBook Pro/Air 13/14/16 Inch (M1/M2/M3/M4/M5), iPad Pro/Air, Galaxy S26/S25/S24 Ultra, Pixel 10/9/8, Huawei Mate 70/P. 70 Pro, 70 Pro, Dell XPS 17/15/13, ThinkPad, Surface Pro, Steam Deck, ROG Ally, Switch OLED Model, Meta Quest 3 VR Headset, Portable Monitor, NVMe SSD, CarPlay System, etc\nPackage Contents: Cepkturf USB C to USB C cable, instruction manual (English language not guaranteed), friendly customer support › See more product details\nBrand Cepkturf\nConnector Type USB Type C\nCable Type USB\nCompatible Devices Laptop, Monitor, SSD, Smartphone, Tablet\nSpecial Feature Braided, Data Transfer, E-Marker, Fast Charging, High Speed\nBrand: Cepkturf",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "USB Type C Data Transfer Cable, 1.6 ft (0.5 m), USB3.2, Gen2x2",
+          "url": "https://www.amazon.co.jp/dp/B0HKF97WT5?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B07V78HMDQ",
+            "reason": "ノートPCの充電用にも使う1mの基準として選定。商品説明はPD最大100W（20V・5A）、USB 2.0の最大480Mbpsを明記し、PD充電には機器と充電器の両方の対応が必要としている。映像出力には非対応なので、USB-C端子だけでモニターにも使えると思っていた読者が、充電用ケーブルの対応範囲を具体的に見分けられる。"
+          },
+          {
+            "asin": "B0FCS7LN9J",
+            "reason": "自宅と外出先に充電用ケーブルを置きたい人に向く、2mの2本組。商品説明にはPD最大100W、USB 2.0の最大480Mbps、映像出力非対応とある。コンセントから机まで距離がある場面には長さが役立つ一方、モニター接続や外付けSSDの大容量転送には仕様を確認して別のケーブルを選ぶ必要があると分かる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "display_and_power",
+        "products": [
+          {
+            "asin": "B0CTSX6Z3Z",
+            "reason": "離れた位置のUSB-CモニターにノートPCをつなぎ、映像とモニター側からの給電を1本にまとめたい人に向く2mのUSB4ケーブル。商品説明は4K・60Hzの映像出力と最大240WのPD、20Gbpsのデータ転送を明記している。実際の映像出力と給電には、PCとモニターの各ポートも対応している必要がある。"
+          },
+          {
+            "asin": "B0CZNCVRWL",
+            "reason": "机上のPCとUSB-Cモニターを短く配線し、別の作業場所にも同じケーブルを用意したい人に向く1mの2本組。商品説明は4K・60Hzの映像出力、最大100Wの給電、USB 3.1 Gen 2の最大10Gbps転送を明記している。4K表示にはPCとモニター側の対応も確認する必要がある。"
+          }
+        ]
+      },
+      {
+        "axis_id": "external_ssd_transfer",
+        "products": [
+          {
+            "asin": "B0GKWWKMY3",
+            "reason": "外付けSSDをノートPCのすぐ横に置いて大きなファイルを移す人に向く13cmのUSB-Cケーブル。商品説明にはUSB4の最大40Gbps転送と、持ち運び用のキーホルダー、未使用時に端子を収める保護カバーが記載されている。40Gbpsで使うにはPCとSSD側も対応している必要があり、短い接続距離を生かせる場面で選びたい。"
+          },
+          {
+            "asin": "B0HKF97WT5",
+            "reason": "外付けNVMe SSDを机上でPCにつなぎ、写真や動画のバックアップに使う人に向く0.5mのUSB-Cケーブル。商品説明はUSB 3.2 Gen 2x2の最大20Gbps転送と外付けNVMe SSDへの接続を明記している。長さに少し余裕を持たせながら大容量データを扱えるが、その速度にはPCとSSDの双方が20Gbpsの規格に対応している必要がある。"
+          }
+        ]
+      }
+    ],
+    "brand_count": 6,
+    "candidate_count": 30,
     "comparison_axes_covered": [],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "usb-c-to-c-cables"
 }
