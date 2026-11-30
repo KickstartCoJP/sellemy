@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 390,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 390
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1762
-  },
-  "generated_at": "2026-10-09T02:52:39.428709+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-30T10:50:56.147464+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "1000fc6bc33f5f869e16c11cfd3fd29cea8ff4e9843f1b6966cc0e3b4dc652b9",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-laundry-pinch-hangers-6a5b1251d52f4c34",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "6a5b1251d52f4c3413f1b15d1e3f63feb0cedac1edcad3d86c1c32888249276b",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c7bcf6d23911331118c1a24ef8967ec09cc52702141f62dff6ffa75b06cf7158",
+  "member_binding_revision": 21,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 100.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T19-45-56-01a22c0f-b48e-7bb3-8de0-57d2159a0b1d.jsonl",
+      "used_percent": 0.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 69,
-    "selected_route": "openai_api",
+    "remaining_percent": 100.0,
+    "roll": 82,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T02:52:39.429327+00:00",
+  "routing_recorded_at": "2026-11-30T10:50:56.148576+00:00",
+  "summary": "狭い室内の物干し場で、一つのピンチハンガーに衣類を留める場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22c0f-7b92-7b80-ab31-a73d8a427a4c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 184192,
+    "input_tokens": 190335,
+    "output_tokens": 723,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 191058,
+    "uncached_input_tokens": 6143
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "c7bcf6d23911331118c1a24ef8967ec09cc52702141f62dff6ffa75b06cf7158",
+    "model": "gpt-6-sol",
+    "reason": "狭い洗濯スペースでピンチハンガーに衣類を干す場面が写っており、手やハンガーに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
