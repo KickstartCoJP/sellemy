@@ -4,146 +4,381 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "measurement",
+      "id": "popular",
       "keywords": [
-        "測定範囲",
-        "測定精度",
-        "精度保証範囲",
-        "表示単位",
-        "測定間隔"
+        "人気"
       ],
-      "label": "温度・湿度の測定範囲と精度の条件"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "display_records",
+      "id": "multi_room_monitoring",
       "keywords": [
-        "文字寸法",
-        "最高最低表示",
-        "記録リセット",
-        "バックライト",
-        "確認先：[タニタ公式](https://www.tanita.co.jp/product/hygrometer/)"
+        "複数部屋",
+        "離れた場所から確認",
+        "表示・通知の方法"
       ],
-      "label": "表示の読み取りやすさと記録機能"
+      "label": "離れた部屋の温湿度をまとめて把握"
     },
     {
-      "id": "placement_power",
+      "id": "history_tracking",
       "keywords": [
-        "卓上スタンド",
-        "壁掛け",
-        "マグネット",
-        "設置条件",
-        "電池種類",
-        "電池交換"
+        "温湿度の履歴",
+        "就寝中の変化",
+        "記録の確認方法"
       ],
-      "label": "置く・掛けるための構造と電源"
+      "label": "時間帯による変化を振り返る"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/indoor-digital-thermo-hygrometers/indoor-digital-thermo-hygrometers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "ea89e83ec476f2056efdb69e041e1d3c0ee93986dd0754ce74748d5b19a595f8",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 27559,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1875,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 404,
+      "session_id": "01a22311-104f-7881-b4e4-66e7b169bef5",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "The digital thermometer/hygrometer features a large screen and big characters for easy visibility of temperature and humidity."
+            }
+          ],
+          "identity_key": "TempPro Thermo-Hygrometer, Digital Thermometer, Hygrometer, High Precision",
+          "identity_quote": "TempPro Thermo-Hygrometer, Digital Thermometer, Hygrometer, High Precision",
+          "reason": "検証済み掲載資料 https://www.amazon.co.jp/dp/B07TYN8584?th=1 の商品名がTempProのデジタル温湿度計を示し、本文には大きな表示、顔マーク、磁石・壁掛け・スタンドでの設置が明記されている。現在の温湿度を見やすい場所で読む選択肢として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Display Includes: Clock, date, day, temperature, humidity, highest and lowest temperature, highest / minimum humidity, comfort level (3 levels), alarm"
+            }
+          ],
+          "identity_key": "Tanita TT-559 GY Thermometer/Hygrometer, Large Screen, Shows Indoor Environment at a Glanc",
+          "identity_quote": "Tanita TT-559 GY Thermometer/Hygrometer, Large Screen, Shows Indoor Environment at a Glance, Calendar, Temperature, Humidity, Digital, Wall Mounted, Tabletop, Gray, Magnet",
+          "reason": "検証済み掲載資料 https://www.amazon.co.jp/dp/B010CK58K4?th=1 の商品名に型番TT-559 GYがある。本体で現在値とリセットまでの最高・最低値を読めるため、室内の状態を手元で確認する選択肢として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "multi_room_monitoring",
+              "quote": "The Govee Bluetooth thermometer/hygrometer can check temperature and humidity up to 266.4 ft (80 m) from the Govee Home app."
+            }
+          ],
+          "identity_key": "Govee Thermometer, Hygrometer, Bluetooth, Digital, High Precision, Large Screen, Compatibl",
+          "identity_quote": "Govee Thermometer, Hygrometer, Bluetooth, Digital, High Precision, Large Screen, Compatible with Smartphones",
+          "reason": "検証済み掲載資料 https://www.amazon.co.jp/dp/B099RRN1J3?th=1 の商品名がBluetooth対応・大画面のGovee製温湿度計を示す。Govee Homeアプリで温湿度を読めるため、通信が届く範囲で設置場所から離れて確認する用途に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "multi_room_monitoring",
+              "quote": "[Tapo App Compatible] Manage all Tapo smart home products with one app"
+            },
+            {
+              "axis_id": "multi_room_monitoring",
+              "quote": "[Tapo Smart Hub Required] Tapo Smart Hub is required to use this product"
+            }
+          ],
+          "identity_key": "TP-Link T310 Wi-Fi Tapo Smart Home Compact Thermometer/Hygrometer, Swiss High Precision, A",
+          "identity_quote": "TP-Link T310 Wi-Fi Tapo Smart Home Compact Thermometer/Hygrometer, Swiss High Precision, Alarm, Tapo Smart Hub Required",
+          "reason": "検証済み掲載資料 https://www.amazon.co.jp/dp/B0BLRQ5HTT の商品名にT310がある。Tapoアプリで管理でき、使用にはTapoスマートハブが必要と明記されている。各部屋に設置したTapo製品の確認先をそろえたい用途に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "history_tracking",
+              "quote": "The dedicated app displays historical data of the wireless thermometer/hygrometer for the past 1 year, so you can intuitively understand changes by time, day of the week, and month. Up to 2 years of historical data can be exported on CSV"
+            }
+          ],
+          "identity_key": "TempPro デジタル温湿度計 Bluetooth スマホ連動 ワイヤレス 室内 温度計 湿度計 小型 高精度 見やすい 大画面 顔マーク",
+          "identity_quote": "TempPro デジタル温湿度計 Bluetooth スマホ連動 ワイヤレス 室内 温度計 湿度計 小型 高精度 見やすい 大画面 顔マーク",
+          "reason": "検証済み掲載資料 https://www.amazon.co.jp/dp/B0DB18WL6Z?th=1 の商品名がBluetooth対応のTempPro製温湿度計を示す。専用アプリで過去の温湿度をグラフ表示し、CSVに書き出せると明記されており、時間帯による変化を振り返る用途に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "history_tracking",
+              "quote": "The humidity meter can store data for the past 36 days, and when connected with the SwitchBot Hub Mini, data records can be stored in the app for 2 years"
+            },
+            {
+              "axis_id": "history_tracking",
+              "quote": "temperature and humidity can be visualized in a graph and downloaded in CSV file format"
+            }
+          ],
+          "identity_key": "SwitchBot 温湿度計 温度計 湿度計 アレクサ対応 - スイッチボット 小型 室温計 スマートホーム 換気・乾燥対策 壁掛け 卓上 マグネット",
+          "identity_quote": "SwitchBot 温湿度計 温度計 湿度計 アレクサ対応 - スイッチボット 小型 室温計 スマートホーム 換気・乾燥対策 壁掛け 卓上 マグネット",
+          "reason": "検証済み掲載資料 https://www.amazon.co.jp/dp/B07L4QNZVF?th=1 の商品名がグラフ記録に対応するSwitchBot製温湿度計を示す。本体での過去36日分の保存と、グラフ・CSVによる記録確認が掲載資料にあり、夜間などの変化を後から見る用途に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "記事なしの根拠審査。検証済みの商品掲載資料から、6件はいずれも室内用デジタル温湿度計または温湿度センサーとして識別できる。3つの既存の紹介切り口に各2件を割り当てられ、それぞれに紹介の根拠がある。p1とp5は同じブランドだが、色や数量だけが異なる同一商品だと示す積極的な根拠はない。本文に関する判定は行っていない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "タニタ TT-585 BK",
-      "asin": "B081ZVZ1WY",
-      "brand": "タニタ",
+      "amazon_title": "TempPro Thermo-Hygrometer, Digital Thermometer, Hygrometer, High Precision",
+      "asin": "B07TYN8584",
+      "brand": "TempPro",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71icJSyfJjL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "display_records",
-        "placement_power"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61szvRpcT+L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B081ZVZ1WY",
+      "product_id": "AMZ-B07TYN8584",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p1",
-      "search_key": "Timloon デジタル温湿度計 室内温度湿度計 LCD大画面",
-      "selection_score": 0.67,
-      "model": "タニタ TT-585 BK",
-      "selected_variant": "ブラック・小型丸型"
+      "review_count": 76283,
+      "search_key": "TempPro Thermo-Hygrometer, Digital Therm",
+      "selection_reason": "大きな数字で現在の温度・湿度を読み、顔マークでも乾燥・快適・多湿を確認できる。仕事中に加湿器や空調を調整したい人の基準になる一台。磁石・壁掛け・スタンドの3通りで、机の近くなど見やすい場所に設置できる。",
+      "sources": [
+        {
+          "brand": "TempPro",
+          "excerpt": "TempPro Thermo-Hygrometer, Digital Thermometer, Hygrometer, High Precision\nAbout this item\n【Easy-to-Read Temperature and Humidity Display】The digital thermometer/hygrometer features a large screen and big characters for easy visibility of temperature and humidity. Combining a thermometer and a hygrometer makes it easier to manage humidifiers, dehumidifiers, circulators, and air conditioning in your room. It serves as a guide for preventing heatstroke in the summer, dryness in the winter, and colds, and it also helps with humidity management during the rainy season. It is useful for managing the environment in rooms with babies, the elderly, or pets (dogs, cats, rabbits), supporting a comfortable living for your family\n【Comfort level at a glance】Comfort is displayed with a face mark based on the relationship between temperature and humidity. The expression icon changes in 3 stages of 'Dry', 'Comfort', and 'Humid' according to the situation, providing a guide to indoor temperature and humidity comfort. Dry is below 30% humidity, Comfort is 20-26°C temperature and 30-60% humidity, and High humidity is over 60% humidity. *Note: If none of the above conditions are met (especially when the temperature is 20°C or lower or 26°C or higher), there will be no face icon\n【Wide Measurement Range and Reliable Accuracy】The digital humidity-temperature meter can measure a wide range of temperature -50°C to 70°C, humidity 10% to 99% RH, and temperature accuracy ±1°C (when 0°C to 40°C) and humidity accuracy ±2% (when 30% to 80%). It automatically updates every 10 seconds, allowing you to keep track of the current indoor environment. Suitable for various settings from home rooms to greenhouses, greenhouses, laboratories, and workspaces. The temperature unit can be switched between °C and °F, making it convenient for foreign users\n【Compact Type・3-Way Flexibility】TempPro Digital Hygrometer is compact in the size of the palm (2.6 x 2.2 x 0.6 inches). It can be installed in three ways: magnetic (strong magnet), wall-mounting hook hole, and free-standing stand. It can be placed on living room shelves, refrigerators, steel racks, walls, and anywhere else. This indoor temperature and humidity meter can be used anywhere in the house, from the office, living room, baby room, bedroom, kitchen, study, to the entrance\n【Immediately Usable with Reliable Accessories】Comes with a single AA manganese dry cell battery and a Japanese instruction manual, allowing you to use the digital room thermometer right from the day you receive it. This is a common type of battery available at nearby convenience stores, so replacing it is easy and worry-free. Recommended as a gift for new life, moving, Mother's Day, Father's Day, Respect for the Aged Day, Christmas, and more\n【Widely used from home to professional applications】Not only as a thermometer and hygrometer for indoors, but also for wine cellars, warehouses, garages, vehicle interiors, basements, camera moisture-proof boxes, instrument storage such as guitars, reptile breeding cages, and incubator temperature and humidity management\nNotice of Brand Change: ThermoPro has changed its brand name to TempPro. TempPro continues ThermoPro's philosophy, operation, and products. We will randomly deliver products with either ThermoPro or TempPro logos during the brand transition period. Please rest assured that the specifications and quality are exactly the same › See more product details\nColor White *1 pcs\nBrand TempPro\nProduct Dimensions 5.5W x 6.6H cm\nMounting Type Magnetically Mounted, Wall-Mounted, Tabletop\nUpper Temperature Rating 70 Degrees Celsius\nVisit the TempPro Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TempPro Thermo-Hygrometer, Digital Thermometer, Hygrometer, High Precision",
+          "url": "https://www.amazon.co.jp/dp/B07TYN8584?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "RHYTHM COMFOMETER Portable 9YYA67RH08",
-      "asin": "B0GW7BKNDK",
-      "brand": "RHYTHM",
+      "amazon_title": "Tanita TT-559 GY Thermometer/Hygrometer, Large Screen, Shows Indoor Environment at a Glance, Calendar, Temperature, Humidity, Digital, Wall Mounted, Tabletop, Gray, Magnet",
+      "asin": "B010CK58K4",
+      "brand": "TANITA",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51zE-TYsODL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "placement_power"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61cu318k0UL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GW7BKNDK",
+      "product_id": "AMZ-B010CK58K4",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "温湿度計 アナログ 高精度 温度計 湿度計 壁掛け 卓上 2WA",
-      "selection_score": 0.31,
-      "model": "RHYTHM COMFOMETER Portable 9YYA67RH08",
-      "selected_variant": "ライトグレー"
+      "review_count": 11458,
+      "search_key": "TANITA TT-559 GY Thermometer/Hygrometer",
+      "selection_reason": "現在値に加えて、リセットするまでの最高・最低温度と湿度を本体に表示する。日中は使わない寝室が、留守の間にどの程度暑く、または乾燥したかを確かめたい人に向く。時計・日付も表示され、記録は手動でリセットする仕様。",
+      "sources": [
+        {
+          "brand": "TANITA",
+          "excerpt": "Tanita TT-559 GY Thermometer/Hygrometer, Large Screen, Shows Indoor Environment at a Glance, Calendar, Temperature, Humidity, Digital, Wall Mounted, Tabletop, Gray, Magnet\nAbout this item\n(Choose Color to Match Your Interior) Choose from colors to match the atmosphere of your room\nFreely Placed: There is a magnet on the back of the main unit and a hook hole so you can place it freely\n(Know the condition of a room when you are not stay): Comes with a function that displays the highest and lowest humidity of the past. Displays temperature and humidity measurements until the current time is reset. Manual reset of measurements is required\n(Room Comfort Display) Displays comfort in 3 levels of \"dryness\", \"comfort\" and \"uncomfortable\" from the measured temperature and humidity\nSize (L x W x H): 1.2 x 3.0 x 5.2 inches (3 x 7\nProduct Weight: Approx. 5.6 oz (168 g) (including batteries)\nMaterials: Body: ABS (Acrylonitrile Butadiene Styrene) resin, Lens: PMMA (Acrylic)\nCountry of Origin: China\nDisplay Includes: Clock, date, day, temperature, humidity, highest and lowest temperature, highest / minimum humidity, comfort level (3 levels), alarm\nMeasurement range: Temperature: -4°F to 122°F (-5°C to 50°C), Humidity: 20 to 95% (Display: Temperature 0.1°C) units, humidity 1% units\nBattery Life: Approx. 1 year Show More › See more product details\nColor 01) Gray\nBrand TANITA\nProduct Dimensions 7.5W x 13.2H cm\nItem Weight 0.2 Kilograms\nBattery Description AAA\nVisit the TANITA Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Tanita TT-559 GY Thermometer/Hygrometer, Large Screen, Shows Indoor Environment at a Glance, Calendar, Temperature, Humidity, Digital, Wall Mounted, Tabletop, Gray, Magnet",
+          "url": "https://www.amazon.co.jp/dp/B010CK58K4?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ドリテック O-419WT",
-      "asin": "B0CGLFBDWD",
-      "brand": "ドリテック",
+      "amazon_title": "Govee Thermometer, Hygrometer, Bluetooth, Digital, High Precision, Large Screen, Compatible with Smartphones",
+      "asin": "B099RRN1J3",
+      "brand": "Govee",
+      "discovery_axis_id": "multi_room_monitoring",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/31GOrq54gjL._SX342_SY445_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71PMUq7qnyL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0CGLFBDWD",
+      "product_id": "AMZ-B099RRN1J3",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p3",
-      "search_key": "デジタル温湿度計 室内外温度計 湿度計 LCD大画面表示",
-      "selection_score": 0.31,
-      "model": "ドリテック O-419WT",
-      "selected_variant": "ホワイト・コードレス温湿度計"
+      "review_count": 1477,
+      "search_key": "Govee Thermometer, Hygrometer, Bluetoo",
+      "selection_reason": "本体から離れていても、Bluetoothの届く範囲ならGovee Homeアプリで温度・湿度を読める。寝室に置いた計器を見に行かず、別の部屋から状態を確かめたい人に向く。通信距離は障害物のない環境で最大約80mとされており、部屋をまたぐ実際の距離は設置環境に左右される。",
+      "sources": [
+        {
+          "brand": "Govee",
+          "excerpt": "Govee Thermometer, Hygrometer, Bluetooth, Digital, High Precision, Large Screen, Compatible with Smartphones\nAbout this item\nBluetooth Connection, Remote Checking: The Govee Bluetooth thermometer/hygrometer can check temperature and humidity up to 266.4 ft (80 m) from the Govee Home app. No need to approach the thermometer/hygrometer, so you can easily read the temperature and humidity information on your smartphone. It is also useful in preventing mold during the flu, dryness, and rainy season\nCompact LCD Screen: Real-time temperature and humidity measurements and maximum and minimum recordings are displayed in 3 levels of comfort, so you can understand the temperature and humidity of your room at a glance. It is a reliable companion for mold protection during the rainy season, managing your baby's health, and preventing heat and mildew\nHigh Precision Sensor: The built-in Swiss-made SHT30 sensor, the temperature is up to ±0.3°C, and the humidity is up to ±3% RH, so you can achieve reliable temperature and humidity measurements with high precision. It is also a digital thermometer/hygrometer that updates the data every 2 seconds and has excellent accuracy and sensitivity\nTemperature and Humidity Alert Notification Function: When the temperature and humidity range set in the app exceeds the Bluetooth communication range. It can be used as a guide to prevent colds, dryness, and mildew, and is recommended for homes with babies and pets (dogs, cats, rabbits, reptiles, etc.)\nHistorical Data Recording, Data Export: The app can store data for the past 60 days (two months). In addition, temperature and humidity can be viewed in a graph, allowing you to check historical data at a specific time. Data (CSV file) can be exported to check temperature and humidity changes in your home › See more product details\nBrand Govee\nSpecial Feature App Companion, High Accuracy\nColor white\nAge Range (Description) Adult\nIncluded Components Battery\nOuter Material Plastic\nDisplay Type LCD\nUnit Count 1.00 Count\nPower Source Battery Powered\nNumber of Batteries 2 AAA batteries required. (included) See more\nVisit the Govee Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Govee Thermometer, Hygrometer, Bluetooth, Digital, High Precision, Large Screen, Compatible with Smartphones",
+          "url": "https://www.amazon.co.jp/dp/B099RRN1J3?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "SwitchBot 温湿度計プラス W2201500",
-      "asin": "B09PYKJ6CS",
-      "brand": "SwitchBot",
+      "amazon_title": "TP-Link T310 Wi-Fi Tapo Smart Home Compact Thermometer/Hygrometer, Swiss High Precision, Alarm, Tapo Smart Hub Required",
+      "asin": "B0BLRQ5HTT",
+      "brand": "Tapo",
+      "discovery_axis_id": "multi_room_monitoring",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/619p7vVZCDL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/31pQ2Wtk4oL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B09PYKJ6CS",
+      "product_id": "AMZ-B0BLRQ5HTT",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p4",
-      "search_key": "デジタル温度湿度計 室内/屋外 ワイヤレス 外気温湿度 3つセン",
-      "selection_score": 0.31,
-      "model": "SwitchBot 温湿度計プラス W2201500",
-      "selected_variant": "ホワイト・単品（ハブなし）"
+      "review_count": 414,
+      "search_key": "Tapo TP-Link T310 Wi-Fi Tapo Smart Ho",
+      "selection_reason": "46×46×12.3mmの小型センサーを、場所を取りにくい寝室や書斎に設置できる。Tapo製品を一つのアプリで管理できるため、各部屋に設置した機器の確認先をそろえたい人に向く。使用には別売りのTapoスマートハブが必要。",
+      "sources": [
+        {
+          "brand": "Tapo",
+          "excerpt": "TP-Link T310 Wi-Fi Tapo Smart Home Compact Thermometer/Hygrometer, Swiss High Precision, Alarm, Tapo Smart Hub Required\nAbout this item\nFeatures: Introducing Tapo's compact thermo-hygrometer. Ideal for installation in spaces where space is limited\nWith Swiss-made sensor: Swiss high-precision sensor. +-0.3°C/ +-3%RH accuracy\nCompact Body Dimensions: 46mm x 46mm x 12.3mm (1.81 x 1.81 x 0.48 in)\n[Tapo App Compatible] Manage all Tapo smart home products with one app\n【Power Saving & Long Life】Communicates using the ultra-low power wireless standard Sub-1GHz, providing a long lifespan with just one coin battery (CR2450)\n[Tapo Smart Hub Required] Tapo Smart Hub is required to use this product › See more product details\nColor 1.) Compact thermometer/hygrometer\nBrand Tapo\nProduct Dimensions 46W x 12H mm\nItem Weight 0.11 Kilograms\nMounting Type Freestanding\nVisit the Tapo Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TP-Link T310 Wi-Fi Tapo Smart Home Compact Thermometer/Hygrometer, Swiss High Precision, Alarm, Tapo Smart Hub Required",
+          "url": "https://www.amazon.co.jp/dp/B0BLRQ5HTT",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "HATUSOKU ON04",
-      "asin": "B0FXG8DCS3",
-      "brand": "HATUSOKU",
+      "amazon_title": "TempPro デジタル温湿度計 Bluetooth スマホ連動 ワイヤレス 室内 温度計 湿度計 小型 高精度 見やすい 大画面 顔マーク",
+      "asin": "B0DB18WL6Z",
+      "brand": "TempPro",
+      "discovery_axis_id": "history_tracking",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41dkwyO131L._SX342_SY445_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71omlMSYKeL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0FXG8DCS3",
+      "product_id": "AMZ-B0DB18WL6Z",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p5",
-      "search_key": "HATUSOKU LED温湿度計 デジタル 業務用 家庭用 見や",
-      "selection_score": 0.31,
-      "model": "HATUSOKU ON04",
-      "selected_variant": "LED温湿度計・1個"
+      "review_count": 203,
+      "search_key": "TempPro デジタル温湿度計 Bluetooth スマホ連動 ワイヤレス 室",
+      "selection_reason": "専用アプリで過去1年の温湿度を時間帯・曜日・月ごとのグラフとして確認でき、最大2年分をCSVで書き出せる。就寝中の変化を翌朝振り返り、加湿器や空調を使う時間を考えたい人に向く。記録の確認にはBluetooth接続とスマートフォンのアプリを使う。",
+      "sources": [
+        {
+          "brand": "TempPro",
+          "excerpt": "TempPro Digital Thermometer, Hygrometer, Bluetooth, Smartphone, Wireless\nAbout this item\n(Linking with Smartphone/Multiple Device Management/Alarm Function) Bluetooth digital thermometer/hygrometer that allows you to check the temperature and humidity of each room from a distance. Multiple units can be managed remotely together, the measurement will be updated about every 10 seconds, and the transmission distance is about 80 meters in an obstacle free environment. When the temperature and humidity exceed the setting range, the smartphone app will notify you with an alarm notification. As a room temperature and hygrometer, it is useful for creating an estimated room environment and air conditioning management\nApp Recording and Graphing Management: The dedicated app displays historical data of the wireless thermometer/hygrometer for the past 1 year, so you can intuitively understand changes by time, day of the week, and month. Up to 2 years of historical data can be exported on CSV No need to register user information, this app is designed with privacy in mind. Both the Temp Pro thermometer/hygrometer and app can be switched between ℃/℉\nHigh Precision Sensor: The wireless thermometer and hygrometer adopts a temperature accuracy of ±0.5°C, and a humidity accuracy of ±2% RH. It has a wide range of temperature ranges from -4°F to 140°F (-20°C to 60°C) and humidity from 10% to 99%RH. It can be used in a wide range of rooms such as living rooms, bedrooms, offices, baby rooms, kitchens, and more. Useful all year round as a guide against condensation and mold during the rainy season, drying in the winter, and heatstroke in the summer. After moving the hygrometer to a location with high temperature and humidity difference, please place it for about 30-60 minutes before checking it\n(Easy to read with large face marks and decadent letters) The compact body displays temperature and humidity in large letters. It is easy to read even from a distance or bed, making it safe for seniors and families with children. The comfort of the room is displayed with 3 levels of face marks: dry, comfortable, and humidity. Even if you don't know the values, you can intuitively judge whether the room is dry, comfortable, or damp. You can see changes in temperature and humidity and comfort in your indoor environment at a glance\n3-Way Installation, Mini Size: The wireless hygrometer is compatible with 3 ways: a strong magnet (magnet), a wall mount (hook hole), and a freestanding stand. You can place it on any metal surface, such as refrigerator, wall, tabletop, etc. Simple and stylish design and mini size allow you to place it anywhere. It can be used in a room of your living alone, in a study or near baby items\n(Indoor Protection for All Four Seasons in Japan) During the rainy season, condensation and mildew are concerned about the dampest season, and during the winter months where viruses, colds, and flu, the summer where heatstroke is needed, you can check both the temperature and humidity at a glance. As a guideline for adjusting air conditioners, heaters, humidifiers and dehumidifiers, this product is useful for creating a comfortable indoor environment according to the season\n(Watching Babies, Pets, and Important Things) It can be used for environmental checks in a wide range of situations, including babies and children's rooms where temperature and humidity management are important for keeping pets such as dogs, cats, rabbits, reptiles, and incubators, cultivating ornamental plants, wine cellars, camera vapor barrels and guitars\n(Batteries Included, Japanese Instruction Manual Included, Ready to Use) 1 AAA 1.5V battery included so you can use it immediately after arrival. Comes with an easy-to-follow Japanese instruction manual (English language not guaranteed). Recommended as a gift for new life, housewarming, Mother's Day, Father's Day, Respect for the Aged Day, Christmas, etc\n(Brand Name Change Notice) ThermoPro has changed the brand name to TempPro. TempPro remains true to the ThermoPro's philosophy, operation, and products. We will send random products with ThermoPro or TempPro logo during the brand transition period. Please rest assured that the specifications and quality are exactly the same Show More › See more product details\nColor white (white 1)\nBrand TempPro\nMounting Type Freestanding, wall mounted, magnetic type\nUpper Temperature Rating 60 Degrees Celsius\nTemperature Accuracy 0.5\nVisit the TempPro Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TempPro Digital Thermometer, Hygrometer, Bluetooth, Smartphone, Wireless",
+          "url": "https://www.amazon.co.jp/dp/B0DB18WL6Z?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "サンワダイレクト 700-CHE001",
-      "asin": "B081DHCQTY",
-      "brand": "サンワダイレクト",
+      "amazon_title": "SwitchBot 温湿度計 温度計 湿度計 アレクサ対応 - スイッチボット 小型 室温計 スマートホーム 換気・乾燥対策 壁掛け 卓上 マグネット",
+      "asin": "B07L4QNZVF",
+      "brand": "SwitchBot",
+      "discovery_axis_id": "history_tracking",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41e3MT7h-iL._SX342_SY445_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61mXAXIDPgL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B081DHCQTY",
+      "product_id": "AMZ-B07L4QNZVF",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p6",
-      "search_key": "Timloon デジタル温度湿度計 室内/室外 ワイヤレス温湿度",
-      "selection_score": 0.31,
-      "model": "サンワダイレクト 700-CHE001",
-      "selected_variant": "デジタル温湿度計・電池式・1台"
+      "review_count": 15528,
+      "search_key": "SwitchBot 温湿度計 温度計 湿度計 アレクサ対応 - スイッチボット 小型",
+      "selection_reason": "本体には過去36日分のデータを保存でき、アプリのグラフやCSVで変化を確認できる。寝室に置いて夜間の温湿度を後から見返したい人に向く。SwitchBot Hub Miniを併用すると、外出先からの確認やアプリでの2年間の記録保存にも対応する。",
+      "sources": [
+        {
+          "brand": "SwitchBot",
+          "excerpt": "Certified Alexa Compatible: SwitchBot Digital Thermometer/Hygrometer, Smart Appliances, High Precision, Swiss Sensor, Temperature and Humidity Management with Smartphone, Alarm, Graph Records\nAbout this item\n4-Way Type & Easy Installation: Set up easily with the SwitchBot app in just 3 steps You can place it directly on a desk, use adhesive stickers to hang it on the wall, place it at an angle using the dedicated stand (angle: 56°), or attach it to the refrigerator using the built-in magnet Note: Please remove the seal on the surface of the thermometer/hygrometer before use\n(Equipped with Swiss High Precision Sensor) Reliable temperature and humidity measurement with high accuracy, allowing for more accurate temperature and humidity management Temperature and humidity data are collected every 4 seconds, with both high sensitivity and accuracy Adopts an LCD panel, making it compact yet highly visible In addition to temperature and humidity, it also displays the remaining battery level\nAlert Notification Function & Remote Confirmation: When used in conjunction with the SwitchBot Hub Mini, you can check the temperature and humidity of your home in real time When the set temperature and humidity are exceeded, you can receive app push notifications even when you are away Recommended for households with elderly people, babies, and pets\n【Smart Speaker Integration】Works with Amazon Alexa, Google Assistant, and Siri, allowing you to check the room temperature and humidity with your voice IFTTT compatibility is also possible\n【Works with the SwitchBot Series】From the \"Scenes\" feature in the SwitchBot app, set it so that the air conditioner turns ON when the temperature reaches 28 degrees or higher, making it very effective for heatstroke prevention Useful for preventing influenza, dryness, and mold during the rainy season\n【Data storage/deletion/export possible】The humidity meter can store data for the past 36 days, and when connected with the SwitchBot Hub Mini, data records can be stored in the app for 2 years Once the cloud service is turned off within the Bluetooth range, the data stored in the device can be deleted Once the cloud service is turned on, data deletion is not possible And, temperature and humidity can be visualized in a graph and downloaded in CSV file format\n【Usage Precautions】Please use within the effective operating environment range (-10°C to 60°C / 20% to 85% RH) Be careful not to apply external force to the LCD panel Doing so may break the LCD panel and prevent the numbers from displaying normally › See more product details\nColor Thermometer/Hygrometer/White\nBrand SwitchBot\nProduct Dimensions 5.5W x 5.5H cm\nItem Weight 0.07 Kilograms\nBattery Description Alkaline or Lithium\nVisit the スイッチボット(SwitchBot) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Certified Alexa Compatible: SwitchBot Digital Thermometer/Hygrometer, Smart Appliances, High Precision, Swiss Sensor, Temperature and Humidity Management with Smartphone, Alarm, Graph Records",
+          "url": "https://www.amazon.co.jp/dp/B07L4QNZVF?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "display_records",
-      "placement_power"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B07TYN8584",
+            "reason": "大きな数字で現在の温度・湿度を読み、顔マークでも乾燥・快適・多湿を確認できる。仕事中に加湿器や空調を調整したい人の基準になる一台。磁石・壁掛け・スタンドの3通りで、机の近くなど見やすい場所に設置できる。"
+          },
+          {
+            "asin": "B010CK58K4",
+            "reason": "現在値に加えて、リセットするまでの最高・最低温度と湿度を本体に表示する。日中は使わない寝室が、留守の間にどの程度暑く、または乾燥したかを確かめたい人に向く。時計・日付も表示され、記録は手動でリセットする仕様。"
+          }
+        ]
+      },
+      {
+        "axis_id": "multi_room_monitoring",
+        "products": [
+          {
+            "asin": "B099RRN1J3",
+            "reason": "本体から離れていても、Bluetoothの届く範囲ならGovee Homeアプリで温度・湿度を読める。寝室に置いた計器を見に行かず、別の部屋から状態を確かめたい人に向く。通信距離は障害物のない環境で最大約80mとされており、部屋をまたぐ実際の距離は設置環境に左右される。"
+          },
+          {
+            "asin": "B0BLRQ5HTT",
+            "reason": "46×46×12.3mmの小型センサーを、場所を取りにくい寝室や書斎に設置できる。Tapo製品を一つのアプリで管理できるため、各部屋に設置した機器の確認先をそろえたい人に向く。使用には別売りのTapoスマートハブが必要。"
+          }
+        ]
+      },
+      {
+        "axis_id": "history_tracking",
+        "products": [
+          {
+            "asin": "B0DB18WL6Z",
+            "reason": "専用アプリで過去1年の温湿度を時間帯・曜日・月ごとのグラフとして確認でき、最大2年分をCSVで書き出せる。就寝中の変化を翌朝振り返り、加湿器や空調を使う時間を考えたい人に向く。記録の確認にはBluetooth接続とスマートフォンのアプリを使う。"
+          },
+          {
+            "asin": "B07L4QNZVF",
+            "reason": "本体には過去36日分のデータを保存でき、アプリのグラフやCSVで変化を確認できる。寝室に置いて夜間の温湿度を後から見返したい人に向く。SwitchBot Hub Miniを併用すると、外出先からの確認やアプリでの2年間の記録保存にも対応する。"
+          }
+        ]
+      }
     ],
+    "brand_count": 5,
+    "candidate_count": 27,
+    "comparison_axes_covered": [],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "indoor-digital-thermo-hygrometers"
 }
