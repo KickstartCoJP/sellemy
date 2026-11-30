@@ -1,0 +1,123 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "68a16e647b7b7c2ae27655fc462baa468cd2f29706ae41fd53c4415d3cb454c5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 25487,
+    "listing_identity_citations_repaired": [
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+    ],
+    "member_binding_revision": 4,
+    "output_tokens": 1976,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 1034,
+    "reused_product_qa": true,
+    "session_id": "01a224a9-67e3-75e2-a47d-7fe79697fb25",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e17078a812074a905537de39f3d2187ea733f24ae4b4817b999ba5ee042e12af",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "This toothbrush is not sold at pharmacies or drugstores, but is sold at dentist offices"
+          }
+        ],
+        "identity_key": "Ruscello P-20 (Pisera) Toothbrush, Set of 5, Medium (Regular), with Dedicated Cap, Dental",
+        "identity_quote": "Ruscello P-20 (Pisera) Toothbrush, Set of 5, Medium (Regular), with Dedicated Cap, Dental Exclusive",
+        "reason": "検証済みの商品掲載本文で型番と歯科医院での販売を確認できる。毛の構造に関する詳細は、この出典本文では裏付けられない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Winner of the Good Design Award"
+          }
+        ],
+        "identity_key": "Easy-to-clean toothbrush that reaches the back of molars | Holes promote drying and hygien",
+        "identity_quote": "Easy-to-clean toothbrush that reaches the back of molars | Holes promote drying and hygiene [Good Design Award Winner] Regular 2-pack (color cannot be selected)",
+        "reason": "検証済みの商品掲載本文で穴のある歯ブラシと受賞表記を確認でき、人気・定番の切り口で紹介できる。乾燥や衛生上の効果は実証済みの性能として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_reach",
+            "quote": "This toothbrush has an ultra-thin head"
+          }
+        ],
+        "identity_key": "Clinica Advantage Toothbrush, 4 Rows, Ultra Compact, Soft, 6 Pieces + Floss, Bulk Buy, Ult",
+        "identity_quote": "Clinica Advantage Toothbrush, 4 Rows, Ultra Compact, Soft, 6 Pieces + Floss, Bulk Buy, Ultra Thin Head",
+        "reason": "検証済みの商品掲載タイトルで超コンパクト、やわらかめの歯ブラシと識別できる。付属のフロスは比較対象に含めない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_reach",
+            "quote": "The head is small"
+          }
+        ],
+        "identity_key": "Crossfield TePe Select Compact Toothbrush x 5, Compact Extra Soft",
+        "identity_quote": "Crossfield TePe Select Compact Toothbrush x 5, Compact Extra Soft",
+        "reason": "検証済みの商品掲載タイトルで商品系列と仕様を識別でき、小さめヘッドの切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gentle_gumline",
+            "quote": "Item Firmness Description Soft"
+          }
+        ],
+        "identity_key": "システマハグキプラスハブラシ超コンやわらかめ",
+        "identity_quote": "システマハグキプラスハブラシ超コンやわらかめ",
+        "reason": "検証済みの商品掲載タイトルと本文で、超コンパクトでやわらかめの歯ブラシと確認できる。段差植毛やヘッドの厚さは、この出典本文では未確認。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": false,
+        "axis_support": [],
+        "identity_key": "ディープクリーン ハブラシ ぎっしりプレミアム 超やわらかめ",
+        "identity_quote": "",
+        "reason": "掲載タイトル上は対象に合う手用歯ブラシだが、検証済みの出典がなく、商品識別の引用と毛の構造に関する詳細を裏付けられない。根拠不足だけを理由に商品再選定は求めない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件の掲載タイトルから、互いに異なる手用歯ブラシとして識別でき、既存の3つの紹介切り口に各2件が合う。p6には検証済みの出典がないため、商品名と超やわらかめという掲載タイトル上の情報を超える説明は未確認として扱う。記事未提出のため記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": false
+  },
+  "reviewer": "independent_responses_review"
+}
