@@ -250,7 +250,7 @@ def recover_legacy_failed_jobs() -> list[str]:
         # Approved legacy published articles are being repaired using their
         # original evidence and current independent QA; never discard this
         # explicitly admitted repair solely for pre-axis Planning metadata.
-        if row.get('source') == 'legacy_repair' or row.get('published_commit'):
+        if row.get('provider_retry') or row.get('source') == 'legacy_repair' or row.get('published_commit'):
             # A live published article cannot be discarded by legacy schema migration.
             continue
         selection = read_artifact(row['slug'], 'selection.json', {}) or {}
@@ -269,6 +269,128 @@ def recover_legacy_failed_jobs() -> list[str]:
     return recovered
 
 
+# Provider capacity/authentication failures are operational interruptions.
+# Use existing job checkpoints and retry timestamps, not a second queue.
+PROVIDER_RETRY_DELAY = timedelta(minutes=5)
+
+
+def provider_unavailable(reason: object) -> bool:
+    text = str(reason).lower()
+    return any(x in text for x in (
+        'your workspace is out of credits', 'out of credits', 'usage limit reached',
+        'usage limit exceeded', 'you have hit your usage limit', 'you have reached your usage limit',
+        'rate limit exceeded', 'rate limit reached', 'insufficient_quota',
+        'selected model is at capacity', 'transport channel closed, when authrequired(authrequirederror',
+    ))
+
+
+def defer_provider(slug: str, *, role: str, reason: str) -> dict:
+    state = load_job(slug)
+    if state.get('status') != 'ACTIVE':
+        raise ValueError('provider interruption cannot reopen terminal job')
+    now = utcnow()
+    state['provider_retry'] = {'role': role, 'failed_at': _iso(now)}
+    state['next_retry_at'] = _iso(now + PROVIDER_RETRY_DELAY)
+    state['last_failure_class'] = 'runtime_infrastructure'
+    state['last_failure_code'] = 'PROVIDER_TEMPORARILY_UNAVAILABLE'
+    state['last_failure_reason'] = reason[:2000]
+    retries = dict(state.get('runtime_retries') or {})
+    retries[role] = int(retries.get(role) or 0) + 1
+    state['runtime_retries'] = retries
+    return _save_state(state, event='PROVIDER_RETRY_DEFERRED', detail={
+        'role': role, 'next_retry_at': state['next_retry_at'], 'reason': reason[:500]})
+
+
+def recover_provider_holds() -> list[str]:
+    """Reopen only confirmed old provider-interrupted Planning holds."""
+    recovered = []
+    for state in all_jobs():
+        if state.get('status') != 'ACTIVE' or state.get('current_stage') != 'PLANNING_HOLD':
+            continue
+        slug = state['slug']
+        if state.get('source') == 'legacy_repair' and state.get('published_commit'):
+            marker = read_artifact(slug, 'legacy-repair.json', {}) or {}
+            blocker = read_artifact(slug, 'legacy-planning-blocker.json', {}) or {}
+            reason = blocker.get('reason', '')
+            if marker.get('phase') != 'planning_required' or not provider_unavailable(reason):
+                continue
+        elif state.get('source') == 'runtime' and not state.get('published_commit'):
+            marker = read_artifact(slug, 'planning-restart-required.json', {}) or {}
+            decision = read_artifact(slug, 'ceo-review-decision.json', {}) or {}
+            reason = marker.get('last_error', '')
+            if (marker.get('required_stage') != 'PLANNING' or marker.get('retain_slug') != slug
+                or marker.get('retain_category') != state.get('category') or not marker.get('product_theme')
+                or decision.get('decision') != '差戻し' or not provider_unavailable(reason)):
+                continue
+            write_artifact(slug, 'planning-restart-required.json', {**marker, 'attempted': False})
+        else:
+            continue
+        # The failure record remains intact; only its incorrect permanent hold
+        # is corrected. Do not clear quality counters or approvals.
+        state.update(current_stage='PLANNING_PENDING', next_retry_at=_iso(),
+                     last_failure_class='runtime_infrastructure',
+                     last_failure_code='PROVIDER_HOLD_RECOVERED', last_failure_reason=reason[:2000])
+        state.pop('provider_retry', None)
+        _save_state(state, event='PROVIDER_HOLD_RECOVERED', detail={'reason': reason[:500]})
+        recovered.append(slug)
+    return recovered
+
+
+def _retry_role(row: dict) -> str | None:
+    retry = row.get('provider_retry') or {}
+    if retry.get('role'):
+        return retry['role']
+    stage = row.get('current_stage')
+    if stage in ('PLANNING_PENDING', 'PLANNING_HOLD'):
+        return 'planning'
+    if stage == 'EYECATCH_PENDING':
+        return 'designer'
+    if stage in ('WRITER_PENDING', 'QA_FAILED'):
+        blocker = read_artifact(row['slug'], 'product-blocker.json', {}) or {}
+        return 'product' if blocker.get('needs_product_reselection') else 'writer'
+    return None
+
+
+def provider_wait_deadlines(rows: list[dict], *, now: datetime | None = None) -> dict[str, datetime]:
+    current = now or utcnow()
+    waiting = {}
+    for row in rows:
+        if row.get('status') != 'ACTIVE' or not row.get('provider_retry'):
+            continue
+        try:
+            due = datetime.fromisoformat(row['next_retry_at'])
+            if due > current:
+                role = row['provider_retry']['role']
+                waiting[role] = max(waiting.get(role, due), due)
+        except (ValueError, TypeError, KeyError):
+            continue
+    return waiting
+
+
+def provider_wait_roles(rows: list[dict], *, now: datetime | None = None) -> set[str]:
+    return set(provider_wait_deadlines(rows, now=now))
+
+
+def defer_if_provider_waiting(slug: str, role: str) -> bool:
+    """A later stage in the same tick must respect an existing role cooldown."""
+    due = provider_wait_deadlines(all_jobs()).get(role)
+    if due is None:
+        return False
+    state = load_job(slug)
+    if state.get('status') != 'ACTIVE':
+        return False
+    retry = state.get('provider_retry') or {}
+    if retry.get('role') == role and state.get('next_retry_at') == _iso(due):
+        return True
+    state['provider_retry'] = {'role': role, 'failed_at': retry.get('failed_at')}
+    state['next_retry_at'] = _iso(due)
+    # No attempt occurred; never count this as a provider or quality failure.
+    _save_state(state, event='PROVIDER_COOLDOWN_DEFERRED',
+                detail={'role': role, 'next_retry_at': state['next_retry_at']})
+    return True
+
+
+
 def eligible_job(*, now: datetime | None = None, lane: str | None = None) -> dict | None:
     eligible = []
     rows = all_jobs()
@@ -285,12 +407,15 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None) -> dic
             if recovered['applied']:
                 rows = all_jobs()
     current = now or utcnow()
+    waiting = provider_wait_roles(rows, now=current)
     for row in rows:
         if row.get('status') in TERMINAL_STATUSES:
             continue
         if lane == 'publication' and row.get('current_stage') != 'PUBLISH_PENDING':
             continue
         if lane == 'production' and row.get('current_stage') == 'PUBLISH_PENDING':
+            continue
+        if row.get('current_stage') != 'PUBLISH_PENDING' and _retry_role(row) in waiting:
             continue
         explicit_ceo_replan = False
         if row.get('current_stage') == 'PLANNING_HOLD' and row.get('source') == 'runtime' and not row.get('published_commit'):
@@ -343,6 +468,7 @@ def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: d
             or state.get('current_stage')!=expected_review_stage or state.get('review_id') not in (None,resume_review_id)):
             raise ValueError('review binding changed before stage continuation')
         state['review_id'] = resume_review_id
+    state.pop('provider_retry', None)
     state['current_stage'] = stage
     state['status'] = 'ACTIVE'
     state['next_retry_at'] = _iso()
@@ -378,6 +504,7 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
         if marker not in turns:
             turns.append(marker)
         state['writer_turn_ids'] = turns
+    state.pop('provider_retry', None)
     if passed:
         _update_quality_streak(slug=slug, failed=False)
         state['consecutive_quality_failures'] = 0
@@ -416,6 +543,9 @@ def save_eyecatch(slug: str, *, receipt: dict, image_path: Path) -> dict:
     state['designer_session_id'] = receipt.get('thread_id') or state.get('designer_session_id')
     state['current_stage'] = 'PUBLISH_PENDING'
     state['next_retry_at'] = _iso()
+    if state.pop('provider_retry', None):
+        for key in ('last_failure_class','last_failure_code','last_failure_reason'):
+            state[key] = None
     return _save_state(state, event='EYECATCH_PASSED')
 
 
@@ -433,6 +563,9 @@ def _update_quality_streak(*, slug: str, failed: bool) -> int:
 def mark_failure(slug: str, *, stage: str, failure_class: str, failure_code: str,
                  reason: str, role_return: bool = False, role: str | None = None) -> dict:
     state = load_job(slug)
+    if stage != 'publish' and provider_unavailable(reason):
+        return defer_provider(slug, role={'eyecatch':'designer','review':'reviewer'}.get(stage,stage), reason=reason)
+    state.pop('provider_retry', None)
     retries = dict(state.get('retry_count_by_stage') or {})
     retries[stage] = int(retries.get(stage) or 0) + 1
     state['retry_count_by_stage'] = retries

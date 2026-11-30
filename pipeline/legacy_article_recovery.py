@@ -363,6 +363,10 @@ def replan_one(slug: str) -> dict:
         if topic.get('slug') != slug or topic.get('category') != state['category']:
             raise ValueError('normalized Planning identity mismatch')
     except Exception as exc:
+        from growth_recovery import provider_unavailable, defer_provider
+        if provider_unavailable(exc):
+            defer_provider(slug, role='planning', reason=str(exc))
+            return {'slug':slug,'action':'deferred','reason':str(exc)[:500]}
         write_artifact(slug, 'legacy-planning-blocker.json', {
             'reason': f'{type(exc).__name__}: {exc}'[:1600],
             'next_action': 'fix Planning input before another attempt',

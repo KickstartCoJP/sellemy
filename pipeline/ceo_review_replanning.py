@@ -66,6 +66,16 @@ def replan_one(slug: str) -> dict:
         else:
             raise ValueError('independent Product QA blocked after three replacements: ' + '; '.join(issues))
     except Exception as exc:
+        from growth_recovery import provider_unavailable, defer_provider
+        if provider_unavailable(exc):
+            marker['attempted'] = False
+            write_artifact(slug, 'planning-restart-required.json', marker)
+            # An explicit replan can start at HOLD, but provider failure is
+            # retryable and must never consume its one quality attempt.
+            if load_job(slug).get('current_stage') == 'PLANNING_HOLD':
+                set_stage(slug, 'PLANNING_PENDING', event='PROVIDER_REPLAN_RETRY')
+            defer_provider(slug, role='planning', reason=str(exc))
+            return {'slug':slug,'action':'deferred','reason':str(exc)[:500]}
         marker['last_error_type'] = type(exc).__name__
         marker['last_error'] = str(exc)[:500]
         write_artifact(slug, 'planning-restart-required.json', marker)

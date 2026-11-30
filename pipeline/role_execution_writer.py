@@ -83,7 +83,8 @@ def writer(slug: str) -> dict:
         raise
     except ResponsesError as exc:
         from operating_profile import normal_profile
-        infrastructure = normal_profile() and exc.kind in {'transport', 'config'}
+        from growth_recovery import provider_unavailable
+        infrastructure = provider_unavailable(exc) or (normal_profile() and exc.kind in {'transport', 'config'})
         mark_failure(slug, stage='writer', failure_class='runtime_infrastructure' if infrastructure else 'role_quality',
                      failure_code='WRITER_PROVIDER_UNAVAILABLE' if infrastructure else 'ASTRA_QUALITY_EXHAUSTED',
                      reason=str(exc), role_return=not infrastructure, role='writer')

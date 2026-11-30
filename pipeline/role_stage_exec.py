@@ -18,6 +18,10 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
     from growth_recovery import (load_job, read_artifact, write_artifact, set_stage,
                                  request_product_reselection)
     state = load_job(slug)
+    retry = (state.get('provider_retry') or {}).get('role')
+    if state.get('current_stage') in {'WRITER_PENDING','QA_FAILED'} and retry == 'reviewer':
+        return {'slug':slug,'action':retry}
+
     # Approved stages consume the exact human authorization in their owner
     # process; do not re-enter Product/Writer or re-evaluate their QA receipts.
     if state.get('current_stage') in {'EYECATCH_PENDING', 'PUBLISH_PENDING'}:
@@ -334,7 +338,22 @@ def main() -> None:
     from growth_role_business import (_reselect_products, _post_publish,
                                       _reconcile_already_published_jobs)
     result = {}
+    provider_role = {'writer':'writer','reviewer':'reviewer','product':'product','designer':'designer',
+                     'legacy_replan':'planning','ceo_replan':'planning'}.get(args.role)
+    retry_before = None
     try:
+        if provider_role and args.slug:
+            from growth_recovery import load_job, defer_if_provider_waiting
+            retry_before = load_job(args.slug).get('provider_retry')
+            if defer_if_provider_waiting(args.slug, provider_role):
+                raise RuntimeError('provider cooldown pending')
+        if args.role == 'inspect' and args.slug:
+            from growth_recovery import load_job, _retry_role, defer_if_provider_waiting
+            state = load_job(args.slug)
+            if _retry_role(state) == 'product':
+                retry_before = state.get('provider_retry')
+                if defer_if_provider_waiting(args.slug, 'product'):
+                    raise RuntimeError('provider cooldown pending')
         if args.role == 'writer':
             from role_execution_writer import writer
             result = writer(args.slug)
@@ -437,17 +456,18 @@ def main() -> None:
             else:
                 raise ValueError(f'invalid scheduler operation: {operation}')
         elif args.role == 'state_queue':
-            from growth_recovery import eligible_job, all_jobs
+            from growth_recovery import eligible_job, all_jobs, provider_wait_roles
             due = eligible_job(lane=request.get('lane'))
             unfinished = [job for job in all_jobs() if job.get('status') == 'ACTIVE'
                           and job.get('current_stage') not in {
                               'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
-            result = {'eligible': due, 'unfinished': unfinished}
+            result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles':sorted(provider_wait_roles(unfinished))}
         elif args.role == 'already_published':
             result = {'slugs': _reconcile_already_published_jobs()}
         elif args.role == 'recovery':
-            from growth_recovery import recover_legacy_failed_jobs
-            result = {'recovered_legacy_failed': recover_legacy_failed_jobs()}
+            from growth_recovery import recover_legacy_failed_jobs, recover_provider_holds
+            result = {'recovered_legacy_failed': recover_legacy_failed_jobs(),
+                      'recovered_provider_holds':recover_provider_holds()}
         elif args.role == 'report':
             from growth_role_business import _write_json
             path = Path(request['path']).resolve()
@@ -457,6 +477,13 @@ def main() -> None:
             write_artifact(args.slug, 'slot-compensation.json', request)
         print(json.dumps({'ok': True, 'result': result}, ensure_ascii=False, default=str))
     except Exception as exc:
+        # Catch direct provider exceptions that bypass the role's own handler.
+        from growth_recovery import provider_unavailable, defer_provider, load_job
+        role = {'writer':'writer','reviewer':'reviewer','product':'product','designer':'designer','inspect':'product'}.get(args.role)
+        if role and args.slug and provider_unavailable(exc):
+            state = load_job(args.slug)
+            if state.get('status') == 'ACTIVE' and state.get('provider_retry') == retry_before:
+                defer_provider(args.slug, role=role, reason=str(exc))
         if getattr(exc, 'viability_probes', None):
             result['viability_probes'] = exc.viability_probes
         print(json.dumps({'ok': False, 'error': str(exc),
