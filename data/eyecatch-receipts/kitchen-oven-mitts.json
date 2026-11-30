@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 353,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 353
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1725
-  },
-  "generated_at": "2026-10-09T05:14:09.840410+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-30T11:10:56.683495+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "e81b1096a7d01dca5b0d0ff212620e3918f1a2fef69788987c91f66d5fc87291",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-kitchen-oven-mitts-9ebbb104f86eaec2",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "9ebbb104f86eaec231651b73b58cd3698891769879e7b8f869fe99944a345577",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2f0b8d34ca5979edfb5732abf3a8bba62f35fd6f77aa9cc56af5271fa71861a0",
+  "member_binding_revision": 25,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 100.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T20-07-14-01a22c23-3379-7f03-96c3-4dfcb91f868d.jsonl",
+      "used_percent": 0.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 8,
-    "selected_route": "openai_api",
+    "remaining_percent": 100.0,
+    "roll": 4,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T05:14:09.841036+00:00",
+  "routing_recorded_at": "2026-11-30T11:10:56.689390+00:00",
+  "summary": "手首を覆うミトンで天板を取り出す、家庭のキッチンの一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22c25-9789-7ad0-877f-f96146d7ae9a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 112896,
+    "input_tokens": 123309,
+    "output_tokens": 645,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 123954,
+    "uncached_input_tokens": 10413
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "2f0b8d34ca5979edfb5732abf3a8bba62f35fd6f77aa9cc56af5271fa71861a0",
+    "model": "gpt-6-sol",
+    "reason": "手首まで覆うオーブンミトンで天板を持っており、明らかな解剖学的異常や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
