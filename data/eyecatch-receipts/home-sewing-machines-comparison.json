@@ -1,27 +1,55 @@
 {
-  "generated_at": "2026-10-07T14:29:52.603037+00:00",
+  "generated_at": "2026-11-28T15:42:02.723736+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
   "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
   "image_generation_internal_usage_exposed": false,
-  "image_sha256": "2f96cf93ba36d176047546e9d8aa6874cf9d7553ab5a85bcb5feecb7936a4da5",
-  "member_binding_revision": 8,
-  "model": "gpt-6-astra",
+  "image_sha256": "6079e18f5d6103c349fb51f82fd96f726062617c4809e84f1db5d48e72cd4c0a",
+  "member_binding_revision": 20,
+  "model": "gpt-6-sol",
   "model_reported_generation_route": "built-in_image_gen",
   "role_id": "bu-codex-sellemy-designer",
-  "summary": "家庭の裁縫机でミシンに布をセットする単一シーン。操作部、糸の経路、押さえと布の関係を表現。ファイルの存在、PNG形式、1536×1024を検証済み。",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 47.0,
+      "resets_at": 1796330023,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/29/rollout-2026-11-29T00-37-57-01a222ce-54df-7922-b968-464bb7b23260.jsonl",
+      "used_percent": 53.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 47.0,
+    "roll": 46,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-28T15:42:02.724790+00:00",
+  "summary": "初心者が自宅でミシンを使い、ズボンの裾を縫う一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a222d1-2610-7ac0-aa58-b9e72b44173d",
   "token_usage": {
     "cache_write_input_tokens": 0,
-    "cached_input_tokens": 790784,
-    "input_tokens": 804195,
-    "output_tokens": 889,
+    "cached_input_tokens": 90368,
+    "input_tokens": 100507,
+    "output_tokens": 627,
     "reasoning_output_tokens": 0,
-    "total_tokens": 805084,
-    "uncached_input_tokens": 13411
+    "total_tokens": 101134,
+    "uncached_input_tokens": 10139
   },
   "token_usage_source": "codex_rollout.turn_token_usage",
-  "visual_family": "Lifestyle Scene",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "6079e18f5d6103c349fb51f82fd96f726062617c4809e84f1db5d48e72cd4c0a",
+    "model": "gpt-6-sol",
+    "reason": "ミシンで布を縫う人物が写っており、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
