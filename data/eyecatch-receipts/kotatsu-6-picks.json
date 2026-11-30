@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-kotatsu-6-picks-7a10c144cf4d56b7",
-  "request_sha256": "7a10c144cf4d56b766817a774f401f03ad9631c7b4d57399bc832357462bb66d",
-  "image_sha256": "0f197ae5657be8ad460a48093230b373597cacff1f9d8658391dad32112e90b1",
-  "width": 1536,
+  "generated_at": "2026-11-30T11:46:08.086339+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-22T21:54:01.008714+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e85d5a553b2e6811af4899dd2e381479ab770e5cd350f956256f5a21d14c9e1d",
+  "member_binding_revision": 28,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/30/rollout-2026-11-30T20-32-19-01a22c3a-2a3a-7463-b50d-b10ffbe4265a.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 27,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T11:46:08.088485+00:00",
+  "summary": "一人暮らしの部屋で、こたつ布団を広げた際の通路と床座りの様子が分かる一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22c3a-2a3a-7463-b50d-b10ffbe4265a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 164736,
+    "input_tokens": 170634,
+    "output_tokens": 654,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 171288,
+    "uncached_input_tokens": 5898
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "e85d5a553b2e6811af4899dd2e381479ab770e5cd350f956256f5a21d14c9e1d",
+    "model": "gpt-6-sol",
+    "reason": "一人暮らしの室内でこたつを使う様子が写っており、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
