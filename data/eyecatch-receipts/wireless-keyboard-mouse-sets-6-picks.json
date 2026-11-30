@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-wireless-keyboard-mouse-sets-6-picks-590fa03e8246f9ea",
-  "request_sha256": "590fa03e8246f9ea3385b7651c083996853fa2c1a94fcc1ecdd365e6a1088965",
-  "image_sha256": "2b92088d2a2e13bd5cec5b10c5efe2b6e1df38326f6de8f6a0bd57330205c03b",
-  "width": 1536,
+  "generated_at": "2026-11-30T21:47:58.400004+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-26T02:24:10.689736+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8121cd8b08e662eb88f35cb2dcd18bdd830c2b0c5b9328adf3a1853d0c485104",
+  "member_binding_revision": 31,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 83.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T06-43-06-01a22e69-59fa-7090-ada2-5015a709b4a6.jsonl",
+      "used_percent": 17.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 23,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T21:47:58.401697+00:00",
+  "summary": "在宅ワークの机でワイヤレスキーボードとマウスを使う一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a22e69-59fa-7090-ada2-5015a709b4a6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 192128,
+    "input_tokens": 198211,
+    "output_tokens": 812,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 199023,
+    "uncached_input_tokens": 6083
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial workspace",
+  "visual_qa": {
+    "image_sha256": "8121cd8b08e662eb88f35cb2dcd18bdd830c2b0c5b9328adf3a1853d0c485104",
+    "model": "gpt-6-sol",
+    "reason": "両手と指の見える範囲に明らかな解剖学的異常はなく、キーボードとマウスを使う場面は記事の内容に合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
