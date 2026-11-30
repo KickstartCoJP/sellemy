@@ -12,7 +12,8 @@ from qa_certification import require_certification
 
 def pending():
     return [row for row in all_jobs() if row.get('status') == 'ACTIVE'
-            and row.get('current_stage') == 'COO_REVIEW_PENDING']
+            and row.get('current_stage') == 'COO_REVIEW_PENDING'
+            and not str(row.get('review_id') or '').startswith('unified:')]
 
 
 def decide(slug, *, payload_sha, evidence_sha, decision, reason, edited_payload=None):
@@ -21,6 +22,8 @@ def decide(slug, *, payload_sha, evidence_sha, decision, reason, edited_payload=
     state = load_job(slug)
     if state.get('status') != 'ACTIVE' or state.get('current_stage') != 'COO_REVIEW_PENDING':
         raise ValueError('article is not awaiting COO final review')
+    if str(state.get('review_id') or '').startswith('unified:'):
+        raise ValueError('use the common CEO review for this version')
     payload = read_artifact(slug, 'payload.json')
     evidence = read_artifact(slug, 'evidence.json')
     if not isinstance(payload, dict) or not isinstance(evidence, dict):

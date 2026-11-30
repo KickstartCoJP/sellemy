@@ -358,6 +358,13 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
                        metadata: dict, passed: bool, persist_payload: bool = True) -> dict:
     from qa_certification import certify
     state = load_job(slug)
+    from unified_article_review import WRITER_REVIEW_PREFIX
+    if (state.get('current_stage')=='COO_REVIEW_PENDING'
+            and str(state.get('review_id') or '').startswith(WRITER_REVIEW_PREFIX)):
+        if (passed and read_artifact(slug,'payload.json')==payload
+                and read_artifact(slug,'qa.json')==qa):
+            return state  # the scheduler retries the already assigned version
+        raise ValueError('writer cannot replace a version already awaiting common review')
     if persist_payload:
         write_artifact(slug, 'payload.json', payload)
     write_artifact(slug, 'qa.json', qa)
@@ -374,18 +381,28 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
     if passed:
         _update_quality_streak(slug=slug, failed=False)
         state['consecutive_quality_failures'] = 0
-        from operating_profile import normal_profile
+        from uuid import uuid4
+        from unified_article_review import reconcile_pending
+
+        if read_artifact(slug, 'payload.json') != payload:
+            raise ValueError('stored writer payload differs from the QA-approved version')
         approval = certify(payload, read_artifact(slug, 'evidence.json'), qa, read_artifact(slug, 'acceptance.json'))
         write_artifact(slug, 'qa-certification.json', approval)
         state['current_stage'] = 'COO_REVIEW_PENDING'
+        state['review_id'] = WRITER_REVIEW_PREFIX + uuid4().hex
         state['next_retry_at'] = None
         state['last_failure_class'] = None
         state['last_failure_code'] = None
         state['last_failure_reason'] = None
-        saved = _save_state(state, event='WRITER_QA_PASSED', detail={'reviewer_role': 'coo'})
-        from adaptive_publish import AdaptivePublishController
-        from comparison_acceptance import digest
-        AdaptivePublishController(ROOT).record_ceo_review_arrival(slug, digest(payload), source=state.get('source'))
+        saved = _save_state(state, event='WRITER_QA_PASSED', detail={'review_id': state['review_id']})
+        # Persist the exact job/ID before submitting. The existing scheduler can
+        # resume this submission after a registry outage or interrupted call.
+        try:
+            result = reconcile_pending([saved], register_missing=False)
+            for item in result['errors']:
+                print(f"Shared article submission failed for {slug}: {item['error']}", file=sys.stderr)
+        except Exception as exc:
+            print(f'Shared article submission unavailable for {slug}: {exc}', file=sys.stderr)
         return saved
     return _save_state(state, event='WRITER_RESULT_SAVED', detail={'passed': False})
 

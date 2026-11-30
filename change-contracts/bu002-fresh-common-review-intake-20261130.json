@@ -1,0 +1,11 @@
+{
+  "schema":"kickstart-change-contract/v1",
+  "task_id":"TASK-OS-UNIFIED-CEO-REVIEW-20261128",
+  "instruction_ref":"Sentinel_2a648a2e3fa08191ae519d6b58b4d69b; Sentinel_5db509bd554081918b4c83fbd8dfc6c4; Sentinel_8bfbd8e868b08191897b312619520437",
+  "instruction":"Send a newly certified or reworked Sellemy ordinary article to the existing common review using one stable attempt ID, without deleting history or disturbing the already approved publications.",
+  "implementer":"COO, isolated staging",
+  "canonical_refs":["https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3","https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba","https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"],
+  "allowed_paths":["change-contracts/bu002-fresh-common-review-intake-20261130.json","pipeline/growth_recovery.py","pipeline/unified_article_review.py","pipeline/coo_article_review.py","pipeline/ceo_article_edit.py","tests/test_fresh_shared_intake.py"],
+  "preserved_rules":["Keep historical decisions and old admitted publishing intact. New review records retain the same native business path, and their decisions cannot use the old writers.","No historical replay, new queue, review stage, permission, new-topic setting, or other BU change. Preserve existing Product/Writer QA, exact evidence and direct normal Designer/publication on approval."],
+  "acceptance_tests":["tests/test_fresh_shared_intake.py"]
+}
