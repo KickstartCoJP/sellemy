@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 358,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 358
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1730
-  },
-  "generated_at": "2026-10-09T00:06:31.189912+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-11-28T15:37:55.487401+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "8126ba4603853aa00863dafb4cd7a0918a5045ce21c12db11d0225c64336b321",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-home-oxidative-gray-hair-dyes-a0d4977132078770",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "a0d4977132078770eff4727d56e23299af290ba1f4ced1bf19e9d7e2dc5f7898",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "37fc50a93a2f19e6b2975317d5baf5c1cb332b90a72b65b7d7d32c304f6ddbf7",
+  "member_binding_revision": 19,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-08-29-01a11dc6-7af3-7da0-b8be-2b243997bd9f.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 47.0,
+      "resets_at": 1796330023,
+      "source": "/Users/kickstart/.codex/sessions/2026/11/29/rollout-2026-11-29T00-34-34-01a222cb-3e9f-7403-808c-ecd1faf1e7bd.jsonl",
+      "used_percent": 53.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 72,
-    "selected_route": "openai_api",
+    "remaining_percent": 47.0,
+    "roll": 41,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T00:06:31.190502+00:00",
+  "routing_recorded_at": "2026-11-28T15:37:55.488545+00:00",
+  "summary": "鏡の前で白髪のある分け目を確認し、ブラシを当てる前の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a222cb-3e9f-7403-808c-ecd1faf1e7bd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 156544,
+    "input_tokens": 162331,
+    "output_tokens": 816,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 163147,
+    "uncached_input_tokens": 5787
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined_vanity_lifestyle",
+  "visual_qa": {
+    "image_sha256": "37fc50a93a2f19e6b2975317d5baf5c1cb332b90a72b65b7d7d32c304f6ddbf7",
+    "model": "gpt-6-sol",
+    "reason": "鏡を見ながら生え際と分け目の根元にブラシを当てており、手や腕に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
