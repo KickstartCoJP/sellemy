@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-washing-machine-drum-cleaners-6-picks-f50f4bd57306d9f0",
-  "request_sha256": "f50f4bd57306d9f071b5439329be8cb45d8ba0c0877af432beeb9eaa5e3e2db0",
-  "image_sha256": "b728429a10fa024c18bfc4f71bedd4362a5f125cb5d3201d15639dc25e58cea6",
-  "width": 1536,
+  "generated_at": "2026-11-30T22:02:42.213581+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-29T09:37:55.554762+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8cfd31df22094345fc306049b6abcd6b47eec7c09b03456988068c23fc26a7c3",
+  "member_binding_revision": 34,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T06-55-14-01a22e74-789a-7511-bcb0-3aa72b21c464.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T22:02:42.214869+00:00",
+  "summary": "縦型洗濯機の洗濯槽を掃除する前の家庭の洗濯スペースを描いた、文字なしの編集写真。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a22e7a-5a97-7a81-a1f4-4f5f27f22fc1",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 110720,
+    "input_tokens": 120519,
+    "output_tokens": 712,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 121231,
+    "uncached_input_tokens": 9799
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in laundry scene",
+  "visual_qa": {
+    "image_sha256": "8cfd31df22094345fc306049b6abcd6b47eec7c09b03456988068c23fc26a7c3",
+    "model": "gpt-6-sol",
+    "reason": "縦型洗濯機の洗濯槽を確認する場面で、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
