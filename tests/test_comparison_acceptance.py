@@ -290,10 +290,11 @@ class PublishContractTests(unittest.TestCase):
         with patch.object(publisher, 'require_publishing_enabled'), \
              patch.object(publisher, '_load', return_value=(p,e)), \
              patch('growth_recovery.load_job', return_value={'current_stage':'PUBLISH_PENDING'}), \
+             patch('unified_article_review.load_job', return_value={'current_stage':'PUBLISH_PENDING'}), \
              patch('growth_recovery.read_artifact', return_value={}), \
              patch.object(publisher, 'render_article') as render, \
              patch.object(publisher, '_affiliate_preflight') as network:
-            with self.assertRaisesRegex(ValueError, 'publication refused'):
+            with self.assertRaisesRegex(ValueError, 'canonical review ID missing'):
                 publisher.run(p['slug'], apply=True, allow_existing=False)
             render.assert_not_called(); network.assert_not_called()
 

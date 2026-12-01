@@ -1,0 +1,48 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-OS-UNIFIED-CEO-REVIEW-20261128",
+  "instruction_ref": "Sentinel_a490457bf9988191bb225099b1dc768c; Sentinel_2333661dbfc48191bfd301e8c06bd544; Sentinel_3e2e7c13f51c8191b979ac05a4181169",
+  "instruction": "Sellemy通常記事のCEOレビュー旧実行経路を物理除却。保存済み履歴と現行共通承認は維持。",
+  "implementer": "COO, isolated staging",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-physical-old-review-path-20261201.json",
+    "ops/migrate_unified_article_reviews_20261129.py",
+    "pipeline/ceo_article_edit.py",
+    "pipeline/chat_publish_approval.py",
+    "pipeline/comparison_acceptance.py",
+    "pipeline/coo_article_review.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/growth_runtime.py",
+    "pipeline/role_execution_writer.py",
+    "pipeline/role_stage_client.py",
+    "pipeline/role_stage_exec.py",
+    "pipeline/unified_article_review.py",
+    "tests/test_bu002_approval_only_publication_20261128.py",
+    "tests/test_ceo_article_edit_20261128.py",
+    "tests/test_chat_publish_approval.py",
+    "tests/test_comparison_acceptance.py",
+    "tests/test_coo_article_review.py",
+    "tests/test_fresh_shared_intake.py",
+    "tests/test_generic_article_update.py"
+  ],
+  "acceptance_tests": [
+    "tests/test_fresh_shared_intake.py",
+    "tests/test_bu002_approval_only_publication_20261128.py",
+    "tests/test_generic_article_update.py",
+    "tests/test_comparison_acceptance.py"
+  ],
+  "preserved_rules": [
+    "共通の提出・権限・決定・版照合、通常の公開ルート、一切の公開済みデータは維持。",
+    "旧履歴移行ツールはコピー検証専用。履歴や成果を消さず、証跡のないものは公開認可にしない。",
+    "他BU・ポータル・稼働設定は変更しない。"
+  ],
+  "regression_tests": [
+    "tests/test_exact_shared_review_recovery_20261130.py",
+    "tests/test_candidate_first_20261201.py",
+    "tests/test_publish_gate.py"
+  ]
+}

@@ -83,11 +83,6 @@ def _execute_job(slug: str, result: dict, *, cache_only: bool = False, lane: str
                 if reviewer_receipt.get('review_passed') is not True:
                     raise GrowthRuntimeError('reviewer omitted pass receipt')
                 continue
-            if action == 'resume_approved_edit':
-                receipt = execute_role('resume_approved_edit', slug)
-                if receipt.get('next') != 'EYECATCH_PENDING':
-                    raise GrowthRuntimeError('approved edit did not enter publication route')
-                continue
             if action in {'coo_review','ceo_review'}:
                 result['status'] = 'awaiting_coo_final_review' if action == 'coo_review' else 'awaiting_chatgpt_final_review'
                 result['published'] = False

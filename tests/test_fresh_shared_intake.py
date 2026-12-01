@@ -49,8 +49,6 @@ def test_fresh_accepted_writer_enters_common_review(fresh_writer):
     assert not (gr.job_dir(slug)/'chat-publish-approval.json').exists()
 
 def test_scheduler_retries_same_id_without_creating_legacy_approval(fresh_writer):
-    from coo_article_review import decide as old_decide, pending as old_pending
-    from ceo_article_edit import apply_approved_edit
     writer,slug,registry,evidence=fresh_writer
     with patch.object(review,'submit_article',side_effect=OSError('fixture registry offline')):
         state=writer()
@@ -60,14 +58,7 @@ def test_scheduler_retries_same_id_without_creating_legacy_approval(fresh_writer
     assert [r['id'] for r in db.items(registry)]==[rid]
     assert writer()['review_id']==rid
     assert [r['id'] for r in db.items(registry)]==[rid]
-    p=gr.read_artifact(slug,'payload.json')
-    sha=review.digest(p)
-    assert old_pending()==[]
-    with pytest.raises(ValueError,match='common CEO review'):
-        old_decide(slug,payload_sha=sha,evidence_sha=review.digest(review.evidence_content(evidence)),
-                   decision='CERTIFIED',reason='fixture')
-    with pytest.raises(ValueError,match='common CEO review'):
-        apply_approved_edit(slug,sha,{'h1':'rejected legacy action'})
+    assert all(not Path(review.__file__).with_name(x+'.py').exists() for x in ('coo_article_review','ceo_article_edit','chat_publish_approval'))
     assert db.status(registry,rid)['decision'] is None
     assert gr.load_job(slug)==state
 
