@@ -19,7 +19,7 @@ DB = PRODUCTION_ROOT / 'data' / 'sellemy.db'
 FEATURE_SEED = PRODUCTION_ROOT / 'config' / 'purpose_features_seed.json'
 REVIEW_STATE = ROOT / 'config' / 'purpose_relation_review_state.json'
 DEFAULT_OUT = Path.home() / 'Library/Application Support/Sellemy/purpose-discovery/latest.json'
-CANDIDATE_CACHE = ROOT / 'data' / 'purpose-candidate-ranking-cache.json'
+CANDIDATE_CACHE = DEFAULT_OUT.with_name('purpose-candidate-ranking-cache.json')
 MODEL_BATCH_SIZE = 20
 
 TOKEN_RE = re.compile(r'[a-z0-9]+', re.I)
