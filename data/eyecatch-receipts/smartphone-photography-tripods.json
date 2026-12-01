@@ -1,27 +1,55 @@
 {
-  "generated_at": "2026-10-07T15:48:20.847558+00:00",
+  "generated_at": "2026-12-01T21:52:28.608294+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
   "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
   "image_generation_internal_usage_exposed": false,
-  "image_sha256": "fcc921e2c89a5aba6e8e390b5754b86daca337d3023cb8b3239b01a64d7aeada",
-  "member_binding_revision": 8,
-  "model": "gpt-6-astra",
+  "image_sha256": "55ec1a085140085fb91c0131ded16de69fe311547b543a63ce0cf1d986f47114",
+  "member_binding_revision": 42,
+  "model": "gpt-6-sol",
   "model_reported_generation_route": "built-in_image_gen",
   "role_id": "bu-codex-sellemy-designer",
-  "summary": "水辺の撮影準備を背景に、スマホの固定部から三脚の三本の脚・接地まで明瞭に表現。PNG形式・1536×1024と画像内容を検証済み。",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 55.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T06-36-53-01a2338a-07f1-7c80-ab1c-191d02c612e1.jsonl",
+      "used_percent": 45.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 55.0,
+    "roll": 44,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T21:52:28.611996+00:00",
+  "summary": "スマホを三脚に固定して撮影を準備する室内の一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a23397-790d-7af3-9a9a-2fbb8d3955cb",
   "token_usage": {
     "cache_write_input_tokens": 0,
-    "cached_input_tokens": 296448,
-    "input_tokens": 306222,
-    "output_tokens": 809,
+    "cached_input_tokens": 73856,
+    "input_tokens": 102389,
+    "output_tokens": 627,
     "reasoning_output_tokens": 0,
-    "total_tokens": 307031,
-    "uncached_input_tokens": 9774
+    "total_tokens": 103016,
+    "uncached_input_tokens": 28533
   },
   "token_usage_source": "codex_rollout.turn_token_usage",
-  "visual_family": "Product Portrait",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "55ec1a085140085fb91c0131ded16de69fe311547b543a63ce0cf1d986f47114",
+    "model": "gpt-6-sol",
+    "reason": "スマホを卓上三脚に固定して撮影準備をしている場面で、手足や三脚に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
