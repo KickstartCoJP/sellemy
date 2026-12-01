@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 361,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 361
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1733
-  },
-  "generated_at": "2026-10-09T13:57:41.998541+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-01T04:07:12.305622+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "b1c5dfe0703d2cd81e17dffdcea3932fd509557b077204edf1784cfcbf8f68d6",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-manual-nail-files-for-natural-nails-2dae80444c1b2c47",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "2dae80444c1b2c47d14b10a22a425fa8dad417b5595968d686a55076a1eb072f",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9dd2ca68615c3140fee28fdcaa6db940b8e96fe48ae1f8e8b0a481d25a2b186a",
+  "member_binding_revision": 36,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 21.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/09/28/rollout-2026-09-28T18-23-07-01a0e753-400f-7742-addc-09e42523b98c.jsonl",
-      "used_percent": 79.0,
+      "remaining_percent": 78.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T12-55-01-01a22fbd-dcdb-77b1-b06d-780a99b6739d.jsonl",
+      "used_percent": 22.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 21.0,
-    "roll": 23,
-    "selected_route": "openai_api",
+    "remaining_percent": 78.0,
+    "roll": 62,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T13:57:41.999123+00:00",
+  "routing_recorded_at": "2026-12-01T04:07:12.323392+00:00",
+  "summary": "Natural nail filing at a calm vanity; verified PNG, 1536x1024.",
+  "thread_id": "01a22fc8-1cae-73c2-bf29-bacb6e2a75c9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 88832,
+    "input_tokens": 97449,
+    "output_tokens": 670,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 98119,
+    "uncached_input_tokens": 8617
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial beauty lifestyle",
+  "visual_qa": {
+    "image_sha256": "9dd2ca68615c3140fee28fdcaa6db940b8e96fe48ae1f8e8b0a481d25a2b186a",
+    "model": "gpt-6-sol",
+    "reason": "爪先をネイルファイルで整える場面が写っており、手指や道具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
