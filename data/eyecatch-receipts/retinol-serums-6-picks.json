@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-retinol-serums-6-picks-eaeb5afb34dd10b7",
-  "request_sha256": "eaeb5afb34dd10b73d1aade9bb3260ffe05998733620cc0f286c7a04f2059762",
-  "image_sha256": "0a269cbc868397f6d70b41e1f124f0895556e38c5b970cd3838323e5aded38bf",
-  "width": 1536,
+  "generated_at": "2026-12-01T18:33:25.655899+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-26T01:44:10.722549+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ade15fbf7836257586a5c6b6e88fec6d6835555974a8116a9b3d409cc71a978d",
+  "member_binding_revision": 40,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 59.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T03-22-25-01a232d7-fe75-79e3-81da-ce68907aa043.jsonl",
+      "used_percent": 41.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 59.0,
+    "roll": 97,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T18:33:25.657955+00:00",
+  "summary": "洗面台で美容液の成分表示を確かめる一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a23285-a21e-7822-b367-4ae4a3108f95",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 165376,
+    "input_tokens": 171368,
+    "output_tokens": 608,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 171976,
+    "uncached_input_tokens": 5992
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial skincare photography",
+  "visual_qa": {
+    "image_sha256": "ade15fbf7836257586a5c6b6e88fec6d6835555974a8116a9b3d409cc71a978d",
+    "model": "gpt-6-sol",
+    "reason": "手指や腕に明らかな形状の異常はなく、スポイト付き美容液の画像は記事のテーマに合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
