@@ -6,6 +6,7 @@ Each milestone is durable and rechecked on restart; no CEO decision is synthesiz
 from __future__ import annotations
 
 import hashlib
+import fcntl
 import json
 import re
 import sqlite3
@@ -391,6 +392,14 @@ def verify_published(fid:str,state:dict)->dict:
 
 
 def tick()->dict:
+    STATES.mkdir(parents=True,exist_ok=True)
+    with (STATES/'.production.lock').open('a+') as lk:
+        fcntl.flock(lk.fileno(),fcntl.LOCK_EX)
+        try:return _tick_locked()
+        finally:fcntl.flock(lk.fileno(),fcntl.LOCK_UN)
+
+
+def _tick_locked()->dict:
     for p in sorted(STATES.glob('PH-*.json')) if STATES.is_dir() else []:
         state=json.loads(p.read_text())
         if state.get('step')=='submitted' and state['feature_id'] in published_features():
