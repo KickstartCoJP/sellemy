@@ -1,0 +1,125 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "02fd51d8384afb6b75f5a5c79ad14dd9ec10153cade7b0c919daf252c350b9bf",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23666,
+    "listing_identity_citations_repaired": [
+      "p2"
+    ],
+    "member_binding_revision": 4,
+    "output_tokens": 1618,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 581,
+    "reused_product_qa": true,
+    "session_id": "01a230f8-30fb-7b40-9504-15a58f8f0f92",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9bdce476d1cfe502176d24b600da08510bf0e950f33037b8159683a84afa8803",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "5234"
+          }
+        ],
+        "identity_key": "CareCera APフェイス&ボディ乳液",
+        "identity_quote": "CareCera AP Face & Body Lotion, 6.8 fl oz (200 ml)",
+        "reason": "取得済みの商品ページ抜粋は顔・体用の乳液を示す。提示された評価4.4、5234件から「人気・定番」の候補として紹介できる。セラミドの種類数は掲載名と抜粋で一致しないため、具体的な配合数は主張できない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "4214"
+          }
+        ],
+        "identity_key": "無印良品 敏感肌用乳液高保湿 200mL 84935367",
+        "identity_quote": "無印良品 敏感肌用乳液高保湿 200mL 84935367",
+        "reason": "取得済みの商品ページに品番84935367と容量の記載がある。提示された評価4.4、4214件から「人気・定番」の候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "463"
+          }
+        ],
+        "identity_key": "麗白 ハトムギ 薬用保湿乳液",
+        "identity_quote": "麗白 ハトムギ 薬用保湿乳液",
+        "reason": "提示された掲載名は乳液を示し、掲載価格は463円。候補の中で価格を抑えたい場合の紹介が成立する。薬用の効能や使用感は、この情報だけでは具体的に主張できない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "610"
+          }
+        ],
+        "identity_key": "ハトムギ 保湿乳液",
+        "identity_quote": "ハトムギ 保湿乳液",
+        "reason": "提示された掲載名は乳液を示し、掲載価格は610円。価格を抑えたい場合の紹介が成立する。ブランド・型番は未確認だが、p3と同一商品だと示す肯定的証拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "2410"
+          }
+        ],
+        "identity_key": "キュレル シミソバカス予防ケア乳液",
+        "identity_quote": "キュレル シミソバカス予防ケア乳液 110ml",
+        "reason": "提示された掲載名はキュレルの乳液を示し、掲載価格は2410円。候補の中で予算に余裕がある場合の紹介が成立する。商品名に含まれる効能や浸透について、本文で具体的に主張する根拠は未確認。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "3068"
+          }
+        ],
+        "identity_key": "トゥヴェール ナノエマルジョン ディープ",
+        "identity_quote": "トゥヴェール ナノエマルジョン ディープ 60mL 乳液",
+        "reason": "提示された掲載名は製品名と乳液であることを示し、掲載価格は3068円。候補の中で予算に余裕がある場合の紹介が成立する。名称から保湿性能や使用感は推定できない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された商品名から6件はいずれも乳液の候補として識別でき、対象外商品や同一商品の明白な証拠はない。人気・定番の2件には評価件数、価格別の4件には掲載価格があり、各グループでの紹介が成立する。未確認の成分・効能・使用感は事実として主張できない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
