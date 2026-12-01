@@ -57,7 +57,8 @@ def test_relation_review_is_batch_checkpointed(monkeypatch,tmp_path):
     monkeypatch.setattr(auto,'independent_qa',lambda evidence:({'pass':True,**{k:True for k in ('search_intent_pass','relation_quality_pass','overlap_cannibalization_pass','seo_gate_pass')}},{'surface':'qa'}))
     monkeypatch.setattr(auto,'ARTICLE_SOURCE',tmp_path/'source.json')
     auto.ARTICLE_SOURCE.write_text('{}')
-    result=auto._review_relations('PH-TEST',sample_seed(),{'feature_id':'PH-TEST','step':'selected'},sample_articles())
+    result=auto._review_relations('PH-TEST',sample_seed(),{'feature_id':'PH-TEST','step':'selected','reason':'old failure','qa':{'pass':False}},sample_articles())
+    assert 'reason' not in result and 'qa' not in result
     assert result['step']=='relations_reviewed' and len(result['accepted_relations'])==10
     assert [len(c) for c in calls]==[8,2]
     second=auto._review_relations('PH-TEST',sample_seed(),result,sample_articles())

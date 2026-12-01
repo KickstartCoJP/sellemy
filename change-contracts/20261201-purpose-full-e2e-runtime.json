@@ -2,7 +2,7 @@
   "schema": "kickstart-change-contract/v1",
   "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
   "instruction_ref": "CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR",
-  "instruction": "Fix the entire 14-item Purpose discovery-to-CEO-review staging workflow, including selected feature quality/revision handling, editorial design, staging build, independent rendered QA, one CEO approval path, idempotence, and live verification; no unrelated changes or unauthorized release. The scheduled driver no longer calls the legacy Task-event bridge or reruns costly discovery ahead of each ready-feature production; only the unified CEO staging PR controls release.",
+  "instruction": "Fix the entire 14-item Purpose discovery-to-CEO-review staging workflow, including selected feature quality/revision handling, editorial design, staging build, independent rendered QA, one CEO approval path, idempotence, and live verification; no unrelated changes or unauthorized release. The scheduled driver no longer calls the legacy Task-event bridge or reruns costly discovery ahead of each ready-feature production; only the unified CEO staging PR controls release. Successful stages clear obsolete failure flags from the current status without erasing audit checkpoints.",
   "implementer": "sellemy-purpose-runtime on authorized Mac Studio v2",
   "canonical_refs": [
     "60 特集構造",

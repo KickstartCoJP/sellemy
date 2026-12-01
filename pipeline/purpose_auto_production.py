@@ -176,6 +176,7 @@ def _review_relations(fid:str, seed_rows:list[dict], state:dict, articles:dict)-
         state.update(step='needs_revision',reason='independent prebuild QA rejected feature relations',qa=qa,
                      source_sha=_hash(ARTICLE_SOURCE),accepted_count=len(accepted))
         return _save(fid,state)
+    state.pop('reason',None);state.pop('qa',None)  # stale failed-attempt feedback is historical only
     state.update(step='relations_reviewed',accepted_relations=accepted,title=title,
                  relation_qa=qa,relation_qa_surface=qmeta.get('surface'),source_sha=_hash(ARTICLE_SOURCE))
     return _save(fid,state)
@@ -279,6 +280,7 @@ def _qa_staged(fid:str,state:dict)->dict:
     receipt=STATES/f'{fid}-qa.json'
     atomic(receipt,{'feature_id':fid,'page_sha256':_hash(page),'image_sha256':_hash(image),
                     'passed':True,'qa':qa,'surface':meta.get('surface'),'reverse_links':reverse})
+    state.pop('reason',None);state.pop('qa',None)
     state.update(step='qa_passed',rendered_qa=str(receipt),page_sha256=_hash(page),
                  image_sha256=_hash(image))
     return _save(fid,state)
