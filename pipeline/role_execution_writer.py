@@ -2,9 +2,10 @@
 from __future__ import annotations
 import json
 import os
+import re
 import time
 from growth_recovery import (read_artifact, write_artifact, save_writer_result,
-                             request_product_reselection, mark_failure, record_execution)
+                             request_product_reselection, mark_failure, record_execution, set_stage)
 from growth_role_business import (ROOT, GrowthRuntimeError, _runtime_failure,
                                   evaluate_candidate, _gate_feedback)
 from codex_provider import record_context_quality
@@ -65,10 +66,23 @@ def writer(slug: str) -> dict:
                          duration_ms=int((time.monotonic() - started) * 1000))
         if payload.get('status') == 'BLOCKED' or payload.get('needs_product_reselection') is True:
             write_artifact(slug, 'writer-blocked.json', payload)
-            # Product identity/topic QA already passed at the start of Writer.
-            # Writer cannot reopen Product QA merely because it struggled to
-            # articulate a comparison or lacked a nonessential specification.
             reason = '; '.join(payload.get('reasons') or []) or 'Writer could not complete grounded product introductions'
+            if payload.get('needs_product_reselection') is True:
+                from comparison_acceptance import blocked, digest, evidence_content
+                refs=sorted(set(re.findall(r'(?<![A-Za-z0-9])p[1-6](?![A-Za-z0-9])',reason))
+                            & {p['ref'] for p in evidence['products']})
+                progress=read_artifact(slug,'product-qa-remediation.json',{}) or {}
+                revision=digest(evidence_content(evidence))
+                if refs and (progress.get('writer_evidence_sha256') != revision
+                             or progress.get('writer_review_pending') is True):
+                    # Writer may flag the exact products but only Product QA can reject them.
+                    write_artifact(slug,'product-qa-remediation.json',{
+                        'writer_review_pending':True,'writer_evidence_sha256':revision,
+                        'writer_refs':refs,'issues':[reason],
+                    })
+                    write_artifact(slug,'product-blocker.json',blocked([reason]))
+                    set_stage(slug,'WRITER_PENDING',event='WRITER_PRODUCT_CHECK_REQUESTED')
+                    raise GrowthRuntimeError(f'Product/Evidence verification required for {slug}')
             mark_failure(slug, stage='writer', failure_class='role_quality',
                          failure_code='WRITER_BLOCKED', reason=reason,
                          role_return=True, role='writer')

@@ -2,7 +2,7 @@
   "schema": "kickstart-change-contract/v1",
   "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
   "instruction_ref": "ChatGPT COO / 2026-12-01 / Sentinel_c9b3eac573948191b214a05f72a87bc3",
-  "instruction": "Correct the Sellemy defect that sends exact product mismatch returns back to Writer with the same six products. Use the existing Product/Evidence route; preserve prose-only rework and all normal QA and approval steps.",
+  "instruction": "Correct repeated Writer attempts on the same products after an exact product concern from Writer or shared review. Product/Evidence independently verifies Writer reports and alone can remove a product. Keep prose-only rework and all QA and approval steps.",
   "implementer": "COO direct isolated maintenance staging; no Codex",
   "canonical_refs": [
     "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
@@ -14,7 +14,9 @@
     "tests/test_product_review_return_20261201.py",
     "pipeline/growth_recovery.py",
     "pipeline/unified_article_review.py",
-    "pipeline/role_stage_exec.py"
+    "pipeline/role_stage_exec.py",
+    "pipeline/role_execution_writer.py",
+    "pipeline/growth_role_business.py"
   ],
   "preserved_rules": [
     "Use the current single shared review and existing Product execution lane.",

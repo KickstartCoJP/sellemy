@@ -5,6 +5,8 @@ from unittest.mock import patch
 import pytest
 import growth_recovery as gr
 import role_stage_exec
+import role_execution_writer
+import growth_role_business
 import unified_article_review as review
 from quality_fixtures import accepted_fixture
 
@@ -84,3 +86,53 @@ def test_product_runner_excludes_rejected_asin_only_for_this_job(monkeypatch,tmp
     assert tapped['excluded']=={asin,'old-exclusion'}
     assert tapped['cache_only'] is True
     replaced.assert_called_once_with(slug,{'slug':slug},{})
+
+@pytest.mark.parametrize('kind,refs',[
+    ('topic',['p4']),('duplicate',['p3','p4']),('not_confirmed',['p4']),('prose',[])
+])
+def test_writer_origin_only_product_owner_can_change_selection(monkeypatch,tmp_path,kind,refs):
+    rw=role_execution_writer
+    b=growth_role_business
+    assert Path(rw.__file__).resolve().parents[1]==Path(__file__).resolve().parents[1]
+    import comparison_acceptance as ca
+    import writer_runtime as wr
+    _,slug,_,p,e=setup_job(monkeypatch,tmp_path,stage='WRITER_PENDING')
+    note=('p3とp4は同一シリーズ・同容量の香り違いで、独立した2商品として数えられません。'
+          if kind=='duplicate' else ('p4は顔への使用を確認できる商品固有の根拠がない。' if refs else '文章表現を短くする。'))
+    result={**p,'status':'BLOCKED','needs_product_reselection':bool(refs),'reasons':[note]}
+    monkeypatch.setattr(ca,'product_issues',lambda _:[])
+    monkeypatch.setattr('editorial_plan.build_editorial_plan',lambda *a,**k:{})
+    monkeypatch.setattr(wr,'invoke_writer',lambda *a,**k:(result,{}))
+    monkeypatch.setattr(rw,'record_execution',lambda **k:None)
+    monkeypatch.setattr(gr,'STATE_ROOT',tmp_path/'state-root')
+    if kind=='prose':
+        with pytest.raises(rw.GrowthRuntimeError,match='editorial revision'): rw.writer(slug)
+        assert role_stage_exec._inspect(slug,cache_only=True)['action']=='writer'
+        return
+    with pytest.raises(rw.GrowthRuntimeError,match='Product/Evidence verification'): rw.writer(slug)
+    assert role_stage_exec._inspect(slug,cache_only=True)['action']=='product'
+    assert not gr.read_artifact(slug,'product-qa-remediation.json').get('needs_remediation_asins')
+    assert gr.read_artifact(slug,'evidence.json')==e
+    assert gr.load_job(slug).get('retry_count_by_stage',{}).get('writer',0)==0
+    if kind=='duplicate':
+        monkeypatch.setattr(ca,'machine_pair_screen',lambda _: [{'left_ref':'p3','right_ref':'p4','status':'DUPLICATE'}])
+    else:
+        monkeypatch.setattr(ca,'machine_pair_screen',lambda _:[])
+    independent={'review':{'products':[{'ref':'p4','topic_fit':kind!='topic',
+                   'identity_key':e['products'][3]['amazon_title'],'reason':'Verified source and use do not match topic'}]}}
+    with patch.object(b,'independent_review',return_value=independent) as verify, \
+         patch.object(b,'_reselect_candidate_first') as reselect:
+        b._reselect_products(slug,cache_only=True)
+        if kind=='not_confirmed':
+            reselect.assert_not_called()
+            verify.assert_called_once_with(e)
+        else:
+            reselect.assert_called_once()
+            assert verify.call_count==(kind=='topic')
+    if kind=='not_confirmed':
+        assert role_stage_exec._inspect(slug,cache_only=True)['action']=='writer'
+        assert gr.read_artifact(slug,'evidence.json')==e
+        with pytest.raises(rw.GrowthRuntimeError,match='editorial revision'): rw.writer(slug)
+        assert role_stage_exec._inspect(slug,cache_only=True)['action']=='writer'
+    else:
+        assert_product_route(slug,e,['p4'])

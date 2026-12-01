@@ -46,6 +46,8 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
     if blocker.get('needs_product_reselection'):
         # An exact current-product reject must not be cleared by the old PASS.
         remediation=read_artifact(slug,'product-qa-remediation.json',{}) or {}
+        if remediation.get('writer_review_pending') is True:
+            return {**details, 'action': 'product'}
         exact_return=(remediation.get('exact_review_return') is True
                       and bool(set(remediation.get('needs_remediation_asins') or []) & set(details['selected_asins'])))
         # A normalized published input must pass the shared Product role; old
