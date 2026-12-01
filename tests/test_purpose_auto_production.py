@@ -167,3 +167,22 @@ def test_production_tick_uses_exclusive_lock(monkeypatch,tmp_path):
     monkeypatch.setattr(auto,'_tick_locked',lambda:{'status':'tested'})
     assert auto.tick()=={'status':'tested'}
     assert sequence==[auto.fcntl.LOCK_EX,auto.fcntl.LOCK_UN]
+
+
+def test_authenticated_release_readback_is_required_for_completion(monkeypatch,tmp_path):
+    setup(tmp_path,monkeypatch)
+    state={'feature_id':'PH-MAKEUP','step':'submitted',
+           'editorial':{'slug':'enjoy-makeup','title':'メイクを楽しむ'},'pr_number':306}
+    auto._save('PH-MAKEUP',state)
+    monkeypatch.setattr(auto,'published_features',lambda:{'PH-MAKEUP'})
+    class Response:
+        status=200
+        def __enter__(self):return self
+        def __exit__(self,*args):pass
+        def read(self):return b'<h1>'+('メイクを楽しむ'.encode())+b'</h1>'
+    import urllib.request
+    monkeypatch.setattr(urllib.request,'urlopen',lambda url,timeout:Response())
+    result=auto.tick()
+    assert result['step']=='published_and_verified'
+    assert result['live_url']=='https://www.sellemy.jp/themes/enjoy-makeup.html'
+    assert auto._load('PH-MAKEUP')['step']=='published_and_verified'
