@@ -1,0 +1,46 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR",
+  "instruction": "Produce an independently QA-approved Purpose feature and submit exactly to existing unified CEO staging review; no unapproved publication.",
+  "implementer": "sellemy-purpose-runtime",
+  "canonical_refs": [
+    "60 特集構造",
+    "CEO 2026-12-01 Purpose completion instruction"
+  ],
+  "allowed_paths": [
+    "article/beauty/autumn-cheek-blush-6-picks.html",
+    "article/beauty/autumn-eyeshadow-palettes-6-picks.html",
+    "article/beauty/autumn-lip-colors-6-picks.html",
+    "article/beauty/autumn-winter-moisturizing-primers-6-picks.html",
+    "article/beauty/best-face-powders-6-picks.html",
+    "article/beauty/concealer-6-picks.html",
+    "article/beauty/cushion-foundations-6-picks.html",
+    "article/beauty/eyebrow-makeup-6-picks.html",
+    "article/beauty/eyelid-tape-double-eyelid-6-picks.html",
+    "article/beauty/heated-eyelash-curlers-6-picks.html",
+    "article/beauty/liquid-eyeliners-6-picks.html",
+    "article/beauty/makeup-setting-sprays-6-picks.html",
+    "article/beauty/mineral-foundation-six-selection.html",
+    "article/beauty/self-gel-nail-kits-6-picks.html",
+    "article/beauty/summer-nail-polish-6-selection.html",
+    "article/beauty/summer-skin-protection-primers-6-choices.html",
+    "change-contracts/20261201-purpose-auto-ph-makeup.json",
+    "config/purpose_features_seed.json",
+    "config/purpose_relation_seed.json",
+    "data/sellemy.db",
+    "img/themes/enjoy-makeup.png",
+    "sitemap.xml",
+    "tests/test_purpose_auto_feature_makeup.py",
+    "themes/enjoy-makeup.html",
+    "themes/index.html"
+  ],
+  "preserved_rules": [
+    "Existing published features and SEO pages unchanged except adding approved links",
+    "No unrelated BU or general runtime modifications",
+    "CEO staging approval required before publication"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_auto_feature_makeup.py"
+  ]
+}
