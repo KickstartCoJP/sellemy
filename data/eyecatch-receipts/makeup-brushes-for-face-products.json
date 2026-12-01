@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 363,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 363
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1735
-  },
-  "generated_at": "2026-10-08T23:21:29.612525+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-01T03:15:05.196692+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "24b763e40fa907b86fabfa185ee0b7336436b1507e3f63c91e0fb537ba485445",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-makeup-brushes-for-face-products-c56d3bafd32b6335",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "c56d3bafd32b63357d4b7ff5c95168978bcb03a67ecb26679c2126f2020b08b0",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b040d842bbbea25ffc4d29656723230d0fcc04476a07cdc607c035dff12b2800",
+  "member_binding_revision": 35,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-08-29-01a11dc6-7af3-7da0-b8be-2b243997bd9f.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 78.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T12-01-23-01a22f8c-c06c-7643-af54-abeb51e2f242.jsonl",
+      "used_percent": 22.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 17,
-    "selected_route": "openai_api",
+    "remaining_percent": 78.0,
+    "roll": 55,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-08T23:21:29.613050+00:00",
+  "routing_recorded_at": "2026-12-01T03:15:05.198485+00:00",
+  "summary": "フェイスブラシを頬に当てるメイク場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22f85-d7c1-7553-a92b-0ea362633594",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 147840,
+    "input_tokens": 152474,
+    "output_tokens": 697,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 153171,
+    "uncached_input_tokens": 4634
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "b040d842bbbea25ffc4d29656723230d0fcc04476a07cdc607c035dff12b2800",
+    "model": "gpt-6-sol",
+    "reason": "女性がフェイスブラシを頬に当てており、明らかな解剖学的異常や物体の破綻は見られません。記事のテーマにも合っています。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
