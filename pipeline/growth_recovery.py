@@ -713,6 +713,27 @@ def finalize_rechecked_product_failure(slug: str, reasons: list[str]) -> dict:
     return _save_state(state, event='PRODUCT_QA_RECHECK_FAILED', detail={'issues': reasons[:10]})
 
 
+def record_review_product_rejection(slug: str, evidence: dict, refs: list[str], reason: str) -> None:
+    """Give existing Product reselection exact rejected products, never a prose guess."""
+    from comparison_acceptance import blocked
+    rows = evidence.get('products') or []
+    by_ref = {row['ref']: row['asin'] for row in rows}
+    if not refs or any(not by_ref.get(ref) for ref in refs):
+        raise ValueError('product return must identify existing product refs')
+    rejected = {by_ref[ref] for ref in refs}
+    current = set(by_ref.values())
+    progress = read_artifact(slug, 'product-search-progress.json', {}) or {}
+    write_artifact(slug, 'product-search-progress.json', {
+        **progress, 'excluded_asins': sorted(set(progress.get('excluded_asins') or []) | rejected),
+    })
+    write_artifact(slug, 'product-qa-remediation.json', {
+        'retained_asins': sorted(current - rejected), 'needs_remediation_asins': sorted(rejected),
+        'issues': [reason], 'signature': '|'.join(sorted(current)),
+        'exact_review_return': True,
+    })
+    write_artifact(slug, 'product-blocker.json', blocked([reason]))
+
+
 def request_product_reselection(slug: str, reasons: list[str]) -> dict:
     # Control outcome inside the existing job, not a new queue or state enum.
     from comparison_acceptance import blocked

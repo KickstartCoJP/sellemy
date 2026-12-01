@@ -1,10 +1,11 @@
 """Sellemy consumes the single CEO review registry. No independent approval entry."""
 from __future__ import annotations
-import json,os,sqlite3,sys
+import json,os,re,sqlite3,sys
 from pathlib import Path
 from comparison_acceptance import digest,evidence_content,TEXT_EDIT_FIELDS,GROUP_EDIT_FIELDS,PRODUCT_EDIT_FIELDS
 from payload_schema import validate_payload
-from growth_recovery import load_job,read_artifact,write_artifact,set_stage
+from growth_recovery import (load_job,read_artifact,write_artifact,set_stage,
+                             record_review_product_rejection)
 TEXT_FIELDS=TEXT_EDIT_FIELDS
 GROUP_FIELDS=GROUP_EDIT_FIELDS
 PRODUCT_FIELDS=PRODUCT_EDIT_FIELDS
@@ -101,14 +102,30 @@ def _decision(review_id):
     return item,record
 
 
+def _product_return(handoff, evidence):
+    # Keep existing free-text returns in Writer. A leading explicit instruction
+    # from the authenticated article reviewer identifies exact frozen slots.
+    match=re.match(r'^\[商品再選定:(p[1-6](?:,p[1-6])*)\]\s+(.+)', handoff, re.DOTALL)
+    if not match or not match[2].strip():
+        return []
+    known={p.get('ref') for p in evidence.get('products', []) if p.get('asin')}
+    refs=list(dict.fromkeys(match[1].split(',')))
+    return refs if set(refs)<=known else []
+
+
 def apply_result(review_id):
     item,record=_decision(review_id);slug=item['slug'];state=load_job(slug)
     target={'承認':'EYECATCH_PENDING','差戻し':'QA_FAILED','否認':'STATE_HOLD'}[record['decision']]
+    handoff=record.get('handoff') or ''
+    evidence=read_artifact(slug,'evidence.json')
+    refs=_product_return(handoff,evidence or {}) if record['decision']=='差戻し' else []
+    if refs:
+        target='WRITER_PENDING'  # Existing Product intake is selected by the blocker artifact.
     if (state.get('review_id')==review_id
         and (state.get('current_stage')==target or (record['decision']=='承認' and state.get('current_stage') in ('PUBLISH_PENDING','PUBLISHED')))):
         return {'ok':True,'already_applied':True,'slug':slug}
     legacy=_job_gate(state,item)
-    data=record.get('decision_data') or {};payload=read_artifact(slug,'payload.json');evidence=read_artifact(slug,'evidence.json')
+    data=record.get('decision_data') or {};payload=read_artifact(slug,'payload.json')
     if digest(evidence_content(evidence))!=data.get('evidence_sha256'):raise ValueError('decision evidence changed')
     if legacy:
         cert=read_artifact(slug,'qa-certification.json')
@@ -124,7 +141,10 @@ def apply_result(review_id):
         if digest(payload)!=data['payload_sha256']:write_artifact(slug,'payload.json',revised)
     else:
         if digest(payload)!=item['artifact_sha256']:raise ValueError('article changed after review')
-        if record['decision']=='差戻し':write_artifact(slug,'gate-feedback.json',{'ceo_rework':record.get('handoff') or ''})
+        if record['decision']=='差戻し':
+            write_artifact(slug,'gate-feedback.json',{'ceo_rework':handoff})
+            if refs:
+                record_review_product_rejection(slug,evidence,refs,handoff)
     set_stage(slug,target,event='UNIFIED_REVIEW_RESULT_APPLIED',detail={'review_id':review_id,'decided_by':record['reviewer_role']},
               resume_review_id=review_id,expected_review_stage=state['current_stage'])
     return {'ok':True,'slug':slug,'next':target}
