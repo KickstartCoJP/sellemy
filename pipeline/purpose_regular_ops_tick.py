@@ -123,7 +123,7 @@ def run(task_id:str):
             from purpose_auto_production import tick as produce
             actual=refresh_actuals()
             # Purpose production never depends on the legacy Task-event bridge.
-            # Exact QA content publication; CEO audit is postpublication only.
+            # Release authority remains exclusively the authenticated CEO staging PR.
             binding={'status':'scheduled_runtime','task_id':task_id}
             result=produce()
             if result.get('status')=='no_ready_feature':
@@ -131,7 +131,7 @@ def run(task_id:str):
                 report=discover(output=DISCOVERY,article_source=ARTICLE_SOURCE)
             else:
                 report=json.loads(DISCOVERY.read_text(encoding='utf-8')) if DISCOVERY.is_file() else {}
-            publish={'status':'automatic_qa_publication_postpublish_sample_1_in_10'}
+            publish={'status':'unified_ceo_github_promotion_only'}
             step=result.get('step',result.get('status','unknown'))
             state={'schema':'sellemy-purpose-regular-ops/v1','task_id':task_id,
                    'status':step,'job':result,'binding':binding,'actual':actual,
