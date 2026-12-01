@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'pipeline'))
 
 from comparison_acceptance import (
-    blocked, product_issues, receipt_issues, require_acceptance, load_receipt,
+    blocked, product_issues, receipt_issues,
 )
 from semantic_review import independent_review
 from responses_provider import ResponsesError
@@ -29,7 +29,6 @@ from eyecatch_router import EyecatchRoutingError, ensure_routed_eyecatch
 from codex_provider import DESIGNER_SURFACE, PLANNING_SURFACE, context_session_id, record_context_quality
 from payload_schema import validate_evidence, validate_payload, match_refs
 from planning_runtime import PlanningError, discover_candidates, rank_candidates
-from chat_publish_approval import require_chat_publish_approval
 from publish_gate import (
     require_publishing_enabled, PublishGate, PublishGateError, recover_unpublished_commit_after_remote_race, sync_clean_main,
 )
@@ -683,15 +682,11 @@ def _existing_publish_commit(slug: str, category: str) -> str | None:
         require_publishing_enabled(ROOT)
         payload = json.loads((ROOT / 'data' / 'payloads' / f'{slug}.json').read_text())
         evidence = json.loads((ROOT / 'data' / 'evidence' / f'{slug}.json').read_text())
-        from unified_article_review import publication_review, uses_shared_review
-        shared = uses_shared_review(slug)
-        if shared:
-            approved = publication_review(slug, payload=payload, evidence=evidence)
-        else:
-            require_acceptance(payload, evidence, load_receipt(ROOT, slug))
+        from unified_article_review import publication_review
+        approved = publication_review(slug, payload=payload, evidence=evidence)
         from article_release import ArticleReleaseError, release
         try:
-            if shared and approved.get('reviewer_role') == 'coo':
+            if approved.get('reviewer_role') == 'coo':
                 deployed_commit = release(ROOT, slug, commit, reviewer_role='coo')
             else:
                 deployed_commit = release(ROOT, slug, commit)

@@ -9,14 +9,20 @@ import role_execution_publish as publication
 import role_stage_exec as stages
 import publish_payload as publish
 from quality_fixtures import accepted_fixture
-from chat_publish_approval import make_chat_approval
+import unified_article_review as unified
+from ai_management_os.local import unified_ceo_review as db
 
 
 def seed(tmp, *, role=None, receipt=True):
     payload,evidence,_=accepted_fixture()
     slug=payload['slug']; folder=tmp/'jobs'/slug; folder.mkdir(parents=True)
-    approval=make_chat_approval(payload=payload,evidence=evidence,decision='CERTIFIED',publish_allowed=True,reason='offline test only',reviewer_role=role)
-    values={'state.json':{'slug':slug,'category':payload['category'],'current_stage':'PUBLISH_PENDING','status':'ACTIVE'},'payload.json':payload,'evidence.json':evidence,'chat-publish-approval.json':approval,'acceptance.json':{'obsolete':'receipt'},'product-blocker.json':{'needs_product_reselection':True}}
+    rid='unified:BU002-approval-only'
+    with patch.object(unified,'_registry',return_value=(db,tmp/'registry')):
+        unified.submit_article(slug,payload,evidence,rid)
+        db.decide(tmp/'registry',rid,'承認','offline test only',reviewer_role=role or 'ceo',reviewer_identity='fixture',
+                  decision_data={'approved_payload':payload,'payload_sha256':unified.digest(payload),
+                                 'evidence_sha256':unified.digest(unified.evidence_content(evidence))})
+    values={'state.json':{'slug':slug,'category':payload['category'],'current_stage':'PUBLISH_PENDING','status':'ACTIVE','review_id':rid},'payload.json':payload,'evidence.json':evidence,'acceptance.json':{'obsolete':'receipt'},'product-blocker.json':{'needs_product_reselection':True}}
     if receipt: values['eyecatch-receipt.json']={'generation_method':'generative_ai','provider':'legacy'}
     for name,data in values.items(): (folder/name).write_text(json.dumps(data))
     (folder/'eyecatch.png').write_bytes(b'existing-image-data')
@@ -30,7 +36,8 @@ def test_approved_article_materializes_and_applies_without_any_repeat_qa(tmp_pat
     meta={'published_at':'2026-11-28T00:00:00+09:00','updated_at':'2026-11-28T00:00:00+09:00'}
     with ExitStack() as stack:
         for ctx in (
-            patch.object(recovery,'JOBS_ROOT',tmp_path/'jobs'), 
+            patch.object(recovery,'JOBS_ROOT',tmp_path/'jobs'),
+            patch.object(unified,'_registry',return_value=(db,tmp_path/'registry')),
          patch.object(publish,'ROOT',site),patch.object(publish,'require_publishing_enabled'), 
          patch('publish_gate.require_publishing_enabled'),patch('comparison_acceptance.product_issues',side_effect=AssertionError('product QA repeated')), 
          patch('comparison_acceptance.require_acceptance',side_effect=AssertionError('acceptance repeated')), 
@@ -63,13 +70,16 @@ def test_approved_article_materializes_and_applies_without_any_repeat_qa(tmp_pat
 @pytest.mark.parametrize('fault',['no_approval','stale_payload','no_image','empty_image','wrong_stage'])
 def test_release_refuses_only_missing_data_or_invalid_approval_and_stage(tmp_path,fault):
     slug,folder,payload,evidence=seed(tmp_path)
-    if fault=='no_approval': (folder/'chat-publish-approval.json').unlink()
+    if fault=='no_approval':
+        state=json.loads((folder/'state.json').read_text()); state.pop('review_id')
+        (folder/'state.json').write_text(json.dumps(state))
+        (folder/'chat-publish-approval.json').write_text(json.dumps({'decision':'CERTIFIED','publish_allowed':True,'reviewer_role':'ceo','payload_sha256':unified.digest(payload),'evidence_sha256':unified.digest(unified.evidence_content(evidence))}))
     elif fault=='stale_payload': (folder/'payload.json').write_text(json.dumps({**payload,'h1':'not approved'}))
     elif fault=='no_image': (folder/'eyecatch.png').unlink()
     elif fault=='empty_image': (folder/'eyecatch.png').write_bytes(b'')
     elif fault=='wrong_stage': (folder/'state.json').write_text(json.dumps({'current_stage':'QA_FAILED'}))
     site=tmp_path/'site'; site.mkdir()
-    with patch.object(recovery,'JOBS_ROOT',tmp_path/'jobs'),patch('publish_gate.require_publishing_enabled'):
+    with patch.object(recovery,'JOBS_ROOT',tmp_path/'jobs'),patch.object(unified,'_registry',return_value=(db,tmp_path/'registry')),patch('publish_gate.require_publishing_enabled'):
         with pytest.raises((ValueError,RuntimeError)):
             recovery.materialize_for_publish(slug,site)
     assert not list(site.iterdir())

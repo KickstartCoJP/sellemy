@@ -124,8 +124,7 @@ class GenericArticleUpdateTests(unittest.TestCase):
         calls=[]
         with (patch.object(business,'ROOT',self.site),
               patch.object(business,'require_publishing_enabled'),
-              patch.object(business,'load_receipt',return_value={}),
-              patch.object(business,'require_chat_publish_approval'),
+              patch('unified_article_review.publication_review',return_value={'reviewer_role':'ceo'}),
               patch.object(business.subprocess,'check_output',return_value=status),
               patch.object(business.subprocess,'run',side_effect=lambda argv,**kwargs: calls.append(argv)),
               patch.object(business,'_git',side_effect=lambda *args: 'a'*40 if args[:2]==('rev-parse','HEAD') or args[:2]==('rev-parse','origin/main') else ''),
@@ -145,8 +144,7 @@ class GenericArticleUpdateTests(unittest.TestCase):
         status=''.join(' M '+path+'\n' for path in sorted(changed))
         with (patch.object(business,'ROOT',self.site),
               patch.object(business,'require_publishing_enabled'),
-              patch.object(business,'load_receipt',return_value={}),
-              patch.object(business,'require_chat_publish_approval'),
+              patch('unified_article_review.publication_review',return_value={'reviewer_role':'ceo'}),
               patch.object(business.subprocess,'check_output',return_value=status),
               patch.object(business.subprocess,'run',side_effect=AssertionError('git write attempted'))):
             with self.assertRaisesRegex(business.GrowthRuntimeError,'publication unit mismatch'):
@@ -174,8 +172,7 @@ class GenericArticleUpdateTests(unittest.TestCase):
             return 'a'*40 if args==('rev-parse','HEAD') or args==('rev-parse','origin/main') else ''
         with (patch.object(business,'ROOT',self.site),
               patch.object(business,'require_publishing_enabled'),
-              patch.object(business,'load_receipt',return_value={}),
-              patch.object(business,'require_chat_publish_approval'),
+              patch('unified_article_review.publication_review',return_value={'reviewer_role':'ceo'}),
               patch.object(business.subprocess,'check_output',side_effect=command),
               patch.object(business.subprocess,'run',side_effect=subprocess_run),
               patch.object(business,'_git',side_effect=git),
@@ -193,8 +190,7 @@ class GenericArticleUpdateTests(unittest.TestCase):
         evidence_path.write_text(json.dumps(self.evidence))
         with (patch.object(business,'ROOT',self.site),
               patch.object(business,'require_publishing_enabled'),
-              patch.object(business,'load_receipt',return_value={}),
-              patch.object(business,'require_chat_publish_approval'),
+              patch('unified_article_review.publication_review',return_value={'reviewer_role':'ceo'}),
               patch.object(business.subprocess,'check_output',
                            return_value=' M article/gadget/article-one.html\n M pipeline/unsafe.py\n'),
               patch.object(business.subprocess,'run',side_effect=AssertionError('git write attempted'))):

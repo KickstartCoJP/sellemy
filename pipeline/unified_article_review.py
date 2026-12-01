@@ -237,16 +237,6 @@ def reconcile_pending(rows=None, *, register_missing=True):
                 result['errors'].append({'slug':slug,'error':str(exc)})
     return result
 
-def uses_shared_review(slug):
-    rid=load_job(slug).get('review_id')
-    return isinstance(rid,str) and rid.startswith('unified:')
-
-
 def publication_review(slug, *, payload, evidence):
-    """Read a single authoritative decision; never fall back for a shared ID."""
-    if uses_shared_review(slug):
-        return require_article_approval(slug,payload=payload,evidence=evidence)
-    from chat_publish_approval import require_chat_publish_approval
-    receipt=read_artifact(slug,'chat-publish-approval.json',{}) or {}
-    require_chat_publish_approval(receipt,payload=payload,evidence=evidence)
-    return receipt
+    """Publication requires the exact decision in the common registry."""
+    return require_article_approval(slug, payload=payload, evidence=evidence)
