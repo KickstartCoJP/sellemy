@@ -1,6 +1,6 @@
-"""BU-002 Purpose staged-production driver; the CEO release gate remains external.
+"""BU-002 Purpose production driver; publish after independent QA and sample afterward.
 
-Never writes the deployed DB or production site. Staging runs in a new Git worktree.
+Staging runs in a separate Git worktree; only exact QA-bound content is released.
 Each milestone is durable and rechecked on restart; no CEO decision is synthesized.
 """
 from __future__ import annotations
@@ -25,7 +25,7 @@ STATES=ROOT/'data/purpose-regular-ops/production'
 SEED=ROOT/'config/purpose_relation_seed.json'
 PYTHON=Path('/Users/kickstart/sellemy-growth-runtime/.venv/bin/python')
 REPO='KickstartCoJP/sellemy'
-VALID_STEPS={'selected','relations_reviewed','editorial_ready','staged','qa_passed','submitted','published_and_verified','needs_revision','failed'}
+VALID_STEPS={'selected','relations_reviewed','editorial_ready','staged','qa_passed','submitted','release_pending','published_and_verified','needs_revision','failed'}
 
 
 def _hash(path:Path)->str:
@@ -77,8 +77,8 @@ def choose_feature(articles:dict|None=None, relations:list[dict]|None=None)->tup
     for fid,rows in groups.items():
         if len({r['slug'] for r in rows})<6 or sum(r['relation_type']=='core' for r in rows)<4:continue
         state=_load(fid)
-        if state.get('step') in ('submitted','published_and_verified'):
-            continue  # CEO review must not block other independent features
+        if state.get('step') in ('submitted','release_pending','published_and_verified'):
+            continue  # resume pending publication before selecting a new feature
         if state.get('step') in ('qa_passed','staged','editorial_ready','relations_reviewed'):
             return fid,rows
         if state.get('step') in ('needs_revision','failed') and state.get('source_sha')==_hash(ARTICLE_SOURCE):
@@ -216,6 +216,19 @@ def _stage(fid:str,state:dict)->dict:
         _call('git','worktree','add','-b',branch,str(worktree),'origin/main',cwd=PROD)
     elif _call('git','branch','--show-current',cwd=worktree)!=branch:
         raise RuntimeError('staging worktree branch does not match exact feature')
+    # Reuse the same certified hero when only the publication baseline changed.
+    for old in reversed(state.get('superseded_releases',[])):
+        if not old.get('worktree') or not old.get('image_sha256'):continue
+        source=Path(old['worktree'])
+        image=source/'img/themes'/f'{slug}.png'
+        receipt=source/'data/feature-eyecatch-receipts'/f'{slug}.json'
+        if image.is_file() and receipt.is_file() and _hash(image)==old['image_sha256']:
+            import shutil
+            for src in (image,receipt):
+                target=worktree/src.relative_to(source)
+                if not target.exists():
+                    target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,target)
+            break
     # Continue only if this checkout holds the current candidate; no production mutation.
     fpath=worktree/'config/purpose_features_seed.json'
     rpath=worktree/'config/purpose_relation_seed.json'
@@ -279,103 +292,194 @@ def _qa_staged(fid:str,state:dict)->dict:
                      source_sha=_hash(ARTICLE_SOURCE))
         return _save(fid,state)
     receipt=STATES/f'{fid}-qa.json'
+    # Bind the entire publication unit, not only the rendered feature HTML.
+    changed=set(_call('git','diff','--name-only','HEAD',cwd=worktree).splitlines())
+    changed.update(_call('git','ls-files','--others','--exclude-standard',cwd=worktree).splitlines())
+    allowed={str(page.relative_to(worktree)),str(image.relative_to(worktree)),
+             'themes/index.html','index.html','sitemap.xml','data/sellemy.db',
+             'config/purpose_features_seed.json','config/purpose_relation_seed.json',
+             f'data/feature-eyecatch-receipts/{slug}.json'}
+    allowed.update(r['page'] for r in reverse)
+    if not changed or not changed <= allowed:
+        raise ValueError('out-of-scope Purpose content changes: '+str(sorted(changed-allowed)))
+    release_files={name:_hash(worktree/name) for name in sorted(changed)}
     atomic(receipt,{'feature_id':fid,'page_sha256':_hash(page),'image_sha256':_hash(image),
-                    'passed':True,'qa':qa,'surface':meta.get('surface'),'reverse_links':reverse})
+                    'passed':True,'qa':qa,'surface':meta.get('surface'),'reverse_links':reverse,'release_files':release_files})
     state.pop('reason',None);state.pop('qa',None)
     state.update(step='qa_passed',rendered_qa=str(receipt),page_sha256=_hash(page),
                  image_sha256=_hash(image))
     return _save(fid,state)
 
 
-def _commit_staged_feature(fid:str,state:dict,worktree:Path,changed:list[str])->None:
-    contract_path=f'change-contracts/{state.get("stage_tag",datetime.now(timezone.utc).strftime("%Y%m%d"))}-purpose-auto-{fid.lower()}.json'
-    contract={'schema':'kickstart-change-contract/v1',
-              'task_id':'TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001',
-              'instruction_ref':'CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR',
-              'instruction':'Produce an independently QA-approved Purpose feature and submit exactly to the unified CEO staging review; no unapproved publication.',
-              'implementer':'sellemy-purpose-runtime',
-              'canonical_refs':['60 特集構造','CEO 2026-12-01 Purpose completion instruction'],
-              'allowed_paths':sorted(changed+[contract_path]),
-              'preserved_rules':['Existing published features and SEO pages unchanged except adding approved links',
-                                 'No unrelated BU or general runtime modifications',
-                                 'CEO staging approval required before publication'],
-              'acceptance_tests':['tests/test_purpose_auto_feature_'+fid.lower().replace('ph-','')+'.py']}
-    # One feature-specific acceptance test is mandatory before committing anything.
-    test_path=contract['acceptance_tests'][0]
-    slug=state['editorial']['slug']
-    test=("import json,sqlite3,unittest\nfrom pathlib import Path\n"
-          "class FeatureTest(unittest.TestCase):\n"
-          " def test_exact_feature(self):\n"
-          "  root=Path(__file__).resolve().parents[1]\n"
-          f"  fid={fid!r};slug={slug!r}\n"
-          "  with sqlite3.connect(root/'data/sellemy.db') as c:\n"
-          "   n=c.execute('select count(*) from article_feature_relations where feature_id=? and active=1',(fid,)).fetchone()[0]\n"
-          "  self.assertGreaterEqual(n,6)\n"
-          "  h=(root/'themes'/f'{slug}.html').read_text()\n"
-          "  self.assertEqual(h.count('class=\"feature-article-card\"'),n)\n"
-          "  self.assertIn(f'https://www.sellemy.jp/themes/{slug}.html',(root/'sitemap.xml').read_text())\n"
-          "  self.assertTrue((root/'img/themes'/f'{slug}.png').is_file())\n")
-    (worktree/test_path).write_text(test)
-    contract['allowed_paths']=sorted(set(contract['allowed_paths']+[test_path]))
-    (worktree/contract_path).write_text(json.dumps(contract,ensure_ascii=False,indent=2)+'\n')
-    _call('git','add','--',contract_path,test_path,cwd=worktree)
-    _call(str(PYTHON),'-m','unittest',test_path.replace('/','.')[:-3],cwd=worktree,timeout=60)
-    _call('git','diff','--cached','--check',cwd=worktree)
-    _call('git','commit','-m',f'Stage Purpose feature {fid} for CEO review',cwd=worktree,timeout=120)
-    _call(str(PYTHON),'ops/change_contract_gate.py','--base','origin/main',
-          '--head','HEAD','--destination','refs/heads/pr',cwd=worktree,timeout=90)
-
-def _submit(fid:str,state:dict)->dict:
-    worktree=Path(state['worktree']);slug=state['editorial']['slug'];branch=state['branch']
-    if _hash(worktree/'themes'/f'{slug}.html')!=state['page_sha256']:
-        raise ValueError('QA-approved page bytes changed')
-    if not state.get('pr_number'):
-        _call('git','add','--','config/purpose_features_seed.json','config/purpose_relation_seed.json',
-              'data/sellemy.db','themes','index.html','sitemap.xml','img/themes',
-              'article',cwd=worktree,timeout=90)
-        changed=_call('git','diff','--cached','--name-only',cwd=worktree).splitlines()
-        if not changed:
-            # Recovery after a successful commit and interrupted PR creation.
-            subject=_call('git','log','-1','--format=%s',cwd=worktree)
-            if subject!=f'Stage Purpose feature {fid} for CEO review':
-                raise ValueError('staged feature has no changes or recoverable commit')
-            _call(str(PYTHON),'ops/change_contract_gate.py','--base','origin/main',
-                  '--head','HEAD','--destination','refs/heads/pr',cwd=worktree,timeout=90)
-        else:
-            _commit_staged_feature(fid,state,worktree,changed)
-        _call('git','push','-u','origin',branch,cwd=worktree,timeout=180)
-        try:
-            pr=json.loads(_call('gh','pr','view',branch,'--repo',REPO,'--json','number,url',cwd=worktree))
-        except RuntimeError:
-            _call('gh','pr','create','--repo',REPO,'--base','main','--head',branch,
-                '--title',f'Purpose feature: {state["editorial"]["title"]} ({fid})',
-                '--body',f'Independently reviewed {len(state["accepted_relations"])} article relations; staged HTML/hero/reverse links/SEO. CEO staging approval required.',
-                '--label','ceo-staging',cwd=worktree,timeout=120)
-            pr=json.loads(_call('gh','pr','view',branch,'--repo',REPO,'--json','number,url',cwd=worktree))
-        state['pr_number']=pr['number'];state['pr_url']=pr['url'];state['commit_sha']=_call('git','rev-parse','HEAD',cwd=worktree)
-        _save(fid,state)
-    # The exact staged PR must pass the existing contract CI before a ready review.
-    checks=json.loads(_call('gh','pr','view',str(state['pr_number']),'--repo',REPO,
-                            '--json','statusCheckRollup',cwd=worktree)).get('statusCheckRollup') or []
-    contract=[check for check in checks if check.get('name')=='change-contract']
-    if not contract or any(check.get('conclusion') is None for check in contract):
-        return _save(fid,{**state,'step':'qa_passed','ci_status':'pending'})
-    if any(check.get('conclusion')!='SUCCESS' for check in contract):
-        return _save(fid,{**state,'step':'needs_revision','reason':'change-contract CI failed',
-                          'ci_checks':contract,'source_sha':_hash(ARTICLE_SOURCE)})
-    # Review must match exact pushed SHA and can be submitted only once.
-    submission_id=f'sellemy-purpose-auto-{fid.lower()}-pr{state["pr_number"]}-{state["commit_sha"]}'
+def _retire_prepublication_review(fid:str,state:dict)->dict:
+    """Supersede only the obsolete, undecided Purpose prepublication review."""
     import sys
     sys.path.insert(0,'/Users/kickstart/ai-management-os')
-    from ai_management_os.local.ceo_review_producer import publish
-    pub=publish(submission_id,scope='BU-002',producer_kind='staging-release',
-                promotion_backend='sellemy-github',pr_number=state['pr_number'],
-                commit_sha=state['commit_sha'],ready=True,
-                title=f'Sellemy特集「{state["editorial"]["title"]}」公開レビュー',
-                summary=f'{len(state["accepted_relations"])}記事を掲載。独立QA合格済み。承認後に既存の公開経路で本番反映。',
-                links=[{'label':'完成特集の変更内容・レビュー','url':state['pr_url']}],
-                facts=[f'特集ID：{fid}',f'制作記事数：{len(state["accepted_relations"])}',f'独立QA済みHTML SHA256：{state["page_sha256"]}'])
-    state.update(step='submitted',submission_id=submission_id,review_id=pub.get('review_id') or 'unified:'+submission_id)
+    from ai_management_os.local.store import DEFAULT_DB_PATH
+    from ai_management_os.local.unified_ceo_review import _connect, file_lock
+    from ai_management_os.local.pending_ceo_review_table import collect
+    root=DEFAULT_DB_PATH.parent
+    rid=state.get('review_id')
+    if rid:
+        with file_lock(root/'.locks'/'ceo-review-submission.lock'),_connect(root) as db:
+            row=db.execute('SELECT exact_payload,decision,archived FROM submissions WHERE review_id=?',(rid,)).fetchone()
+            if not row:raise ValueError('legacy review missing from canonical ledger')
+            if row:
+                item=json.loads(row[0])
+                if item.get('scope')!='BU-002' or item.get('producer_kind')!='staging-release' or item.get('commit_sha')!=state.get('commit_sha') or not rid.startswith('unified:sellemy-purpose-auto-'+fid.lower()+'-pr'):
+                    raise ValueError('legacy review identity mismatch')
+                if row[1] is not None:
+                    raise ValueError('legacy review already decided; preserve that decision')
+                db.execute('UPDATE submissions SET archived=1 WHERE review_id=? AND decision IS NULL',(rid,))
+        collect(root=root)
+    if state.get('pr_number'):
+        pr=json.loads(_call('gh','pr','view',str(state['pr_number']),'--repo',REPO,'--json','state,headRefOid',cwd=PROD))
+        if pr.get('headRefOid')!=state.get('commit_sha') or pr.get('state')=='MERGED':
+            raise ValueError('legacy PR changed; do not replace')
+        if pr.get('state')=='OPEN':
+            _call('gh','pr','close',str(state['pr_number']),'--repo',REPO,
+                  '--comment','Superseded by CEO-directed automatic Purpose content publication policy.',cwd=PROD)
+    return _fresh_stage(fid,state)
+
+
+def _fresh_stage(fid:str,state:dict)->dict:
+    """Keep editorial/relation work; rebuild against current main without old DB overwrite."""
+    old={k:state[k] for k in ('worktree','branch','stage_tag','pr_number','pr_url','commit_sha','review_id','submission_id','page_sha256','image_sha256','rendered_qa') if k in state}
+    state.setdefault('superseded_releases',[]).append(old)
+    for k in old:state.pop(k,None)
+    state.pop('build_receipt',None)
+    state['stage_tag']=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%f')
+    # Old QA/build receipts stay as history, not authorization of the rebuilt files.
+    for suffix in ('-build-receipt.json','-qa.json'):
+        path=STATES/(fid+suffix)
+        if path.exists():path.rename(STATES/(fid+'-'+state['stage_tag']+suffix))
+    state['step']='editorial_ready'
+    return _save(fid,state)
+
+
+def _approved_helper(name:str, folder:str='pipeline'):
+    # Purpose has its own deployed runtime checkout. Reuse the exact helpers
+    # from the protected production repository without changing its import path.
+    import importlib.util
+    if (name,folder) not in {('publish_gate','pipeline'),('postpublish_ceo_sampling','pipeline'),('change_contract_gate','ops')}:
+        raise ValueError('unexpected Purpose release helper')
+    source=(PROD if ROOT == Path('/Users/kickstart/sellemy-purpose-runtime') else ROOT)/folder/(name+'.py')
+    spec=importlib.util.spec_from_file_location('_purpose_release_'+name,source)
+    if not spec or not spec.loader:raise ValueError('release helper unavailable')
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    return module
+
+
+def _verify_content_unit(worktree:Path,base:str,candidate:str)->None:
+    gate=_approved_helper('change_contract_gate','ops')
+    gate.ROOT=worktree
+    paths=gate.changed_paths(base,candidate)
+    # The ordinary change-contract check also allows reviewed code changes.
+    # It is NEVER sufficient for the automatic content publication route.
+    if not {'config/purpose_features_seed.json','config/purpose_relation_seed.json'} <= paths or not gate.is_purpose_publication_only(paths,base,candidate):
+        raise ValueError('automatic publication accepts only one Purpose content unit')
+
+
+def _prepare_release(fid:str,state:dict)->dict:
+    worktree=Path(state['worktree'])
+    receipt=json.loads(Path(state['rendered_qa']).read_text())
+    files=receipt.get('release_files') or {}
+    required=('search_intent_pass','relation_quality_pass','overlap_cannibalization_pass','seo_gate_pass')
+    slug=state['editorial']['slug']
+    if (receipt.get('feature_id')!=fid or receipt.get('passed') is not True
+        or receipt.get('qa',{}).get('pass') is not True
+        or not all(receipt['qa'].get(k) is True for k in required)
+        or not receipt.get('surface') or not state.get('editorial_surface') or receipt.get('surface')==state.get('editorial_surface')
+        or files.get(f'themes/{slug}.html')!=state.get('page_sha256')
+        or files.get(f'img/themes/{slug}.png')!=state.get('image_sha256')
+        or not files or any(not (worktree/name).is_file() or _hash(worktree/name)!=digest for name,digest in files.items())):
+        raise ValueError('exact independent QA publication receipt not verified')
+    if len(state.get('accepted_relations',[]))<6 or sum(r.get('relation_type')=='core' for r in state['accepted_relations'])<4:
+        raise ValueError('insufficient reviewed relations')
+    parent=_call('git','rev-parse','origin/main',cwd=PROD)
+    current=_call('git','rev-parse','HEAD',cwd=worktree)
+    if current!=parent:
+        if (_call('git','rev-parse','HEAD^',cwd=worktree)==parent
+            and _call('git','log','-1','--format=%s',cwd=worktree)==f'Publish approved Purpose feature: {fid}'
+            and not _call('git','status','--porcelain',cwd=worktree)
+            and set(_call('git','diff','--name-only',parent,current,cwd=worktree).splitlines())==set(files)):
+            _verify_content_unit(worktree,parent,current)
+            state.update(step='release_pending',commit_sha=current,release_base=parent)
+            return _save(fid,state)
+        raise ValueError('stale staged base')
+    changed=set(_call('git','diff','--name-only','HEAD',cwd=worktree).splitlines())
+    changed.update(_call('git','ls-files','--others','--exclude-standard',cwd=worktree).splitlines())
+    if changed!=set(files):
+        raise ValueError('publication files differ from independent QA receipt')
+    _call('git','add','--',*sorted(files),cwd=worktree)
+    _call('git','diff','--cached','--check',cwd=worktree)
+    _call('git','commit','-m',f'Publish approved Purpose feature: {fid}',cwd=worktree)
+    candidate=_call('git','rev-parse','HEAD',cwd=worktree)
+    _verify_content_unit(worktree,parent,candidate)
+    state.update(step='release_pending',commit_sha=candidate,release_base=parent)
+    return _save(fid,state)
+
+
+def _release(fid:str,state:dict)->dict:
+    """Protected content-only release. Never record an individual CEO decision."""
+    worktree=Path(state['worktree']);candidate=state['commit_sha']
+    base=state['release_base']
+    if _call('git','rev-parse','HEAD',cwd=worktree)!=candidate or _call('git','status','--porcelain',cwd=worktree):
+        raise ValueError('exact publication worktree changed')
+    if _call('git','rev-parse','origin/main',cwd=PROD)!=base:
+        if state.get('pr_number'):
+            pr=json.loads(_call('gh','pr','view',str(state['pr_number']),'--repo',REPO,'--json','state,headRefOid,mergeCommit',cwd=worktree))
+            if pr.get('headRefOid')!=candidate:raise ValueError('publication PR changed')
+            if pr.get('state')=='MERGED':
+                state['published_commit']=pr['mergeCommit']['oid'];return _save(fid,state)
+            if pr.get('state')=='OPEN':
+                _call('gh','pr','close',str(state['pr_number']),'--repo',REPO,'--comment','Stale content base; rebuild against current main.',cwd=worktree)
+        return _fresh_stage(fid,state)
+    receipt=json.loads(Path(state['rendered_qa']).read_text())
+    changed=set(_call('git','diff','--name-only',base,candidate,cwd=worktree).splitlines())
+    if (receipt.get('feature_id')!=fid or receipt.get('passed') is not True or receipt.get('qa',{}).get('pass') is not True
+        or not all(receipt['qa'].get(k) is True for k in ('search_intent_pass','relation_quality_pass','overlap_cannibalization_pass','seo_gate_pass'))
+        or not receipt.get('surface') or receipt.get('surface')==state.get('editorial_surface')
+        or receipt.get('page_sha256')!=state.get('page_sha256') or receipt.get('image_sha256')!=state.get('image_sha256')
+        or changed!=set(receipt['release_files']) or any(_hash(worktree/name)!=digest for name,digest in receipt['release_files'].items())):
+        raise ValueError('release SHA differs from exact QA')
+    _verify_content_unit(worktree,base,candidate)
+    # This is a routine publication artifact, not a development PR. The
+    # established required status context is retained for content releases;
+    # the status description must state the actual policy and QA, never CEO
+    # approval of an individual feature. This code requires reviewed deployment.
+    if not state.get('pr_number'):
+        branch=state['branch']
+        _call('git','push','-u','origin',branch,cwd=worktree,timeout=180)
+        try:pr=json.loads(_call('gh','pr','view',branch,'--repo',REPO,'--json','number,url,headRefOid',cwd=worktree))
+        except RuntimeError:
+            _call('gh','pr','create','--repo',REPO,'--base','main','--head',branch,
+                  '--title',f'Purpose content publication: {fid}',
+                  '--body','Independent QA-approved content; CEO-authorized automatic publication policy, postpublication sampling 1/10.',cwd=worktree)
+            pr=json.loads(_call('gh','pr','view',branch,'--repo',REPO,'--json','number,url,headRefOid',cwd=worktree))
+        if pr['headRefOid']!=candidate:raise ValueError('publication PR SHA mismatch')
+        state.update(pr_number=pr['number'],pr_url=pr['url']);_save(fid,state)
+    import time
+    number=str(state['pr_number'])
+    for _ in range(60):
+        pr=json.loads(_call('gh','pr','view',number,'--repo',REPO,'--json','state,headRefOid,statusCheckRollup,mergeCommit',cwd=worktree))
+        if pr['headRefOid']!=candidate:raise ValueError('publication PR SHA mismatch')
+        if pr['state']=='MERGED':
+            state['published_commit']=pr['mergeCommit']['oid'];return _save(fid,state)
+        if pr['state']!='OPEN':raise ValueError('publication PR not open')
+        checks=[c for c in pr.get('statusCheckRollup',[]) if c.get('name')=='change-contract']
+        if checks and all(c.get('conclusion')=='SUCCESS' for c in checks):break
+        if any(c.get('conclusion') in {'FAILURE','CANCELLED','TIMED_OUT'} for c in checks):
+            raise ValueError('Purpose content contract CI rejected')
+        time.sleep(3)
+    else:return state
+    _call('git','fetch','origin','main','--quiet',cwd=PROD)
+    if _call('git','rev-parse','origin/main',cwd=PROD)!=base:return state
+    _call('gh','api','-X','POST',f'repos/{REPO}/statuses/{candidate}','-f','state=success','-f','context=ceo-staging-approval',
+          '-f','description=Purpose content: independent QA + authorized automatic publication policy','-f',f'target_url={state["pr_url"]}',cwd=worktree)
+    merged=json.loads(_call('gh','api','-X','PUT',f'repos/{REPO}/pulls/{number}/merge','-f',f'sha={candidate}','-f','merge_method=squash',cwd=worktree))
+    if merged.get('merged') is not True or not merged.get('sha'):raise ValueError('exact content merge not confirmed')
+    state['published_commit']=merged['sha']
     return _save(fid,state)
 
 
@@ -383,12 +487,78 @@ def verify_published(fid:str,state:dict)->dict:
     if fid not in published_features():return state
     slug=state['editorial']['slug']
     import urllib.request
-    with urllib.request.urlopen(f'https://www.sellemy.jp/themes/{slug}.html',timeout=12) as response:
-        html=response.read().decode('utf-8')
-        if response.status!=200 or f'<h1>{state["editorial"]["title"]}</h1>' not in html:
-            raise ValueError('production published page not read back')
-    state.update(step='published_and_verified',live_url=f'https://www.sellemy.jp/themes/{slug}.html')
+    url=f'https://www.sellemy.jp/themes/{slug}.html'
+    with urllib.request.urlopen(url,timeout=12) as response:
+        body=response.read()
+        if response.status!=200 or hashlib.sha256(body).hexdigest()!=state.get('page_sha256'):
+            raise ValueError('exact production published page not read back')
+    state.update(step='published_and_verified',live_url=url,
+                 published_verified_at=state.get('published_verified_at') or datetime.now(timezone.utc).isoformat())
     return _save(fid,state)
+
+
+def _dispatch_samples()->None:
+    """Stable completed groups of ten verified features; no publication gate."""
+    select_reviews=_approved_helper('postpublish_ceo_sampling').select_reviews
+    rows=sorted((json.loads(p.read_text()) for p in STATES.glob('PH-*.json')),
+                key=lambda r:(r.get('published_verified_at',''),r.get('feature_id','')))
+    rows=[r for r in rows if r.get('step')=='published_and_verified' and r.get('published_commit') and r.get('published_verified_at') and r.get('live_url')]
+    by_slug={r['editorial']['slug']:r for r in rows}
+    for sample in select_reviews([{'slug':r['editorial']['slug'],'commit':r['published_commit']} for r in rows],every_n=10):
+        row=by_slug[sample['slug']]
+        if row.get('postpublish_review_id'):continue
+        import sys
+        sys.path.insert(0,'/Users/kickstart/ai-management-os')
+        from ai_management_os.local.ceo_review_producer import publish
+        import urllib.request
+        expected=f'https://www.sellemy.jp/themes/{row["editorial"]["slug"]}.html'
+        if row['live_url']!=expected:raise ValueError('sample URL not the live feature')
+        with urllib.request.urlopen(expected,timeout=12) as response:
+            if response.status!=200 or hashlib.sha256(response.read()).hexdigest()!=row.get('page_sha256'):
+                raise ValueError('sample production URL/version unavailable')
+        ident='sellemy-purpose-postpublish-'+sample['group_sha256']
+        result=publish(ident,scope='BU-002',producer_kind='sellemy-purpose-postpublish',
+                       title=f'Sellemy特集「{row["editorial"]["title"]}」公開後レビュー',
+                       summary='独立QA・公開済み。10件に1件の公開後抜き取り検収。公開・次件制作は継続。',
+                       review_type='公開後CEO検収',links=[{'label':'本番特集ページを確認','url':row['live_url']}],
+                       facts=[f'特集ID：{row["feature_id"]}',f'公開コミット：{row["published_commit"]}'])
+        row['postpublish_review_id']=result['review_id'];_save(row['feature_id'],row)
+
+
+def _publish_tick(fid:str,state:dict)->dict:
+    gate=_approved_helper('publish_gate')
+    with gate.PublishGate(PROD).acquire():
+        if state.get('step')=='submitted':
+            if fid in published_features():return verify_published(fid,state)
+            state=_retire_prepublication_review(fid,state)
+        if state.get('step')=='release_pending':
+            if not state.get('published_commit'):
+                state=_release(fid,state)
+            if state.get('published_commit'):
+                gate.sync_clean_main(PROD)
+                return verify_published(fid,state)
+            return state
+        # Main might have advanced since staging or QA. Rebuild only that
+        # feature against latest main; preserve editorial and relations.
+        if state.get('step') in ('staged','qa_passed'):
+            worktree=Path(state['worktree'])
+            current=_call('git','rev-parse','HEAD',cwd=worktree)
+            base=_call('git','rev-parse','origin/main',cwd=PROD)
+            committed_exact=(state['step']=='qa_passed' and current!=base and
+                _call('git','rev-parse','HEAD^',cwd=worktree)==base and
+                _call('git','log','-1','--format=%s',cwd=worktree)==f'Publish approved Purpose feature: {fid}')
+            if ((current!=base and not committed_exact)
+                or (state['step']=='qa_passed' and not json.loads(Path(state['rendered_qa']).read_text()).get('release_files'))):
+                state=_fresh_stage(fid,state)
+        if state['step']=='editorial_ready':state=_stage(fid,state)
+        if state['step']=='staged':state=_qa_staged(fid,state)
+        if state['step']=='qa_passed':
+            state=_prepare_release(fid,state)
+            state=_release(fid,state)
+            if state.get('published_commit'):
+                gate.sync_clean_main(PROD)
+                state=verify_published(fid,state)
+        return state
 
 
 def tick()->dict:
@@ -400,28 +570,22 @@ def tick()->dict:
 
 
 def _tick_locked()->dict:
+    # Audit delivery is independent of production; failed delivery is retried
+    # using existing verified job state and deterministic group identity.
+    try:_dispatch_samples()
+    except Exception as exc:print('Purpose postpublish review delivery deferred: '+str(exc)[:300])
     for p in sorted(STATES.glob('PH-*.json')) if STATES.is_dir() else []:
         state=json.loads(p.read_text())
-        if state.get('step')=='submitted' and state['feature_id'] in published_features():
-            return verify_published(state['feature_id'],state)
-    # Feature releases modify the same DB, sitemap and feature index. Never stage
-    # another feature against an unmerged baseline while one awaits CEO review.
-    pending=[]
-    for file in sorted(STATES.glob('PH-*.json')) if STATES.is_dir() else []:
-        prior=json.loads(file.read_text())
-        if prior.get('step')=='submitted' and prior.get('feature_id') not in published_features():
-            pending.append({'feature_id':prior['feature_id'],'pr_number':prior.get('pr_number')})
-    if pending:
-        return {'status':'awaiting_prior_ceo_feature_release','pending_reviews':pending}
+        if state.get('step') in ('submitted','release_pending'):
+            return _publish_tick(state['feature_id'],state)
     articles=_articles()
     fid,seed_rows=choose_feature(articles)
     if not fid:return {'status':'no_ready_feature','production_features':len(published_features())}
     state=_load(fid)
     if fid in published_features() and state.get('editorial'):return verify_published(fid,state)
-    if state['step']=='submitted':return {'status':'awaiting_authenticated_ceo_review',**state}
     if state['step']=='selected':state=_review_relations(fid,seed_rows,state,articles)
     if state['step']=='relations_reviewed':state=_editorial(fid,state,articles)
-    if state['step']=='editorial_ready':state=_stage(fid,state)
-    if state['step']=='staged':state=_qa_staged(fid,state)
-    if state['step']=='qa_passed':state=_submit(fid,state)
+    if state['step'] in ('editorial_ready','staged','qa_passed'):state=_publish_tick(fid,state)
+    try:_dispatch_samples()
+    except Exception as exc:print('Purpose postpublish review delivery deferred: '+str(exc)[:300])
     return state

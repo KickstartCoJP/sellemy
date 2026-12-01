@@ -73,7 +73,7 @@ def is_publication_only(changes: set[str], base: str, head: str) -> bool:
 
 
 def is_purpose_publication_only(changes: set[str], base: str, head: str) -> bool:
-    """Allow one pre-approved Purpose Hub publication unit through the PR gate."""
+    """Allow one independently QA-verified Purpose content publication unit."""
     try:
         titles = git('log', '--format=%s', f'{base}..{head}').splitlines()
     except (subprocess.CalledProcessError, OSError):
@@ -92,8 +92,31 @@ def is_purpose_publication_only(changes: set[str], base: str, head: str) -> bool
     if len(article_pages) < 6:
         return False
     allowed = set(article_pages) | {theme_path, 'themes/index.html', 'sitemap.xml', 'data/sellemy.db', 'index.html', 'css/style.css'}
+    # Purpose-specific content data and the hero belonging to this feature only.
+    seed_paths = {'config/purpose_features_seed.json', 'config/purpose_relation_seed.json'}
+    allowed |= seed_paths | {f'img/themes/{slug}.png', f'data/feature-eyecatch-receipts/{slug}.json'}
     if not changes <= allowed:
         return False
+    if changes & seed_paths:
+        if not seed_paths <= changes or f'img/themes/{slug}.png' not in changes or 'css/style.css' in changes:
+            return False
+        try:
+            for path, key in (('config/purpose_features_seed.json','features'),
+                              ('config/purpose_relation_seed.json','relations')):
+                old = json.loads(git('show', f'{base}:{path}'))[key]
+                new = json.loads(git('show', f'{head}:{path}'))[key]
+                if [r for r in old if r.get('feature_id') != feature_id] != [r for r in new if r.get('feature_id') != feature_id]:
+                    return False
+                own = [r for r in new if r.get('feature_id') == feature_id]
+                if key == 'features':
+                    if len(own) != 1 or own[0].get('slug') != slug or own[0].get('lifecycle_status') != 'published':
+                        return False
+                elif len({r.get('slug') for r in own}) < 6 or sum(r.get('relation_type') == 'core' for r in own) < 4:
+                    return False
+                elif {Path(a).stem for a in article_pages} != {r.get('slug') for r in own}:
+                    return False
+        except (ValueError, KeyError, TypeError, subprocess.CalledProcessError):
+            return False
     if not {theme_path, 'themes/index.html', 'sitemap.xml', 'data/sellemy.db'} <= changes:
         return False
     try:

@@ -1,0 +1,29 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO direct instruction 2026-12-01: 特集公開後に本番URL、10回に1回、直せよ",
+  "instruction": "Remove the erroneous per-feature prepublication CEO review. Independently QA-approved exact feature content publishes through the existing protected publication path; one nonblocking unified postpublication review with live URL per ten verified feature releases. Retire incorrect pending PH-MAKEUP PR306 without deleting its evidence, rebuild the existing feature from current main, retain exact QA/SEO constraints, no new queue or role. Development staging approval remains required.",
+  "implementer": "sellemy-ops isolated staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3e967ec6a100819aa4b2ebdb6e459706"
+  ],
+  "allowed_paths": [
+    "change-contracts/20261201-purpose-postpublish-sampling.json",
+    "ops/change_contract_gate.py",
+    "pipeline/purpose_auto_production.py",
+    "pipeline/purpose_regular_ops_tick.py",
+    "tests/test_change_contract_gate.py",
+    "tests/test_purpose_auto_production.py"
+  ],
+  "preserved_rules": [
+    "Existing QA, SEO and shared protected publication path preserved; exact content-only gate cannot authorize any development file.",
+    "No GitHub branch protection change, no individual CEO approval record synthesized, no changes to other BU workflows.",
+    "Preserve actual feature identity and evidence; rebuild shared DB and site index on current main.",
+    "Use existing unified review registry for postpublication sampling only. No new durable queue."
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_auto_production.py",
+    "tests/test_change_contract_gate.py"
+  ]
+}
