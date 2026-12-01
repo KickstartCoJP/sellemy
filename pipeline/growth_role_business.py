@@ -802,12 +802,75 @@ def _reselect_candidate_first(slug, topic, progress, *, cache_only):
         raise
 
 
+def _verify_writer_product_return(slug: str, request: dict) -> bool:
+    from comparison_acceptance import (digest, evidence_content, machine_pair_screen, normalized, source_text)
+    from growth_recovery import record_review_product_rejection, provider_unavailable, defer_provider
+    evidence=read_artifact(slug,'evidence.json',{}) or {}
+    by_ref={p['ref']:p for p in evidence.get('products',[])}
+    refs=set(request.get('writer_refs',[]))
+    rejected=set()
+    if request.get('writer_evidence_sha256')==digest(evidence_content(evidence)) and refs<=set(by_ref):
+        pairs=machine_pair_screen(evidence)
+        for pair in pairs:
+            a,b=sorted((pair['left_ref'],pair['right_ref']))
+            if pair['status']=='DUPLICATE' and ({a,b} & refs):
+                rejected.add(b if b in refs else a)
+        if not rejected:
+            if request.get('writer_review_pending') is not True:
+                return False
+            try:
+                receipt=independent_review(evidence)
+            except ResponsesError as exc:
+                if provider_unavailable(exc):
+                    defer_provider(slug,role='product',reason=str(exc))
+                else:
+                    mark_failure(slug,stage='product',failure_class='runtime_infrastructure',
+                                 failure_code='WRITER_PRODUCT_CHECK_UNAVAILABLE',reason=str(exc),role='product')
+                raise
+            review=receipt.get('review') or {}
+            for row in review.get('products') or []:
+                ref=row.get('ref')
+                if ref not in refs:
+                    continue
+                identity=normalized(str(row.get('identity_key') or ''))
+                text=source_text(by_ref[ref])
+                if (row.get('topic_fit') is False and len(identity)>=3
+                        and identity in normalized(text) and str(row.get('reason') or '').strip()):
+                    rejected.add(ref)
+            for pair in review.get('duplicate_pair_checks') or []:
+                a,b=sorted((str(pair.get('left_ref') or ''),str(pair.get('right_ref') or '')))
+                if not (a in by_ref and b in by_ref and a!=b and ({a,b} & refs) and pair.get('is_duplicate') is True):
+                    continue
+                for check in pair.get('items') or []:
+                    l,r=str(pair.get('left_ref')),str(pair.get('right_ref'))
+                    lq,rq=check.get('left_quote'),check.get('right_quote')
+                    if (check.get('status')=='FAIL' and check.get('item') in
+                            {'same_product_body','color_design_only','sales_packaging_only'}
+                            and lq and rq and lq in source_text(by_ref[l]) and rq in source_text(by_ref[r])
+                            and str(check.get('reason') or '').strip()):
+                        rejected.add(b if b in refs else a)
+                        break
+    if rejected:
+        reason='Product QA independently confirmed Writer-reported product defect: '+', '.join(sorted(rejected))
+        record_review_product_rejection(slug,evidence,sorted(rejected),reason)
+        return True
+    # Preserve the six products. Do not pay for another semantic check of the
+    # same evidence on each ordinary Writer attempt.
+    write_artifact(slug,'product-qa-remediation.json',{**request,'writer_review_pending':False})
+    write_artifact(slug,'product-blocker.json',{})
+    set_stage(slug,'QA_FAILED',event='WRITER_PRODUCT_CHECK_NOT_CONFIRMED')
+    return False
+
+
 def _reselect_products(slug: str, *, cache_only: bool) -> None:
     """Keep a durable candidate pool; only return after six products pass QA.
 
     A failed independent review discards the rejected six-item combination,
     not the whole discovery history. Search expands on later invocations.
     """
+    request=read_artifact(slug,'product-qa-remediation.json',{}) or {}
+    if request.get('writer_review_pending') is True and not _verify_writer_product_return(slug,request):
+        return
     topic = dict(read_artifact(slug, 'topic.json'))
     topic.pop('_product_acceptance', None)
     progress = read_artifact(slug, 'product-search-progress.json', {}) or {}

@@ -44,12 +44,18 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
                'candidate_count': len(evidence.get('products', []))}
     blocker = read_artifact(slug, 'product-blocker.json', {}) or {}
     if blocker.get('needs_product_reselection'):
+        # An exact current-product reject must not be cleared by the old PASS.
+        remediation=read_artifact(slug,'product-qa-remediation.json',{}) or {}
+        if remediation.get('writer_review_pending') is True:
+            return {**details, 'action': 'product'}
+        exact_return=(remediation.get('exact_review_return') is True
+                      and bool(set(remediation.get('needs_remediation_asins') or []) & set(details['selected_asins'])))
         # A normalized published input must pass the shared Product role; old
         # article approval is not approval of the newly planned selection.
         if (read_artifact(slug, 'product-search-progress.json', {}) or {}).get('reuse_previous_products') is False:
             return {**details, 'action': 'product'}
         acceptance = evidence.get('product_acceptance') or {}
-        if len(evidence.get('products') or []) == 6 and acceptance.get('contract_version') != VERSION:
+        if not exact_return and len(evidence.get('products') or []) == 6 and acceptance.get('contract_version') != VERSION:
             from semantic_review import independent_review
             fresh = independent_review(evidence)
             evidence['product_acceptance'] = fresh
@@ -82,7 +88,7 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
             current = load_job(slug)
             if current.get('current_stage') in {'PRODUCT_HOLD', 'PRODUCT_FAILED'}:
                 raise GrowthRuntimeError(f'planning_restart_required for {slug}')
-        if evidence.get('product_acceptance') and not product_issues(evidence):
+        if not exact_return and evidence.get('product_acceptance') and not product_issues(evidence):
             write_artifact(slug, 'product-blocker.json', {})
             progress = read_artifact(slug, 'product-search-progress.json', {}) or {}
             progress['complete'] = True
