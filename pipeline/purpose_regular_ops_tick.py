@@ -120,18 +120,18 @@ def run(task_id:str):
     with LOCK.open('a+') as lk:
         fcntl.flock(lk.fileno(),fcntl.LOCK_EX)
         try:
-            from purpose_relation_discovery import run as discover
-            from canonical_bridge import read_binding
-            report=discover(output=DISCOVERY,article_source=ARTICLE_SOURCE)
+            from purpose_auto_production import tick as produce
             actual=refresh_actuals()
-            binding=read_binding(task_id)
-            # The only release route is the authenticated unified CEO GitHub staging review.
-            publish={'status':'unified_ceo_github_promotion_only'}
-            if binding['status'] in {'user_decision_required','external_wait','completed','killed'}:
-                result={'step':'waiting_for_task_resume','binding_status':binding['status']}
+            # Purpose production never depends on the legacy Task-event bridge.
+            # Release authority remains exclusively the authenticated CEO staging PR.
+            binding={'status':'scheduled_runtime','task_id':task_id}
+            result=produce()
+            if result.get('status')=='no_ready_feature':
+                from purpose_relation_discovery import run as discover
+                report=discover(output=DISCOVERY,article_source=ARTICLE_SOURCE)
             else:
-                from purpose_auto_production import tick as produce
-                result=produce()
+                report=json.loads(DISCOVERY.read_text(encoding='utf-8')) if DISCOVERY.is_file() else {}
+            publish={'status':'unified_ceo_github_promotion_only'}
             step=result.get('step',result.get('status','unknown'))
             state={'schema':'sellemy-purpose-regular-ops/v1','task_id':task_id,
                    'status':step,'job':result,'binding':binding,'actual':actual,

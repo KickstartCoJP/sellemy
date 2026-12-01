@@ -142,3 +142,18 @@ def test_submitted_review_does_not_block_other_features(monkeypatch,tmp_path):
     auto._save('PH-WAIT',{'feature_id':'PH-WAIT','step':'submitted','pr_number':123})
     fid,rows=auto.choose_feature(sample_articles(),sample_seed('PH-WAIT')+sample_seed('PH-NEXT')[:8])
     assert fid=='PH-NEXT' and len(rows)==8
+
+
+def test_scheduler_runs_production_without_legacy_task_bridge(monkeypatch,tmp_path):
+    import purpose_regular_ops_tick as regular
+    import purpose_auto_production as production
+    monkeypatch.setattr(regular,'LOCK',tmp_path/'lock')
+    monkeypatch.setattr(regular,'STATE',tmp_path/'state.json')
+    monkeypatch.setattr(regular,'DISCOVERY',tmp_path/'discovery.json')
+    regular.DISCOVERY.write_text(json.dumps({'global':{'candidate_feature_count':3}}))
+    monkeypatch.setattr(regular,'refresh_actuals',lambda:{'state':'updated'})
+    monkeypatch.setattr(production,'tick',lambda:{'feature_id':'PH-SLEEP','step':'submitted'})
+    result=regular.run('TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001')
+    assert result['status']=='submitted'
+    assert result['publish_tick']['status']=='unified_ceo_github_promotion_only'
+    assert result['job']['feature_id']=='PH-SLEEP'
