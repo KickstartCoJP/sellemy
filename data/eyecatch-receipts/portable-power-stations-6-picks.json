@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-portable-power-stations-6-picks-6ab9a5cbdec7548e",
-  "request_sha256": "6ab9a5cbdec7548e843209ea1de905f61205723c3acc4ce6afc859cee01bc611",
-  "image_sha256": "b9d2fa293115ca1ffe4ebe63612ec5cd55435ea1e09e956a37d087d769a53599",
-  "width": 1536,
+  "generated_at": "2026-12-01T16:53:27.760269+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-23T21:46:55.725174+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f03af3fbdb2d3862bfc595a3bb8f4dccd0d368cb3c0667e007262f2f515d8d6b",
+  "member_binding_revision": 40,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T00-11-54-01a23229-8ed3-7eb1-a4cc-136dda794420.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 18,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T16:53:27.762798+00:00",
+  "summary": "停電時の室内で、ポータブル電源からスマートフォンと照明へ給電する一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a23285-a21e-7822-b367-4ae4a3108f95",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 106496,
+    "input_tokens": 118258,
+    "output_tokens": 655,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 118913,
+    "uncached_input_tokens": 11762
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "f03af3fbdb2d3862bfc595a3bb8f4dccd0d368cb3c0667e007262f2f515d8d6b",
+    "model": "gpt-6-sol",
+    "reason": "女性がポータブル電源にスマートフォンの充電ケーブルを接続しており、手足や機器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

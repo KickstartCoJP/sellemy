@@ -1,0 +1,122 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e8844166846f1384b53d0d8ebb122ee5957bea8ca5c244a0201c6325bd98d72d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 27780,
+    "member_binding_revision": 4,
+    "output_tokens": 1332,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 443,
+    "reused_product_qa": true,
+    "session_id": "01a2327b-2334-7e91-b4be-a86593efeec1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "aea2846abb1b3e751e22e2c246a3ddac7cb10999e1822cc1fbf05e1b560712e7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": ""
+          }
+        ],
+        "identity_key": "Solix C200 DC",
+        "identity_quote": "Solix C200 DC",
+        "reason": "検証済み掲載情報はSolix C200 DCを192Whのポータブル電源として識別し、USB給電向けの製品として紹介できる。C300とは型番と容量が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": ""
+          }
+        ],
+        "identity_key": "Anker Solix C300",
+        "identity_quote": "Anker Solix C300 288 Wh Portable Power Source",
+        "reason": "検証済み掲載情報はSolix C300を288Whのポータブル電源として識別し、AC出力を備える製品として紹介できる。C200 DCとは型番と容量が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": ""
+          }
+        ],
+        "identity_key": "AFERIY Nano 100",
+        "identity_quote": "AFERIY Nano 100 Portable Power Supply",
+        "reason": "検証済み掲載情報から、USB給電向けの99.2Wh製品として紹介できる。提示された観測価格は7,910円で、価格を抑えたい切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": ""
+          }
+        ],
+        "identity_key": "Jackery Explorer 100 Plus",
+        "identity_quote": "Jackery Explorer 100 Plus Portable Power Supply",
+        "reason": "検証済み掲載情報から、USB給電向けの99.2Wh製品として紹介できる。提示された観測価格は11,925円で、価格を抑えたい切り口に合う。Jackery 2000 New V2とは系列と容量が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": ""
+          }
+        ],
+        "identity_key": "EcoFlow DELTA 3 Max",
+        "identity_quote": "EcoFlow DELTA 3 Max Portable Power Source",
+        "reason": "検証済み掲載情報から、2048Whの大容量ポータブル電源として紹介できる。提示された観測価格は109,800円で、予算に余裕があるときの切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": ""
+          }
+        ],
+        "identity_key": "Jackery 2000 New V2",
+        "identity_quote": "Jackery 2000 New V2 Portable Power Supply",
+        "reason": "検証済み掲載情報から、大容量ポータブル電源として識別できる。提示された観測価格は109,890円で、予算に余裕があるときの切り口に合う。容量値は掲載情報内に不一致があるため、記事で具体値を使う場合は確認が必要。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "検証済みの商品掲載情報から6商品の型番・系列を識別でき、同一商品の色や数量違いであることを示す証拠はない。指定された3つの紹介切り口に各2商品を配置でき、それぞれを個別に紹介できる。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
