@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-usb-hand-warmers-6-picks-87529f66f7003796",
-  "request_sha256": "87529f66f7003796e209c29a5e55deb3d40413700c1ff4374e2dc01113c60b6c",
-  "image_sha256": "660b86069bbb242836f32f6efdded09da5e818d1f22fd26e518f14aa396b253f",
-  "width": 1536,
+  "generated_at": "2026-11-30T22:04:38.083640+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-22T22:07:19.492861+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8690206265be4468c7b47ed690bca3acac803e3f71f4df7fd11634a25bb52749",
+  "member_binding_revision": 34,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T07-01-40-01a22e7a-5a97-7a81-a1f4-4f5f27f22fc1.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T22:04:38.085108+00:00",
+  "summary": "冬の通勤電車で両手にそれぞれ充電式カイロを持つ、文字のない編集写真。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22e7a-5a97-7a81-a1f4-4f5f27f22fc1",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 121088,
+    "input_tokens": 126904,
+    "output_tokens": 645,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 127549,
+    "uncached_input_tokens": 5816
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "winter commute lifestyle",
+  "visual_qa": {
+    "image_sha256": "8690206265be4468c7b47ed690bca3acac803e3f71f4df7fd11634a25bb52749",
+    "model": "gpt-6-sol",
+    "reason": "電車内で両手にカイロを持つ人物が写っており、手指や物の形に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
