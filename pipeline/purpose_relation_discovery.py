@@ -14,9 +14,13 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 ARTICLES = ROOT / 'json' / 'articles.json'
 SEED = ROOT / 'config' / 'purpose_relation_seed.json'
-DB = ROOT / 'data' / 'sellemy.db'
+PRODUCTION_ROOT = Path('/Users/kickstart/sellemy-prod-growth-20261016')
+DB = PRODUCTION_ROOT / 'data' / 'sellemy.db'
+FEATURE_SEED = PRODUCTION_ROOT / 'config' / 'purpose_features_seed.json'
 REVIEW_STATE = ROOT / 'config' / 'purpose_relation_review_state.json'
 DEFAULT_OUT = Path.home() / 'Library/Application Support/Sellemy/purpose-discovery/latest.json'
+CANDIDATE_CACHE = ROOT / 'data' / 'purpose-candidate-ranking-cache.json'
+MODEL_BATCH_SIZE = 20
 
 TOKEN_RE = re.compile(r'[a-z0-9]+', re.I)
 STOP = {'6','picks','pick','selection','top','best','for','the','and','with','of','to','in','a','an','recommendations','choices'}
@@ -104,12 +108,12 @@ def load_negative_review_state() -> dict[str,str]:
 def load_reviewed_relations(seed_relations: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Use DB as SoT for migrated Features; keep reviewed seed for unmigrated Features."""
     if not DB.is_file():
-        return [{**r, '_source': 'reviewed_seed'} for r in seed_relations]
-    conn=sqlite3.connect(DB)
+        raise FileNotFoundError(f'production Sellemy feature DB missing: {DB}')
+    conn=sqlite3.connect(f'file:{DB}?mode=ro', uri=True)
     try:
         tables={r[0] for r in conn.execute("select name from sqlite_master where type='table'")}
         if not {'features','articles','article_feature_relations'} <= tables:
-            return [{**r, '_source': 'reviewed_seed'} for r in seed_relations]
+            raise ValueError('production Sellemy feature schema incomplete')
         migrated={r[0] for r in conn.execute('select feature_id from features')}
         kept=[{**r, '_source':'reviewed_seed'} for r in seed_relations if r.get('feature_id') not in migrated]
         sql=(
@@ -128,13 +132,17 @@ def load_reviewed_relations(seed_relations: list[dict[str, Any]]) -> list[dict[s
     finally:
         conn.close()
 
-def run(*, output: Path=DEFAULT_OUT) -> dict[str,Any]:
+def run(*, output: Path=DEFAULT_OUT, article_source: Path | None = None) -> dict[str,Any]:
+    global ARTICLES
+    if article_source is not None:
+        article_source=Path(article_source).resolve()
+        if not article_source.is_file():raise FileNotFoundError("canonical Growth article projection unavailable")
+        ARTICLES=article_source
     published,source=load_articles(); by_slug={r.get('slug'):r for r in published if r.get('slug')}
     seed=json.loads(SEED.read_text(encoding='utf-8'))
     seed_relations=load_reviewed_relations(seed.get('relations',[]))
     profiles=build_feature_profiles(seed_relations,by_slug)
     negative_review=load_negative_review_state()
-    suppressed_rejected=[]
     relations=[]; seen=set()
     # Preserve reviewed baseline exactly when the article still exists.
     for rel in seed_relations:
@@ -142,47 +150,78 @@ def run(*, output: Path=DEFAULT_OUT) -> dict[str,Any]:
         item={k:rel.get(k) for k in ('feature_id','feature_title','article_id','slug','article_title','relation_type','confidence','rationale')}
         item['source']=rel.get('_source','reviewed_seed'); relations.append(item); seen.add((item['feature_id'],item['slug']))
     seed_slugs={r.get('slug') for r in seed_relations}
+    feature_seed=json.loads(FEATURE_SEED.read_text(encoding='utf-8'))
+    feature_meta={str(row.get('feature_id')):row for row in feature_seed.get('features',[]) if row.get('feature_id')}
+    feature_catalog=[]
+    for fid,p in sorted(profiles.items()):
+        meta=feature_meta.get(fid,{})
+        rels=[r for r in seed_relations if r.get('feature_id')==fid]
+        core_samples=[r.get('article_title') or r.get('slug') for r in rels if r.get('relation_type')=='core'][:6]
+        supporting_samples=[r.get('article_title') or r.get('slug') for r in rels if r.get('relation_type')=='supporting'][:4]
+        feature_catalog.append({
+            'feature_id':fid,'title':p['title'],
+            'purpose_statement':meta.get('purpose_statement'),
+            'scope_include':meta.get('scope_include'),'scope_exclude':meta.get('scope_exclude'),
+            'reviewed_core_examples':core_samples,'reviewed_supporting_examples':supporting_samples,
+        })
+    catalog_hash=hashlib.sha256(json.dumps(feature_catalog,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+    try:
+        cache=json.loads(CANDIDATE_CACHE.read_text(encoding='utf-8')) if CANDIDATE_CACHE.is_file() else {}
+    except (OSError,ValueError,TypeError):
+        cache={}
+    cached_rows=cache.get('articles',{}) if cache.get('catalog_hash')==catalog_hash else {}
+    suppressed_rejected=[]
     candidates=[]
+    pending=[]
     for slug,row in by_slug.items():
         if slug in seed_slugs: continue
         reviewed_fingerprint=negative_review.get(slug)
         if reviewed_fingerprint and reviewed_fingerprint==article_fingerprint(row):
-            suppressed_rejected.append(slug)
+            suppressed_rejected.append(slug); continue
+        fingerprint=article_fingerprint(row)
+        cached=cached_rows.get(slug)
+        if isinstance(cached,dict) and cached.get('fingerprint')==fingerprint and isinstance(cached.get('candidates'),list):
+            model_rows=[{'slug':slug,'candidates':cached['candidates']}]
+        else:
+            pending.append({'slug':slug,'fingerprint':fingerprint,'article':{k:row.get(k) for k in ('slug','title','summary','category')}})
             continue
-        bag=Counter(tokens(article_text(row)))
-        # Weight article terms with the same feature-frequency IDF used by profiles.
-        feature_count=max(1,len(profiles))
-        token_ff=Counter()
-        for fp in profiles.values():
-            for token in fp['vector']:
-                token_ff[token]+=1
-        weighted_bag=Counter()
-        for token,value in bag.items():
-            idf=math.log((feature_count+1)/(token_ff[token]+1))+1.0
-            weighted_bag[token]=value*idf
-        ranked=sorted(((cosine(weighted_bag,p['vector']),fid,p) for fid,p in profiles.items()), reverse=True)
-        top=ranked[:3]
-        best_score=top[0][0] if top else 0.0
-        second_score=top[1][0] if len(top)>1 else 0.0
-        for rank,(score,fid,p) in enumerate(top,1):
-            if score < 0.12: continue
-            # Only one clear, high-confidence winner is auto-related locally.
-            auto = rank==1 and score>=0.48 and (score-second_score)>=0.08
-            candidate={
-                'feature_id':fid,'feature_title':p['title'],'article_id':row.get('id') or row.get('article_id') or slug,
-                'slug':slug,'article_title':row.get('title') or slug,'score':round(score,4),
-                'margin_to_second':round(score-second_score,4) if rank==1 else None,
-                'candidate_state':'auto_relation' if auto else 'semantic_review',
-                'proposed_relation_type':'core' if score>=0.62 else 'supporting',
-                'rationale':'local IDF-weighted similarity from reviewed relation vocabulary',
-            }
-            candidates.append(candidate)
-            if auto and (fid,slug) not in seen:
-                relations.append({
-                    'feature_id':fid,'feature_title':p['title'],'article_id':candidate['article_id'],'slug':slug,
-                    'article_title':candidate['article_title'],'relation_type':candidate['proposed_relation_type'],
-                    'confidence':round(min(0.95,0.55+score),3),'rationale':candidate['rationale'],'source':'local_auto',
-                }); seen.add((fid,slug))
+        for model_row in model_rows:
+            for c in model_row['candidates'][:3]:
+                fid=str(c.get('feature_id') or '')
+                score=float(c.get('score') or 0)
+                relation=str(c.get('proposed_relation_type') or 'supporting')
+                if fid not in profiles or score < 0.50 or relation not in {'core','supporting'}: continue
+                candidates.append({'feature_id':fid,'feature_title':profiles[fid]['title'],'article_id':row.get('id') or row.get('article_id') or slug,
+                    'slug':slug,'article_title':row.get('title') or slug,'score':round(min(1.0,score),4),'margin_to_second':None,
+                    'candidate_state':'semantic_review','proposed_relation_type':relation,
+                    'rationale':str(c.get('rationale') or 'model semantic candidate ranking'),'candidate_source':'gpt-6-sol'})
+    model_calls=0
+    if pending:
+        from purpose_model_adapter import candidate_ranking
+        for offset in range(0,len(pending),MODEL_BATCH_SIZE):
+            batch=pending[offset:offset+MODEL_BATCH_SIZE]
+            ranking_output,metadata=candidate_ranking([x['article'] for x in batch],feature_catalog)
+            model_calls+=1
+            returned={str(x.get('slug')):x for x in ranking_output.get('articles',[]) if isinstance(x,dict)}
+            for item in batch:
+                slug=item['slug']; row=by_slug[slug]; result=returned.get(slug,{})
+                valid=[]
+                for c in (result.get('candidates') or [])[:3]:
+                    fid=str(c.get('feature_id') or '')
+                    try: score=float(c.get('score') or 0)
+                    except (TypeError,ValueError): score=0.0
+                    relation=str(c.get('proposed_relation_type') or 'supporting')
+                    if fid not in profiles or score < 0.50 or relation not in {'core','supporting'}: continue
+                    compact={'feature_id':fid,'score':round(min(1.0,score),4),'proposed_relation_type':relation,
+                             'rationale':str(c.get('rationale') or 'model semantic candidate ranking')}
+                    valid.append(compact)
+                    candidates.append({'feature_id':fid,'feature_title':profiles[fid]['title'],'article_id':row.get('id') or row.get('article_id') or slug,
+                        'slug':slug,'article_title':row.get('title') or slug,'score':compact['score'],'margin_to_second':None,
+                        'candidate_state':'semantic_review','proposed_relation_type':relation,'rationale':compact['rationale'],
+                        'candidate_source':'gpt-6-sol'})
+                cached_rows[slug]={'fingerprint':item['fingerprint'],'candidates':valid}
+        CANDIDATE_CACHE.parent.mkdir(parents=True,exist_ok=True)
+        CANDIDATE_CACHE.write_text(json.dumps({'schema':'sellemy-purpose-candidate-ranking-cache/v1','catalog_hash':catalog_hash,'articles':cached_rows},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     per_feature=[]
     feature_slugs=defaultdict(set)
     for r in relations: feature_slugs[r['feature_id']].add(r['slug'])
@@ -217,16 +256,20 @@ def run(*, output: Path=DEFAULT_OUT) -> dict[str,Any]:
 
     result={
         'schema':'sellemy-purpose-relation-discovery/v1','generated_at':datetime.now(timezone.utc).isoformat(),
-        'source_snapshot':source,'mode':'read_only_local','production_write':False,
+        'source_snapshot':source,'mode':'read_only_model_ranked','production_write':False,
         'local_processing':{
             'reviewed_seed_relations':sum(r.get('source')=='reviewed_seed' for r in relations),
             'negative_review_state_count':len(negative_review),
             'negative_review_suppressed_count':len(suppressed_rejected),
-            'auto_relations':sum(r.get('source')=='local_auto' for r in relations),
+            'auto_relations':0,
+            'candidate_ranking_provider':'codex',
+            'candidate_ranking_model':'gpt-6-sol',
+            'candidate_ranking_model_calls':model_calls,
+            'candidate_ranking_cache_hits':max(0,len(by_slug)-len(seed_slugs)-len(suppressed_rejected)-len(pending)),
             'semantic_review_candidates':sum(c['candidate_state']=='semantic_review' for c in candidates),
             'semantic_review_unique_articles':len(semantic_review_queue),
             'local_scan_reduction_percent':round((1-len(semantic_review_queue)/max(1,len(published)))*100,1),
-            'rule':'all-published local scan; reviewed baseline preserved; new articles scored against reviewed per-feature vocabulary; only ambiguous candidates require semantic review',
+            'rule':'reviewed baseline preserved; unmapped/changed articles are ranked semantically against the full existing Purpose catalog by GPT-6 Sol; ranked candidates still require independent semantic review',
         },
         'global':{
             'published_article_count':len(published),'relation_count':len(relations),'mapped_article_count':len(mapped),
@@ -249,8 +292,20 @@ def run(*, output: Path=DEFAULT_OUT) -> dict[str,Any]:
 
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--output',type=Path,default=DEFAULT_OUT); args=ap.parse_args()
-    r=run(output=args.output)
-    print(json.dumps({'source_snapshot':r['source_snapshot'],'global':r['global'],'local_processing':r['local_processing'],'output':str(args.output)},ensure_ascii=False))
+    ap=argparse.ArgumentParser(); ap.add_argument('--output',type=Path,default=DEFAULT_OUT)
+    ap.add_argument('--article-source',type=Path,default=None,help='Read current published article projection from Growth Runtime')
+    ap.add_argument('--semantic-review-output',type=Path,default=None,help='Run dedicated Semantic Review and Independent QA (read-only)')
+    args=ap.parse_args()
+    r=run(output=args.output,article_source=args.article_source)
+    result={'source_snapshot':r['source_snapshot'],'global':r['global'],'local_processing':r['local_processing'],'output':str(args.output)}
+    if args.semantic_review_output is not None:
+        from purpose_semantic_stage import review_discovery, _write
+        if args.semantic_review_output.resolve()==args.output.resolve():raise ValueError('review output cannot overwrite discovery report')
+        checked=review_discovery(r)
+        _write(args.semantic_review_output,checked)
+        result['semantic_review_output']=str(args.semantic_review_output)
+        result['semantic_review_candidates']=checked['candidate_count']
+        result['production_write']=False
+    print(json.dumps(result,ensure_ascii=False))
 
 if __name__=='__main__': main()
