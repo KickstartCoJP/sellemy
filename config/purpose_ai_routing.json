@@ -1,19 +1,61 @@
 {
   "schema": "sellemy-purpose-ai-routing/v1",
-  "api": {"enabled": false},
+  "api": {
+    "enabled": false
+  },
   "stages": {
     "semantic_review": {
       "provider": "codex",
       "codex_surface": "bu-codex-sellemy-purpose-semantic",
-      "model": "gpt-6-astra",
+      "model": "gpt-6-sol",
       "model_env": "SELLEMY_PURPOSE_SEMANTIC_CODEX_MODEL",
-      "timeout_seconds": 300
+      "timeout_seconds": 300,
+      "quality_escalation": {
+        "after_failures": 1,
+        "model": "gpt-6-sol",
+        "reason": "validated_quality_failure"
+      }
     },
     "independent_qa": {
       "provider": "codex",
       "codex_surface": "bu-codex-sellemy-purpose-qa",
-      "model": "gpt-6-astra",
+      "model": "gpt-6-sol",
       "model_env": "SELLEMY_PURPOSE_QA_CODEX_MODEL",
+      "timeout_seconds": 300,
+      "quality_escalation": {
+        "after_failures": 1,
+        "model": "gpt-6-sol",
+        "reason": "validated_quality_failure"
+      }
+    },
+    "candidate_ranking": {
+      "provider": "codex",
+      "codex_surface": "bu-codex-sellemy-purpose-semantic",
+      "model": "gpt-6-sol",
+      "model_env": "SELLEMY_PURPOSE_CANDIDATE_CODEX_MODEL",
+      "timeout_seconds": 300,
+      "quality_escalation": {
+        "after_failures": 1,
+        "model": "gpt-6-sol",
+        "reason": "validated_quality_failure"
+      }
+    },
+    "feature_editorial": {
+      "provider": "codex",
+      "codex_surface": "bu-codex-sellemy-purpose-semantic",
+      "model": "gpt-6-sol",
+      "timeout_seconds": 300
+    },
+    "feature_relation_batch": {
+      "provider": "codex",
+      "codex_surface": "bu-codex-sellemy-purpose-semantic",
+      "model": "gpt-6-sol",
+      "timeout_seconds": 300
+    },
+    "feature_relation_refinement": {
+      "provider": "codex",
+      "codex_surface": "bu-codex-sellemy-purpose-semantic",
+      "model": "gpt-6-sol",
       "timeout_seconds": 300
     }
   }

@@ -30,7 +30,7 @@ class UnitAIRouter:
             raise UnitAIRouterError(f'unsupported provider: {provider}')
         return row
 
-    def execute(self, stage: str, *, schema: dict[str, Any], prompt: str, usage_key: str = '') -> tuple[dict, dict]:
+    def execute(self, stage: str, *, schema: dict[str, Any], prompt: str, usage_key: str = '', quality_failures: int = 0) -> tuple[dict, dict]:
         row = self.stage(stage)
         provider = row['provider']
         if provider == 'openai_api':
@@ -42,8 +42,18 @@ class UnitAIRouter:
         surface = str(row.get('codex_surface') or '').strip()
         if not surface:
             raise UnitAIRouterError(f'Codex surface missing for stage: {stage}')
-        model = str(os.environ.get(str(row.get('model_env') or ''), '') or row.get('model') or 'gpt-6-astra').strip()
+        if type(quality_failures) is not int or quality_failures < 0:
+            raise UnitAIRouterError('invalid quality failure count')
+        tier = (row.get('quality_escalation') or {})
+        escalate = bool(tier and quality_failures >= int(tier.get('after_failures', 1)))
+        configured_model = tier.get('model') if escalate else row.get('model')
+        model = str(configured_model or 'gpt-6.1-sol').strip()
+        if not escalate:
+            model = str(os.environ.get(str(row.get('model_env') or ''), '') or model).strip()
         command = tuple(str(os.environ.get('SELLEMY_CODEX_COMMAND', '/opt/homebrew/bin/codex')).split())
+        # Purpose inference operates only on supplied local article/feature evidence.
+        # Disable unrelated external app MCP (including Notion OAuth) per invocation.
+        command += ('--disable', 'apps', '--config', 'mcp_servers.node_repl.enabled=false')
         try:
             value, meta = generate_persistent(
                 command, model, schema, prompt,
@@ -52,4 +62,4 @@ class UnitAIRouter:
             )
         except CodexProviderError as exc:
             raise UnitAIRouterError(str(exc)) from exc
-        return value, {'provider': 'codex', 'surface': surface, **meta}
+        return value, {'provider': 'codex', 'surface': surface, 'requested_model': model, 'quality_escalated': escalate, **meta}
