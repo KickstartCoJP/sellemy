@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-portable-induction-cooktops-6-picks-c536588c856bd022",
-  "request_sha256": "c536588c856bd02247f9aebcc3e94e41248490a7e651e1b0d42a7bae4b3c5b4e",
-  "image_sha256": "4520a4fc6ad7dcf6a84be4b3669e3c2e073ec98f9a7d05d08c87c1674b05e45b",
-  "width": 1536,
+  "generated_at": "2026-12-01T16:36:30.325232+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-25T09:37:27.275659+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "92f10ee53dfa13847e5a340942b75bca2fa6a1e0effe269225dea5318502f4cd",
+  "member_binding_revision": 39,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T01-29-21-01a23270-7a93-7331-9d81-0501d8be7b91.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T16:36:30.326634+00:00",
+  "summary": "食卓で1口IHに鍋を置く生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a23233-1134-74f1-a674-438cfb030786",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 168960,
+    "input_tokens": 173443,
+    "output_tokens": 697,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 174140,
+    "uncached_input_tokens": 4483
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "92f10ee53dfa13847e5a340942b75bca2fa6a1e0effe269225dea5318502f4cd",
+    "model": "gpt-6-sol",
+    "reason": "食卓の1口IHクッキングヒーターに鍋を置く場面で、手や腕、鍋とヒーターに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
