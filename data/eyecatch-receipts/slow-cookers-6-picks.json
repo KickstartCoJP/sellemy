@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-slow-cookers-6-picks-7e2330fdfb0d6c5f",
-  "request_sha256": "7e2330fdfb0d6c5fa8064271e3dc863c0bf5222e1b7a29e1620136f8fffa295b",
-  "image_sha256": "fa5f7343b6ae2e7c7220f7543de91d9bb4fffde94b17d29284d3873160ef5532",
-  "width": 1536,
+  "generated_at": "2026-12-01T19:52:56.191702+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-26T14:49:41.060532+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6d6fb63b8961852dcb3ff6bb92772f349f3efb9ba3d208593f1abdceb1f9b229",
+  "member_binding_revision": 41,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 57.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T04-42-26-01a23321-4024-7590-b623-5827e0b834f7.jsonl",
+      "used_percent": 43.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 57.0,
+    "roll": 95,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T19:52:56.195093+00:00",
+  "summary": "手持ちの鍋の縁に低温調理器を取り付け、水位と鍋の深さを確かめる家庭のキッチンシーン。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a23308-84fc-7043-bdee-1b111e6a88ae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 173952,
+    "input_tokens": 179787,
+    "output_tokens": 719,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 180506,
+    "uncached_input_tokens": 5835
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "6d6fb63b8961852dcb3ff6bb92772f349f3efb9ba3d208593f1abdceb1f9b229",
+    "model": "gpt-6-sol",
+    "reason": "鍋に低温調理器が取り付けられ、見えている手指や器具の形状に明らかな破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
