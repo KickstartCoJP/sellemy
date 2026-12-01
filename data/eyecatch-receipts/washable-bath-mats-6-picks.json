@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-washable-bath-mats-6-picks-8da62a5969dae8be",
-  "request_sha256": "8da62a5969dae8bee04a34cdc2d43750a72c00210af0d1b31a76e6436d8e36bd",
-  "image_sha256": "04335e3de414793159d32427bb9c38443b80c9034ea242b629044c829c74658a",
-  "width": 1536,
+  "generated_at": "2026-11-30T22:00:31.457558+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T00:35:23.371631+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ebf42e5c42f618ccfedb398ba24d209cc0d63317e407be05967f51b8e7df383f",
+  "member_binding_revision": 33,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T06-55-14-01a22e74-789a-7511-bcb0-3aa72b21c464.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 7,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-11-30T22:00:31.462432+00:00",
+  "summary": "浴室の出入口に広く敷いたバスマットと、洗濯物を干す場所が見える生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a22e74-789a-7511-bcb0-3aa72b21c464",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 187520,
+    "input_tokens": 193607,
+    "output_tokens": 774,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 194381,
+    "uncached_input_tokens": 6087
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived_in_bathroom",
+  "visual_qa": {
+    "image_sha256": "ebf42e5c42f618ccfedb398ba24d209cc0d63317e407be05967f51b8e7df383f",
+    "model": "gpt-6-sol",
+    "reason": "浴室の出入口にバスマットが敷かれ、見えている足や周囲の物に明らかな形状の異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
