@@ -1,0 +1,36 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR",
+  "instruction": "Produce an independently QA-approved Purpose feature and submit exactly to the unified CEO staging review; no unapproved publication.",
+  "implementer": "sellemy-purpose-runtime",
+  "canonical_refs": [
+    "60 特集構造",
+    "CEO 2026-12-01 Purpose completion instruction"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/cool-bedding-6-selection.html",
+    "article/dailygoods/down-comforters-6-picks.html",
+    "article/dailygoods/sleep-pillows-6-picks.html",
+    "article/dailygoods/warm-washable-mattress-pads-6-picks.html",
+    "article/gadget/electric-heated-mattress-pads-6-picks.html",
+    "article/gadget/futon-dryers-6-picks.html",
+    "change-contracts/20261201-purpose-auto-ph-sleep.json",
+    "config/purpose_features_seed.json",
+    "config/purpose_relation_seed.json",
+    "data/sellemy.db",
+    "img/themes/comfortable-sleep.png",
+    "sitemap.xml",
+    "tests/test_purpose_auto_feature_sleep.py",
+    "themes/comfortable-sleep.html",
+    "themes/index.html"
+  ],
+  "preserved_rules": [
+    "Existing published features and SEO pages unchanged except adding approved links",
+    "No unrelated BU or general runtime modifications",
+    "CEO staging approval required before publication"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_auto_feature_sleep.py"
+  ]
+}
