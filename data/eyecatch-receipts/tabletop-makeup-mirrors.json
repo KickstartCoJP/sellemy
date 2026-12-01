@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 388,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 388
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1760
-  },
-  "generated_at": "2026-10-09T08:14:02.806704+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-01T23:41:28.935000+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "6cf1b07ac2999b8bba8ffee825b21d1abdf05c3c67dd38f0f7a0f45a768e4c6a",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-tabletop-makeup-mirrors-cc741e6b6d8ed7a3",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "cc741e6b6d8ed7a30ffb8f193bf8005909012ef7089e52c1455ed76dfda32b0f",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "deded177426f0b8b7f337d3ae9c3fe0f377eaea17373c67f7cd185398a8279a0",
+  "member_binding_revision": 43,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 53.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T08-40-30-01a233fb-3453-7762-b5da-4b3a90b5f01a.jsonl",
+      "used_percent": 47.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 21,
-    "selected_route": "openai_api",
+    "remaining_percent": 53.0,
+    "roll": 73,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T08:14:02.807397+00:00",
+  "routing_recorded_at": "2026-12-01T23:41:28.936048+00:00",
+  "summary": "卓上メイクミラーの角度を整える場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a233f6-263e-73c3-90ed-611e9bc3b196",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 113152,
+    "input_tokens": 117462,
+    "output_tokens": 602,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 118064,
+    "uncached_input_tokens": 4310
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_vanity",
+  "visual_qa": {
+    "image_sha256": "deded177426f0b8b7f337d3ae9c3fe0f377eaea17373c67f7cd185398a8279a0",
+    "model": "gpt-6-sol",
+    "reason": "卓上のライト付きメイクミラーを自然に使用しており、手や鏡に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
