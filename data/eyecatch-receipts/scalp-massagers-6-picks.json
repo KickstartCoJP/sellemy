@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-scalp-massagers-6-picks-eeb24ff1ffa84421",
-  "request_sha256": "eeb24ff1ffa84421f6813df7e0b8063e680bde99709e9dd49c257d276988be83",
-  "image_sha256": "26bc83283e4af37f7063ae28b172e9b28897feb1b22cf42ca4cda89fd9766cd8",
-  "width": 1536,
+  "generated_at": "2026-12-01T19:06:25.261082+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T09:40:02.348416+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "856aa5ed0e2c17cdc418888dfae6d6248f55ee881c1abe68c814c03aec662d93",
+  "member_binding_revision": 40,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 58.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T03-54-08-01a232f5-069b-7f51-a3fc-21fa90a93066.jsonl",
+      "used_percent": 42.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 58.0,
+    "roll": 15,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T19:06:25.262240+00:00",
+  "summary": "洗髪後、洗面台で頭皮ブラシを使う一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a23285-a21e-7822-b367-4ae4a3108f95",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 189824,
+    "input_tokens": 195737,
+    "output_tokens": 593,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 196330,
+    "uncached_input_tokens": 5913
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial bathroom lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "856aa5ed0e2c17cdc418888dfae6d6248f55ee881c1abe68c814c03aec662d93",
+    "model": "gpt-6-sol",
+    "reason": "洗髪後の髪に頭皮ブラシを当てる人物が写っており、手や腕に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
