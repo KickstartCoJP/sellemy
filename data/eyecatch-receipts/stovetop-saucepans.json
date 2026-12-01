@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 378,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 378
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1750
-  },
-  "generated_at": "2026-10-09T06:53:40.473792+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-01T22:13:45.386856+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "47c3073ab286c95d027fc9e1f19d5eb88eaa321d0594636244f3c492ae47cb29",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-stovetop-saucepans-e44dd5c8950ce0eb",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "e44dd5c8950ce0ebf1bf4fe2c117803147cdb5b7ac592857558b6eb7f1b67fb2",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "60d9680a08592685119964b8caf4f54c537745bf5e2949998ffed093a5b1619f",
+  "member_binding_revision": 42,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 55.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T07-07-47-01a233a6-512f-7b01-b532-85f47968b5d0.jsonl",
+      "used_percent": 45.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 25,
-    "selected_route": "openai_api",
+    "remaining_percent": 55.0,
+    "roll": 20,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T06:53:40.474457+00:00",
+  "routing_recorded_at": "2026-12-01T22:13:45.388344+00:00",
+  "summary": "家庭のキッチンで片手鍋から器へ汁物を注ぐ直前の場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a23397-790d-7af3-9a9a-2fbb8d3955cb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 125696,
+    "input_tokens": 131599,
+    "output_tokens": 643,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 132242,
+    "uncached_input_tokens": 5903
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "60d9680a08592685119964b8caf4f54c537745bf5e2949998ffed093a5b1619f",
+    "model": "gpt-6-sol",
+    "reason": "片手鍋を持つ手と鍋に明らかな形状の異常はなく、記事の主題にも合っている。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
