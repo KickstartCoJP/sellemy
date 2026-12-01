@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-action-cameras-6-picks-e0fc5b5119e7d93b",
-  "request_sha256": "e0fc5b5119e7d93b5d17d3adf5e9d93498748497e078b3f60e4c07c659c442fd",
-  "image_sha256": "d86d00bc117690b86e2c470327b7b4706a154cf4be7c07307b32b81c479a763d",
-  "width": 1536,
+  "generated_at": "2026-12-01T04:52:36.791570+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T11:36:03.985867+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6276d7636eaedfddd325ad107ef75d0c9454bc604b6b072da4729d50d726a4dc",
+  "member_binding_revision": 36,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T13-50-32-01a22ff0-adc9-77a1-98cd-1beea76ee6c6.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T04:52:36.793074+00:00",
+  "summary": "水辺の道で自転車にアクションカメラを取り付ける一場面。画像内容とPNG形式、1536x1024を確認済み。",
+  "thread_id": "01a22fc8-1cae-73c2-bf29-bacb6e2a75c9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 199296,
+    "input_tokens": 228131,
+    "output_tokens": 724,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 228855,
+    "uncached_input_tokens": 28835
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "outdoor gadget lifestyle",
+  "visual_qa": {
+    "image_sha256": "6276d7636eaedfddd325ad107ef75d0c9454bc604b6b072da4729d50d726a4dc",
+    "model": "gpt-6-sol",
+    "reason": "自転車のハンドルにアクションカメラを取り付けている場面で、手や機材に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
