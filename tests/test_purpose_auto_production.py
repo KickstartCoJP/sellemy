@@ -158,3 +158,12 @@ def test_scheduler_runs_production_without_legacy_task_bridge(monkeypatch,tmp_pa
     assert result['status']=='submitted'
     assert result['publish_tick']['status']=='unified_ceo_github_promotion_only'
     assert result['job']['feature_id']=='PH-SLEEP'
+
+
+def test_production_tick_uses_exclusive_lock(monkeypatch,tmp_path):
+    setup(tmp_path,monkeypatch)
+    sequence=[]
+    monkeypatch.setattr(auto.fcntl,'flock',lambda fileno,operation:sequence.append(operation))
+    monkeypatch.setattr(auto,'_tick_locked',lambda:{'status':'tested'})
+    assert auto.tick()=={'status':'tested'}
+    assert sequence==[auto.fcntl.LOCK_EX,auto.fcntl.LOCK_UN]
