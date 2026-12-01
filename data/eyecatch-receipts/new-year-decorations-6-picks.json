@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-new-year-decorations-6-picks-c5f828d083857535",
-  "request_sha256": "c5f828d083857535a1af80acfc07acded033500ebb961045271e4ad8aae0d31f",
-  "image_sha256": "5d1008bafa0aec3fa9c74cf137edf5c91263f91a1298b5a2f11b2a3683a3fd5b",
-  "width": 1536,
+  "generated_at": "2026-12-01T12:02:46.128436+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T05:53:20.793108+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cab5692ce68fcabe41a8c3c17acf6df04427a9e6e498f904452200629ba3d5c6",
+  "member_binding_revision": 38,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 67.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T20-39-30-01a23167-19df-74b2-9e7b-10d77f855367.jsonl",
+      "used_percent": 33.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 67.0,
+    "roll": 73,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T12:02:46.129941+00:00",
+  "summary": "住まいの玄関で正月飾りを掛ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a23129-0af1-7d61-83b6-9dc48b64d663",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 158720,
+    "input_tokens": 164821,
+    "output_tokens": 719,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 165540,
+    "uncached_input_tokens": 6101
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "entryway lifestyle",
+  "visual_qa": {
+    "image_sha256": "cab5692ce68fcabe41a8c3c17acf6df04427a9e6e498f904452200629ba3d5c6",
+    "model": "gpt-6-sol",
+    "reason": "玄関に正月飾りを掛ける場面が記事の題名と一致し、手指や腕、飾りに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
