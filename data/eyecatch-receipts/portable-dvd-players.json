@@ -1,25 +1,55 @@
 {
+  "generated_at": "2026-12-01T16:12:57.675323+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
-  "role_id": "bu-codex-sellemy-designer",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
-  "member_binding_revision": 6,
-  "model": "gpt-6-astra",
-  "visual_family": "Product Portrait",
-  "summary": "夕方のリビングに画面付きDVDプレーヤーとディスクを置いた単一シーン。画面、ディスク収納部、電源接続を表現。ファイルの存在、PNG形式、1536×1024を検証済み。",
-  "image_sha256": "846dbf541c98554583cd1dbd40bedb6a0d9045353e0020ced74553154c3ca9f5",
-  "width": 1536,
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-07T09:32:55.572145+00:00",
-  "token_usage_source": "codex_rollout.turn_token_usage",
   "image_generation_internal_usage_exposed": false,
+  "image_sha256": "908e0d69ad3183b615dba31ce75e3020d3895e77bac54f20105fefa04568c7e5",
+  "member_binding_revision": 39,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T00-57-15-01a23253-1632-7030-93b0-b47b153c5217.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 70,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T16:12:57.676487+00:00",
+  "summary": "画面付きDVDプレーヤーにディスクを入れる直前の生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a23233-1134-74f1-a674-438cfb030786",
   "token_usage": {
-    "input_tokens": 16763150,
-    "cached_input_tokens": 16145408,
     "cache_write_input_tokens": 0,
-    "uncached_input_tokens": 617742,
-    "output_tokens": 29594,
-    "reasoning_output_tokens": 54,
-    "total_tokens": 16792744
-  }
+    "cached_input_tokens": 147200,
+    "input_tokens": 151828,
+    "output_tokens": 714,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 152542,
+    "uncached_input_tokens": 4628
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "908e0d69ad3183b615dba31ce75e3020d3895e77bac54f20105fefa04568c7e5",
+    "model": "gpt-6-sol",
+    "reason": "画面付きDVDプレーヤーにディスクを入れる場面で、手や機器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
