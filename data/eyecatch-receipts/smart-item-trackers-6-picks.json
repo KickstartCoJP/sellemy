@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-smart-item-trackers-6-picks-ed512084224c0376",
-  "request_sha256": "ed512084224c03763db7549566ef6c4c89f558a40afe932d3f1830807686a544",
-  "image_sha256": "6b3d769493a10baa1a11fb7679b9d01a57988f6c97bc36bf07fe9ebdcfa04e90",
-  "width": 1536,
+  "generated_at": "2026-12-01T20:15:41.281605+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-27T03:33:22.133312+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8134c039c877f2215294bcba977b52e45edf149a60a1f6fa7f3155e214ed0bb2",
+  "member_binding_revision": 41,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 57.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T05-14-10-01a2333e-4df7-7e10-9ffb-b0d3c524a5bf.jsonl",
+      "used_percent": 43.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 57.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T20:15:41.283028+00:00",
+  "summary": "玄関で鍵にスマートタグを付け、スマートフォンを確認する生活シーン。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a23308-84fc-7043-bdee-1b111e6a88ae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 203776,
+    "input_tokens": 209982,
+    "output_tokens": 694,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 210676,
+    "uncached_input_tokens": 6206
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "8134c039c877f2215294bcba977b52e45edf149a60a1f6fa7f3155e214ed0bb2",
+    "model": "gpt-6-sol",
+    "reason": "スマートタグ付きの鍵とスマートフォンが写っており、明らかな手指の異常や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
