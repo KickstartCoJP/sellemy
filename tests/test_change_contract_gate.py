@@ -100,6 +100,33 @@ class ChangeContractGateTests(unittest.TestCase):
         with patch.object(gate, 'changed_paths', return_value=changed), patch.object(gate, 'git', side_effect=git):
             self.assertEqual(gate.check('old', 'new', destination='refs/heads/pr'), [])
 
+    def test_purpose_content_seed_updates_are_feature_scoped(self):
+        fid, slug = 'PH-MAKEUP', 'enjoy-makeup'
+        articles = {f'article/beauty/article-{i}.html' for i in range(6)}
+        feature_path='config/purpose_features_seed.json'
+        relation_path='config/purpose_relation_seed.json'
+        paths=articles|{f'themes/{slug}.html','themes/index.html','sitemap.xml','data/sellemy.db',
+                        feature_path,relation_path,f'img/themes/{slug}.png',f'data/feature-eyecatch-receipts/{slug}.json'}
+        other={'feature_id':'PH-OTHER','slug':'other','lifecycle_status':'published'}
+        feature={'feature_id':fid,'slug':slug,'lifecycle_status':'published'}
+        relations=[{'feature_id':fid,'slug':f'article-{i}','relation_type':'core'} for i in range(6)]
+        old_features=[other];new_features=[other,feature]
+        def git(*args):
+            if args[:2]==('log','--format=%s'):return gate.PURPOSE_PREFIX+fid
+            target=args[1]
+            if target.endswith(feature_path):return json.dumps({'features':old_features if target.startswith('old:') else new_features})
+            if target.endswith(relation_path):return json.dumps({'relations':[] if target.startswith('old:') else relations})
+            if target==f'new:themes/{slug}.html':return f'<link rel="canonical" href="https://www.sellemy.jp/themes/{slug}.html">'
+            if target=='new:sitemap.xml':return f'<loc>https://www.sellemy.jp/themes/{slug}.html</loc>'
+            return f'<a href="/themes/{slug}.html">link</a>'
+        with patch.object(gate,'git',side_effect=git):
+            self.assertTrue(gate.is_purpose_publication_only(paths,'old','new'))
+            self.assertFalse(gate.is_purpose_publication_only(paths|{'pipeline/code.py'},'old','new'))
+            self.assertFalse(gate.is_purpose_publication_only(paths|{'img/themes/other.png'},'old','new'))
+            self.assertFalse(gate.is_purpose_publication_only(paths|{'css/style.css'},'old','new'))
+            new_features[0]={'feature_id':'PH-OTHER','slug':'changed'}
+            self.assertFalse(gate.is_purpose_publication_only(paths,'old','new'))
+
     def test_purpose_publication_with_unrelated_file_is_rejected(self):
         feature_id, slug = 'PH-GROOMING', 'grooming-routine'
         articles = {f'article/beauty/article-{i}.html' for i in range(6)}
