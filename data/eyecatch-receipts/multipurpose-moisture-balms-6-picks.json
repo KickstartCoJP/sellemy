@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-multipurpose-moisture-balms-6-picks-3924021996f8a0a5",
-  "request_sha256": "3924021996f8a0a50499d099ac8f2302ae10309a13d3d8b996c709165ea23add",
-  "image_sha256": "c44608f2e13f17845bd24bfa622d5a310ef18b953dc90c20690bf5ff8fae5cb5",
-  "width": 1536,
+  "generated_at": "2026-12-01T10:32:45.982741+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-02T03:03:24.002418+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1ec5c589befeb4a673f9b2abe5ba694987bcee1f250ca88e75419679546e31d9",
+  "member_binding_revision": 38,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T19-22-50-01a23120-e8b9-73f1-830f-64a8df0b3e15.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 2,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T10:32:45.984817+00:00",
+  "summary": "保湿バームを手に取り、使いたい部位を考える洗面台の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a23129-0af1-7d61-83b6-9dc48b64d663",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 126464,
+    "input_tokens": 155514,
+    "output_tokens": 942,
+    "reasoning_output_tokens": 85,
+    "total_tokens": 156456,
+    "uncached_input_tokens": 29050
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "1ec5c589befeb4a673f9b2abe5ba694987bcee1f250ca88e75419679546e31d9",
+    "model": "gpt-6-sol",
+    "reason": "女性が保湿バームを手に持っており、手指や鏡像に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
