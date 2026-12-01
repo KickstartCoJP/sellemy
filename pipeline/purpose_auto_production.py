@@ -404,6 +404,15 @@ def _tick_locked()->dict:
         state=json.loads(p.read_text())
         if state.get('step')=='submitted' and state['feature_id'] in published_features():
             return verify_published(state['feature_id'],state)
+    # Feature releases modify the same DB, sitemap and feature index. Never stage
+    # another feature against an unmerged baseline while one awaits CEO review.
+    pending=[]
+    for file in sorted(STATES.glob('PH-*.json')) if STATES.is_dir() else []:
+        prior=json.loads(file.read_text())
+        if prior.get('step')=='submitted' and prior.get('feature_id') not in published_features():
+            pending.append({'feature_id':prior['feature_id'],'pr_number':prior.get('pr_number')})
+    if pending:
+        return {'status':'awaiting_prior_ceo_feature_release','pending_reviews':pending}
     articles=_articles()
     fid,seed_rows=choose_feature(articles)
     if not fid:return {'status':'no_ready_feature','production_features':len(published_features())}

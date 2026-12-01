@@ -186,3 +186,12 @@ def test_authenticated_release_readback_is_required_for_completion(monkeypatch,t
     assert result['step']=='published_and_verified'
     assert result['live_url']=='https://www.sellemy.jp/themes/enjoy-makeup.html'
     assert auto._load('PH-MAKEUP')['step']=='published_and_verified'
+
+
+def test_another_feature_cannot_stage_against_unapproved_binary_db(monkeypatch,tmp_path):
+    setup(tmp_path,monkeypatch)
+    auto._save('PH-MAKEUP',{'feature_id':'PH-MAKEUP','step':'submitted','pr_number':306})
+    monkeypatch.setattr(auto,'_articles',lambda: (_ for _ in ()).throw(AssertionError('must wait before other production')))
+    result=auto.tick()
+    assert result['status']=='awaiting_prior_ceo_feature_release'
+    assert result['pending_reviews']==[{'feature_id':'PH-MAKEUP','pr_number':306}]
