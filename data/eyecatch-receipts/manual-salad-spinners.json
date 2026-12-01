@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 345,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 345
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1717
-  },
-  "generated_at": "2026-10-09T13:09:37.892941+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-01T04:09:06.170623+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "0364be0cd6dea3a65fac43f182605936633fdd59688b872d554703708b831691",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-manual-salad-spinners-cef16bf7d362aa81",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "cef16bf7d362aa81b2e4bb254e0f441c0215d37738866a2f75c2f2d67f34077d",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "241611e418de90089a5c4e561862ae78ac0f5112dfd02b398d5d286e546eb416",
+  "member_binding_revision": 36,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 22.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/09/28/rollout-2026-09-28T18-23-07-01a0e753-400f-7742-addc-09e42523b98c.jsonl",
-      "used_percent": 78.0,
+      "remaining_percent": 77.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T13-06-55-01a22fc8-c0bf-7061-8188-c2fcc2be3dd9.jsonl",
+      "used_percent": 23.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 22.0,
-    "roll": 5,
-    "selected_route": "openai_api",
+    "remaining_percent": 77.0,
+    "roll": 32,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T13:09:37.893691+00:00",
+  "routing_recorded_at": "2026-12-01T04:09:06.171786+00:00",
+  "summary": "Manual salad spinner in a lived-in kitchen; verified PNG, 1536x1024.",
+  "thread_id": "01a22fc8-1cae-73c2-bf29-bacb6e2a75c9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 114176,
+    "input_tokens": 118584,
+    "output_tokens": 649,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 119233,
+    "uncached_input_tokens": 4408
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen lifestyle",
+  "visual_qa": {
+    "image_sha256": "241611e418de90089a5c4e561862ae78ac0f5112dfd02b398d5d286e546eb416",
+    "model": "gpt-6-sol",
+    "reason": "手と指に明らかな形状の破綻はなく、サラダスピナーで野菜の水切りをする場面が記事内容に合っている。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
