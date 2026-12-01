@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-moisturizing-emulsions-for-autumn-6-picks-2e49f1f57e900e0f",
-  "request_sha256": "2e49f1f57e900e0f89ec3a607261352f47faf5e6e2afff866f02161596ddc589",
-  "image_sha256": "03ca74edfe07b0885f42ad27142ddfcf3c35d0a3b6a326b7c97ba94fe79e5487",
-  "width": 1536,
+  "generated_at": "2026-12-01T09:53:37.756725+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T18:39:54.450442+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "eb3728625f5f00c50f41d3b2e055097ab3e683b46391a84a9ac38359a0d1043a",
+  "member_binding_revision": 37,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/01/rollout-2026-12-01T18-42-16-01a230fb-c735-72a3-b482-abafc161e40d.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 43,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-01T09:53:37.759487+00:00",
+  "summary": "秋の洗面台で乳液を手に取る一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a23020-a3b3-7932-af16-185983b562ef",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 151040,
+    "input_tokens": 191774,
+    "output_tokens": 740,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 192514,
+    "uncached_input_tokens": 40734
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial skincare",
+  "visual_qa": {
+    "image_sha256": "eb3728625f5f00c50f41d3b2e055097ab3e683b46391a84a9ac38359a0d1043a",
+    "model": "gpt-6-sol",
+    "reason": "乳液を手のひらに出す場面が記事の題名に合っており、手指や容器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
