@@ -1,0 +1,36 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR",
+  "instruction": "Fix the entire 14-item Purpose discovery-to-CEO-review staging workflow, including selected feature quality/revision handling, editorial design, staging build, independent rendered QA, one CEO approval path, idempotence, and live verification; no unrelated changes or unauthorized release.",
+  "implementer": "sellemy-purpose-runtime on authorized Mac Studio v2",
+  "canonical_refs": [
+    "60 特集構造",
+    "CEO 2026-12-01 full Purpose repair instruction"
+  ],
+  "allowed_paths": [
+    "change-contracts/20261201-purpose-full-e2e-runtime.json",
+    "config/purpose_ai_routing.json",
+    "pipeline/purpose_auto_production.py",
+    "pipeline/purpose_model_adapter.py",
+    "pipeline/purpose_regular_ops_tick.py",
+    "pipeline/purpose_relation_discovery.py",
+    "pipeline/unit_ai_router.py",
+    "tests/test_purpose_auto_production.py",
+    "tests/test_purpose_deployed_source_of_truth.py",
+    "tests/test_purpose_negative_review_recovery.py",
+    "tests/test_purpose_no_external_apps.py"
+  ],
+  "preserved_rules": [
+    "BU-002 Purpose pipeline only; no changes to other BU or general content workflow",
+    "Authenticated unified CEO review alone authorizes production release",
+    "No production DB/site writes during production planning or staging",
+    "No weakening of independent QA or SEO gates"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_auto_production.py",
+    "tests/test_purpose_negative_review_recovery.py",
+    "tests/test_purpose_deployed_source_of_truth.py",
+    "tests/test_purpose_no_external_apps.py"
+  ]
+}
