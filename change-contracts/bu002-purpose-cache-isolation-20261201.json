@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "ChatGPT COO / 2026-12-01 / Sentinel_c3e2edee81308191a67d5dedcc1c0e4d",
+  "instruction": "Fix the #308 ranking-cache regression: keep generated candidate-ranking data outside the Git worktree used for standard article publishing. No release-gate, feature-decision or article change.",
+  "implementer": "COO direct isolated maintenance staging; no Codex",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3e967ec6a100819aa4b2ebdb6e459706"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-purpose-cache-isolation-20261201.json",
+    "pipeline/purpose_relation_discovery.py",
+    "tests/test_purpose_candidate_cache_isolation.py"
+  ],
+  "preserved_rules": [
+    "Untracked or modified files still stop publication.",
+    "Preserve candidate ranking/cache schema, invalidation, and feature review behavior.",
+    "No change to article content, approvals, scheduling, or shared review routing."
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_candidate_cache_isolation.py"
+  ]
+}
