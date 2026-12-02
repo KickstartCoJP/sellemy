@@ -1,25 +1,55 @@
 {
+  "generated_at": "2026-12-02T00:22:22.546362+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
-  "role_id": "bu-codex-sellemy-designer",
-  "thread_id": "01a115db-36c8-7ee3-b68c-60e65e47e9af",
-  "member_binding_revision": 7,
-  "model": "gpt-6-astra",
-  "visual_family": "Close-up Task-focused Lifestyle",
-  "summary": "デジタルキッチンスケールでオートミールを量る自然な調理場面。単一シーンで表示部と容器の関係を明確化。PNG形式・1536×1024と画像内容を検証済み。",
-  "image_sha256": "6549e8538d1ce22ba9cd4e73360fc1815e356d9148c359771c96d4b8a548e0bd",
-  "width": 1536,
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-07T10:20:48.235861+00:00",
-  "token_usage_source": "codex_rollout.turn_token_usage",
   "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5ec28310928d86f097855181d136142248edc6015624c525ed57a48d36c18ae6",
+  "member_binding_revision": 43,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 52.0,
+      "resets_at": 1796640348,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T09-12-16-01a23418-48da-7c33-ac15-ff34d5de3620.jsonl",
+      "used_percent": 48.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 52.0,
+    "roll": 11,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-02T00:22:22.547524+00:00",
+  "summary": "キッチンスケールに器を載せ、材料を量る準備をする場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a233f6-263e-73c3-90ed-611e9bc3b196",
   "token_usage": {
-    "input_tokens": 103248,
-    "cached_input_tokens": 91648,
     "cache_write_input_tokens": 0,
-    "uncached_input_tokens": 11600,
-    "output_tokens": 852,
+    "cached_input_tokens": 129024,
+    "input_tokens": 133198,
+    "output_tokens": 615,
     "reasoning_output_tokens": 0,
-    "total_tokens": 104100
-  }
+    "total_tokens": 133813,
+    "uncached_input_tokens": 4174
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_kitchen",
+  "visual_qa": {
+    "image_sha256": "5ec28310928d86f097855181d136142248edc6015624c525ed57a48d36c18ae6",
+    "model": "gpt-6-sol",
+    "reason": "キッチンスケールで粉を量る場面が写っており、手指や物体に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
