@@ -480,15 +480,6 @@ def _rotate_context(command: tuple[str, ...], model: str, root: Path, surface_ke
         if not _context_rotation_due(root, surface_key, fresh['current_url']):
             return {}
 
-        control_before = _read_context_control(root)
-        row_before = dict((control_before.get('surfaces') or {}).get(surface_key) or {})
-        hard_exceeded = bool(row_before.get('hard_threshold_exceeded'))
-        brief_usage = {}
-        if not hard_exceeded:
-            brief_usage = _refresh_brief(
-                command, model, fresh['current_url'], root, brief_path,
-                timeout=timeout, surface_key=surface_key,
-            )
         archive = _archive_context(
             root, surface_key, fresh['current_url'], fresh, state_path, brief_path
         )
@@ -501,12 +492,6 @@ def _rotate_context(command: tuple[str, ...], model: str, root: Path, surface_ke
         readback = _member_binding(surface_key)
         if readback['current_url'] != new_thread:
             raise CodexProviderError('Canonical Codex binding rotation read-back mismatch')
-        if brief_usage:
-            _append_usage(
-                root, surface_key, stage='brief_refresh', model=model,
-                session_id=fresh['current_url'], session_turn=int((_read_state(state_path).get('turns') or 0)) + 1,
-                usage=brief_usage,
-            )
         _append_usage(
             root, surface_key, stage='context_seed', model=model,
             session_id=new_thread, session_turn=0, usage=seed_usage,
@@ -541,7 +526,6 @@ def _rotate_context(command: tuple[str, ...], model: str, root: Path, surface_ke
             **rotated,
             'archive_path': str(archive),
             'seed_usage': seed_usage,
-            'brief_usage': brief_usage,
         }
 
 
@@ -877,47 +861,6 @@ def _parse_output(path: Path) -> dict:
     return value
 
 
-def _refresh_brief(command: tuple[str, ...], model: str, session_id: str, root: Path,
-                   brief_path: Path, *, timeout: int, surface_key: str) -> dict:
-    schema = {
-        'type': 'object', 'additionalProperties': False, 'required': ['learned'],
-        'properties': {'learned': {'type': 'string'}},
-    }
-    with tempfile.TemporaryDirectory(prefix='sellemy-codex-brief-') as directory:
-        schema_path = Path(directory) / 'schema.json'
-        output_path = Path(directory) / 'response.json'
-        schema_path.write_text(json.dumps(_strict_schema(schema), ensure_ascii=False), encoding='utf-8')
-        guidance = (
-            'Prefer reusable visual-generation patterns that improved article specificity, brand fit, composition diversity, '
-            'first-pass success, retry reduction, or token efficiency. Exclude canon rules already represented in the brief. '
-            if surface_key == DESIGNER_SURFACE else
-            'Prefer concrete writing/planning patterns that improved QA pass rate, factuality, distinctness, or token efficiency. '
-        )
-        prompt = (
-            'Before this Sellemy Codex session is rotated, compress only durable useful learnings from this session. '
-            'Return JSON {"learned":"..."}. Keep it concise (max about 1200 Japanese characters), deduplicate prior points, '
-            'exclude transient product/task details, IDs, timestamps, and fixed canon rules. ' + guidance +
-            'If there is no durable new learning, preserve the current Learned section meaning without adding filler.\n\n'
-            'CURRENT_BRIEF:\n' + brief_path.read_text(encoding='utf-8')
-        )
-        effort = os.environ.get('SELLEMY_CODEX_REASONING_EFFORT', 'low').strip() or 'low'
-        queue_prompt = prompt + '\n\nReturn one raw JSON object only, no Markdown. OUTPUT_SCHEMA:\n' + json.dumps(_strict_schema(schema), ensure_ascii=False)
-        final, usage = _queue_turn(command, model, session_id, root, queue_prompt, timeout=timeout, effort=effort)
-        value = _json_object(final)
-        _validate_required_shape(value, _strict_schema(schema))
-        learned = value.get('learned')
-        if not isinstance(learned, str):
-            raise CodexProviderError('Codex brief refresh returned no learned text')
-        learned = learned.strip()
-        if len(learned) > 1200:
-            raise CodexProviderError('Codex brief refresh exceeded compactness limit')
-        if surface_key == DESIGNER_SURFACE:
-            _update_designer_brief(brief_path, learned)
-        else:
-            _update_standard_brief(brief_path, learned)
-        return usage
-
-
 def generate_isolated(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
                       timeout: int, root: Path, surface_key: str, stage: str = '',
                       usage_key: str = '') -> tuple[dict, dict]:
@@ -992,8 +935,8 @@ def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prom
     """Generate on the Codex thread currently bound to a canonical BU-002 Member.
 
     Member canon is authoritative for thread identity. Local state only remembers the
-    previous binding and turn count so that a changed Member binding can harvest the
-    outgoing thread into the compact brief before the new thread does any work.
+    previous binding and turn count for production usage tracking. Brief maintenance
+    never triggers a Codex turn.
     """
     if not command or not model:
         raise CodexProviderError('Codex command or model is missing')
@@ -1022,22 +965,6 @@ def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prom
     previous_session = state.get('session_id') if isinstance(state.get('session_id'), str) else None
     turns = int(state.get('turns') or 0) if previous_session == session_id else 0
     binding_changed = bool(previous_session and previous_session != session_id)
-    brief_refreshed = bool(context_rotation)
-
-    if binding_changed:
-        brief_usage = _refresh_brief(command, model, previous_session, root, brief_path, timeout=timeout, surface_key=surface_key)
-        _append_usage(root, surface_key, stage='brief_refresh', model=model, session_id=previous_session,
-                      session_turn=int(state.get('turns') or 0) + 1, usage=brief_usage)
-        brief_refreshed = True
-
-    checkpoint = max_turns or int(os.environ.get('SELLEMY_CODEX_BRIEF_CHECKPOINT_TURNS', '10'))
-    if not binding_changed and previous_session == session_id and turns >= checkpoint:
-        brief_usage = _refresh_brief(command, model, session_id, root, brief_path, timeout=timeout, surface_key=surface_key)
-        _append_usage(root, surface_key, stage='brief_refresh', model=model, session_id=session_id,
-                      session_turn=turns + 1, usage=brief_usage)
-        brief_refreshed = True
-        turns = 0
-
     canon_bridge = _canon_bridge(root, surface_key)
     if not canon_bridge.is_file():
         raise CodexProviderError('Sellemy Codex canon bootstrap is missing')
@@ -1078,7 +1005,7 @@ def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prom
         'surface': surface_key, 'session_id': session_id, 'session_turn': turns,
         'member_binding_revision': binding['binding_revision'],
         'member_binding_changed': binding_changed, 'reasoning_effort': effort,
-        'brief_refreshed': brief_refreshed, 'brief_path': str(brief_path),
+        'brief_refreshed': False, 'brief_path': str(brief_path),
         'context_rotation': context_rotation, 'context_rollback': context_rollback,
         'context_state': context_state, **usage,
     }

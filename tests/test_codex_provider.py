@@ -206,7 +206,7 @@ class CodexProviderTests(unittest.TestCase):
             self.assertEqual(meta2['session_turn'], 2)
             self.assertEqual([x[0] for x in calls], [binding['current_url'], binding['current_url']])
 
-    def test_member_binding_change_refreshes_old_thread_before_new_work(self):
+    def test_member_binding_change_does_not_call_old_thread_for_brief(self):
         schema = {'type': 'object', 'properties': {'ok': {'type': 'boolean'}}}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -217,7 +217,6 @@ class CodexProviderTests(unittest.TestCase):
             calls = []
             responses = iter([
                 ('{"ok": true}', {}),
-                ('{"learned":"比較軸ごとの差を先に整理すると説明の重複が減る。"}', {}),
                 ('{"ok": true}', {}),
             ])
             def fake_queue(command, model, thread_id, root_arg, prompt, **kwargs):
@@ -228,12 +227,12 @@ class CodexProviderTests(unittest.TestCase):
                 codex_provider.generate_persistent(('/bin/codex',), require_codex_settings('bu-codex-sellemy-writer', 'writer')[0], schema, 'first', timeout=30, root=root, surface_key='bu-codex-sellemy-writer')
                 _, meta = codex_provider.generate_persistent(('/bin/codex',), require_codex_settings('bu-codex-sellemy-writer', 'writer')[0], schema, 'second', timeout=30, root=root, surface_key='bu-codex-sellemy-writer')
             self.assertTrue(meta['member_binding_changed'])
-            self.assertTrue(meta['brief_refreshed'])
+            self.assertFalse(meta['brief_refreshed'])
             self.assertEqual(meta['session_id'], bindings[1]['current_url'])
-            self.assertEqual(calls, [bindings[0]['current_url'], bindings[0]['current_url'], bindings[1]['current_url']])
-            self.assertIn('比較軸ごとの差を先に整理', (root / '.runtime/sellemy-codex/brief.md').read_text())
+            self.assertEqual(calls, [bindings[0]['current_url'], bindings[1]['current_url']])
+            self.assertNotIn('比較軸ごとの差を先に整理', (root / '.runtime/sellemy-codex/brief.md').read_text())
 
-    def test_writer_checkpoint_rotates_instead_of_reusing_article_history(self):
+    def test_writer_context_threshold_rotates_without_refreshing_brief(self):
         schema = {'type': 'object', 'properties': {'ok': {'type': 'boolean'}}}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -243,7 +242,7 @@ class CodexProviderTests(unittest.TestCase):
             calls = []
             def fake_queue(command, model, thread_id, root_arg, prompt, **kwargs):
                 calls.append(thread_id)
-                return ('{"ok":true}', {})
+                return ('{"ok":true}', {'input_tokens': 10**8} if thread_id == first['current_url'] else {})
             def fake_rotate(command, model, root_arg, surface_key, binding, state_path, brief_path, **kwargs):
                 self.assertTrue(codex_provider._context_rotation_due(root, surface_key, first['current_url']))
                 member['binding'] = second
@@ -251,17 +250,15 @@ class CodexProviderTests(unittest.TestCase):
                 return {'rotated': True}
             with patch.object(codex_provider, '_member_binding', side_effect=lambda surface: member['binding']), \
                  patch.object(codex_provider, '_queue_turn', side_effect=fake_queue), \
-                 patch.object(codex_provider, '_rotate_context', side_effect=fake_rotate) as rotate, \
-                 patch.object(codex_provider, '_refresh_brief') as refresh:
+                 patch.object(codex_provider, '_rotate_context', side_effect=fake_rotate) as rotate:
                 codex_provider.generate_persistent(('/bin/codex',), require_codex_settings('bu-codex-sellemy-writer', 'writer')[0], schema, 'first', timeout=30, root=root, surface_key='bu-codex-sellemy-writer', max_turns=1)
                 _, meta = codex_provider.generate_persistent(('/bin/codex',), require_codex_settings('bu-codex-sellemy-writer', 'writer')[0], schema, 'second', timeout=30, root=root, surface_key='bu-codex-sellemy-writer', max_turns=1)
             self.assertEqual(rotate.call_count, 1)
-            refresh.assert_not_called()
             self.assertEqual(calls, [first['current_url'], second['current_url']])
             self.assertEqual(meta['session_id'], second['current_url'])
-            self.assertTrue(meta['brief_refreshed'])
+            self.assertFalse(meta['brief_refreshed'])
 
-    def test_brief_checkpoint_does_not_change_member_thread(self):
+    def test_former_brief_checkpoint_makes_no_extra_turn(self):
         schema = {'type': 'object', 'properties': {'ok': {'type': 'boolean'}}}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -269,7 +266,6 @@ class CodexProviderTests(unittest.TestCase):
             calls = []
             responses = iter([
                 ('{"ok": true}', {}),
-                ('{"learned":"差分だけを具体化する。"}', {}),
                 ('{"ok": true}', {}),
             ])
             def fake_queue(command, model, thread_id, root_arg, prompt, **kwargs):
@@ -280,9 +276,9 @@ class CodexProviderTests(unittest.TestCase):
                 codex_provider.generate_persistent(('/bin/codex',), require_codex_settings('bu-codex-sellemy-planning', 'planning')[0], schema, 'first', timeout=30, root=root, surface_key='bu-codex-sellemy-planning', max_turns=1)
                 _, meta = codex_provider.generate_persistent(('/bin/codex',), require_codex_settings('bu-codex-sellemy-planning', 'planning')[0], schema, 'second', timeout=30, root=root, surface_key='bu-codex-sellemy-planning', max_turns=1)
             self.assertFalse(meta['member_binding_changed'])
-            self.assertTrue(meta['brief_refreshed'])
+            self.assertFalse(meta['brief_refreshed'])
             self.assertEqual(meta['session_id'], binding['current_url'])
-            self.assertEqual(calls, [binding['current_url']] * 3)
+            self.assertEqual(calls, [binding['current_url']] * 2)
 
     def test_queue_turn_uses_synchronous_exec_resume(self):
         stdout = '\n'.join([

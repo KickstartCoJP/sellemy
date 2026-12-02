@@ -1,0 +1,11 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-RETIRE-BRIEF-CODEX-20261202",
+  "instruction_ref": "ChatGPT COO / 2026-12-02 / Sentinel_0474f95c229081919766df2dd6a9f72d",
+  "instruction": "Brief専用のcodex利用は全部廃止して。",
+  "implementer": "COO direct staging; no Codex",
+  "canonical_refs": ["https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3", "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"],
+  "allowed_paths": ["change-contracts/bu002-retire-brief-codex-20261202.json", "pipeline/codex_provider.py", "tests/test_codex_provider.py"],
+  "preserved_rules": ["Preserve Brief contents and their normal use as generation inputs.", "Preserve normal production including eyebatch generation, QA, existing operational session rotation and approval.", "Do not call a paid API or add a replacement provider."],
+  "acceptance_tests": ["tests/test_codex_provider.py"]
+}
