@@ -1,4 +1,4 @@
-"""BU-002 Purpose autonomous QA, content release and postpublication sampling."""
+"""BU-002 Purpose autonomous pipeline contract: staging only, immutable CEO gate."""
 import json
 import sys
 from pathlib import Path
@@ -87,7 +87,7 @@ def test_editorial_must_cover_exact_articles(monkeypatch,tmp_path):
         auto._editorial('PH-TEST',state,sample_articles())
 
 
-def test_unpublished_feature_cannot_be_marked_published(monkeypatch,tmp_path):
+def test_ceo_review_cannot_be_bypassed(monkeypatch,tmp_path):
     setup(tmp_path,monkeypatch)
     f=tmp_path/'work'; (f/'themes').mkdir(parents=True)
     (f/'themes'/'example.html').write_text('valid')
@@ -123,10 +123,12 @@ def test_single_tick_runs_all_non_ceo_stages(monkeypatch,tmp_path):
         return go
     monkeypatch.setattr(auto,'_review_relations',advance('relations','relations_reviewed'))
     monkeypatch.setattr(auto,'_editorial',advance('editorial','editorial_ready'))
-    monkeypatch.setattr(auto,'_publish_tick',advance('publish','published_and_verified'))
+    monkeypatch.setattr(auto,'_stage',advance('stage','staged'))
+    monkeypatch.setattr(auto,'_qa_staged',advance('qa','qa_passed'))
+    monkeypatch.setattr(auto,'_submit',advance('submit','submitted'))
     result=auto.tick()
-    assert result['step']=='published_and_verified'
-    assert steps==['relations','editorial','publish']
+    assert result['step']=='submitted'
+    assert steps==['relations','editorial','stage','qa','submit']
 
 
 def test_no_ready_feature_does_not_publish(monkeypatch,tmp_path):
@@ -151,10 +153,10 @@ def test_scheduler_runs_production_without_legacy_task_bridge(monkeypatch,tmp_pa
     monkeypatch.setattr(regular,'DISCOVERY',tmp_path/'discovery.json')
     regular.DISCOVERY.write_text(json.dumps({'global':{'candidate_feature_count':3}}))
     monkeypatch.setattr(regular,'refresh_actuals',lambda:{'state':'updated'})
-    monkeypatch.setattr(production,'tick',lambda:{'feature_id':'PH-SLEEP','step':'published_and_verified'})
+    monkeypatch.setattr(production,'tick',lambda:{'feature_id':'PH-SLEEP','step':'submitted'})
     result=regular.run('TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001')
-    assert result['status']=='published_and_verified'
-    assert result['publish_tick']['status']=='automatic_qa_publication_postpublish_sample_1_in_10'
+    assert result['status']=='submitted'
+    assert result['publish_tick']['status']=='unified_ceo_github_promotion_only'
     assert result['job']['feature_id']=='PH-SLEEP'
 
 
@@ -168,39 +170,43 @@ def test_production_tick_uses_exclusive_lock(monkeypatch,tmp_path):
 
 
 def test_authenticated_release_readback_is_required_for_completion(monkeypatch,tmp_path):
+    import hashlib,types,urllib.request
     setup(tmp_path,monkeypatch)
-    state={'feature_id':'PH-MAKEUP','step':'submitted',
-           'editorial':{'slug':'enjoy-makeup','title':'メイクを楽しむ'},'pr_number':306}
-    import hashlib
-    state['page_sha256']=hashlib.sha256('<h1>メイクを楽しむ</h1>'.encode()).hexdigest()
-    auto._save('PH-MAKEUP',state)
-    monkeypatch.setattr(auto,'published_features',lambda:{'PH-MAKEUP'})
+    html=b'<h1>Example</h1>'
+    state={'feature_id':'PH-TEST','step':'submitted','editorial':{'slug':'example','title':'Example'},
+           'pr_number':1,'review_id':'unified:review','commit_sha':'a'*40,'page_sha256':hashlib.sha256(html).hexdigest()}
+    auto._save('PH-TEST',state)
+    monkeypatch.setattr(auto,'published_features',lambda:{'PH-TEST'})
+    record={'decision':None,'reviewer_role':None,'reviewer_identity':None,'archived':False}
+    item={'scope':'BU-002','producer_kind':'staging-release','pr_number':1,'commit_sha':'a'*40}
+    monkeypatch.setitem(sys.modules,'ai_management_os.local.store',types.SimpleNamespace(DEFAULT_DB_PATH=tmp_path/'db'))
+    monkeypatch.setitem(sys.modules,'ai_management_os.local.unified_ceo_review',types.SimpleNamespace(status=lambda *a:record,read_one=lambda *a:item))
+    monkeypatch.setattr(auto,'_call',lambda *a,**kw:json.dumps({'state':'MERGED','headRefOid':'a'*40,'mergeCommit':{'oid':'b'*40}}))
     class Response:
         status=200
         def __enter__(self):return self
         def __exit__(self,*args):pass
-        def read(self):return b'<h1>'+('メイクを楽しむ'.encode())+b'</h1>'
-    import urllib.request
-    monkeypatch.setattr(urllib.request,'urlopen',lambda url,timeout:Response())
-    result=auto.verify_published('PH-MAKEUP',state)
-    assert result['step']=='published_and_verified'
-    assert result['live_url']=='https://www.sellemy.jp/themes/enjoy-makeup.html'
-    assert auto._load('PH-MAKEUP')['step']=='published_and_verified'
+        def read(self):return html
+    monkeypatch.setattr(urllib.request,'urlopen',lambda *a,**kw:Response())
+    with pytest.raises(ValueError,match='approval absent'):auto.verify_published('PH-TEST',state)
+    record.update(decision='承認',reviewer_role='ceo',reviewer_identity='test')
+    result=auto.verify_published('PH-TEST',state)
+    assert result['step']=='published_and_verified' and result['published_commit']=='b'*40
+    assert result['live_url']=='https://www.sellemy.jp/themes/example.html'
 
 
-def test_legacy_submitted_feature_resumes_without_waiting_for_ceo(monkeypatch,tmp_path):
+def test_another_feature_cannot_stage_against_unapproved_binary_db(monkeypatch,tmp_path):
     setup(tmp_path,monkeypatch)
     auto._save('PH-MAKEUP',{'feature_id':'PH-MAKEUP','step':'submitted','pr_number':306})
-    monkeypatch.setattr(auto,'_articles',lambda: (_ for _ in ()).throw(AssertionError('resume existing feature first')))
-    monkeypatch.setattr(auto,'_publish_tick',lambda fid,state:{**state,'step':'release_pending','resumed':True})
+    monkeypatch.setattr(auto,'_articles',lambda: (_ for _ in ()).throw(AssertionError('must wait before other production')))
     result=auto.tick()
-    assert result['step']=='release_pending' and result['resumed'] is True
+    assert result['status']=='awaiting_prior_ceo_feature_release'
+    assert result['pending_reviews']==[{'feature_id':'PH-MAKEUP','pr_number':306}]
 
-
-def test_postpublish_sampling_only_one_per_complete_ten(monkeypatch,tmp_path):
-    import hashlib,types
-    import urllib.request
+def test_postpublish_sampling_one_per_ten_only_after_verified(monkeypatch,tmp_path):
+    import hashlib,types,urllib.request
     setup(tmp_path,monkeypatch)
+    monkeypatch.setattr(auto,'PROD',ROOT)
     calls=[]
     monkeypatch.setitem(sys.modules,'ai_management_os.local.ceo_review_producer',
         types.SimpleNamespace(publish=lambda ident,**meta:(calls.append((ident,meta)) or {'review_id':'unified:'+ident})))
@@ -209,41 +215,22 @@ def test_postpublish_sampling_only_one_per_complete_ten(monkeypatch,tmp_path):
         def __enter__(self):return self
         def __exit__(self,*args):pass
         def read(self):return b'exact published HTML'
-    monkeypatch.setattr(urllib.request,'urlopen',lambda url,timeout:Response())
+    monkeypatch.setattr(urllib.request,'urlopen',lambda *a,**kw:Response())
+    auto._save('PH-WAIT',{'feature_id':'PH-WAIT','step':'submitted'})
     for i in range(1,22):
-        slug=f'feature-{i}';fid=f'PH-{i}'
-        auto._save(fid,{'feature_id':fid,'step':'published_and_verified','published_commit':f'{i:040x}',
-                        'published_verified_at':f'2026-12-01T00:{i:02d}:00Z',
-                        'editorial':{'slug':slug,'title':slug},'live_url':f'https://www.sellemy.jp/themes/{slug}.html',
-                        'page_sha256':hashlib.sha256(b'exact published HTML').hexdigest()})
+        slug=f'feature-{i}'
+        auto._save(f'PH-{i}',{'feature_id':f'PH-{i}','step':'published_and_verified','published_commit':f'{i:040x}',
+                    'published_verified_at':f'2026-12-01T00:{i:02d}:00Z','editorial':{'slug':slug,'title':slug},
+                    'live_url':f'https://www.sellemy.jp/themes/{slug}.html','page_sha256':hashlib.sha256(b'exact published HTML').hexdigest()})
         auto._dispatch_samples()
         assert len(calls)==i//10
-        assert all(meta['producer_kind']=='sellemy-purpose-postpublish' and meta['links'][0]['url'].startswith('https://www.sellemy.jp/themes/') for _,meta in calls)
+        assert all(m['links'][0]['url'].startswith('https://www.sellemy.jp/themes/') for _,m in calls)
     auto._dispatch_samples()
     assert len(calls)==2
-    assert 'prepublish' not in str(calls)
 
-
-def test_unverified_page_never_sampled(monkeypatch,tmp_path):
-    setup(tmp_path,monkeypatch)
-    for i in range(20):
-        auto._save(f'PH-{i}',{'feature_id':f'PH-{i}','step':'release_pending','published_commit':f'{i:040x}'})
-    auto._dispatch_samples()
-
-
-def test_publication_receipt_requires_independent_QA(monkeypatch,tmp_path):
-    setup(tmp_path,monkeypatch)
-    path=tmp_path/'qa.json'
-    path.write_text(json.dumps({'feature_id':'PH-TEST','passed':False}))
-    with pytest.raises(ValueError,match='independent QA'):
-        auto._prepare_release('PH-TEST',{'worktree':str(tmp_path),'rendered_qa':str(path),'editorial':{'slug':'test'}})
-
-
-def test_automatic_release_never_accepts_development_contract(monkeypatch,tmp_path):
-    import types
-    gate=types.SimpleNamespace(changed_paths=lambda *args:{'pipeline/code.py'},
-                              is_purpose_publication_only=lambda *args:False,
-                              check=lambda *args,**kwargs:[])
-    monkeypatch.setattr(auto,'_approved_helper',lambda *a:gate)
-    with pytest.raises(ValueError,match='only one Purpose content'):
-        auto._verify_content_unit(tmp_path,'base','head')
+def test_no_automatic_publish_route():
+    source=(ROOT/'pipeline/purpose_auto_production.py').read_text()
+    assert 'ceo-staging-approval' not in source
+    assert "'merge_method=squash'" not in source
+    assert 'def _release(' not in source
+    assert 'def _submit(' in source

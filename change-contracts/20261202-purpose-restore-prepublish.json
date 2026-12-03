@@ -1,0 +1,29 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO direct 2026-12-01: 公開前レビューは全部だ。公開後レビューが10件に1回。 2026-12-02: 復旧しろ",
+  "instruction": "Restore all-feature authenticated exact-version prepublication approval; remove the erroneous automatic content merge introduced by PR311. Keep postpublication sampling one per ten verified releases, with live URLs. Preserve previously approved preview functionality, existing independent QA and SEO, and all unrelated publication/code changes.",
+  "implementer": "sellemy-ops isolated staging",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3e967ec6a100819aa4b2ebdb6e459706"
+  ],
+  "allowed_paths": [
+    "change-contracts/20261202-purpose-restore-prepublish.json",
+    "ops/change_contract_gate.py",
+    "pipeline/purpose_auto_production.py",
+    "pipeline/purpose_regular_ops_tick.py",
+    "tests/test_change_contract_gate.py",
+    "tests/test_purpose_auto_production.py"
+  ],
+  "preserved_rules": [
+    "No automatic individual CEO approval or content merge; existing protected CEO promotion is mandatory.",
+    "Independent QA and existing prepublication preview retained.",
+    "Postpublish audit is nonblocking; only verified live URLs, one per ten.",
+    "Other BU/article workflow and existing approved releases unaffected."
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_auto_production.py",
+    "tests/test_change_contract_gate.py"
+  ]
+}
