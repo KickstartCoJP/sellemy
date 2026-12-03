@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-WRITER-RECOVERY-RETRY-STREAK-20261203",
+  "instruction_ref": "ChatGPT COO / 2026-12-03 / Sentinel_59c2a48bf9048191a0014b6b902009e7 (accepting Sentinel_c6f06893c9c88191a8288b8c066328e3)",
+  "instruction": "正式な原稿再開でのみ連続品質NGを数え直す。旧履歴・通常QA・承認経路は維持し、床掃除ワイパーを先行検証する。",
+  "implementer": "COO direct staging; no Codex",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-writer-recovery-retry-streak-20261203.json",
+    "pipeline/growth_recovery.py",
+    "tests/test_owner_writer_recovery.py"
+  ],
+  "preserved_rules": [
+    "Keep the same job and product evidence, matching Owner case and verified revision requirements, normal QA, CEO inspection and approval.",
+    "Do not change the ten-consecutive-failure limit, normal failure classification, shared CEO inspection streak, Product or publish routes, or any existing production records.",
+    "Keep prior quality failures in the job history and record the prior streak on the existing resume event."
+  ],
+  "acceptance_tests": [
+    "tests/test_owner_writer_recovery.py"
+  ]
+}

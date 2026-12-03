@@ -911,9 +911,13 @@ def reopen_writer_failed_after_owner_remediation(slug: str, *, reason: str, veri
     state['current_stage'] = 'QA_FAILED'
     state['next_retry_at'] = _iso()
     state['quality_ng_by_gate'] = {**(state.get('quality_ng_by_gate') or {}), 'writer': 0}
+    # The verified remediation starts a new streak; prior failures remain in job history.
+    prior_quality_streak = int(state.get('consecutive_quality_failures') or 0)
+    state['consecutive_quality_failures'] = 0
     state['last_failure_code'] = None
     state['last_failure_class'] = None
     state['last_failure_reason'] = None
     return _save_state(state, event='OWNER_REMEDIATION_WRITER_RESUMED',
         detail={'reason': reason, 'verified_revision': verified_revision,
-                'prior_quality_ng': case.get('ng_count')})
+                'prior_quality_ng': case.get('ng_count'),
+                'prior_consecutive_quality_failures': prior_quality_streak})
