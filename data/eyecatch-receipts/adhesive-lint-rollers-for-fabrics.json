@@ -1,48 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 362,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 362
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1734
-  },
-  "generated_at": "2026-10-09T14:37:48.574633+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-04T23:12:13.841234+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "3f0f5f09c1025c9191d39d386fc15ae4e774739e0f229e817383eb7175f39ab3",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-adhesive-lint-rollers-for-fabrics-a41238e153bae092",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "a41238e153bae0923f1bfc58256b2a890ef4562ab756efe17fba725cb344fd50",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "27c038606e444f44943370086ccd506c99ceaba9737799495740d408d7eab95d",
+  "member_binding_revision": 48,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 20.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/09/28/rollout-2026-09-28T18-23-07-01a0e753-400f-7742-addc-09e42523b98c.jsonl",
-      "used_percent": 80.0,
+      "remaining_percent": 93.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T08-05-59-01a2434e-adf9-76a3-b2d1-f55bf3bd2791.jsonl",
+      "used_percent": 7.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
-    "reason": "codex_reserve_threshold",
-    "remaining_percent": 20.0,
-    "roll": null,
-    "selected_route": "openai_api"
+    "reason": "weighted_random",
+    "remaining_percent": 93.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T14:37:48.575429+00:00",
+  "routing_recorded_at": "2026-12-04T23:12:13.842963+00:00",
+  "summary": "衣類に粘着クリーナーをかける自然な室内場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a24350-ae2b-73a1-8a9e-d0c5e2c7fd37",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 159360,
+    "input_tokens": 165422,
+    "output_tokens": 730,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 166152,
+    "uncached_input_tokens": 6062
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial lifestyle home",
+  "visual_qa": {
+    "image_sha256": "27c038606e444f44943370086ccd506c99ceaba9737799495740d408d7eab95d",
+    "model": "gpt-6-sol",
+    "reason": "女性が粘着クリーナーで衣類のほこりを取っており、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
