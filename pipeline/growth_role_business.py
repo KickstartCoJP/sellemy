@@ -786,6 +786,7 @@ def _reselect_candidate_first(slug, topic, progress, *, cache_only):
         final.pop('_accepted_selection_asins',None)
         evidence=build_evidence(final,six,selection)
         final.pop('_product_acceptance',None)
+        final.pop('_legacy_product_recovery_queries',None)
         write_artifact(slug,'product-search-progress.json',
                        {'candidates':pool,'excluded_asins':sorted(excluded),'complete':True})
         write_artifact(slug,'topic.json',final)
