@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "BU002-CATEGORY-SITEMAP-20261205",
+  "instruction_ref": "CEO direct 2026-12-05: サイトマップを直せ。",
+  "instruction": "Register publicly linked 19 topic category canonicals, categories landing canonical, and 25 existing published articles omitted from sitemap.xml. Distinguish article URL paths from topic landing paths in the existing publication metrics parser so the addition does not miscount articles. No changes to HTML, link monitor, navigation, article or feature business logic.",
+  "implementer": "sellemy-ops",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3"
+  ],
+  "allowed_paths": [
+    "change-contracts/20261205-category-sitemap.json",
+    "pipeline/article_publication_metrics.py",
+    "sitemap.xml",
+    "tests/test_article_publication_metrics.py",
+    "tests/test_category_live_release.py"
+  ],
+  "preserved_rules": [
+    "All 445 existing canonical entries and lastmod values preserved verbatim; 20 verified canonical category URLs appended without invented lastmod; 25 verified published article URLs appended with existing updated_at dates.",
+    "Existing article and Purpose sitemap update functions append/modify only specific entries and preserve category URLs; no separate generator needed.",
+    "No change to navigation, internal-link monitor, article content, publication metadata or unpublished category pages. Published article metric must reconcile with existing metadata."
+  ],
+  "acceptance_tests": [
+    "tests/test_article_publication_metrics.py",
+    "tests/test_category_live_release.py"
+  ]
+}

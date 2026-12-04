@@ -25,7 +25,8 @@ def _sitemap_articles() -> dict[str, str]:
     for node in root.findall('s:url', ns):
         loc = node.findtext('s:loc', default='', namespaces=ns)
         lastmod = node.findtext('s:lastmod', default='', namespaces=ns)
-        if '/article/' not in loc or not loc.endswith('.html'):
+        # Topic/category landing pages are not product articles.
+        if not re.fullmatch(re.escape(BASE) + r'/article/[^/]+/[^/]+\.html', loc):
             continue
         if not lastmod:
             raise ValueError(f'sitemap article has no lastmod: {loc}')
