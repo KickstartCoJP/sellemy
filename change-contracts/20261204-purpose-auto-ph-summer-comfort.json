@@ -1,0 +1,38 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR",
+  "instruction": "Produce an independently QA-approved Purpose feature and submit exactly to the unified CEO staging review; no unapproved publication.",
+  "implementer": "sellemy-purpose-runtime",
+  "canonical_refs": [
+    "60 特集構造",
+    "CEO 2026-12-01 Purpose completion instruction"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/cool-bedding-6-selection.html",
+    "article/dailygoods/cool-towels-for-summer-6-picks.html",
+    "article/dailygoods/enjoy-refreshing-shower-heads-6-picks.html",
+    "article/gadget/air-conditioners-6-picks.html",
+    "article/gadget/enjoy-summer-portable-fans-6-picks.html",
+    "article/gadget/essential-portable-water-bottles-6-choices.html",
+    "article/gadget/stay-cool-at-home-6-best-evaporative-coolers.html",
+    "article/gadget/summer-comfort-fan-selection.html",
+    "change-contracts/20261204-purpose-auto-ph-summer-comfort.json",
+    "config/purpose_features_seed.json",
+    "config/purpose_relation_seed.json",
+    "data/sellemy.db",
+    "img/themes/summer-comfort.png",
+    "sitemap.xml",
+    "tests/test_purpose_auto_feature_summer-comfort.py",
+    "themes/index.html",
+    "themes/summer-comfort.html"
+  ],
+  "preserved_rules": [
+    "Existing published features and SEO pages unchanged except adding approved links",
+    "No unrelated BU or general runtime modifications",
+    "CEO staging approval required before publication"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_auto_feature_summer-comfort.py"
+  ]
+}
