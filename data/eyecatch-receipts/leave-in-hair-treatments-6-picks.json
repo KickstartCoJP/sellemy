@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-leave-in-hair-treatments-6-picks-6b9947bb52d6496f",
-  "request_sha256": "6b9947bb52d6496f6c5876e7f8cf503f998c466d6c4999b3a09d946b03554987",
-  "image_sha256": "39018426bf4b61525e91c731097b670029217300101ff1ebf7c0d2c63ab99176",
-  "width": 1536,
+  "generated_at": "2026-12-04T21:15:10.827353+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-26T05:35:58.837336+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fca2346b341183ec5c8858cb6a43373e804a75c276a8dc70c260a3a79f04ce95",
+  "member_binding_revision": 45,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T05-43-40-01a242cc-61a2-7d52-9fea-1393c82fa915.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 4,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-04T21:15:10.828421+00:00",
+  "summary": "洗い流さないヘアトリートメントを使う日常の洗面台シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a242e8-69b5-7043-abc7-a7892de562cd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 116224,
+    "input_tokens": 124689,
+    "output_tokens": 745,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 125434,
+    "uncached_input_tokens": 8465
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial beauty vanity",
+  "visual_qa": {
+    "image_sha256": "fca2346b341183ec5c8858cb6a43373e804a75c276a8dc70c260a3a79f04ce95",
+    "model": "gpt-6-sol",
+    "reason": "髪を手で整える女性とヘアケア用品が写っており、手指や腕に明らかな異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
