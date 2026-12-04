@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO-CHAT-20261205-PURPOSE-SINGLE-CARD-GRID",
+  "instruction": "Fix only Purpose section card grid when one or two cards: retain standard desktop card width, responsive at tablet/mobile; keep future renderer in sync.",
+  "implementer": "sellemy-purpose-runtime",
+  "canonical_refs": [
+    "60 特集構造",
+    "CEO 2026-12-05 screenshot of single-card section"
+  ],
+  "allowed_paths": [
+    "css/style.css",
+    "pipeline/purpose_feature_runtime.py",
+    "tests/test_purpose_single_card_grid.py",
+    "change-contracts/20261205-purpose-single-card-grid.json"
+  ],
+  "preserved_rules": [
+    "No other site or editorial behavior changes",
+    "Existing CEO approval, QA, PR and publishing path unchanged"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_single_card_grid.py"
+  ]
+}
