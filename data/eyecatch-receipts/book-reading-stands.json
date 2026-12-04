@@ -1,27 +1,55 @@
 {
-  "generated_at": "2026-10-07T15:10:52.859929+00:00",
+  "generated_at": "2026-12-04T21:37:03.744447+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
   "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
   "image_generation_internal_usage_exposed": false,
-  "image_sha256": "e69c346efe3b220f23527d325cc75b6bcb1940aeab666ea81b5cf7d4783f1ea4",
-  "member_binding_revision": 8,
-  "model": "gpt-6-astra",
+  "image_sha256": "45920fa5ecba701d52701836a31ceff6727c462fa67fd3bb4aacf7df4f2b6dbb",
+  "member_binding_revision": 45,
+  "model": "gpt-6-sol",
   "model_reported_generation_route": "built-in_image_gen",
   "role_id": "bu-codex-sellemy-designer",
-  "summary": "夕方の読書机で開いた本を支える書見台の単一シーン。受け板、ページ押さえ、台座と設置空間を表現。ファイルの存在、PNG形式、1536×1024を検証済み。",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T06-29-30-01a242f6-5923-74b2-8fe5-a57c57fd334b.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 40,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-04T21:37:03.745760+00:00",
+  "summary": "書見台で参考書を開き、ノートを書く机上の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a242e8-69b5-7043-abc7-a7892de562cd",
   "token_usage": {
     "cache_write_input_tokens": 0,
-    "cached_input_tokens": 934784,
-    "input_tokens": 945467,
-    "output_tokens": 857,
+    "cached_input_tokens": 166400,
+    "input_tokens": 170722,
+    "output_tokens": 708,
     "reasoning_output_tokens": 0,
-    "total_tokens": 946324,
-    "uncached_input_tokens": 10683
+    "total_tokens": 171430,
+    "uncached_input_tokens": 4322
   },
   "token_usage_source": "codex_rollout.turn_token_usage",
-  "visual_family": "Product Portrait",
+  "visual_family": "editorial home study desk",
+  "visual_qa": {
+    "image_sha256": "45920fa5ecba701d52701836a31ceff6727c462fa67fd3bb4aacf7df4f2b6dbb",
+    "model": "gpt-6-sol",
+    "reason": "開いた参考書を書見台に載せ、机でノートを取る様子が記事の内容に合っている。手や物の形に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
