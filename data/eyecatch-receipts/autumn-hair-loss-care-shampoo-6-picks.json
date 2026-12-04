@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-autumn-hair-loss-care-shampoo-6-picks-bc056308f7bb3538",
-  "request_sha256": "bc056308f7bb3538bd2c5d40a56c8bb17adcb4e5099dec1a883fae2546590a71",
-  "image_sha256": "4328e2341064303eb24c72bd04b8a9cee37805d8af3bc10c33a5877d6f62c2cf",
-  "width": 1536,
+  "generated_at": "2026-12-04T23:35:01.210064+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-16T04:25:42.180189+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ac10723108f029eb2df3b1abfecf6054a8a09e3b32e78f9ab07fb2bcd827c94f",
+  "member_binding_revision": 48,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 93.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T08-23-50-01a2435f-072b-7f10-920b-ecc200b7fa1c.jsonl",
+      "used_percent": 7.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 93.0,
+    "roll": 0,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-04T23:35:01.211378+00:00",
+  "summary": "秋の洗面台で頭皮の状態を確かめる場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a24350-ae2b-73a1-8a9e-d0c5e2c7fd37",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 190464,
+    "input_tokens": 196645,
+    "output_tokens": 725,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 197370,
+    "uncached_input_tokens": 6181
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "ac10723108f029eb2df3b1abfecf6054a8a09e3b32e78f9ab07fb2bcd827c94f",
+    "model": "gpt-6-sol",
+    "reason": "鏡を見ながら頭皮を確認している様子が自然で、手指や腕に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
