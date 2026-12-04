@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO-CHAT-20261205-THREE-FEATURES-PER-DAY-REVIEW-NONBLOCKING",
+  "instruction": "Start up to three independently valid Purpose features a day; when an earlier feature reaches CEO review, continue planning the next without publishing or staging against an unapproved shared DB baseline.",
+  "implementer": "sellemy-purpose-ops",
+  "canonical_refs": [
+    "60 特集構造",
+    "CEO 2026-12-05 1日3特集・CEOレビュー待ち中の次制作継続"
+  ],
+  "allowed_paths": [
+    "pipeline/purpose_auto_production.py",
+    "tests/test_purpose_auto_production.py",
+    "change-contracts/20261205-purpose-three-daily-nonblocking.json"
+  ],
+  "preserved_rules": [
+    "Independent feature QA and all CEO prepublication approvals remain mandatory",
+    "Do not stage competing binary DB/sitemap/index snapshots while a previous CEO PR is unmerged",
+    "No changes to other BU jobs, publication policy or scoring thresholds"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_auto_production.py"
+  ]
+}
