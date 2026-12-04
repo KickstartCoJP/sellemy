@@ -1,0 +1,28 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-WRITER-RECOVERY-RETRY-STREAK-20261203",
+  "instruction_ref": "ChatGPT COO / 2026-12-05 JST / Sentinel_068b0a3cf7008191a9b13123cc8636f0 (specific explanation in direct preceding reply to Sentinel_44c6a82f64088191b5340656e94c663d)",
+  "instruction": "公開済みSellemyの原稿終了案件について、同一記事・同一終了版の既存失敗記録が一致する場合のみ、保存した修正稿を元のJobの標準Reviewerに戻す。床掃除ワイパー1件から。",
+  "implementer": "COO direct staging; no Codex",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a100813fb69de3398acf690b",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "pipeline/growth_recovery.py",
+    "pipeline/role_execution_writer.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_legacy_writer_resume.py",
+    "change-contracts/bu002-legacy-writer-resume-20261205.json"
+  ],
+  "preserved_rules": [
+    "No new job, no scope outside previously published legacy Writer failures, no batch reopens or PROD data edits in this change.",
+    "Keep URL, product identities and allocation, prior failure history, and normal Reviewer, COO/CEO approval, and publication paths.",
+    "Refuse candidate Evidence without independently accepted exact bytes. Preserve 10-failure rule and prior successful formal Owner path. Do not change QA providers, costs or permissions."
+  ],
+  "acceptance_tests": [
+    "tests/test_legacy_writer_resume.py"
+  ]
+}

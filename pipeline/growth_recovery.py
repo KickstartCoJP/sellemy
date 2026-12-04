@@ -348,6 +348,8 @@ def _retry_role(row: dict) -> str | None:
         return 'planning'
     if stage == 'EYECATCH_PENDING':
         return 'designer'
+    if stage == 'QA_FAILED' and row.get('legacy_writer_recovery_sha256'):
+        return 'reviewer'
     if stage in ('WRITER_PENDING', 'QA_FAILED'):
         blocker = read_artifact(row['slug'], 'product-blocker.json', {}) or {}
         return 'product' if blocker.get('needs_product_reselection') else 'writer'
@@ -472,6 +474,8 @@ def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: d
             raise ValueError('review binding changed before stage continuation')
         state['review_id'] = resume_review_id
     state.pop('provider_retry', None)
+    if stage != 'QA_FAILED':
+        state.pop('legacy_writer_recovery_sha256', None)
     state['current_stage'] = stage
     state['status'] = 'ACTIVE'
     state['next_retry_at'] = _iso()
@@ -508,6 +512,7 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
             turns.append(marker)
         state['writer_turn_ids'] = turns
     state.pop('provider_retry', None)
+    state.pop('legacy_writer_recovery_sha256', None)
     if passed:
         _update_quality_streak(slug=slug, failed=False)
         state['consecutive_quality_failures'] = 0
@@ -612,6 +617,8 @@ def mark_failure(slug: str, *, stage: str, failure_class: str, failure_code: str
         state['runtime_retries'] = runtime
 
     if stage == 'writer':
+        if failure_class in {'role_quality', 'missing_evidence'}:
+            state.pop('legacy_writer_recovery_sha256', None)
         state['current_stage'] = 'QA_FAILED'
     elif stage == 'eyecatch':
         state['current_stage'] = 'EYECATCH_PENDING'
@@ -921,3 +928,112 @@ def reopen_writer_failed_after_owner_remediation(slug: str, *, reason: str, veri
         detail={'reason': reason, 'verified_revision': verified_revision,
                 'prior_quality_ng': case.get('ng_count'),
                 'prior_consecutive_quality_failures': prior_quality_streak})
+
+def resume_legacy_writer_draft(slug: str, *, request: dict) -> dict:
+    """Bind an exact saved draft to a terminated, already published legacy job."""
+    from comparison_acceptance import article_issues, digest, product_issues, verified_excerpt_issues
+    from editorial_plan import build_editorial_plan
+    from payload_schema import match_refs, validate_payload
+
+    if not slug or any(c not in 'abcdefghijklmnopqrstuvwxyz0123456789-' for c in slug):
+        raise ValueError('invalid recovery slug')
+    state = load_job(slug)
+    revision = request.get('job_revision')
+    if (state.get('source'), state.get('status'), state.get('current_stage')) != (
+            'legacy_repair', 'FAILED', 'WRITER_FAILED') or not state.get('published_commit'):
+        raise ValueError('expected a previously published legacy Writer failure')
+    if not revision or state.get('updated_at') != revision:
+        raise ValueError('Writer recovery job revision changed')
+    if not str(request.get('reason') or '').strip():
+        raise ValueError('verified Writer remediation reason required')
+    if read_artifact(slug, 'owner-quality-case.json', {}):
+        raise ValueError('existing owner case requires its own recovery path')
+
+    incident = read_artifact(slug, 'ceo-inspection-required.json', {}) or {}
+    if (incident.get('schema') != 'sellemy-failed-10-inspection/v1'
+            or incident.get('status') != 'REQUIRES_CEO_INSPECTION'
+            or incident.get('slugs') != [slug]
+            or int(state.get('consecutive_quality_failures') or 0) < 10):
+        raise ValueError('matching Writer failure incident required')
+    failure_at = datetime.fromisoformat(incident['latest_failed_at'])
+    state_at = datetime.fromisoformat(revision)
+    if not timedelta(0) <= state_at - failure_at < timedelta(seconds=1):
+        raise ValueError('Writer failure incident is not from this job revision')
+    with (job_dir(slug) / 'history.jsonl').open() as history:
+        terminal = next((r for line in history if (r := json.loads(line)).get('at') == revision), {})
+    if (terminal.get('slug'), terminal.get('event'), terminal.get('status'),
+        terminal.get('current_stage'), (terminal.get('detail') or {}).get('stage')) != (
+            slug, 'STAGE_FAILED', 'FAILED', 'WRITER_FAILED', 'writer'):
+        raise ValueError('Writer terminal history does not match the incident')
+
+    frozen = read_artifact(slug, 'evidence.json', {}) or {}
+    if request.get('baseline_evidence_digest') != digest(frozen):
+        raise ValueError('frozen Product evidence changed')
+    evidence = request.get('evidence', frozen)
+    if request.get('candidate_evidence_digest') != digest(evidence):
+        raise ValueError('candidate evidence digest differs')
+    def frozen_structure(e):
+        return {**e, 'product_acceptance': None, 'products': [
+            {k: v for k, v in p.items() if k != 'sources'} for p in e['products']]}
+    if (frozen_structure(frozen) != frozen_structure(evidence)
+            or product_issues(frozen) or product_issues(evidence)
+            or verified_excerpt_issues(evidence)
+            or (read_artifact(slug, 'product-blocker.json', {}) or {}).get('needs_product_reselection')):
+        raise ValueError('exact Product selection and independently accepted evidence required')
+
+    payload = request['payload']
+    validate_payload(payload)
+    match_refs(payload, evidence)
+    if payload.get('slug') != slug or digest(payload) != request.get('candidate_payload_digest') or article_issues(payload):
+        raise ValueError('exact, complete Writer draft required')
+    topic = read_artifact(slug, 'topic.json', {}) or {}
+    if topic.get('slug') != slug or topic.get('category') != payload['category']:
+        raise ValueError('draft does not match the current job topic')
+    feedback = read_artifact(slug, 'gate-feedback.json', {}) or {}
+    plan = build_editorial_plan(topic, evidence, str(feedback.get('ceo_rework') or ''))
+    transfer = {'job_revision': revision, 'incident_sha256': digest(incident),
+                'reason': request['reason'], 'previous_quality_streak': state['consecutive_quality_failures'],
+                'baseline_evidence_digest': digest(frozen), 'baseline_evidence': frozen,
+                'evidence': evidence,
+                'payload': payload, 'plan': plan}
+    # The staged input is written before the state; retry after an
+    # interrupted write is limited to the identical, still terminal revision.
+    if load_job(slug) != state:
+        raise ValueError('job changed while validating Writer recovery')
+    previous = read_artifact(slug, 'legacy-writer-recovery.json', {})
+    if previous and previous != transfer:
+        raise ValueError('different Writer recovery transfer already staged')
+    write_artifact(slug, 'legacy-writer-recovery.json', transfer)
+    prior_count = state['consecutive_quality_failures']
+    state.update(status='ACTIVE', current_stage='QA_FAILED', next_retry_at=_iso(),
+                 consecutive_quality_failures=0, last_failure_class=None,
+                 last_failure_code=None, last_failure_reason=None,
+                 legacy_writer_recovery_sha256=digest(transfer))
+    state['quality_ng_by_gate'] = {**(state.get('quality_ng_by_gate') or {}), 'writer': 0}
+    state.pop('provider_retry', None)
+    return _save_state(state, event='LEGACY_WRITER_DRAFT_RESUMED',
+                       detail={'prior_consecutive_quality_failures': prior_count,
+                               'incident_sha256': transfer['incident_sha256'],
+                               'payload_sha256': digest(payload), 'evidence_sha256': digest(evidence)})
+
+
+def prepare_legacy_writer_review(slug: str) -> None:
+    from comparison_acceptance import digest, product_issues
+    try:
+        state = load_job(slug)
+    except FileNotFoundError:
+        return
+    expected = state.get('legacy_writer_recovery_sha256')
+    if not expected:
+        return
+    transfer = read_artifact(slug, 'legacy-writer-recovery.json', {}) or {}
+    if (state.get('status'), state.get('current_stage')) != ('ACTIVE', 'QA_FAILED') or digest(transfer) != expected:
+        raise ValueError('Writer recovery transfer changed')
+    current = read_artifact(slug, 'evidence.json', {}) or {}
+    if (digest(current) not in (transfer['baseline_evidence_digest'], digest(transfer['evidence']))
+            or product_issues(transfer['evidence'])):
+        raise ValueError('Writer recovery Product evidence changed')
+    if digest(current) != digest(transfer['evidence']):
+        write_artifact(slug, 'evidence.json', transfer['evidence'])
+    write_artifact(slug, 'payload.json', transfer['payload'])
+    write_artifact(slug, 'editorial-plan.json', transfer['plan'])
