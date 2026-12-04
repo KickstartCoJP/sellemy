@@ -17,11 +17,11 @@ from pathlib import Path
 
 from purpose_model_adapter import (generate_feature_editorial, independent_qa,
                                    review_feature_relation_batch, refine_feature_relations)
-from purpose_regular_ops_tick import (ROOT, ARTICLE_SOURCE, HIGH_RISK, published_features,
+from purpose_regular_ops_tick import (ROOT, STATE_ROOT, ARTICLE_SOURCE, HIGH_RISK, published_features,
                                       article_fingerprints, rejected_pairs, pending_pairs, atomic)
 
 PROD=Path('/Users/kickstart/sellemy-prod-growth-20261016')
-STATES=ROOT/'data/purpose-regular-ops/production'
+STATES=STATE_ROOT/'data/purpose-regular-ops/production'
 SEED=ROOT/'config/purpose_relation_seed.json'
 PYTHON=Path('/Users/kickstart/sellemy-growth-runtime/.venv/bin/python')
 REPO='KickstartCoJP/sellemy'

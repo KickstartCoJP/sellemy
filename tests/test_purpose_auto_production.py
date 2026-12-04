@@ -234,3 +234,19 @@ def test_no_automatic_publish_route():
     assert "'merge_method=squash'" not in source
     assert 'def _release(' not in source
     assert 'def _submit(' in source
+
+def test_shared_source_separate_state_paths(monkeypatch,tmp_path):
+    import os,subprocess,plistlib
+    launcher=plistlib.loads((ROOT/'ops/com.kickstart.sellemy-purpose-discovery.plist').read_bytes())
+    growth=plistlib.loads((ROOT/'ops/com.kickstart.sellemy-growth.plist').read_bytes())
+    assert launcher['WorkingDirectory']==growth['WorkingDirectory']
+    assert launcher['ProgramArguments'][1]==launcher['WorkingDirectory']+'/pipeline/purpose_regular_ops_tick.py'
+    assert launcher['EnvironmentVariables']['SELLEMY_PURPOSE_STATE_ROOT']!=launcher['WorkingDirectory']
+    assert launcher['EnvironmentVariables']['SELLEMY_PURPOSE_STATE_ROOT']==launcher['EnvironmentVariables']['SELLEMY_CODEX_STATE_ROOT']
+    env={**os.environ,'PYTHONPATH':str(ROOT/'pipeline'),'SELLEMY_PURPOSE_STATE_ROOT':str(tmp_path),'SELLEMY_CODEX_STATE_ROOT':str(tmp_path)}
+    out=subprocess.check_output([sys.executable,'-c',
+        'import json,purpose_auto_production as a,purpose_regular_ops_tick as r,codex_provider as c; print(json.dumps([str(a.ROOT),str(a.STATES),str(r.LOCK),str(c._codex_runtime_dir(a.ROOT)),str(a.SEED)]))'],
+        env=env,cwd=ROOT,text=True)
+    code,states,lock,model,seed=json.loads(out)
+    assert Path(code)==ROOT and Path(seed).is_relative_to(ROOT)
+    assert all(Path(path).is_relative_to(tmp_path) for path in (states,lock,model))
