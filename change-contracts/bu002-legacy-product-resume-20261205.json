@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "CEO recovery workflow instruction, Sentinel_803b570b6ddc8191b8b81453c3a85fb6",
+  "instruction": "既存の公開済み記事で終了した商品探索を、新しい検索条件で元の案件から再開できるようにする。",
+  "implementer": "COO direct staging; no Codex",
+  "canonical_refs": [
+    "Sellemy 20 Operating Model — published article recovery",
+    "Sellemy 30 Content Production Pipeline — route by failure cause",
+    "Sellemy 55 Growth quality contract — verified check and recovery"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-legacy-product-resume-20261205.json",
+    "pipeline/candidate_first.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/legacy_article_recovery.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_legacy_product_resume.py"
+  ],
+  "preserved_rules": [
+    "Keep original article, URL, theme, job identity and history. No change to current pages, providers or approvals.",
+    "Do not rerun old searches or reopen automatically. Keep prior rejected products excluded. Use regular Product verification and release routes."
+  ],
+  "acceptance_tests": [
+    "tests/test_legacy_product_resume.py"
+  ]
+}

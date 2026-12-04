@@ -94,7 +94,8 @@ def materialize(topic,pool):
 def collect(topic, *, search, verify, dedupe, cache_only, exclude=(), prior=None):
     theme=topic['product_theme'].strip()
     # Query variants broaden wording for this product category, not preselected specs.
-    qs=list(dict.fromkeys([theme,*topic.get('discovery_queries',[])]))[:3]
+    recovery_queries=topic.get('_legacy_product_recovery_queries')
+    qs=list(dict.fromkeys(recovery_queries or [theme,*topic.get('discovery_queries',[])]))[:3]
     seen=set(exclude); found=[]; attempts=[]
     for product in prior or []:
         if product['asin'] not in seen and len(found) < POOL_LIMIT:

@@ -463,3 +463,117 @@ if __name__ == '__main__':
         print('1' if has_pending() else '0')
     else:
         parser.error('choose a read-only action')
+
+def resume_terminal_product_search(slug: str, request: dict) -> dict:
+    """Re-enter normal Product for an existing published article, not Planning/admission."""
+    import fcntl
+
+    if not SLUG.fullmatch(slug):
+        raise ValueError('invalid legacy article slug')
+    if not (job_dir(slug) / 'state.json').is_file():
+        raise ValueError('existing legacy job required')
+    with (job_dir(slug) / '.product-recovery.lock').open('a') as lock:
+        fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+        return _resume_terminal_product_search_locked(slug, request)
+
+
+def _resume_terminal_product_search_locked(slug: str, request: dict) -> dict:
+    from comparison_acceptance import digest, normalized
+    from growth_recovery import _iso, _save_state
+
+    state = load_job(slug)
+    revision = request.get('job_revision')
+    if (state.get('source'), state.get('status'), state.get('current_stage')) != (
+            'legacy_repair', 'FAILED', 'PRODUCT_FAILED'):
+        raise ValueError('expected a terminal legacy Product job')
+    if not revision or state.get('updated_at') != revision:
+        raise ValueError('legacy Product job revision changed')
+    if state.get('last_failure_code') not in {'UNCHANGED_PRODUCT_SEARCH', 'NEEDS_PRODUCT_RESELECTION'}:
+        raise ValueError('failure is not an exhausted Product search')
+    if not state.get('published_commit') or not live_baseline_available(slug, state.get('category')):
+        raise ValueError('current published baseline required')
+    marker = read_artifact(slug, MARKER, {}) or {}
+    if marker.get('phase') != 'regular_repair':
+        raise ValueError('existing legacy Product repair required')
+    fingerprint = read_artifact(slug, 'product-attempt-fingerprint.json', {}) or {}
+    if not fingerprint.get('signature') or fingerprint['signature'] != request.get('failure_signature'):
+        raise ValueError('legacy Product failure fingerprint changed')
+    reason = request.get('reason')
+    variants = request.get('discovery_queries')
+    if (not isinstance(reason, str) or not reason.strip()
+            or not isinstance(variants, list) or not 1 <= len(variants) <= 2
+            or any(not isinstance(q, str) or not normalized(q) or len(q) > 120 for q in variants)
+            or len({normalized(q) for q in variants}) != len(variants)):
+        raise ValueError('provide a reason and one or two distinct changed queries')
+    variants = [q.strip() for q in variants]
+    with (job_dir(slug) / 'history.jsonl').open() as stream:
+        terminal = next((row for line in stream if (row := json.loads(line)).get('at') == revision), {})
+    if (terminal.get('slug'), terminal.get('status'), terminal.get('current_stage')) != (
+            slug, 'FAILED', 'PRODUCT_FAILED') or terminal.get('event') not in (
+                'PRODUCT_NO_PROGRESS_FAILED', 'STAGE_FAILED'):
+        raise ValueError('legacy Product failure history does not match')
+
+    recovery_file = 'legacy-product-recovery.json'
+    prior = read_artifact(slug, recovery_file, {}) or {}
+    targets = ('topic.json', 'product-search-progress.json', 'product-blocker.json',
+               'product-qa-remediation.json')
+    current = {name: read_artifact(slug, name, {}) or {} for name in targets}
+    if prior.get('job_revision') == revision:
+        # An interrupted attempt is replayable only with the same frozen input.
+        if (prior.get('failure_signature'), prior.get('queries'), prior.get('reason')) != (
+                fingerprint['signature'], variants, reason.strip()):
+            raise ValueError('different Product recovery input already staged')
+        if any(current[name] not in (prior['before'][name], prior['after'][name]) for name in targets):
+            raise ValueError('Product recovery artifacts changed before replay')
+        transfer = prior
+    else:
+        topic = current['topic.json']
+        theme = topic.get('product_theme')
+        if (topic.get('slug'), topic.get('category')) != (slug, state.get('category')) or not isinstance(theme, str) or not theme.strip():
+            raise ValueError('stored topic does not match the published article')
+        progress = current['product-search-progress.json']
+        used = [theme, topic.get('query') or '', *(topic.get('discovery_queries') or []),
+                *(prior.get('attempted_queries') or [])]
+        for query in progress.get('queries') or []:
+            used.append((query.get('query') or '') if isinstance(query, dict) else str(query))
+        if {normalized(q) for q in variants} & {normalized(q) for q in used}:
+            raise ValueError('unchanged or previously attempted Product query')
+        remediation = current['product-qa-remediation.json']
+        exclusions = set(progress.get('excluded_asins') or []) | set(remediation.get('needs_remediation_asins') or [])
+        next_topic = {k: v for k, v in topic.items() if k not in
+                      ('_product_acceptance', '_verified_candidate_pool', '_accepted_selection_metadata',
+                       '_accepted_selection_asins')}
+        next_topic.update(candidate_first=True, discovery_queries=variants,
+                          _legacy_product_recovery_queries=variants)
+        after = {
+            'topic.json': next_topic,
+            'product-search-progress.json': {
+                'candidates': [], 'excluded_asins': sorted(exclusions), 'queries': [],
+                'reviewed_sets': list(progress.get('reviewed_sets') or []),
+                'researched_asins': [], 'source_backfill_attempted': [],
+                'reuse_previous_products': False, 'complete': False,
+            },
+            'product-blocker.json': {'needs_product_reselection': True, 'reasons': [reason.strip()]},
+            'product-qa-remediation.json': {**remediation, 'writer_review_pending': False},
+        }
+        transfer = {'job_revision': revision, 'failure_signature': fingerprint['signature'],
+                    'reason': reason.strip(), 'queries': variants,
+                    'attempted_queries': sorted(set(q for q in [*used, *variants] if q)),
+                    'before': current, 'after': after}
+        write_artifact(slug, recovery_file, transfer)
+    if load_job(slug) != state:
+        raise ValueError('legacy Product job changed during recovery')
+    for name in targets:
+        write_artifact(slug, name, transfer['after'][name])
+    # Until this final state write the ordinary scheduler cannot take the job.
+    previous_count = int(state.get('consecutive_quality_failures') or 0)
+    state.update(status='ACTIVE', current_stage='WRITER_PENDING', next_retry_at=_iso(),
+                 consecutive_quality_failures=0, last_failure_code=None,
+                 last_failure_class=None, last_failure_reason=None)
+    state['quality_ng_by_gate'] = {**(state.get('quality_ng_by_gate') or {}), 'product': 0}
+    state.pop('provider_retry', None)
+    state.pop('legacy_writer_recovery_sha256', None)
+    return _save_state(state, event='LEGACY_PRODUCT_SEARCH_RESUMED',
+                       detail={'prior_job_revision': revision, 'prior_failure_signature': fingerprint['signature'],
+                               'recovery_sha256': digest(transfer), 'prior_quality_streak': previous_count,
+                               'queries': variants})
