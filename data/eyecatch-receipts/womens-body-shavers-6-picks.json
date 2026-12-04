@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-womens-body-shavers-6-picks-016bdd99226384d5",
-  "request_sha256": "016bdd99226384d5730a43aa0dc49d50352f0cb7643888b531f6774446e5c65a",
-  "image_sha256": "a5b447a6d53146c30bc78d3fbe237dea927f70b9e56fe92d200e03f3fbfbf90d",
-  "width": 1536,
+  "generated_at": "2026-12-04T20:40:14.162550+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-02T12:03:48.079222+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5649d856cb9cbc84cef6a4a848657389f9eeca64deb08f1a20990d34d909f105",
+  "member_binding_revision": 44,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/02/rollout-2026-12-02T09-26-52-01a23425-a4d6-7c53-89d1-477bed1efe3a.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-04T20:40:14.163775+00:00",
+  "summary": "女性がボディシェーバーを脚に当てる、手入れ道具を添えた落ち着いた洗面台のシーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a242c8-4114-7481-95b5-af6941affc87",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 142848,
+    "input_tokens": 153687,
+    "output_tokens": 877,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 154564,
+    "uncached_input_tokens": 10839
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "5649d856cb9cbc84cef6a4a848657389f9eeca64deb08f1a20990d34d909f105",
+    "model": "gpt-6-sol",
+    "reason": "女性が脚にボディシェーバーを当てており、手足や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
