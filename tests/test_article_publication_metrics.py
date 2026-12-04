@@ -46,3 +46,21 @@ def test_generate_fails_when_metadata_and_sitemap_disagree(monkeypatch, tmp_path
         assert "metadata/sitemap mismatch" in str(exc)
     else:
         raise AssertionError("mismatch must fail closed")
+
+
+def test_sitemap_topic_pages_are_not_articles(monkeypatch, tmp_path):
+    _write_fixture(tmp_path, [
+        {"article_id": "a", "slug": "a", "status": "published", "published_at": "2026-09-26T10:00:00+09:00"}
+    ], ["a"])
+    sitemap = tmp_path / "sitemap.xml"
+    xml = sitemap.read_text()
+    sitemap.write_text(xml.replace("</urlset>",
+        "<url><loc>https://www.sellemy.jp/categories/</loc></url>"
+        "<url><loc>https://www.sellemy.jp/article/gadget/topics/av.html</loc></url>"
+        "<url><loc>https://www.sellemy.jp/article/beauty/topics/skin.html</loc><lastmod>2026-09-26</lastmod></url>"
+        "</urlset>"))
+    monkeypatch.setattr(metrics, "ARTICLES", tmp_path / "json" / "articles.json")
+    monkeypatch.setattr(metrics, "SITEMAP", sitemap)
+    monkeypatch.setattr(metrics, "OUTPUT", tmp_path / "metrics.json")
+    assert metrics._sitemap_articles() == {"a": "2026-09-26"}
+    assert metrics.generate()["published_articles"] == 1

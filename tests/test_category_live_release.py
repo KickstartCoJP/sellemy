@@ -57,3 +57,23 @@ def test_temporary_preview_pages_are_removed_and_source_articles_intact():
     assert not (ROOT/'preview/category-pages').exists()
     assert not (ROOT/'preview/category-navigation').exists()
     assert 'class="category-discovery"' not in (ROOT/'article/beauty/autumn-cheek-blush-6-picks.html').read_text()
+
+
+def test_all_public_category_canonicals_registered_once_in_sitemap():
+    from collections import Counter
+    from xml.etree import ElementTree as ET
+    ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+    urls = Counter(n.text for n in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc', ns))
+    landing = BeautifulSoup((ROOT/'categories/index.html').read_text(), 'html.parser')
+    target_paths = {a['href'] for a in landing.select('.category-tiles a.category-tile')}
+    for category in GENRES:
+        top = BeautifulSoup((ROOT/'article'/category/'index.html').read_text(), 'html.parser')
+        target_paths.update(a['href'] for a in top.select('.category-tiles a.category-tile'))
+    assert target_paths == {'/'+p.relative_to(ROOT).as_posix() for p in (ROOT/'article').glob('*/topics/*.html')}
+    assert target_paths
+    assert urls[landing.select_one('link[rel=canonical]')['href']] == 1
+    for path in target_paths:
+        doc = BeautifulSoup((ROOT/path.lstrip('/')).read_text(), 'html.parser')
+        assert not doc.select_one('meta[name=robots]')
+        assert urls[doc.select_one('link[rel=canonical]')['href']] == 1
+    assert all(n == 1 for n in urls.values())
