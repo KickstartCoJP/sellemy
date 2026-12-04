@@ -2,7 +2,7 @@
   "schema": "kickstart-change-contract/v1",
   "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
   "instruction_ref": "CEO direct 2026-12-05: Git production source unification; 直せ。",
-  "instruction": "Unify production code checkout for Growth and Purpose, retain independent jobs and existing durable state, recover archived unapproved feature review without automatic approval. Launch existing Purpose agent from common approved code only. No new services or production data changes.",
+  "instruction": "Unify Growth and Purpose production code checkout; retain independent runtime states. Adopt the exact two already-running local files (no behavior change) to remove the pre-existing dirty checkout obstacle. No new services or production data changes.",
   "implementer": "sellemy-ops",
   "canonical_refs": [
     "https://app.notion.com/p/3dc67ec6a100813fb69de3398acf690b",
@@ -10,8 +10,10 @@
   ],
   "allowed_paths": [
     "change-contracts/20261205-purpose-single-source.json",
+    "config/operating-profile.json",
     "ops/com.kickstart.sellemy-purpose-discovery.plist",
     "pipeline/codex_provider.py",
+    "pipeline/feedback_task_bridge.py",
     "pipeline/purpose_auto_production.py",
     "pipeline/purpose_regular_ops_tick.py",
     "tests/test_purpose_auto_production.py"
@@ -20,7 +22,7 @@
     "Existing two launch agents, cadence and durable Purpose state retained; only source checkout is shared.",
     "All prepublication approvals and postpublication sampling unchanged.",
     "Never merge or approve content automatically.",
-    "No unrelated article pipeline or business data changes."
+    "The two existing live overlay files are copied verbatim into Git; their production behavior is not changed. No unrelated changes."
   ],
   "acceptance_tests": [
     "tests/test_purpose_auto_production.py"

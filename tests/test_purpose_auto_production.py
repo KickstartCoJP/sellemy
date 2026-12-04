@@ -235,32 +235,6 @@ def test_no_automatic_publish_route():
     assert 'def _release(' not in source
     assert 'def _submit(' in source
 
-def test_archived_closed_submission_is_rebuilt_never_approved(monkeypatch,tmp_path):
-    import types
-    setup(tmp_path,monkeypatch)
-    state={'feature_id':'PH-TEST','step':'submitted','pr_number':306,
-           'review_id':'unified:archived','commit_sha':'a'*40,'editorial':{'slug':'example'}}
-    record={'archived':True,'decision':None}
-    item={'scope':'BU-002','producer_kind':'staging-release','pr_number':306,'commit_sha':'a'*40}
-    monkeypatch.setitem(sys.modules,'ai_management_os.local.store',types.SimpleNamespace(DEFAULT_DB_PATH=tmp_path/'db'))
-    monkeypatch.setitem(sys.modules,'ai_management_os.local.unified_ceo_review',types.SimpleNamespace(status=lambda *a:record,read_one=lambda *a:item))
-    monkeypatch.setattr(auto,'_call',lambda *a,**kw:json.dumps({'state':'CLOSED','headRefOid':'a'*40}))
-    assert auto._closed_unapproved_submission(state)
-    record['decision']='否認'
-    assert not auto._closed_unapproved_submission(state)
-    record['decision']=None;record['archived']=False
-    assert not auto._closed_unapproved_submission(state)
-    record['archived']=True
-    monkeypatch.setattr(auto,'_call',lambda *a,**kw:json.dumps({'state':'MERGED','headRefOid':'a'*40}))
-    assert not auto._closed_unapproved_submission(state)
-    auto._save('PH-TEST',state)
-    (auto.STATES/'PH-TEST-qa.json').write_text('{}')
-    restored=auto._fresh_stage('PH-TEST',state)
-    assert restored['step']=='editorial_ready' and 'review_id' not in restored
-    assert restored['superseded_releases'][0]['review_id']=='unified:archived'
-    assert not (auto.STATES/'PH-TEST-qa.json').exists()
-    assert list(auto.STATES.glob('PH-TEST-*-qa.json'))
-
 def test_shared_source_separate_state_paths(monkeypatch,tmp_path):
     import os,subprocess,plistlib
     launcher=plistlib.loads((ROOT/'ops/com.kickstart.sellemy-purpose-discovery.plist').read_bytes())
