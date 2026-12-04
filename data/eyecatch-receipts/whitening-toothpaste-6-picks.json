@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-whitening-toothpaste-6-picks-1a2b54d7ff84558d",
-  "request_sha256": "1a2b54d7ff84558d72714326f18bf5b48e83599c09d2fbadf780e732c7528c95",
-  "image_sha256": "1514d8bc96f0132c28f6002fe41e6c8851821ba573392e9ed4270f3988aa3749",
-  "width": 1536,
+  "generated_at": "2026-12-04T21:21:43.086266+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T14:10:40.979611+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f4eb15bfefa59b633efc1f282b83455b5d2cf8a2eafe6acc9672045e893ed74d",
+  "member_binding_revision": 45,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T06-13-17-01a242e7-7e48-7eb0-887a-356f0a340973.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 47,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-04T21:21:43.087528+00:00",
+  "summary": "コーヒーと紅茶のカップを添え、歯磨き前に歯磨き粉を手に取る洗面台の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a242e8-69b5-7043-abc7-a7892de562cd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 118016,
+    "input_tokens": 149920,
+    "output_tokens": 696,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 150616,
+    "uncached_input_tokens": 31904
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial bathroom vanity",
+  "visual_qa": {
+    "image_sha256": "f4eb15bfefa59b633efc1f282b83455b5d2cf8a2eafe6acc9672045e893ed74d",
+    "model": "gpt-6-sol",
+    "reason": "歯磨き粉と歯ブラシを持つ人物の手指や物の形に明らかな異常はなく、コーヒー・紅茶による着色汚れを扱う記事にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
