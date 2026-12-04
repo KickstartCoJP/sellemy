@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "CEO 143件復旧, Sentinel_9a9dd3a74f108191af83d1f865411c07",
+  "instruction": "既存の公開済み復旧で、商品確認を必要とする原稿終了理由が一致する案件だけを、元の案件の既存独立Product確認へ戻す。",
+  "implementer": "COO direct staging; no Codex",
+  "canonical_refs": [
+    "Sellemy 20 Operating Model — published article recovery",
+    "Sellemy 30 Content Production Pipeline — route by failure cause",
+    "Sellemy 55 Growth quality contract — verified recovery"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-legacy-writer-product-return-20261205.json",
+    "pipeline/legacy_article_recovery.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_legacy_writer_product_return.py"
+  ],
+  "preserved_rules": [
+    "Preserve the public article, theme, URL, Job and quality history.",
+    "No new task, no change to code providers or publication. Only exact present Writer product concerns and current Product evidence may enter the existing independent Product verifier; no products or approvals are changed by the handoff."
+  ],
+  "acceptance_tests": [
+    "tests/test_legacy_writer_product_return.py"
+  ]
+}

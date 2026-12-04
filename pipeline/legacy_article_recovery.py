@@ -577,3 +577,80 @@ def _resume_terminal_product_search_locked(slug: str, request: dict) -> dict:
                        detail={'prior_job_revision': revision, 'prior_failure_signature': fingerprint['signature'],
                                'recovery_sha256': digest(transfer), 'prior_quality_streak': previous_count,
                                'queries': variants})
+
+def resume_terminal_writer_product_return(slug: str, request: dict) -> dict:
+    """Send a version-pinned Writer product concern to the existing Product verifier."""
+    import fcntl
+    from comparison_acceptance import digest, evidence_content, product_issues
+    from growth_recovery import _iso, _save_state
+
+    if not SLUG.fullmatch(slug) or not (job_dir(slug) / 'state.json').is_file():
+        raise ValueError('existing legacy Writer job required')
+    with (job_dir(slug) / '.writer-product-recovery.lock').open('a') as lock:
+        fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+        state = load_job(slug)
+        revision = request.get('job_revision')
+        if (state.get('source'), state.get('status'), state.get('current_stage'),
+                state.get('last_failure_code')) != ('legacy_repair', 'FAILED', 'WRITER_FAILED', 'WRITER_BLOCKED'):
+            raise ValueError('expected a current terminal Writer product concern')
+        if revision != state.get('updated_at') or not state.get('published_commit') or not live_baseline_available(slug,state.get('category')):
+            raise ValueError('current published Writer failure revision required')
+        if read_artifact(slug, 'owner-quality-case.json', {}):
+            raise ValueError('existing owner case must use its own route')
+        if (read_artifact(slug, MARKER, {}) or {}).get('phase') != 'regular_repair':
+            raise ValueError('existing legacy repair required')
+        blocked = read_artifact(slug, 'writer-blocked.json', {}) or {}
+        why = blocked.get('reasons') or []
+        if (blocked.get('needs_product_reselection') is not True or not isinstance(why,list)
+                or not all(isinstance(v,str) and v.strip() for v in why) or not why
+                or digest(blocked) != request.get('writer_rejection_digest')
+                or '; '.join(why)[:2000] != state.get('last_failure_reason')):
+            raise ValueError('exact saved Writer product request required')
+        with (job_dir(slug) / 'history.jsonl').open() as stream:
+            terminal = next((row for line in stream if (row := json.loads(line)).get('at') == revision), {})
+        detail = terminal.get('detail') or {}
+        if (terminal.get('slug'), terminal.get('event'), terminal.get('status'), terminal.get('current_stage'),
+                detail.get('stage'),detail.get('failure_code')) != (
+                    slug,'STAGE_FAILED','FAILED','WRITER_FAILED','writer','WRITER_BLOCKED'):
+            raise ValueError('Writer terminal history does not match')
+        evidence = read_artifact(slug, 'evidence.json', {}) or {}
+        if evidence.get('slug') != slug or product_issues(evidence) or digest(evidence) != request.get('evidence_digest'):
+            raise ValueError('exact independently accepted Product baseline required')
+        by_ref = {p['ref']:p['asin'] for p in evidence['products']}
+        mentioned = {m.group(0) for value in why for m in re.finditer(r'(?<![A-Za-z0-9])p[1-6](?![A-Za-z0-9])',value,re.I)}
+        refs = sorted({m.lower() for m in mentioned} & set(by_ref))
+        # If the recorded concern does not use p-numbers, check the existing set,
+        # not a guessed product. No replacement is accepted by this operation.
+        refs = refs or sorted(by_ref)
+        new_remediation = {'writer_review_pending': True, 'writer_refs': refs,
+                           'writer_evidence_sha256': digest(evidence_content(evidence)),
+                           'issues': why}
+        new_blocker = {'needs_product_reselection': True, 'reasons': why}
+        file = 'legacy-writer-product-return.json'
+        staged = read_artifact(slug, file, {}) or {}
+        if staged.get('revision') == revision:
+            if staged.get('request') != request:
+                raise ValueError('different Writer product return already staged')
+            if (read_artifact(slug,'product-qa-remediation.json',{}) not in
+                    (staged['before_product_remediation'],new_remediation)
+                    or read_artifact(slug,'product-blocker.json',{}) not in
+                    (staged['before_product_blocker'],new_blocker)):
+                raise ValueError('Writer product return artifacts changed')
+        else:
+            staged = {'revision':revision,'request':request,
+                      'before_product_remediation':read_artifact(slug,'product-qa-remediation.json',{}),
+                      'before_product_blocker':read_artifact(slug,'product-blocker.json',{})}
+            write_artifact(slug, file, staged)
+        if load_job(slug) != state:
+            raise ValueError('Writer job changed during recovery')
+        write_artifact(slug,'product-qa-remediation.json',new_remediation)
+        write_artifact(slug,'product-blocker.json',new_blocker)
+        prior_count = int(state.get('consecutive_quality_failures') or 0)
+        state.update(status='ACTIVE',current_stage='WRITER_PENDING',next_retry_at=_iso(),
+                     consecutive_quality_failures=0,last_failure_code=None,last_failure_class=None,last_failure_reason=None)
+        state['quality_ng_by_gate'] = {**(state.get('quality_ng_by_gate') or {}), 'writer':0}
+        state.pop('provider_retry',None)
+        state.pop('legacy_writer_recovery_sha256',None)
+        return _save_state(state,event='LEGACY_WRITER_PRODUCT_CHECK_RESUMED',
+                           detail={'prior_job_revision':revision,'prior_quality_streak':prior_count,
+                                   'refs':refs,'writer_rejection_digest':digest(blocked)})
