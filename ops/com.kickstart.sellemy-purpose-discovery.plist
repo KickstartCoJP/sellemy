@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.kickstart.sellemy-purpose-discovery</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/kickstart/sellemy-prod-growth-20261016/.venv/bin/python</string>
+		<string>/Users/kickstart/sellemy-prod-growth-20261016/pipeline/purpose_regular_ops_tick.py</string>
+		<string>--task-id</string>
+		<string>TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/kickstart/sellemy/logs/purpose-discovery.error.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/kickstart/sellemy/logs/purpose-discovery.log</string>
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Hour</key>
+		<integer>5</integer>
+		<key>Minute</key>
+		<integer>30</integer>
+	</dict>
+	<key>WorkingDirectory</key>
+	<string>/Users/kickstart/sellemy-prod-growth-20261016</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+		<key>SELLEMY_PURPOSE_STATE_ROOT</key>
+		<string>/Users/kickstart/sellemy-purpose-runtime</string>
+		<key>SELLEMY_CODEX_STATE_ROOT</key>
+		<string>/Users/kickstart/sellemy-purpose-runtime</string>
+		<key>PYTHONDONTWRITEBYTECODE</key>
+		<string>1</string>
+	</dict>
+</dict>
+</plist>

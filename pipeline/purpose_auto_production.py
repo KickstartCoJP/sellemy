@@ -17,11 +17,11 @@ from pathlib import Path
 
 from purpose_model_adapter import (generate_feature_editorial, independent_qa,
                                    review_feature_relation_batch, refine_feature_relations)
-from purpose_regular_ops_tick import (ROOT, ARTICLE_SOURCE, HIGH_RISK, published_features,
+from purpose_regular_ops_tick import (ROOT, STATE_ROOT, ARTICLE_SOURCE, HIGH_RISK, published_features,
                                       article_fingerprints, rejected_pairs, pending_pairs, atomic)
 
 PROD=Path('/Users/kickstart/sellemy-prod-growth-20261016')
-STATES=ROOT/'data/purpose-regular-ops/production'
+STATES=STATE_ROOT/'data/purpose-regular-ops/production'
 SEED=ROOT/'config/purpose_relation_seed.json'
 PYTHON=Path('/Users/kickstart/sellemy-growth-runtime/.venv/bin/python')
 REPO='KickstartCoJP/sellemy'
@@ -216,6 +216,19 @@ def _stage(fid:str,state:dict)->dict:
         _call('git','worktree','add','-b',branch,str(worktree),'origin/main',cwd=PROD)
     elif _call('git','branch','--show-current',cwd=worktree)!=branch:
         raise RuntimeError('staging worktree branch does not match exact feature')
+    # Reuse the same certified hero when only the publication baseline changed.
+    for old in reversed(state.get('superseded_releases',[])):
+        if not old.get('worktree') or not old.get('image_sha256'):continue
+        source=Path(old['worktree'])
+        image=source/'img/themes'/f'{slug}.png'
+        receipt=source/'data/feature-eyecatch-receipts'/f'{slug}.json'
+        if image.is_file() and receipt.is_file() and _hash(image)==old['image_sha256']:
+            import shutil
+            for src in (image,receipt):
+                target=worktree/src.relative_to(source)
+                if not target.exists():
+                    target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,target)
+            break
     # Continue only if this checkout holds the current candidate; no production mutation.
     fpath=worktree/'config/purpose_features_seed.json'
     rpath=worktree/'config/purpose_relation_seed.json'
@@ -446,6 +459,40 @@ def tick()->dict:
         finally:fcntl.flock(lk.fileno(),fcntl.LOCK_UN)
 
 
+def _fresh_stage(fid:str,state:dict)->dict:
+    """Keep editorial/relation work; rebuild against current main without old DB overwrite."""
+    old={k:state[k] for k in ('worktree','branch','stage_tag','pr_number','pr_url','commit_sha','review_id','submission_id','page_sha256','image_sha256','rendered_qa') if k in state}
+    state.setdefault('superseded_releases',[]).append(old)
+    for k in old:state.pop(k,None)
+    state.pop('build_receipt',None)
+    state['stage_tag']=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%f')
+    # Old QA/build receipts stay as history, not authorization of the rebuilt files.
+    for suffix in ('-build-receipt.json','-qa.json'):
+        path=STATES/(fid+suffix)
+        if path.exists():path.rename(STATES/(fid+'-'+state['stage_tag']+suffix))
+    state['step']='editorial_ready'
+    return _save(fid,state)
+
+
+def _closed_unapproved_submission(state:dict)->bool:
+    # Never infer permission from a closed PR. Only an exact, archived,
+    # undecided record and a closed (not merged) PR may be restaged.
+    if not all(state.get(k) for k in ('review_id','pr_number','commit_sha')):return False
+    import sys
+    sys.path.insert(0,'/Users/kickstart/ai-management-os')
+    from ai_management_os.local.store import DEFAULT_DB_PATH
+    from ai_management_os.local.unified_ceo_review import status,read_one
+    root=DEFAULT_DB_PATH.parent
+    record=status(root,state['review_id'])
+    item=read_one(root,state['review_id'])
+    if not record['archived'] or record['decision'] is not None:return False
+    if (item.get('scope'),item.get('producer_kind'),item.get('pr_number'),item.get('commit_sha')) != ('BU-002','staging-release',state['pr_number'],state['commit_sha']):
+        raise ValueError('archived review identity mismatch')
+    pr=json.loads(_call('gh','pr','view',str(state['pr_number']),'--repo',REPO,
+                        '--json','state,headRefOid',cwd=PROD))
+    return pr['state']=='CLOSED' and pr['headRefOid']==state['commit_sha']
+
+
 def _tick_locked()->dict:
     try:_dispatch_samples()
     except Exception as exc:print('Purpose postpublish review delivery deferred: '+str(exc)[:300])
@@ -462,6 +509,14 @@ def _tick_locked()->dict:
     for file in sorted(STATES.glob('PH-*.json')) if STATES.is_dir() else []:
         prior=json.loads(file.read_text())
         if prior.get('step')=='submitted' and prior.get('feature_id') not in published_features():
+            if _closed_unapproved_submission(prior):
+                # An archived review cannot be approved. Rebuild against the
+                # current main; keep all prior QA receipts as history only.
+                restored=_fresh_stage(prior['feature_id'],prior)
+                fid=prior['feature_id']
+                staged=_stage(fid,restored)
+                qa=_qa_staged(fid,staged)
+                return _submit(fid,qa) if qa['step']=='qa_passed' else qa
             pending.append({'feature_id':prior['feature_id'],'pr_number':prior.get('pr_number')})
     if pending:
         return {'status':'awaiting_prior_ceo_feature_release','pending_reviews':pending}

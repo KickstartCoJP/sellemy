@@ -170,11 +170,17 @@ def _usage(stdout: str) -> dict:
     return latest
 
 
+def _codex_runtime_dir(root: Path) -> Path:
+    # A launcher may isolate durable state without introducing a second code checkout.
+    state_root = os.environ.get('SELLEMY_CODEX_STATE_ROOT')
+    return (Path(state_root).resolve() if state_root else root) / '.runtime' / 'sellemy-codex'
+
+
 def _append_usage(root: Path, surface_key: str, *, stage: str, model: str, session_id: str,
                   session_turn: int, usage: dict, operation_key: str = '') -> None:
     if not usage:
         return
-    directory = root / '.runtime' / 'sellemy-codex'
+    directory = _codex_runtime_dir(root)
     directory.mkdir(parents=True, exist_ok=True)
     row = {
         'recorded_at': datetime.now(timezone.utc).isoformat(),
@@ -187,7 +193,7 @@ def _append_usage(root: Path, surface_key: str, *, stage: str, model: str, sessi
 
 def _runtime_paths(root: Path, surface_key: str) -> tuple[Path, Path]:
     safe = ''.join(ch if ch.isalnum() or ch in '-_' else '-' for ch in surface_key)
-    directory = root / '.runtime' / 'sellemy-codex'
+    directory = _codex_runtime_dir(root)
     directory.mkdir(parents=True, exist_ok=True)
     if surface_key == DESIGNER_SURFACE:
         brief_name = 'designer-brief.md'
@@ -199,7 +205,7 @@ def _runtime_paths(root: Path, surface_key: str) -> tuple[Path, Path]:
 
 
 def _context_control_path(root: Path) -> Path:
-    return root / '.runtime' / 'sellemy-codex' / 'context-controller.json'
+    return _codex_runtime_dir(root) / 'context-controller.json'
 
 
 def _context_policy(surface_key: str) -> dict:
@@ -332,7 +338,7 @@ def _run_binding_rotation(surface_key: str, old_thread: str, new_thread: str, ar
 
 
 def _rollback_context(command: tuple[str, ...], model: str, root: Path, surface_key: str, state_path: Path, brief_path: Path, *, timeout: int) -> dict:
-    lock_path = root / '.runtime' / 'sellemy-codex' / 'context-rotation.lock'
+    lock_path = _codex_runtime_dir(root) / 'context-rotation.lock'
     lock_path.parent.mkdir(parents=True, exist_ok=True)
     with lock_path.open('a+', encoding='utf-8') as handle:
         fcntl.flock(handle.fileno(), fcntl.LOCK_EX)
@@ -398,7 +404,7 @@ def _rollback_context(command: tuple[str, ...], model: str, root: Path, surface_
 def _archive_context(root: Path, surface_key: str, session_id: str, binding: dict,
                      state_path: Path, brief_path: Path) -> Path:
     stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
-    archive = root / '.runtime' / 'sellemy-codex' / 'context-archive' / surface_key / f'{stamp}-{session_id}'
+    archive = _codex_runtime_dir(root) / 'context-archive' / surface_key / f'{stamp}-{session_id}'
     archive.mkdir(parents=True, exist_ok=False)
     if state_path.exists():
         shutil.copy2(state_path, archive / state_path.name)
@@ -470,7 +476,7 @@ def _rotate_context(command: tuple[str, ...], model: str, root: Path, surface_ke
                     binding: dict, state_path: Path, brief_path: Path, *, timeout: int) -> dict:
     if not _context_policy(surface_key).get('enabled'):
         return {}
-    lock_path = root / '.runtime' / 'sellemy-codex' / 'context-rotation.lock'
+    lock_path = _codex_runtime_dir(root) / 'context-rotation.lock'
     lock_path.parent.mkdir(parents=True, exist_ok=True)
     with lock_path.open('a+', encoding='utf-8') as handle:
         fcntl.flock(handle.fileno(), fcntl.LOCK_EX)
@@ -971,7 +977,7 @@ def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prom
     strict_schema = _strict_schema(schema)
     task_prompt = (
         'You are executing as the canonical BU-002 Codex Member ' + surface_key + '. '
-        'Before executing the task, read ' + str(canon_bridge) + ' and ' + str(brief_path.relative_to(root)) + '. '
+        'Before executing the task, read ' + str(canon_bridge) + ' and ' + str(brief_path.relative_to(root) if brief_path.is_relative_to(root) else brief_path) + '. '
         'The canon bootstrap is a non-canonical runtime bridge; its Authority order tells you what is authoritative. ' +
         ('Treat the Designer brief as compact non-canonical operational guidance; current Visual canon and current task input win. '
          if surface_key == DESIGNER_SURFACE else
