@@ -37,8 +37,20 @@ def published_features():
     # Read the deployed Sellemy DB, not this isolated Purpose checkout's stale copy.
     from purpose_relation_discovery import DB
     con=sqlite3.connect(f'file:{DB}?mode=ro', uri=True)
-    try:return {r[0] for r in con.execute("select feature_id from features where lifecycle_status='published'")}
+    try:
+        published={r[0] for r in con.execute("select feature_id from features where lifecycle_status='published'")}
     finally:con.close()
+    # Static pages and published seed are merged as one CEO-approved PR.
+    # Do not rediscover a released feature while its DB rows await the next
+    # article publication transaction.
+    deployed=Path(DB).parents[1]
+    feature_seed=deployed/'config/purpose_features_seed.json'
+    if feature_seed.is_file():
+        for row in json.loads(feature_seed.read_text()).get('features',[]):
+            if (row.get('lifecycle_status')=='published' and
+                (deployed/'themes'/f"{row['slug']}.html").is_file()):
+                published.add(row['feature_id'])
+    return published
 
 def article_fingerprints():
     # Rejections apply to the exact published article content, never its future revisions.

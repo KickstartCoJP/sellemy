@@ -310,8 +310,8 @@ def _commit_staged_feature(fid:str,state:dict,worktree:Path,changed:list[str])->
           " def test_exact_feature(self):\n"
           "  root=Path(__file__).resolve().parents[1]\n"
           f"  fid={fid!r};slug={slug!r}\n"
-          "  with sqlite3.connect(root/'data/sellemy.db') as c:\n"
-          "   n=c.execute('select count(*) from article_feature_relations where feature_id=? and active=1',(fid,)).fetchone()[0]\n"
+          "  relations=json.loads((root/'config/purpose_relation_seed.json').read_text())['relations']\n"
+          "  n=sum(r.get('feature_id')==fid for r in relations)\n"
           "  self.assertGreaterEqual(n,6)\n"
           "  h=(root/'themes'/f'{slug}.html').read_text()\n"
           "  self.assertEqual(h.count('class=\"feature-article-card\"'),n)\n"
@@ -333,9 +333,11 @@ def _submit(fid:str,state:dict)->dict:
         raise ValueError('QA-approved page bytes changed')
     if not state.get('pr_number'):
         _call('git','add','--','config/purpose_features_seed.json','config/purpose_relation_seed.json',
-              'data/sellemy.db','themes','index.html','sitemap.xml','img/themes',
+              'themes','index.html','sitemap.xml','img/themes',
               'article',cwd=worktree,timeout=90)
         changed=_call('git','diff','--cached','--name-only',cwd=worktree).splitlines()
+        if 'data/sellemy.db' in changed:
+            raise ValueError('Purpose staging must not merge a shared binary DB snapshot')
         if not changed:
             # Recovery after a successful commit and interrupted PR creation.
             subject=_call('git','log','-1','--format=%s',cwd=worktree)

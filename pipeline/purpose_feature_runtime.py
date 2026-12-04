@@ -381,6 +381,35 @@ def _ensure_css() -> None:
     css.write_text(text, encoding='utf-8')
 
 
+
+def reconcile_published_feature_seeds(conn: sqlite3.Connection) -> list[str]:
+    """Backfill only released feature identities missing from the shared DB.
+
+    A CEO-approved feature release carries immutable seeds and static pages,
+    never a competing binary DB snapshot. Article publication materializes its
+    released feature data in the same normal DB publication unit.
+    """
+    features = json.loads(FEATURE_SEED.read_text(encoding='utf-8')).get('features', [])
+    relations = json.loads(RELATION_SEED.read_text(encoding='utf-8')).get('relations', [])
+    added=[]
+    for feature in features:
+        if feature.get('lifecycle_status') != 'published':
+            continue
+        fid=feature['feature_id'];slug=feature['slug']
+        if not (THEMES / f'{slug}.html').is_file():
+            continue  # Never materialize a feature without its released page.
+        if conn.execute('SELECT 1 FROM features WHERE feature_id=?',(fid,)).fetchone():
+            continue
+        accepted=[x for x in relations if x.get('feature_id')==fid]
+        if len(accepted)<6 or sum(x.get('relation_type')=='core' for x in accepted)<4:
+            raise ValueError('released feature seed fails minimum relation gate: '+fid)
+        upsert_feature(conn,feature)
+        if upsert_relations(conn,feature,accepted)!=len(accepted):
+            raise ValueError('released feature relation readback mismatch: '+fid)
+        added.append(fid)
+    return added
+
+
 def apply_feature_slice(feature_id: str) -> dict[str, Any]:
     feature = _load_feature(feature_id)
     relations = _load_relations(feature_id)
@@ -403,6 +432,7 @@ def apply_feature_slice(feature_id: str) -> dict[str, Any]:
     try:
         ensure_schema(conn)
         synced = sync_articles(conn)
+        reconcile_published_feature_seeds(conn)
         upsert_feature(conn, feature)
         relation_count = upsert_relations(conn, feature, relations)
         conn.commit()

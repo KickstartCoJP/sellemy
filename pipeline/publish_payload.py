@@ -18,7 +18,7 @@ from comparison_acceptance import load_receipt
 from publish_gate import require_publishing_enabled
 from renderer import render_article
 from listing_static import sync as sync_static_catalogs
-from purpose_feature_runtime import article_related_features
+from purpose_feature_runtime import article_related_features, reconcile_published_feature_seeds
 from review_gate import run_review_gate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -169,6 +169,7 @@ def _upsert_products(payload: dict, evidence: dict) -> list[str]:
     canonical_ids = []
     with sqlite3.connect(DB) as connection:
         _ensure_product_schema(connection)
+        reconcile_published_feature_seeds(connection)
         for product in evidence['products']:
             asin = product['asin'].upper()
             old = connection.execute('SELECT product_id FROM products WHERE asin=?', (asin,)).fetchone()
