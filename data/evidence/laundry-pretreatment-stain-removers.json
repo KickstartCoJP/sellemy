@@ -4,155 +4,318 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "target_stains",
+      "id": "popular",
       "keywords": [
-        "皮脂",
-        "食べこぼし",
-        "油汚れ",
-        "漂白成分"
+        "人気・定番"
       ],
-      "label": "対象となる汚れと成分の表示"
+      "label": "人気・定番"
     },
     {
-      "id": "fabric_compatibility",
+      "id": "price_lower",
       "keywords": [
-        "綿",
-        "化学繊維",
-        "毛・絹",
-        "色落ち確認"
+        "候補の中で価格を抑えたいとき"
       ],
-      "label": "使える繊維と色柄物への使用条件"
+      "label": "候補の中で価格を抑えたいとき"
     },
     {
-      "id": "application_laundering",
+      "id": "price_higher",
       "keywords": [
-        "直塗り",
-        "スプレー",
-        "固形",
-        "放置時間",
-        "本洗い"
+        "候補の中で予算に余裕があるとき"
       ],
-      "label": "塗布方法と本洗いまでの手順"
+      "label": "候補の中で予算に余裕があるとき"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/laundry-pretreatment-stain-removers/laundry-pretreatment-stain-removers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "e7eae30780c0039247fad048aa625365de583735a1f5b7f4c6d8e2f650691fd4",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23565,
+      "listing_identity_citations_repaired": [
+        "p2",
+        "p3",
+        "p4",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1134,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 299,
+      "session_id": "01a242d7-3189-7160-8950-f4a4c2eefe13",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "シャボン玉 酸素系漂白剤",
+          "identity_quote": "",
+          "reason": "掲載タイトルで酸素系漂白剤として識別でき、染み抜き用途も示されている。提示された評価4.5、レビュー4384件は人気・定番グループへの配置と整合する。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "アイメディア(Aimedia) 洗濯洗剤 エリそで洗剤 185g しみ抜き剤 業務用 日本製 クリーニング屋さん品質 頑固汚れ スティック型",
+          "identity_quote": "アイメディア(Aimedia) 洗濯洗剤 エリそで洗剤 185g しみ抜き剤 業務用 日本製 クリーニング屋さん品質 頑固汚れ スティック型",
+          "reason": "掲載タイトルから襟・袖向けの洗剤として識別でき、衣類の部分汚れを扱う企画に合う。提示された評価4.0、レビュー3782件は人気・定番グループへの配置と整合する。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "レオニス シミがよく落ち、生地を傷めないソフトなペン先 しみ抜きペン（12ml）［99664］",
+          "identity_quote": "レオニス シミがよく落ち、生地を傷めないソフトなペン先 しみ抜きペン（12ml）［99664］",
+          "reason": "検証済みの商品掲載情報から型番99664のしみ抜きペンと識別でき、部分的な染み抜きに合う。確認価格654円は高価格側の2商品より低い。生地を傷めないという効果は保証された事実として扱わない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "ドクターベックマン 原因別シミとり剤 食用油/トマトソース/カレー/醤油用 去年のシミも落とすスゴ腕 ステインデビルス50ml",
+          "identity_quote": "ドクターベックマン 原因別シミとり剤 食用油/トマトソース/カレー/醤油用 去年のシミも落とすスゴ腕 ステインデビルス50ml",
+          "reason": "掲載タイトルから対象汚れを示す染みとり剤として識別できる。確認価格708円は高価格側の2商品より低い。古い染みへの効果は実証済みとして扱わない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "ライオン トップシミとりレスキュー",
+          "identity_quote": "",
+          "reason": "掲載タイトルから染みとり剤として識別できる。4個セットという販売形態を別商品の根拠にはしていない。確認価格2400円は低価格側の2商品より高い。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "identity_key": "RINENNA （リネンナ）Pro #ZERO100g 染み抜き剤｜油・メイク・日焼け止め汚れに特化｜無香料",
+          "identity_quote": "RINENNA （リネンナ）Pro #ZERO100g 染み抜き剤｜油・メイク・日焼け止め汚れに特化｜無香料",
+          "reason": "掲載タイトルからPro #ZEROという染み抜き剤として識別でき、油・メイク・日焼け止め汚れへの用途が示されている。確認価格3852円は低価格側の2商品より高い。汚れへの効果は実証済みとして扱わない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "記事のないEvidence-only審査。6商品の掲載タイトルから、それぞれ異なる染み抜き関連商品として識別できる。各商品は割り当てられた紹介グループに適合し、低価格側の2商品は高価格側の2商品より確認価格が低い。掲載文中の効果表現は実証済みの性能として扱わない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "トップ ナノックス(NANOX) トップ エリそで用 本体 250g (× 2)",
-      "asin": "B0H99RK26N",
-      "brand": "ライオン",
+      "amazon_title": "シャボン玉 酸素系漂白剤 750g 漂白 消臭 除菌 染み抜き ナチュラルクリーニング",
+      "asin": "B07HFMH2F3",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-04T20:53:38.185082+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81AswEzBIjL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "application_laundering"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H99RK26N",
+      "image_url": "https://m.media-amazon.com/images/I/61rdoC70L+L._AC_UL320_.jpg",
+      "observed_price": 461,
+      "product_id": "AMZ-B07HFMH2F3",
+      "provisional": true,
+      "rating": 4.5,
       "ref": "p1",
-      "search_key": "ヴァニッシュ オキシアクション 布用 シミ抜きスプレー 450ｍ",
-      "selection_score": 0.49,
-      "selected_variant": {
-        "volume": "250g",
-        "quantity": 2,
-        "package": "本体2本セット"
-      }
+      "review_count": 4384,
+      "search_key": "シャボン玉 酸素系漂白剤 750g 漂白 消臭 除菌 染み抜き",
+      "selection_reason": "シャボン玉 酸素系漂白剤 750g 漂白 消臭 除菌 染み抜き ナチュラルクリーニング",
+      "sources": []
     },
     {
-      "amazon_title": "OXICLEAN(オキシクリーン) オキシクリーン マックスフォース ジェルスティック 175g",
-      "asin": "B00D2R08HS",
-      "brand": "グラフィコ",
+      "amazon_title": "アイメディア(Aimedia) 洗濯洗剤 エリそで洗剤 185g しみ抜き剤 業務用 日本製 クリーニング屋さん品質 頑固汚れ スティック型",
+      "asin": "B0CW5WD2YN",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-04T20:53:38.185082+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/712dLgFXm0L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B00D2R08HS",
+      "image_url": "https://m.media-amazon.com/images/I/61y+ruFMkML._AC_UL320_.jpg",
+      "observed_price": 970,
+      "product_id": "AMZ-B0CW5WD2YN",
+      "provisional": true,
+      "rating": 4.0,
       "ref": "p2",
-      "search_key": "2本セット トッ プ プレケア 部分洗い剤 シミ用 本体 160",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "mass_g": 175,
-        "count": 1
-      }
+      "review_count": 3782,
+      "search_key": "アイメディア(Aimedia) 洗濯洗剤 エリそで洗剤 185g",
+      "selection_reason": "アイメディア(Aimedia) 洗濯洗剤 エリそで洗剤 185g しみ抜き剤 業務用 日本製 クリーニング屋さん品質 頑固汚れ スティック型",
+      "sources": []
     },
     {
-      "amazon_title": "アタック 【まとめ買い】泡スプレー除菌プラス 本体300ml+詰替え720ml (衣料用洗浄スプレー)",
-      "asin": "B09S5WDH4G",
-      "brand": "花王",
+      "amazon_title": "レオニス シミがよく落ち、生地を傷めないソフトなペン先 しみ抜きペン（12ml）［99664］",
+      "asin": "B00R237A6K",
+      "brand": "LEONIS",
+      "candidate_price_observed_at": "2026-12-04T20:53:38.185082+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71+M8iWUkvL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B09S5WDH4G",
+      "image_url": "https://m.media-amazon.com/images/I/51Mh6jLDzoL._AC_UL320_.jpg",
+      "observed_price": 654,
+      "product_id": "AMZ-B00R237A6K",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p3",
-      "search_key": "ナノックス 部分洗い剤 本体3種セット エリそで・ドロ・シミ 各",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "pack": "本体300ml+詰替720ml"
-      }
+      "review_count": 166,
+      "search_key": "LEONIS レオニス シミがよく落ち、生地を傷めないソフトなペン先 しみ抜き",
+      "selection_reason": "レオニス シミがよく落ち、生地を傷めないソフトなペン先 しみ抜きペン（12ml）［99664］",
+      "sources": [
+        {
+          "brand": "LEONIS",
+          "excerpt": "Leonis 99664 Stain Removal Pen (0.4 fl oz (12 ml) [99664]\nAbout this item\nFood stains are no longer scary!\nStain resistant and gentle on fabric: Effectively removes water and oil based stains No bleach included\n[Felt tip that won't damage fabric] Features a spring-loaded mechanism for easy liquid control and a soft felt tip that won't damage the fabric\n【Transparent Bottle Pen-Shaped Design】With a transparent body, you can easily check the remaining liquid at any time › See more product details\nBrand LEONIS\nItem Form Liquid\nScent Mountain Spring\nUnit Count 1.00 Count\nMaterial Type Free Unscented, unbleached\nMaterial Feature Made in Japan\nNumber of Items 1\nSpecific Uses For Product Machine Wash\nLiquid Volume 12 Milliliters\nItem dimensions L x W x H 17.5 x 5.4 x 1.8 cm See more\nVisit the LEONIS Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Leonis 99664 Stain Removal Pen (0.4 fl oz (12 ml) [99664]",
+          "url": "https://www.amazon.co.jp/dp/B00R237A6K?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "MIYOSHI 暮らしの重曹せっけん エリそで泡スプレー 詰め替え リフィル 600mL 緑茶の香り",
-      "asin": "B07LGKM72H",
-      "brand": "ミヨシ石鹸",
+      "amazon_title": "ドクターベックマン 原因別シミとり剤 食用油/トマトソース/カレー/醤油用 去年のシミも落とすスゴ腕 ステインデビルス50ml",
+      "asin": "B01N0VHM3E",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-04T20:53:38.185082+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/615iuv1aZzL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B07LGKM72H",
+      "image_url": "https://m.media-amazon.com/images/I/61sA9V1ClmL._AC_UL320_.jpg",
+      "observed_price": 708,
+      "product_id": "AMZ-B01N0VHM3E",
+      "provisional": true,
+      "rating": 4.0,
       "ref": "p4",
-      "search_key": "オキシクリーン マックスフォース ジェルスティック 183ml",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "volume": "600ml",
-        "quantity": 1,
-        "package": "詰替用・スプレーボトルなし",
-        "scent": "緑茶"
-      }
+      "review_count": 427,
+      "search_key": "ドクターベックマン 原因別シミとり剤 食用油/トマトソース/カレ",
+      "selection_reason": "ドクターベックマン 原因別シミとり剤 食用油/トマトソース/カレー/醤油用 去年のシミも落とすスゴ腕 ステインデビルス50ml",
+      "sources": []
     },
     {
-      "amazon_title": "ウタマロ 洗濯用石けん 133g 日本製 固形石鹸 1個/2個/3個 まとめ買い 【2個セット】 (2)",
-      "asin": "B0FHVMRTMD",
-      "brand": "東邦",
+      "amazon_title": "ライオン トップシミとりレスキュー 17ml×4個",
+      "asin": "B07VDCG8MN",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-04T20:53:02.508475+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61VOrjb1-BL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0FHVMRTMD",
+      "image_url": "https://m.media-amazon.com/images/I/415T6EW+6pL._AC_UL320_.jpg",
+      "observed_price": 2400,
+      "product_id": "AMZ-B07VDCG8MN",
+      "provisional": true,
+      "rating": 4.5,
       "ref": "p5",
-      "search_key": "染み抜き剤 スポッとる 10ML パッケージ しみ抜き スポット",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "volume": "133g",
-        "quantity": 2,
-        "package": "固形石けん2個セット"
-      }
+      "review_count": 118,
+      "search_key": "ライオン トップシミとりレスキュー 17ml×4個",
+      "selection_reason": "ライオン トップシミとりレスキュー 17ml×4個",
+      "sources": []
     },
     {
-      "amazon_title": "【1個セット】染み抜き剤 スポッとる 10ML パッケージ しみ抜き スポットクリーナー 洗濯 汚れ 落ちやすい スポット除去 家庭用 便利 使いやすい",
-      "asin": "B0FH1RN7JL",
-      "brand": "ハッシュ",
+      "amazon_title": "RINENNA （リネンナ）Pro #ZERO100g 染み抜き剤｜油・メイク・日焼け止め汚れに特化｜無香料",
+      "asin": "B0B2J7VC97",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-04T20:53:38.185082+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51yCvI3W2LL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0FH1RN7JL",
+      "image_url": "https://m.media-amazon.com/images/I/512hQa4eawL._AC_UL320_.jpg",
+      "observed_price": 3852,
+      "product_id": "AMZ-B0B2J7VC97",
+      "provisional": true,
+      "rating": 4.0,
       "ref": "p6",
-      "search_key": "ライオン トップ ナノックス 洗濯洗剤 部分洗い剤 エリそで用",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "volume": "10ml",
-        "quantity": 1,
-        "package": "1個"
-      }
+      "review_count": 106,
+      "search_key": "RINENNA （リネンナ）Pro #ZERO100g 染み抜き",
+      "selection_reason": "RINENNA （リネンナ）Pro #ZERO100g 染み抜き剤｜油・メイク・日焼け止め汚れに特化｜無香料",
+      "sources": []
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "application_laundering"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07HFMH2F3",
+            "reason": "シャボン玉 酸素系漂白剤 750g 漂白 消臭 除菌 染み抜き ナチュラルクリーニング"
+          },
+          {
+            "anchor": null,
+            "asin": "B0CW5WD2YN",
+            "reason": "アイメディア(Aimedia) 洗濯洗剤 エリそで洗剤 185g しみ抜き剤 業務用 日本製 クリーニング屋さん品質 頑固汚れ スティック型"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_lower",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-04T20:53:38.185082+00:00",
+              "observed_price": 654,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B00R237A6K",
+            "reason": "レオニス シミがよく落ち、生地を傷めないソフトなペン先 しみ抜きペン（12ml）［99664］"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-04T20:53:38.185082+00:00",
+              "observed_price": 708,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B01N0VHM3E",
+            "reason": "ドクターベックマン 原因別シミとり剤 食用油/トマトソース/カレー/醤油用 去年のシミも落とすスゴ腕 ステインデビルス50ml"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_higher",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-04T20:53:02.508475+00:00",
+              "observed_price": 2400,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B07VDCG8MN",
+            "reason": "ライオン トップシミとりレスキュー 17ml×4個"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-04T20:53:38.185082+00:00",
+              "observed_price": 3852,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0B2J7VC97",
+            "reason": "RINENNA （リネンナ）Pro #ZERO100g 染み抜き剤｜油・メイク・日焼け止め汚れに特化｜無香料"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 21,
+    "grouping_mode": "price",
+    "method": "candidate_first_v1"
   },
   "slug": "laundry-pretreatment-stain-removers"
 }
