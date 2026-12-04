@@ -19,6 +19,9 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
                                  request_product_reselection)
     state = load_job(slug)
     retry = (state.get('provider_retry') or {}).get('role')
+    if (state.get('current_stage') == 'QA_FAILED'
+            and state.get('legacy_writer_recovery_sha256')):
+        return {'slug':slug,'action':'reviewer'}
     if state.get('current_stage') in {'WRITER_PENDING','QA_FAILED'} and retry == 'reviewer':
         return {'slug':slug,'action':retry}
 
@@ -338,7 +341,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument('--role', choices=(
         'writer', 'reviewer', 'review_reset', 'product', 'inspect', 'designer', 'publish', 'postpublish', 'ceo_reconcile',
-        'planning', 'planning_commit', 'fresh_create', 'product_hold_recheck', 'quality_control_recovery', 'product_qa_disposition', 'already_published', 'slot_compensation', 'recovery', 'report', 'state_queue', 'scheduler', 'legacy_admit', 'legacy_replan', 'ceo_replan', 'legacy_precheck', 'legacy_review_finish'), required=True)
+        'planning', 'planning_commit', 'fresh_create', 'product_hold_recheck', 'quality_control_recovery', 'product_qa_disposition', 'already_published', 'slot_compensation', 'recovery', 'report', 'state_queue', 'scheduler', 'legacy_admit', 'legacy_replan', 'ceo_replan', 'legacy_precheck', 'legacy_review_finish', 'legacy_writer_resume'), required=True)
     parser.add_argument('--slug', default='')
     parser.add_argument('--cache-only', action='store_true')
     args = parser.parse_args()
@@ -365,6 +368,11 @@ def main() -> None:
         if args.role == 'writer':
             from role_execution_writer import writer
             result = writer(args.slug)
+        elif args.role == 'legacy_writer_resume':
+            from growth_recovery import resume_legacy_writer_draft
+            saved = resume_legacy_writer_draft(args.slug, request=request)
+            result = {'slug': args.slug, 'current_stage': saved['current_stage'],
+                      'job_revision': saved['updated_at']}
         elif args.role == 'review_reset':
             from role_execution_writer import reset_review_artifacts
             result = reset_review_artifacts(args.slug)

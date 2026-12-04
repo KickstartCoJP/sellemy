@@ -124,6 +124,8 @@ def reviewer(slug: str, metadata: dict) -> dict:
     from editorial_plan_review import independent_plan_review, EditorialPlanError
     from independent_quality_gate import issue_receipts, QualityGateError
 
+    from growth_recovery import prepare_legacy_writer_review
+    prepare_legacy_writer_review(slug)
     topic = read_artifact(slug, 'topic.json')
     evidence = read_artifact(slug, 'evidence.json')
     payload = read_artifact(slug, 'payload.json')
