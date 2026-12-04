@@ -41,6 +41,10 @@ def sync_feedback_to_task_event(*, feedback: dict, controller_state: dict, confi
     creates one deterministic BU task; a minimum-frequency CEO alert makes that task
     user_decision_required.
     """
+    if config.get('feedback_task_enabled') is False:
+        return {'required': False, 'created': False, 'message_id': None, 'task_id': None,
+                'disabled_by_operating_profile': True}
+
     canonical_required = bool(feedback.get('canonical_feedback_required'))
     ceo_alert = bool(controller_state.get('ceo_alert_required'))
     if not canonical_required and not ceo_alert:
