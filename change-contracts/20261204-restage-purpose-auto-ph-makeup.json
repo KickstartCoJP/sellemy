@@ -2,7 +2,7 @@
   "schema": "kickstart-change-contract/v1",
   "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
   "instruction_ref": "CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR",
-  "instruction": "Produce an independently QA-approved Purpose feature and submit exactly to the unified CEO staging review; no unapproved publication.",
+  "instruction": "Stage independently QA-approved PH-MAKEUP feature, preserving the exact already-live two-file operating profile and feedback bridge overlay required for strict CEO promotion preflight; no unrelated changes or bypass.",
   "implementer": "sellemy-purpose-runtime",
   "canonical_refs": [
     "60 特集構造",
@@ -28,21 +28,26 @@
     "article/beauty/summer-nail-polish-6-selection.html",
     "article/beauty/summer-skin-protection-primers-6-choices.html",
     "change-contracts/20261204-restage-purpose-auto-ph-makeup.json",
+    "config/operating-profile.json",
     "config/purpose_features_seed.json",
     "config/purpose_relation_seed.json",
     "data/sellemy.db",
     "img/themes/enjoy-makeup.png",
+    "pipeline/feedback_task_bridge.py",
     "sitemap.xml",
     "tests/test_purpose_auto_feature_makeup.py",
+    "tests/test_purpose_preflight_overlay_preserved.py",
     "themes/enjoy-makeup.html",
     "themes/index.html"
   ],
   "preserved_rules": [
     "Existing published features and SEO pages unchanged except adding approved links",
     "No unrelated BU or general runtime modifications",
-    "CEO staging approval required before publication"
+    "CEO staging approval required before publication",
+    "The operating profile and feedback bridge bytes exactly match the already-live production overlay; preserve disabled flags and Task bridge behavior, with no new changes to semantics."
   ],
   "acceptance_tests": [
-    "tests/test_purpose_auto_feature_makeup.py"
+    "tests/test_purpose_auto_feature_makeup.py",
+    "tests/test_purpose_preflight_overlay_preserved.py"
   ]
 }
