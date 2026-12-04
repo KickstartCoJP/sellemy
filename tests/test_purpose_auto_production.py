@@ -113,7 +113,7 @@ def test_failed_qa_never_submits(monkeypatch,tmp_path):
 def test_single_tick_runs_all_non_ceo_stages(monkeypatch,tmp_path):
     setup(tmp_path,monkeypatch)
     monkeypatch.setattr(auto,'_articles',sample_articles)
-    monkeypatch.setattr(auto,'choose_feature',lambda articles:('PH-TEST',sample_seed()))
+    monkeypatch.setattr(auto,'choose_feature',lambda articles,**kw:('PH-TEST',sample_seed()))
     steps=[]
     def advance(name,next_stage):
         def go(fid,*args):
@@ -134,7 +134,7 @@ def test_single_tick_runs_all_non_ceo_stages(monkeypatch,tmp_path):
 def test_no_ready_feature_does_not_publish(monkeypatch,tmp_path):
     setup(tmp_path,monkeypatch)
     monkeypatch.setattr(auto,'_articles',lambda:sample_articles())
-    monkeypatch.setattr(auto,'choose_feature',lambda articles:(None,[]))
+    monkeypatch.setattr(auto,'choose_feature',lambda articles,**kw:(None,[]))
     assert auto.tick()['status']=='no_ready_feature'
 
 
@@ -198,9 +198,10 @@ def test_authenticated_release_readback_is_required_for_completion(monkeypatch,t
 def test_another_feature_cannot_stage_against_unapproved_binary_db(monkeypatch,tmp_path):
     setup(tmp_path,monkeypatch)
     auto._save('PH-MAKEUP',{'feature_id':'PH-MAKEUP','step':'submitted','pr_number':306})
-    monkeypatch.setattr(auto,'_articles',lambda: (_ for _ in ()).throw(AssertionError('must wait before other production')))
+    monkeypatch.setattr(auto,'_articles',sample_articles)
+    monkeypatch.setattr(auto,'choose_feature',lambda articles,**kw:(None,[]))
     result=auto.tick()
-    assert result['status']=='awaiting_prior_ceo_feature_release'
+    assert result['status']=='prepared_waiting_for_release'
     assert result['pending_reviews']==[{'feature_id':'PH-MAKEUP','pr_number':306}]
 
 def test_postpublish_sampling_one_per_ten_only_after_verified(monkeypatch,tmp_path):
@@ -234,3 +235,40 @@ def test_no_automatic_publish_route():
     assert "'merge_method=squash'" not in source
     assert 'def _release(' not in source
     assert 'def _submit(' in source
+
+
+def test_pending_review_prepares_new_feature_without_staging(monkeypatch,tmp_path):
+    setup(tmp_path,monkeypatch)
+    auto._save('PH-WAIT',{'feature_id':'PH-WAIT','step':'submitted','pr_number':999})
+    monkeypatch.setattr(auto,'_articles',sample_articles)
+    monkeypatch.setattr(auto,'_seed_rows',lambda:sample_seed('PH-NEXT'))
+    called=[]
+    def progress(fid,*args):
+        state=next(x for x in args if isinstance(x,dict) and x.get('step'))
+        return {**state,'feature_id':fid,'step':'relations_reviewed' if state['step']=='selected' else 'editorial_ready'}
+    monkeypatch.setattr(auto,'_review_relations',progress)
+    monkeypatch.setattr(auto,'_editorial',progress)
+    monkeypatch.setattr(auto,'_stage',lambda *args:called.append('stage'))
+    result=auto.tick()
+    assert result['feature_id']=='PH-NEXT' and result['step']=='editorial_ready'
+    assert result['status']=='prepared_waiting_for_release' and not called
+    assert auto._load('PH-NEXT')['started_on']
+
+def test_prepared_work_is_skipped_only_during_prior_review(monkeypatch,tmp_path):
+    setup(tmp_path,monkeypatch)
+    auto._save('PH-PREP',{'feature_id':'PH-PREP','step':'editorial_ready'})
+    seed=sample_seed('PH-PREP')+sample_seed('PH-NEXT')
+    assert auto.choose_feature(sample_articles(),seed,defer_prepared=True)[0]=='PH-NEXT'
+    assert auto.choose_feature(sample_articles(),seed)[0]=='PH-PREP'
+
+def test_three_daily_new_feature_limit(monkeypatch,tmp_path):
+    setup(tmp_path,monkeypatch)
+    from datetime import datetime
+    today=datetime.now().astimezone().date().isoformat()
+    for n in range(3):
+        auto._save(f'PH-PREV-{n}',{'feature_id':f'PH-PREV-{n}','step':'submitted','started_on':today})
+    monkeypatch.setattr(auto,'_articles',sample_articles)
+    monkeypatch.setattr(auto,'choose_feature',lambda articles,**kw:('PH-NEW',sample_seed('PH-NEW')))
+    result=auto.tick()
+    assert result['status']=='daily_target_reached' and result['started_today']==3
+    assert not (tmp_path/'states'/'PH-NEW.json').exists()
