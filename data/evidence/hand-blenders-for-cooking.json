@@ -4,145 +4,400 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "food_compatibility",
+      "id": "popular",
       "keywords": [
-        "つぶす",
-        "混ぜる",
-        "使用できない食材",
-        "対応温度"
+        "人気・定番"
       ],
-      "label": "作りたい料理と対応食材"
+      "label": "人気・定番"
     },
     {
-      "id": "control_handling",
+      "id": "price_lower",
       "keywords": [
-        "速度段階",
-        "スイッチ",
-        "本体重量"
+        "候補の中で価格を抑えたいとき"
       ],
-      "label": "速度調整と持ちやすさ"
+      "label": "候補の中で価格を抑えたいとき"
     },
     {
-      "id": "attachments_care",
+      "id": "price_higher",
       "keywords": [
-        "チョッパー",
-        "泡立て器",
-        "取り外し",
-        "食洗機対応部品"
+        "候補の中で予算に余裕があるとき"
       ],
-      "label": "付属品と洗える範囲"
+      "label": "候補の中で予算に余裕があるとき"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/hand-blenders-for-cooking/hand-blenders-for-cooking.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "c11fe3302f27529ebaf1a3d3af778c501985d46724b2b990523db21f49c9402e",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 29286,
+      "listing_identity_citations_repaired": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "member_binding_revision": 4,
+      "output_tokens": 1915,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 710,
+      "session_id": "01a2433b-c37b-7c51-a5ab-69331c0e6a0c",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "\"rating\": 4.4, \"review_count\": 5678"
+            }
+          ],
+          "identity_key": "Turelar ブレンダー ハンドブレンダー 15000回/分 離乳食に最適 氷も砕ける ハンドミキサー フードプロセッサー 電動泡立て器 時短",
+          "identity_quote": "Turelar ブレンダー ハンドブレンダー 15000回/分 離乳食に最適 氷も砕ける ハンドミキサー フードプロセッサー 電動泡立て器 時短",
+          "reason": "掲載情報（https://www.amazon.co.jp/dp/B0CCXW4LHR）は本体と調理用途を示す。評価4.4、レビュー5678件が人気・定番の区分を支える。掲載文の性能や使い心地の宣伝表現は実証済みの結果として扱わない。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "\"rating\": 4.4, \"review_count\": 5678"
+            }
+          ],
+          "identity_key": "【無段階変速•鍋キズ防止】ハンドブレンダー 1100W 離乳食 ブレンダー 1台6役 強力 電動 ミキサー 氷・肉・果物・野菜に",
+          "identity_quote": "【無段階変速•鍋キズ防止】ハンドブレンダー 1100W 離乳食 ブレンダー 1台6役 強力 電動 ミキサー 氷・肉・果物・野菜に",
+          "reason": "掲載情報（https://www.amazon.co.jp/dp/B0FLXFTSS9）はハンドブレンダー本体と付属品を示す。評価4.4、レビュー5678件が人気・定番の区分を支える。p1と評価・レビュー数が同じことだけでは重複を証明できない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_lower",
+              "quote": "\"observed_price\": 3400"
+            }
+          ],
+          "identity_key": "ハンドブレンダー 【無段階変速】ブレンダー 電動 氷も砕ける ミキサー フードプロセッサー ジューサー/離乳食/スムージー/スープ",
+          "identity_quote": "ハンドブレンダー 【無段階変速】ブレンダー 電動 氷も砕ける ミキサー フードプロセッサー ジューサー/離乳食/スムージー/スープ",
+          "reason": "掲載情報（https://www.amazon.co.jp/dp/B0G48XY23B）はハンドブレンダー本体と速度調節を示す。観測価格3400円は価格を抑えたい組に合う。耐久性や処理性能の宣伝表現は実証済みの結果として扱わない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_lower",
+              "quote": "\"observed_price\": 3599"
+            }
+          ],
+          "identity_key": "【最新デザイン・シリコンガード付き刃】ハンドブレンダー 離乳食 ブレンダー 1台7役 1000W 電動 ミキサー ハンドミキサー 20000回/分【鍋保護・キズ防止設計・耐腐食性】",
+          "identity_quote": "【最新デザイン・シリコンガード付き刃】ハンドブレンダー 離乳食 ブレンダー 1台7役 1000W 電動 ミキサー ハンドミキサー 20000回/分【鍋保護・キズ防止設計・耐腐食性】電動 ミキサー ハンドミキサー 氷も砕ける 泡立て器 ジューサー フードプロセッサー 洗いやすい 収納スタンド付き おしゃれ 人気 キッチン家電 (ハンドブレンダー[チョッパー・泡立て器付き]) (ブラック)",
+          "reason": "掲載情報（https://www.amazon.co.jp/dp/B0F8GKZGM3）はハンドブレンダー本体と付属品を示す。観測価格3599円は価格を抑えたい組に合う。スタイル欄の「カウンタートップブレンダー」は他の記載と矛盾するため、製品分類の根拠には使わない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_higher",
+              "quote": "\"observed_price\": 7000"
+            }
+          ],
+          "identity_key": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜる つぶす 刻む 砕く 泡立てる) グリーン ギフト プレゼント 人気 キッチン家電 ミキサー フードミ",
+          "identity_quote": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜる つぶす 刻む 砕く 泡立てる) グリーン ギフト プレゼント 人気 キッチン家電 ミキサー フードミキサー フードプロセッサー 氷も砕ける 泡立て 泡立て器 洗いやすい おしゃれ かわいい 刻む 氷対応 初心者 つぶす アタッチメント 5役 BOE140-GR",
+          "reason": "掲載情報（https://www.amazon.co.jp/dp/B0F1659YCY）は商品系列・型番とブレンダー、チョッパー、ホイッパーの用途を示す。観測価格7000円は予算に余裕がある組に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_higher",
+              "quote": "\"observed_price\": 7980"
+            }
+          ],
+          "identity_key": "ティファール ハンドブレンダー「ハンドブレンダー べビーマルチ」 HB65H8JPA",
+          "identity_quote": "ティファール ハンドブレンダー「ハンドブレンダー べビーマルチ」 HB65H8JPA",
+          "reason": "掲載情報（https://www.amazon.co.jp/dp/B09N6K39Q7）は商品系列・型番と離乳食作りなどの用途を示す。観測価格7980円は予算に余裕がある組に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6件の掲載情報はそれぞれ調理用ハンドブレンダー本体を示し、各商品の用途や構成を紹介できる。観測価格は価格別の2組と整合する。p1とp2は同一ブランドで評価・レビュー数も同じだが、同一本体または色・セット内容だけの違いを示す積極的な根拠はない。記事本文がないため、記事のみを対象とする項目は未評価としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ブラウン ハンドブレンダー マルチクイック7 1台11役 400W つぶす 混ぜる 泡立てる きざむ おろす ブラック/シルバー MQ7085XBG",
-      "asin": "B0FTMS88CG",
-      "brand": "ブラウン",
+      "amazon_title": "Turelar ブレンダー ハンドブレンダー 15000回/分 離乳食に最適 氷も砕ける ハンドミキサー フードプロセッサー 電動泡立て器 時短",
+      "asin": "B0CCXW4LHR",
+      "brand": "Turelar",
+      "candidate_price_observed_at": "2026-12-04T22:43:40.992884+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71ZKcaTOhtL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "attachments_care",
-        "food_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0FTMS88CG",
+      "image_url": "https://m.media-amazon.com/images/I/61PuoCEGHVL._AC_UL320_.jpg",
+      "observed_price": 3939,
+      "product_id": "AMZ-B0CCXW4LHR",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p1",
-      "search_key": "ブラウン ハンドブレンダー マルチクイック7 MQ7035IGW",
-      "selection_score": 0.67,
-      "model": "Braun MQ7085XBG",
-      "selected_variant": "ブラック/シルバー、MQ7085XBGセット"
+      "review_count": 5678,
+      "search_key": "Turelar ブレンダー ハンドブレンダー 15000回/分 離乳食に最適 氷",
+      "selection_reason": "Turelar ブレンダー ハンドブレンダー 15000回/分 離乳食に最適 氷も砕ける ハンドミキサー フードプロセッサー 電動泡立て器 時短",
+      "sources": [
+        {
+          "brand": "Turelar",
+          "excerpt": "Turelar ブレンダー ハンドブレンダー 15000回/分 離乳食に最適 氷も砕ける ハンドミキサー フードプロセッサー 電動泡立て器 時短\nこの商品について\n🍹【1台5役のマルチ機能！離乳食から氷砕きまでこれ1台で完結】このハンドブレンダーは、ブレンダー、チョッパー、泡立て器の役割を兼ね備えたフードプロセッサー。食材を「つぶす・まぜる・きざむ・泡立てる・砕く」の5つの調理が可能。スープ、ソース、離乳食はもちろん、氷を入れたザクザクスムージーも簡単に。調理器具を増やさずに済む、コスパ最高のキッチン相棒です。\n🍓【2段階モード&無段階調節で食材にぴったりの最適なパワー】ハンディブレンダー本体には速度調節ダイヤルを搭載。通常モードで柔らかい食材を丁寧に処理し、ターボモードに切り替えれば硬い食材も素早くみじん切り可能。食材の状態や調理の目的に合わせて、最適な速度とパワーを自在に選べるのが大きな魅力です。\"\n♻【握りやすい設計&壁掛け収納で、ストレスのない快適な調理】くびれ型のグリップは人間工学に基づいた設計。女性の手にもフィットし、長時間使用でも疲れにくいのが特長です。付属のスタンドで壁掛け収納が可能。調理スペースを圧迫せず、スッキリ収納できるので、狭いキッチンでも大活躍します。\n🥑【飛び散り防止&簡単取り外しで、お手入れの手間を大幅カット】ドーム型のカバーが飛び散りを効果的に防止。調理後のキッチンが汚れにくく、後片付けがラクラクです。アタッチメントはボタン1つで着脱可能。洗う際は、カップに水と洗剤を入れて数秒回すだけで簡単にお手入れ完了。清潔さと便利さを両立しました。\n💯【安心の定格時間設計と、直接使える鍋への優しい配慮】●定格時間／ブレンダースティック：1分、チョッパー：15秒、ホイッパー：2分 ※本体が高温になりやすいので、定格時間内でも休ませながらご使用ください。モーターを保護する設計で、長く愛用できるハンディミキサーです。また、金属やプラスチック製の調理器具に直接使用可能（※ガラス・陶器は除く）。鍋を傷つけにくい設計にも配慮し、調理の幅を広げます。 › もっと見る\nブランド Turelar\n色 ブラック\n特徴 15000回/分ハイパワー, 1台5役多機能, 2重モード&速度調節可能, キズ防止設計, 人間工学設計・便利な収納\n容量 600 ミリリットル\n商品の寸法 20奥行き x 10幅 x 10高さ cm\nTurelarのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Turelar ブレンダー ハンドブレンダー 15000回/分 離乳食に最適 氷も砕ける ハンドミキサー フードプロセッサー 電動泡立て器 時短",
+          "url": "https://www.amazon.co.jp/dp/B0CCXW4LHR",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "テスコム ハンドブレンダー ハンドミキサー < つぶす まぜる きざむ おろす 泡立てる > 食洗器対応 ラク抜きプラグ レシピブック付き 離乳食 金属製 正規品 TBL30A-W",
-      "asin": "B0CJDNRMXW",
-      "brand": "テスコム",
+      "amazon_title": "【無段階変速•鍋キズ防止】ハンドブレンダー 1100W 離乳食 ブレンダー 1台6役 強力 電動 ミキサー 氷・肉・果物・野菜に",
+      "asin": "B0FLXFTSS9",
+      "brand": "Turelar",
+      "candidate_price_observed_at": "2026-12-04T22:43:40.992884+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71vT3BloDzL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "food_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0CJDNRMXW",
+      "image_url": "https://m.media-amazon.com/images/I/71YLvfbtNKL._AC_UL320_.jpg",
+      "observed_price": 4678,
+      "product_id": "AMZ-B0FLXFTSS9",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "ハンドブレンダー 500Wハイパワー 1台3役「つぶす・混ぜる",
-      "selection_score": 0.31,
-      "model": "TESCOM TBL30A-W",
-      "selected_variant": "ホワイト、1台5役セット"
+      "review_count": 5678,
+      "search_key": "Turelar ハンドブレンダー 1100W 離乳食 ブレンダー 1台6役 強力",
+      "selection_reason": "【無段階変速•鍋キズ防止】ハンドブレンダー 1100W 離乳食 ブレンダー 1台6役 強力 電動 ミキサー 氷・肉・果物・野菜に",
+      "sources": [
+        {
+          "brand": "Turelar",
+          "excerpt": "【無段階変速•鍋キズ防止】ハンドブレンダー 1100W 離乳食 ブレンダー 1台6役 強力 電動 ミキサー 氷・肉・果物・野菜に\nこの商品について\n【食品用樹脂素材の保護カバーを採用する！】お客様より「先端が鋭く、鍋の塗装が剥がれる！子供の食事に塗装が混入してしまったと思うとゾッとします！」「鍋底にあたってしまい引っ掻きキズがついてしまいました！」という声があるので、従来の鋭い金属製の保護カバーに代わり、高耐熱な食品用樹脂素材の保護カバーを採用します！ブレンダーと容器表面の摩擦を軽減し、容器にキズをつけにくくし、食品汚染のリスクも大幅に低減します。もっと安心に！\n【無段階変速で食感も美味しさも思い通り】操作を簡単にするために、速度調整部分を無段階変速に改良した。事前にスピードを設定する必要がなく、感覚的に操作ができます。お好みの仕上がりに合わせて、一つのボタンの握り具合を変えることでパワーを調整できます。わずか4秒で、手作業だと時間のかかる野菜のせん切りや、大根などのすりおろしがあっという間にできます。また、食感を細かく調節できるので、手間のかかる離乳食作りから毎日のごはん作りまで大活躍間違いなし。忙しい育児の手間を減らせるのは大きな魅力です！\n【1台6役、もっと美味しく彩り豊かに】忙しい日常でも手軽に様々な料理を楽しむために、ブレンダー本体のほか、便利な付属品を4種類ご用意しています。これらの付属品と本体を組み合わせることで、「つぶす」「混ぜる」「刻む」「砕く」「攪拌」「泡立てる」「ミルク泡立てる」といった7つの機能を手に入れることができる、さまざまな用途に手早く簡単に対応できるので料理の幅が広がります。栄養たっぷりのポタージュや毎朝の習慣にしたいスムージーはもちろん、こだわりの材料で作りたい赤ちゃんの離乳食まで、一見手のかかりそうなメニューが簡単に作れます。\n【人間工学設計・握りやすい・壁掛け可能・便利な収納】くびれ形のグリップなら、長時間握っていても疲れにくいです。女性の手にもフィットし、握りやすいです。自分で本体を握って操作するので、食材のつぶれ具合を確認しながら好みの仕上がりに調節できるのも嬉しいポイントです。\n💯【安心保証・最高の品質基準】定格時間：ブレンダースティック/ミルクフォーマー：1分、チョッパー：15秒、ホイッパー：2分 ※本体が高温になりやすいので、定格時間内でも休ませながらご使用ください。パッケージ内容：ハンドブレンダー本体、チョッパー、ブレンダー、カップ、泡だて器、ミルク泡だて器。全てのTurelar商品が製品保証が付いています。万が一、初期不良や故障などが発生した場合は、いつてもお気軽ご連絡してください。必ずご満足いただけるよう誠心誠意対応いたします。 › もっと見る\nブランド Turelar\n色 シルバー\n特徴 5イン1機能。, 速度調整可能\n容量 600 ミリリットル\n商品の寸法 20奥行き x 10幅 x 10高さ cm\nTurelarのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【無段階変速•鍋キズ防止】ハンドブレンダー 1100W 離乳食 ブレンダー 1台6役 強力 電動 ミキサー 氷・肉・果物・野菜に",
+          "url": "https://www.amazon.co.jp/dp/B0FLXFTSS9",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "パナソニック ブレンダー ハンドブレンダー 1台4役(混ぜる/つぶす/きざむ/泡立て)離乳食 速度調整 誤使用防止設計 レシピブック付 ホワイト MX-S302-W",
-      "asin": "B088G2HDCH",
-      "brand": "パナソニック",
+      "amazon_title": "ハンドブレンダー 【無段階変速】ブレンダー 電動 氷も砕ける ミキサー フードプロセッサー ジューサー/離乳食/スムージー/スープ",
+      "asin": "B0G48XY23B",
+      "brand": "Ｌａｚｙｍｅ",
+      "candidate_price_observed_at": "2026-12-04T22:44:05.532331+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61ksFco+11L._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B088G2HDCH",
+      "image_url": "https://m.media-amazon.com/images/I/71xpKRuh9IL._AC_UL320_.jpg",
+      "observed_price": 3400,
+      "product_id": "AMZ-B0G48XY23B",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p3",
-      "search_key": "sology (ソロジー) 1台5役 氷も砕ける 電動 ハンドブ",
-      "selection_score": 0.31,
-      "model": "Panasonic MX-S302-W",
-      "selected_variant": "ホワイト、1台4役セット"
+      "review_count": 318,
+      "search_key": "Ｌａｚｙｍｅ ハンドブレンダー ブレンダー 電動 氷も砕ける ミキサー フード",
+      "selection_reason": "ハンドブレンダー 【無段階変速】ブレンダー 電動 氷も砕ける ミキサー フードプロセッサー ジューサー/離乳食/スムージー/スープ",
+      "sources": [
+        {
+          "brand": "Ｌａｚｙｍｅ",
+          "excerpt": "ハンドブレンダー 【無段階変速】ブレンダー 電動 氷も砕ける ミキサー フードプロセッサー ジューサー/離乳食/スムージー/スープ\n🍓【無極調節、食材や粗さに合わせて調整】無極調節機能で、力加減を直感的にコントロールできます。従来の2段階の調節と違って、無限の可能性を秘めた無極調整で、食材や使いたい場面にぴったりの力を、指先一つで直感的にコントロール。無駄なボタンもなく、あなたの手元で心地よく変化する。毎日のスムージーや離乳食作り、ピューレ作りまで、思い通りの仕上がりが簡単に！食材のかたさに応じて調整できるので、毎回完璧なテクスチャーが得られ、手間やストレスを減らします。\n🥑【金属素材で、長持ちする安定感】このブレンダーは丈夫な金属素材を使用しており、プラスチックと比べて搾り時に安定感があり、重い食材の処理もより効率的です。滑らかな金属表面は見た目にも高級感を与え、操作時にしっかりとした握り心地を提供。硬い食材や大きな量の食材を扱う時でも、簡単にこなせ、変形しにくく、長持ちします。キッチンでの使用において、金属素材は安定感を高め、さらにスムーズで快適な使い心地を実現します。\n🍄【レンチ型ハンドルで、握りやすさアップ】このブレンダーはレンチ型ハンドルデザインを採用しており、従来のストレートハンドルと比べて、手のひらや指の自然なカーブによりフィットします。このデザインは、握りやすさを向上させるだけでなく、長時間の使用時に手の疲れを軽減します。食材を素早く混ぜるときや、繊細な調整をする場面でも、握りがしっかりと安定し、滑りにくく、使用がさらに快適になります。キッチンでの作業がよりスムーズになり、従来のデザインによる疲労感を避けることができます。\n🍹【推進式刃で、素早く均一に食材を粉砕】このブレンダーは推進式刃デザインを採用しており、毎回の搾りがより迅速で均一に行えます。想像してみてください、硬い氷やナッツ、野菜をブレンダーに入れたとき、刃はまるで鋭い「推進器」のように、食材を素早く突き抜け、瞬時に粉砕します。詰まることなく、均等に混ぜられます。従来の分層刃のような複雑な構造はなく、掃除も簡単で迅速に行えます。\n🍅【少ないもので、もっと良い体験を】私たちのブレンダーは専用の容器を必要とせず、家にある高いカップやボウル、鍋などをそのまま使用できます。これにより、毎回の使用がもっとシンプルで便利になります。独特の防刮設計で、あなたの家の容器を傷つけることなく使用でき、高くて深い容器を選ぶだけで、ブレンダーの最高の効率を引き出し、スペースを節約しながら、より効率的に使えます。技術が進化する中で、無駄を省き、よりシンプルで快適な使用体験を提供します。 › もっと見る\nＬａｚｙｍｅのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ハンドブレンダー 【無段階変速】ブレンダー 電動 氷も砕ける ミキサー フードプロセッサー ジューサー/離乳食/スムージー/スープ",
+          "url": "https://www.amazon.co.jp/dp/B0G48XY23B",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜる つぶす 刻む 砕く 泡立てる) アイボリー ギフト プレゼント お祝い 人気 キッチン家電 ミキサー フードミキサー フードプロセッサー 氷も砕ける 泡立て 泡立て器 洗いやすい おしゃれ かわいい 刻む 氷対応 初心者 つぶす アタッチメント 5役 BOE140-IV",
-      "asin": "B0F161NNQF",
-      "brand": "BRUNO",
+      "amazon_title": "【最新デザイン・シリコンガード付き刃】ハンドブレンダー 離乳食 ブレンダー 1台7役 1000W 電動 ミキサー ハンドミキサー 20000回/分【鍋保護・キズ防止設計・耐腐食性】電動 ミキサー ハンドミキサー 氷も砕ける 泡立て器 ジューサー フードプロセッサー 洗いやすい 収納スタンド付き おしゃれ 人気 キッチン家電 (ハンドブレンダー[チョッパー・泡立て器付き]) (ブラック)",
+      "asin": "B0F8GKZGM3",
+      "brand": "Blendmax",
+      "candidate_price_observed_at": "2026-12-04T22:43:40.992884+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61CbDj8QIcL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0F161NNQF",
+      "image_url": "https://m.media-amazon.com/images/I/71ljGeEuQsL._AC_UL320_.jpg",
+      "observed_price": 3599,
+      "product_id": "AMZ-B0F8GKZGM3",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p4",
-      "search_key": "ハンドブレンダー ブレンダー 1台多役 電動ミキサー フードプロ",
-      "selection_score": 0.31,
-      "model": "BRUNO BOE140-IV",
-      "selected_variant": "アイボリー、マルチスティックブレンダー2、5役セット"
+      "review_count": 171,
+      "search_key": "Blendmax ハンドブレンダー 離乳食 ブレンダー 1台7役 1000W 電動",
+      "selection_reason": "【最新デザイン・シリコンガード付き刃】ハンドブレンダー 離乳食 ブレンダー 1台7役 1000W 電動 ミキサー ハンドミキサー 20000回/分【鍋保護・キズ防止設計・耐腐食性】電動 ミキサー ハンドミキサー 氷も砕ける 泡立て器 ジューサー フードプロセッサー 洗いやすい 収納スタンド付き おしゃれ 人気 キッチン家電 (ハンドブレンダー[チョッパー・泡立て器付き]) (ブラック)",
+      "sources": [
+        {
+          "brand": "Blendmax",
+          "excerpt": "【最新デザイン・シリコンガード付き刃】ハンドブレンダー 離乳食 ブレンダー 1台7役 1000W 電動 ミキサー ハンドミキサー 20000回/分【鍋保護・キズ防止設計・耐腐食性】電動 ミキサー ハンドミキサー 氷も砕ける 泡立て器 ジューサー フードプロセッサー 洗いやすい 収納スタンド付き おしゃれ 人気 キッチン家電 (ハンドブレンダー[チョッパー・泡立て器付き]) (ブラック)\nこの商品について\n🥇🥇🥇【鍋にやさしいシリコンガード設計】このハンドブレンダーは、刃の外周にシリコンガードを採用。鍋底やボウルなどの調理器具に傷がつきにくく、調理中の傷つきを軽減します。さらに、食材を効率的に処理できる4枚刃設計で、スープやペーストなどもなめらかに仕上げます。また、飛び散り防止設計により、調理中の食材や液体の飛び散りを防ぎ、キッチンを清潔に保ちます。これらの機能により、毎日の調理を快適にサポートし、後片付けも簡単です。\n🏆🏆🏆【1台7役、コスパ最高】この多機能ハンドブレンダーは、6種類の異なる使い方ができ、日々の料理を便利にサポートします。「つぶす」「混ぜる」「刻む」「粉砕する」「かき混ぜる」「泡立てる」「卵を泡立てる」と、幅広い調理シーンに対応。人間工学に基づいた設計で、若い女性でも簡単に操作可能です。食品のブレンド、スープ作り、調味料やベビーフードなど、あらゆる料理に活躍します。さらに、4つの異なるアタッチメントが付属しており、これらを本体と組み合わせることで、手軽に7つの機能を使い分けることができます。\n🍉🍉🍉【2重モード&速度調節可能】「スピード調節ダイヤル」を搭載し、食材や調理に合わせて速度を簡単に調節できます。 柔らかい食材や水分が多く飛び散りやすい食材、分離れやすい食材などはノーマルモードを、硬い食材をみじん切りにたり、泡立てなど時間のかかる作業を手早く済ませたい場合はターボモードをおすすめします。最初はノーマルモードスタートし、食材の状態を見てターボに切り替えるとよりスムーズに調理出来ます。\n🥂🥂🥂【人間工学設計・握りやすい・壁掛け可能・便利な収納】くびれ形のグリップなら、長時間握っていても疲れにくいです。女性の手にもフィットし、握りやすいです。自分で本体を握って操作するので、食材のつぶれ具合を確認しながら好みの仕上がりに調節できるのも嬉しいポイントです。また、便利な収納用の収納架が付属しているため、使用後はスッキリと壁掛けでき、キッチンをいつも整理整頓できます。\n🛡️🛡️🛡️【安心保証・最高の品質基準】定格時間：ブレンダースティック/ミルクフォーマー：1分、チョッパー：15秒、ホイッパー：2分 ※本体が高温になりやすいので、定格時間内でも休ませながらご使用ください。パッケージ内容：ハンドブレンダー本体、チョッパー、ブレンダー、カップ、泡だて器、ミルク泡だて器。全ての商品が製品保証が付いています。万が一、初期不良や故障などが発生した場合は、いつてもお気軽ご連絡してください。必ずご満足いただけるよう誠心誠意対応いたします。| › もっと見る\nブランド Blendmax\n色 ブラック\n商品の寸法 23奥行き x 25幅 x 13高さ cm\n付属コンポーネント カップ, チョッパー, 取扱説明書\nスタイル カウンタートップブレンダー\nBlendmaxのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【最新デザイン・シリコンガード付き刃】ハンドブレンダー 離乳食 ブレンダー 1台7役 1000W 電動 ミキサー ハンドミキサー 20000回/分【鍋保護・キズ防止設計・耐腐食性】電動 ミキサー ハンドミキサー 氷も砕ける 泡立て器 ジューサー フードプロセッサー 洗いやすい 収納スタンド付き おしゃれ 人気 キッチン家電 (ハンドブレンダー[チョッパー・泡立て器付き]) (ブラック)",
+          "url": "https://www.amazon.co.jp/dp/B0F8GKZGM3",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜる つぶす 刻む 砕く 泡立てる) グリーン ギフト プレゼント 人気 キッチン家電 ミキサー フードミキサー フードプロセッサー 氷も砕ける 泡立て 泡立て器 洗いやすい おしゃれ かわいい 刻む 氷対応 初心者 つぶす アタッチメント 5役 BOE140-GR",
+      "asin": "B0F1659YCY",
+      "brand": "BRUNO",
+      "candidate_price_observed_at": "2026-12-04T22:43:40.992884+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51zrrhE0jxL._AC_UL320_.jpg",
+      "observed_price": 7000,
+      "product_id": "AMZ-B0F1659YCY",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p5",
+      "review_count": 165,
+      "search_key": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜ",
+      "selection_reason": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜる つぶす 刻む 砕く 泡立てる) グリーン ギフト プレゼント 人気 キッチン家電 ミキサー フードミキサー フードプロセッサー 氷も砕ける 泡立て 泡立て器 洗いやすい おしゃれ かわいい 刻む 氷対応 初心者 つぶす アタッチメント 5役 BOE140-GR",
+      "sources": [
+        {
+          "brand": "BRUNO",
+          "excerpt": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜる つぶす 刻む 砕く 泡立てる) グリーン ギフト プレゼント 人気 キッチン家電 ミキサー フードミキサー フードプロセッサー 氷も砕ける 泡立て 泡立て器 洗いやすい おしゃれ かわいい 刻む 氷対応 初心者 つぶす アタッチメント 5役 BOE140-GR\nこの商品について\n[原産国]:中国製\n[採寸]:サイズ:W62×H384×D74mm/重量:約590g\n機能：消費電力：200W\nブレンダー（つぶす・混ぜる）、チョッパー（刻む・砕く）、ホイッパー（泡立てる）、2段階速度調節\n電源：AC100V、コード長：約1.5m › もっと見る\nブランド BRUNO\n色 グリーン\n特徴 コンパクト, マルチアタッチメント, 速度調整可能, 電子レンジ可, 食器洗い機可\n容量 600 ミリリットル\n商品の寸法 7.4奥行き x 6.2幅 x 38.4高さ cm\nBRUNOのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜる つぶす 刻む 砕く 泡立てる) グリーン ギフト プレゼント 人気 キッチン家電 ミキサー フードミキサー フードプロセッサー 氷も砕ける 泡立て 泡立て器 洗いやすい おしゃれ かわいい 刻む 氷対応 初心者 つぶす アタッチメント 5役 BOE140-GR",
+          "url": "https://www.amazon.co.jp/dp/B0F1659YCY",
+          "verified": true
+        }
+      ]
     },
     {
       "amazon_title": "ティファール ハンドブレンダー「ハンドブレンダー べビーマルチ」 HB65H8JPA",
       "asin": "B09N6K39Q7",
-      "brand": "T-fal",
+      "brand": "T-Fal",
+      "candidate_price_observed_at": "2026-12-04T22:43:40.992884+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61gXWz0dLnL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "food_compatibility"
-      ],
-      "observed_price": null,
+      "image_url": "https://m.media-amazon.com/images/I/61gXWz0dLnL._AC_UL320_.jpg",
+      "observed_price": 7980,
       "product_id": "AMZ-B09N6K39Q7",
-      "ref": "p5",
-      "search_key": "ブラウン ハンドブレンダー マルチクイック7 MQ7085XBG",
-      "selection_score": 0.31,
-      "model": "T-fal HB65H8JPA",
-      "selected_variant": "ハンドブレンダー ベビーマルチ、1台6役"
-    },
-    {
-      "amazon_title": "ZWILLING ツヴィリング 「 エクステンド ハンドブレンダー スターターセット (バッテリー・チャージャー付) 」 ブレンダー コードレス 簡単操作 時短 軽量 静音 離乳食 スムージー スープ つぶす まぜる 【日本正規販売品】 XTEND Z1030-457",
-      "asin": "B0F42GHS1M",
-      "brand": "ツヴィリング",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51XQGa3lt7L._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "food_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0F42GHS1M",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "ZWILLING ツヴィリング 「 エクステンド ハンドブレンダ",
-      "selection_score": 0.31,
-      "model": "ZWILLING XTEND Z1030-457",
-      "selected_variant": "ブラック、スターターセット、バッテリー・チャージャー付き"
+      "review_count": 368,
+      "search_key": "T-Fal ティファール ハンドブレンダー「ハンドブレンダー べビーマルチ」",
+      "selection_reason": "ティファール ハンドブレンダー「ハンドブレンダー べビーマルチ」 HB65H8JPA",
+      "sources": [
+        {
+          "brand": "T-Fal",
+          "excerpt": "ティファール ハンドブレンダー「ハンドブレンダー べビーマルチ」 HB65H8JPA\nこの商品について\nサイズ:幅7×奥行7×高さ40cm\n本体重量:820g\n1台6役:離乳食作り、つぶす、混ぜる、切る、刻む、泡立て\n消費電力:400W\nコードの長さ:1.4m › もっと見る\nブランド T-Fal\n特徴 マルチアタッチメント\n容量 0.9 リットル\n商品の寸法 7奥行き x 7幅 x 40高さ cm\n材質 アクリロニトリルブタジエンスチレン\nT-Falのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ティファール ハンドブレンダー「ハンドブレンダー べビーマルチ」 HB65H8JPA",
+          "url": "https://www.amazon.co.jp/dp/B09N6K39Q7",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "attachments_care",
-      "food_compatibility"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0CCXW4LHR",
+            "reason": "Turelar ブレンダー ハンドブレンダー 15000回/分 離乳食に最適 氷も砕ける ハンドミキサー フードプロセッサー 電動泡立て器 時短"
+          },
+          {
+            "anchor": null,
+            "asin": "B0FLXFTSS9",
+            "reason": "【無段階変速•鍋キズ防止】ハンドブレンダー 1100W 離乳食 ブレンダー 1台6役 強力 電動 ミキサー 氷・肉・果物・野菜に"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_lower",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-04T22:44:05.532331+00:00",
+              "observed_price": 3400,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0G48XY23B",
+            "reason": "ハンドブレンダー 【無段階変速】ブレンダー 電動 氷も砕ける ミキサー フードプロセッサー ジューサー/離乳食/スムージー/スープ"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-04T22:43:40.992884+00:00",
+              "observed_price": 3599,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0F8GKZGM3",
+            "reason": "【最新デザイン・シリコンガード付き刃】ハンドブレンダー 離乳食 ブレンダー 1台7役 1000W 電動 ミキサー ハンドミキサー 20000回/分【鍋保護・キズ防止設計・耐腐食性】電動 ミキサー ハンドミキサー 氷も砕ける 泡立て器 ジューサー フードプロセッサー 洗いやすい 収納スタンド付き おしゃれ 人気 キッチン家電 (ハンドブレンダー[チョッパー・泡立て器付き]) (ブラック)"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_higher",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-04T22:43:40.992884+00:00",
+              "observed_price": 7000,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0F1659YCY",
+            "reason": "BRUNO ブルーノ マルチスティックブレンダー2 離乳食 1台5役 (混ぜる つぶす 刻む 砕く 泡立てる) グリーン ギフト プレゼント 人気 キッチン家電 ミキサー フードミキサー フードプロセッサー 氷も砕ける 泡立て 泡立て器 洗いやすい おしゃれ かわいい 刻む 氷対応 初心者 つぶす アタッチメント 5役 BOE140-GR"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-04T22:43:40.992884+00:00",
+              "observed_price": 7980,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B09N6K39Q7",
+            "reason": "ティファール ハンドブレンダー「ハンドブレンダー べビーマルチ」 HB65H8JPA"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 15,
+    "grouping_mode": "price",
+    "method": "candidate_first_v1"
   },
   "slug": "hand-blenders-for-cooking"
 }
