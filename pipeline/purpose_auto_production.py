@@ -61,7 +61,7 @@ def _seed_rows()->list[dict]:
     return json.loads(SEED.read_text())['relations']
 
 
-def choose_feature(articles:dict|None=None, relations:list[dict]|None=None)->tuple[str|None,list[dict]]:
+def choose_feature(articles:dict|None=None, relations:list[dict]|None=None, *, defer_prepared:bool=False)->tuple[str|None,list[dict]]:
     articles=articles or _articles()
     relations=relations if relations is not None else _seed_rows()
     excluded=published_features() | HIGH_RISK
@@ -79,6 +79,8 @@ def choose_feature(articles:dict|None=None, relations:list[dict]|None=None)->tup
         state=_load(fid)
         if state.get('step') in ('submitted','published_and_verified'):
             continue  # CEO review must not block other independent features
+        if defer_prepared and state.get('step') in ('editorial_ready','staged','qa_passed'):
+            continue  # Prepare a different feature while the merge baseline is pending
         if state.get('step') in ('qa_passed','staged','editorial_ready','relations_reviewed'):
             return fid,rows
         if state.get('step') in ('needs_revision','failed') and state.get('source_sha')==_hash(ARTICLE_SOURCE):
@@ -358,7 +360,7 @@ def _submit(fid:str,state:dict)->dict:
     checks=json.loads(_call('gh','pr','view',str(state['pr_number']),'--repo',REPO,
                             '--json','statusCheckRollup',cwd=worktree)).get('statusCheckRollup') or []
     contract=[check for check in checks if check.get('name')=='change-contract']
-    if not contract or any(check.get('conclusion') is None for check in contract):
+    if not contract or any(not check.get('conclusion') for check in contract):
         return _save(fid,{**state,'step':'qa_passed','ci_status':'pending'})
     if any(check.get('conclusion')!='SUCCESS' for check in contract):
         return _save(fid,{**state,'step':'needs_revision','reason':'change-contract CI failed',
@@ -456,23 +458,34 @@ def _tick_locked()->dict:
             try:_dispatch_samples()
             except Exception as exc:print('Purpose postpublish review delivery deferred: '+str(exc)[:300])
             return result
-    # Feature releases modify the same DB, sitemap and feature index. Never stage
-    # another feature against an unmerged baseline while one awaits CEO review.
+    # A submitted review does not block independent planning or editorial.
+    # Shared DB/sitemap/index snapshots still require a released merge baseline.
     pending=[]
     for file in sorted(STATES.glob('PH-*.json')) if STATES.is_dir() else []:
         prior=json.loads(file.read_text())
         if prior.get('step')=='submitted' and prior.get('feature_id') not in published_features():
             pending.append({'feature_id':prior['feature_id'],'pr_number':prior.get('pr_number')})
-    if pending:
-        return {'status':'awaiting_prior_ceo_feature_release','pending_reviews':pending}
     articles=_articles()
-    fid,seed_rows=choose_feature(articles)
-    if not fid:return {'status':'no_ready_feature','production_features':len(published_features())}
+    fid,seed_rows=choose_feature(articles,defer_prepared=bool(pending))
+    if not fid:
+        return {'status':'prepared_waiting_for_release' if pending else 'no_ready_feature',
+                'pending_reviews':pending,'production_features':len(published_features())}
     state=_load(fid)
     if fid in published_features() and state.get('editorial'):return verify_published(fid,state)
     if state['step']=='submitted':return {'status':'awaiting_authenticated_ceo_review',**state}
+    if not state.get('started_on'):
+        today=datetime.now().astimezone().date().isoformat()
+        started=sum(1 for file in STATES.glob('PH-*.json')
+                    if json.loads(file.read_text()).get('started_on')==today)
+        if started>=3:
+            return {'status':'daily_target_reached','started_today':started,
+                    'pending_reviews':pending}
+        state['started_on']=today
+        _save(fid,state)
     if state['step']=='selected':state=_review_relations(fid,seed_rows,state,articles)
     if state['step']=='relations_reviewed':state=_editorial(fid,state,articles)
+    if state['step']=='editorial_ready' and pending:
+        return {**state,'status':'prepared_waiting_for_release','pending_reviews':pending}
     if state['step']=='editorial_ready':state=_stage(fid,state)
     if state['step']=='staged':state=_qa_staged(fid,state)
     if state['step']=='qa_passed':state=_submit(fid,state)
