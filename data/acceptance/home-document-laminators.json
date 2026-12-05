@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1e7bf27033549a25c4294e495eccb2186f51d9416fc5fa236e71fa25e7a9ad66",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22503,
+    "member_binding_revision": 4,
+    "output_tokens": 1055,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 229,
+    "reused_product_qa": true,
+    "session_id": "01a24435-02d3-76a2-a94d-139763cc8e02",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d4042de13cfabd5c037b80d25795fd595833c8d737969cdd557ac10a4b973ad1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "4本ローラーラミネーター LFA34AR-W"
+          }
+        ],
+        "reason": "メーカー資料が「4本ローラーラミネーター LFA34AR-W」「対応フィルム 150μまで」と明記する。A3対応機として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "A4対応\n100μmフィルム対応\n名刺/カードサイズ対応"
+          }
+        ],
+        "reason": "bonsaii日本公式の商品情報に「A4対応」「100μmフィルム対応」とあり、書類やカード向けの選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_storage",
+            "quote": "A4対応 75-100μm\n詰まり防止レバー搭載"
+          }
+        ],
+        "reason": "掲載タイトルにA4対応と省スペースの記載があり、販売ページの抜粋も「A4対応 75-100μm」を裏付ける。設置寸法は未確認だが、紹介切り口への適合を否定する根拠はない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_storage",
+            "quote": "a4 50枚フィルム付き 薄紙＆厚紙モード付き\nホワイト L418-C"
+          }
+        ],
+        "reason": "掲載タイトルに「コンパクト」とあり、bonsaii日本公式の商品情報がL418-CのA4対応と薄紙・厚紙モードを示す。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_format",
+            "quote": "最大ラミネート幅:340mm"
+          }
+        ],
+        "reason": "商品掲載情報がA3対応のZ2761を識別し、販売ページの抜粋に「最大ラミネート幅:340mm」とある。大きな掲示物を扱う切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_format",
+            "quote": "ラミネーター a3 裁断機&角取り&フィルム10枚付属\nA3まで 100μmフィルム対応\nL318-A 5in1"
+          }
+        ],
+        "reason": "bonsaii日本公式の商品情報がL318-AのA3対応と裁断機・角取りの付属を示す。本体を含むセットとして、大きな教材や掲示物を作る切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用書類ラミネーターとして識別でき、各紹介切り口に2商品ずつ適合する。bonsaiiの3商品はL409-A、L418-C、L318-Aという異なる型番で、重複を示す積極的な根拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
