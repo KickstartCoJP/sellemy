@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "888180f42c0be61c3e57b7fabfed7c223ff53872c2637a65300244bf0b38aaa7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24267,
+    "member_binding_revision": 4,
+    "output_tokens": 959,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 137,
+    "reused_product_qa": true,
+    "session_id": "01a24444-c819-7881-b90e-0246d5d4f919",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8ec1414ba64b6a67497f2edbdcc6cc21650533964755c8d4961a1a21c9de8700",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "洗顔後、お肌の水分をよくふきとります。顔全体になじませ、洗い流します。"
+          }
+        ],
+        "reason": "Cureのナチュラルアクアジェル250g。メーカー資料に顔と全身への使用、洗顔後に水分を拭き取る手順が示されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "顔に使用可能。洗顔後に水気を拭き取り、適量を乾いた手にとってなじませるようにやさしくマッサージ。"
+          }
+        ],
+        "reason": "フレージュの杏ジェル110g。メーカー資料に顔への使用と、洗顔後に水気を拭き取る手順が示されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wet_use",
+            "quote": "洗顔後に顔や手がぬれたままでも使用できます。"
+          }
+        ],
+        "reason": "DETクリアのピーリングジェリー180mL。確認済みの商品掲載情報が、顔や手が濡れたまま使えることを明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wet_use",
+            "quote": "アクアピールモイスチャーピーリングジェル 濡れた肌でも使える300mL＋30mL。"
+          }
+        ],
+        "reason": "Natureineのアクアピール300mL。確認済みの公式ショップ資料が、濡れた肌での使用と容量を示している。ミニボトル特典は別商品として数えていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_options",
+            "quote": "アクアピーリングジェル 120g。無油分、無香料、無着色。洗顔後、顔になじませて洗い流します。"
+          }
+        ],
+        "reason": "オルビスのアクアピーリングジェル120g。メーカー資料が容量と顔への使用方法を示し、容量を切り口に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_options",
+            "quote": "WHITH WHITE フィス ホワイト ピーリングジェル 医薬部外品 250g。顔のピーリングに使用。"
+          }
+        ],
+        "reason": "WHITH WHITEのピーリングジェル250g。確認済みの公式ショップ資料が容量と顔への使用を示し、容量を切り口に紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも顔に使うピーリングジェルとして識別でき、ブランドと商品名が異なる。各商品は指定された紹介切り口に沿って紹介できる。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

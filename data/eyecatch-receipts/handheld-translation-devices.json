@@ -1,25 +1,55 @@
 {
+  "generated_at": "2026-12-05T05:13:48.011492+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
-  "role_id": "bu-codex-sellemy-designer",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
-  "member_binding_revision": 6,
-  "model": "gpt-6-astra",
-  "visual_family": "Lifestyle Scene",
-  "summary": "旅行先のホテル受付で、携帯翻訳機を手に地図を確認する単一シーン。ファイルの存在、PNG形式、1536×1024を検証済み。",
-  "image_sha256": "1de511fe72f6f54ac89c8946db30d4828929b6dde24356814cdde95ffd474b05",
-  "width": 1536,
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-07T08:56:00.693079+00:00",
-  "token_usage_source": "codex_rollout.turn_token_usage",
   "image_generation_internal_usage_exposed": false,
+  "image_sha256": "38ccf99e48511d426b773ce6dde2be0f8dae4c1ec36ccc965977fd716979bc46",
+  "member_binding_revision": 80,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T14-07-05-01a24499-4483-7652-9b1e-a2a469bce140.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 64,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T05:13:48.013411+00:00",
+  "summary": "カフェの接客で、携帯翻訳機を介してメニューを案内する一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24499-4483-7652-9b1e-a2a469bce140",
   "token_usage": {
-    "input_tokens": 15677381,
-    "cached_input_tokens": 15079040,
     "cache_write_input_tokens": 0,
-    "uncached_input_tokens": 598341,
-    "output_tokens": 27877,
-    "reasoning_output_tokens": 54,
-    "total_tokens": 15705258
-  }
+    "cached_input_tokens": 152320,
+    "input_tokens": 156717,
+    "output_tokens": 618,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 157335,
+    "uncached_input_tokens": 4397
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "38ccf99e48511d426b773ce6dde2be0f8dae4c1ec36ccc965977fd716979bc46",
+    "model": "gpt-6-sol",
+    "reason": "店員が携帯翻訳機を示しながらメニューを説明しており、手や腕に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

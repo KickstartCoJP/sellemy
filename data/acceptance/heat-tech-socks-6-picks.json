@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4b41078c85c9d3f7a50c06144aa48ecfc9e31a21000a7144344387a77d99fe5c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22153,
+    "member_binding_revision": 4,
+    "output_tokens": 1131,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 198,
+    "reused_product_qa": true,
+    "session_id": "01a24448-b571-7102-a15f-3fda38ebac52",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3f8233928cdab1e7f58373b4308a1fd35d8052a6bf4bcb158cf9e13090059626",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pile",
+            "quote": "パイル ソックス"
+          }
+        ],
+        "reason": "検証済み掲載文言「[ホカロン] 靴下 レディース あったか 冬 吸湿発熱 防寒 パイル ソックス 抗菌防臭 3足セット」から、パイル地の靴下として識別できる。発熱・抗菌防臭の性能までは確認できない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pile",
+            "quote": "ウール裏パイル"
+          }
+        ],
+        "reason": "検証済み掲載文言「[Lavento] 靴下 メンズ ソックス 冬 【5足セット・ウール裏パイル・耐久性アップ】」から、裏パイルの靴下として識別できる。耐久性や保温性能は掲載文言だけでは実証されない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high",
+            "quote": "ハイソックス"
+          }
+        ],
+        "reason": "検証済み掲載文言「[Caudblor] 靴下 メンズ ウールソックス ハイソックス 冷えとり靴下 冬 厚手 防寒 登山用 3足セット」から、冬向けのハイソックスとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high",
+            "quote": "5本指ソックス ウール混 厚底パイル ドイツ製ドラロンウール ハイソックス"
+          }
+        ],
+        "reason": "検証済み掲載文言「[アスカ] 5本指ソックス ウール混 厚底パイル ドイツ製ドラロンウール ハイソックス 防寒 メンズ レディース」から、5本指のハイソックスとして識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "room",
+            "quote": "ルームソックス 大きめサイズ 972-991"
+          }
+        ],
+        "reason": "検証済み掲載文言「[オカモト] 靴下サプリ メンズ まるでこたつソックス あったか靴下 冷え対策 冬 防寒 ルームソックス 大きめサイズ 972-991」から、型番付きの室内用靴下として識別できる。つま先の特別な構造は確認できない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "room",
+            "quote": "ルームソックス おやすみソックス つま先開閉"
+          }
+        ],
+        "reason": "検証済み掲載文言「[グンゼ] UCHI-COLLE ウチコレ あったか靴下 ルームソックス おやすみソックス つま先開閉 温活 寝る時」から、つま先を開閉できる室内用靴下として識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。検証済みの商品掲載情報から、6件はいずれも靴下として識別でき、担当する紹介切り口に適合する。明白な重複や対象外の商品を示す根拠はない。パイル、ハイソックス、室内用という3組の構成で、各商品を個別に紹介できる。吸湿発熱、保温性、耐久性などの性能は掲載文言だけで実証されたものとして扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

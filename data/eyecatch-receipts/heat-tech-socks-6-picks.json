@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-heat-tech-socks-6-picks-40c7007162cd5d29",
-  "request_sha256": "40c7007162cd5d29f652978aee36e19b61649364896fc568009246aa1f7f574d",
-  "image_sha256": "ce857064724b18193e818a5516dd01a8a0bf2caf812f279b19d8ea51cd88c57e",
-  "width": 1536,
+  "generated_at": "2026-12-05T05:05:55.832597+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T14:52:09.639495+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "666377b23cfd8ded8780fa53ea552cf0e670d280b966bd8d9e307e56ab089119",
+  "member_binding_revision": 79,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T14-00-33-01a24493-4973-7730-b701-4b85050f7f1f.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 74,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T05:05:55.834748+00:00",
+  "summary": "冬の室内で厚手のハイソックスを引き上げ、丈と生地感が伝わる生活場面。PNG形式・1536x1024を確認済み。",
+  "thread_id": "01a24493-c5c1-7651-9737-7396bcd5cf0b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 189056,
+    "input_tokens": 195172,
+    "output_tokens": 734,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 195906,
+    "uncached_input_tokens": 6116
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "winter_home_lifestyle",
+  "visual_qa": {
+    "image_sha256": "666377b23cfd8ded8780fa53ea552cf0e670d280b966bd8d9e307e56ab089119",
+    "model": "gpt-6-sol",
+    "reason": "厚手の靴下を履いた両脚と、靴下を引き上げる両手が自然に見え、記事の内容にも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

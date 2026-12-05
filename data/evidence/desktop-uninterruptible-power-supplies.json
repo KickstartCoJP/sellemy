@@ -4,136 +4,387 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "load_compatibility",
+      "id": "popular",
       "keywords": [
-        "定格容量VA",
-        "定格容量W",
-        "出力波形",
-        "接続機器",
-        "給電方式"
+        "人気"
       ],
-      "label": "接続機器に合う出力条件"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "backup_and_outlets",
+      "id": "network_continuity",
       "keywords": [
-        "負荷別バックアップ時間",
-        "停電時給電口",
-        "サージ保護口",
-        "コンセント数"
+        "ルーター",
+        "ONU",
+        "バックアップ対応コンセント",
+        "接続機器の消費電力",
+        "給電時間"
       ],
-      "label": "負荷別の給電時間とコンセント構成"
+      "label": "ルーター・ONUへの給電を続けたい人向け"
     },
     {
-      "id": "shutdown_and_maintenance",
+      "id": "desktop_safe_shutdown",
       "keywords": [
-        "USB接続",
-        "対応OS",
-        "NAS対応",
-        "停止ソフト",
-        "交換用バッテリー"
+        "デスクトップPC",
+        "定格出力W",
+        "給電時間",
+        "USB通信",
+        "自動終了対応"
       ],
-      "label": "自動停止の連携と電池の保守"
+      "label": "デスクトップPCの作業を保存して終了したい人向け"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/desktop-uninterruptible-power-supplies/desktop-uninterruptible-power-supplies.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "425b77514fc64c2bfe19aced1fcdd71a941b2d5347b9c87c5c746a0faca86a3d",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24718,
+      "member_binding_revision": 4,
+      "output_tokens": 1231,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 173,
+      "session_id": "01a2444b-4de4-7681-8b18-50749dfdd1ec",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "500VA正弦波出力ミニタワー型UPSの決定版\n出力口は、バックアップ用6口\n液晶操作画面装備"
+            }
+          ],
+          "reason": "CyberPower CPJ500というUPSとして識別できる。掲載情報の「500VA正弦波出力」「バックアップ用6口」「液晶操作画面装備」を基に紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "GOLDENMATE 無停電電源装置 UPS 1000VA Pro/600W ダークグレー\n【LCDディスプレイ内蔵&8つのポート】電源状態、バッテリー状態、負荷状態などのさまざまなシステム情報を表示します。"
+            }
+          ],
+          "reason": "GOLDENMATE UPS 1000VA Pro/600WというUPSとして識別できる。掲載情報は定格とLCDに表示される状態を明示しており、紹介に使える。電池寿命や安全性の宣伝文句を実証済みの性能とは扱わない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "network_continuity",
+              "quote": "550VA330W矩形波出力ブリック型UPS\nUSB充電ポートx2口あり"
+            }
+          ],
+          "reason": "CyberPower SX550UJPという550VA／330WのUPSとして識別できる。通信機器向けの給電を考える切り口に属するが、USB充電ポートをルーター・ONU用のバックアップコンセントとして紹介してはならない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "network_continuity",
+              "quote": "550VA/330W スリムブリック型　矩形波\n商品の寸法\t7奥行き x 32.4幅 x 13.8高さ cm"
+            }
+          ],
+          "reason": "CyberPower SL550UJPというスリムブリック型UPSとして識別できる。通信機器の近くに置く用途に沿って形状を紹介できる。p3とは型番に加え、掲載された形状と寸法も異なり、色や包装だけの違いを示す資料はない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "desktop_safe_shutdown",
+              "quote": "BW55T | 550VA/340W\n最新OSに対応した自動シャットダウンソフトを無償ダウンロード"
+            }
+          ],
+          "reason": "オムロン BW55Tという550VA／340WのUPSとして識別できる。メーカー資料が自動シャットダウンソフトを案内しており、PCの終了を考える切り口に適合する。個別OSでの動作までは主張しない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "desktop_safe_shutdown",
+              "quote": "BR550S-JP E | 2年間 | 2年間\n通常型番のモデルと製品機能上の違いはございませんが、保証期間、サポート期間が異なります。"
+            }
+          ],
+          "reason": "APC BR550S-JP EというUPSとして識別できる。掲載タイトルに550VA／330Wと正弦波出力があり、メーカー資料は通常型番用USBケーブルと、末尾Eモデルは通常型番と機能上の違いがないことを示す。特定OSでの自動終了は未確認のまま扱う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "提供された資料では、6商品はそれぞれ異なる型番・商品として識別でき、UPSという企画に適合する。3つの紹介切り口に各2商品を配置でき、各商品を確認済みの事実に基づいて紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "オムロン BY35S ブラック 350VA/210W",
-      "asin": "B002UQFAPW",
-      "brand": "オムロン",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61uPQYuw2tL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B002UQFAPW",
-      "ref": "p1",
-      "search_key": "UPS 無停電電源装置、H600-360W コンピュータ UPS",
-      "selection_score": 0.31,
-      "model": "BY35S",
-      "selected_variant": "ブラック・350VA/210W"
-    },
-    {
-      "amazon_title": "CyberPower CPJ500",
+      "amazon_title": "CyberPower (サイバーパワー) CPJ500 無停電電源装置 UPS 常時商用給電/正弦波 500VA/300W 家庭用 3年保証",
       "asin": "B01BPNL7OS",
       "brand": "CyberPower",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/31zWgSRo3eL._SX342_SY445_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B01BPNL7OS",
-      "ref": "p2",
-      "search_key": "オンライン UPS 無停電電源装置、C1K-800W サーバー",
-      "selection_score": 0.31,
+      "discovery_axis_id": "popular",
+      "image_url": "https://m.media-amazon.com/images/I/51dADSHaQnL._SL1000_.jpg",
       "model": "CPJ500",
-      "selected_variant": "ブラック・500VA/300W"
+      "observed_price": 14850,
+      "product_id": "AMZ-B01BPNL7OS",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 394,
+      "search_key": "CyberPower CPJ500",
+      "selection_reason": "定格500VA／300Wの正弦波出力モデルです。本体に液晶画面があり、バックアップ用の出力口を6つ備えます。必要な機器が何台あるかを数えてから、プラグの大きさも含めて確認すると選びやすくなります。",
+      "sources": [
+        {
+          "brand": "CyberPower",
+          "excerpt": "CyberPower (サイバーパワー) CPJ500 無停電電源装置 UPS 常時商用給電/正弦波 500VA/300W 家庭用 3年保証\nこの商品について\n500VA正弦波出力ミニタワー型UPSの決定版\n出力口は、バックアップ用6口\n液晶操作画面装備\n先出しセンドバック3年保証付\n管理ソフト“PowerPanelPersonalEdition”無償ダウンロード可\n› もっと見る\nブランド\tCyberPower\n電池の種類\t密閉型鉛蓄電池\n商品の寸法\t28奥行き x 9.2幅 x 16.5高さ cm\n電圧\t100 ボルト\n色\tブラック\n残り12点 ご注文はお早めに 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "CyberPower (サイバーパワー) CPJ500 無停電電源装置 UPS 常時商用給電/正弦波 500VA/300W 家庭用 3年保証",
+          "url": "https://www.amazon.co.jp/dp/B01BPNL7OS?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "APC BE550M1-JP（ESシリーズ）",
-      "asin": "B06XB9PMV6",
-      "brand": "APC",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/715tvzKf50L._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B06XB9PMV6",
-      "ref": "p3",
-      "search_key": "ラック型 UPS 無停電電源装置、SPRM1K 1000VA オ",
-      "selection_score": 0.31,
-      "model": "BE550M1-JP",
-      "selected_variant": "550VA/330W"
+      "amazon_title": "GOLDENMATE 無停電電源装置 UPS 1000VA Pro/600W ダークグレー",
+      "asin": "B0D7HKNCCY",
+      "brand": "GOLDENMATE",
+      "discovery_axis_id": "popular",
+      "image_url": "https://m.media-amazon.com/images/I/61uMY9DsrYL._AC_SL1500_.jpg",
+      "model": "UPS 1000VA Pro／600W",
+      "observed_price": 27243,
+      "product_id": "AMZ-B0D7HKNCCY",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p2",
+      "review_count": 1241,
+      "search_key": "GOLDENMATE UPS 1000VA Pro／600W",
+      "selection_reason": "国内向け販売ページの仕様では100Vで、定格は1000VA／600Wです。LCDには電源やバッテリー、負荷の状態を表示します。接続する予定の機器の合計消費電力を確かめ、必要以上の容量を選ばないようにします。",
+      "sources": [
+        {
+          "brand": "GOLDENMATE",
+          "excerpt": "GOLDENMATE 無停電電源装置 UPS 1000VA Pro/600W ダークグレー\nこの商品について\n【長寿命LiFePO4バッテリー】アップグレード版のUPS1000VA Pro/600W、リン酸鉄リチウムイオンバッテリーを使用しており、最大3000回の完全放電と完全充電が可能で、安全性が高く、重要なネットワーク機器に最適な長寿命のバックアップ電源を提供します。\n【軽量＆幅広い用途】LiFePO4バッテリーを採用し、通常のUPS(無停電電源装置)より軽く、重量は5.3㎏となっています。家庭向けのUPS、パソコン・PC用、サーバ用、プリンター、ホームオフィスに最適です。コンパクト設計で軽量なこちらの無停電電源装置は、持ち運びに便利で、移動しながら仕事をするビジネスマンに最適な製品となっています。\n【LCDディスプレイ内蔵&8つのポート】電源状態、バッテリー状態、負荷状態などのさまざまなシステム情報を表示します。また、直感的なインターフェースにより、ユーザーはシステム全体を簡単に管理・監視することができます。8つの標準日本コンセントを備え、家庭やオフィスでの使用に加えて、産業用機器の安定した電源としても大変便利です\n【高い安全性】UPSはバッテリー電圧を継続的に監視し、過充電・過放電の場合は自動的に充電・放電を停止し、UPSの耐用寿命を効果的に延ばします。電源起動時に自動的に停電状況をシミュレートし、インバータとバッテリーのセルフテストを実施し、正確かつ信頼性の高い判断を行うことで、負荷全体の安全性を向上させます。\n【アップグレード機能＆静音】 UPS 1000VA Pro/600Wにミュート機能を追加されました。電源異常時、過負荷時、バッテリー残量低下時のアラーム音を電源スイッチでミュートにできるようになりました。また、空冷ファンのノイズが改善されました。新たに更新された冷却ファンは40 dB以下のノイズレベルで動作します。電源ボタンについての説明：1. 電源入り：３秒間長押し。2. 電源切り：５秒間長押し。3. ブザー停止：1回短押し。商品のカラーについての説明：正面と背面はブラック、側面および上下部分はグレーに近いカラーで構成されており、全体としてはグレー寄りの印象です。\n› もっと見る\nブランド\tGOLDENMATE\n電池の種類\tリチウムイオン\n商品の寸法\t33奥行き x 10幅 x 25高さ cm\n電圧\t100\n色\tダークグレー\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "GOLDENMATE 無停電電源装置 UPS 1000VA Pro/600W ダークグレー",
+          "url": "https://www.amazon.co.jp/dp/B0D7HKNCCY?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "CyberPower CP750PFCLCD JP（PFC対応LCDモデル）",
-      "asin": "B0CC8YFHPP",
+      "amazon_title": "SX550UJP CyberPower UPS 無停電電源装置 常時商用給電 矩形波 550VA/330W",
+      "asin": "B0CB65J37P",
       "brand": "CyberPower",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/31WkmjbpFaL._SX342_SY445_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0CC8YFHPP",
-      "ref": "p4",
-      "search_key": "オンライン UPS、1000VA 無停電電源装置、SPRM1KL",
-      "selection_score": 0.31,
-      "model": "CP750PFCLCDJP",
-      "selected_variant": "ブラック・750VA/525W"
+      "discovery_axis_id": "network_continuity",
+      "image_url": "https://m.media-amazon.com/images/I/616gMZkGCfL._AC_SL1200_.jpg",
+      "model": "SX550UJP",
+      "observed_price": 10395,
+      "product_id": "AMZ-B0CB65J37P",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p3",
+      "review_count": 107,
+      "search_key": "CyberPower SX550UJP",
+      "selection_reason": "定格550VA／330Wの矩形波出力モデルです。USB充電用の端子が2口ありますが、家庭のルーターやONUをつなぐ場合は、機器の電源プラグを挿すバックアップ対象のコンセントと区別して見ます。",
+      "sources": [
+        {
+          "brand": "CyberPower",
+          "excerpt": "SX550UJP CyberPower UPS 無停電電源装置 常時商用給電 矩形波 550VA/330W\nこの商品について\n550VA330W矩形波出力ブリック型UPS　\nUSB充電ポートx2口あり\n› もっと見る\nブランド\tCyberPower\n電池の種類\t密閉型鉛蓄電池\n商品の寸法\t24.9奥行き x 14.7幅 x 8.1高さ cm\n電圧\t100 ボルト\n色\tブラック\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SX550UJP CyberPower UPS 無停電電源装置 常時商用給電 矩形波 550VA/330W",
+          "url": "https://www.amazon.co.jp/dp/B0CB65J37P?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "オムロン BW55T（BWシリーズ）",
+      "amazon_title": "SL550UJP (CyberPower 無停電電源装置 550VA/330W 矩形波 常時商用)",
+      "asin": "B07W4GQ9VS",
+      "brand": "CyberPower",
+      "discovery_axis_id": "network_continuity",
+      "image_url": "https://m.media-amazon.com/images/I/81B6qUFICOS._AC_SL1500_.jpg",
+      "model": "SL550UJP",
+      "observed_price": 12114,
+      "product_id": "AMZ-B07W4GQ9VS",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p4",
+      "review_count": 159,
+      "search_key": "CyberPower SL550UJP",
+      "selection_reason": "定格550VA／330Wの矩形波出力で、スリムブリック型と案内されるモデルです。通信機器の近くに置くなら、本体が収まるかだけでなく、電源アダプターを挿したときの張り出しも確認します。",
+      "sources": [
+        {
+          "brand": "CyberPower",
+          "excerpt": "SL550UJP (CyberPower 無停電電源装置 550VA/330W 矩形波 常時商用)\nこの商品について\n550VA/330W スリムブリック型　矩形波\n› もっと見る\nブランド\tCyberPower\n電池の種類\t密閉型鉛蓄電池\n商品の寸法\t7奥行き x 32.4幅 x 13.8高さ cm\n電圧\t100 ボルト\n色\tブラック\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SL550UJP (CyberPower 無停電電源装置 550VA/330W 矩形波 常時商用)",
+          "url": "https://www.amazon.co.jp/dp/B07W4GQ9VS?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "オムロン 無停電電源装置(常時商用給電/正弦波出力) 550VA/340W BW55T ブラック",
       "asin": "B079J8SCJK",
       "brand": "オムロン",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/21Sd-1ZjgdL._AC_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B079J8SCJK",
-      "ref": "p5",
-      "search_key": "無停電電源装置、SPM1K オンライン UPS 1000VA 8",
-      "selection_score": 0.31,
+      "discovery_axis_id": "desktop_safe_shutdown",
+      "image_url": "https://m.media-amazon.com/images/I/21Sd-1ZjgdL._AC_.jpg",
       "model": "BW55T",
-      "selected_variant": "ブラック・550VA/340W"
+      "observed_price": 20190,
+      "product_id": "AMZ-B079J8SCJK",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p5",
+      "review_count": 268,
+      "search_key": "オムロン BW55T",
+      "selection_reason": "定格550VA／340Wのモデルです。メーカーは対応する自動シャットダウンソフトを案内しています。停電時にPCを自動終了させたい人は、利用中のOSと接続方法に合うかを合わせて確認します。",
+      "sources": [
+        {
+          "brand": "オムロン",
+          "excerpt": "オムロン 無停電電源装置(常時商用給電/正弦波出力) 550VA/340W BW55T ブラック\nこの商品について\n4547648849814\n› もっと見る\nブランド\tOMRON\n電池の種類\tリチウムイオン\n商品の寸法\t29.1奥行き x 9幅 x 16.5高さ cm\n電圧\t550 ボルト\n色\tブラック\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "オムロン 無停電電源装置(常時商用給電/正弦波出力) 550VA/340W BW55T ブラック",
+          "url": "https://www.amazon.co.jp/dp/B079J8SCJK?language=ja_JP&th=1",
+          "verified": true
+        },
+        {
+          "brand": "オムロン",
+          "excerpt": "BW55T | 550VA/340W\n最新OSに対応した自動シャットダウンソフトを無償ダウンロード",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "BW-Tシリーズ｜OMRON",
+          "url": "https://socialsolution.omron.com/jp/ja/products_service/ups/info/topics/180122.html",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "APC BR550S-JP（RSシリーズ）",
-      "asin": "B01N4KWF6Y",
+      "amazon_title": "APC 無停電電源装置 UPS 550VA/330W BR550S-JP E ラインインタラクティブ給電 長寿命バッテリー 正弦波",
+      "asin": "B06XHZ3K5T",
       "brand": "APC",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71SthAJ3I5L._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B01N4KWF6Y",
+      "discovery_axis_id": "desktop_safe_shutdown",
+      "image_url": "https://m.media-amazon.com/images/I/61QgixR7JZL._AC_SL1500_.jpg",
+      "model": "BR550S-JP E",
+      "observed_price": 20480,
+      "product_id": "AMZ-B06XHZ3K5T",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "オンライン UPS、G1K-800W 無停電電源装置 1000V",
-      "selection_score": 0.31,
-      "model": "BR550S-JP",
-      "selected_variant": "550VA/330W"
+      "review_count": 229,
+      "search_key": "APC BR550S-JP E",
+      "selection_reason": "定格550VA／330Wの正弦波出力モデルです。メーカーによると末尾Eはネット販売向けで、通常型番と機能は同じですが保証条件が異なります。自動終了を使うなら、USB接続とOS・ソフトの対応を確かめてください。",
+      "sources": [
+        {
+          "brand": "APC",
+          "excerpt": "APC 無停電電源装置 UPS 550VA/330W BR550S-JP E ラインインタラクティブ給電 長寿命バッテリー 正弦波\nこの商品について\n中小規模ビジネス、家庭向けのUPS　ー　 中小規模ビジネス、家庭向けの大容量でかつ、自動電圧調整機能（AVR)が付いた電源バックアップソリューション（UPS)です。\nサージ保護の充実　ー　1ギガビットネットワークサージ保護機能です。\n正弦波出力 PFC（力率改善回路）電源に対応する正弦波出力です。\nインテリジェントバッテリー監視機能 正確な充電管理によって、バッテリーの能力、寿命、信頼性を最大限に高めます。\n過負荷保護 短絡または過負荷の場合に自動的にオフにして、装置が損傷しないように保護します。\n› もっと見る\nブランド\tシュナイダーエレクトリック(APC)\n電池の種類\t密閉型鉛蓄電池\n商品の寸法\t31奥行き x 9.1幅 x 19高さ cm\nアンペア数\t5.5 アンペア\n商品の重量\t7 キログラム\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "APC 無停電電源装置 UPS 550VA/330W BR550S-JP E ラインインタラクティブ給電 長寿命バッテリー 正弦波",
+          "url": "https://www.amazon.co.jp/dp/B06XHZ3K5T?language=ja_JP&th=1",
+          "verified": true
+        },
+        {
+          "brand": "APC",
+          "excerpt": "BR550S-JP | APC RS 550VA | AP9827 (製品に同梱)",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "APC UPSの対応USBケーブル｜Schneider Electric 日本",
+          "url": "https://www.se.com/jp/ja/faqs/FA53338/",
+          "verified": true
+        },
+        {
+          "brand": "APC",
+          "excerpt": "BR550S-JP E | 2年間 | 2年間\n通常型番のモデルと製品機能上の違いはございませんが、保証期間、サポート期間が異なります。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "APCブランドUPS 製品型番の末尾がEのモデルの違いについて",
+          "url": "https://www.se.com/jp/ja/faqs/FAQ000018685/",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B01BPNL7OS",
+            "reason": "定格500VA／300Wの正弦波出力モデルです。本体に液晶画面があり、バックアップ用の出力口を6つ備えます。必要な機器が何台あるかを数えてから、プラグの大きさも含めて確認すると選びやすくなります。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0D7HKNCCY",
+            "reason": "国内向け販売ページの仕様では100Vで、定格は1000VA／600Wです。LCDには電源やバッテリー、負荷の状態を表示します。接続する予定の機器の合計消費電力を確かめ、必要以上の容量を選ばないようにします。"
+          }
+        ]
+      },
+      {
+        "axis_id": "network_continuity",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0CB65J37P",
+            "reason": "定格550VA／330Wの矩形波出力モデルです。USB充電用の端子が2口ありますが、家庭のルーターやONUをつなぐ場合は、機器の電源プラグを挿すバックアップ対象のコンセントと区別して見ます。"
+          },
+          {
+            "anchor": null,
+            "asin": "B07W4GQ9VS",
+            "reason": "定格550VA／330Wの矩形波出力で、スリムブリック型と案内されるモデルです。通信機器の近くに置くなら、本体が収まるかだけでなく、電源アダプターを挿したときの張り出しも確認します。"
+          }
+        ]
+      },
+      {
+        "axis_id": "desktop_safe_shutdown",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B079J8SCJK",
+            "reason": "定格550VA／340Wのモデルです。メーカーは対応する自動シャットダウンソフトを案内しています。停電時にPCを自動終了させたい人は、利用中のOSと接続方法に合うかを合わせて確認します。"
+          },
+          {
+            "anchor": null,
+            "asin": "B06XHZ3K5T",
+            "reason": "定格550VA／330Wの正弦波出力モデルです。メーカーによると末尾Eはネット販売向けで、通常型番と機能は同じですが保証条件が異なります。自動終了を使うなら、USB接続とOS・ソフトの対応を確かめてください。"
+          }
+        ]
+      }
+    ],
+    "brand_count": 4,
+    "candidate_count": 16,
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "desktop-uninterruptible-power-supplies"
 }

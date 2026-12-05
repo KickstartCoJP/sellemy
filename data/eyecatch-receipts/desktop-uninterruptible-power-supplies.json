@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 356,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 356
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1728
-  },
-  "generated_at": "2026-10-08T20:47:18.129392+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-05T05:16:12.687680+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "25bf272eb57f85bd14fb2ca8967df0762e2561999a5c7d78d73554a468c26686",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-desktop-uninterruptible-power-supplies-193e8adabb4e59fa",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "193e8adabb4e59fae16707a4cf1dcdacf9ea81403a4c4eecdebd37e763dadef0",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e21c19d09a061e326742c58e05c64cda97caa2c772e4ae3c18c5ef23fef6ecc4",
+  "member_binding_revision": 81,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 30.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T05-12-45-01a11d25-98da-7391-afa1-4779d261d69d.jsonl",
-      "used_percent": 70.0,
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T14-07-05-01a24499-4483-7652-9b1e-a2a469bce140.jsonl",
+      "used_percent": 20.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 30.0,
-    "roll": 40,
-    "selected_route": "openai_api",
+    "remaining_percent": 80.0,
+    "roll": 35,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-08T20:47:18.130220+00:00",
+  "routing_recorded_at": "2026-12-05T05:16:12.689868+00:00",
+  "summary": "家庭の作業机で、ルーターとパソコンをUPSにつなぐ場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a244a0-7780-7063-84d6-8100df1eff84",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 146688,
+    "input_tokens": 158395,
+    "output_tokens": 974,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 159369,
+    "uncached_input_tokens": 11707
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "e21c19d09a061e326742c58e05c64cda97caa2c772e4ae3c18c5ef23fef6ecc4",
+    "model": "gpt-6-sol",
+    "reason": "家庭用UPSにケーブルを接続する場面で、明らかな解剖学的異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }

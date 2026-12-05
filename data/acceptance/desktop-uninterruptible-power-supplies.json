@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "425b77514fc64c2bfe19aced1fcdd71a941b2d5347b9c87c5c746a0faca86a3d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24718,
+    "member_binding_revision": 4,
+    "output_tokens": 1231,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 173,
+    "reused_product_qa": true,
+    "session_id": "01a2444b-4de4-7681-8b18-50749dfdd1ec",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1783c70c694900a93feb448415b447274d355964e5c488e6facdde486f2ff2a4",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "500VA正弦波出力ミニタワー型UPSの決定版\n出力口は、バックアップ用6口\n液晶操作画面装備"
+          }
+        ],
+        "reason": "CyberPower CPJ500というUPSとして識別できる。掲載情報の「500VA正弦波出力」「バックアップ用6口」「液晶操作画面装備」を基に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "GOLDENMATE 無停電電源装置 UPS 1000VA Pro/600W ダークグレー\n【LCDディスプレイ内蔵&8つのポート】電源状態、バッテリー状態、負荷状態などのさまざまなシステム情報を表示します。"
+          }
+        ],
+        "reason": "GOLDENMATE UPS 1000VA Pro/600WというUPSとして識別できる。掲載情報は定格とLCDに表示される状態を明示しており、紹介に使える。電池寿命や安全性の宣伝文句を実証済みの性能とは扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "network_continuity",
+            "quote": "550VA330W矩形波出力ブリック型UPS\nUSB充電ポートx2口あり"
+          }
+        ],
+        "reason": "CyberPower SX550UJPという550VA／330WのUPSとして識別できる。通信機器向けの給電を考える切り口に属するが、USB充電ポートをルーター・ONU用のバックアップコンセントとして紹介してはならない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "network_continuity",
+            "quote": "550VA/330W スリムブリック型　矩形波\n商品の寸法\t7奥行き x 32.4幅 x 13.8高さ cm"
+          }
+        ],
+        "reason": "CyberPower SL550UJPというスリムブリック型UPSとして識別できる。通信機器の近くに置く用途に沿って形状を紹介できる。p3とは型番に加え、掲載された形状と寸法も異なり、色や包装だけの違いを示す資料はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "desktop_safe_shutdown",
+            "quote": "BW55T | 550VA/340W\n最新OSに対応した自動シャットダウンソフトを無償ダウンロード"
+          }
+        ],
+        "reason": "オムロン BW55Tという550VA／340WのUPSとして識別できる。メーカー資料が自動シャットダウンソフトを案内しており、PCの終了を考える切り口に適合する。個別OSでの動作までは主張しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "desktop_safe_shutdown",
+            "quote": "BR550S-JP E | 2年間 | 2年間\n通常型番のモデルと製品機能上の違いはございませんが、保証期間、サポート期間が異なります。"
+          }
+        ],
+        "reason": "APC BR550S-JP EというUPSとして識別できる。掲載タイトルに550VA／330Wと正弦波出力があり、メーカー資料は通常型番用USBケーブルと、末尾Eモデルは通常型番と機能上の違いがないことを示す。特定OSでの自動終了は未確認のまま扱う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提供された資料では、6商品はそれぞれ異なる型番・商品として識別でき、UPSという企画に適合する。3つの紹介切り口に各2商品を配置でき、各商品を確認済みの事実に基づいて紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

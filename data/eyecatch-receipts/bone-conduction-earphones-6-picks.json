@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-bone-conduction-earphones-6-picks-6e6e6e18136ab7f4",
-  "request_sha256": "6e6e6e18136ab7f451b88d5b16ea36d657bf8d18c719fc8547584f1d3f973355",
-  "image_sha256": "fa2dd0455790b9c4e48376bcffb6905e1d6a3628dc403e419249b4b44c7a8518",
-  "width": 1536,
+  "generated_at": "2026-12-05T05:11:51.809285+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-25T02:41:29.078440+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c9bc2046f8218291060757a98ade884b9f18e13a0bdfc29833c619b3ed028ded",
+  "member_binding_revision": 80,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T14-07-05-01a24499-4483-7652-9b1e-a2a469bce140.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 19,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T05:11:51.810689+00:00",
+  "summary": "運動後の服装で骨伝導型イヤホンを着け、デスクで通話する生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24499-4483-7652-9b1e-a2a469bce140",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 134784,
+    "input_tokens": 139221,
+    "output_tokens": 626,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 139847,
+    "uncached_input_tokens": 4437
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "c9bc2046f8218291060757a98ade884b9f18e13a0bdfc29833c619b3ed028ded",
+    "model": "gpt-6-sol",
+    "reason": "骨伝導イヤホンを着けてノートPCで通話する人物が写っており、手や腕に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
