@@ -4,170 +4,383 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "container_compatibility",
+      "id": "popular",
       "keywords": [
-        "牛乳パック",
-        "専用容器",
-        "対応寸法",
-        "調理容量"
+        "人気"
       ],
-      "label": "対応する容器と調理量"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "fermentation_settings",
+      "id": "portion_prep",
       "keywords": [
-        "設定温度",
-        "設定時間",
-        "自動メニュー",
-        "指定材料"
+        "小分け容器",
+        "付属容器",
+        "容器容量"
       ],
-      "label": "温度・時間設定と対応レシピ"
+      "label": "食べる量に合わせて小分けで仕込む"
     },
     {
-      "id": "preparation_and_cleaning",
+      "id": "fermented_condiments",
       "keywords": [
-        "容器消毒",
-        "ふた",
-        "付属スプーン",
-        "洗浄条件"
+        "甘酒",
+        "塩麹",
+        "温度設定",
+        "時間設定"
       ],
-      "label": "調理前の準備と部品の洗浄"
+      "label": "甘酒・塩麹作りにも使う"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/home-yogurt-makers/home-yogurt-makers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "066a82d250c0490b6d24f814a82246ffdd6064e8f93ec54344107b5c192b48e3",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24144,
+      "member_binding_revision": 4,
+      "output_tokens": 1390,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 477,
+      "session_id": "01a24430-a051-79a1-ab16-64ce7ed01c10",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "プレーンヨーグルトのほか、甘酒・塩こうじ・低温調理まで多彩な7つの自動メニューを搭載。"
+            }
+          ],
+          "reason": "IYM-016-Wとして識別できるヨーグルトメーカー。メーカー資料に7つの自動メニューと豆乳ヨーグルトの記載があり、定番候補として機能を具体的に紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "甘酒\n飲むヨーグルト\nお好みのメニューを選択します。"
+            }
+          ],
+          "reason": "掲載情報でTA-YG6Bとして識別できるヨーグルトメーカー。取扱説明書に甘酒と飲むヨーグルトのメニューが記載され、用途を具体的に紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "portion_prep",
+              "quote": "容量＝ガラス容器：使用最大容量１８０ｍｌ（４個）"
+            }
+          ],
+          "reason": "SE6200として識別できるヨーグルトメーカー。ふた付きガラス容器4個と各容器の使用最大容量180mLが確認でき、小分けで仕込む切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "portion_prep",
+              "quote": "Accessories: Glass container x 2, instruction manual x 1, yogurt spoon x 1, recipe book x 1, hot ball stand x 1, handle lid x 1"
+            }
+          ],
+          "reason": "YS-02Gとして識別できるヨーグルトメーカー。掲載情報にガラス容器2個の付属と容器容量1,100mLが記載されている。2容器に分けて仕込む紹介は可能だが、少量用容器という説明は根拠に合わない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "fermented_condiments",
+              "quote": "のむヨーグルト\n甘酒\n塩麹"
+            }
+          ],
+          "reason": "VYG-30として識別できるヨーグルトメーカー。メーカーの商品情報に甘酒と塩麹が記載され、発酵調味料も作る切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "fermented_condiments",
+              "quote": "500mlの牛乳パック対応\nヨーグルトメーカーで作る甘酒レシピ"
+            }
+          ],
+          "reason": "YXA-101(W)として識別できるヨーグルトメーカー。メーカーの商品情報に甘酒レシピがあり、発酵食品にも使う切り口で紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "提示された根拠では、6商品はそれぞれ識別可能なヨーグルトメーカーで、明白な重複はない。各商品を指定された3つの紹介切り口に沿って紹介できる。p4は容量1,100mLの容器が2個付く商品であり、少量用容器としては紹介せず、2容器に分けて仕込む選択肢として扱う。記事本文がないため、本文に関する項目は判定対象外とした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "アイリスオーヤマ ヨーグルトメーカー IYM-016-W",
+      "amazon_title": "＼メディアで紹介されました！／アイリスオーヤマ ヨーグルトメーカー 豆乳パック対応 甘酒メーカー 飲むヨーグルト 低温調理 自動メニュー レシピ付き IYM-016-W ホワイト",
       "asin": "B0CL5TKKHM",
-      "brand": "アイリスオーヤマ",
+      "brand": "",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51O5IzPWCPL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "container_compatibility"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51O5IzPWCPL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B0CL5TKKHM",
+      "provisional": true,
+      "rating": 4.4,
       "ref": "p1",
-      "search_key": "コンパクト ヨーグルトメーカー全自動 甘酒メーカー 軽量コンパク",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "model": "IYM-016-W",
-        "color": "ホワイト",
-        "pack_count": 1,
-        "container_count": 1,
-        "jan": "4967576666619"
-      }
+      "review_count": 979,
+      "search_key": "＼メディアで紹介されました！／アイリスオーヤマ ヨーグルトメーカ",
+      "selection_reason": "7自動メニュー・豆乳ヨーグルト",
+      "sources": [
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "プレーンヨーグルトのほか、甘酒・塩こうじ・低温調理まで多彩な7つの自動メニューを搭載。\n豆乳ヨーグルト",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アイリスオーヤマ IYM-016",
+          "url": "https://www.irisohyama.co.jp/plusoneday/cuisine/391",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Toffy ヨーグルトメーカー K-YM1-PA",
-      "asin": "B0DK4ZCBZX",
-      "brand": "Toffy",
+      "amazon_title": "Takistar コンパクト ヨーグルトメーカー 甘酒メーカー 温度調節 タイマー設定 自動メニュー付き レシピブック付き 進化した立体加熱構造",
+      "asin": "B0C1WGCJ1Q",
+      "brand": "",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51izX37DE9L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51fGJiXdckL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0DK4ZCBZX",
+      "product_id": "AMZ-B0C1WGCJ1Q",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p2",
-      "search_key": "曙産業 水切りヨーグルトメーカー スプーン付き 市販のヨーグルト",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "K-YM1-PA",
-        "color": "ペールアクア",
-        "quantity": 1,
-        "jan": "4934122096312"
-      }
+      "review_count": 365,
+      "search_key": "Takistar コンパクト ヨーグルトメーカー 甘酒メーカー",
+      "selection_reason": "甘酒と飲むヨーグルトの説明書記載",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "Takistar Compact Yogurt Maker, Sweet Sake Maker, Temperature Adjustment, Timer Setting, Automatic Menu, Recipe Book Included, Improved 3D Heating Structure, Japanese Quality Assurance and Service\nSpace Saving and Neat Storage: Compact design with width 5.5 x depth 5.5 x height 7.9 inches (13.9 x 13.9 Easy to fit in limited kitchen space and can be stored neatly when not in use\n3D Heating Construction: Uses a three-dimensional heating structure that optimizes the interior of the main unit for each area and placement of electric heating wires. Maintains an even temperature throughout the garage for consistent heating. In addition, the high-sensitivity sensor and high-precision IC control provide high reliability for low-temperature cooking and fermentation requiring delicate temperature management\nTime and Temperature Setting Function: Many yogurt makers are generally up to 140°F (65°C) and 48 hours. Based on the voice of \"I want to make a variety of fermented foods,\" we have improved our unique 3D heating structure so that it can be set up to 142°F (69°C) and 99 hours. Enjoy making authentic fermented foods at home, such as yogurt, hot spring eggs, sweet sake, and rice malt\n(Complete Accessories) Comes pre-set with 2.2 fl oz (0.8 L) exclusive container, measuring cup, spoon, milk pack lid, recipe book, etc. Convenient to start cooking right after purchase\nDesigned for Japan: We thoroughly pursue ease of use in Japanese homes. Power cord with just the right length (4.9 ft (1.5 m)) for practical use; Automatic menu: Add ingredients and set the time and temperature automatically; Telescopic lid construction: When extended it can be used as a 33.8 fl oz (1,000 ml) milk pack (convenient if not enough with the included 800 ml) container), PSE certified, Japanese quality assurance › See more product details\nASIN B0C1WGCJ1Q\nCustomer Reviews\n4.2 4.2 out of 5 stars\n(365)\n4.2 out of 5 stars\nAmazon Bestseller\n#17,538 in Home & Kitchen (See Top 100 in Home & Kitchen)\n#7 in Yogurt Makers\nDate First Available April 8, 2023\nManufacturer\n‎タキスタージャパン株式会社\nModel Number\n‎TA-YG6B\nPackage Dimensions\n‎22.9 x 16.7 x 16.4 cm\nColor\n‎white\nPackage Weight\n‎1.05 Kilograms\nBatteries Required\n‎No\nWarranty Description\n‎1 Year\nBrand Name\n‎TAKISTAR\nItem Weight\n‎700 Grams\nVisit the TAKISTAR Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Takistar Compact Yogurt Maker, Sweet Sake Maker, Temperature Adjustment, Timer Setting, Automatic Menu, Recipe Book Included, Improved 3D Heating Structure, Japanese Quality Assurance and Service",
+          "url": "https://www.amazon.co.jp/dp/B0C1WGCJ1Q",
+          "verified": true
+        },
+        {
+          "brand": "TAKISTAR",
+          "excerpt": "甘酒\n飲むヨーグルト\nお好みのメニューを選択します。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "TAKISTAR ヨーグルトメーカー プレミアム TA-YG6B 取扱説明書",
+          "url": "https://www.takistar.co.jp/pdf/manual_TA-YG6B.pdf?v2=#page=6",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "タニカ ヨーグルティアS YS-02W ガラスセット",
-      "asin": "B0BPWL1ZHS",
-      "brand": "タニカ",
+      "amazon_title": "LALALUCTUS(ラララクタス) ヨーグルトメーカー 発酵ぷらす 甘酒メーカー 温度調節機能 タイマー機能 容器4個 レシピブック付き 塩こうじ 麹 フルーツビネガー SE6200",
+      "asin": "B078JBR7MD",
+      "brand": "LALALUCTUS",
+      "discovery_axis_id": "portion_prep",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71NG975KSPL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "container_compatibility"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/41ClDCDhiXL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0BPWL1ZHS",
+      "product_id": "AMZ-B078JBR7MD",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p3",
-      "search_key": "自家製ヨーグルト・豆乳・牛乳用 水切り専用容器 1100ml 再",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "YS-02GW",
-        "body_model": "YS-02W",
-        "color": "ホワイト",
-        "container_material": "ガラス",
-        "container_count": 2,
-        "container_capacity_ml": 1100,
-        "pack_count": 1
-      }
+      "review_count": 107,
+      "search_key": "LALALUCTUS (ラララクタス) ヨーグルトメーカー 発酵ぷらす 甘酒メーカー",
+      "selection_reason": "ふた付き小分けガラス容器180mL×4",
+      "sources": [
+        {
+          "brand": "LALALUCTUS",
+          "excerpt": "LALALUCTUS SE6200 Yogurt Maker, Fermented Plaze, Sweet Sake Maker, Temperature Adjustment, Timer Function, 4 Containers, Recipe Book Included, Salt Koji Malt, Fruit Vinegar\nAbout this item\nProduct Size: Approx. 13.8 x 4.7 x 5.2 inches (35 x\nMaterials: PP, PC, glass, ABS\nCountry of Origin: China\nSet Includes: Main unit x 1, lid x 1, glass container (with each lid) x 4, recipe book (English language not guaranteed)\nPower Consumption: 13W\nCord length: 0.8m › See more product details\nBrand LALALUCTUS\nColor white\nCapacity 720 Milliliters\nIncluded Components Instruction manual (English language not guaranteed), container x 4\nProduct Dimensions 35L x 13.2W x 12H cm\nVisit the ラララクタス(Lalaluctus) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "LALALUCTUS SE6200 Yogurt Maker, Fermented Plaze, Sweet Sake Maker, Temperature Adjustment, Timer Function, 4 Containers, Recipe Book Included, Salt Koji Malt, Fruit Vinegar",
+          "url": "https://www.amazon.co.jp/dp/B078JBR7MD",
+          "verified": true
+        },
+        {
+          "brand": "LALALUCTUS",
+          "excerpt": "容量＝ガラス容器：使用最大容量１８０ｍｌ（４個）",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "スマイル ラクタス ヨーグルトメーカー SE6200 41664",
+          "url": "https://www.askul.co.jp/p/EJ04972/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "山善 ヨーグルトメーカー YXA-101(W)",
-      "asin": "B09MHRQKHB",
-      "brand": "山善",
+      "amazon_title": "TANICA YS-02G Yogurt Maker, HARIO Glass Container, Set of 2, Temperature Control (77 - 158°F (25 - 70°C), Timer Memory, Buzzer Included, 33.4 fl oz (1,100 ml)",
+      "asin": "B0BPWHFRVR",
+      "brand": "",
+      "discovery_axis_id": "portion_prep",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71vbOE5ccmL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71O7EupgjsL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0BPWHFRVR",
+      "provisional": false,
+      "rating": 4.6,
+      "ref": "p4",
+      "review_count": 717,
+      "search_key": "TANICA YS-02G Yogurt Maker, HARI",
+      "selection_reason": "HARIOガラス容器2個付き",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "TANICA YS-02G Yogurt Maker, HARIO Glass Container, Set of 2, Temperature Control (77 - 158°F (25 - 70°C), Timer Memory, Buzzer Included, 33.4 fl oz (1,100 ml)\nThis set includes the main body, container, 2 HARIO glass containers, and a recipe book, so anyone can easily make fermented foods from the day they arrive\nTemperature settings: 77°F to 158°F (25°C to 70°C) (temperature control accuracy ±3°C); Timer settings: 10 to 50 minutes, 1 to 48 hours; Memory function: Previous setting (last 3 times); Buzzer sound: Switches on and off\nAccessories: Glass container x 2, instruction manual x 1, yogurt spoon x 1, recipe book x 1, hot ball stand x 1, handle lid x 1\nExternal dimensions: Height 7.4 inches (188 mm); Outer diameter 6.3 inches (160 mm); Weight: 26.6 oz (760 g); Container capacity: 33.4 fl oz (1,100 ml); Power supply: AC 100 V (50/60 Hz); Power cord length: 5.9 ft (1.8 m); Rated power consumption: 30 W\n(Compatible with Fermentation) Yogurt, sweet sake, salt koji, soy sauce kouji, Kyo-style white miso, natto, cheese, natural yeast, etc.; Cooking at low temperatures: Hot spring eggs, roasted beef, chirchu, comfi, salad chicken, etc\nMade in Japan\nHow to make yogurt: Ingredients: 1 bottle (33.8 fl oz (1 L); Yogurt: 1 cup (3.5 oz (100 g); Set the temperature and timer for fermentation; Chill it in the refrigerator after the end of fermentation (1/5 of the cost) homemade yogurt. ) › See more product details\nASIN B0BPWHFRVR\nCustomer Reviews\n4.6 4.6 out of 5 stars\n(717)\n4.6 out of 5 stars\nAmazon Bestseller\n#851 in Home & Kitchen (See Top 100 in Home & Kitchen)\n#1 in Yogurt Makers\nDate First Available December 10, 2022\nManufacturer\n‎タニカ電器(TANICA)\nModel Number\n‎新型ヨーグルティアS\nPackage Dimensions\n‎31.3 x 21.8 x 18.5 cm\nMaterial\n‎Plastic\nColor\n‎red\nWattage\n‎30 W\nVolume Capacity\n‎1100 Milliliters\nPackage Weight\n‎2.07 Kilograms\nBatteries Required\n‎No\nBatteries Included\n‎No\nMaterial Care Instructions\n‎Hand Wash\nWarranty Description\n‎5 year warranty with user registration\nBrand Name\n‎TANICA\nVisit the TANICA Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TANICA YS-02G Yogurt Maker, HARIO Glass Container, Set of 2, Temperature Control (77 - 158°F (25 - 70°C), Timer Memory, Buzzer Included, 33.4 fl oz (1,100 ml)",
+          "url": "https://www.amazon.co.jp/dp/B0BPWHFRVR?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "[ ビタントニオ 公式 ] ヨーグルトメーカー （ ヨーグルト メーカー 発酵フードメーカー 発酵メーカー 甘酒メーカー ）VYG-30",
+      "asin": "B09F8RLV97",
+      "brand": "",
+      "discovery_axis_id": "fermented_condiments",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51G5M7lx9fL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B09F8RLV97",
+      "provisional": true,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 391,
+      "search_key": "ヨーグルトメーカー （ ヨーグルト メーカー 発酵フードメーカー",
+      "selection_reason": "VYG-30商品情報に甘酒、塩麹",
+      "sources": [
+        {
+          "brand": "Vitantonio",
+          "excerpt": "のむヨーグルト\n甘酒\n塩麹",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ヨーグルトメーカー VYG-30",
+          "url": "https://vitantonio.jp/products/vyg-30",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Yamazen YXA-101(W) Yogurt Maker, Low Temperature Cooking, Drink Yogurt, Sweet Sake Maker, Compatible with Milk Packs, Fermented Foods, Temperature Adjustment, Timer Function, Recipe Book Included",
+      "asin": "B09MHRQKHB",
+      "brand": "",
+      "discovery_axis_id": "fermented_condiments",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71vbOE5ccmL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B09MHRQKHB",
-      "ref": "p4",
-      "search_key": "モノエルナチュリ ヨーグルトメーカー 容器 1L | 替えボトル",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "YXA-101(W)",
-        "color": "ホワイト",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "ビタントニオ ヨーグルトメーカー VYG-60-W",
-      "asin": "B0BTZZQ3QF",
-      "brand": "Vitantonio",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41X-N+K-yFL._AC_SL1080_.jpg",
-      "matched_comparison_axes": [
-        "container_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0BTZZQ3QF",
-      "ref": "p5",
-      "search_key": "ヨーグルト水切り 手作り 水切りヨーグルト 容器 大容量 110",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "VYG-60-W",
-        "color": "ホワイト",
-        "quantity": 1
-      }
-    },
-    {
-      "amazon_title": "BRUNO コンパクト発酵メーカー BOE108-ECRU エクリュ",
-      "asin": "B0C1TGDJ9S",
-      "brand": "BRUNO",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41ripl1BbSL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "container_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0C1TGDJ9S",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p6",
-      "search_key": "発酵食メーカー ヨーグルトメーカー 牛乳パック対応 温度調整可能",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "BOE108-ECRU",
-        "color": "エクリュ（Amazon選択名 ベージュ系その他）",
-        "quantity": 1,
-        "included": "専用容器2個・水切りカップ・計量スプーン"
-      }
+      "review_count": 321,
+      "search_key": "Yamazen YXA-101(W) Yogurt Maker",
+      "selection_reason": "YXA-101専用の公式甘酒レシピ",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "Yamazen YXA-101(W) Yogurt Maker, Low Temperature Cooking, Drink Yogurt, Sweet Sake Maker, Compatible with Milk Packs, Fermented Foods, Temperature Adjustment, Timer Function, Recipe Book Included\n【Handmade and Save Money】Enjoy making homemade yogurt and fermented foods easily at home with this yogurt maker Fermented foods like yogurt are something you want to eat every day Making it by hand can also lead to savings\n【Low-temperature cooking at home】Not only yogurt and fermented foods, but also low-temperature cooking is possible, so you can make low-carb menus such as salad chicken and roast beef Temperature adjustment is possible from 25°C to 65°C, and the timer can be set from 1 hour to 48 hours\n【Variety of Fermented Foods】You can make a variety of fermented foods such as Kyoto-style white miso, natto, salted malt, amazake (sweet fermented rice drink), plain yogurt, as well as Caspian Sea yogurt, kefir yogurt, and drinking yogurt Comes with a handy \"Original Recipe Book\"\n【Convenient and Hygienic】To prepare yogurt, mix milk and commercially available yogurt A dedicated container is included, but you can also use a 500 mL milk carton directly No need to transfer to another container, it can be easily discarded after use, making it convenient and hygienic\n【Product Specifications】◇Main unit size: Width 17 × Depth 20.5 × Height 18 cm ◇Main unit weight: 850 g ◇Power cord length: 1.0 m ◇Capacity: 1000 ml in the case of a dedicated container/500 ml in the case of a milk carton ◇Temperature adjustment: 25-65℃ (1℃ increments) ◇Timer adjustment: 1-48 hours (1 hour increments) ◇Warranty period: 1 year from the date of purchase (Please check the handling manual for the scope of the warranty.) Note: Any use outside of general household purposes (such as commercial use) will not be covered by the warranty for any resulting malfunctions or damages › See more product details\nASIN B09MHRQKHB\nCustomer Reviews\n4.4 4.4 out of 5 stars\n(321)\n4.4 out of 5 stars\nAmazon Bestseller\n#23,115 in Home & Kitchen (See Top 100 in Home & Kitchen)\n#9 in Yogurt Makers\nDate First Available November 23, 2021\nManufacturer\n‎山善(YAMAZEN)\nModel Number\n‎YXA-101(W)\nPackage Dimensions\n‎23.2 x 19.8 x 18.8 cm\nColor\n‎white\nPackage Weight\n‎1.13 Kilograms\nBatteries Required\n‎No\nBatteries Included\n‎No\nMaterial Care Instructions\n‎Body: Wipe off a soft cloth soaked in water. Container, Container Lid, Outer Lid: Washable\nWarranty Description\n‎1 year from date of purchase\nBrand Name\n‎YAMAZEN\nItem Weight\n‎850 Grams\nVisit the 山善(YAMAZEN) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Yamazen YXA-101(W) Yogurt Maker, Low Temperature Cooking, Drink Yogurt, Sweet Sake Maker, Compatible with Milk Packs, Fermented Foods, Temperature Adjustment, Timer Function, Recipe Book Included",
+          "url": "https://www.amazon.co.jp/dp/B09MHRQKHB",
+          "verified": true
+        },
+        {
+          "brand": "山善",
+          "excerpt": "500mlの牛乳パック対応\nヨーグルトメーカーで作る甘酒レシピ",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ヨーグルトメーカー YXA-101",
+          "url": "https://book.yamazen.co.jp/product/detail/I00003834",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "container_compatibility"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0CL5TKKHM",
+            "reason": "7自動メニュー・豆乳ヨーグルト"
+          },
+          {
+            "anchor": null,
+            "asin": "B0C1WGCJ1Q",
+            "reason": "甘酒と飲むヨーグルトの説明書記載"
+          }
+        ]
+      },
+      {
+        "axis_id": "portion_prep",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B078JBR7MD",
+            "reason": "ふた付き小分けガラス容器180mL×4"
+          },
+          {
+            "anchor": null,
+            "asin": "B0BPWHFRVR",
+            "reason": "HARIOガラス容器2個付き"
+          }
+        ]
+      },
+      {
+        "axis_id": "fermented_condiments",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09F8RLV97",
+            "reason": "VYG-30商品情報に甘酒、塩麹"
+          },
+          {
+            "anchor": null,
+            "asin": "B09MHRQKHB",
+            "reason": "YXA-101専用の公式甘酒レシピ"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 18,
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "home-yogurt-makers"
 }
