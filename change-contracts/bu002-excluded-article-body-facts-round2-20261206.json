@@ -1,0 +1,38 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_8fd798a3b83081918a320f35d5265cba",
+  "instruction": "復旧対象外の記事本文を検査し、在庫切れ以外の確認済み表示誤りだけを修正する。追加指示: Sentinel_561393c792808191b91ea98cd90593e8、Sentinel_6bc293e2fde48191b1ba9b53ccba677c。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "全Role共通｜Chat実行品質・回答規範 正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/beauty/best-vitamin-e-serums-for-summer.html",
+    "article/beauty/facial-beauty-devices-6-picks.html",
+    "article/beauty/summer-refresh-body-scrubs-6-picks.html",
+    "article/beauty/summer-skin-protection-primers-6-choices.html",
+    "article/beauty/summer-sunscreen-top6.html",
+    "article/beauty/vitamin-c-serums.html",
+    "article/beauty/warming-eye-masks-6-picks.html",
+    "article/gadget/dash-cameras-6-picks.html",
+    "article/gadget/electric-toothbrushes-6-picks.html",
+    "article/gadget/foot-spa-baths-6-picks.html",
+    "article/gadget/heated-gloves-6-picks.html",
+    "article/gadget/led-lanterns-for-autumn-outings-6-picks.html",
+    "article/gadget/shoe-dryers-6-picks.html",
+    "article/gadget/usb-c-docking-stations-6-picks.html",
+    "article/gadget/wireless-chargers-6-picks.html",
+    "change-contracts/bu002-excluded-article-body-facts-round2-20261206.json",
+    "tests/test_excluded_article_body_facts_round2_20261206.py"
+  ],
+  "preserved_rules": [
+    "記事の公開URL、カノニカル、掲載商品ID、画像、購入リンク、在庫を変えない。本文および当該記事内で同一表現を使う見出し・説明文だけを訂正する。",
+    "通常広報、制作、承認、公開機構、Runtime、cron、Codex、価格、サイト全体の商品一覧には変更を加えない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_excluded_article_body_facts_round2_20261206.py"
+  ]
+}
