@@ -17,13 +17,13 @@ from pathlib import Path
 
 from purpose_model_adapter import (generate_feature_editorial, independent_qa,
                                    review_feature_relation_batch, refine_feature_relations)
-from purpose_regular_ops_tick import (ROOT, ARTICLE_SOURCE, HIGH_RISK, published_features,
+from purpose_regular_ops_tick import (ROOT, STATE_ROOT, ARTICLE_SOURCE, HIGH_RISK, published_features,
                                       article_fingerprints, rejected_pairs, pending_pairs, atomic)
 
 PROD=Path('/Users/kickstart/sellemy-prod-growth-20261016')
-STATES=ROOT/'data/purpose-regular-ops/production'
+STATES=STATE_ROOT/'data/purpose-regular-ops/production'
 SEED=ROOT/'config/purpose_relation_seed.json'
-PYTHON=Path('/Users/kickstart/sellemy-growth-runtime/.venv/bin/python')
+PYTHON=PROD/'.venv/bin/python'
 REPO='KickstartCoJP/sellemy'
 VALID_STEPS={'selected','relations_reviewed','editorial_ready','staged','qa_passed','submitted','published_and_verified','needs_revision','failed'}
 
@@ -233,7 +233,11 @@ def _stage(fid:str,state:dict)->dict:
         rpath.write_text(json.dumps(rel_seed,ensure_ascii=False,indent=2)+'\n')
     stage_receipt=STATES/f'{fid}-build-receipt.json'
     if not stage_receipt.exists():
-        output=_call(str(PYTHON),'pipeline/purpose_feature_runtime.py','--feature-id',fid,'--apply',cwd=worktree,timeout=480)
+        # Execute approved source, not the possibly old feature worktree code.
+        # Only the explicit artifact root is mutable; preserve the existing stage tag.
+        output=_call(str(PYTHON),str(PROD/'pipeline/purpose_feature_runtime.py'),
+                     '--artifact-root',str(worktree),'--feature-id',fid,'--apply',
+                     cwd=worktree,timeout=480)
         receipt=json.loads(output)
         if receipt.get('production_push') is not False or receipt['relation_readback']['total']!=len(state['accepted_relations']):
             raise ValueError('staging build receipt/readback mismatch')

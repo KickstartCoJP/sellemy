@@ -1,0 +1,32 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-CODEX-ENV-ISOLATION-20261205",
+  "instruction_ref": "CTO-SELLEMY-CODEX-ENV-ISOLATION-POSTRELEASE-20261205-001 / parent CEO 2026-12-05",
+  "instruction": "Coordinate approved Growth/Purpose common source and shared Designer isolation in one release; preserve three daily Purpose schedules, existing durable state, roles, model, account, exact Designer thread, existing artifact worktrees and receipts. Feature worktrees contain artifacts only; execute approved source with explicit worktree target.",
+  "implementer": "sellemy-ops direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dc67ec6a100813fb69de3398acf690b",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "pipeline/designer_codex_environment.py",
+    "pipeline/codex_provider.py",
+    "pipeline/codex_eyecatch.py",
+    "pipeline/eyecatch_router.py",
+    "tests/test_shared_designer_codex_isolation.py",
+    "change-contracts/20261205-shared-designer-codex-isolation.json",
+    "pipeline/purpose_regular_ops_tick.py",
+    "pipeline/purpose_auto_production.py",
+    "pipeline/purpose_feature_runtime.py",
+    "ops/com.kickstart.sellemy-purpose-discovery.plist",
+    "tests/test_purpose_shared_source_cutover_20261205.py"
+  ],
+  "preserved_rules": [
+    "No production changes, Job replay, Member rotation at cutover, desktop config or auth mutation. Preserve existing source snapshots and text role routes. No desktop daemon fallback. Shared-source cutover and normal Job image generation verification required.",
+    "Preserve latest approved Core/Purpose/Short code and existing DB-free feature release; do not revert to old draft PR342 or old Purpose checkout; existing state/artifact worktree unmodified before approval."
+  ],
+  "acceptance_tests": [
+    "tests/test_shared_designer_codex_isolation.py",
+    "tests/test_purpose_shared_source_cutover_20261205.py"
+  ]
+}
