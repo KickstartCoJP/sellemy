@@ -4,161 +4,357 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "blade_branch_fit",
+      "id": "popular",
       "keywords": [
-        "バイパス式",
-        "アンビル式",
-        "切断径",
-        "生木"
+        "180mm",
+        "200mm"
       ],
-      "label": "刃の方式と切断できる枝の条件"
+      "label": "握る道具の全長を見比べる"
     },
     {
-      "id": "grip_operation",
+      "id": "handle_and_blade",
       "keywords": [
-        "開き幅",
-        "全長",
-        "重量",
-        "ロック操作"
+        "2段階調節",
+        "bypass"
       ],
-      "label": "手の大きさに合う握りと操作"
+      "label": "柄や刃の構造で選ぶ"
     },
     {
-      "id": "maintenance_parts",
+      "id": "cutting_mechanism",
       "keywords": [
-        "替刃",
-        "交換ばね",
-        "分解可否",
-        "研ぎ直し"
+        "ラチェット",
+        "アンビル"
       ],
-      "label": "刃の手入れと交換部品"
+      "label": "刃をどう進めるかで選ぶ"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/hand-pruning-shears/hand-pruning-shears.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "86af470f9274d453fba6a7187f1eb9da3432baa77bd0d6ba408377319d9af31b",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 22328,
+      "member_binding_revision": 4,
+      "output_tokens": 1060,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 185,
+      "session_id": "01a243fc-87e3-78b0-9be5-3745b839f05e",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "全長：１８０ｍｍ。"
+            }
+          ],
+          "reason": "小売店資料に「岡恒 剪定鋏 ユニーク 180mm No.101」「全長：１８０ｍｍ」とあり、全長で選ぶ切り口に合う。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "全長：200mm ／刃長：54mm"
+            }
+          ],
+          "reason": "メーカー資料に「剪定鋏ブイエスエイト VS-8Z」「全長：200mm ／刃長：54mm」とあり、全長で選ぶ切り口に合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "handle_and_blade",
+              "quote": "FORESIA 剪定ばさみ 2段階調節可能"
+            }
+          ],
+          "reason": "掲載名と小売店資料に「FORESIA 剪定ばさみ 2段階調節可能」とあり、柄や刃の構造で選ぶ切り口に合う。コーティングの効果は未検証の性能として扱えばよい。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "handle_and_blade",
+              "quote": "8906-20\nThe precision-ground and non-stick coated upper blade and stainless steel lower blade use the bypass cutting principle"
+            }
+          ],
+          "reason": "メーカー資料は型番「8906-20」と「bypass cutting principle」を明記しており、刃の構造で選ぶ切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "cutting_mechanism",
+              "quote": "千吉 ラチェット式剪定鋏 SGP-22R"
+            }
+          ],
+          "reason": "メーカー資料に「千吉 ラチェット式剪定鋏 SGP-22R」とあり、刃の進め方で選ぶ切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "cutting_mechanism",
+              "quote": "切り刃と受刃が包丁とまな板のような役割を果たし、受け刃は平らに近くなっています。"
+            }
+          ],
+          "reason": "メーカー資料に「アンビル剪定鋏ブイエーセブン VA-7Z」とあり、切り刃と平らに近い受刃の構造も説明されている。刃の進め方で選ぶ切り口に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6件はいずれも手動の剪定ばさみで、各紹介切り口に2件ずつ適合する。p2とp6は同じブランドだが、資料上の型番はそれぞれ「VS-8Z」「VA-7Z」で、p6にはアンビル構造の記載がある。重複を示す積極的な根拠はない。各商品の識別と簡潔な紹介に足る事実があり、未確認の性能を主張する必要もない。記事は未提出のため、記事のみを対象とする項目は未評価としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "アルスコーポレーション アルス 剪定鋏 ブイエスエイト VS-8Z 生木切断能力約15mm",
-      "asin": "B005Q4LU1I",
-      "brand": "アルス",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61lLIqs+9oL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "blade_branch_fit"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B005Q4LU1I",
-      "ref": "p1",
-      "search_key": "VOTREK® 本格剪定ばさみ 密閉式バネ SK5高炭素鋼 太枝",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "model": "VS-8Z",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "Felco フェルコ 剪定鋏 FELCO2 215mm",
-      "asin": "B0044RXC1Y",
-      "brand": "FELCO",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71-P-JugoWL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0044RXC1Y",
-      "ref": "p2",
-      "search_key": "剪定ばさみ 剪定鋏 最大25.4mm太枝切断 249g軽量設計",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "FELCO2",
-        "length": "215mm",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "アルスコーポレーション アンビル剪定鋏 ブイエーエイト 200mm VA-8Z",
-      "asin": "B08FDQMVQT",
-      "brand": "アルス",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/518PEioYwBL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B08FDQMVQT",
-      "ref": "p3",
-      "search_key": "剪定ばさみ 園芸用 枝切りばさみ 2段階開口調整 省力スプリング",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "VA-8Z",
-        "length": "200mm",
-        "package": "本体単品",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "岡恒 剪定鋏 200mm NO.103",
-      "asin": "B001Y54F88",
+      "amazon_title": "Okatsune No. 101 Pruning Shears 7.1 inches (180 mm)",
+      "asin": "B001Y524CM",
       "brand": "岡恒",
+      "candidate_price_observed_at": "2026-12-04T22:40:11.849316+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61lm3qNKgUL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "blade_branch_fit"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B001Y54F88",
+      "image_url": "https://m.media-amazon.com/images/I/61lm3qNKgUL._AC_UL320_.jpg",
+      "observed_price": 2690,
+      "product_id": "AMZ-B001Y524CM",
+      "provisional": true,
+      "rating": 4.5,
+      "ref": "p1",
+      "review_count": 1880,
+      "selection_reason": "全長180mmの手動モデル。枝の間で持ち替えるときの本体寸法を見たい人向け。",
+      "sources": [
+        {
+          "brand": "岡恒",
+          "excerpt": "・全長：１８０ｍｍ。\n・重量：１８０ｇ。\n・刃：高級刃物鋼。\n・規格：ＮＯ．１０１",
+          "http_status": 200,
+          "source_type": "retailer",
+          "title": "岡恒 剪定鋏 ユニーク 180mm No.101",
+          "url": "https://shop.daiyu8.co.jp/c/00200000000000000/00202000000000000/00202180000000000/detail-4968779101013",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ARS Corporation VS-8Z Pruning Shears, Live Tree Cutting Capacity: Approx. 0.6 inches (15 mm)",
+      "asin": "B005Q4LU1I",
+      "brand": "アルスコーポレーション",
+      "candidate_price_observed_at": "2026-12-04T22:40:11.849316+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61lLIqs+9oL._AC_UL320_.jpg",
+      "observed_price": 3861,
+      "product_id": "AMZ-B005Q4LU1I",
+      "provisional": true,
+      "rating": 4.5,
+      "ref": "p2",
+      "review_count": 1612,
+      "selection_reason": "全長200mm、刃長54mmの手動モデル。手元と刃の長さをそれぞれ照らし合わせたい人向け。",
+      "sources": [
+        {
+          "brand": "アルスコーポレーション",
+          "excerpt": "全長：200mm ／刃長：54mm ／ 質量：220g　替刃：VS-8-1　剪定目安：生木直径15㎜",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アルスコーポレーション 剪定鋏ブイエスエイト VS-8Z",
+          "url": "https://ars-edge.co.jp/contents/ht47/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "FORESIA Pruning Shears, Crisp Cuts, Easy to Grip, 2 Adjustable Levels, Shears, Fluorine Coating, Pruning Shears (Gold + Black)",
+      "asin": "B08WCQK8LP",
+      "brand": "FORESIA",
+      "candidate_price_observed_at": "2026-12-04T22:40:11.849316+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "handle_and_blade",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/711h4z8n5mL._AC_UL320_.jpg",
+      "observed_price": 1718,
+      "product_id": "AMZ-B08WCQK8LP",
+      "provisional": true,
+      "rating": 4.3,
+      "ref": "p3",
+      "review_count": 2500,
+      "search_key": "FORESIA Pruning Shears, Crisp Cu",
+      "selection_reason": "庭木の剪定用、2段階調節タイプ。フッ素コーティングの刃。",
+      "sources": [
+        {
+          "brand": "FORESIA",
+          "excerpt": "FORESIA 剪定ばさみ 2段階調節可能\n刃には、硬さと粘り強さのバランスがとれたSK85(SK5)鋼を使用。\nフッ素コーティングにより、ヤニがつきにくく、錆びにくいのでお手入れも簡単です。",
+          "http_status": 200,
+          "source_type": "retailer",
+          "title": "FORESIA 剪定ばさみ 2段階調節可能",
+          "url": "https://store.shopping.yahoo.co.jp/justice-honntenn/b08wcqk8lp.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Gardena 8906-20 Pruning Shears, Cutting Diameter 1.0 inches (25 mm), Bypass Type, Lightweight, Pruning Shears, Grass Cutting, Branch Cutting, Gardening, Garden, Made in Germany, Up to 25 Year Warranty",
+      "asin": "B01FE8M226",
+      "brand": "GARDENA",
+      "candidate_price_observed_at": "2026-12-04T22:40:47.778715+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "handle_and_blade",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61N0--tKCpL._AC_UL320_.jpg",
+      "observed_price": 6531,
+      "product_id": "AMZ-B01FE8M226",
+      "provisional": true,
+      "rating": 4.6,
       "ref": "p4",
-      "search_key": "剪定ばさみ 園芸ばさみ 枝切りばさみ アンビル式 二重チタン＆フ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "length_mm": 200,
-        "type": "本体単品",
-        "handle_colour": "赤／白"
-      }
+      "review_count": 1835,
+      "selection_reason": "上下の刃をすれ違わせるバイパス型。生木を切るときの刃の通り方で選ぶ候補。",
+      "sources": [
+        {
+          "brand": "GARDENA",
+          "excerpt": "8906-20\nThe precision-ground and non-stick coated upper blade and stainless steel lower blade use the bypass cutting principle to ensure clean, plant-friendly and precise cuts.",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "GARDENA Alu Garden Secateurs B/L 8906-20",
+          "url": "https://www.gardena.com/int/products/tree-shrub-care/secateurs/alu-garden-secateurs-bl/967048501.html",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "坂源(Sakagen) 剪定鋏 ハンドクリエーション P180 フッ素コーティング 約18×5.5cm 日本製 レッド 145",
-      "asin": "B07B7GCFZK",
-      "brand": "坂源",
+      "amazon_title": "Ratchet type pruning-shears SGP-22R",
+      "asin": "B003UYTDGA",
+      "brand": "千吉",
+      "candidate_price_observed_at": "2026-12-04T22:40:11.849316+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "cutting_mechanism",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51ShgSyP7FL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B07B7GCFZK",
+      "image_url": "https://m.media-amazon.com/images/I/819Fy2YsDLL._AC_UL320_.jpg",
+      "observed_price": 1623,
+      "product_id": "AMZ-B003UYTDGA",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p5",
-      "search_key": "プロ仕様シリーズ 剪定ばさみ 剪定バサミ 三面研磨刃剪定鋏 軽い",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "colour": "レッド",
-        "length_cm": 18,
-        "width_cm": 5.5,
-        "weight_g": 116,
-        "coating": "フッ素コーティング",
-        "quantity": 1
-      }
+      "review_count": 3215,
+      "search_key": "Ratchet type pruning-shears SGP-",
+      "selection_reason": "ラチェット式。刃の手入れ用の付属ツールがある。",
+      "sources": [
+        {
+          "brand": "千吉",
+          "excerpt": "千吉 ラチェット式剪定鋏 SGP-22R\nスポンジ部分に刃物手入れ油をつけて、刃部の手入れに使える手入れツール付きです。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "千吉 ラチェット式剪定鋏 SGP-22R",
+          "url": "https://fujiwarasangyo-markeweb2.com/DispDetail.do?itemID=t000100033096&volumeName=00017",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "チカマサ 軽量タイプ剪定鋏 ウルトラロッソ8N 210mm PSN-8G",
-      "asin": "B0BSMW2WTV",
-      "brand": "近正",
+      "amazon_title": "ARS CORPORATION VA-7Z Anvil Pruning Shears, 7.1 inches (180 mm)",
+      "asin": "B08FDQZXNV",
+      "brand": "アルスコーポレーション",
+      "candidate_price_observed_at": "2026-12-04T22:40:47.778715+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "cutting_mechanism",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51HOJGLw7aL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0BSMW2WTV",
+      "image_url": "https://m.media-amazon.com/images/I/61xNDQbUscL._AC_UL320_.jpg",
+      "observed_price": 3864,
+      "product_id": "AMZ-B08FDQZXNV",
+      "provisional": true,
+      "rating": 4.4,
       "ref": "p6",
-      "search_key": "剪定ばさみ Orsonz 最大切断25mm 剪定鋏 剪定バサミ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "PSN-8G",
-        "length": "210mm",
-        "pack_count": 1
-      }
+      "review_count": 198,
+      "selection_reason": "バイパスではなく平らに近い受け刃で支えるアンビル型。旧候補の電動品とは異なる手動モデル。",
+      "sources": [
+        {
+          "brand": "アルスコーポレーション",
+          "excerpt": "VA-7Z\nアンビルとは「金床」の意味で、切り刃と受刃が包丁とまな板のような役割を果たし、受け刃は平らに近くなっています。\nアンビル剪定鋏ブイエーセブン VA-7Zの切断目安は生木22㎜までです。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アルスコーポレーション アンビル剪定鋏ブイエーセブン VA-7Z",
+          "url": "https://ars-edge.co.jp/product/va-7z/",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "blade_branch_fit"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B001Y524CM",
+            "reason": "全長180mmの手動モデル。枝の間で持ち替えるときの本体寸法を見たい人向け。"
+          },
+          {
+            "asin": "B005Q4LU1I",
+            "reason": "全長200mm、刃長54mmの手動モデル。手元と刃の長さをそれぞれ照らし合わせたい人向け。"
+          }
+        ]
+      },
+      {
+        "axis_id": "handle_and_blade",
+        "products": [
+          {
+            "asin": "B08WCQK8LP",
+            "reason": "庭木の剪定用、2段階調節タイプ。フッ素コーティングの刃。"
+          },
+          {
+            "asin": "B01FE8M226",
+            "reason": "上下の刃をすれ違わせるバイパス型。生木を切るときの刃の通り方で選ぶ候補。"
+          }
+        ]
+      },
+      {
+        "axis_id": "cutting_mechanism",
+        "products": [
+          {
+            "asin": "B003UYTDGA",
+            "reason": "ラチェット式。刃の手入れ用の付属ツールがある。"
+          },
+          {
+            "asin": "B08FDQZXNV",
+            "reason": "バイパスではなく平らに近い受け刃で支えるアンビル型。旧候補の電動品とは異なる手動モデル。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 27,
+    "grouping_mode": "legacy_verified_use_case",
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "hand-pruning-shears"
 }

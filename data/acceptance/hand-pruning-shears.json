@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "86af470f9274d453fba6a7187f1eb9da3432baa77bd0d6ba408377319d9af31b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22328,
+    "member_binding_revision": 4,
+    "output_tokens": 1060,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 185,
+    "reused_product_qa": true,
+    "session_id": "01a243fc-87e3-78b0-9be5-3745b839f05e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "37c59bc4e6855692de7b7b4596a258c2a1a3ea9590be19c5c5d75b17a9c3a507",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "全長：１８０ｍｍ。"
+          }
+        ],
+        "reason": "小売店資料に「岡恒 剪定鋏 ユニーク 180mm No.101」「全長：１８０ｍｍ」とあり、全長で選ぶ切り口に合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "全長：200mm ／刃長：54mm"
+          }
+        ],
+        "reason": "メーカー資料に「剪定鋏ブイエスエイト VS-8Z」「全長：200mm ／刃長：54mm」とあり、全長で選ぶ切り口に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handle_and_blade",
+            "quote": "FORESIA 剪定ばさみ 2段階調節可能"
+          }
+        ],
+        "reason": "掲載名と小売店資料に「FORESIA 剪定ばさみ 2段階調節可能」とあり、柄や刃の構造で選ぶ切り口に合う。コーティングの効果は未検証の性能として扱えばよい。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handle_and_blade",
+            "quote": "8906-20\nThe precision-ground and non-stick coated upper blade and stainless steel lower blade use the bypass cutting principle"
+          }
+        ],
+        "reason": "メーカー資料は型番「8906-20」と「bypass cutting principle」を明記しており、刃の構造で選ぶ切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cutting_mechanism",
+            "quote": "千吉 ラチェット式剪定鋏 SGP-22R"
+          }
+        ],
+        "reason": "メーカー資料に「千吉 ラチェット式剪定鋏 SGP-22R」とあり、刃の進め方で選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cutting_mechanism",
+            "quote": "切り刃と受刃が包丁とまな板のような役割を果たし、受け刃は平らに近くなっています。"
+          }
+        ],
+        "reason": "メーカー資料に「アンビル剪定鋏ブイエーセブン VA-7Z」とあり、切り刃と平らに近い受刃の構造も説明されている。刃の進め方で選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも手動の剪定ばさみで、各紹介切り口に2件ずつ適合する。p2とp6は同じブランドだが、資料上の型番はそれぞれ「VS-8Z」「VA-7Z」で、p6にはアンビル構造の記載がある。重複を示す積極的な根拠はない。各商品の識別と簡潔な紹介に足る事実があり、未確認の性能を主張する必要もない。記事は未提出のため、記事のみを対象とする項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
