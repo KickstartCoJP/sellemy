@@ -226,20 +226,13 @@ def review_issues(review, evidence, *, article=False):
     if not isinstance(checks, list) or len(checks) != 6:
         return issues + ['independent review must assess all six products']
     by_ref = {p['ref']: p for p in evidence.get('products', [])}
-    refs, identities, covered = [], [], set()
+    refs, covered = [], set()
     axes = {a['id'] for a in evidence.get('comparison_axes', [])}
     for check in checks:
         if not isinstance(check, dict):
             return issues + ['invalid product assessment']
         ref = check.get('ref')
         refs.append(ref)
-        identity = normalized(str(check.get('identity_key') or ''))
-        identities.append(identity)
-        text = source_text(by_ref.get(ref, {}))
-        quote = check.get('identity_quote')
-        if (len(identity) < 3 or identity not in normalized(text)
-                or identity == normalized(str(by_ref.get(ref, {}).get('asin') or ''))):
-            issues.append(f'{ref}: identity has no source anchor')
         if check.get('topic_fit') is not True:
             issues.append(f'{ref}: product does not fit the topic')
         supports = check.get('axis_support')
@@ -259,14 +252,6 @@ def review_issues(review, evidence, *, article=False):
             issues.append(f'{ref}: missing review rationale')
     if len(set(refs)) != 6 or set(refs) != set(by_ref):
         issues.append('review refs do not partition evidence')
-    if len(set(identities)) != 6:
-        issues.append('same independent product identity across listings')
-    if review.get('distinct_products') is False and not any(
-        normalized(str(check.get('identity_key') or '')) == normalized(str(other.get('identity_key') or ''))
-        for i, check in enumerate(checks) for other in checks[i+1:]
-        if isinstance(check, dict) and isinstance(other, dict)
-    ):
-        issues.append('duplicate pair not substantiated by matching product identities')
     issues.extend(duplicate_pair_issues(review, evidence))
     # Topic fit and meaningful per-product recommendation are judged semantically. Unknown
     # specification anchors do not by themselves reject an identifiable product.

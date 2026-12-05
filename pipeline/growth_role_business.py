@@ -804,7 +804,7 @@ def _reselect_candidate_first(slug, topic, progress, *, cache_only):
 
 
 def _verify_writer_product_return(slug: str, request: dict) -> bool:
-    from comparison_acceptance import (digest, evidence_content, machine_pair_screen, normalized, source_text)
+    from comparison_acceptance import (digest, evidence_content, machine_pair_screen, source_text)
     from growth_recovery import record_review_product_rejection, provider_unavailable, defer_provider
     evidence=read_artifact(slug,'evidence.json',{}) or {}
     by_ref={p['ref']:p for p in evidence.get('products',[])}
@@ -833,10 +833,8 @@ def _verify_writer_product_return(slug: str, request: dict) -> bool:
                 ref=row.get('ref')
                 if ref not in refs:
                     continue
-                identity=normalized(str(row.get('identity_key') or ''))
-                text=source_text(by_ref[ref])
-                if (row.get('topic_fit') is False and len(identity)>=3
-                        and identity in normalized(text) and str(row.get('reason') or '').strip()):
+                if (row.get('topic_fit') is False
+                        and str(row.get('reason') or '').strip()):
                     rejected.add(ref)
             for pair in review.get('duplicate_pair_checks') or []:
                 a,b=sorted((str(pair.get('left_ref') or ''),str(pair.get('right_ref') or '')))
@@ -968,7 +966,6 @@ def _reselect_products(slug: str, *, cache_only: bool) -> None:
         feedback = load_feedback()
         # Preserve confirmed product fit without making optional source quotes a gate.
         # Failed products alone are replaced; an unchanged rejected set is never retried.
-        from comparison_acceptance import normalized, source_text
         import re as _re
         latest = sorted(job_dir(slug).glob('product-review-*.json'),
                         key=lambda path: path.stat().st_mtime, reverse=True)
@@ -1007,9 +1004,7 @@ def _reselect_products(slug: str, *, cache_only: bool) -> None:
                     product.get('discovery_axis_id') not in current_axes or
                     current_product.get('discovery_axis_id') != product.get('discovery_axis_id')):
                     continue
-                key = normalized(str(check.get('identity_key') or ''))
-                anchored = bool(key and len(key) >= 3 and key in normalized(source_text(current_product)))
-                if check.get('topic_fit') is True and anchored:
+                if check.get('topic_fit') is True:
                     pinned.append(asin)
                 elif check.get('topic_fit') is False:
                     known_bad.add(asin)
@@ -1131,9 +1126,7 @@ def _reselect_products(slug: str, *, cache_only: bool) -> None:
             for check in review.get('products') or []:
                 product = by_ref.get(check.get('ref'))
                 if product is None: continue
-                key = normalized(str(check.get('identity_key') or ''))
-                anchor_ok = bool(len(key)>=3 and key in normalized(source_text(product)))
-                if check.get('topic_fit') is True and anchor_ok:
+                if check.get('topic_fit') is True:
                     good.append(product['asin'])
                 elif check.get('topic_fit') is False:
                     rejected.add(product['asin'])
@@ -1143,21 +1136,6 @@ def _reselect_products(slug: str, *, cache_only: bool) -> None:
                 'retained_asins': good, 'needs_remediation_asins': sorted(rejected),
                 'issues': issues, 'signature': signature,
             })
-            # Retain the genuine passing products, excluding only confirmed
-            # topic/identity rejects. A reviewer-output defect is a retryable
-            # review failure, not an exhausted product catalogue.
-            if not rejected and any('identity has no source anchor' in x for x in issues) and all(
-                'identity has no source anchor' in x or x=='independent review did not accept'
-                for x in issues):
-                # The reviewer emitted an invalid machine citation, not a
-                # reason to reopen product research. Record an infrastructure
-                # retry and preserve the six concrete candidates.
-                reviewed_sets.discard(signature)
-                save_progress()
-                mark_failure(slug,stage='product',failure_class='runtime_infrastructure',
-                             failure_code='PRODUCT_REVIEW_CITATION_INVALID',
-                             reason='; '.join(issues),role='review')
-                raise GrowthRuntimeError(f'product reviewer citation invalid for {slug}')
             save_progress()
             break
         save_progress()

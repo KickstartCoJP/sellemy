@@ -458,7 +458,7 @@ def main() -> None:
             acceptance = probe.get('acceptance') or {}
             reasons_text = ' '.join(acceptance.get('reasons') or []) if isinstance(acceptance, dict) else ''
             proven = any(marker in reasons_text.lower() for marker in (
-                'machine duplicate', 'same independent product identity',
+                'machine duplicate', 'same manufacturer series', 'contradicts confirmed duplicate pair',
                 'product does not fit the topic', 'proved duplicate'))
             decision = 'BLOCKED' if proven else 'HOLD'
             acceptance = probe.get('acceptance') or {}

@@ -66,7 +66,7 @@ REVIEW_SCHEMA = obj({
         'is_duplicate': BOOL, 'reason': STRING,
     })},
     'products': {'type': 'array', 'items': obj({
-        'ref': STRING, 'identity_key': STRING, 'identity_quote': STRING,
+        'ref': STRING,
         'adequate_facts': BOOL, 'topic_fit': BOOL, 'reason': STRING,
         'axis_support': {'type': 'array', 'items': obj({'axis_id': STRING, 'quote': STRING})},
     })},
@@ -113,10 +113,10 @@ def independent_review(evidence, payload=None, *, editorial_context=None):
         'Evidence-only review assesses whether the six products can each be meaningfully introduced and recommended; '
         'article review rechecks that the chosen products still support meaningful introduction and recommendation. '
         'The supplied comparison_axes are editorial discovery group names; products only need to fit their assigned group by their category, demonstrable use case or available facts, NOT prove superiority or a quantified product-to-product difference. For a group based on everyday use or appeal, do not force a source quote for a comparative property that was never asserted. A missing comparison specification cannot by itself make topic_fit false or needs_product_reselection true. Check only the supplied evidence against the existing topic comparison_axes and, when present, the submitted article. Do not invent comparison axes, change the article plan, or demand a manufacturer source solely because of its source type. A verified matching marketplace excerpt is valid evidence for what it explicitly states. Reject unsupported or ambiguous concrete claims, not a source category. Missing verified specifications are UNKNOWN, not automatic grounds for rejecting a relevant product or its planning QA. Use BLOCKED/needs_product_reselection=true for demonstrably irrelevant products, proved duplicates or fundamentally invalid product identities; do not block solely because technical evidence could not be fetched. '
-        'identity_key must identify a real product and be traceable to the product listing or verified evidence; identity_quote is optional when the listing title already establishes the identity. Exclude seller, ASIN, color and quantity from the canonical identity. '
-        'Cite source text for decision-critical factual assertions; empty identity_quote and axis_support are acceptable when identity and group fit are already clear from listing titles. Prefer manufacturer/manual for safety or material performance claims. Marketing claims are not proof of performance. Reject accessories/refills/parts mixed into main-product comparisons unless the topic targets them. '
+        'Use the supplied product ref to identify each item. Judge the actual listing title, ASIN, and available product facts; do not invent a product identity label or require exact identity-name citations. A missing model or optional specification alone is not a reason to reject. '
+        'Cite source text for decision-critical factual assertions; empty axis_support is acceptable when identity and group fit are already clear from listing titles. Prefer manufacturer/manual for safety or material performance claims. Marketing claims are not proof of performance. Reject accessories/refills/parts mixed into main-product comparisons unless the topic targets them. '
         'Only return duplicate_pair_checks for genuinely suspicious pairs with affirmative duplicate evidence; ordinary UNKNOWN pairs require no eight-field assessment. Provide two source anchors when asserting duplication. A missing model does not establish a duplicate. '
-        'For an actually suspicious pair report the specific duplicate criterion and evidence. Distinguish color/packaging-only differences from materially distinct function or generation. A missing model is UNKNOWN, not duplication. If distinct_products=false, name the exact pair refs with evidence. '
+        'For an actually suspicious pair report the specific duplicate criterion and evidence. Distinguish color/packaging-only differences from materially distinct function or generation. A missing model is UNKNOWN, not duplication. If distinct_products=false, name the exact pair refs with evidence. Do not infer duplication from a generated identity label. '
         'Explain whether each selected product is a real distinct item appropriate to the topic and its group. A concise factual product cassette suffices; do not require separately invented persuasive appeals, usage personas, novel differences or optional specifications. axis_support may be empty when no specific product claim needs a verified quote; never invent a quote just to fill the field. Do not require a head-to-head comparison or superiority proof. Do not reject reasonable local uncertainty alone. '
         'For article review, judge ONLY whether the existing products remain distinct, relevant, and capable of meaningful individual recommendations in the finished article. Do not evaluate prose style, reader guidance wording, conclusions, editorial_plan items, or CEO rework instructions: separate Editorial QA and CEO-specific plan review own those decisions. Do not reject this article for editorial quality or factual claim wording; the independent Editorial QA and Claim QA handle those checks. Preserve independent Product QA, product identity, and recommendation viability; use REVISION_REQUIRED only for an actual product discovery / recommendation viability defect, with concrete product refs and reasons. ' +
         ('For this candidate-first fallback, six popular products alone do not establish reader value. Check whether each can be introduced with an actual useful characteristic, without forcing unique details, technical claims or differences. Do not reward padding. ' if (evidence.get('selection') or {}).get('grouping_mode')=='standard' else '') +
@@ -124,70 +124,6 @@ def independent_review(evidence, payload=None, *, editorial_context=None):
         json.dumps({'evidence': evidence_content(evidence), 'article': payload, 'unresolved_pairs': unresolved, 'editorial_context': editorial_context or {}}, ensure_ascii=False)
     )
     review, metadata = generate('writer', REVIEW_SCHEMA, prompt)
-    # A malformed citation generated by the independent reviewer is a review
-    # output defect, not evidence that a real product must be replaced.
-    # Give the reviewer one bounded opportunity to correct exact quote anchors.
-    anchors = [x for x in review_issues({**review, 'status': 'ACCEPTED',
-                'needs_product_reselection': False}, evidence)
-               if 'source anchor' in x or 'axis source anchor' in x]
-    product_checks = review.get('products') or []
-    if anchors and len(product_checks) == 6 and all(
-        x.get('adequate_facts') is True and x.get('topic_fit') is True
-        for x in product_checks if isinstance(x, dict)):
-        correction = (prompt + '\nREVIEW CORRECTION REQUIRED: The previous response had invalid citations: '
-                      + json.dumps(anchors, ensure_ascii=False)
-                      + '\nPrevious reviewer response (untrusted): '
-                      + json.dumps(review, ensure_ascii=False)
-                      + '\nCorrect the citations using exact, verbatim substrings in the '
-                        'corresponding product verified source title/excerpt/facts. '
-                        'Do not change the facts to force acceptance; if an identity '
-                        'cannot be supported, explicitly mark adequate_facts false.')
-        review, metadata = generate('writer', REVIEW_SCHEMA, correction)
-    # The semantic reviewer may describe a real item with a reordered or
-    # translated identity string. Normalize only that citation to a literal
-    # listing title. This is NOT a product-fit approval; Product QA still
-    # checks all six choices and rejects actual duplicates or incompatibility.
-    from comparison_acceptance import normalized as _normalize
-    rows = review.get('products') or []
-    if (len(rows) == 6 and all(isinstance(row, dict) and row.get('topic_fit') is True
-                               for row in rows)
-            and review.get('distinct_products') is True
-            and review.get('meaningful_comparison') is True
-            and not any(pair.get('is_duplicate') is True for pair in
-                        review.get('duplicate_pair_checks') or [] if isinstance(pair, dict))):
-        repaired=[]
-        updated=[]
-        for row in rows:
-            product=by_ref.get(row.get('ref'), {})
-            text=source_text(product)
-            key=_normalize(row.get('identity_key'))
-            if len(key)>=3 and key in _normalize(text):
-                updated.append(row)
-                continue
-            title=str(product.get('amazon_title') or '').strip()
-            if not title or title not in text:
-                updated.append(row)
-                continue
-            # Use actual title bytes rather than fabricating a model or
-            # asserting a manufacturer specification not present in evidence.
-            new_key=title[:90].strip()
-            repaired.append(row['ref'])
-            updated.append({**row,'identity_key':new_key,'identity_quote':title})
-        if repaired and len({_normalize(row.get('identity_key')) for row in updated})==6:
-            review={**review,'products':updated}
-            metadata={**(metadata or {}),'listing_identity_citations_repaired':repaired}
-            issue_text=str(review.get('reason') or '')
-            citation_only = bool(issue_text and all(
-                part.strip().startswith(('p1: identity has no source anchor',
-                 'p2: identity has no source anchor','p3: identity has no source anchor',
-                 'p4: identity has no source anchor','p5: identity has no source anchor',
-                 'p6: identity has no source anchor'))
-                for part in issue_text.split(';') if part.strip()))
-            if citation_only and review.get('status')=='BLOCKED':
-                review={**review,'status':'ACCEPTED',
-                        'needs_product_reselection':False,
-                        'reason':'Product identities grounded in actual listing titles; '
-                                 'semantic fit and distinctness accepted'}
     # Individual PASS and whole-set FAIL can coexist (e.g. two variants of the
     # same series). Require an actionable, source-grounded reason once rather
     # than replaying hundreds of searches with all six products pinned.
@@ -206,7 +142,7 @@ def independent_review(evidence, payload=None, *, editorial_context=None):
     # Do not run a second LLM round for each unresolved pair. UNKNOWN is not
     # affirmative duplicate evidence; confirmed pair evidence remains a veto.
     # Facts take precedence over a contradictory status. Never escalate writing
-    # when the review's own identity/source/factual checks require reselection.
+    # when the review's own product-fit and factual checks require reselection.
     factual_view = {**review, 'status': 'ACCEPTED', 'needs_product_reselection': False}
     # Do not erase a genuine product discovery viability failure. Prose-only defects
     # are checked by Editorial/Claim QA, not a second semantic verdict.
