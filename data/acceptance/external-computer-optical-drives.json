@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4e8d251d6f720efae8102323f01f25770de62a1f2824e5433d0437af3ce9359f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 25656,
+    "member_binding_revision": 4,
+    "output_tokens": 1107,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 238,
+    "reused_product_qa": true,
+    "session_id": "01a2443b-5680-7060-84e4-d700b7618907",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "339747dd21bb136c4658ef31559c447c15ff229e4f75223285ef30871730dc93",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名で型番DVSM-PUV8U3-BK/Nの外付けDVD/CDドライブと識別できる。掲載文に「USB3.2(Gen1)ポータブルDVDドライブ 書込みソフト添付」とあり、定番候補として接続方式と用途を説明できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名で型番EX-DVD05LKのポータブルDVDドライブと識別できる。掲載文に「質量わずか約200g」「USB2.0対応」とあり、持ち歩きやすさを手がかりに紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "legacy_disc_import",
+            "quote": "ポータブルDVD/CDドライブ USB2.0規格"
+          }
+        ],
+        "reason": "掲載名で型番DVSM-PLV8U2-WH/NのDVD/CDドライブと識別できる。p1とは型番に加えて掲載上の接続規格が異なる。CD・DVDのデータを扱う切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "legacy_disc_import",
+            "quote": "ポータブルDVDドライブ 保存ソフト付き Type-C/USB A搭載"
+          }
+        ],
+        "reason": "掲載名で型番DVRP-UC8WのポータブルDVDドライブと識別できる。p2とは型番と掲載上の接続方式が異なり、Type-CとUSB-Aの両方を使う用途で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bluray_data_storage",
+            "quote": "【大容量BDXL対応】BDXLの書込み、ディスクイメージの作成、音楽CDの作成、ディスク消去などが可能です。"
+          }
+        ],
+        "reason": "掲載名で型番LBD-LPWAWU3NDBの外付けブルーレイドライブと識別できる。掲載文にBDXLとM-Discへの書き込み対応があり、メーカー資料にはMacでBDXL非対応と明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bluray_data_storage",
+            "quote": "記録ディスク\nBD | BD-R、BD-R DL、BD-R TL、BD-R QL、BD-RE、BD-RE DL、BD-RE TL"
+          }
+        ],
+        "reason": "掲載名で型番BDR-XD08MB-Sの外付けブルーレイドライブと識別できる。メーカー仕様の記録ディスク一覧にBD-RとBD-REがあり、BDへのデータ保存を扱う切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6商品は外付け光学ドライブとして企画に適合し、型番と接続方式・対応ディスクなどからそれぞれ識別できる。各商品は指定された紹介切り口で、確認できた事実に基づき紹介できる。記事本文は未提出のため、記事専用項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
