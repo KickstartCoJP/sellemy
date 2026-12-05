@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b38ee95a558b63b132abfd262f9af69a6080ea944d393b29954a23bbd6b6b079",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24011,
+    "member_binding_revision": 4,
+    "output_tokens": 1013,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 111,
+    "reused_product_qa": true,
+    "session_id": "01a24430-0aac-77a0-8aea-be2e4cde7a50",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "577a7569cc101b99f8e07b4b0653fadcbc91b895c349653f88dea1ac6d0cb206",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "シームレスせん 0.4L\n●全てのパーツが食洗機OK"
+          }
+        ],
+        "reason": "メーカー資料の「シームレスせん 0.4L」「全てのパーツが食洗機OK」が、400mLのふた・パッキンを見比べる切り口と個別紹介を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "蓋のパッキンを取り外しやすい1つのみにする事で、お手入れが簡単になりました。"
+          }
+        ],
+        "reason": "メーカー資料は「キホンノスープジャー400ml RH-1596」と識別し、ふたのパッキンを取り外す構造を説明している。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hearty_lunch",
+            "quote": "750mL\n口径約7.0cmの広口で、大きな具材が取り出しやすく食ベやすくなっています。"
+          }
+        ],
+        "reason": "メーカー資料の「MKL-W075TL」「750mL」と口径約7.0cmの記載が、大容量の昼食向けという切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hearty_lunch",
+            "quote": "770ml\n中栓には圧抜き栓を設けています。"
+          }
+        ],
+        "reason": "メーカー資料の「ATFP-770KH」「770ml」で商品と容量を識別でき、圧抜き栓も個別紹介に使える。保温性能に関する掲載文の宣伝表現を裏付けとする必要はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "easy_daily_care",
+            "quote": "真空断熱スープジャー JEF-400 グレージュ(GG)\n全パーツ食洗機対応\nパッキン一体構造のまる洗ユニット"
+          }
+        ],
+        "reason": "メーカー資料の「JEF-400」「全パーツ食洗機対応」「パッキン一体構造」が、洗う手順を軸にした紹介を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "easy_daily_care",
+            "quote": "真空断熱スープジャー/JEG-200\n食洗機対応。\nシンプル構造なので、すみずみまで洗えます。"
+          }
+        ],
+        "reason": "掲載情報は「JEG-200」「200 ml」と示し、メーカー資料は食洗機対応とシンプルなふたの構造を示す。少量を持っていく切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもスープジャーで、提示された型番・容量・構造からそれぞれ識別できる。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる事実がある。p5とp6は同じブランドだが、メーカー資料にそれぞれ「JEF-400」「JEG-200」と記載され、容量も400mLと200mLで異なる。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
