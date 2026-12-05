@@ -230,16 +230,54 @@ def _replace_article_catalog_rows(rows: list[dict], slug: str, desired: list[dic
     return result
 
 
-def _sync_products_json(payload: dict, evidence: dict, *, legacy_repair: bool = False) -> dict:
+def _reconcile_published_catalog(rows: list[dict], slugs: list[str], load_job) -> tuple[list[dict], dict]:
+    """Replay only the fixed, previously approved recovery cohort in the normal publication unit."""
+    reconciled = []
+    skipped = []
+    for slug in slugs:
+        if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+            skipped.append([str(slug), 'invalid_slug'])
+            continue
+        try:
+            job = load_job(slug)
+            cat = job.get('category')
+            if (job.get('source'), job.get('current_stage')) != ('legacy_repair', 'PUBLISHED') or cat not in ('beauty', 'dailygoods', 'gadget'):
+                skipped.append([slug, 'not_exact_published_recovery'])
+                continue
+            payload, evidence = _load(slug)
+            canonical = f'https://www.sellemy.jp/article/{cat}/{slug}.html'
+            if (payload.get('slug'), evidence.get('slug'), evidence.get('category'), evidence.get('canonical_url')) != (slug, slug, cat, canonical):
+                skipped.append([slug, 'published_identity_mismatch'])
+                continue
+            body = (ROOT / 'article' / cat / f'{slug}.html').read_text(encoding='utf-8')
+            ids = re.findall(r'data-asin="([A-Z0-9]{10})"', body)
+            desired = _catalog_product_entries(payload, evidence)
+            if len(ids) != 6 or len(set(ids)) != 6 or set(ids) != {x['asin'] for x in desired}:
+                skipped.append([slug, 'published_product_mismatch'])
+                continue
+            before = [x for x in rows if x.get('articleSlug') == slug]
+            if before != desired:
+                rows = _replace_article_catalog_rows(rows, slug, desired)
+                reconciled.append(slug)
+        except (OSError, ValueError, KeyError, TypeError):
+            skipped.append([slug, 'unavailable_exact_published_artifacts'])
+    return rows, {'updated_articles': reconciled, 'skipped': skipped}
+
+
+def _sync_products_json(payload: dict, evidence: dict, *, legacy_repair: bool = False, load_recovery_job=None) -> dict:
     rows = json.loads(PRODUCTS_JSON.read_text(encoding='utf-8'))
     desired = _catalog_product_entries(payload, evidence)
     if legacy_repair:
         slug = evidence['slug']
         previous = [row for row in rows if row.get('articleSlug') == slug]
         fresh = _replace_article_catalog_rows(rows, slug, desired)
+        backfill = {'updated_articles': [], 'skipped': []}
+        if load_recovery_job is not None:
+            scope = json.loads((ROOT / 'config/legacy-catalog-repair-20261205.json').read_text(encoding='utf-8'))
+            fresh, backfill = _reconcile_published_catalog(fresh, scope['slugs'], load_recovery_job)
         if fresh != rows:
             PRODUCTS_JSON.write_text(json.dumps(fresh, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-        return {'reconciled_article': slug, 'replaced_rows': len(previous), 'total': len(fresh)}
+        return {'reconciled_article': slug, 'replaced_rows': len(previous), 'total': len(fresh), 'backfill': backfill}
     backfilled = _backfill_catalog_identities(rows)
     index = {str(row.get('asin', '')).upper(): i for i, row in enumerate(rows) if row.get('asin')}
     image_index = {row.get('imageUrl'): i for i, row in enumerate(rows) if row.get('imageUrl')}
@@ -370,7 +408,8 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
     article_path.write_text(rendered + '\n', encoding='utf-8')
     result['articles_json'] = article_metadata
     result['canonical_product_ids'] = _upsert_products(payload, evidence)
-    result['products_json'] = _sync_products_json(payload, evidence, legacy_repair=job.get('source') == 'legacy_repair')
+    result['products_json'] = _sync_products_json(payload, evidence, legacy_repair=job.get('source') == 'legacy_repair',
+                                                   load_recovery_job=load_job)
     result['top'] = _update_top()
     result['static_catalogs'] = sync_static_catalogs()
     result['sitemap'] = _update_sitemap(evidence, updated_at=article_metadata['metadata']['updated_at'])
