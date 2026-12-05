@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2c38c8df717ffc330ff26029220cda10f158c490f944ae4aaa5afbf53c992c43",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 30806,
+    "member_binding_revision": 4,
+    "output_tokens": 1175,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 149,
+    "reused_product_qa": true,
+    "session_id": "01a24420-9122-7322-9917-e5032eb3b460",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e76ecf700efec5a4042ca361b7e3f93e6b0d1f76e2cdfff0eb551140ae4470a1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【Amazon.co.jp限定】ティファール 電気ケトル 「ジャスティン ロック コントロール」1.2L ブラック KO823NJPA"
+          }
+        ],
+        "reason": "掲載名で「ジャスティン ロック コントロール」KO823NJPAと識別できる1.2Lの電気ケトル。8段階の温度設定も掲載資料に明記され、定番機種を探す読者に個別に紹介できる。p3とは系列と型番が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "本体一体型LEDデジタルディスプレイで水温を常に確認。7段階の精密温度調節（45～100℃）"
+          }
+        ],
+        "reason": "SSYFEIの1.0L電気ケトルとして掲載され、デジタル表示と7段階の温度設定が明記されている。一般的な選択肢として特徴を説明できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_servings",
+            "quote": "アプレシア ロック ブラック 0.8L 製品品番：KO6408JP"
+          },
+          {
+            "axis_id": "small_servings",
+            "quote": "カップ１杯分(140mL)なら 約1分"
+          }
+        ],
+        "reason": "メーカー資料が「アプレシア ロック」KO6408JPを0.8Lの電気ケトルと特定し、140mLの湯沸かしに言及している。一杯分をこまめに沸かす切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_servings",
+            "quote": "サイズ 品番 1.0L PCL-N100 1.2L PCL-N120"
+          },
+          {
+            "axis_id": "small_servings",
+            "quote": "カップ1杯（約140ml）が約60秒※でスピード沸とう。"
+          }
+        ],
+        "reason": "メーカー資料でPCL-N100が1.0Lの電気ケトルと特定され、約140mLの湯沸かし時間も示されている。一杯分の用途を具体的に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "temperature_choice",
+            "quote": "［沸とう：100℃／コーヒー：90℃／日本茶：70℃］の3つから選べる自動メニューを搭載。手動の場合は［40～100℃間で1℃毎］に温度調節ができる。"
+          }
+        ],
+        "reason": "掲載資料でAKE-C800T-Bは0.8Lの細口電気ケトルと識別でき、飲み物向けの自動メニューと手動の温度設定が明記されている。湯温を選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "temperature_choice",
+            "quote": "50~100℃の間で1℃単位で温度設定が出来る"
+          }
+        ],
+        "reason": "掲載名で山善EKG-C801(B)の0.8Lドリップケトルと識別でき、50～100℃の温度設定が明記されている。飲み物に合わせて湯温を選ぶ用途を紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも電気ケトルで、識別できる商品名・型番または掲載情報があり、各紹介切り口に2件ずつ適合する。重複を示す積極的な根拠はない。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

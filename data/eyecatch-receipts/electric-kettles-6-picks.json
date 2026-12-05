@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-05T03:37:39.660885+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1dc1a4b98d4d137c5dba2be87d1795fc6bd972c640c93889616b2450ca9eb788",
+  "member_binding_revision": 63,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 83.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-30-27-01a24440-cf2f-7f51-b37c-35c8fd8f1e5b.jsonl",
+      "used_percent": 17.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:37:39.662869+00:00",
+  "summary": "台所で電気ケトルに給水する場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a24446-538c-7b33-bfa4-81a7da13c500",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 170752,
+    "input_tokens": 181858,
+    "output_tokens": 954,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 182812,
+    "uncached_input_tokens": 11106
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "1dc1a4b98d4d137c5dba2be87d1795fc6bd972c640c93889616b2450ca9eb788",
+    "model": "gpt-6-sol",
+    "reason": "電気ケトルに水を注ぐ場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
