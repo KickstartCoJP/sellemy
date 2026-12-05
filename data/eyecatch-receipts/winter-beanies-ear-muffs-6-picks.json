@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-winter-beanies-ear-muffs-6-picks-f20484de0c4aa3ea",
-  "request_sha256": "f20484de0c4aa3eabfd887e9a7beb76e02e6623ada6e91b120c83bc4c05e922c",
-  "image_sha256": "47a5a0267c5064c4c8116777805aef6ef017d248f27323fcf8fa4e3ecfb30baa",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:48:16.147829+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T19:39:44.509652+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a4b9f44bae9c4f652651efa993972d48c5f17d35a2fad105405f2027390db496",
+  "member_binding_revision": 76,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-41-36-01a24481-f0cd-7a90-9c74-302320d7e338.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 64,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:48:16.149035+00:00",
+  "summary": "冬の駅でイヤーマフを外し、バッグにしまう通勤の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24481-f0cd-7a90-9c74-302320d7e338",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 173440,
+    "input_tokens": 179147,
+    "output_tokens": 653,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 179800,
+    "uncached_input_tokens": 5707
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "photorealistic-natural",
+  "visual_qa": {
+    "image_sha256": "a4b9f44bae9c4f652651efa993972d48c5f17d35a2fad105405f2027390db496",
+    "model": "gpt-6-sol",
+    "reason": "駅のホームでニット帽をかぶった人物がイヤーマフをバッグに入れており、手や物の形に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
