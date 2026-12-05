@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_8fd798a3b83081918a320f35d5265cba",
+  "instruction": "2記事の買えない検索リンクだけを実掲載を確認した同一商品の検索先に戻す。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "Sellemy 20 Operating Model",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/cool-towels-for-summer-6-picks.html",
+    "article/dailygoods/warm-room-slippers-6-picks.html",
+    "change-contracts/bu002-excluded-article-purchase-links-20261206.json",
+    "tests/test_excluded_article_purchase_links_20261206.py"
+  ],
+  "preserved_rules": [
+    "Do not change ordinary code, deployment/default rules, titles, price or inventory. Preserve article content, canonical, images and authorized affiliate parameters.",
+    "Exact listed pack and model only; no stock-driven changes or substitutions."
+  ],
+  "acceptance_tests": [
+    "tests/test_excluded_article_purchase_links_20261206.py"
+  ]
+}
