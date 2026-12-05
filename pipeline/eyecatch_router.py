@@ -9,6 +9,7 @@ from pathlib import Path
 
 from codex_eyecatch import CodexEyecatchError, ensure_codex_eyecatch
 from codex_provider import CodexCompactionBootstrapError
+from designer_codex_environment import designer_home
 from eyecatch_adapter import EyecatchGenerationError, EyecatchGenerator
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,7 +53,11 @@ def _existing_valid(slug: str, image: Path | None = None, receipt_path: Path | N
 
 def _latest_codex_rate_limit() -> dict | None:
     session_root = Path.home() / '.codex' / 'sessions'
-    files = sorted(session_root.glob('**/*.jsonl'), key=lambda p: p.stat().st_mtime, reverse=True)
+    # Account-wide observed quota remains shared with the existing account.
+    # Also include the new Designer-local rollouts; never load desktop config.
+    files = sorted([*session_root.glob('**/*.jsonl'),
+                    *(designer_home()/'sessions').glob('**/*.jsonl')],
+                   key=lambda p:p.stat().st_mtime,reverse=True)
     for path in files[:100]:
         try:
             lines = path.read_text(encoding='utf-8', errors='ignore').splitlines()
@@ -197,10 +202,11 @@ def ensure_routed_eyecatch(*, slug: str, title: str, category: str, evidence: di
     raise failure
 
 
-def ensure_routed_feature_eyecatch(*, feature_slug: str, title: str, summary: str, cues: list[str]) -> dict:
+def ensure_routed_feature_eyecatch(*, feature_slug: str, title: str, summary: str, cues: list[str], artifact_root: Path | None = None) -> dict:
     asset_key = f'feature-{feature_slug}'
-    output = ROOT / 'img' / 'themes' / f'{feature_slug}.png'
-    receipt_path = ROOT / 'data' / 'feature-eyecatch-receipts' / f'{feature_slug}.json'
+    target = artifact_root or ROOT
+    output = target / 'img' / 'themes' / f'{feature_slug}.png'
+    receipt_path = target / 'data' / 'feature-eyecatch-receipts' / f'{feature_slug}.json'
     payload = {
         'h1': title,
         'summary': summary,
