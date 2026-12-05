@@ -1,0 +1,39 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_8fd798a3b83081918a320f35d5265cba",
+  "instruction": "復旧対象外の記事本文を検査し、在庫切れ以外の確認済み表示誤りだけを修正する。追加指示: Sentinel_561393c792808191b91ea98cd90593e8、Sentinel_6bc293e2fde48191b1ba9b53ccba677c。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "全Role共通｜Chat実行品質・回答規範 正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/foot-massagers-for-summer-relaxation-6-picks.html",
+    "article/gadget/comfortable-morning-toasters.html",
+    "article/gadget/electric-coffee-grinders-6-picks.html",
+    "article/gadget/home-dehumidifiers-6-picks.html",
+    "article/gadget/home-security-cameras-6-picks.html",
+    "article/gadget/hot-sandwich-makers-6-picks.html",
+    "article/gadget/massage-guns-6-picks.html",
+    "article/gadget/open-ear-wireless-earbuds-6-picks.html",
+    "article/gadget/refrigerators-6-picks.html",
+    "article/gadget/smart-home-appliances-top-6.html",
+    "article/gadget/smart-remote-controllers-6-picks.html",
+    "article/gadget/stay-cool-at-home-6-best-evaporative-coolers.html",
+    "article/gadget/usb-c-chargers-6-picks.html",
+    "article/gadget/vr-headsets-6-picks.html",
+    "article/gadget/wireless-game-controllers-6-picks.html",
+    "article/gadget/wireless-speakers-6-picks.html",
+    "change-contracts/bu002-excluded-article-body-facts-round3-20261206.json",
+    "tests/test_excluded_article_body_facts_round3_20261206.py"
+  ],
+  "preserved_rules": [
+    "記事の公開URL、カノニカル、掲載商品ID、画像、購入リンク、在庫を変えない。本文および当該記事内で同一表現を使う見出し・説明文だけを訂正する。",
+    "通常広報、制作、承認、公開機構、Runtime、cron、Codex、価格、サイト全体の商品一覧には変更を加えない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_excluded_article_body_facts_round3_20261206.py"
+  ]
+}
