@@ -4,139 +4,400 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "surface_compatibility",
+      "id": "targeted_detail_cleaning",
       "keywords": [
-        "床材",
-        "タイル",
-        "使用禁止素材",
-        "取扱説明書"
+        "ハンディ型",
+        "ブラシ"
       ],
-      "label": "掃除したい場所と使用可能な素材"
+      "label": "細部を手元で狙う"
     },
     {
-      "id": "water_and_heating",
+      "id": "wide_floor_cleaning",
       "keywords": [
-        "タンク容量",
-        "立ち上がり時間",
-        "連続使用時間",
-        "追加給水"
+        "床専用",
+        "フロアノズル"
       ],
-      "label": "給水方式と作業の継続条件"
+      "label": "床を立ったまま拭く"
     },
     {
-      "id": "reach_and_accessories",
+      "id": "floor_and_detail",
       "keywords": [
-        "ホース長",
-        "電源コード長",
-        "床用ヘッド",
-        "ブラシ",
-        "本体重量"
+        "フロアノズル",
+        "ノズル交換"
       ],
-      "label": "届く範囲と付属ノズル"
+      "label": "床も細部も一台で掃除する"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/home-steam-cleaners/home-steam-cleaners.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "c29d087bc1d84cb192da25e9e2ce01e1b6e8c3161b17f8167e0f9b54e341d0fe",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24929,
+      "member_binding_revision": 4,
+      "output_tokens": 1300,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 206,
+      "session_id": "01a2444f-417e-7141-98ad-24d5e9578159",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "targeted_detail_cleaning",
+              "quote": "スチームクリーナーハンディタイプ STM-305R-C アイボリー、JAN 4967576638128。アングルノズル、すきま用ブラシ"
+            }
+          ],
+          "reason": "メーカー資料がSTM-305R-Cをハンディ型と識別し、アングルノズルとすきま用ブラシを示している。細部を手元で狙う切り口に合う。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "targeted_detail_cleaning",
+              "quote": "ハンドブラシ 1個、ハンドブラシ用マイクロファイバーカバー。イージーフィックス フロアノズル（別売り）で床を清掃する"
+            }
+          ],
+          "reason": "掲載タイトルでSC 1 MINIをハンディ型と識別でき、取扱説明書がハンドブラシとカバーを示している。床用ノズルは別売りとされ、細部向けの紹介切り口に合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wide_floor_cleaning",
+              "quote": "スチームモップ S1000J。専用パッド"
+            }
+          ],
+          "reason": "掲載タイトルとメーカー資料がS1000Jをスチームモップと識別し、専用パッドを示している。床掃除の切り口に合い、シーリング加工されていない木の床への使用制限も確認できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wide_floor_cleaning",
+              "quote": "イージーフィックス UR フロアノズル。使用中に給水する。タンクに給水することで連続使用可能"
+            }
+          ],
+          "reason": "掲載タイトルでSC 2 Uprightを床掃除向けのアップライト型と識別でき、取扱説明書がフロアノズルと使用中の給水を示している。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "floor_and_detail",
+              "quote": "フロアノズル、ハンドブラシ、ノズルヘッド、ブラシ黒、ブラシ黄"
+            }
+          ],
+          "reason": "SC 2 EasyFix Wの取扱説明書がフロアノズル、ハンドブラシ、ノズルヘッドを示している。床と細部の両方を扱う切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "floor_and_detail",
+              "quote": "フロアノズル、ハンドブラシ、給水タンク：1.3 L。使用中に給水する"
+            }
+          ],
+          "reason": "SC 4 Deluxeの取扱説明書がフロアノズル、ハンドブラシ、使用中の給水を示している。床と細部を一台で掃除する切り口に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品は資料上それぞれ異なる製品として識別でき、各商品が指定された紹介切り口に適合する。各商品の用途を説明できる根拠があり、重複を示す積極的な証拠はない。記事本文は未提出のため、本文に関する項目は判定対象外とした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "アイリスオーヤマ スチームクリーナー ハンディタイプ STM-305R-C アイボリ― キッチン清掃 除菌 清掃 年末清掃 消臭 軽量",
+      "amazon_title": "Iris Ohyama Steam Cleaner Handy Type STM-305R-C Ivory Kitchen Cleaning Sterilization Cleaning Year-End Cleaning Deodorizing Lightweight",
       "asin": "B0BGS7C9ZG",
-      "brand": "IRIS OHYAMA",
+      "brand": "アイリスオーヤマ",
+      "discovery_axis_id": "targeted_detail_cleaning",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51UWGtLbfVL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "reach_and_accessories"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51UWGtLbfVL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B0BGS7C9ZG",
+      "provisional": false,
+      "rating": 3.8,
       "ref": "p1",
-      "search_key": "Uwantリンサークリーナー 18000Pa超強吸引力スチームク",
-      "selection_score": 0.49,
-      "model": "IRIS OHYAMA STM-305R-C",
-      "selected_variant": "アイボリー、ハンディタイプ、1台・標準付属品一式"
+      "review_count": 269,
+      "search_key": "アイリスオーヤマ STM-305R-C",
+      "selection_reason": "アングルノズルとすきま用ブラシが付属するハンディ型。手が入りにくい溝と、角度を付けて狙いたい箇所で先端を替えたい人の候補です。道具ごとに使える面が異なるので、ブラシは対象面の手入れ方法に合わせて選んでください。",
+      "sources": [
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "Iris Ohyama Steam Cleaner Handy Type STM-305R-C Ivory Kitchen Cleaning Sterilization Cleaning Year-End Cleaning Deodorizing Lightweight\nAbout this item\nProduct Size (cm): Width approx. 13.0 x Depth approx. 31.0 x Height approx. 25.0 ● Product Weight (including body, hose, handle, power cord): Approx. 1.7 kg\nPower: AC 100V (50/60Hz compatible) ● Power consumption: 1000W ● Heating method: Boiler type ● Maximum spray pressure: approximately 3 atmospheres\nTank capacity: Approx. 0.3L ● Spray waiting time: Approx. 5 minutes ● Continuous use time: Approx. 12 minutes ● Steam temperature: Approx. 100℃ ● Safety cap: Locks when opening at 0.5 bar, pressure release at 5.5 bar\nTemperature Switch: 1 piece ● Temperature Fuse: 2 pieces ● Child Lock: Double Action Type ● Power Cord Length: Approx. 9.8 ft (3 m)\nAccessories: Angle nozzle, point brush, scraper, brass brush, nozzle for point pad, white point pad (no abrasive) x5, black point pad (with abrasive) x2, nozzle cleaning pin, ventilation fan set brush, ventilation fan set cloth cover x3, compact nozzle, crevice brush, measuring cup, cloth cover x2, parts bag\n›\nSee more product details\nBrand\nIris Ohyama\nSpecial Feature\nChild Lock, Lightweight\nSurface Recommendation\nWindow\nModel Name\nSteam Cleaner Handy Type\nIncluded Components\nParts",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Iris Ohyama Steam Cleaner Handy Type STM-305R-C Ivory Kitchen Cleaning Sterilization Cleaning Year-End Cleaning Deodorizing Lightweight",
+          "url": "https://www.amazon.co.jp/dp/B0BGS7C9ZG",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "アングルノズル、すきま用ブラシ、換気扇セットブラシ",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アイリスオーヤマ スチームクリーナー ハンディタイプ STM-305R 取扱説明書",
+          "url": "https://www.esco-net.com/wcs/escort/ItemFile/EA1/EA115/EA115SA-3B/EA115SA-3B_MNL_JPN_MAK_OUT%2801%29.pdf",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "スチームクリーナーハンディタイプ STM-305R-C アイボリー、JAN 4967576638128。アングルノズル、すきま用ブラシ",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "スチームクリーナーハンディタイプ STM-305R-C",
+          "url": "https://www.irisohyama.co.jp/products/tool-diy-material/cleaning-machine/steam-cleaner/handy",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "【公式ストア限定】 Shark シャーク スチームモップ S3601J 【三角パッド付特別セット】 スモーキーローズ",
-      "asin": "B0BX7PW5ZG",
-      "brand": "Shark",
+      "amazon_title": "【2024 New Release】 Karcher Steam Cleaner SC1 MINI Optimal Compact Model for Daily Light Use, Handy, Lightweight, High-Temperature Stable Steam Boiler Heating, Lifts Stubborn Dirt, Water-Only",
+      "asin": "B0CZ3YDD8R",
+      "brand": "ケルヒャー",
+      "discovery_axis_id": "targeted_detail_cleaning",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41u1W5s7J2L._AC_SL1240_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61UJyhBlLKL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0BX7PW5ZG",
+      "product_id": "AMZ-B0CZ3YDD8R",
+      "provisional": false,
+      "rating": 3.8,
       "ref": "p2",
-      "search_key": "スチームクリーナー カーペットクリーナー リンサークリーナー 2",
-      "selection_score": 0.31,
-      "model": "Shark スチームモップ S3601J 特別セット s3601J-set-sr",
-      "selected_variant": "スモーキーローズ、1台・三角パッド付き特別セット"
+      "review_count": 40,
+      "search_key": "ケルヒャー SC 1 MINI",
+      "selection_reason": "ハンドブラシとカバーが付くハンディ型です。細い溝に先端を差し込むより、使える面をカバー付きのブラシで拭きたい方に。床用のフロアノズルは別売りなので、床掃除も目的なら標準装備の機種と見比べたいところです。",
+      "sources": [
+        {
+          "brand": "ケルヒャー",
+          "excerpt": "【2024 New Release】 Karcher Steam Cleaner SC1 MINI Optimal Compact Model for Daily Light Use, Handy, Lightweight, High-Temperature Stable Steam Boiler Heating, Lifts Stubborn Dirt, Water-Only\nAbout this item\n【Product Introduction】The steam cleaner uses high-temperature steam to \"lift and remove stubborn stains\" and can \"kill and remove\" viruses, bacteria, and mites with just water (*Please check Kärcher official website for details)\n【Effective use of the steam cleaner】By attaching the cloth, etc. after the steam has stabilized, the cloth becomes less wet and can dry the floor surface, etc. more quickly\nRecommended for those who want to use it easily every day, those who frequently clean the kitchen, households with pets or children, and those who often fry food 【Product Features】Heat-up (waiting time) approx. 3 minutes, continuous spray time approx. 6 minutes\n【Accessories】Hand brush, microfiber cover x2, instruction manual 【Recommended attachment】Carpet glider, \"Karcher official\" cloth\n【Heat up time (min)】3 [Boiler tank capacity] 0.2 L Steam discharge pressure (MPa): 0.3 【Product Size (cm)】32.1 x 12.7 x 18.6 【Product weight (excluding accessories) (kg)】1.6\n›\nSee more product details\nBrand\nKÄRCHER\nSpecial Feature\nBoiler heating\nModel Name\nSC 1 MINI\nIncluded Components\nHand brush, microfiber cover x 2, instruction manual (English language not guaranteed)\nWattage\n1200 W",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【2024 New Release】 Karcher Steam Cleaner SC1 MINI Optimal Compact Model for Daily Light Use, Handy, Lightweight, High-Temperature Stable Steam Boiler Heating, Lifts Stubborn Dirt, Water-Only",
+          "url": "https://www.amazon.co.jp/dp/B0CZ3YDD8R",
+          "verified": true
+        },
+        {
+          "brand": "ケルヒャー",
+          "excerpt": "ハンドブラシ 1個、ハンドブラシ用マイクロファイバーカバー。イージーフィックス フロアノズル（別売り）で床を清掃する",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SC 1 MINI 取扱説明書 1.516-451.0",
+          "url": "https://s1.kaercher-media.com/media/file/236440/pdf_sc_1_mini_202310.pdf",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ケルヒャー(Karcher) スチームクリーナー SC 1 Multi ハンディスチーマー 衣類スチーマー / 30秒で準備完了 連続給水可能/高温のフローヒーター式加熱 しつこい汚れを浮かす 水だけ除菌消臭 油汚れ カーペット さらさらフローリング 水垢 キッチン 風呂場 玄関 トイレ 車 衣服 付属品充実 オプションアクセサリーも充実 【ズボラ】 1.516-419.0",
-      "asin": "B0GN8TNX1B",
-      "brand": "ケルヒャー",
+      "amazon_title": "Shark Steam Mop S1000J White x Green",
+      "asin": "B00HC508R6",
+      "brand": "Shark",
+      "discovery_axis_id": "wide_floor_cleaning",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61YI8YSyNSL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/512YTJbDDsL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GN8TNX1B",
+      "product_id": "AMZ-B00HC508R6",
+      "provisional": false,
+      "rating": 4,
       "ref": "p3",
-      "search_key": "SOLEMOOD カーペットクリーナー 家庭用スチームクリーナー",
-      "selection_score": 0.31,
-      "model": "KÄRCHER SC 1 Multi 1.516-419.0",
-      "selected_variant": "ハンディ標準セット、ホワイト、1台、床用Multi & Upではない"
+      "review_count": 285,
+      "search_key": "Shark S1000J",
+      "selection_reason": "床用ヘッドと専用パッドを使うスチームモップです。コンロ周りなどへ用途を広げる予定がなく、使える床の拭き掃除を中心に考えるなら候補になります。取扱説明書では、シーリング加工のない木の床は使用対象外です。",
+      "sources": [
+        {
+          "brand": "Shark",
+          "excerpt": "Shark Steam Mop S1000J White x Green\nAbout this item\nLiberate yourself from the tedious wiping and scrubbing: With high-temperature dry steam exceeding 100℃, it easily cleans dirt that vacuums can't remove Safe because it cleans with only water Kills 99.9% of bacteria* with steam power The sterilization test was conducted by Intertek Laboratories, Inc. using test tiles with a specific amount of yellow staphylococcus bacteria for microbial testing Run the mop for 3 minutes as a preparatory operation before cleaning After 15 steam heating and mopping cycles on test tiles, a reduction of over 99.9% in test organisms was observed on the test tiles\nClean hard-to-reach spaces easily with the compact mop head\nWashable dedicated pad, microfiber absorbs and removes dirt\nFreestanding mop and removable water tank for convenient cleaning and storage\n›\nSee more product details\nBrand\nShark\nSpecial Feature\nCompact Design\nSurface Recommendation\nFloor\nIncluded Components\nmop pad, mop, water tank\nItem Weight\n1.7 Kilograms",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Shark Steam Mop S1000J White x Green",
+          "url": "https://www.amazon.co.jp/dp/B00HC508R6",
+          "verified": true
+        },
+        {
+          "brand": "Shark",
+          "excerpt": "シーリング加工されていない木材の床面には使用しないでください。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Shark スチームモップ S1000J 取扱説明書",
+          "url": "https://www.sharkninja.jp/manuals/pdf/Shark_S1000J_IB_201811.pdf#page=5",
+          "verified": true
+        },
+        {
+          "brand": "Shark",
+          "excerpt": "スチームモップ S1000J。専用パッド",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Shark スチームモップ S1000J",
+          "url": "https://www.sharkninja.jp/products/s1000j",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "【24年新発売】 ケルヒャー(Karcher) スチームクリーナー SC3 EasyFix W 連続給水可能モデル 約40秒ですぐに加熱完了するフローヒーター式加熱 しつこい汚れを浮かす 水だけ除菌消臭 床掃除 油汚れ カーペット さらさらフローリング 水垢 キッチン 風呂場 玄関 トイレ 車 衣服 付属品充実 オプションアクセサリーも充実 1.513-655.0",
-      "asin": "B0CZ3YBX8C",
+      "amazon_title": "【2024 New Release】 Karcher Steam Cleaner SC2 Upright Ideal for Daily Floor Cleaning Lightweight and Slim Model Continuous Water Supply Capability Quickly Heats Up in About 40 Seconds with Flow Heater",
+      "asin": "B0CZ3VC4CJ",
       "brand": "ケルヒャー",
+      "discovery_axis_id": "wide_floor_cleaning",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/516q5v4AfxL._AC_SL1200_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/419qMyJoXOL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0CZ3YBX8C",
+      "product_id": "AMZ-B0CZ3VC4CJ",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p4",
-      "search_key": "ハンディスチームクリーナー 1050W 10点付属品 家庭用",
-      "selection_score": 0.31,
-      "model": "KÄRCHER SC 3 EasyFix W 1.513-655.0",
-      "selected_variant": "ホワイト、床用ノズル/パイプを含む標準構成1台"
+      "review_count": 39,
+      "search_key": "ケルヒャー SC 2 Upright",
+      "selection_reason": "立った姿勢で床を拭くアップライト型で、フロアノズルを備え、使用中に給水できます。キッチンの床から廊下へと、次の場所へ移る途中に水が減っても補給できるタイプを探している方に向きます。",
+      "sources": [
+        {
+          "brand": "ケルヒャー",
+          "excerpt": "【2024 New Release】 Karcher Steam Cleaner SC2 Upright Ideal for Daily Floor Cleaning Lightweight and Slim Model Continuous Water Supply Capability Quickly Heats Up in About 40 Seconds with Flow Heater\nAbout this item\n【Product Introduction】The steam cleaner uses high-temperature steam to \"float and remove stubborn dirt\" and can \"disinfect and remove\" viruses, bacteria, and mites with just water (*Please check Kärcher official website for details)\n【Effective use of the steam cleaner】By attaching the cloth, etc., after the steam has stabilized, the cloth becomes less wet and can dry the floor surface, etc., faster\nRecommended for those who frequently clean floors, households with pets or children, people who walk barefoot, and those who frequently fry food 【Product Features】Steam is ready in about 40 seconds, and continuous use is possible by adding water This model is perfect for daily floor cleaning\n【Accessories】Microfiber cloth, scale removal cartridge, instruction manual【Recommended attachments】Carpet glider, \"Karcher official\" cloth\nHeat up time (seconds): Approx. 40 【Boiler tank capacity (L)】0.4 【Product Size (cm)】24.3*16.8*118.5 【Product weight (excluding accessories) (kg)】2.5\n›\nSee more product details\nBrand\nKÄRCHER\nSpecial Feature\nRapid Heat Up\nModel Name\nSC 2 Upright\nIncluded Components\nMicrofiber cloth, descaling cartridge, instruction manual (English language not guaranteed)\nWattage\n1500 W",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【2024 New Release】 Karcher Steam Cleaner SC2 Upright Ideal for Daily Floor Cleaning Lightweight and Slim Model Continuous Water Supply Capability Quickly Heats Up in About 40 Seconds with Flow Heater",
+          "url": "https://www.amazon.co.jp/dp/B0CZ3VC4CJ",
+          "verified": true
+        },
+        {
+          "brand": "ケルヒャー",
+          "excerpt": "イージーフィックス UR フロアノズル。使用中に給水する。タンクに給水することで連続使用可能",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SC 2 Upright 取扱説明書 1.513-503.0",
+          "url": "https://s1.kaercher-media.com/media/file/237282/pdf_sc_2_upright_202310.pdf",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "【Amazon限定セット】±0 プラスマイナスゼロ スチームクリーナー スターターセット おそうじクロス2枚付 (ホワイト) 家中使える高温スチーム 5種アタッチメント付 洗剤不要 衣類ケア対応 ホームクリーナー",
-      "asin": "B0GPCWJYMT",
-      "brand": "±0",
+      "amazon_title": "ケルヒャー SC 2 EasyFix W スチームクリーナー",
+      "asin": "B0CZ3TPQLS",
+      "brand": "ケルヒャー",
+      "discovery_axis_id": "floor_and_detail",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41chMwahxWL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51f3q63b8bL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GPCWJYMT",
+      "product_id": "AMZ-B0CZ3TPQLS",
+      "provisional": false,
+      "rating": 4,
       "ref": "p5",
-      "search_key": "SOLVIA スチームクリーナー リンサークリーナー 絨毯クリー",
-      "selection_score": 0.31,
-      "model": "±0 スチームクリーナー XJN-K010(W)",
-      "selected_variant": "ホワイト、1台・5種アタッチメント・Amazon限定おそうじクロス2枚追加"
+      "review_count": 61,
+      "search_key": "ケルヒャー SC 2 EasyFix W",
+      "selection_reason": "床用のフロアノズルに加え、ハンドブラシとノズルヘッドが標準で付きます。床を拭く日と、細かな場所を手入れする日で先端を取り替えたい方に。給水をはさむかは作業範囲を見て決め、補給の際は説明書に沿って本体を冷まします。",
+      "sources": [
+        {
+          "brand": "ケルヒャー",
+          "excerpt": "フロアノズル、ハンドブラシ、ノズルヘッド、ブラシ黒、ブラシ黄",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SC 2 EasyFix W 取扱説明書 1.512-611.0",
+          "url": "https://s1.kaercher-media.com/media/file/236438/pdf_sc_2_easyfix_w_202309.pdf",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "アイリスオーヤマ(IRIS OHYAMA) スチームクリーナー STP102",
-      "asin": "B01MXI37BR",
-      "brand": "IRIS OHYAMA",
+      "amazon_title": "ケルヒャー SC 4 Deluxe スチームクリーナー",
+      "asin": "B0BYRX9NWH",
+      "brand": "ケルヒャー",
+      "discovery_axis_id": "floor_and_detail",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61xGkJIlblL._AC_SL1200_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/517HM4tZpXL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B01MXI37BR",
+      "product_id": "AMZ-B0BYRX9NWH",
+      "provisional": false,
+      "rating": 4,
       "ref": "p6",
-      "search_key": "GOBOT スチームクリーナー 20秒スタンバイ スチームモップ",
-      "selection_score": 0.31,
-      "model": "IRIS OHYAMA STP-102",
-      "selected_variant": "ホワイト、ハンディ/スティック3WAY、1台・標準ノズル/延長パイプ一式"
+      "review_count": 61,
+      "search_key": "ケルヒャー SC 4 Deluxe",
+      "selection_reason": "フロアノズルとハンドブラシが付属し、掃除の途中で給水できます。床を拭いたあとに水回りも続けて手入れするなど、水を足しながら複数の場所を回りたい方に。付属品を使い分ける予定があるかも、選ぶ目安です。",
+      "sources": [
+        {
+          "brand": "ケルヒャー",
+          "excerpt": "フロアノズル、ハンドブラシ、給水タンク：1.3 L。使用中に給水する",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SC 4 Deluxe 取扱説明書 1.513-283.0",
+          "url": "https://s1.kaercher-media.com/media/file/203213/sc_4_deluxe.pdf",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "reach_and_accessories"
-    ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "targeted_detail_cleaning",
+        "products": [
+          {
+            "asin": "B0BGS7C9ZG",
+            "reason": "アングルノズルとすきま用ブラシが付属するハンディ型。手が入りにくい溝と、角度を付けて狙いたい箇所で先端を替えたい人の候補です。道具ごとに使える面が異なるので、ブラシは対象面の手入れ方法に合わせて選んでください。"
+          },
+          {
+            "asin": "B0CZ3YDD8R",
+            "reason": "ハンドブラシとカバーが付くハンディ型です。細い溝に先端を差し込むより、使える面をカバー付きのブラシで拭きたい方に。床用のフロアノズルは別売りなので、床掃除も目的なら標準装備の機種と見比べたいところです。"
+          }
+        ]
+      },
+      {
+        "axis_id": "wide_floor_cleaning",
+        "products": [
+          {
+            "asin": "B00HC508R6",
+            "reason": "床用ヘッドと専用パッドを使うスチームモップです。コンロ周りなどへ用途を広げる予定がなく、使える床の拭き掃除を中心に考えるなら候補になります。取扱説明書では、シーリング加工のない木の床は使用対象外です。"
+          },
+          {
+            "asin": "B0CZ3VC4CJ",
+            "reason": "立った姿勢で床を拭くアップライト型で、フロアノズルを備え、使用中に給水できます。キッチンの床から廊下へと、次の場所へ移る途中に水が減っても補給できるタイプを探している方に向きます。"
+          }
+        ]
+      },
+      {
+        "axis_id": "floor_and_detail",
+        "products": [
+          {
+            "asin": "B0CZ3TPQLS",
+            "reason": "床用のフロアノズルに加え、ハンドブラシとノズルヘッドが標準で付きます。床を拭く日と、細かな場所を手入れする日で先端を取り替えたい方に。給水をはさむかは作業範囲を見て決め、補給の際は説明書に沿って本体を冷まします。"
+          },
+          {
+            "asin": "B0BYRX9NWH",
+            "reason": "フロアノズルとハンドブラシが付属し、掃除の途中で給水できます。床を拭いたあとに水回りも続けて手入れするなど、水を足しながら複数の場所を回りたい方に。付属品を使い分ける予定があるかも、選ぶ目安です。"
+          }
+        ]
+      }
+    ]
   },
   "slug": "home-steam-cleaners"
 }

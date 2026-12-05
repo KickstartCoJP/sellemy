@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "97ced05a9cfdbb9b205214331b6632fbab7b4fd0cc6c5d38b037ed470cd56ad4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24584,
+    "member_binding_revision": 4,
+    "output_tokens": 1185,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 147,
+    "reused_product_qa": true,
+    "session_id": "01a24451-95eb-7712-be2d-d068404db96c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4d59d3650de451a7e696bb6f0b0eb3b0d3866dfb9858a79e12cc162c14445bd5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "みずみずしいジェルクリーム。ヒアルロン酸配合。夜のスキンケアの最後に使用。"
+          }
+        ],
+        "reason": "メーカー資料が「ウォーター スリーピング マスク N 70mL」と特定し、夜の手入れの最後に使うジェルクリームと説明している。指定グループに適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "夜のお手入れの最後に使用。スパチュラでジェルをとり、顔全体になじませ、そのままおやすみください。"
+          }
+        ],
+        "reason": "メーカー資料が「スリーピングジェルパック Ｗ 105g」と特定し、夜の手入れの最後にジェルを顔になじませる使い方を示している。指定グループに適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "texture",
+            "quote": "シカスリーピングマスク N 60mL。マデカッソシド、アシアチコシド、ツボクサ花/葉/茎エキスとパンテノールを配合した夜用のシカバーム。"
+          }
+        ],
+        "reason": "メーカー発表が「シカスリーピングマスク N 60mL」を夜用のシカバームと説明している。p1とは異なる製品として識別でき、手触りを扱う指定グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "texture",
+            "quote": "SAN. サン ナイトクリーム スリーピングマスク 50g 顔 夜用。着色料不使用なのに青いジェル。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報が、顔向けの夜用スリーピングマスクを青いジェルと説明している。指定グループでジェルの選択肢として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "routine",
+            "quote": "就寝時はローションで整えた後、いつものスキンケアに代えて、目のまわりを避けて顔から首すじまで薄くなじませ、そのまま休む。"
+          }
+        ],
+        "reason": "メーカー資料が製品名と、就寝時に薄くなじませてそのまま休む使い方を示している。夜の手順を扱う指定グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "routine",
+            "quote": "顔に塗布したあと乾かし、そのまま眠って翌朝に膜をはがして、洗顔するナイト用ラッピングマスク。"
+          }
+        ],
+        "reason": "メーカー資料が、夜に塗って乾かし、翌朝に膜をはがして洗顔する製品と説明している。夜と翌朝の手順を扱う指定グループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は名称と用途から個別に識別でき、夜用の顔向けマスクという企画に適合する。各商品は指定された3つの紹介切り口に2商品ずつ収まり、確認済みの事実を使って個別に紹介できる。p1とp3は同じブランドだが、メーカー資料ではそれぞれ「ウォーター スリーピング マスク N 70mL」と「シカスリーピングマスク N 60mL」で、製品名と内容が異なる。重複を示す積極的な根拠はない。記事は未提出のため、記事固有の項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

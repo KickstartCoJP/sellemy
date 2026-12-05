@@ -1,170 +1,417 @@
 {
-  "slug": "pet-heating-beds-6-picks",
-  "category": "dailygoods",
-  "canonical_url": "https://www.sellemy.jp/article/dailygoods/pet-heating-beds-6-picks.html",
-  "eyecatch_image": "https://www.sellemy.jp/img/pet-heating-beds-6-picks/pet-heating-beds-6-picks.png",
   "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/dailygoods/pet-heating-beds-6-picks.html",
+  "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "heating_method",
-      "label": "加温方式・温度調整",
+      "id": "popular",
       "keywords": [
-        "電気式",
-        "自己発熱",
-        "温度調整"
+        "電気",
+        "マット",
+        "カバー",
+        "拭く"
+      ],
+      "label": "下から暖める電気マット"
+    },
+    {
+      "id": "unpowered_bedding",
+      "keywords": [
+        "電気不要",
+        "蓄熱",
+        "アルミシート"
+      ],
+      "label": "電源を使わないマット・クッション"
+    },
+    {
+      "id": "covered_nests",
+      "keywords": [
+        "ドーム",
+        "こたつ",
+        "入口",
+        "ふとん"
+      ],
+      "label": "もぐれる寝床"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/pet-heating-beds-6-picks/pet-heating-beds-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "85269f0c6569bbed84a9dbea89f6570257b2e3a442c6474f19cd7ec20608e548",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25731,
+      "member_binding_revision": 4,
+      "output_tokens": 1000,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 57,
+      "session_id": "01a24451-b805-7410-96b0-91150414e0ed",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Pecute ペット用ホットカーペット ペットヒーター定温ホットカーペット 猫犬兼用"
+            }
+          ],
+          "reason": "型番TK-HPP5040Nの犬猫用電気マットとして識別できる。製品資料に「TK-HPP5040N (50x40cm, 30 Watts)」とあり、下から暖める寝床として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ペティオ (Petio) ペットのための電気ヒーター ハード2 S"
+            }
+          ],
+          "reason": "品番W26996のペット用電気ヒーターとして識別できる。掲載情報の「2つの温度で使い分けできる電気ヒーター」に基づき、電気マットの切り口で紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "unpowered_bedding",
+              "quote": "ペットホットマット 54*40cm 電気不用 体温で蓄熱"
+            }
+          ],
+          "reason": "MARUNDAの54×40cmの非電気式ペットマットとして識別できる。掲載情報に「電気を使わず」「中にアルミシートがあります」とあり、電源不要の寝具に適合する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "unpowered_bedding",
+              "quote": "犬用ベッドクッション"
+            },
+            {
+              "axis_id": "unpowered_bedding",
+              "quote": "蓄熱保温中綿・全周断熱アルミシート"
+            }
+          ],
+          "reason": "Lazy Skyの縁があるペット用クッションとして識別できる。掲載情報に「蓄熱保温中綿・全周断熱アルミシート」とあり、電源不要の寝具に適合する。p3とはマットと縁のあるクッションという形状の違いがある。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "covered_nests",
+              "quote": "ボアドームペットベッド PBB-480 グレー"
+            }
+          ],
+          "reason": "型番PBB-480のボアドーム型ペットベッドとして識別できる。掲載情報に「小型犬、猫対応のボアドームペットベッド」とあり、もぐれる寝床に適合する。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "covered_nests",
+              "quote": "ドギーマンハヤシ キャティーマン 遠赤外線 ねこの夢こたつ"
+            },
+            {
+              "axis_id": "covered_nests",
+              "quote": "こたつと床敷きマット、掛ふとんのセット"
+            }
+          ],
+          "reason": "ドギーマンのペット用こたつとして識別できる。掲載情報に「こたつと床敷きマット、掛ふとんのセット」とあり、もぐれる寝床に適合する。p2のドーム型ベッドとは構造と電源の使用が異なる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品は電気マット、電源不要の寝具、もぐれる寝床の各切り口に2商品ずつ適合する。掲載情報からそれぞれを識別でき、同一商品の色・数量違いなどを示す証拠はない。記事が未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "Pecute ペット用ホットカーペット ペットヒーター定温ホットカーペット 猫犬兼用 室内ペットマット過熱保護 噛み付き防 M (50×40cm)",
+      "asin": "B0CPSCJSSG",
+      "brand": "Pecute",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/619WucKgWeL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0CPSCJSSG",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p1",
+      "review_count": 1476,
+      "search_key": "Pecute TK-HPP5040N",
+      "selection_reason": "犬猫用50×40cmの室内電気マット。外せるカバーのみ洗濯機、本体は拭き取り。",
+      "sources": [
+        {
+          "brand": "Pecute",
+          "excerpt": "Pecute ペット用ホットカーペット ペットヒーター定温ホットカーペット 猫犬兼用 室内ペットマット過熱保護 噛み付き防 M (50×40cm)\n材質 | フランネルカバー, プレミアム加熱ワイヤー, ポリ塩化ビニル, 二重耐性ステンレススチールケーブル | 商品の寸法 | 50長さ x 40幅 x 1厚み cm\nイヌ, ネコ | メーカー型番 | TK-HPP5040N | 保証内容\nお手入れ方法 | フランネルカバーは取り外して洗濯機で洗うことができ、防水インナーパッドは湿らせた布で拭いてきれいにすることができます。 | スタイル | カラー",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Pecute ペット用ホットカーペット ペットヒーター定温ホットカーペット 猫犬兼用 室内ペットマット過熱保護 噛み付き防 M (50×40cm)",
+          "url": "https://www.amazon.co.jp/dp/B0CPSCJSSG?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "Pecute",
+          "excerpt": "TK-HPP5040N (50x40cm, 30 Watts). Soft removable cover is machine washable.",
+          "http_status": 200,
+          "source_type": "catalog",
+          "title": "Pecute TK-HPP5040N（50×40cm）製品資料",
+          "url": "https://manuals.plus/m/86c81815717067247d728101fc6cab68548bf10ad170216862dae7c6e5adc402",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "safety",
-      "label": "安全機能・噛み対策",
-      "keywords": [
-        "コード保護",
-        "自動オフ",
-        "低温やけど対策"
+      "amazon_title": "ペティオ (Petio) ペットのための電気ヒーター ハード2 S",
+      "asin": "B0BB2L1FW1",
+      "brand": "ペティオ",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61tyV9-El7L._AC_SL1250_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0BB2L1FW1",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p5",
+      "review_count": 723,
+      "search_key": "ペティオ W26996",
+      "selection_reason": "旧型ハード2 S。温度の異なる面を使い分け。専用カバー手洗い・本体は冷まして水拭き。",
+      "sources": [
+        {
+          "brand": "ペティオ",
+          "excerpt": "ペティオ (Petio) ペットのための電気ヒーター ハード2 S\nメーカーによる説明 | ■温度で使い分けできる | ペティオ Petio ペットのための電気ヒーター ハード | 2つの温度で使い分けできる電気ヒーター。しっかりあったか高温面（約39℃）とやさしいあったか低温面（約32℃）でいつでも快適。便利な固定ホールでサークルなどにも取付けできる。イタズラ対策に金属製チューブを採用。あったかフリースカバーは手洗い・本体は水ふき可能でいつも清潔。毎日使える省エネ設計。\n●清潔に使えます | あったかフリースカバーは手洗いOK | 本体は水ふき可能でいつも清潔 | ●イタズラ対策に金属製チューブを採用\nペティオ (Petio) | 品番・型番 | W26996 | パッケージ内に含まれる商品の数\n保証内容 | ＜注意＞●必ずコンセントから電源プラグを抜いて行ってください。●本体の熱が冷めてから行ってください。※電源プラグ・コード根元・ランプ付近には水や排せつ物がかからないようにしてください。＜お手入れ・保管方法＞●熱湯・漂白剤・ベンジン・シンナー・アルコール等は使用しないでください。●ノミ・ダニ・カビ等が発生しないようにいつも清潔に保ってください。●本体が汚れた場合は、水を含ませた布等を固くしぼってふき取ってください。●カバーを洗濯する場合は、品質表示マークに従ってください。●カバーは変形や収縮・変質の恐れがありますので、乾燥機やドライヤー等は使用しないでください。●カバーは洗濯により色落ちする場合がありますので、他のものとは一緒にしないでください。●火気や水気のそば・直射日光・高温多湿の場所をさけて保管してください。●幼児・子供・認知症の方・ペットのふれない所に保管してください。 | 同梱商品 | コンセント、フリースカバー\n商品紹介 | ●2つの温度でいつでも快適:しっかりあったか約39℃(強)/やさしいあったか約32℃(弱)※室温20℃時●イタズラ対策:金属製チューブ●コードスッキリ:L型電源プラグ●いつも清潔:カバー手洗い可能・本体水ふきOK●あったかフリース専用カバー付●セーフティー機能付自動温度コントロール●毎日使える省エネ設計 | 使用方法 | 詳細は、取扱説明書参照。＜注意＞低温ヤケドをおこす恐れがあります。●ペットの健康状態をご確認のうえ十分注意してください。●次のようなペットに使う場合は、特に注意してください。※皮フ病や皮フの弱いペット※パピーやシニア、病気のペット※体が不自由で介助が必要なペット●本品がペットの体の１ヶ所にずっとあたることのないように、こまめに位置をずらしてください。●サークルなどの中で使用する場合は、ペットが本品から離れられるスペースを作ってください。＜使用方法＞通電ランプの点灯を確認してからご使用ください。※一定の温度に暖まると、暖まりすぎないように通電が止まりランプが消灯する場合があります。本体の温度が下がると再び通電し、ランプが点灯します。※電源コードは金属チューブであってもペットがかみ続けると破損し、断線や故障、感電や火災の原因になり危険です。安全のためペットにかませないようにしてください。●電気カーペット・床暖房等の熱源の上に置いて使用しないでください。※必ず平らな場所に置いて使用してください。※毛足の長いじゅうたん等のクッション性がある所で使用しないでください。①お好みの面を上にして、カバーにいれます。（強：約３９℃/ブラック、弱：約３２℃/ブラウン）②電源プラグをコンセントに差込んでください。電源コードが下になるように差込んでください。通電確認ランプが点灯します。※室内温度・使用条件等により、暖かくなるまで数分かかります。※弱は空気層を暖めるシステムなので、暖かくなるまで、少し時間がかかります。＜サークル・ケージの固定方法＞カバーを外した本体をサークル・ケージの外側にしっかりと固定してください。●簡易固定具をカットする際は、切り口やハサミ等でケガをしないように注意してください。●本体をサークル・ケージの内側に固定しないでください。●電源コードをサークル・ケージの中に入れないでください。●変形・変色等の恐れがありますので定期的に点検してください。※付属の固定具は簡易固定具になります。破損していないかたえず点検してください。※電源コードや簡易固定具がペットにかまれないように取付け位置に注意してください。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ペティオ (Petio) ペットのための電気ヒーター ハード2 S",
+          "url": "https://www.amazon.co.jp/dp/B0BB2L1FW1?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "ペティオ",
+          "excerpt": "温度で使い分けできる ペットのための電気ヒーター ver.2.0。お手入れ方法は必ず取扱説明書をお読みください。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ペットのための電気ヒーター ver.2.0 ハード S",
+          "url": "https://fs.petio.com/catalog/catalog_petio2023season.pdf#page=4",
+          "verified": true
+        },
+        {
+          "brand": "ペティオ",
+          "excerpt": "ペットのための電気ヒーター ハード2 Sサイズ。画像のJAN表記：4903588269967。Sサイズ 約 幅29 × 奥行20 × 厚み3 cm（カバー込）。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "あったか特集 AUTUMN WINTER 2026｜ヒーター・こたつ",
+          "url": "https://www.petio.com/feature/winter2026_heater/",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "size_washability",
-      "label": "サイズ展開・洗えるか",
-      "keywords": [
-        "サイズ展開",
-        "洗濯可能",
-        "カバー交換"
+      "amazon_title": "ペットホットマット 54*40cm 電気不用 体温で蓄熱 猫用毛布 ブランケット 犬ベッドマット 暖かい 洗える 寒さ対策 冬グッズ グリーンＳサイズ",
+      "asin": "B0HDYWW182",
+      "brand": "MARUNDA",
+      "discovery_axis_id": "unpowered_bedding",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61ouPzg6BBL._AC_SL1280_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0HDYWW182",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p3",
+      "review_count": 593,
+      "search_key": "MARUNDA 54×40cm 蓄熱マット S グリーン",
+      "selection_reason": "アルミシートで体温を反射させる非電気式。洗濯機洗い表示。",
+      "sources": [
+        {
+          "brand": "MARUNDA",
+          "excerpt": "ペットホットマット 54*40cm 電気不用 体温で蓄熱 猫用毛布 ブランケット 犬ベッドマット 暖かい 洗える 寒さ対策 冬グッズ グリーンＳサイズ\nAmazon | MARUNDA ペットホットマット 54*40cm 電気不用 体温で蓄熱 猫用毛布 ブランケット 犬ベッドマット 暖かい 洗える 寒さ対策 冬グッズ グリーンＳサイズ | MARUNDA | ベッドマット 通販 | 次に移動 | メインコンテンツ\nこの商品について | ❤【体温で蓄熱】電気を使わず、暖かい。ホットマットの秘密は中にアルミシートがあります。体温を反射し蓄熱するので熱を逃さず暖かい。断熱性・保温性が抜群で、地面からの冷気を遮断し、寒さからペットを守ります。 | ❤【柔らかな肌ざわり】優しく柔らかい肌触り、優れた通気性。ペットにより良い睡眠環境を提供します。 | ❤【お手入れ楽々】洗濯機で丸洗いOK！汚れたら、繰り返し洗えます。折りたたみ式で、簡単に収納でき、オーナーさんにも楽です。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ペットホットマット 54*40cm 電気不用 体温で蓄熱 猫用毛布 ブランケット 犬ベッドマット 暖かい 洗える 寒さ対策 冬グッズ グリーンＳサイズ",
+          "url": "https://www.amazon.co.jp/dp/B0HDYWW182?th=1&psc=1",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "price",
-      "label": "価格",
-      "keywords": [
-        "価格",
-        "コスパ"
+      "amazon_title": "Lazy Sky 犬 猫ベッド 冬 あったか ペットベッド 冬用【超柔らかいネコファータッチ・蓄熱保温中綿・全周断熱アルミシート】犬用ベッドクッション",
+      "asin": "B0DDB3LQH7",
+      "brand": "Lazy Sky",
+      "discovery_axis_id": "unpowered_bedding",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81Qc7FMD0NL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0DDB3LQH7",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p4",
+      "review_count": 110,
+      "search_key": "Lazy Sky 保温中綿・アルミシート入り 低い入口 S ブラウン",
+      "selection_reason": "保温中綿と断熱アルミシート、縁のあるクッション型。",
+      "sources": [
+        {
+          "brand": "Lazy Sky",
+          "excerpt": "Lazy Sky 犬 猫ベッド 冬 あったか ペットベッド 冬用【超柔らかいネコファータッチ・蓄熱保温中綿・全周断熱アルミシート】犬用ベッドクッション\n特徴 | お手入れ簡単, ふわふわ肌触り, 噛みつき・引っ張りに強い, 暖かい, 耐久性がある | 材質 | マイクロファイバーネコファータッチ+SMART-thermal蓄熱保温中綿+断熱アルミシート+滑り止め裏地\n【洗える・滑り止め・「使い心地」にこだわったデザイン！機能性抜群な犬 クッション】①中性洗剤を利用することも、手洗いや洗濯機での水洗いも可能です。②犬のベッドの裏面には花柄のシリコンが数多く付いていて、通常の点柄に比べて接触面が広がっているため、耐摩耗性も滑り止め機能も優れています。滑りやすいフロアに置かれても愛犬や愛猫が飛び込んだ際に転倒することはなく安心です。しかも裏面は不織布で、床を傷つけない安心設計です。③高い縁に綿がたっぷり入り、ふっくらもちもちで、顎のせにぴったり。入り口が低いデザインで出入りもしやすく、足の悪い方やシニアの方にも優しい仕様となっています。 | 【ペットベット仕様】猫 犬 ベッド 洗える 温かい Sサイズ：約40x30x13cm ブラウン (サイズをご確認の上ご購入ください) ★素材：マイクロファイバーネコファータッチ+SMART-thermal蓄熱保温中綿+断熱アルミシート+滑り止め裏地。★カラーマッチング：一年中に使いたいから、飽きのこない色柄を。 万が一商品に不具合(初期不良など)がある場合、または商品使用中に何か問題がございましたら、お気軽に弊社までご連絡ください。 | › | もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Lazy Sky 犬 猫ベッド 冬 あったか ペットベッド 冬用【超柔らかいネコファータッチ・蓄熱保温中綿・全周断熱アルミシート】犬用ベッドクッション",
+          "url": "https://www.amazon.co.jp/dp/B0DDB3LQH7?th=1&psc=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "アイリスオーヤマ 犬 猫 ベッド ボアドームペットベッド PBB-480 グレー 幅約48×奥行約39×高さ約35",
+      "asin": "B0CF4DYVMG",
+      "brand": "アイリスオーヤマ",
+      "discovery_axis_id": "covered_nests",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/512a7WXC4rL._AC_SL1000_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0CF4DYVMG",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 114,
+      "search_key": "アイリスオーヤマ PBB-480",
+      "selection_reason": "小型犬・猫向けボアドーム。クッションのみ手洗い。",
+      "sources": [
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "アイリスオーヤマ 犬 猫 ベッド ボアドームペットベッド PBB-480 グレー 幅約48×奥行約39×高さ約35\nスタイル: | ドーム | スタイルの選択ができます | スクエアタイプS\n商品重量：約760g | 適応種：小型犬、猫（※適応種は目安です。ペットのサイズを確認してご使用ください。） | 主要材質：ポリエステル100％（底面滑り止め：PVC／本体芯材：ウレタンフォーム） | ›\n手洗い可能 | 水で薄めた中性洗剤で手洗い可能。 | ※2WAYドームペットベッド(本体)・ボアドームペットベッド(本体)は洗濯できません。クッションのみ洗濯可能です。 | ホットカーペット対応\n商品紹介 | 小型犬、猫対応のボアドームペットベッド。 | ホットカーペット対応、クッション手洗いOK、滑り止め付き。 | 【洗濯表示】",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "アイリスオーヤマ 犬 猫 ベッド ボアドームペットベッド PBB-480 グレー 幅約48×奥行約39×高さ約35",
+          "url": "https://www.amazon.co.jp/dp/B0CF4DYVMG?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "適合種（目安）：小型犬、猫。クッションサイズ・重量（約）：450×350mm／240g。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ボアドームペットベッド PBB-480 グレー",
+          "url": "https://www.irisohyama.co.jp/products/pet-supplies-pet-food/pet-supplies/pet-bed/cushion-pet-bed",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ドギーマンハヤシ キャティーマン 遠赤外線 ねこの夢こたつ",
+      "asin": "B09BQQW1T1",
+      "brand": "ドギーマン",
+      "discovery_axis_id": "covered_nests",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61lgO9vW51L._AC_SL1440_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B09BQQW1T1",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p6",
+      "review_count": 377,
+      "search_key": "ドギーマン 93508 / 4976555935080",
+      "selection_reason": "付属のふとん・床敷きマットを使う電気こたつ。ふとんとマットのみ手洗い、本体は水拭き。",
+      "sources": [
+        {
+          "brand": "ドギーマン",
+          "excerpt": "ドギーマンハヤシ キャティーマン 遠赤外線 ねこの夢こたつ\n商品タイプ名 | ペット用こたつ | 型番 | 4976555935080\n商品紹介 | ●こたつ内空間温度約を約31℃にキープするこたつと床敷きマット、掛ふとんのセット。掛布団の天井部分はあたたかなボア生地、床敷きマットは底面すべり止め加工。●遠赤外線でじんわりぽかぽか暖まる。●こたつ本体は幅45、奥行33、高さ30cm。猫ちゃんはもちろん、犬ちゃんにもおすすめ。消費電力18W。●ふとんとマットは手洗い、本体は水拭きできる。●コード長1.8m。L型プラグ、かじりに強い金属ラセン管使用。 | 使用方法 | 使用前に必ず取扱説明書をよくお読みになり、正しく安全に使用してください。 1.脚を取り付けます。※奥までしっかりと差し込みます。 2.ふとんを固定します。ふとんのヒモを、本体の脚に結びます。※ご購入後初めて使用する場合は、ふとん、マットを一度陰干ししてから使用してください。 3.マットにのせます。※面ファスナーで固定します。 4.電源プラグをコンセントに差し込みます。※電源コードが下になるように差し込んでください。通電して通電確認ランプが点灯し、あたたかくなりはじめます。(このランプは通電の目安になるもので、保温機能には関係ありません)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ドギーマンハヤシ キャティーマン 遠赤外線 ねこの夢こたつ",
+          "url": "https://www.amazon.co.jp/dp/B09BQQW1T1?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "ドギーマン",
+          "excerpt": "遠赤外線 ねこの夢こたつ。使用前に取扱説明書を必ずお読みください。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "遠赤外線 ねこの夢こたつ 取扱説明書",
+          "url": "https://www.doggyman.com/faq/pdf/93/file1.pdf",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "comparison_axes_covered": [
-      "size_washability"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0CPSCJSSG",
+            "reason": "犬猫用50×40cmの室内電気マット。外せるカバーのみ洗濯機、本体は拭き取り。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0BB2L1FW1",
+            "reason": "旧型ハード2 S。温度の異なる面を使い分け。専用カバー手洗い・本体は冷まして水拭き。"
+          }
+        ]
+      },
+      {
+        "axis_id": "unpowered_bedding",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0HDYWW182",
+            "reason": "アルミシートで体温を反射させる非電気式。洗濯機洗い表示。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DDB3LQH7",
+            "reason": "保温中綿と断熱アルミシート、縁のあるクッション型。"
+          }
+        ]
+      },
+      {
+        "axis_id": "covered_nests",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0CF4DYVMG",
+            "reason": "小型犬・猫向けボアドーム。クッションのみ手洗い。"
+          },
+          {
+            "anchor": null,
+            "asin": "B09BQQW1T1",
+            "reason": "付属のふとん・床敷きマットを使う電気こたつ。ふとんとマットのみ手洗い、本体は水拭き。"
+          }
+        ]
+      }
     ],
-    "brand_count": 0,
-    "price_used_as_constraint_only": true
+    "brand_count": 6,
+    "candidate_count": 13,
+    "grouping_mode": "axes",
+    "method": "coo_direct_candidate_first"
   },
-  "products": [
-    {
-      "ref": "p1",
-      "product_id": "AMZ-B0HDSDN8H6",
-      "asin": "B0HDSDN8H6",
-      "amazon_title": "【ふわふわ・ペット用ヒーター 寒い冬もあったか】ペット用ホットカーペット 30℃～50℃温度調節可能 1H/4H/8Hタイマー機能 ペットベッド 50x50CM 過熱保護 噛み対策 ペット過熱パッド 省エネ カバー洗濯可能 猫 犬 兼用 取扱説明書付(ブラウン)",
-      "brand": "FLchAo",
-      "image_url": "https://m.media-amazon.com/images/I/71LQGeq9f1L._AC_SL1200_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.49,
-      "matched_comparison_axes": [
-        "size_washability"
-      ],
-      "search_key": "ペット用ホットカーペット 30℃～50℃温度調節可能 1H/4H",
-      "model": "ペット用ヒーター ASIN B0HDSDN8H6",
-      "selected_variant": {
-        "colour": "ブラウン",
-        "size_cm": "50×50×15",
-        "type": "電気ヒーター付きベッド"
-      }
-    },
-    {
-      "ref": "p2",
-      "product_id": "AMZ-B0HDYKN7VC",
-      "asin": "B0HDYKN7VC",
-      "amazon_title": "ペティオ (Petio) ペット用ヒーター ペットのための厚型ソフトヒーター AWB S",
-      "brand": "Petio",
-      "image_url": "https://m.media-amazon.com/images/I/61kO6rq+RmL._AC_SL1250_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.31,
-      "matched_comparison_axes": [],
-      "search_key": "ペティオ (Petio) ペット用ヒーター ペットのための厚型ソ",
-      "model": "Petio ペットのための厚型ソフトヒーターAWB S",
-      "selected_variant": {
-        "size": "S",
-        "type": "電気ヒーター"
-      }
-    },
-    {
-      "ref": "p3",
-      "product_id": "AMZ-B0HCNP7JSX",
-      "asin": "B0HCNP7JSX",
-      "amazon_title": "RASYN「業界初7層構造」犬 猫 ペットベッド 冬 洗える あったか 帝人繊維使用 エアロゲル Ｗ断熱+抗菌防臭 蓄熱 滑り止め M グレージュ",
-      "brand": "RASYN",
-      "image_url": "https://m.media-amazon.com/images/I/81x5GXROmYL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.31,
-      "matched_comparison_axes": [],
-      "search_key": "RASYN「業界初7層構造」犬 猫 ペットベッド 冬 洗える あ",
-      "model": "RASYN 蓄熱ペットベッド",
-      "selected_variant": {
-        "colour": "グレージュ",
-        "size": "M/70×50×5cm",
-        "type": "非電気式ベッド"
-      }
-    },
-    {
-      "ref": "p4",
-      "product_id": "AMZ-B0G7HYQRJC",
-      "asin": "B0G7HYQRJC",
-      "amazon_title": "猫ベッド 冬 ドーム型 猫 ベッド キャットハウス 暖かい 2WAY切替可能 どら焼き形 かまくら形 厚手 柔らかい あったか ペットベッド 保温 防寒 可愛い 滑り止め クッション付き 取り外し可能 型崩れしにくい 洗える ネコ ベッド 小型犬/子犬/猫用 ベッド (イエロー,S 45X24cm)",
-      "brand": "Coefank",
-      "image_url": "https://m.media-amazon.com/images/I/71hg8y-i6QL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.31,
-      "matched_comparison_axes": [],
-      "search_key": "Lemon Bear 犬 ベッド 猫 ベッド 冬 あったか ペッ",
-      "model": "Coefank ドーム型2WAYペットベッド M-9013",
-      "selected_variant": {
-        "color": "イエロー",
-        "size": "S 45X24cm",
-        "quantity": 1,
-        "type": "非電気式ペットベッド"
-      }
-    },
-    {
-      "ref": "p5",
-      "product_id": "AMZ-B0FN8BFMW1",
-      "asin": "B0FN8BFMW1",
-      "amazon_title": "[Miflaier]【丸形 長毛 猫ベッド】ヒーターベッド USB温調 電気ヒーター付き ペット用 安全設計 冬の贈り物 室内用 あったか寝床 犬猫対応 プレゼントに適",
-      "brand": "Miflaier",
-      "image_url": "https://m.media-amazon.com/images/I/61iIo8pO2nL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.31,
-      "matched_comparison_axes": [],
-      "search_key": "ヒーターベッド USB温調 電気ヒーター付き ペット用 安全設計",
-      "model": "Miflaier USB加熱コア内蔵丸形猫ベッド",
-      "selected_variant": {
-        "color": "薄紫色",
-        "size": "直径40cm",
-        "quantity": 1,
-        "type": "USB加熱コア内蔵"
-      }
-    },
-    {
-      "ref": "p6",
-      "product_id": "AMZ-B0DJ7QBX9S",
-      "asin": "B0DJ7QBX9S",
-      "amazon_title": "Petidou【ペット看護士監修】ペット用ホットカーペット 犬 猫 冬用 30°C〜60°Cまで1°C単位で調節可能 12段階タイマー機能 ペットヒーター 恒温機能 液晶表示 噛み癖対策 洗える カバー2枚付き 暖房器具 日本語説明書付属 (L（45x70cm）)",
-      "brand": "Petidou",
-      "image_url": "https://m.media-amazon.com/images/I/61LdfOM624L._AC_SL1200_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.31,
-      "matched_comparison_axes": [],
-      "search_key": "ペット用ホットカーペット 犬 猫 冬用 30°C〜60°Cまで1",
-      "model": "Petidou ペット用ホットカーペット",
-      "selected_variant": {
-        "size": "L 45x70cm",
-        "quantity": 1,
-        "package": "カバー2枚付き"
-      }
-    }
-  ]
+  "slug": "pet-heating-beds-6-picks"
 }

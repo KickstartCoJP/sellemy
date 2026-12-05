@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8d6e94a63ffb61655db6f7aa3cbe29f6441ad3db72eb4e0d17e8b1e1ade0eb61",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22812,
+    "member_binding_revision": 4,
+    "output_tokens": 1362,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 391,
+    "reused_product_qa": true,
+    "session_id": "01a2444f-9b56-7dc3-9180-076d20322ac4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ccd934d3132bdd4b1b5fcca27d647e15ce0d0292d3109b04c6abdc78841a1b25",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SAMKYO T40 食器洗い乾燥機。標準収納容量：18点。"
+          }
+        ],
+        "reason": "SAMKYO T40の食器洗い乾燥機。公式資料の標準収納容量18点を、日常の食器量を考えるための具体的情報として紹介できる。人気順位は裏付けられていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "パナソニック NP-TSK2-Wのスリムな食器洗い機。公式資料は分岐水栓の選択が蛇口により異なることと、ドア開放時の寸法確認を示す。定番の給水方法を考える紹介には使えるが、人気の証明にはならない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_supply",
+            "quote": "DWS-33B。タンク式。給水カップ（1.8L）、排水ホース（1.5m）、給水トレイ、保証書付き取扱説明書が付属。"
+          }
+        ],
+        "reason": "東芝 DWS-33Bのタンク式食器洗い乾燥機。給水カップと1.5mの排水ホースが公式資料で確認でき、給排水を軸に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_supply",
+            "quote": "NP-TSP2。タンク給水。付属品：排水ホース（1本・約1m）、ホースバンド、吸盤、給水カップ。"
+          }
+        ],
+        "reason": "パナソニック NP-TSP2-Wのタンク給水式食器洗い乾燥機。公式資料の給水カップと約1mの排水ホースを根拠に、給排水経路を考える紹介ができる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_kitchen_placement",
+            "quote": "NP-TML1。本体外形寸法：約 幅310×高さ435×奥行225＜485＞mm。＜＞はドア開放時の寸法。"
+          }
+        ],
+        "reason": "パナソニック NP-TML1-Wの食器洗い乾燥機。公式資料に本体とドア開放時の奥行があり、狭いキッチンでの設置を考える紹介に使える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_kitchen_placement",
+            "quote": "型番：TK-MDW22B／TK-STTDPSWH。サイズ：幅308×高さ415×奥行315mm、開扉時奥行594mm。排水ホースの接続手順。"
+          }
+        ],
+        "reason": "サンコー ラクアmini Plus TK-STTDPSWHのタンク式食器洗い機。同型番を記した取扱説明書に本体寸法と開扉時奥行があり、置き場所を考える紹介に使える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事提出前のEvidence審査。6件はそれぞれ食器洗い機として識別でき、型番と確認済み資料から同一商品の色・包装違いを示す証拠はない。給水方法と設置寸法の切り口には各商品の資料が対応する。「人気・定番」は紹介の切り口として扱え、人気順位の事実主張は認めない。記事本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
