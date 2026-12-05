@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c2e042489c70bc1a165060900f2ce4e29232d7a9ee2d35a199c7d9c0e61b2b3b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23227,
+    "member_binding_revision": 4,
+    "output_tokens": 1098,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 166,
+    "reused_product_qa": true,
+    "session_id": "01a24434-467c-7172-9f8a-915a7130959d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9bdce5f3f7163ea2ad78b8f1ea952e4ffa632965c13d0247ff0c562768c410bb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "新型栗くり坊主 11150。ギザ刃で栗を押さえ、切刃で剥く。"
+          }
+        ],
+        "reason": "メーカー資料は11150を「ギザ刃で栗を押さえ、切刃で剥く」と説明している。刃の当て方を軸に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "I型ピーラータイプで包丁のように栗の皮むきが出来るアイテムです。指ガード付き。左右付け替え可能。"
+          }
+        ],
+        "reason": "メーカー資料にI型ピーラータイプと左右付け替え可能な指ガードが明記されており、p1とは異なる道具の形として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "care",
+            "quote": "栗くり坊主Ⅱ。食洗器にも対応しています。栗くり坊主Ⅱは、刃の付け替えができません。材質：刃部：ステンレス刃物鋼"
+          }
+        ],
+        "reason": "メーカー資料で11172のステンレス刃と食洗機対応が確認でき、手入れの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "care",
+            "quote": "生栗、ゆで栗のどちらにも使用できます。収納時に便利な刃キャップと、ハンドルストッパー付き。食洗機可能。品番 000DH8183"
+          }
+        ],
+        "reason": "メーカー資料でDH8183の食洗機使用が確認できる。刃キャップとハンドルストッパーも、この商品の具体的な紹介材料になる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "storage",
+            "quote": "ARK-682。保管の際に手や指をキズつけないよう､刃のキャップカバー付｡"
+          }
+        ],
+        "reason": "メーカー資料でARK-682を栗の皮むき道具として識別でき、小売店資料は保管時の刃のキャップを明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "storage",
+            "quote": "スゴ切れ 栗の皮むき。指かけ付。品番 38995。サイズ 幅5.7～7.6×全長12.5×高さ1.6cm"
+          }
+        ],
+        "reason": "メーカー資料で38995を栗の皮むき道具として識別でき、全長12.5cmという寸法を収納時の大きさの目安として紹介できる。引き出しへの収納を保証する表現は避ける。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも栗の皮むき道具で、型番や構造から個別に識別できる。p1とp3は同じメーカーだが、p1は鋼製の刃を使う11150、p3はステンレス刃で刃を付け替えられない11172であり、色や包装だけの違いではない。各商品は割り当てられた紹介切り口に沿って、出典で裏付けられる特徴を紹介できる。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
