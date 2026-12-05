@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-holiday-makeup-gift-sets-6-picks-d91f2e46081ee5a3",
-  "request_sha256": "d91f2e46081ee5a3762e4c8760521d40bbee285ffbefca0b95befd72fb3ed89c",
-  "image_sha256": "96edcb17f467b1e9038b60758ead89d11f9078a0cdb280720a1432c6b0700b18",
-  "width": 1536,
+  "generated_at": "2026-12-05T07:18:11.124502+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T05:15:10.280331+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1c6a5a9fb00aee41b27de7a51d0f9e8e0d9aa70ae14531b867904151294394f0",
+  "member_binding_revision": 92,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 77.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T16-15-21-01a2450e-b4a4-7790-8316-98a33f14163a.jsonl",
+      "used_percent": 23.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 77.0,
+    "roll": 65,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T07:18:11.125712+00:00",
+  "summary": "ホリデーコスメのパレットを贈り物として包む場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a2450e-b4a4-7790-8316-98a33f14163a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 157312,
+    "input_tokens": 163485,
+    "output_tokens": 667,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 164152,
+    "uncached_input_tokens": 6173
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "holiday beauty vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "1c6a5a9fb00aee41b27de7a51d0f9e8e0d9aa70ae14531b867904151294394f0",
+    "model": "gpt-6-sol",
+    "reason": "ホリデーギフト用のコスメを手に取る場面で、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

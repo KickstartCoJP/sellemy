@@ -1,0 +1,47 @@
+{
+  "acceptance_tests": [
+    "tests/test_legacy_recovery_batch_release.py",
+    "tests/fixtures/legacy-recovery-publication-2327e8ea19db5df0.json"
+  ],
+  "allowed_paths": [
+    "article/beauty/holiday-makeup-gift-sets-6-picks.html",
+    "article/beauty/pore-care-nose-strips-6-picks.html",
+    "article/beauty/ready-made-hair-toppers.html",
+    "articles.html",
+    "change-contracts/legacy-recovery-publication-2327e8ea19db5df0.json",
+    "data/acceptance/holiday-makeup-gift-sets-6-picks.json",
+    "data/acceptance/pore-care-nose-strips-6-picks.json",
+    "data/acceptance/ready-made-hair-toppers.json",
+    "data/evidence/holiday-makeup-gift-sets-6-picks.json",
+    "data/evidence/pore-care-nose-strips-6-picks.json",
+    "data/evidence/ready-made-hair-toppers.json",
+    "data/eyecatch-receipts/holiday-makeup-gift-sets-6-picks.json",
+    "data/eyecatch-receipts/pore-care-nose-strips-6-picks.json",
+    "data/eyecatch-receipts/ready-made-hair-toppers.json",
+    "data/payloads/holiday-makeup-gift-sets-6-picks.json",
+    "data/payloads/pore-care-nose-strips-6-picks.json",
+    "data/payloads/ready-made-hair-toppers.json",
+    "data/sellemy.db",
+    "img/holiday-makeup-gift-sets-6-picks/holiday-makeup-gift-sets-6-picks.png",
+    "img/pore-care-nose-strips-6-picks/pore-care-nose-strips-6-picks.png",
+    "img/ready-made-hair-toppers/ready-made-hair-toppers.png",
+    "json/articles.json",
+    "json/products.json",
+    "products.html",
+    "sitemap.xml",
+    "tests/fixtures/legacy-recovery-publication-2327e8ea19db5df0.json",
+    "tests/test_legacy_recovery_batch_release.py"
+  ],
+  "canonical_refs": [
+    "Sellemy 20 Operating Model",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "implementer": "COO / one-off recovery-only publication",
+  "instruction": "承認済みの既存記事の復旧分だけをまとめて配信。通常仕様は変更しない。",
+  "instruction_ref": "Sentinel_fb9e64bf40588191b039f7e3223b47ec; CEO-reviewed implementation ace92115ed1672d282b68939f60766a9e3989ad8",
+  "preserved_rules": [
+    "Same URLs, exact individual COO approvals and content hashes; no normal production change."
+  ],
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115"
+}
