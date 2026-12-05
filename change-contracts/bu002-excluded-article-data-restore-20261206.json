@@ -1,0 +1,51 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_da5ad477c1048191a8c8dc24b3606adc / Sentinel_8fd798a3b83081918a320f35d5265cba",
+  "instruction": "在庫切れを除き、元の公開436記事のうち今回復旧対象外に残った既刊記事の確認済み不具合だけを修復。第一差分は28記事の商品一覧、22記事の正規URL、モデルを照合した楽天・Yahoo検索先の5リンク。",
+  "implementer": "COO entry, directly prepared, no Codex development",
+  "canonical_refs": [
+    "Sellemy 20 Operating Model",
+    "Sellemy 30 Content Production Pipeline",
+    "Sellemy 55 Growth通常運用｜品質設計・改修受入契約"
+  ],
+  "allowed_paths": [
+    "article/beauty/after-sun-lotion-6-choices.html",
+    "article/beauty/best-face-powders-6-picks.html",
+    "article/beauty/best-vitamin-e-serums-for-summer.html",
+    "article/beauty/interdental-brushes.html",
+    "article/beauty/mineral-foundation-six-selection.html",
+    "article/beauty/seasonal-moisturizing-creams-6.html",
+    "article/beauty/summer-nail-polish-6-selection.html",
+    "article/beauty/summer-refresh-body-scrubs-6-picks.html",
+    "article/beauty/summer-skin-protection-primers-6-choices.html",
+    "article/beauty/summer-sunscreen-top6.html",
+    "article/beauty/vitamin-c-serums.html",
+    "article/dailygoods/best-cooking-tools-6-selection.html",
+    "article/dailygoods/cool-bedding-6-selection.html",
+    "article/dailygoods/cool-towels-for-summer-6-picks.html",
+    "article/dailygoods/easy-aroma-candles-6-picks.html",
+    "article/dailygoods/eco-friendly-detergents-6picks.html",
+    "article/dailygoods/enjoy-refreshing-shower-heads-6-picks.html",
+    "article/dailygoods/foot-massagers-for-summer-relaxation-6-picks.html",
+    "article/dailygoods/home-relaxation-goods-6-selection.html",
+    "article/gadget/donabe-hot-pot-cookware-6-picks.html",
+    "article/gadget/essential-portable-water-bottles-6-choices.html",
+    "article/gadget/health-management-blood-pressure-monitors.html",
+    "article/gadget/sleep-aid-devices-6-selection.html",
+    "article/gadget/standalone-electric-milk-frothers.html",
+    "article/gadget/summer-comfort-fan-selection.html",
+    "change-contracts/bu002-excluded-article-data-restore-20261206.json",
+    "json/products.json",
+    "products.html",
+    "tests/test_excluded_article_data_restore_20261206.py"
+  ],
+  "preserved_rules": [
+    "No change to production policy, runtime, automation, database, shared-product identifiers, retailer parameters, article text, image links or page URLs.",
+    "No removal, substitution or reselection due to stockout; the audit findings requiring distinct proof remain open.",
+    "Only one output family of existing asset files in this PR; same live origin bytes verified before preparation. Preserve all unaffected JSON rows and affiliate identifiers."
+  ],
+  "acceptance_tests": [
+    "tests/test_excluded_article_data_restore_20261206.py"
+  ]
+}
