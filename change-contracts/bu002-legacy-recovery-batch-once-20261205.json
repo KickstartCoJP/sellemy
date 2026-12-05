@@ -1,0 +1,315 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "CEO Sentinel_fb9e64bf40588191b039f7e3223b47ec",
+  "instruction": "今回の承認済み記事復旧だけ最大8件をまとめて配信し、通常仕様は一切変更しない。",
+  "implementer": "COO; direct staging only",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 20 / 30 / 55"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-legacy-recovery-batch-once-20261205.json",
+    "pipeline/legacy_recovery_batch_release.py",
+    "tests/test_legacy_recovery_batch_release.py"
+  ],
+  "preserved_rules": [
+    "Existing production runtime, launch schedule and GitHub checks unchanged. No integration with normal runtime.",
+    "This fixed set of exact COO approvals only; no new content, new category, article URLs or history changes. Shared lock, protected PR, exact deployment verification and per-article existing postpublish."
+  ],
+  "acceptance_tests": [
+    "tests/test_legacy_recovery_batch_release.py"
+  ],
+  "cohort": {
+    "2027-schedule-planners-6-picks": {
+      "review_id": "unified:BU002-writer-cdfb7335e18c495583c1a11250e7959a",
+      "payload_sha256": "476b4679e996a38bd26c12a61c05be8d79f4b7ec55bf5ec9046ef3701b2f2942",
+      "evidence_sha256": "c1578e95d6e4d97883db0e6e7e2fabca89473e8e01175c1e5d06c10053b67ea5"
+    },
+    "air-conditioners-6-picks": {
+      "review_id": "unified:BU002-writer-97954ed4ca6b4efd9d6c635f55841caa",
+      "payload_sha256": "af3b7c1acf82b3a9afc2bcda7aa08815e552c7acf7470a8a1159cbd8ff33973e",
+      "evidence_sha256": "4bd0bd6e069fddcfe1d6d48a23a1816a305ea9cec358680f018f8f81b0c4078a"
+    },
+    "autumn-cleansing-milks-6-picks": {
+      "review_id": "unified:BU002-writer-eeba868a8c9d46b8a50b34c113cd8b95",
+      "payload_sha256": "4c2d26e69e3b569d6446246f18edc61128a70a7d2f2e1025110de772938f27d9",
+      "evidence_sha256": "e8d42c7de6ead00c25a7cf66518da2ac8e8dc59a2e120a8e87f6bbc1d7a3e290"
+    },
+    "autumn-face-oils-6-picks": {
+      "review_id": "unified:BU002-writer-34e39280d3704984b273fde2aa22b595",
+      "payload_sha256": "e3a3f3baf4c096bf58e438e95d196aff5367a24f4f7117e8b5d9cdf214a555f7",
+      "evidence_sha256": "ea438269186f99cebdaff6a101c2a2a0cf8615c1b42818d57417c0013905bd08"
+    },
+    "autumn-hair-irons-6-picks": {
+      "review_id": "unified:BU002-writer-10f76a3762e143ffa006ee59df89278d",
+      "payload_sha256": "c98fce27f9207177708745001e49f2fea38f82cc007b09bc5bf8153faf51abb2",
+      "evidence_sha256": "865cdec43658a2f402110867deaa6c34c3cc1f93920bfdb64cfb9d8d311f1a95"
+    },
+    "bone-conduction-earphones-6-picks": {
+      "review_id": "unified:BU002-writer-2db2bee0dc6e4b47b3cae96da57143e7",
+      "payload_sha256": "e407bfa9a9bf7dafbee5d287129ee6afb4d8361227b0526d1a278fb196b0db27",
+      "evidence_sha256": "2d2cf9bca8b38ad786c3d5aee73eba50bad196dc1e3dc5cab88a6828a70a83e0"
+    },
+    "car-windshield-deicer-sprays-6-picks": {
+      "review_id": "unified:BU002-writer-458c0ecf749d4662b5de07d52641e875",
+      "payload_sha256": "b21ffa7b2a10f824debdd9cc496871eef3d4dcb75020ff25530d697d8a98c674",
+      "evidence_sha256": "6d1ba88d4b8fef896ddf40054558407e5e8e2b957197841557db7c78a4b14a74"
+    },
+    "ceramic-fan-heaters-6-picks": {
+      "review_id": "unified:BU002-writer-871b3dda27c7461c8174b3779e3454df",
+      "payload_sha256": "eeb4b1f037079c27539956483bde91cc7f5ed35996e0764d79f8a02ba3855a2a",
+      "evidence_sha256": "22b3ad5b71570087a464c3728d83e4de7c4476dd984175989fc4e0b177afef2e"
+    },
+    "compact-dishwashers-6-picks": {
+      "review_id": "unified:BU002-writer-a80d263123264f49aa468d2e85c072b5",
+      "payload_sha256": "ccd934d3132bdd4b1b5fcca27d647e15ce0d0292d3109b04c6abdc78841a1b25",
+      "evidence_sha256": "8d6e94a63ffb61655db6f7aa3cbe29f6441ad3db72eb4e0d17e8b1e1ade0eb61"
+    },
+    "desk-foot-warmers-6-picks": {
+      "review_id": "unified:BU002-writer-ad54f55d096246e6a214107a9e44e066",
+      "payload_sha256": "4b84c2476766f7a69c28a457abecaca62b8a7bdfc26b516aee42e7b59599a8dc",
+      "evidence_sha256": "5f630a4ecc389f91dc351bf5ecd1af2232a2793e59403d53da1c2dd32ae3d671"
+    },
+    "desktop-uninterruptible-power-supplies": {
+      "review_id": "unified:BU002-writer-45b8ef20ded34710816ae1ee2b6398cf",
+      "payload_sha256": "1783c70c694900a93feb448415b447274d355964e5c488e6facdde486f2ff2a4",
+      "evidence_sha256": "425b77514fc64c2bfe19aced1fcdd71a941b2d5347b9c87c5c746a0faca86a3d"
+    },
+    "digital-thermometers-6-picks": {
+      "review_id": "unified:BU002-writer-53314984f6f24bd396d12d524ff92965",
+      "payload_sha256": "8bc7b34522a80aabf5f5b0509f56fd907f743a9706def48dae86769e356c10f3",
+      "evidence_sha256": "f1985d7af603ee94261fd2cf429f0047a3019de703d8a35201cfd61b3bbb37d8"
+    },
+    "down-jackets-6-picks": {
+      "review_id": "unified:BU002-writer-d907747b334941bfb5d894d0aade3d77",
+      "payload_sha256": "a35b05c529a39375883fe7bbe255dfd400fa14de5000ef5321d80b38711e3140",
+      "evidence_sha256": "fdacbc77f0be495ee77bf04f2c1bdd2eb1bb53c028851131e8ed7669e307b927"
+    },
+    "e-book-readers-6-picks": {
+      "review_id": "unified:BU002-writer-c5f7a4ac9a994b4daa21224e89e13a2b",
+      "payload_sha256": "a1e1aa9ce72ddc588469ac0c1838c48ccda7eeac0d084fb74c2472feee37a811",
+      "evidence_sha256": "5c3782731fa316dbb301cb65d4a4d841cb0aa3cbc918c957a5bbe4188820e5a6"
+    },
+    "electric-cleansing-brushes-6-picks": {
+      "review_id": "unified:BU002-writer-c38bc5f7b4f34848849d2b3674f5c6db",
+      "payload_sha256": "12743e535c5916866e94d43733d6673be2b3168dba1358c13c43e5128632973d",
+      "evidence_sha256": "a458198ab51a01cbd3c99a723dacdb3dc06dfe2a758c60e411585deafba91cd1"
+    },
+    "electric-kerosene-transfer-pumps": {
+      "review_id": "unified:BU002-writer-b21b82f59eac40d0be2ee7b675cb80ff",
+      "payload_sha256": "5f96d4c6ffab212bb7ec79f9407a70535cb6e2ca2740a6c8376f473567f32d18",
+      "evidence_sha256": "b9100c666360c012ae2860548f7dbc51b1fe806e932e8932b4b5bf378238f869"
+    },
+    "electric-nasal-aspirators-6-picks": {
+      "review_id": "unified:BU002-writer-a4bad3dac6a34e74ac974a0bd4f94a58",
+      "payload_sha256": "4c7ae7cc5b09b5b2250f8812b7b44810ca61ba8315ddd9e03988295f388d5d1c",
+      "evidence_sha256": "e0a267edf5774a2dbf633db5a95c0a3889b77398033d8967c2ce03ab65595327"
+    },
+    "external-computer-optical-drives": {
+      "review_id": "unified:BU002-writer-74a68130caf3458ea6ad6a9399c8a6c1",
+      "payload_sha256": "339747dd21bb136c4658ef31559c447c15ff229e4f75223285ef30871730dc93",
+      "evidence_sha256": "4e8d251d6f720efae8102323f01f25770de62a1f2824e5433d0437af3ce9359f"
+    },
+    "facial-peeling-gels": {
+      "review_id": "unified:BU002-writer-0f9bd467540244ccbb6788c293c42a71",
+      "payload_sha256": "8ec1414ba64b6a67497f2edbdcc6cc21650533964755c8d4961a1a21c9de8700",
+      "evidence_sha256": "888180f42c0be61c3e57b7fabfed7c223ff53872c2637a65300244bf0b38aaa7"
+    },
+    "gaming-monitors-6-picks": {
+      "review_id": "unified:BU002-writer-d5e877c3ece24422b69365b6def17edd",
+      "payload_sha256": "fa4b0e62daff1cfab2a78893bc6943d63790eb55d369a26fa75b2ed19dfec60b",
+      "evidence_sha256": "58e4233676cbc48e2162cb2a09aba2c553e529c9ff5d482e261f2273f8ff49be"
+    },
+    "handheld-translation-devices": {
+      "review_id": "unified:BU002-writer-d4b3d4c728874b198f9d43a299262ede",
+      "payload_sha256": "6fd4aa412ea2c32f118e4d09bb94731e7f91cf41d3743cb7f112d7cbc956ca8f",
+      "evidence_sha256": "af644505ed9543043c1c4acd731a834342805fbc4d8e5b9c4b88003477eceaf5"
+    },
+    "heat-tech-socks-6-picks": {
+      "review_id": "unified:BU002-writer-bc1349fb1a1e4eab94459d6796a42108",
+      "payload_sha256": "3f8233928cdab1e7f58373b4308a1fd35d8052a6bf4bcb158cf9e13090059626",
+      "evidence_sha256": "4b41078c85c9d3f7a50c06144aa48ecfc9e31a21000a7144344387a77d99fe5c"
+    },
+    "holiday-makeup-gift-sets-6-picks": {
+      "review_id": "unified:BU002-writer-71fa58906e294aceb4dbabde1cb393e2",
+      "payload_sha256": "cd15985fc43c9ed36188c00e12827b6d6c0b553b48228e6a1779e268343b7864",
+      "evidence_sha256": "5773aae0f37c5cec84161c490f910ac2354378c57f8ca99d3200b5a150105b1a"
+    },
+    "home-steam-cleaners": {
+      "review_id": "unified:BU002-writer-e55c96e3c97646169c7c81d09b81bdb7",
+      "payload_sha256": "ea66077a51fcd4c04682e1f2648487afb4f9b9e874d7702a27c1e45c6e6c1427",
+      "evidence_sha256": "c29d087bc1d84cb192da25e9e2ce01e1b6e8c3161b17f8167e0f9b54e341d0fe"
+    },
+    "home-water-servers-6-picks": {
+      "review_id": "unified:BU002-writer-d17984705bc24769b17ea27fcc97ccf5",
+      "payload_sha256": "e094bae560b0345b773ffc9f30b117f0c0b11d05f2551299fe312c9cbebbcc2f",
+      "evidence_sha256": "8f1e498389f59fdf80589c9533d31b534d04df2a04dd832fca83395ca6b7038b"
+    },
+    "knit-flat-drying-nets-6-picks": {
+      "review_id": "unified:BU002-writer-4e22e945b79a4e1291417a2c6e882bfd",
+      "payload_sha256": "e89ba860b2dc269904ee88ccf0d30997cb1c6e287ad62f614aefb8891075859d",
+      "evidence_sha256": "b73a85d13156d0316f78a18a231c1016254c8d2baa7e78e1c1b9161d225b6f29"
+    },
+    "leg-warmers-6-picks": {
+      "review_id": "unified:BU002-writer-d3131424c9574ab9afea8c541ae098a7",
+      "payload_sha256": "b8f96566c43e7378dc0bb820e6e593f8873a2d94552158ea0a21a8b6e757b08c",
+      "evidence_sha256": "3a57192c54f8847459f72e040e6ccb238c94073a53d2a842a58049f6347702e4"
+    },
+    "medicated-hand-soaps-6-picks": {
+      "review_id": "unified:BU002-writer-d9afd15e234f40d299e1e1a969816d8c",
+      "payload_sha256": "befb64a8a3755c0bb6b649f0f8664d038c6ae9b8eeb5067c0d23304f613fe07a",
+      "evidence_sha256": "8ed455ab5c62055e5c77257204101d29b5018c7e3526df5e8295faa5fa26e051"
+    },
+    "mens-hair-growth-tonics-6-picks": {
+      "review_id": "unified:BU002-writer-1a5f866fc32f48f49ad94f5bcc437007",
+      "payload_sha256": "978563b19b43e32bd6e0950691486e3508d5bdd2eb96b221e5c974c5ca0e6b6b",
+      "evidence_sha256": "6d2cce5885e5e8b9df2dab9db7a90b3ebf1cdc7e6617e36fa0d94d76bb98062d"
+    },
+    "microwave-ovens-6-picks": {
+      "review_id": "unified:BU002-writer-fd65dbf1e2134fde8d6fcec4aae39fdc",
+      "payload_sha256": "66c043ab45942bb673ecafddbb5e02c1a165727b8fe609b87d7998b2a480340a",
+      "evidence_sha256": "c28cd9913da73a017519ad1d62deedbd0f1da70311566c7cf44c024d7edf1f1b"
+    },
+    "mouthwash-oral-care-6-picks": {
+      "review_id": "unified:BU002-writer-efa464b40c374eb5a98bb038d1e21870",
+      "payload_sha256": "303b92239fa43e7d451fc33906f608b3720bcaac518f38d14f71979197252ff1",
+      "evidence_sha256": "399cf9dcfc7ad1c05effadeae7ea507ec0da817b5ddf17493caf12d6ffe1d614"
+    },
+    "nail-polish-removers": {
+      "review_id": "unified:BU002-writer-8f374ba77c0d49638c047544b2d9e1af",
+      "payload_sha256": "b3b679d0504e665784d94da3cd606dc697ca85826b2d8f9a389ae94084a16a20",
+      "evidence_sha256": "8c328dd23db93cec0543efeafaff7b075d24d0fa7ec86edca72c10a81e8038bd"
+    },
+    "new-year-cards-6-picks": {
+      "review_id": "unified:BU002-writer-344dba5813994dacaafa840e8597c9a7",
+      "payload_sha256": "e74f99033ce80bd4c98505c802f822b24458c9e1942ad14d37eb92607fa32276",
+      "evidence_sha256": "4986c001cf3305061d5fb44dee43e89ef6f030bc1f57b94bb0a4f12e37c8a27c"
+    },
+    "niacinamide-serums-6-picks": {
+      "review_id": "unified:BU002-writer-2d4d8a4b82744375a6ef7125cee7d594",
+      "payload_sha256": "f23970397a3a732f0f194e0630c97e7a6f89df732e621729685593922cec72ce",
+      "evidence_sha256": "41ecba651baa259ec21f209e9de89cbfe477f2588abf1d910584710015977bc1"
+    },
+    "non-metal-tire-chains-6-picks": {
+      "review_id": "unified:BU002-writer-1948bfdbb2db4b998986d46d934130a8",
+      "payload_sha256": "23a9236cf1e8410a169798f5d2f06cfba659368725aae3ca293204fab42fbf8d",
+      "evidence_sha256": "56d287cb0ccc44f285784eed8283679fa35417a68affec2b6287ad59508c86c0"
+    },
+    "osechi-jubako-boxes-6-picks": {
+      "review_id": "unified:BU002-writer-c13b991518944a2aad07c6136b779645",
+      "payload_sha256": "a889dc3e081779d6e4a02cafdec995a7f21195db822b9916192256c78efae9a8",
+      "evidence_sha256": "92b77e3d3e408158f4973031af4075468511c73a67ecf1234f96d494fab074e3"
+    },
+    "overnight-sleeping-masks-6-picks": {
+      "review_id": "unified:BU002-writer-af4d7a3b4e4b4d8a854f9bc20f58b40c",
+      "payload_sha256": "4d59d3650de451a7e696bb6f0b0eb3b0d3866dfb9858a79e12cc162c14445bd5",
+      "evidence_sha256": "97ced05a9cfdbb9b205214331b6632fbab7b4fd0cc6c5d38b037ed470cd56ad4"
+    },
+    "oxygen-based-laundry-bleaches": {
+      "review_id": "unified:BU002-writer-0035e851dd9e4a01a90142a7952ec721",
+      "payload_sha256": "f413347d4eb3926cc4ddf9ea5389bd72513d62394de33828344ab80a8b325ab1",
+      "evidence_sha256": "a4a66b8542b5a2cb8b20eb9d14a346d81a132e7b55d4ef5eacfe9d1e6db0633e"
+    },
+    "pet-heating-beds-6-picks": {
+      "review_id": "unified:BU002-writer-c0770b2f2faa4bdbafaf770d1d5b390f",
+      "payload_sha256": "31f3575363e0e78eeb50051f5898a9d748d767bfb9139caa3d816be612b41dfc",
+      "evidence_sha256": "85269f0c6569bbed84a9dbea89f6570257b2e3a442c6474f19cd7ec20608e548"
+    },
+    "pore-care-nose-strips-6-picks": {
+      "review_id": "unified:BU002-writer-8744788c900c4ebda7e40351f9356adb",
+      "payload_sha256": "491d9b05dc9ef11802766fdc28d4b66066cc7f275c9bbef81a40f2cf6249868e",
+      "evidence_sha256": "9c12404e15de3417db783267a9872065ec920045246dd4efec8004c430488bac"
+    },
+    "portable-gas-stoves-6-picks": {
+      "review_id": "unified:BU002-writer-ca38c244e9164a4a96e592533dfed301",
+      "payload_sha256": "d20f61dd97b3d1a11a85f3cb1d4f26434b6566c6cefe20b2888e6b3c38457801",
+      "evidence_sha256": "270d42c3b3d2409b6746c96926a7801d5ae885eff017de70b33e09a25e63502b"
+    },
+    "ready-made-hair-toppers": {
+      "review_id": "unified:BU002-writer-590ad0cc4835447b90081015f66a79d2",
+      "payload_sha256": "993c0721ca6357c93818228f92ca3b243c0fad54cadd637025da001691388c4c",
+      "evidence_sha256": "c4ef3472b3a16d8e5858bf4688fc068bfc7fd362daa04d886096f155393e592f"
+    },
+    "rechargeable-indoor-motion-sensor-lights": {
+      "review_id": "unified:BU002-writer-a36c7bf13bad4154ab18135ce86b4d39",
+      "payload_sha256": "c562b1eae1b3e434ac09dac46c77df8d462e33c72ef2ce811bc64da883cd3363",
+      "evidence_sha256": "e72c4e56d8044a35c129e0a5c7500e633ae9ddaa516b7d72d1e06a915352d599"
+    },
+    "self-gel-nail-kits-6-picks": {
+      "review_id": "unified:BU002-writer-8521682aad424576bbb67b1f53236665",
+      "payload_sha256": "a46b82156260453010bf0a865f61dde2f5cf0ae7d28902c2833c41b9e5d086f9",
+      "evidence_sha256": "2d048d0cb1002e00f2e92eedcac9110a00dabd6d2e65fb79e269bb70880a1447"
+    },
+    "serum-foundations-6-picks": {
+      "review_id": "unified:BU002-writer-58913118629248b4aba04a2d0a98fcf1",
+      "payload_sha256": "4a081bba34329795919c1e50ab9ed1bb60d65405ffd1520cc8dc73cb15c91ba4",
+      "evidence_sha256": "1eb8d1791f5dacb720ccd166092bdebc3f3837e3485626ec43addf7241231ce5"
+    },
+    "shopping-carry-carts": {
+      "review_id": "unified:BU002-writer-2856fda3bbe94a5899bd6ef53878a691",
+      "payload_sha256": "b07c1e1a0eef063d269e4248a7315a472d217569c4ec2ea2cb77a18a682a8a03",
+      "evidence_sha256": "22255cc6b4bd0677176185cb887fd61aaf8637b4abf19fef79efea837f660d3c"
+    },
+    "smart-locks-6-picks": {
+      "review_id": "unified:BU002-writer-5224953e54bb47b19bc175563f86233c",
+      "payload_sha256": "029142179d13e3672c59a7d9a245f1167d04972bda4e361ba1b0ab618838923d",
+      "evidence_sha256": "ca676f110c94128b7fc32b19b4b497d5fcee85cb89f517a684c2a156223a6cf3"
+    },
+    "smart-rings-6-picks": {
+      "review_id": "unified:BU002-writer-b8597df83f5d47ab9d8f2454a3902e9e",
+      "payload_sha256": "327760b091f0d75443aa73f05aed1f7375f31c9bf32fccca5f6211bd9f528936",
+      "evidence_sha256": "aca5382aad5578f847fde08fb7d8816a7c9390fb1811d65e823538415dc65086"
+    },
+    "smart-speakers-6-picks": {
+      "review_id": "unified:BU002-writer-3427ac99430c4070a8754cb3ae20612a",
+      "payload_sha256": "216aa1ce613406ce715d155c5bd8322f9bc9894914efc8e0c0742ce98e6e588b",
+      "evidence_sha256": "53b71e867db60d3aa7d5a53391b7932aa9a8c433fb4eb12a3460c1d506fd6aba"
+    },
+    "streaming-media-players-6-picks": {
+      "review_id": "unified:BU002-writer-de437e2aec804a3a8e9ce90edd3250f1",
+      "payload_sha256": "5f4e158add56e1ab33f7b337b8d4125a7f0855784a5ed65e9a3dcb67b972c377",
+      "evidence_sha256": "bb1f9310c72f10c787c3545610a352301a70f3dbb22bd2181713a2d73292b1a9"
+    },
+    "sweet-potato-makers-6-picks": {
+      "review_id": "unified:BU002-writer-8cc12c2b38a94151beb529f0bd623e8b",
+      "payload_sha256": "eb3a9154428f6a0caff786803b7daf8a13d8deedff26a0951d5e6168e4e9e50c",
+      "evidence_sha256": "5daa74b79be0fb5f2b60adc90e9f72f53c39ea4642141e1db1dd6e4a2aa30cf3"
+    },
+    "thermal-innerwear-6-picks": {
+      "review_id": "unified:BU002-writer-bbf221ab0d854f0e8a5c2732de735847",
+      "payload_sha256": "d4d7862a6e992a410f22ddba5bc0ada71ecf0ddfb232bdfad4a5319038f93c5d",
+      "evidence_sha256": "2b76086889a26cbebd579703a1778384bebdc9c871bef7c2675a03269c0d8747"
+    },
+    "usb-desktop-humidifiers-6-picks": {
+      "review_id": "unified:BU002-writer-ff09462e42e24c3c8dedb30a5774eed8",
+      "payload_sha256": "4bd39924863def8056c95fa32b400660eea4ca2fbb64195abd05e0f334119725",
+      "evidence_sha256": "f446017c924a78e3e2498d00b9a32cf3fad4c76a701b80c5654a1f8917daa289"
+    },
+    "warm-knit-gloves-6-picks": {
+      "review_id": "unified:BU002-writer-d9f5faa8f15040ac8752ba1b0c3e1b7b",
+      "payload_sha256": "9426b85a7b790c6ecbe5f1e24b61a6eca69b315ac1d9954ce87468d6f269eaa1",
+      "evidence_sha256": "7141d2d8f085a18e54bdbc057dd1bb791901095be03e37e95c739f393c609cdf"
+    },
+    "window-condensation-absorbers-6-picks": {
+      "review_id": "unified:BU002-writer-4267c369080b410abdb45eb8ad2274bd",
+      "payload_sha256": "d95c93f1e99e9d3c23c3601651faf0bbf288c2b3a7a9ce1285bec4e85dcb9967",
+      "evidence_sha256": "b239d478cc92e11bf09e5fffcbe3ab6ad90aa9a84e4f07d0f9a78009682a7f87"
+    },
+    "winter-beanies-ear-muffs-6-picks": {
+      "review_id": "unified:BU002-writer-4d74ddf525fc4d61a15ba4e97ea035c5",
+      "payload_sha256": "9b6ebd9319e06b1743832fa4c3992f5a338cc7e121c5b24c477af547c75906f3",
+      "evidence_sha256": "0d56a01541f908139b53a448b6b310c65282bc647d5a95325f2dbffdacd2040d"
+    },
+    "winter-scarves-mufflers-6-picks": {
+      "review_id": "unified:BU002-writer-a1084d1b5cae4da5a4db0bc3a89ed7f0",
+      "payload_sha256": "d4771a5bd7942708281e3399c7e8ad279dbd0c5d2abc8e3833c4e698326a6a6d",
+      "evidence_sha256": "34d320e7d8abb0072d71da79fffc1c12b30713ce6910e6645ea0818163e9ac61"
+    },
+    "womens-hair-growth-serums-6-picks": {
+      "review_id": "unified:BU002-writer-af87d929023f4428a37490793be88954",
+      "payload_sha256": "7843f96539e952c7bcfbd0f56e53b87ff876abc026e6044430f82341a3f89ef8",
+      "evidence_sha256": "93525320bcc5674b4a05e1e634d6f4eed007445eed850c17de8ea0048bb66985"
+    }
+  }
+}
