@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "CEO Sentinel_a3c877bb6d748191b881ae8ebe6bcd08 and Sentinel_24d31ac1b5fc8191bb3d8a0297d6de54; approved #422 provides repair staging method",
+  "instruction": "既公開Sellemy復旧記事の一覧と承認済み本文を一致させる。復旧対象記事の掲載関連だけを修正する。",
+  "implementer": "COO direct, no Codex development",
+  "canonical_refs": [
+    "Sellemy 20 Operating Model",
+    "Sellemy 30 / 55"
+  ],
+  "allowed_paths": [
+    "json/products.json",
+    "products.html",
+    "change-contracts/bu002-legacy-product-catalog-backfill-20261205.json",
+    "tests/test_legacy_product_catalog_backfill_20261205.py"
+  ],
+  "preserved_rules": [
+    "Only the published recovery article associations are replaced. All other rows, all approved articles, all URLs, shared data, SQLite and runtime remain untouched.",
+    "Preserve the existing CEO review and deployment rules. Do not merge outside the existing formal approval."
+  ],
+  "acceptance_tests": [
+    "tests/test_legacy_product_catalog_backfill_20261205.py"
+  ]
+}
