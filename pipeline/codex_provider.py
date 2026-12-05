@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import fcntl
+from contextvars import ContextVar
 import json
 import os
 import re
@@ -12,6 +13,68 @@ import time
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
+
+
+# Scope is active only for BU-002 Purpose inference; Core/Short continue their
+# existing invocation until their respective independently approved cutovers.
+_PURPOSE_ISOLATION_HOME: ContextVar[Path | None] = ContextVar('purpose_codex_home', default=None)
+_PURPOSE_SURFACES = frozenset({
+    'bu-codex-sellemy-purpose-semantic',
+    'bu-codex-sellemy-purpose-qa',
+})
+_PURPOSE_CONFIG = "[mcp_servers]\n"  # Explicit empty MCP set: never inherit desktop config.
+
+
+def _purpose_codex_home(root: Path, surface_key: str, thread_id: str, *,
+                        account_home: Path | None = None) -> Path:
+    if surface_key not in _PURPOSE_SURFACES:
+        raise CodexProviderError('Purpose Codex surface is not allowlisted')
+    account_home = Path(account_home or (Path.home() / '.codex')).resolve()
+    auth = account_home / 'auth.json'
+    if not auth.is_file():
+        raise CodexProviderError('existing Codex account authentication is unavailable')
+    home = root / '.runtime' / 'purpose-codex-homes' / surface_key
+    home.mkdir(mode=0o700, parents=True, exist_ok=True)
+    config = home / 'config.toml'
+    if config.exists() and config.read_text() != _PURPOSE_CONFIG:
+        raise CodexProviderError('Purpose Codex configuration drift detected')
+    if not config.exists():
+        config.write_text(_PURPOSE_CONFIG)
+        config.chmod(0o600)
+    link = home / 'auth.json'
+    if link.is_symlink():
+        if link.resolve() != auth:
+            raise CodexProviderError('Purpose Codex account binding differs from existing account')
+    elif link.exists():
+        raise CodexProviderError('unexpected local Purpose Codex credential file')
+    else:
+        link.symlink_to(auth)  # Credential remains owned by the existing account.
+    # Preserve the exact canonical thread without inheriting the global session
+    # directory. Existing rollout is copied once; new turns stay role-local.
+    state_path, _ = _runtime_paths(root, surface_key)
+    previous = _read_state(state_path).get('session_id')
+    sessions_to_keep = {thread_id}
+    if isinstance(previous, str) and previous:
+        sessions_to_keep.add(previous)
+    for session_id in sessions_to_keep:
+        existing = list((home / 'sessions').glob('**/*' + session_id + '*.jsonl'))
+        if existing:
+            continue
+        legacy = list((account_home / 'sessions').glob('**/*' + session_id + '*.jsonl'))
+        for file in legacy:
+            rel = file.relative_to(account_home / 'sessions')
+            target = home / 'sessions' / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(file, target)
+    return home
+
+
+def _codex_env() -> dict[str, str]:
+    env = dict(os.environ)
+    home = _PURPOSE_ISOLATION_HOME.get()
+    if home is not None:
+        env['CODEX_HOME'] = str(home)
+    return env
 
 
 class CodexProviderError(RuntimeError):
@@ -404,7 +467,7 @@ def _archive_context(root: Path, surface_key: str, session_id: str, binding: dic
         shutil.copy2(state_path, archive / state_path.name)
     if brief_path.exists():
         shutil.copy2(brief_path, archive / brief_path.name)
-    sessions = sorted((Path.home() / '.codex' / 'sessions').glob(f'**/*{session_id}.jsonl'))
+    sessions = sorted(((_PURPOSE_ISOLATION_HOME.get() or (Path.home() / '.codex')) / 'sessions').glob(f'**/*{session_id}.jsonl'))
     copied = []
     for index, path in enumerate(sessions, 1):
         target = archive / f'session-{index:02d}-{path.name}'
@@ -438,7 +501,7 @@ def _start_compacted_thread(command: tuple[str, ...], model: str, root: Path,
     try:
         completed = subprocess.run(
             args, input=prompt, text=True, capture_output=True, timeout=timeout,
-            check=False, cwd=str(root),
+            check=False, cwd=str(root), env=_codex_env(),
         )
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise CodexCompactionBootstrapError(f'Codex compact thread creation failed: {type(exc).__name__}') from exc
@@ -652,13 +715,13 @@ def _write_state(path: Path, value: dict) -> None:
 def _run(command: list[str], *, prompt: str, timeout: int, cwd: Path) -> subprocess.CompletedProcess:
     try:
         return subprocess.run(command, input=prompt, text=True, capture_output=True,
-                              timeout=timeout, check=False, cwd=str(cwd))
+                              timeout=timeout, check=False, cwd=str(cwd), env=_codex_env())
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise CodexProviderError(f'Codex invocation failed: {type(exc).__name__}') from exc
 
 
 def _session_file(thread_id: str) -> Path | None:
-    root = Path.home() / '.codex' / 'sessions'
+    root = (_PURPOSE_ISOLATION_HOME.get() or (Path.home() / '.codex')) / 'sessions'
     files = list(root.glob(f'**/*{thread_id}*.jsonl'))
     return max(files, key=lambda path: path.stat().st_mtime) if files else None
 
@@ -768,7 +831,7 @@ def _queue_turn(command: tuple[str, ...], model: str, thread_id: str, root: Path
             '--model', model, '--config', f'model_reasoning_effort={effort}', thread_id, '-']
     try:
         completed = subprocess.run(args, input=prompt, text=True, capture_output=True,
-                                   timeout=timeout, check=False, cwd=str(root))
+                                   timeout=timeout, check=False, cwd=str(root), env=_codex_env())
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise CodexProviderError(f'Codex resume invocation failed: {type(exc).__name__}') from exc
     if completed.returncode:
@@ -780,7 +843,7 @@ def _queue_turn(command: tuple[str, ...], model: str, thread_id: str, root: Path
                           '--model', model, '--config', f'model_reasoning_effort={effort}', '--cd', str(root)]
             try:
                 queued = subprocess.run(queue_args, text=True, capture_output=True, timeout=30,
-                                        check=False, cwd=str(root))
+                                        check=False, cwd=str(root), env=_codex_env())
             except (OSError, subprocess.TimeoutExpired) as exc:
                 raise CodexProviderError(f'Codex queue invocation failed: {type(exc).__name__}') from exc
             if queued.returncode:
@@ -929,7 +992,7 @@ def generate_isolated(command: tuple[str, ...], model: str, schema: dict, prompt
                    'reasoning_effort': effort, 'brief_path': str(brief_path), **usage}
 
 
-def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
+def _generate_persistent_inner(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
                         timeout: int, root: Path, surface_key: str = 'bu-codex-sellemy',
                         max_turns: int | None = None, stage: str = '', usage_key: str = '') -> tuple[dict, dict]:
     """Generate on the Codex thread currently bound to a canonical BU-002 Member.
@@ -1010,6 +1073,25 @@ def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prom
         'context_state': context_state, **usage,
     }
 
+
+
+def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
+                        timeout: int, root: Path, surface_key: str = 'bu-codex-sellemy',
+                        max_turns: int | None = None, stage: str = '', usage_key: str = '') -> tuple[dict, dict]:
+    """Bind every Purpose subprocess and rollout lookup to one isolated Role home."""
+    if surface_key not in _PURPOSE_SURFACES:
+        return _generate_persistent_inner(command, model, schema, prompt, timeout=timeout,
+                                          root=root, surface_key=surface_key,
+                                          max_turns=max_turns, stage=stage, usage_key=usage_key)
+    binding = _member_binding(surface_key)
+    home = _purpose_codex_home(Path(root).resolve(), surface_key, binding['current_url'])
+    token = _PURPOSE_ISOLATION_HOME.set(home)
+    try:
+        return _generate_persistent_inner(command, model, schema, prompt, timeout=timeout,
+                                          root=root, surface_key=surface_key,
+                                          max_turns=max_turns, stage=stage, usage_key=usage_key)
+    finally:
+        _PURPOSE_ISOLATION_HOME.reset(token)
 
 def generate(command: tuple[str, ...], model: str, schema: dict, prompt: str, *, timeout: int) -> dict:
     """Legacy stateless helper retained for tests/other callers."""
