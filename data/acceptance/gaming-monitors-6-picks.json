@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "58e4233676cbc48e2162cb2a09aba2c553e529c9ff5d482e261f2273f8ff49be",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 28976,
+    "member_binding_revision": 4,
+    "output_tokens": 1118,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 202,
+    "reused_product_qa": true,
+    "session_id": "01a24441-a972-7352-ba08-ae6e0008e025",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fa4b0e62daff1cfab2a78893bc6943d63790eb55d369a26fa75b2ed19dfec60b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「27インチゲーミングモニター WQHD」と型番「H27T22C-3」があり、定番候補として画面サイズや解像度を紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「ゲーミングモニター 23.8インチ FHD 240Hz」と型番「EX-GD243UDB」があり、p3・p4とも型番と主要仕様が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "console_pc_switching",
+            "quote": "映像入力端子 | HDMI（HDCP 2.2）×2、DisplayPort（HDCP 2.2）×1"
+          }
+        ],
+        "reason": "型番「EX-GDU271JAD」のゲーミングモニター。メーカー資料に映像入力端子が明記され、ゲーム機とPCの接続先を分ける切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "console_pc_switching",
+            "quote": "HDMI×2/DisplayPort×1"
+          }
+        ],
+        "reason": "掲載タイトルに型番「EX-GCU271HXAB」と「HDMI×2/DisplayPort×1」が明記され、複数機器を接続する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "laptop_desk_sharing",
+            "quote": "ご使用の端末のCポートは映像出力（DP ALT MODE）に対応していれば、付属のType-C to Type-Cケーブルで、モニターへの映像転送を実現できます。その上、パススルー充電も対応でき、接続するデバイスに最大65ｗ急速充電も可能！"
+          }
+        ],
+        "reason": "掲載タイトルに型番「HG-245HCW」があり、掲載情報にはUSB Type-C映像入力と最大65W給電が記載されている。対応するノートPCと机を共用する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "laptop_desk_sharing",
+            "quote": "1 x USB Type-C 5Gbpsアップストリーム ポート（DisplayPort 1.4 Altモード、最大65Wの電源供給）\n1 x HDMI(HDCP1.4)（2560 x 1440 144Hz、VRRまで対応、HDMI2.1(TMDS)規格準拠）"
+          }
+        ],
+        "reason": "型番「S2725DC」のモニター。掲載情報には144HzとAMD FreeSyncが記載され、メーカー資料にはUSB-C映像入力・最大65W給電とHDMI入力が明記されている。ゲーム機と対応ノートPCで画面を共用する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもゲーミング用途に関係するモニターとして識別でき、各紹介切り口に2商品ずつ割り当てられている。同一商品の色・販売形態違いと示す根拠はない。各商品の紹介には、提示された掲載情報と一部のメーカー情報で足りる。記事本文がないため、記事に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
