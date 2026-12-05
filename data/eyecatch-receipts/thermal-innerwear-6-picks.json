@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-thermal-innerwear-6-picks-29bb0a285d3ccb6d",
-  "request_sha256": "29bb0a285d3ccb6d6d20e308b33bbe6b58179eeeec885ae7498907233b4f17c8",
-  "image_sha256": "97473555f10ac5eb0d0c738a74f18c767d4276a10cee75f589c9d1faa6691711",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:52:24.572566+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-27T18:10:35.332823+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "42e8bce19b36d750f59988aae45931612c66f296eb2245c8b07f6984f3015962",
+  "member_binding_revision": 77,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-49-23-01a24489-13cf-7fd2-8d05-d08bfbaa86c6.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 97,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:52:24.573737+00:00",
+  "summary": "冬の通勤前、仕事着の下に着るインナーの襟元と袖口を整える生活シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24489-13cf-7fd2-8d05-d08bfbaa86c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 159232,
+    "input_tokens": 165329,
+    "output_tokens": 720,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 166049,
+    "uncached_input_tokens": 6097
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "42e8bce19b36d750f59988aae45931612c66f296eb2245c8b07f6984f3015962",
+    "model": "gpt-6-sol",
+    "reason": "冬の通勤向けインナーを着用している様子で、手や腕に明らかな異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
