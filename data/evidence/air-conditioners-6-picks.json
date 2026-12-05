@@ -1,198 +1,431 @@
 {
-  "slug": "air-conditioners-6-picks",
-  "category": "gadget",
-  "canonical_url": "https://www.sellemy.jp/article/gadget/air-conditioners-6-picks.html",
-  "eyecatch_image": "https://www.sellemy.jp/img/air-conditioners-6-picks/air-conditioners-6-picks.png",
   "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/air-conditioners-6-picks.html",
+  "category": "gadget",
   "comparison_axes": [
     {
-      "id": "room_size",
-      "label": "適用畳数・冷暖房能力",
+      "id": "space_check",
       "keywords": [
-        "畳数",
-        "能力",
-        "冷房",
-        "暖房"
+        "室内機",
+        "高さ",
+        "幅"
+      ],
+      "label": "窓まわりの寸法を先に見る"
+    },
+    {
+      "id": "inside_care",
+      "keywords": [
+        "熱交換器",
+        "内部乾燥"
+      ],
+      "label": "内側を洗うか乾かすかを見る"
+    },
+    {
+      "id": "power_check",
+      "keywords": [
+        "単相100V",
+        "既存コンセント"
+      ],
+      "label": "買い替え前に電源条件を見る"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/air-conditioners-6-picks/air-conditioners-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "4bd0bd6e069fddcfe1d6d48a23a1816a305ea9cec358680f018f8f81b0c4078a",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25303,
+      "member_binding_revision": 4,
+      "output_tokens": 1026,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 151,
+      "session_id": "01a24455-427b-7471-9ba4-9a0b19b32a57",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "space_check",
+              "quote": "室内機 : AS-C226T-W。室外機 : AO-C226T。横幅728mm×高さ250mmのコンパクトモデル。"
+            }
+          ],
+          "reason": "メーカー資料が室内機AS-C226T-Wと寸法を示しており、設置場所の寸法から探す切り口に合う。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "space_check",
+              "quote": "形名 室内機 AY-U22DH 室外機 AU-U22DHY。室内機の幅：795 mm、高さ：252 mm。"
+            }
+          ],
+          "reason": "メーカーの寸法図がAY-U22DHの室内機寸法を示しており、窓まわりの高さと幅を考える候補として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "inside_care",
+              "quote": "水内部クリーン（結露水洗浄）。冷房運転で発生させた結露水を利用して熱交換器の汚れを洗浄。"
+            }
+          ],
+          "reason": "メーカー資料がS225ATES-Wを識別し、熱交換器を結露水で洗浄する機能を示している。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "inside_care",
+              "quote": "RAS-AJ2225S。室外機 RAC-AJ2225S。冷房・除湿運転後に、自動で約2時間の送風運転を行い、室内機内部の水分を乾燥させます。"
+            }
+          ],
+          "reason": "メーカー資料がRAS-AJ2225Sを識別し、冷房・除湿後に室内機内部を送風で乾燥させる機能を示している。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "power_check",
+              "quote": "MSZ-GV2225 冷暖房とも主に6畳。室内機寸法 H295×W799×D225(据付後230)mm。単相100Ｖ/15A。"
+            }
+          ],
+          "reason": "メーカー資料がMSZ-GV2225の単相100V・15A仕様を示しており、買い替え時に電源条件を見る切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "power_check",
+              "quote": "CS-225DFL。電源 単相100V。冷房 6～9畳、暖房 5～6畳。すぐでる冷房。"
+            }
+          ],
+          "reason": "メーカー資料がCS-225DFLの単相100V仕様を示しており、買い替え前に電源条件を考える候補として紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "提示された6商品はそれぞれ異なる機種として識別でき、エアコンの購入意図と担当する紹介切り口に合う。各商品の紹介に必要な事実も提示された資料で裏付けられる。記事本文は未提出のため、記事に関する項目は判定対象外としてfalseにした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "ノクリア nocria エアコン 2026年 Cシリーズ AS-C226T-W 主に6畳用・100V",
+      "asin": "B0GTPGCS1Z",
+      "brand": "ゼネラル",
+      "discovery_axis_id": "space_check",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71GGtNFxNEL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0GTPGCS1Z",
+      "provisional": false,
+      "rating": null,
+      "ref": "p1",
+      "review_count": null,
+      "search_key": "ゼネラル ノクリア AS-C226T-W",
+      "selection_reason": "室内機は幅728mm、高さ250mmです。窓の上に横幅を取りにくい部屋なら、候補に入れやすい寸法です。ただし、本体が収まるだけでは設置できるとは限りません。必要な周囲の空間も含めて、販売店や施工業者に確認してください。",
+      "sources": [
+        {
+          "brand": "ゼネラル",
+          "excerpt": "室内機 : AS-C226T-W。室外機 : AO-C226T。横幅728mm×高さ250mmのコンパクトモデル。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ノクリア Cシリーズ AS-C226T",
+          "url": "https://www.generalww.com/jp/products/aircon/2026/lineup/nocria-c/asc226t.html",
+          "verified": true
+        },
+        {
+          "brand": "ゼネラル",
+          "excerpt": "Nocria Air Conditioner 2026 C-Series AS-C226T-W [Mainly for 6 tatami mats, 100 V] Shipping Only, No Installation\nBrand nocria Capacity 9 Kilograms Cooling Power 2.2 Kilowatts Product Dimensions 28.5D x 72.8W x 25H cm Color white\nAbout this item 2026 C Series Features: Eliminates mold and mildew buildup, heat exchanger heat disinfection (note 1) Compact model with a width of 728 mm × height of 250 mm - Gentle on the body 2-Way dehumidification (Soft Cool, Moderate) Specifications for AS-C226T-W 　 　[Cooling] 　 Room Size: 106.7-160.1 ft²(10.0-15.0 m²), Cooling Power: 2.2kW (0.8-2.8kW), Power Consumption: 595W (140-870W) 　 　[Heating] 　 Room Size: 88.96-106.7 ft²(8.0-10.0 m²), Capacity: 2.2kW (0.8-4.1kW), Power Consumption: 480W (120-1,345W) 【Indoor unit】 Height: 250 mm, Width: 728 mm, Depth: 285 mm, Weight: 9.0 kg. 【Outdoor unit】 Height: 541 mm, Width: 663 mm, Depth: 290 mm, Weight: 20 kg Set Contents: Indoor Unit, Outdoor Unit, Remote Control › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Nocria Air Conditioner 2026 C-Series AS-C226T-W [Mainly for 6 tatami mats, 100 V] Shipping Only, No Installation",
+          "url": "https://www.amazon.co.jp/dp/B0GTPGCS1Z?th=1",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "energy_efficiency",
-      "label": "省エネ性能・電気代",
-      "keywords": [
-        "省エネ",
-        "APF",
-        "電気代"
+      "amazon_title": "シャープ(SHARP) エアコン 6畳 AY-U22DH-W 2026年 DHシリーズ",
+      "asin": "B0H6271N41",
+      "brand": "シャープ",
+      "discovery_axis_id": "space_check",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51Pz5rHlsKL._AC_SL1000_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0H6271N41",
+      "provisional": false,
+      "rating": null,
+      "ref": "p2",
+      "review_count": null,
+      "search_key": "シャープ AY-U22DH-W",
+      "selection_reason": "室内機は幅795mm、高さ252mm。横幅には余裕があり、窓やカーテンレールの上に確保できる高さが気になる部屋で検討したい機種です。室外機はAU-U22DHY。置き場所は室内機とは分けて確認しましょう。",
+      "sources": [
+        {
+          "brand": "シャープ",
+          "excerpt": "形名 室内機 AY-U22DH 室外機 AU-U22DHY。室内機の幅：795 mm、高さ：252 mm。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "シャープ AY-U22DH 仕様書・外形寸法図",
+          "url": "https://jp.sharp/restricted/support/manual/air_con/size_ayu22_40dh.pdf",
+          "verified": true
+        },
+        {
+          "brand": "シャープ",
+          "excerpt": "Sharp AY-U22DH-W Air Conditioner 2026 DH Series\nBrand Sharp Capacity 29 Kilograms Product Dimensions 23.3D x 79.5W x 25.2H cm Color Delivery only/White Voltage 100 Volts\nAbout this item Plasmacluster Blower Operation: Plasmacluster ions spread into the room by airflow. Can be used year-round, even during off-season without heating or cooling Plasmacluster's main effects - Deodorizes attached cigarette smell*2 - Disinfects floating mold bacteria*3 - Suppresses floating bacteria*4* - Suppresses floating viruses*5* *Demonstrated effectiveness using either a Plasmacluster air conditioner or a Plasmacluster ion generator. *Effective approximately 38 minutes to approximately 635 minutes later. The results are based on tests in a sealed test chamber of approximately 6 to 10 tatami mats and are not the results of tests in actual use environments. Effectiveness may vary depending on the usage conditions, method of use, and individual differences. *Floating bacteria and floating viruses refer to the experimental effects using a Plasmacluster ion generator and are not the results of tests using an air conditioner Cleans the Interior of the Air Conditioner. During cooling and dehumidification, condensed water loosens the dirt on the heat exchanger, making it easier to wash away Equipped with 'Cut Timer' function. Simply press the 'Cut' button to easily set the cut timer (0.5~24 hours setting possible). *The number in the technology mark is a guideline for the average number of ions per 1cm3, measured at the center of a room (1.2m above the floor) with plasma cluster application area in the maximum airflow operation mode when the product is installed on the wall › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Sharp AY-U22DH-W Air Conditioner 2026 DH Series",
+          "url": "https://www.amazon.co.jp/dp/B0H6271N41?th=1",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "air_quality",
-      "label": "空気清浄・気流制御機能",
-      "keywords": [
-        "自動掃除",
-        "空気清浄",
-        "気流"
+      "amazon_title": "ダイキン エアコン 6畳 S225ATES-W 2025年 ホワイト Eシリーズ",
+      "asin": "B0F9DR7L9Y",
+      "brand": "ダイキン",
+      "discovery_axis_id": "inside_care",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41ndox3f3FL._AC_SL1368_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0F9DR7L9Y",
+      "provisional": false,
+      "rating": null,
+      "ref": "p3",
+      "review_count": null,
+      "search_key": "ダイキン S225ATES-W",
+      "selection_reason": "結露水を使って熱交換器を洗浄する「水内部クリーン」がある機種です。冷房をよく使う部屋で、熱交換器を洗浄する機能がほしい方に。洗浄の対象は熱交換器で、フィルターの手入れまで任せられるという意味ではありません。",
+      "sources": [
+        {
+          "brand": "ダイキン",
+          "excerpt": "機種名（総称） S225ATES-W。室内機 F225ATES-W、室外機 R225AES。単100V 15A。暖房 5～6畳、冷房 6～9畳。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ダイキン Eシリーズ S225ATES-W 仕様",
+          "url": "https://www.ac.daikin.co.jp/kabekake/2025/products/e_series/spec",
+          "verified": true
+        },
+        {
+          "brand": "ダイキン",
+          "excerpt": "Daikin S225ATES-W Air Conditioner, 2025, White, E Series\nBrand DAIKIN Special Feature 【主な機能】　●結露水を利用した水で、熱交換器の汚れを洗浄。「水内部クリーン（結露水洗浄）」 ●冷房・除湿運転の停止後、自動的にストリーマ照射と送風・暖房で乾燥を行います。「ストリーマ内部クリーン」 ●浮遊ウイルスを抑制。「ストリーマ空気清浄」 ●熱交換機表面に親水性に優れ、汚れが落ちやすい2層コートを採用しています。「クリアコート熱交換器」 ●「寒すぎ」「暑すぎ」を検知して自動運転。「室温パトロール」 ●抗ウイルスフィルター ●外気温-15℃～50℃で運転OK。「タフネス冷房・暖房」 ●ダイキン独自のスイングコンプレッサー 【主な機能】　●結露水を利用した水で、熱交換器の汚れを洗浄。「水内部クリーン（結露水洗浄）」 ●冷房・除湿運転の停止後、… See more Product Dimensions 25.5D x 79.8W x 25H cm Color Delivery only/White Voltage 100 Volts\nAbout this item This product is an indoor unit, outdoor unit, and remote control › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Daikin S225ATES-W Air Conditioner, 2025, White, E Series",
+          "url": "https://www.amazon.co.jp/dp/B0F9DR7L9Y",
+          "verified": true
+        },
+        {
+          "brand": "ダイキン",
+          "excerpt": "水内部クリーン（結露水洗浄）。冷房運転で発生させた結露水を利用して熱交換器の汚れを洗浄。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "2025年モデル Eシリーズ クリーン",
+          "url": "https://www.ac.daikin.co.jp/kabekake/2025/products/e_series/kinou/osoji",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "RAS-AJ2225S(日立)",
+      "asin": "B0FCFCWD7J",
+      "brand": "日立",
+      "discovery_axis_id": "inside_care",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31akffbfKBL._AC_SX342_SY445_QL70_ML2_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0FCFCWD7J",
+      "provisional": false,
+      "rating": null,
+      "ref": "p4",
+      "review_count": null,
+      "search_key": "日立 白くまくん RAS-AJ2225S",
+      "selection_reason": "冷房や除湿の運転後、室内機の内側を送風で乾かす機能があります。水で洗う機能ではなく、冷房を切ったあとに内部の水分を乾かしたい方に向く機種です。運転を止めたあとも送風が続く使い方を想定して選びましょう。",
+      "sources": [
+        {
+          "brand": "日立",
+          "excerpt": "RAS-AJ2225S。室外機 RAC-AJ2225S。冷房・除湿運転後に、自動で約2時間の送風運転を行い、室内機内部の水分を乾燥させます。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "日立 ルームエアコン AJシリーズ RAS-AJ2225S",
+          "url": "https://kadenfan.hitachi.co.jp/raj/lineup/ajseries_aj_s/",
+          "verified": true
+        },
+        {
+          "brand": "日立",
+          "excerpt": "RAS-AJ2225S (Hitachi)\nBrand Hitachi Capacity 27 Kilograms Cooling Power 2.2 Kilowatts Special Feature Remote Controlled Product Dimensions 21.5D x 78W x 28H cm\nAbout this item This set includes indoor unit, outdoor unit, and remote control Power Supply: Single-phase 100V Estimated number of tatami mats: Heating 5 - 6 tatami mats (86.1 - 107.6 ft²), Cooling 6 - 9 tatami mats (107.6 - 161.5 ft²) Indoor unit dimensions (width x height x depth): 30.7 x 11.0 x 8.5 inches, 780 x 280 x 215 mm Outdoor unit body dimensions (Width x Height x Depth): 658 (+60) x 530 x 275 (+54.5) mm *Dimensions in parentheses indicate the dimensions up to the valve or fixed feet *The body dimensions of the outdoor unit do not include some protrusions Weight: Indoor Unit: 16.5 lbs (7.5 kg), Outdoor Unit: 43.0 lbs (19.5 kg) Capacity: Heating 2.2 kW (0.2 - 3.9), Cooling 2.2 kW (0.3 - 2.7) Power consumption: Cooling 635W (190~820), Heating 470W (160~1,175) › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "RAS-AJ2225S (Hitachi)",
+          "url": "https://www.amazon.co.jp/dp/B0FCFCWD7J?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "三菱電機(MITSUBISHI ELECTRIC) エアコン 6畳 MSZ-GV2225-W 2025年 ピュアホワイト 霧ヶ峰 GVシリーズ",
+      "asin": "B0F99PKXMH",
+      "brand": "三菱電機",
+      "discovery_axis_id": "power_check",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41dLFXPNneL._AC_SX342_SY445_QL70_ML2_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0F99PKXMH",
+      "provisional": false,
+      "rating": null,
+      "ref": "p5",
+      "review_count": null,
+      "search_key": "三菱電機 霧ヶ峰 MSZ-GV2225-W",
+      "selection_reason": "単相100V・15Aの機種で、室内機の据え付け後の奥行きは230mmです。既存機からの買い替えで壁からの出っ張りも気になる方は、今の機器と見比べてみてください。電源と設置の可否は施工業者に確認しましょう。",
+      "sources": [
+        {
+          "brand": "三菱電機",
+          "excerpt": "MSZ-GV2225 冷暖房とも主に6畳。室内機寸法 H295×W799×D225(据付後230)mm。単相100Ｖ/15A。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "霧ヶ峰 GVシリーズ MSZ-GV2225 仕様",
+          "url": "https://www.mitsubishielectric.co.jp/home/kirigamine_setsubi/product/2025_gv/index.html",
+          "verified": true
+        },
+        {
+          "brand": "三菱電機",
+          "excerpt": "Mitsubishi ELECTRIC MSZ-GV2225-W 2025 Pure White Kirigamo GV Series Air Conditioner 13.5 sq tatami mat\nBrand MITSUBISHI Capacity 2.2 Kilograms Cooling Power 2.2 Kilowatts Special Feature Heating & Cooling Function Product Dimensions 22.5D x 79.9W x 29.5H cm\nAbout this item (Please check before ordering) This is a large product, so please check the specifications and functions before placing your order. Please be aware of any mistakes in your order. Please contact manufacturer for product details such as specifications and usage. No installation or unpacking. Also, it is usually delivered at the front door, but since carriers often do not use the stairs (they come back on the first floor), please be careful especially if there is no elevator (please check with the seller before ordering). Please check in advance to prevent any troubles. Also, we cannot accept returns or exchanges due to customer's preferences after shipping. Thank you for This product is an indoor unit, outdoor unit, and remote control Power Supply: Single-phase 100V/15A (Cooling) Estimated number of tatami mats: 6 - 9 tatami (10 - 15 sq m2), Capacity (kW): 2.2 (0.8 - 2.8), Power Consumption: 655 (165 - 940) Heating: Estimated number of tatami mats: 5 - 6 tatami (8 - 10 m2), Capacity (kW): 2.2 (0.8 - 3.9), Power Consumption: 470 (135 - 1,315) Indoor unit dimensions: H 11.6 x W 31.4 x D 8.9 inches (295 x 799 x 225 mm) (after installation) Dimensions within () are measurements when mounting plate is attached Outdoor Unit Dimensions: H17.9 x W26.8 (+2.2 x D9.8 (+1.4 inches) (453 x 679 (+55 x 249 (+36) mm) *Dimensions inside the service panel and legs protruding dimensions › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Mitsubishi ELECTRIC MSZ-GV2225-W 2025 Pure White Kirigamo GV Series Air Conditioner 13.5 sq tatami mat",
+          "url": "https://www.amazon.co.jp/dp/B0F99PKXMH",
+          "verified": true
+        },
+        {
+          "brand": "三菱電機",
+          "excerpt": "MSZ-GV2225（W）（T） 室内:MSZ-GV2225-W,-T-IN 室外:MUCZ-G2225。冷房6～9畳。暖房5～6畳。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "三菱電機 霧ヶ峰 MSZ-GV2225-W 住宅設備用総合カタログ",
+          "url": "https://dl.mitsubishielectric.co.jp/dl/ldg/wink/wink_doc/contents/doc/WEB_CATA/S1795CB073A/data/target.pdf#page=37",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "パナソニック(Panasonic) エアコン 6畳 CS-225DFL-W 2025年",
+      "asin": "B0FC27BP7W",
+      "brand": "パナソニック",
+      "discovery_axis_id": "power_check",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51Ywa17BBjL._AC_SX342_SY445_QL70_ML2_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0FC27BP7W",
+      "provisional": false,
+      "rating": null,
+      "ref": "p6",
+      "review_count": null,
+      "search_key": "パナソニック エオリア CS-225DFL-W",
+      "selection_reason": "単相100V仕様で、「すぐでる冷房」を備えています。今の機器から買い替えるとき、電源条件とあわせて帰宅後に使う冷房機能も見直したい方に。冷房の立ち上がりと部屋全体が冷えるまでの時間は分けて考えましょう。",
+      "sources": [
+        {
+          "brand": "パナソニック",
+          "excerpt": "CS-225DFL。電源 単相100V。冷房 6～9畳、暖房 5～6畳。すぐでる冷房。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "パナソニック CS-225DFL 仕様・詳細情報",
+          "url": "https://panasonic.jp/housing-aircon/products/CS-225DFL/spec.html",
+          "verified": true
+        },
+        {
+          "brand": "パナソニック",
+          "excerpt": "Panasonic Air Conditioner CS-225DFL-W 2025\nBrand Panasonic Capacity 2.2 Kilograms Special Feature Clean interior Product Dimensions 22.9D x 78W x 29H cm Color Delivery only/White\nAbout this item This product includes an indoor unit, an outdoor unit, and a remote control. › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Panasonic Air Conditioner CS-225DFL-W 2025",
+          "url": "https://www.amazon.co.jp/dp/B0FC27BP7W",
+          "verified": true
+        },
+        {
+          "brand": "パナソニック",
+          "excerpt": "CS-225DFL-W（室外）CU-225DFL。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "パナソニック 住宅設備用エアコン 2025-2026 CS-225DFL",
+          "url": "https://panasonic.jp/catalog/ctlg/j_aircon/j_aircon.pdf#page=36",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "comparison_axes_covered": [
-      "air_quality",
-      "energy_efficiency",
-      "room_size"
-    ],
-    "brand_count": 0,
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "space_check",
+        "products": [
+          {
+            "asin": "B0GTPGCS1Z",
+            "reason": "室内機は幅728mm、高さ250mmです。窓の上に横幅を取りにくい部屋なら、候補に入れやすい寸法です。ただし、本体が収まるだけでは設置できるとは限りません。必要な周囲の空間も含めて、販売店や施工業者に確認してください。"
+          },
+          {
+            "asin": "B0H6271N41",
+            "reason": "室内機は幅795mm、高さ252mm。横幅には余裕があり、窓やカーテンレールの上に確保できる高さが気になる部屋で検討したい機種です。室外機はAU-U22DHY。置き場所は室内機とは分けて確認しましょう。"
+          }
+        ]
+      },
+      {
+        "axis_id": "inside_care",
+        "products": [
+          {
+            "asin": "B0F9DR7L9Y",
+            "reason": "結露水を使って熱交換器を洗浄する「水内部クリーン」がある機種です。冷房をよく使う部屋で、熱交換器を洗浄する機能がほしい方に。洗浄の対象は熱交換器で、フィルターの手入れまで任せられるという意味ではありません。"
+          },
+          {
+            "asin": "B0FCFCWD7J",
+            "reason": "冷房や除湿の運転後、室内機の内側を送風で乾かす機能があります。水で洗う機能ではなく、冷房を切ったあとに内部の水分を乾かしたい方に向く機種です。運転を止めたあとも送風が続く使い方を想定して選びましょう。"
+          }
+        ]
+      },
+      {
+        "axis_id": "power_check",
+        "products": [
+          {
+            "asin": "B0F99PKXMH",
+            "reason": "単相100V・15Aの機種で、室内機の据え付け後の奥行きは230mmです。既存機からの買い替えで壁からの出っ張りも気になる方は、今の機器と見比べてみてください。電源と設置の可否は施工業者に確認しましょう。"
+          },
+          {
+            "asin": "B0FC27BP7W",
+            "reason": "単相100V仕様で、「すぐでる冷房」を備えています。今の機器から買い替えるとき、電源条件とあわせて帰宅後に使う冷房機能も見直したい方に。冷房の立ち上がりと部屋全体が冷えるまでの時間は分けて考えましょう。"
+          }
+        ]
+      }
+    ]
   },
-  "products": [
-    {
-      "ref": "p1",
-      "product_id": "AMZ-B0F9DR7L9Y",
-      "asin": "B0F9DR7L9Y",
-      "amazon_title": "ダイキン エアコン 6畳 S225ATES-W 2025年 ホワイト Eシリーズ",
-      "brand": "ダイキン",
-      "image_url": "https://m.media-amazon.com/images/I/41ndox3f3FL._AC_SL1368_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.89,
-      "matched_comparison_axes": [
-        "air_quality",
-        "energy_efficiency",
-        "room_size"
-      ],
-      "search_key": "TCL エアコン 6畳 2.2kW AI節電シリーズ 省エネ 優",
-      "selected_variant": {
-        "size": "主に6畳用",
-        "style": "商品配達のみ／設置工事なし",
-        "set_contents": [
-          "室内機",
-          "室外機",
-          "リモコン"
-        ],
-        "item_count": "1台分セット"
-      }
-    },
-    {
-      "ref": "p2",
-      "product_id": "AMZ-B0F99PKXMH",
-      "asin": "B0F99PKXMH",
-      "amazon_title": "三菱電機(MITSUBISHI ELECTRIC) エアコン 6畳 MSZ-GV2225-W 2025年 ピュアホワイト 霧ヶ峰 GVシリーズ",
-      "brand": "三菱電機",
-      "image_url": "https://m.media-amazon.com/images/I/41dLFXPNneL._AC_SX342_SY445_QL70_ML2_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [],
-      "search_key": "ミニポータブルエアコン 壁掛け工事不要 冷暖両用 低騒音 リモコ",
-      "selected_variant": {
-        "size": "主に6畳用",
-        "style": "商品配達のみ／設置工事なし",
-        "set_contents": [
-          "室内機",
-          "室外機",
-          "リモコン"
-        ],
-        "item_count": "1台分セット"
-      }
-    },
-    {
-      "ref": "p3",
-      "product_id": "AMZ-B0F62F3TBX",
-      "asin": "B0F62F3TBX",
-      "amazon_title": "エアコン 2025年 Cシリーズ AS-C225S-W［主に6畳用・100V］配送のみ/設置工事なし",
-      "brand": "ノクリア",
-      "image_url": "https://m.media-amazon.com/images/I/61M0tVSpX3L._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [
-        "room_size"
-      ],
-      "search_key": "窓用エアコン 冷暖房兼用 小型エアコン 壁掛けエアコン 工事不要",
-      "selected_variant": {
-        "size": "主に6畳用",
-        "style": "商品配達のみ／設置工事なし",
-        "set_contents": [
-          "室内機",
-          "室外機",
-          "リモコン"
-        ],
-        "item_count": "1台分セット"
-      }
-    },
-    {
-      "ref": "p4",
-      "product_id": "AMZ-B0FCFCWD7J",
-      "asin": "B0FCFCWD7J",
-      "amazon_title": "RAS-AJ2225S(日立)",
-      "brand": "日立",
-      "image_url": "https://m.media-amazon.com/images/I/31akffbfKBL._AC_SX342_SY445_QL70_ML2_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [],
-      "search_key": "冷暖両用小型エアコン 工事不要 壁掛け対応 リモコン付 3秒速熱",
-      "selected_variant": {
-        "size": "主に6畳用",
-        "style": "商品配達のみ／設置工事なし",
-        "set_contents": [
-          "室内機",
-          "室外機",
-          "リモコン"
-        ],
-        "item_count": "1台分セット"
-      }
-    },
-    {
-      "ref": "p5",
-      "product_id": "AMZ-B0FC27BP7W",
-      "asin": "B0FC27BP7W",
-      "amazon_title": "パナソニック(Panasonic) エアコン 6畳 CS-225DFL-W 2025年",
-      "brand": "パナソニック",
-      "image_url": "https://m.media-amazon.com/images/I/51Ywa17BBjL._AC_SX342_SY445_QL70_ML2_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [
-        "room_size"
-      ],
-      "search_key": "Kanuri家庭用冷暖両用移動式小型エアコン、ミニ冷暖房エアコン",
-      "selected_variant": {
-        "size": "主に6畳用",
-        "style": "商品配達のみ／設置工事なし",
-        "set_contents": [
-          "室内機",
-          "室外機",
-          "リモコン"
-        ],
-        "item_count": "1台分セット"
-      }
-    },
-    {
-      "ref": "p6",
-      "product_id": "AMZ-B0H6271N41",
-      "asin": "B0H6271N41",
-      "amazon_title": "シャープ(SHARP) エアコン 6畳 AY-U22DH-W 2026年 DHシリーズ",
-      "brand": "シャープ",
-      "image_url": "https://m.media-amazon.com/images/I/51Pz5rHlsKL._AC_SL1000_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [
-        "room_size"
-      ],
-      "search_key": "工事保証3年付属TOSHIBA 東芝 RAS-2216TM-W（",
-      "model": "AY-U22DH-W",
-      "selected_variant": {
-        "size": "主に6畳用",
-        "style": "商品配達のみ／設置工事なし",
-        "colour": "ホワイト",
-        "set_contents": [
-          "室内機AY-U22DH",
-          "室外機AU-U22DHY",
-          "リモコン"
-        ],
-        "item_count": "1台分セット"
-      }
-    }
-  ]
+  "slug": "air-conditioners-6-picks"
 }

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "41ecba651baa259ec21f209e9de89cbfe477f2588abf1d910584710015977bc1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24639,
+    "member_binding_revision": 4,
+    "output_tokens": 1094,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 113,
+    "reused_product_qa": true,
+    "session_id": "01a24456-4527-70f3-9187-21d2ff1d7fa7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f23970397a3a732f0f194e0630c97e7a6f89df732e621729685593922cec72ce",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Niacinamide 10% + Zinc 1% Serum. 30ml."
+          }
+        ],
+        "reason": "The Ordinaryのナイアシンアミド配合美容液30mlとして識別できる。メーカー資料に「Niacinamide 10% + Zinc 1% Serum. 30ml」とあり、配合割合を切り口に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ダークスポットセラム 30ml (ナイアシンアミド 10% トラネキサム酸 4%)"
+          }
+        ],
+        "reason": "Anuaのダークスポットセラム30mlとして識別できる。確認済みの掲載情報に「ナイアシンアミド 10% トラネキサム酸 4%」とあり、配合割合を切り口に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "formula_choice",
+            "quote": "全成分：水、ナイアシンアミド、1,2-ヘキサンジオール、クエン酸、クエン酸Na。"
+          }
+        ],
+        "reason": "TUNEMAKERSのナイアシンアミド配合美容液10mLとして識別できる。メーカー資料に全成分が示されており、一緒に入っている成分を切り口に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "formula_choice",
+            "quote": "ナイアシンアミド（整肌成分）、パルミチン酸レチノール（整肌成分）、ヒアルロン酸Na（保湿成分）、カプリロイルサリチル酸（角質柔軟成分）を配合。"
+          }
+        ],
+        "reason": "ラ ロッシュ ポゼのメラ B3 セラム30mLとして識別できる。メーカー資料にナイアシンアミドとその他の配合成分が示されており、指定の切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quasi_drug",
+            "quote": "医薬部外品の薬用導入美容液。有効成分：トラネキサム酸、ナイアシンアミド、D-パントテニルアルコール。洗顔後、最初に使う美容液。"
+          }
+        ],
+        "reason": "ハイチオールのリンクルメラノブースター100mLとして識別できる。メーカー資料が医薬部外品の薬用導入美容液であることと使用順を示しており、指定の切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quasi_drug",
+            "quote": "医薬部外品。炭酸泡の導入美容液。洗顔のあと、スキンケアの最初に使用。"
+          }
+        ],
+        "reason": "ESIENCEのナノシープセラム55gとして識別できる。メーカー資料が医薬部外品の炭酸泡の導入美容液であることと使用順を示しており、指定の切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された根拠では、6商品はそれぞれ異なる美容液として識別でき、指定された3つの紹介切り口に各2商品が適合する。各商品の紹介に使える具体的な事実もある。記事は未提出のため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8f1e498389f59fdf80589c9533d31b534d04df2a04dd832fca83395ca6b7038b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22488,
+    "member_binding_revision": 4,
+    "output_tokens": 1260,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 201,
+    "reused_product_qa": true,
+    "session_id": "01a24453-49a8-7373-a472-726a991c76c9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e094bae560b0345b773ffc9f30b117f0c0b11d05f2551299fe312c9cbebbcc2f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "品番：K-WS2。卓上型温冷両用タイプ。2Lペットボトル専用キャップ（2種）。"
+          }
+        ],
+        "reason": "掲載名でToffy K-WS2と識別できる。公式資料の「卓上型温冷両用タイプ」「2Lペットボトル専用キャップ（2種）」を基に、2Lボトル式の選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "温冷水サーバー Nekoyd1539T。2Lペットボトルに対応。両手で水ボトルを垂直に抜いて新しいボトルと交換。"
+          }
+        ],
+        "reason": "掲載名と公式資料でCOMFEE’ Nekoyd1539Tと識別できる。公式資料の「2Lペットボトルに対応」「両手で水ボトルを垂直に抜いて新しいボトルと交換」を基に、ボトル交換方法を具体的に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "counter_clearance",
+            "quote": "品番SY-108N。卓上ウォーターサーバー（拡張式トレー付き）。スライド式の水受けトレー、専用キャップ、取水棒は取り外してお手入れができます。"
+          }
+        ],
+        "reason": "掲載名と公式資料でSOUYI SY-108Nと識別できる。公式資料に拡張式トレーと取り外せる水受けトレーが明記され、卓上での容器スペースと手入れという切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "counter_clearance",
+            "quote": "simplus SP-01WTS。卓上型、2Lペットボトル対応、プッシュ式。ご使用前には必ず取扱説明書をお読み頂き、水タンクの洗浄とエア抜きを行ってください。"
+          }
+        ],
+        "reason": "掲載名と公式資料でsimplus SP-01WTSと識別できる。公式資料に卓上型・プッシュ式と明記され、卓上での給水操作という切り口に合う。使用前の洗浄とエア抜きの指示も確認できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_refill_route",
+            "quote": "SOLEMOOD ウォーターサーバー浄水型「PURE」。卓上置き型、水道水対応。水タンク4L、RO逆浸透フィルター。"
+          }
+        ],
+        "reason": "掲載名と公式資料でSOLEMOOD PUREと識別できる。公式資料の「卓上置き型、水道水対応。水タンク4L」を基に、水道水を補充する方式の選択肢として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_refill_route",
+            "quote": "FRECIOUS dewo bottle専用のウォーターボトル。1ボトル＝9.3L。"
+          }
+        ],
+        "reason": "掲載名でFRECIOUS dewo bottleのウォーターサーバー本体と識別でき、公式資料には専用ウォーターボトルが示されている。水道水補充型とは異なる専用水の補充方式を紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はそれぞれ異なるブランド・型番または商品系列で識別でき、家庭用ウォーターサーバーという企画に適合する。各商品の掲載名と提示された出典には、割り当てられた紹介切り口に沿って紹介するための事実がある。記事は未提出のため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

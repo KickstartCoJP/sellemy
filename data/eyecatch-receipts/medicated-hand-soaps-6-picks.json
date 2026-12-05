@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-medicated-hand-soaps-6-picks-108860289fbdca39",
-  "request_sha256": "108860289fbdca39d0ea1e0a3c5b30438278486dd58b3e83c28c19e888fe2034",
-  "image_sha256": "7b08b5aea303039c6021dc57ae7cde8862f9941ad5b6167a4e65eca55a062d2d",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:21:58.134390+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T21:49:53.301863+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1604ff2591fa3b4ce26fa23f5d0a4e140468ef7517e6890c528a39e09d234dc9",
+  "member_binding_revision": 84,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-20-38-01a244dc-9af5-73e1-835a-5e47749065b6.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 29,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:21:58.135731+00:00",
+  "summary": "家庭の洗面所で子どもが泡ハンドソープを使う場面。ポンプ周囲の余裕と詰め替えの保管場所が見える。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a244d9-4047-7120-b42d-ec6e79779cf4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 189184,
+    "input_tokens": 195320,
+    "output_tokens": 798,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 196118,
+    "uncached_input_tokens": 6136
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "1604ff2591fa3b4ce26fa23f5d0a4e140468ef7517e6890c528a39e09d234dc9",
+    "model": "gpt-6-sol",
+    "reason": "子どもが泡ハンドソープを手に取る場面で、手指や腕、ポンプに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

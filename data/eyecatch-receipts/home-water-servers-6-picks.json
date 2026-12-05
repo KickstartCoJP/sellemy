@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-home-water-servers-6-picks-8821aa04f2a2eeb1",
-  "request_sha256": "8821aa04f2a2eeb1aae6f38f14c6cd87c973427c7e8739ac0aa9fd8e3a2c5db1",
-  "image_sha256": "910645a98d246dcb9af4e5013f7dc8e37a6aca11a133d3496a79b08b3084300f",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:18:00.990349+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T14:38:34.410365+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7c9a9fe64d39c100a2d0b0bdf9c8a4d9696ac4f9020b65644909349566d90255",
+  "member_binding_revision": 84,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-14-42-01a244d7-2e06-7251-b483-2843b5755041.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 72,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:18:00.991635+00:00",
+  "summary": "家庭のキッチンでボトルを交換する場面。給水時の上部空間と予備ボトルの置き場所が伝わる。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a244d9-4047-7120-b42d-ec6e79779cf4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 143616,
+    "input_tokens": 154534,
+    "output_tokens": 941,
+    "reasoning_output_tokens": 54,
+    "total_tokens": 155475,
+    "uncached_input_tokens": 10918
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "7c9a9fe64d39c100a2d0b0bdf9c8a4d9696ac4f9020b65644909349566d90255",
+    "model": "gpt-6-sol",
+    "reason": "女性が家庭用ウォーターサーバーに水ボトルを補充している場面で、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8ed455ab5c62055e5c77257204101d29b5018c7e3526df5e8295faa5fa26e051",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22990,
+    "member_binding_revision": 4,
+    "output_tokens": 957,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 95,
+    "reused_product_qa": true,
+    "session_id": "01a24455-0dfa-7c60-80a7-77d2c76414a7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "befb64a8a3755c0bb6b649f0f8664d038c6ae9b8eeb5067c0d23304f613fe07a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_fragrance",
+            "quote": "医薬部外品 薬用泡ハンドソープ／無香料／ポンプ付き400ml"
+          }
+        ],
+        "reason": "メーカー資料に「医薬部外品 薬用泡ハンドソープ／無香料／ポンプ付き400ml」とあり、無香料の本体として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_fragrance",
+            "quote": "キレイキレイ 薬用泡ハンドソープ プロ無香料／無香料・無着色タイプ／550mL"
+          }
+        ],
+        "reason": "メーカー資料に「キレイキレイ 薬用泡ハンドソープ プロ無香料／無香料・無着色タイプ／550mL」とあり、無香料の本体として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scent",
+            "quote": "オリジナル本体 250mL／ミューズせっけんの香り オリジナル"
+          }
+        ],
+        "reason": "メーカー資料は本体250mLと香りを示し、商品掲載情報は本体と詰め替え品のセットを示す。香りを切り口に、本体を含む商品として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scent",
+            "quote": "医薬部外品／深くて温かみのあるハーバルウッドの香り／容量 280ml"
+          }
+        ],
+        "reason": "メーカー資料に「医薬部外品／深くて温かみのあるハーバルウッドの香り／容量 280ml」とあり、香りを切り口に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pump",
+            "quote": "医薬部外品／泡が、にくきゅうの形で出てくるハンドソープ／容量 240ml"
+          }
+        ],
+        "reason": "メーカー資料に、にくきゅう形で泡が出る240mLの商品とあり、泡の出し方を切り口に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pump",
+            "quote": "500mL 本体大型／シトラスグリーンの香り／薬用せっけんシャボGフォーム（cg）〈医薬部外品〉"
+          }
+        ],
+        "reason": "メーカー資料に「500mL 本体大型」と「医薬部外品」の記載があり、本体の大きさを切り口に紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はそれぞれ異なる薬用泡ハンドソープの本体を含み、割り当てられた3つの紹介切り口に適合する。p3は詰め替え品を含むセットだが、本体250mLを含む。各商品の識別と切り口を支える記載があり、個別に紹介できる。記事本文は未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
