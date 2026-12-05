@@ -74,10 +74,10 @@ class ContractTests(unittest.TestCase):
         evidence['products'][0]['amazon_title'] += '変更'
         self.assertTrue(acceptance_issues(payload, evidence, receipt))
 
-    def test_different_asins_do_not_prove_distinct_identities(self):
+    def test_generated_labels_do_not_establish_duplicate(self):
         payload, evidence, receipt = accepted_fixture()
         receipt['review']['products'][1]['identity_key'] = receipt['review']['products'][0]['identity_key']
-        self.assertIn('same independent product identity across listings', receipt_issues(receipt, evidence, payload))
+        self.assertEqual(receipt_issues(receipt, evidence, payload), [])
 
     def test_different_asins_same_verified_manufacturer_series_fail(self):
         payload, evidence, receipt = accepted_fixture()
@@ -454,11 +454,11 @@ class AdditionalBoundaryTests(unittest.TestCase):
             sync.assert_not_called()
             self.assertFalse((root/'state').exists())
 
-    def test_identity_key_cannot_be_asin_or_unanchored_label(self):
+    def test_legacy_generated_identity_key_is_not_a_veto(self):
         p,e,a=accepted_fixture()
         for key in ['unique-product-one', e['products'][0]['asin'], 'p1']:
             a['review']['products'][0]['identity_key']=key
-            self.assertTrue(receipt_issues(a,e,p))
+            self.assertEqual(receipt_issues(a,e,p), [])
 
     def test_writer_blocked_response_validates_strict_schema_without_article(self):
         value={**blocked(['missing facts']), 'slug':'x', 'category':'gadget',

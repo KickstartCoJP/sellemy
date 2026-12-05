@@ -39,7 +39,7 @@ def test_independent_product_review_accepts_listing_identity_without_duplicate_p
     assert review_issues(review,e)==[]
 
 
-def test_real_duplicate_or_false_identity_remains_blocked():
+def test_real_duplicate_remains_blocked_generated_label_does_not():
     _,e,a=accepted_fixture()
     e['products'][1]['amazon_title']=e['products'][0]['amazon_title']
     assert any('same' in issue or 'duplicate' in issue
@@ -48,7 +48,7 @@ def test_real_duplicate_or_false_identity_remains_blocked():
     review=acceptance['review'].copy()
     review['products']=[{**p,'identity_key':'fabricated-identity'} if p['ref']=='p1' else p
                         for p in review['products']]
-    assert any('identity has no source anchor' in issue for issue in review_issues(review,original))
+    assert review_issues(review,original)==[]
 
 
 def test_unsupported_material_claim_still_requires_actual_source():

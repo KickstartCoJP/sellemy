@@ -1,0 +1,31 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "CEO 2026-12-05 sellemy-ops chat: QA-generated product identity names are unnecessary; fix it.",
+  "instruction": "Remove reviewer-generated identity-name output and its literal-match / equality veto; bind judgments to existing product refs and evidence. Preserve real duplicate and topic-fit rejection.",
+  "implementer": "sellemy-ops direct staging; no Codex or CTO",
+  "canonical_refs": [
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "pipeline/comparison_acceptance.py",
+    "pipeline/semantic_review.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_comparison_acceptance.py",
+    "tests/test_risk_based_qa_20261125.py",
+    "tests/test_bu002_citation_incident_recovery_20261125.py",
+    "tests/test_qa_citation_repair.py",
+    "change-contracts/bu002-product-qa-no-generated-identity-20261205.json"
+  ],
+  "preserved_rules": [
+    "Keep actual product identity and duplicate checks, topic fit, safety and claim QA. Keep evidence and receipt hash bindings and historical receipts. No change to selection method, retry limits, approval, publishing, jobs or live article data. No automatic reopening."
+  ],
+  "acceptance_tests": [
+    "tests/test_comparison_acceptance.py",
+    "tests/test_risk_based_qa_20261125.py",
+    "tests/test_bu002_citation_incident_recovery_20261125.py",
+    "tests/test_qa_citation_repair.py"
+  ]
+}

@@ -5,21 +5,19 @@ from comparison_acceptance import product_issues,receipt_issues
 from semantic_review import independent_review
 
 
-def test_repaired_identity_format_is_grounded_and_product_qa_passes():
+def test_generated_identity_format_does_not_need_repair():
     _,e,approved=accepted_fixture()
     review=dict(approved['review'])
     checks=[]
     for idx,row in enumerate(review['products'],1):
         checks.append({**row,'identity_key':f'brand {idx} invented phrase',
                        'identity_quote':'','topic_fit':True})
-    review.update(products=checks,status='BLOCKED',needs_product_reselection=True,
-                  reason='; '.join(f'p{i}: identity has no source anchor' for i in range(1,7)))
+    review.update(products=checks)
     with patch('semantic_review.generate',return_value=(review,{})) as model:
         receipt=independent_review(e)
     assert receipt['review']['status']=='ACCEPTED'
-    assert receipt['metadata']['listing_identity_citations_repaired']==[f'p{i}' for i in range(1,7)]
     assert receipt_issues(receipt,e)==[]
-    assert model.call_count==2 # initial model plus bounded repair request
+    assert model.call_count==1
 
 
 def test_semantic_duplicate_veto_is_not_overwritten_by_format_repair():
