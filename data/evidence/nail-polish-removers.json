@@ -4,161 +4,429 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "compatible_nail_products",
+      "id": "popular",
       "keywords": [
-        "マニキュア",
-        "ラメ",
-        "ジェル対応の可否",
-        "使用対象"
+        "ポーチに入れるなら、個包装のシート"
       ],
-      "label": "落とせるネイルの種類と対象外"
+      "label": "ポーチに入れるなら、個包装のシート"
     },
     {
-      "id": "formula_and_labeling",
+      "id": "liquid_home",
       "keywords": [
-        "アセトン",
-        "成分表示",
-        "香料",
-        "使用上の注意"
+        "家でよく塗り替えるなら、ボトル入り"
       ],
-      "label": "アセトンの有無と成分・香りの表示"
+      "label": "家でよく塗り替えるなら、ボトル入り"
     },
     {
-      "id": "application_and_packaging",
+      "id": "formula_choice",
       "keywords": [
-        "ボトル",
-        "ポンプ",
-        "シート",
-        "使用量",
-        "放置時間"
+        "香りや成分で使い分ける"
       ],
-      "label": "液の取り出し方とオフの手順"
+      "label": "香りや成分で使い分ける"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/nail-polish-removers/nail-polish-removers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "8c328dd23db93cec0543efeafaff7b075d24d0fa7ec86edca72c10a81e8038bd",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23617,
+      "member_binding_revision": 4,
+      "output_tokens": 1233,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 202,
+      "session_id": "01a24440-07e7-7af3-a7e5-0e7a240157a1",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "デュカート マイルドネイルエナメルリムーバー 携帯用 (2mL×8包入)。シート1枚で両手のネイルエナメルを落とせます。"
+            }
+          ],
+          "reason": "販売店資料の「携帯用 (2mL×8包入)」「シート1枚で両手のネイルエナメルを落とせます」から、携帯用の個包装シートとして紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "無印良品 除光液（携帯用）4934761524733。1枚入りの個包装。天然オレンジ油（マニュキュア除去成分）配合。アセトンフリー。"
+            }
+          ],
+          "reason": "無印良品の資料に「1枚入りの個包装」「アセトンフリー」とあり、携帯用シートとして紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "liquid_home",
+              "quote": "ケイト ネイルカラーリムーバーＮ。内容量230mL。成分：アセトン、水、酢酸ブチル、PG。コットンに適量をとり、ネイルカラーをふきとります。"
+            }
+          ],
+          "reason": "メーカー資料に「内容量230mL」「コットンに適量をとり、ネイルカラーをふきとります」とあり、家庭で使う液体の除光液として紹介できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "liquid_home",
+              "quote": "ネイルホリック トリートメントリムーバー 100mL。ラメ入りのネイルカラーも素早く落とすリムーバー。成分にはアセトン、アーモンド油、アルガニアスピノサ核油、スクワラン。"
+            }
+          ],
+          "reason": "メーカー資料に「トリートメントリムーバー 100mL」とあり、家庭で使う除光液として紹介できる。ラメ入りネイルカラーに関する記述はメーカーの製品説明として扱い、実際の落ちやすさの保証には用いない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "formula_choice",
+              "quote": "資生堂 トリートメント エナメルリムーバー 40mL。ネールエナメル用除去液。コットンに含ませて使用。全成分にアセトン・香料を含む。"
+            }
+          ],
+          "reason": "メーカー資料に「ネールエナメル用除去液」「全成分にアセトン・香料を含む」とあり、成分や香りの有無を選ぶ切り口に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "formula_choice",
+              "quote": "アンドネイル モイスチャースパリムーバーN＜除光液＞100mL。ノンアセトン。コットンに適量を含ませてネイルカラーを落とします。"
+            }
+          ],
+          "reason": "メーカー資料に「ノンアセトン」とあり、成分を選ぶ切り口に適合する。別のメーカー資料には配合される精油も記載されている。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも除光液として識別でき、ブランドと商品名が異なる。携帯用の個包装、家庭で使う液体、成分による選択という既存の3切り口に各2商品が適合する。各商品の紹介に使える事実が提示資料にある。記事本文は未提出のため、本文に関する項目は評価対象外とした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "OPI(オーピーアイ) マニキュア 除光液 アセトンフリー 保湿 110mL (アセトンフリー ポリッシュ リムーバー AL444)",
-      "asin": "B000PZ8DWM",
-      "brand": "OPI",
+      "amazon_title": "デュカート マイルドエナメルリムーバー携帯用",
+      "asin": "B003WU8AK2",
+      "brand": "デュカート",
+      "candidate_price_observed_at": "2026-12-05T03:29:18.080263+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51eBpffBQML._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "compatible_nail_products",
-        "formula_and_labeling"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B000PZ8DWM",
+      "image_url": "https://m.media-amazon.com/images/I/51mBrDc4JZL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "jan": "4901604466079",
+      "model": "4901604466079",
+      "observed_price": 385,
+      "product_id": "AMZ-B003WU8AK2",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p1",
-      "search_key": "OPI(オーピーアイ) マニキュア 除光液 アセトンフリー 保湿",
-      "selection_score": 0.71,
-      "selected_variant": {
-        "volume_ml": 110,
-        "type": "アセトンフリーポリッシュリムーバー"
-      }
+      "review_count": 231,
+      "search_key": "デュカート マイルドエナメルリムーバー 携帯用 8包",
+      "selection_reason": "デュカート マイルドネイルエナメルリムーバー 携帯用 (2mL×8包入)。シート1枚で両手のネイルエナメルを落とせます。JANコード:4901604466079。",
+      "sources": [
+        {
+          "brand": "デュカート",
+          "excerpt": "デュカート マイルドエナメルリムーバー携帯用。在庫あり。 ￥385。新品購入枠。星4.1。レビュー231件。香り：無香料。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "デュカート マイルドエナメルリムーバー携帯用",
+          "url": "https://www.amazon.co.jp/dp/B003WU8AK2?th=1",
+          "verified": true
+        },
+        {
+          "brand": "デュカート",
+          "excerpt": "デュカート マイルドネイルエナメルリムーバー 携帯用 (2mL×8包入)。シート1枚で両手のネイルエナメルを落とせます。JANコード:4901604466079。",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "デュカート マイルドネイルエナメルリムーバー 携帯用 (2mL×8包入)",
+          "url": "https://shop.tsuruha.co.jp/10131608.html",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "無印良品 除光液マニキュア 15471362 (× 2)",
-      "asin": "B0H99XHGM4",
+      "amazon_title": "無印良品 除光液 携帯用マニキュア 61524733",
+      "asin": "B08DTY6QFL",
       "brand": "無印良品",
+      "candidate_price_observed_at": "2026-12-05T03:29:18.080464+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51psiV5HpbL._AC_SL1217_.jpg",
-      "matched_comparison_axes": [
-        "compatible_nail_products"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H99XHGM4",
+      "image_url": "https://m.media-amazon.com/images/I/61CTHKHTuEL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "jan": "4934761524733",
+      "model": "4934761524733",
+      "observed_price": 586,
+      "product_id": "AMZ-B08DTY6QFL",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "無印良品 除光液マニキュア 15471362 (× 2)",
-      "selection_score": 0.35,
-      "selected_variant": {
-        "volume_ml": 100,
-        "count": 2
-      }
-    },
-    {
-      "amazon_title": "JODSONE ジェルネイルリムーバー 18ml 大容量 爪に優しい 3～5 分で素早く除去",
-      "asin": "B0H8WR1BR7",
-      "brand": "JODSONE",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61P2PaWwijL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0H8WR1BR7",
-      "ref": "p3",
-      "search_key": "JODSONE ジェルネイルリムーバー 18ml 大容量 爪に優",
-      "selection_score": 0.35,
-      "selected_variant": {
-        "volume_ml": 18,
-        "count": 1,
-        "type": "ジェルリムーバー"
-      }
-    },
-    {
-      "amazon_title": "ノンアセトン アセトン代替 リネイル スピード 200ml ジェルネイル リムーバー ジェルネイルオフ 除光液",
-      "asin": "B0H4JHW24Y",
-      "brand": "リネイル",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51EJAuTrN3L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "formula_and_labeling"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H4JHW24Y",
-      "ref": "p4",
-      "search_key": "ノンアセトン アセトン代替 リネイル スピード 200ml ジェ",
-      "selection_score": 0.35,
-      "selected_variant": {
-        "volume_ml": 200,
-        "count": 1
-      }
-    },
-    {
-      "amazon_title": "【日本製】【アルミ&コットン不要】【ノンアセトン】 リネイル イージー 40g ジェルネイルリムーバー ジェルネイルオフ 除光液",
-      "asin": "B0H4GGD2KH",
-      "brand": "リネイル",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/714Fb7+9i+L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "formula_and_labeling"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H4GGD2KH",
-      "ref": "p5",
-      "search_key": "リネイル イージー 40g ジェルネイルリムーバー ジェルネイル",
-      "selection_score": 0.35,
-      "selected_variant": {
-        "mass_g": 40,
-        "count": 1
-      }
+      "review_count": 116,
+      "search_key": "無印良品 除光液（携帯用）5包入",
+      "selection_reason": "無印良品 除光液（携帯用）4934761524733。1枚入りの個包装。天然オレンジ油（マニュキュア除去成分）配合。アセトンフリー。",
+      "sources": [
+        {
+          "brand": "無印良品",
+          "excerpt": "無印良品 除光液 携帯用マニキュア 61524733。在庫あり。 ￥586。新品購入枠。星4.4。レビュー116件。香り：無香料。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "無印良品 除光液 携帯用マニキュア 61524733",
+          "url": "https://www.amazon.co.jp/dp/B08DTY6QFL?th=1",
+          "verified": true
+        },
+        {
+          "brand": "無印良品",
+          "excerpt": "無印良品 除光液（携帯用）4934761524733。1枚入りの個包装。天然オレンジ油（マニュキュア除去成分）配合。アセトンフリー。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "無印良品 除光液（携帯用）4934761524733",
+          "url": "https://idea.muji.net/request/detail/89298",
+          "verified": true
+        }
+      ]
     },
     {
       "amazon_title": "ケイト ネイルカラーリムーバーN",
       "asin": "B0741C5YMV",
-      "brand": "ケイト",
+      "brand": "KATE",
+      "candidate_price_observed_at": "2026-12-05T03:29:18.080470+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "liquid_home",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61BwutvyduL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
+      "image_url": "https://m.media-amazon.com/images/I/61BwutvyduL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "jan": "4973167209325",
+      "model": "4973167209325",
+      "observed_price": 440,
       "product_id": "AMZ-B0741C5YMV",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p3",
+      "review_count": 2689,
+      "search_key": "ケイト ネイルカラーリムーバーN 230mL",
+      "selection_reason": "ケイト ネイルカラーリムーバーＮ。内容量230mL。成分：アセトン、水、酢酸ブチル、PG。コットンに適量をとり、ネイルカラーをふきとります。JAN 4973167209325。",
+      "sources": [
+        {
+          "brand": "KATE",
+          "excerpt": "ケイト ネイルカラーリムーバーN。在庫あり。 ￥440。新品購入枠。星4.3。レビュー2,689件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ケイト ネイルカラーリムーバーN",
+          "url": "https://www.amazon.co.jp/dp/B0741C5YMV?th=1",
+          "verified": true
+        },
+        {
+          "brand": "KATE",
+          "excerpt": "ケイト ネイルカラーリムーバーＮ。内容量230mL。成分：アセトン、水、酢酸ブチル、PG。コットンに適量をとり、ネイルカラーをふきとります。JAN 4973167209325。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ケイト ネイルカラーリムーバーＮ",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/kate/4973167209325/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ネイルホリック トリートメントリムーバー 100mL",
+      "asin": "B07DHVSKDQ",
+      "brand": "NAIL HOLIC",
+      "candidate_price_observed_at": "2026-12-05T03:29:18.080478+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "liquid_home",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51CUfHVhXuS._AC_SY300_SX300_QL70_ML2_.jpg",
+      "jan": "4550584085352",
+      "model": "4971710472608",
+      "observed_price": 638,
+      "product_id": "AMZ-B07DHVSKDQ",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p4",
+      "review_count": 118,
+      "search_key": "ネイルホリック トリートメントリムーバー 100mL",
+      "selection_reason": "ネイルホリック トリートメントリムーバー 100mL。ラメ入りのネイルカラーも素早く落とすリムーバー。成分にはアセトン、アーモンド油、アルガニアスピノサ核油、スクワラン。",
+      "sources": [
+        {
+          "brand": "NAIL HOLIC",
+          "excerpt": "ネイルホリック トリートメントリムーバー 100mL。在庫あり。 ￥638。新品購入枠。星4.1。レビュー118件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ネイルホリック トリートメントリムーバー 100mL",
+          "url": "https://www.amazon.co.jp/dp/B07DHVSKDQ?th=1",
+          "verified": true
+        },
+        {
+          "brand": "NAIL HOLIC",
+          "excerpt": "ネイルホリック トリートメントリムーバー 100mL。ラメ入りのネイルカラーも素早く落とすリムーバー。成分にはアセトン、アーモンド油、アルガニアスピノサ核油、スクワラン。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ネイルホリック トリートメントリムーバー 100mL",
+          "url": "https://www.kose.co.jp/nailholic/nailcare/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "資生堂 (SHISEIDO) トリートメント エナメルリムーバー 40mL",
+      "asin": "B00I0ZVBPK",
+      "brand": "資生堂",
+      "candidate_price_observed_at": "2026-12-05T03:29:18.080483+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "formula_choice",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41VffsZLXlL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "observed_price": 353,
+      "product_id": "AMZ-B00I0ZVBPK",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p5",
+      "review_count": 316,
+      "search_key": "資生堂 トリートメント エナメルリムーバー 40mL",
+      "selection_reason": "資生堂 トリートメント エナメルリムーバー 40mL。ネールエナメル用除去液。コットンに含ませて使用。全成分にアセトン・香料を含む。",
+      "sources": [
+        {
+          "brand": "資生堂",
+          "excerpt": "資生堂 (SHISEIDO) トリートメント エナメルリムーバー 40mL。在庫あり。 ￥353。新品購入枠。星4.1。レビュー316件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "資生堂 (SHISEIDO) トリートメント エナメルリムーバー 40mL",
+          "url": "https://www.amazon.co.jp/dp/B00I0ZVBPK?th=1",
+          "verified": true
+        },
+        {
+          "brand": "資生堂",
+          "excerpt": "資生堂 トリートメント エナメルリムーバー 40mL。ネールエナメル用除去液。コットンに含ませて使用。全成分にアセトン・香料を含む。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "資生堂 トリートメント エナメルリムーバー 40mL",
+          "url": "https://www.shiseido.co.jp/sw/onlinestore/products/008002.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "アンドネイル モイスチャースパリムーバーN ネイル 乾燥 ネイルリムーバー 除光液 アセトンフリー 100mL",
+      "asin": "B007XA1Y00",
+      "brand": "アンドネイル",
+      "candidate_price_observed_at": "2026-12-05T03:29:18.080486+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "formula_choice",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61cuX9e--VL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "observed_price": 1540,
+      "product_id": "AMZ-B007XA1Y00",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "JODSONE ジェルネイルリムーバー 18ml 大容量 除光液",
-      "selection_score": 0.35,
-      "selected_variant": {
-        "volume_ml": 230,
-        "count": 1,
-        "type": "マニキュア用アセトン系リムーバー"
-      }
+      "review_count": 877,
+      "search_key": "アンドネイル モイスチャースパリムーバーN 100mL",
+      "selection_reason": "アンドネイル モイスチャースパリムーバーN＜除光液＞100mL。ノンアセトン。コットンに適量を含ませてネイルカラーを落とします。",
+      "sources": [
+        {
+          "brand": "アンドネイル",
+          "excerpt": "アンドネイル モイスチャースパリムーバーN ネイル 乾燥 ネイルリムーバー 除光液 アセトンフリー 100mL。在庫あり。 ￥1,540。新品購入枠。星4.3。レビュー877件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "アンドネイル モイスチャースパリムーバーN ネイル 乾燥 ネイルリムーバー 除光液 アセトンフリー 100mL",
+          "url": "https://www.amazon.co.jp/dp/B007XA1Y00?th=1",
+          "verified": true
+        },
+        {
+          "brand": "アンドネイル",
+          "excerpt": "アンドネイル モイスチャースパリムーバーN＜除光液＞100mL。ノンアセトン。コットンに適量を含ませてネイルカラーを落とします。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アンドネイル モイスチャースパリムーバーN＜除光液＞100mL",
+          "url": "https://www.ishizawa-lab.co.jp/andnail/remover.html",
+          "verified": true
+        },
+        {
+          "brand": "アンドネイル",
+          "excerpt": "アンドネイル モイスチャースパリムーバーN。全成分にレモン果皮油、オレンジ油、ニオイテンジクアオイ油などを配合。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アンドネイル モイスチャースパリムーバーN",
+          "url": "https://www.ishizawa-lab.co.jp/seibun/andnail.html",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "compatible_nail_products",
-      "formula_and_labeling"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B003WU8AK2",
+            "reason": "デュカート マイルドネイルエナメルリムーバー 携帯用 (2mL×8包入)。シート1枚で両手のネイルエナメルを落とせます。JANコード:4901604466079。"
+          },
+          {
+            "asin": "B08DTY6QFL",
+            "reason": "無印良品 除光液（携帯用）4934761524733。1枚入りの個包装。天然オレンジ油（マニュキュア除去成分）配合。アセトンフリー。"
+          }
+        ]
+      },
+      {
+        "axis_id": "liquid_home",
+        "products": [
+          {
+            "asin": "B0741C5YMV",
+            "reason": "ケイト ネイルカラーリムーバーＮ。内容量230mL。成分：アセトン、水、酢酸ブチル、PG。コットンに適量をとり、ネイルカラーをふきとります。JAN 4973167209325。"
+          },
+          {
+            "asin": "B07DHVSKDQ",
+            "reason": "ネイルホリック トリートメントリムーバー 100mL。ラメ入りのネイルカラーも素早く落とすリムーバー。成分にはアセトン、アーモンド油、アルガニアスピノサ核油、スクワラン。"
+          }
+        ]
+      },
+      {
+        "axis_id": "formula_choice",
+        "products": [
+          {
+            "asin": "B00I0ZVBPK",
+            "reason": "資生堂 トリートメント エナメルリムーバー 40mL。ネールエナメル用除去液。コットンに含ませて使用。全成分にアセトン・香料を含む。"
+          },
+          {
+            "asin": "B007XA1Y00",
+            "reason": "アンドネイル モイスチャースパリムーバーN＜除光液＞100mL。ノンアセトン。コットンに適量を含ませてネイルカラーを落とします。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 6,
+    "comparison_axes_covered": [],
+    "method": "coo_six_distinct_brand_source_bound"
   },
   "slug": "nail-polish-removers"
 }
