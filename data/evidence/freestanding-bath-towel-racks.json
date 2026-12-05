@@ -4,160 +4,385 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "usable_hanging_width",
+      "id": "wall_depth",
       "keywords": [
-        "バーの有効幅",
-        "タオル寸法",
-        "二つ折り",
-        "バー本数"
+        "壁際に置く奥行から考える"
       ],
-      "label": "タオルを掛けられる有効幅"
+      "label": "壁際に置く奥行から考える"
     },
     {
-      "id": "bar_layout",
+      "id": "family_bars",
       "keywords": [
-        "バー間隔",
-        "段差",
-        "床からの高さ",
-        "耐荷重"
+        "家族のタオルを一枚ずつ掛ける"
       ],
-      "label": "バーの間隔と高さ"
+      "label": "家族のタオルを一枚ずつ掛ける"
     },
     {
-      "id": "installation_and_storage",
+      "id": "adjustable_use",
       "keywords": [
-        "外寸",
-        "脚部",
-        "折りたたみ",
-        "組み立て"
+        "収納やバーの向きを変えられる"
       ],
-      "label": "設置面積と収納方法"
+      "label": "収納やバーの向きを変えられる"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/freestanding-bath-towel-racks/freestanding-bath-towel-racks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "24de16b3704d2df5c572f9a03d437c113a0ff56290f4b8bc6805505796ac589d",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23666,
+      "member_binding_revision": 4,
+      "output_tokens": 1000,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 162,
+      "session_id": "01a2442a-ce0c-7870-8481-04eac0e44130",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wall_depth",
+              "quote": "Approx. W 25.6 x D 5.9 x H 29.5 inches (65 x 15 x 75 cm)"
+            }
+          ],
+          "reason": "山崎実業5576は側面から掛けられる自立式で、奥行15cmという壁際の設置を考える具体的な情報がある。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wall_depth",
+              "quote": "商品サイズ（mm） 幅 奥行 高さ 750 270 850\nバスタオル4枚"
+            }
+          ],
+          "reason": "アイリスオーヤマTH-86KRはメーカー資料で奥行27cmとバスタオル4枚用であることを確認でき、設置奥行を軸に紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "family_bars",
+              "quote": "Holds 4 bath towels up to 29.1 inches (74 cm) wide"
+            }
+          ],
+          "reason": "積水樹脂商事STIK-B4は掲載資料に幅74cmまでのバスタオルを4枚掛けられるとあり、家族のタオルを分けて掛ける切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "family_bars",
+              "quote": "Bestco NY-281 Stainless Steel Towel Rack, Towel Stand, Wide, Holds 5 Bath Towels"
+            }
+          ],
+          "reason": "ベストコNY-281は掲載タイトルにバスタオル5枚用と明記され、家族のタオルを掛ける切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "adjustable_use",
+              "quote": "商品サイズ（mm） 幅 奥行 高さ 830 460 720\n収納時サイズ（約） 460×55×810mm"
+            }
+          ],
+          "reason": "アイリスオーヤマTHE-830Rはメーカー資料に使用時と収納時の寸法があり、収納時に形を変えて使う切り口で紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "adjustable_use",
+              "quote": "Other three arms rotate 360 degrees, excluding the top bar"
+            }
+          ],
+          "reason": "YOFOVIの床置き式タオル掛けは掲載資料に4本のバーと上段を除く3本の回転が記され、バーの向きを変える切り口に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6点はいずれも自立式タオル掛けで、各紹介切り口に2点ずつ適合する。p2とp5は同じブランドだが、型番と使用時寸法が異なり、同一商品の色・包装違いを示す証拠はない。各商品の識別と紹介に必要な事実は提示された資料で確認できる。記事は未提出のため、記事本文に関する項目は評価対象外。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "平安伸銅工業 バスタオルハンガー STH-40WH",
-      "asin": "B0D25HRZ5N",
-      "brand": "平安伸銅工業",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51kTi0xvS1L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "bar_layout"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0D25HRZ5N",
-      "ref": "p1",
-      "search_key": "HEIAN SHINDO バスタオルスタンド マットホワイト 耐",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "model": "STH-40WH",
-        "color": "マットホワイト",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "アイリスオーヤマ スタイルタオルハンガー THS-680",
-      "asin": "B0DF7BNM8V",
-      "brand": "アイリスオーヤマ",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61js11bl3jL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "installation_and_storage"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0DF7BNM8V",
-      "ref": "p2",
-      "search_key": "AMUU バスタオルハンガー 伸縮式 おりたたみ タオル 折りた",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "model": "THS-680",
-        "color": "ホワイト",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "天馬 ポーリッシュ ブラック物干し バスタオルスタンド PSBK-02",
-      "asin": "B0C5X47WS3",
-      "brand": "天馬",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61kghvL+vhL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0C5X47WS3",
-      "ref": "p3",
-      "search_key": "無印良品 アルミ バスタオル用伸縮ハンガー 約幅44cm 伸長時",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "PSBK-02",
-        "color": "マットブラック",
-        "quantity": 1
-      }
-    },
-    {
-      "amazon_title": "グローバルアロー BIERTA クロスドライヤー H04-5013",
-      "asin": "B01CG1OACE",
-      "brand": "グローバルアロー",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41a7N3GWvQL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B01CG1OACE",
-      "ref": "p4",
-      "search_key": "レック 「5つ干し」 ダブル 大判 バスタオル ・ トレーナー",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "H04-5013",
-        "color": "ナチュラル",
-        "jan": "4544632215167",
-        "quantity": 1
-      }
-    },
-    {
-      "amazon_title": "山崎実業 横から掛けられるバスタオルハンガー3連 タワー ブラック4980",
-      "asin": "B085XN24D7",
+      "amazon_title": "Yamazaki 5576 Bath Towel Hanger, Can Be Hanged From The Side, Slim, White, Approx. W 25.6 x D 5.9 x H 29.5 inches (65 x 15 x 75 cm), Tower, Towel Hanger, Clothes Drying",
+      "asin": "B09RF39MVW",
       "brand": "山崎実業",
+      "discovery_axis_id": "wall_depth",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61qVDzVfORL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61pH6DTmg3L._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B085XN24D7",
-      "ref": "p5",
-      "search_key": "UTIMIU バスタオルスタンド バスタオルハンガー スリム タ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "4980",
-        "color": "ブラック",
-        "quantity": 1
-      }
+      "product_id": "AMZ-B09RF39MVW",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p1",
+      "review_count": 282,
+      "search_key": "山崎実業 Yamazaki 5576 Bath Towel Hanger",
+      "selection_reason": "幅65×奥行15cmの自立式。側面から掛けられる",
+      "sources": [
+        {
+          "brand": "山崎実業",
+          "excerpt": "Yamazaki 5576 Bath Towel Hanger, Can Be Hanged From The Side, Slim, White, Approx. W 25.6 x D 5.9 x H 29.5 inches (65 x 15 x 75 cm), Tower, Towel Hanger, Clothes Drying\nAbout this item Color: White Material: Steel (Unichrome Plated + Powder Coating) Size: Approx. 25.6 x 5.9 x 29.5 inches (65 x 15 x 75 cm). Weight: Approx. 6 lbs (2.7 kg) Weight capacity: About 17.64 oz per hanger Accessories: Hex wrench › See more product details\nColor white Material Quality Display: Body: Steel (unichrome plating + powder coating) Product Dimensions 65L x 15W x 75H cm Finish Type Powder Coated Brand YAMAZAKI",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Yamazaki 5576 Bath Towel Hanger, Can Be Hanged From The Side, Slim, White, Approx. W 25.6 x D 5.9 x H 29.5 inches (65 x 15 x 75 cm), Tower, Towel Hanger, Clothes Drying",
+          "url": "https://www.amazon.co.jp/dp/B09RF39MVW?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "エカンズ 伸縮式タオルハンガー OT-60W オフホワイト",
-      "asin": "B0CVPH1TS3",
-      "brand": "エカンズ",
+      "amazon_title": "Iris Ohyama TH-86KR Towel Hanger, White",
+      "asin": "B00KV2DIWO",
+      "brand": "アイリスオーヤマ",
+      "discovery_axis_id": "wall_depth",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71YPILuDTmL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61bEmW1jUpL._AC_SL1000_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0CVPH1TS3",
+      "product_id": "AMZ-B00KV2DIWO",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 825,
+      "search_key": "アイリスオーヤマ Iris Ohyama TH-86KR Towel Hanger",
+      "selection_reason": "幅75×奥行27cmで、バスタオル4枚を掛けられる型",
+      "sources": [
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "Iris Ohyama TH-86KR Towel Hanger, White\nAbout this item Product Size (W x D x H): Approx. 29.5 x 10.6 x 33.5 inches (75 Weight: Approx. 2.6 lbs (1.18 kg) Material: Polypropylene, PVC coated steel pipe Load Capacity: 11.0 lbs › See more product details\nColor 4 Material Alloy Steel Product Dimensions 75L x 27W x 85H cm Finish Type Painted Brand Iris Ohyama",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Iris Ohyama TH-86KR Towel Hanger, White",
+          "url": "https://www.amazon.co.jp/dp/B00KV2DIWO",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "タオルハンガー TH-86KR ホワイト\n4905009472383\n商品サイズ（mm） 幅 奥行 高さ 750 270 850\nバスタオル4枚",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "タオルハンガー TH-86KR ホワイト",
+          "url": "https://www.irisohyama.co.jp/products/home-supplies/clothesline/parasol-towel-hanger/bath-towel-hanger",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Sekisuijushoji STIK-B4 Bath Towel Stand",
+      "asin": "B07MMV7CVD",
+      "brand": "積水樹脂商事",
+      "discovery_axis_id": "family_bars",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61vqCJ5vurL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B07MMV7CVD",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p3",
+      "review_count": 230,
+      "search_key": "積水樹脂商事 Sekisuijushoji STIK-B4 Bath Towe",
+      "selection_reason": "幅74cmまでのバスタオル4枚を横から掛けられる",
+      "sources": [
+        {
+          "brand": "積水樹脂商事",
+          "excerpt": "Sekisuijushoji STIK-B4 Bath Towel Stand\nAbout this item Bath towel stand that slips through side The outer and inner side of the towel can be dried, so it is very breathable Holds 4 bath towels up to 29.1 inches (74 cm) wide Can dry up to 8 face towels Product Size (W x D x H): Approx. 31.1 x 7.9 x 33.5 inches (79 › See more product details\nBrand 積水樹脂商事(Sekisuijushishoji) Color white Material Acrylonitrile Butadiene Styrene, Alloy Steel Special Feature Pieces Style Modern Recommended Uses For Product Clothing Product Dimensions 79L x 20W x 85H cm Water Resistance Level Not Water Resistant Item Weight 1.4 Kilograms Shape Stand See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Sekisuijushoji STIK-B4 Bath Towel Stand",
+          "url": "https://www.amazon.co.jp/dp/B07MMV7CVD?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Bestco NY-281 Stainless Steel Towel Rack, Towel Stand, Wide, Holds 5 Bath Towels, Width 32.7 x Depth 11.8 x Height 33.1 inches (83 x 30 x 84 cm), Light Gray",
+      "asin": "B0C5BMQ24T",
+      "brand": "ベストコ",
+      "discovery_axis_id": "family_bars",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41LS9TN7nEL._AC_SL1000_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0C5BMQ24T",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p4",
+      "review_count": 107,
+      "search_key": "ベストコ Bestco NY-281 Stainless Steel To",
+      "selection_reason": "バスタオル5枚用の自立式で幅83×奥行30cm",
+      "sources": [
+        {
+          "brand": "ベストコ",
+          "excerpt": "Bestco NY-281 Stainless Steel Towel Rack, Towel Stand, Wide, Holds 5 Bath Towels, Width 32.7 x Depth 11.8 x Height 33.1 inches (83 x 30 x 84 cm), Light Gray\nAbout this item Size: Width 32.7 inches (83 cm) x Depth 11.8 inches (30 cm) x Height 33.1 inches (84 cm), Weight: Approx. 2.9 lbs (1.3 kg) Material: Pipe part: Stainless steel wrapped steel pipe; Resin part: ABS resin Country of Origin: China Load Capacity: Approx. 11 lbs (5 kg) › See more product details\nColor gray (light gray) Material Stainless Steel Product Dimensions 30L x 83W x 84H cm Finish Type Polished Brand Bestco",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bestco NY-281 Stainless Steel Towel Rack, Towel Stand, Wide, Holds 5 Bath Towels, Width 32.7 x Depth 11.8 x Height 33.1 inches (83 x 30 x 84 cm), Light Gray",
+          "url": "https://www.amazon.co.jp/dp/B0C5BMQ24T?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Iris Ohyama THE-830R Towel Hanger",
+      "asin": "B00KV2CVZE",
+      "brand": "アイリスオーヤマ",
+      "discovery_axis_id": "adjustable_use",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61PAoid5ndL._AC_SL1000_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B00KV2CVZE",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p5",
+      "review_count": 2031,
+      "search_key": "アイリスオーヤマ Iris Ohyama THE-830R Towel Hange",
+      "selection_reason": "床置き式。使用時奥行46cm、収納時約5.5cm",
+      "sources": [
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "Iris Ohyama THE-830R Towel Hanger\nAbout this item Product Size (W x D x H): Approx. 32.7 x 18.1 x 28.3 inches (83 Weight: Approx. 3.3 lbs (1.5 kg) Materials: Steel (epoxy powder coating), Steel (polyethylene coating), Polypropylene Stored Size (W x D x H): Approx. 18.1 x 2.2 x 31.9 inches (46 x 5 Load Capacity: 13.2 lbs (6 kg), 10.6 oz (300 g) per bottle (when evenly dried) › See more product details\nMaterial Alloy Steel, Polypropylene Product Dimensions 46D x 83W x 72H cm Brand Iris Ohyama Color Alloy Steel Mounting Type Floor Mount Item Weight 1.5 Kilograms Weight Limit 6 Kilograms Special Feature Lightweight & Compact Manufacturer アイリスオーヤマ(IRIS OHYAMA) Unit Count 1 Count See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Iris Ohyama THE-830R Towel Hanger",
+          "url": "https://www.amazon.co.jp/dp/B00KV2CVZE",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "タオルハンガー THE-830R\n4905009472390\n商品サイズ（mm） 幅 奥行 高さ 830 460 720\n収納時サイズ（約） 460×55×810mm\n干せる目安（約） タオル20枚",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "タオルハンガー THE-830R",
+          "url": "https://www.irisohyama.co.jp/products/home-supplies/clothesline/parasol-towel-hanger/bath-towel-hanger",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "タオルハンガー 527185 アイリスオーヤマ THE-830R\nバスタオルも干すことができます。\n製品サイズ：W830×D460×H720mm",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "タオルハンガー 527185 アイリスオーヤマ THE-830R",
+          "url": "https://www.matsuyoshi.co.jp/item/00198483/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Freestanding Towel Rack, 40\" Height, Standing Towel Rack for Bathroom, Weighted Base, Modern Floor Towel Drying Holder Stand, with 4 Swivel Arms, Stainless Steel, Chrome, YOFOVI",
+      "asin": "B0C7QKQKPJ",
+      "brand": "YOFOVI",
+      "discovery_axis_id": "adjustable_use",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71yEJM9vFJL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0C7QKQKPJ",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p6",
-      "search_key": "アイリスオーヤマ スタイルタオルハンガー 洗濯物干し 室内 部屋",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model": "OT-60W",
-        "color": "オフホワイト（Amazonホワイト）",
-        "quantity": 1
-      }
+      "review_count": 467,
+      "search_key": "YOFOVI Freestanding Towel Rack, 40\" Hei",
+      "selection_reason": "床置きの支柱式。4本のうち上段を除く3本が回る",
+      "sources": [
+        {
+          "brand": "YOFOVI",
+          "excerpt": "Freestanding Towel Rack, 40\" Height, Standing Towel Rack for Bathroom, Weighted Base, Modern Floor Towel Drying Holder Stand, with 4 Swivel Arms, Stainless Steel, Chrome, YOFOVI\nAbout this item Higher Towel Rack - YOFOVI upgrades the height of the freestanding towel rack to 40 inches and fits all bath towels. Avoid towel touching wet floor. Overall Size: (L)18.9 x W7.87 x H40.35 inches Wobble Weighted Base - The 4 tiers stable standing towel rack for bathroom is constructed with a 5 pound less base to prevent the towel rack stand from tipping ELEGANT DESIGN - 4 bar design gives you more space for your towel in your bathroom towel rack. Other three arms rotate 360 degrees, excluding the top bar, separating the towel and drying effectively RUST PROOF & SPACE SAVING - Premium stainless steel with a sleek chrome finish This towel drying holder stand is durable and long lasting. The compact size is portable and easily fits in tight spaces and keeps your bathroom clean at all times MULTI-FUNCTIONAL - The simple design is perfect for bathrooms, bedrooms, laundry rooms, apartments, campers, RVS, hotels, pools. Personalize your towel to fit your space EASY TO ASSEMBLE - Free standing towel drying holder with no drilling No glue, nails or hammer required. Simple steps to complete the installation. Regularly wipe with a soft wet towel BUY WITH CONFIDENCE - If you need some support or are not satisfied with your towel rack, please feel free to let us know. Our professional customer service team offers this standing towel rack troubleshooting service 24/7 › See more product details\nColor クロム Material ステンレス鋼 Product Dimensions 48L x 20W x 102.5H cm Finish Type ポリッシュ Brand YOFOVI",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Freestanding Towel Rack, 40\" Height, Standing Towel Rack for Bathroom, Weighted Base, Modern Floor Towel Drying Holder Stand, with 4 Swivel Arms, Stainless Steel, Chrome, YOFOVI",
+          "url": "https://www.amazon.co.jp/dp/B0C7QKQKPJ",
+          "verified": true
+        },
+        {
+          "brand": "YOFOVI",
+          "excerpt": "YOFOVI Freestanding Towel Rack\nASIN B0C7QKQKPJ\nModel Number 40INCH-4ARM-SS",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "YOFOVI Freestanding Towel Rack 40-inch",
+          "url": "https://cayman.desertcart.com/products/577243214-freestanding-towel-rack-40-inch-tall-standing-towel-racks-bathroom",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "bar_layout",
-      "installation_and_storage"
-    ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "wall_depth",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09RF39MVW",
+            "reason": "幅65×奥行15cmの自立式。側面から掛けられる"
+          },
+          {
+            "anchor": null,
+            "asin": "B00KV2DIWO",
+            "reason": "幅75×奥行27cmで、バスタオル4枚を掛けられる型"
+          }
+        ]
+      },
+      {
+        "axis_id": "family_bars",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07MMV7CVD",
+            "reason": "幅74cmまでのバスタオル4枚を横から掛けられる"
+          },
+          {
+            "anchor": null,
+            "asin": "B0C5BMQ24T",
+            "reason": "バスタオル5枚用の自立式で幅83×奥行30cm"
+          }
+        ]
+      },
+      {
+        "axis_id": "adjustable_use",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B00KV2CVZE",
+            "reason": "床置き式。使用時奥行46cm、収納時約5.5cm"
+          },
+          {
+            "anchor": null,
+            "asin": "B0C7QKQKPJ",
+            "reason": "床置きの支柱式。4本のうち上段を除く3本が回る"
+          }
+        ]
+      }
+    ]
   },
   "slug": "freestanding-bath-towel-racks"
 }

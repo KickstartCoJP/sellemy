@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 365,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 365
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1737
-  },
-  "generated_at": "2026-10-09T09:12:59.380388+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-05T03:47:34.832772+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "55a168820a9efaec40e2dfc685b9f3af7e38408b32ec6e8f592d74688b56650e",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-freestanding-bath-towel-racks-c1b1131ff0ad45d5",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "c1b1131ff0ad45d532303d49a3a13b7d283110a5d3005a6e3a27ef77a7bed413",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "bd781c899a48624447bac6b362305248146a83e927d8df5f803428f46c323a46",
+  "member_binding_revision": 65,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/09/28/rollout-2026-09-28T18-23-07-01a0e753-400f-7742-addc-09e42523b98c.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 83.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-07-20-01a2442b-a278-7b53-a387-7cad3e513d13.jsonl",
+      "used_percent": 17.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 84,
-    "selected_route": "openai_api",
+    "remaining_percent": 83.0,
+    "roll": 35,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T09:12:59.381061+00:00",
+  "routing_recorded_at": "2026-12-05T03:47:34.834377+00:00",
+  "summary": "脱衣所の自立式タオルラックにタオルを掛ける場面。PNG、1536x1024を確認済み。",
+  "thread_id": "01a2444c-41e9-7951-82e5-3de113a14913",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 151040,
+    "input_tokens": 157023,
+    "output_tokens": 626,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 157649,
+    "uncached_input_tokens": 5983
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "bd781c899a48624447bac6b362305248146a83e927d8df5f803428f46c323a46",
+    "model": "gpt-6-sol",
+    "reason": "自立式タオルハンガーに複数のタオルを掛ける場面で、明らかな手足の異常や器具の破綻は見えません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
