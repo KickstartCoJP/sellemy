@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-beauty-advent-calendars-6-picks-219d9cb2809f187b",
-  "request_sha256": "219d9cb2809f187bd8172b148b2dc34dd7ee2c7de3d4129aff5aea82a809a3b4",
-  "image_sha256": "89be1264671a4decbd2c7cdab53c42d7afdad90cb30af9528ad6693a382a3331",
-  "width": 1536,
+  "generated_at": "2026-12-05T10:03:38.678769+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T22:05:13.016366+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c8d7b8d63754b87a3ac8650c81622a23ae9e492eee0adc349bd3cab2b2616116",
+  "member_binding_revision": 93,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 75.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/05/rollout-2026-12-05T16-15-21-01a2450e-b4a4-7790-8316-98a33f14163a.jsonl",
+      "used_percent": 25.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 75.0,
+    "roll": 72,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T10:03:38.680347+00:00",
+  "summary": "A hand opens an unbranded beauty advent calendar at a winter vanity. Verified PNG at 1536x1024.",
+  "thread_id": "01a245a7-4653-7a92-b263-033c89437b9c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 92288,
+    "input_tokens": 99495,
+    "output_tokens": 1577,
+    "reasoning_output_tokens": 272,
+    "total_tokens": 101072,
+    "uncached_input_tokens": 7207
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "c8d7b8d63754b87a3ac8650c81622a23ae9e492eee0adc349bd3cab2b2616116",
+    "model": "gpt-6-sol",
+    "reason": "引き出し式のコスメアドベントカレンダーからクリームを取り出す場面で、見えている手や箱に明らかな形状の破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
