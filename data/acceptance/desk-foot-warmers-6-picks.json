@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5f630a4ecc389f91dc351bf5ecd1af2232a2793e59403d53da1c2dd32ae3d671",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24273,
+    "member_binding_revision": 4,
+    "output_tokens": 998,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 198,
+    "reused_product_qa": true,
+    "session_id": "01a24458-ea57-7742-a89a-b311490f611f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4b84c2476766f7a69c28a457abecaca62b8a7bdfc26b516aee42e7b59599a8dc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「デスクヒーター」「DC-PKD4-H」「本体サイズ:48×45×30cm」とあり、机周りで使うパネル型の足元暖房として紹介できる。p3とは型番と製品形状が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「電気ホットマット 80×40cm」「MFM801H-H」とあり、足元に置く横長のマットとして識別・紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "feet_inside",
+            "quote": "マルチウォーマーに足を入れて使用するイメージ"
+          }
+        ],
+        "reason": "掲載資料に「足温器」「DF-SAC30-T」とあり、メーカー資料も「マルチウォーマーに足を入れて使用するイメージ」と示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "feet_inside",
+            "quote": "Sugiyama 洗える 電気足温器 ホット脚入れヒーター 日本製 フットウォーマー 省エネ 頭寒足熱 無段階温度調節 NA-21SHZ(TA)"
+          }
+        ],
+        "reason": "掲載資料に「ホット脚入れヒーター」「NA-21SHZ(TA)」「サイズ／約43×43×115cm」とあり、脚を入れる形状に沿って紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_mat",
+            "quote": "アイリスオーヤマ フットウォーマー 足元ヒーター ミニホットカーペット 足温器 40×40cm HCM-40S-T ブラウン"
+          }
+        ],
+        "reason": "掲載資料に「ミニホットカーペット」「40×40cm」「HCM-40S-T」とあり、床に敷く足元マットとして紹介できる。メーカー説明書には折り曲げや段差のある場所で使用しない旨の記載がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_mat",
+            "quote": "サイズは40×40cm。"
+          }
+        ],
+        "reason": "掲載資料に「ミニマット 40×40cm」「YMM-W402」とあり、メーカー資料も「サイズは40×40cm」と示している。p5とはブランドと型番が異なる製品として識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも机周りの足元暖房に関連し、商品名・型番と資料から個別に識別できる。各紹介切り口に2商品ずつ配置され、形状や使い方に沿った紹介が可能。記事は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

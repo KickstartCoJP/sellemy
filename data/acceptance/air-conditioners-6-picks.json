@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4bd0bd6e069fddcfe1d6d48a23a1816a305ea9cec358680f018f8f81b0c4078a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 25303,
+    "member_binding_revision": 4,
+    "output_tokens": 1026,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 151,
+    "reused_product_qa": true,
+    "session_id": "01a24455-427b-7471-9ba4-9a0b19b32a57",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "af3b7c1acf82b3a9afc2bcda7aa08815e552c7acf7470a8a1159cbd8ff33973e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "space_check",
+            "quote": "室内機 : AS-C226T-W。室外機 : AO-C226T。横幅728mm×高さ250mmのコンパクトモデル。"
+          }
+        ],
+        "reason": "メーカー資料が室内機AS-C226T-Wと寸法を示しており、設置場所の寸法から探す切り口に合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "space_check",
+            "quote": "形名 室内機 AY-U22DH 室外機 AU-U22DHY。室内機の幅：795 mm、高さ：252 mm。"
+          }
+        ],
+        "reason": "メーカーの寸法図がAY-U22DHの室内機寸法を示しており、窓まわりの高さと幅を考える候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "inside_care",
+            "quote": "水内部クリーン（結露水洗浄）。冷房運転で発生させた結露水を利用して熱交換器の汚れを洗浄。"
+          }
+        ],
+        "reason": "メーカー資料がS225ATES-Wを識別し、熱交換器を結露水で洗浄する機能を示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "inside_care",
+            "quote": "RAS-AJ2225S。室外機 RAC-AJ2225S。冷房・除湿運転後に、自動で約2時間の送風運転を行い、室内機内部の水分を乾燥させます。"
+          }
+        ],
+        "reason": "メーカー資料がRAS-AJ2225Sを識別し、冷房・除湿後に室内機内部を送風で乾燥させる機能を示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "power_check",
+            "quote": "MSZ-GV2225 冷暖房とも主に6畳。室内機寸法 H295×W799×D225(据付後230)mm。単相100Ｖ/15A。"
+          }
+        ],
+        "reason": "メーカー資料がMSZ-GV2225の単相100V・15A仕様を示しており、買い替え時に電源条件を見る切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "power_check",
+            "quote": "CS-225DFL。電源 単相100V。冷房 6～9畳、暖房 5～6畳。すぐでる冷房。"
+          }
+        ],
+        "reason": "メーカー資料がCS-225DFLの単相100V仕様を示しており、買い替え前に電源条件を考える候補として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された6商品はそれぞれ異なる機種として識別でき、エアコンの購入意図と担当する紹介切り口に合う。各商品の紹介に必要な事実も提示された資料で裏付けられる。記事本文は未提出のため、記事に関する項目は判定対象外としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

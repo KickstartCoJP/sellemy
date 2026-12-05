@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-desk-foot-warmers-6-picks-cf2290ad119e96fb",
-  "request_sha256": "cf2290ad119e96fb00911610277c73cec3412877f71928a120af95316935bbb6",
-  "image_sha256": "d6179beb1aa246fc7b17fce910cd1ab63e3ab57bf810c4b2263dd2516f5e7c47",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:32:07.441343+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-27T01:20:37.713271+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4eb2a06f019f681d3933bf2d5df51d75488c8d3decee2d2d76f136b27ac9bef2",
+  "member_binding_revision": 86,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-25-16-01a244e0-d96a-7161-ad5a-e4fb885c84f5.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 88,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:32:07.442581+00:00",
+  "summary": "冬の作業机の足元で電気足温マットを使う場面。PNG形式と1536x1024の寸法を検証済み。",
+  "thread_id": "01a244e0-d96a-7161-ad5a-e4fb885c84f5",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 175872,
+    "input_tokens": 181804,
+    "output_tokens": 642,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 182446,
+    "uncached_input_tokens": 5932
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "under-desk lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "4eb2a06f019f681d3933bf2d5df51d75488c8d3decee2d2d76f136b27ac9bef2",
+    "model": "gpt-6-sol",
+    "reason": "足元のマットに両足を置く場面で、記事の題材に合っている。明らかな人体や物体の破綻は見えない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

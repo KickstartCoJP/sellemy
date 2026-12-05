@@ -1,157 +1,449 @@
 {
-  "slug": "ceramic-fan-heaters-6-picks",
-  "category": "gadget",
-  "canonical_url": "https://www.sellemy.jp/article/gadget/ceramic-fan-heaters-6-picks.html",
-  "eyecatch_image": "https://www.sellemy.jp/img/ceramic-fan-heaters-6-picks/ceramic-fan-heaters-6-picks.png",
   "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/ceramic-fan-heaters-6-picks.html",
+  "category": "gadget",
   "comparison_axes": [
     {
-      "id": "heating_power",
-      "label": "暖房能力・畳数目安",
+      "id": "manual_power",
       "keywords": [
-        "出力",
-        "適用畳数",
-        "即暖性"
+        "強",
+        "弱",
+        "手動"
+      ],
+      "label": "手動で温風の強弱を切り替える"
+    },
+    {
+      "id": "body_space",
+      "keywords": [
+        "本体サイズ",
+        "設置"
+      ],
+      "label": "本体の寸法と周囲の余白を見る"
+    },
+    {
+      "id": "timer_stop",
+      "keywords": [
+        "切タイマー",
+        "人感センサー"
+      ],
+      "label": "作業時間に合わせて停止を設定する"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/ceramic-fan-heaters-6-picks/ceramic-fan-heaters-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "22b3ad5b71570087a464c3728d83e4de7c4476dd984175989fc4e0b177afef2e",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25646,
+      "member_binding_revision": 4,
+      "output_tokens": 1151,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 180,
+      "session_id": "01a24458-947a-7b21-bade-38f4a9be98a4",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "manual_power",
+              "quote": "ダイヤルで切・弱・強を選択。温風の強さ（風量）は切り換わりません。"
+            }
+          ],
+          "reason": "山善 HF-L122(W)として識別できるセラミックファンヒーター。説明書が手動の切・弱・強の選択と、風量は切り替わらない点を裏付ける。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "manual_power",
+              "quote": "消費電力(50/60Hz) 温風｢強｣：1150/1100W。温風｢弱｣：640/615W。スイッチの種類 切換 強･弱･切。"
+            }
+          ],
+          "reason": "パナソニック DS-FAN1200-Wとして識別できるセラミックファンヒーター。メーカー仕様が強・弱・切の切り替えと各設定の消費電力を裏付ける。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "body_space",
+              "quote": "本体サイズ Ｗ131mm×Ｈ75mm×Ｄ84mm。消費電力200W。前方50cm以上、上方50cm以上。"
+            }
+          ],
+          "reason": "トップランド SC-CH23WTとして識別できる小型セラミックヒーター。メーカー資料に本体寸法と前方・上方に必要な空間が示され、設置場所を考える切り口に適合する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "body_space",
+              "quote": "幅176×奥行145×高さ280 mm。人感センサー付セラミックファンヒーター800W JCH-M082T。"
+            }
+          ],
+          "reason": "アイリスオーヤマ JCH-M082Tとして識別できるセラミックファンヒーター。説明書の本体寸法が、置き場所と周囲の余白を考えるための根拠になる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "timer_stop",
+              "quote": "型名 EF-P1200H。温風「強」1200/1200 W、温風「弱」670/670 W。切タイマー、入タイマー。"
+            }
+          ],
+          "reason": "ダイニチ EF-P1200H-Wとして識別できるセラミックファンヒーター。メーカー資料が入・切タイマーを示し、停止時刻を設定する切り口に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "timer_stop",
+              "quote": "タイマー設定時は人感センサー運転は設定できません。設定した時間が経過すると、自動的に運転を停止する切タイマー。"
+            }
+          ],
+          "reason": "シロカ SH-CF131として識別できるセラミックファンヒーター。メーカー資料が切タイマーと人感センサー運転、およびタイマー設定時の併用制限を裏付ける。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "記事未提出の根拠情報のみを審査。6商品は掲載タイトルと型番からそれぞれ識別でき、各2商品が指定された3つの紹介切り口に適合する。商品選定理由の判断に必要な事実は、各商品の資料で裏付けられている。未確定とされた3組にも重複を示す積極的な証拠はない。記事本文に関する項目は未評価とした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "Yamazen Heater Ceramic Heater Ceramic Fan Heater 1200W Small Fast Heating Output 2-level Switch Overturn Off Switch Foot Area Toilet Locker White HF-L122(W)",
+      "asin": "B0DDKTVYCW",
+      "brand": "山善",
+      "discovery_axis_id": "manual_power",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51vXFD5pbPL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0DDKTVYCW",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p1",
+      "review_count": 381,
+      "search_key": "山善 HF-L122(W)",
+      "selection_reason": "本体のダイヤルを回して、切・弱・強を選ぶ機種です。手動で温風の設定を変えたい方に。強弱で切り替わるのはヒーターの設定で、風量は切り替わらないので、風の勢いも変えたい場合は区別して選びましょう。",
+      "sources": [
+        {
+          "brand": "山善",
+          "excerpt": "ダイヤルで切・弱・強を選択。温風の強さ（風量）は切り換わりません。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "山善 セラミックファンヒーター HF-L122 取扱説明書",
+          "url": "https://book.yamazen.co.jp/downloads/W7N3807PHF-L122/",
+          "verified": true
+        },
+        {
+          "brand": "山善",
+          "excerpt": "Yamazen Heater Ceramic Heater Ceramic Fan Heater 1200W Small Fast Heating Output 2-level Switch Overturn Off Switch Foot Area Toilet Locker White HF-L122(W)\nBrand YAMAZEN Special Feature Adjustable Speed, Adjustable Temperature, Energy Efficient, Fast Heating Color white Form Factor Tower Indoor/Outdoor Usage Indoor\nAbout this item 【Fast Heating】Ceramic heater that warms the room without polluting the air When the power is turned on, warm air immediately comes out and it warms up in approximately 2 seconds Odorless and no refill needed: It is a non-combustion type that does not burn fuel such as kerosene or gas, so there is no unpleasant smell Additionally, as it generates heat through electricity and warms the air in the room, there is no need to refill any fuel 【Output Switching】You can switch between high (approx. 1200W)/low (approx. 700W) in two stages according to your preference The operation is a simple structure that only requires turning the power/switch, so anyone can easily use it ※The airflow (wind speed) is the same for both strong and weak settings 【Fall-off Switch】Even if accidentally tipped over, the automatic power OFF feature of the fall-off switch function helps prevent fires 【Product Specifications】▪Main body size: 26 cm (W) x 14.5 cm (D) x 37.5 cm (H) ▪Main body weight: 2.4 kg ▪Power cord length: 1.8 m ▪Power supply: AC 100 V (50/60 Hz) ▪Rated power consumption: 1200 W ▪Safety devices: tipping off switch, thermostat ▪Warranty period: 1 year from the date of purchase (Please check the warranty certificate for the scope of the warranty.) Note: For commercial use (such as business use) other than general ",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Yamazen Heater Ceramic Heater Ceramic Fan Heater 1200W Small Fast Heating Output 2-level Switch Overturn Off Switch Foot Area Toilet Locker White HF-L122(W)",
+          "url": "https://www.amazon.co.jp/dp/B0DDKTVYCW?th=1",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "safety",
-      "label": "安全機能",
-      "keywords": [
-        "転倒オフ",
-        "自動オフ",
-        "チャイルドロック"
+      "amazon_title": "セラミックファンヒーター DS-FAN1200-W ウォームホワイト",
+      "asin": "B0FL2C4GFD",
+      "brand": "パナソニック",
+      "discovery_axis_id": "manual_power",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61sPAQ7hKhL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0FL2C4GFD",
+      "provisional": false,
+      "rating": null,
+      "ref": "p2",
+      "review_count": null,
+      "search_key": "パナソニック DS-FAN1200-W",
+      "selection_reason": "スイッチで強・弱・切を選べます。消費電力の表示は、50Hzで強1150W・弱640W、60Hzで強1100W・弱615W。電気の使い方も気になるなら、最大値だけでなく普段選ぶ方の設定を確認しておきましょう。",
+      "sources": [
+        {
+          "brand": "パナソニック",
+          "excerpt": "消費電力(50/60Hz) 温風｢強｣：1150/1100W。温風｢弱｣：640/615W。スイッチの種類 切換 強･弱･切。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "DS-FAN1200 セラミックファンヒーター 仕様・スペック",
+          "url": "https://panasonic.jp/danbo/products/DS-FAN1200/spec.html",
+          "verified": true
+        },
+        {
+          "brand": "パナソニック",
+          "excerpt": "Panasonic DS-FAN1200-W Ceramic Fan Heater, Small, Splashproof, Warm White\nBrand Panasonic Color warm white Product Dimensions 13.1D x 25.5W x 31.5H cm Item Weight 2.5 Kilograms Number of Items 1\nAbout this item Easy to use in wet areas with splash-proof design Heats up spots quickly Designed to fit in a variety of spaces Heating Power: High setting at 1150W, Low setting at 640W (50Hz) Double safety tip-over OFF switch (disaster prevention type) › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Panasonic DS-FAN1200-W Ceramic Fan Heater, Small, Splashproof, Warm White",
+          "url": "https://www.amazon.co.jp/dp/B0FL2C4GFD",
+          "verified": true
+        },
+        {
+          "brand": "パナソニック",
+          "excerpt": "セラミックファンヒーター DS-FAN1200",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "DS-FAN1200 取扱説明書",
+          "url": "https://panasonic.jp/content/dam/panasonic/jp/ja/pim-assets/support/manual/000/000/003/632/554/000000003632554/ds_fan1200.pdf",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "noise",
-      "label": "静音性",
-      "keywords": [
-        "静音",
-        "運転音"
+      "amazon_title": "TOPLAND セラミックヒーター 200W 足元ヒーター 卓上ヒーター デスク下 小型 省エネ 脱衣所 トイレ ホワイト SC-CH23WT",
+      "asin": "B0CGZQVLP4",
+      "brand": "トップランド",
+      "discovery_axis_id": "body_space",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51Th+GmePnL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0CGZQVLP4",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 397,
+      "search_key": "トップランド SC-CH23WT",
+      "selection_reason": "幅131mm・奥行84mm、消費電力200Wの小型モデルです。本体は小さくても、説明書では前方と上方にそれぞれ50cm以上の空間が必要です。置き場を決めるときは、本体だけでなく周囲に残せる余白も測ってください。",
+      "sources": [
+        {
+          "brand": "トップランド",
+          "excerpt": "本体サイズ Ｗ131mm×Ｈ75mm×Ｄ84mm。消費電力200W。前方50cm以上、上方50cm以上。風向調節 上下20°。運転中に角度調節をしないでください。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SC-CH23 シリーズ コンパクトセラミックヒーター200W 取扱説明書",
+          "url": "https://www.topland.co.jp/_content/manual/7752.pdf",
+          "verified": true
+        },
+        {
+          "brand": "トップランド",
+          "excerpt": "TOPLAND SC-CH23WT Ceramic Heater, 200 W, Foot Heater, Tabletop Heater\nBrand TOPLAND Special Feature Detachable Filter, Lightweight, Portable, Tip-Over Protection Color white Form Factor Tower Indoor/Outdoor Usage Indoor\nAbout this item Compact: A compact ceramic heater that makes it easy to place it. It is useful in limited spaces, such as keeping your hands warm on a desk, under a desk or as an auxiliary heating in a dressing room or toilet (Lightweight) Product weighs approximately 14.9 oz (415 g). You can easily carry it anywhere you want to use it, from a desk to a dressing room or toilet Adjustable Angle: The direction of the nozzle can be adjusted by about 20 degrees up and down, allowing you to pinpoint warm air to your hands and feet Safe function: When it detects a certain vibration, it automatically turns off when your hands hit or the main unit. Automatic shut-off function in about 8 hours Power Saving: Power consumption up to 200 W. Electricity bill per hour is approximately 6.2 yen (calculated as 1 kWh = 31 yen (including tax)) › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TOPLAND SC-CH23WT Ceramic Heater, 200 W, Foot Heater, Tabletop Heater",
+          "url": "https://www.amazon.co.jp/dp/B0CGZQVLP4?th=1",
+          "verified": true
+        },
+        {
+          "brand": "トップランド",
+          "excerpt": "品番 SC-CH23 WT。200W。W131×H75×D84mm。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "トップランド SC-CH23 WT",
+          "url": "https://www.topland.co.jp/product/item/sc-ch23/",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "portability",
-      "label": "サイズ・携帯性",
-      "keywords": [
-        "コンパクト",
-        "持ち運び",
-        "設置場所"
+      "amazon_title": "アイリスオーヤマ セラミックファンヒーター セラミックヒーター 人感センサー付き 800W 小型・中型 ~5畳 マイコン式 JCH-M082T ホワイト",
+      "asin": "B074P6MQB6",
+      "brand": "アイリスオーヤマ",
+      "discovery_axis_id": "body_space",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51AuMFN9IrL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B074P6MQB6",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p4",
+      "review_count": 1310,
+      "search_key": "アイリスオーヤマ JCH-M082T",
+      "selection_reason": "本体は幅176mm・奥行145mm・高さ280mm。奥行きと高さの両方を測って候補を絞りたいときに、数字で判断できます。机や家具が近い場合は、本体が収まることを使用可否の基準にせず、説明書の設置条件を確認してください。",
+      "sources": [
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "幅176×奥行145×高さ280 mm。人感センサー付セラミックファンヒーター800W JCH-M082T。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アイリスオーヤマ JCH-M082T 取扱説明書",
+          "url": "https://www.irisohyama.co.jp/products/manual/pdf/568697.pdf",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "Iris Ohyama JCH-M082T Ceramic Fan Heater, Ceramic Heater, Motion Sensor, 800 W, Small and Medium Type, 16.4 sq ft (5 tatami mats), Microphone Type, White\nBrand Iris Ohyama Special Feature Motion Detection Color No swinging Form Factor Pedestal Indoor/Outdoor Usage Indoor\nAbout this item This ceramic fan heater with a motion sensor automatically turns on and off when it detects human movement It automatically operates when it detects human movement, so it is effective at saving energy. This is an electric heater, so it will emit warm air as soon as it is turned on Compact size that doesn't take up space, making it ideal for narrow areas such as bathrooms, washbasins, and kitchens Warm air can be switched between two levels, strong and weak Depending on the intended use, you can switch between motion sensor automatic operation and continuous operation Equipped with a child lock function and a power-off function in case of tipping over, it provides peace of mind even for children Continuous operation mode automatically stops after 3 hours for safety › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Iris Ohyama JCH-M082T Ceramic Fan Heater, Ceramic Heater, Motion Sensor, 800 W, Small and Medium Type, 16.4 sq ft (5 tatami mats), Microphone Type, White",
+          "url": "https://www.amazon.co.jp/dp/B074P6MQB6?th=1",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "JCH-M082T 人感センサー付セラミックファンヒーター コンパクトモデル。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アイリスオーヤマ JCH-M082T",
+          "url": "https://www.irisohyama.co.jp/products/support/4967576312578",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "セラミックファンヒーター EF-P1200H-W ホワイト",
+      "asin": "B0DCDWQZXF",
+      "brand": "ダイニチ",
+      "discovery_axis_id": "timer_stop",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51BtyjpcXIL._AC_SL1450_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0DCDWQZXF",
+      "provisional": false,
+      "rating": null,
+      "ref": "p5",
+      "review_count": null,
+      "search_key": "ダイニチ EF-P1200H-W",
+      "selection_reason": "入・切タイマーが付いた機種です。例えば机で作業する時間が決まっていて、暖房を止めるまでの時間も先に設定したい方に。強弱を選ぶときは、強・弱それぞれで運転したときの消費電力も確認できます。",
+      "sources": [
+        {
+          "brand": "ダイニチ",
+          "excerpt": "型名 EF-P1200H。温風「強」1200/1200 W、温風「弱」670/670 W。切タイマー、入タイマー。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ダイニチ EF-P1200H 取扱説明書",
+          "url": "https://www.dainichi-net.co.jp/uploads/manual/ceramic-fanheater/ef-p1200h.pdf",
+          "verified": true
+        },
+        {
+          "brand": "ダイニチ",
+          "excerpt": "Dainichi (Dainichi) Ceramic Fan Heater Heating 1200W White EF-P1200H-W\nBrand Dainichi Special Feature Child Lock, On Off Timer, Overheat Protection Color white Form Factor Tower Indoor/Outdoor Usage Indoor\nAbout this item Country of origin: Japan, Product dimensions: W 10.2 x D 6.1 x H 14.2 inches (260 x 155 x 360 mm), Weight: Approx. 6.6 lb (3.0 kg), Power cord length: 5.9 feet (1.8 m), Power supply: Single-phase 100 V (50/60 Hz), Power consumption (50/60 Hz): Hot air operation \"strong\" 1,200/1,200 W, \"weak\" 670/670 W / Operating noise: Hot air operation \"strong\" 32 dB, Hot air operation \"weak\" 29 dB 【Powerful Heating】1,200W (when operating with strong warm air) With heating power, while being compact, it warms thoroughly from the feet up and delivers warm air widely over a broad area Heating Capacity (Estimate) [No Insulation]: Wooden house: Approx. 52.7 sq. ft. (3 tatami; 4.9 m²). Concrete house: Approx. 74.3 sq. ft. (4.5 tatami; 6.9 m²). [Insulation Thickness 2.0 inches (50 mm)]: Wooden house: Approx. 92.6 sq. ft. (6 tatami; 8.6 m²). Concrete house: Approx. 138.9 sq. ft. (8 tatami; 12.9 m²) 【Automatic Energy Saving】The energy-saving sensor detects human movement and automatically turns ON/OFF Convenient for places with frequent foot traffic The temperature sensor automatically keeps the room temperature at approximately 22 degrees in the \"Auto\" operation mode, preventing the room from overheating Worries about electricity costs are alleviated with the \"W Sensor\" featuring a temperature sensor and an energy-saving sensor for efficient energy use 【Quiet Operation Sound】Even during the \"Strong\" warm air setting, it operat",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Dainichi (Dainichi) Ceramic Fan Heater Heating 1200W White EF-P1200H-W",
+          "url": "https://www.amazon.co.jp/dp/B0DCDWQZXF?th=1",
+          "verified": true
+        },
+        {
+          "brand": "ダイニチ",
+          "excerpt": "入り切りタイマー。温風「強」1200/1200W、温風「弱」670/670W。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ダイニチ EF-P1200H Pタイプ",
+          "url": "https://www.dainichi-net.co.jp/products/ceramic-fanheater/lineup/p2024/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ポカCUBE SH-CF131",
+      "asin": "B0BFWLYLCZ",
+      "brand": "シロカ",
+      "discovery_axis_id": "timer_stop",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61J1+sIc-JL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0BFWLYLCZ",
+      "provisional": false,
+      "rating": null,
+      "ref": "p6",
+      "review_count": null,
+      "search_key": "シロカ ポカCUBE SH-CF131",
+      "selection_reason": "設定時間がたつと止まる切タイマーと、人の動きに応じて運転する人感センサーを備えます。ただしタイマー設定中は人感センサー運転を設定できません。作業の終わりが決まっている日と、立ち座りが多い日で機能を使い分けたい方に。",
+      "sources": [
+        {
+          "brand": "シロカ",
+          "excerpt": "人感センサー付きセラミックファンヒーター SH-CF131。入タイマー、切タイマー。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "シロカ SH-CF131 取扱説明書",
+          "url": "https://www.siroca.co.jp/im/sh-cf131.pdf",
+          "verified": true
+        },
+        {
+          "brand": "シロカ",
+          "excerpt": "Siroca Motion Sensor Ceramic Fan Heater Poka CUBE SH-CF131 [Large Airflow/Foot Heater/Temperature Adjustable/Motion Sensor Equipped/Silent/On/Off Timer/Changing Room/Toilet Compatible]\nBrand siroca Special Feature Motion Detection, Overheat Protection Color white Form Factor Tower Indoor/Outdoor Usage Indoor\nAbout this item High Airflow, Quiet Design: Thanks to the unique \"Fluffy Bone UZU\", it achieves a large amount of wind that can reach up to 10.4 ft (3.5 m) away. It is also quiet and easy to use in situations where you want to focus on work, study, reading, etc MOTION SENSOR INCLUDED: Drives and stops automatically by detecting people, so you can heat up efficiently only when needed. You can use it anywhere, such as dressing rooms, toilets, feet and more 2 Warm Air Settings: Switch between comfortable and powerful wind. Power consumption is 1200W. It also has a fan operating mode, so it can be used even in seasons where heating is not required Full Safety Features: Designed to automatically turn off when it detects falls, strong impacts, shakes, and abnormal temperature rises In addition to a tipping auto stop and overheating prevention device, it also has a child lock to limit operation REMOTE CONTROL & CARRYING: Comes with remote control (test battery included) for remote control. Comes with a handle, making it easy to carry, and the size is 9.3 inches (23.6 cm) x 9.1 inches (23.2 cm) x 8.0 inches (20.3 cm) (excluding the handle) and weighs approximately 5.The cord length is approximately 5.9 ft (1.8 m) and includes an on/off timer › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Siroca Motion Sensor Ceramic Fan Heater Poka CUBE SH-CF131 [Large Airflow/Foot Heater/Temperature Adjustable/Motion Sensor Equipped/Silent/On/Off Timer/Changing Room/Toilet Compatible]",
+          "url": "https://www.amazon.co.jp/dp/B0BFWLYLCZ",
+          "verified": true
+        },
+        {
+          "brand": "シロカ",
+          "excerpt": "タイマー設定時は人感センサー運転は設定できません。設定した時間が経過すると、自動的に運転を停止する切タイマー。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ポカ CUBE SH-CF131/SH-CF151",
+          "url": "https://www.siroca.co.jp/product/pokacube_sh-cf151/",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "comparison_axes_covered": [
-      "heating_power",
-      "noise",
-      "portability",
-      "safety"
-    ],
-    "brand_count": 6,
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "manual_power",
+        "products": [
+          {
+            "asin": "B0DDKTVYCW",
+            "reason": "本体のダイヤルを回して、切・弱・強を選ぶ機種です。手動で温風の設定を変えたい方に。強弱で切り替わるのはヒーターの設定で、風量は切り替わらないので、風の勢いも変えたい場合は区別して選びましょう。"
+          },
+          {
+            "asin": "B0FL2C4GFD",
+            "reason": "スイッチで強・弱・切を選べます。消費電力の表示は、50Hzで強1150W・弱640W、60Hzで強1100W・弱615W。電気の使い方も気になるなら、最大値だけでなく普段選ぶ方の設定を確認しておきましょう。"
+          }
+        ]
+      },
+      {
+        "axis_id": "body_space",
+        "products": [
+          {
+            "asin": "B0CGZQVLP4",
+            "reason": "幅131mm・奥行84mm、消費電力200Wの小型モデルです。本体は小さくても、説明書では前方と上方にそれぞれ50cm以上の空間が必要です。置き場を決めるときは、本体だけでなく周囲に残せる余白も測ってください。"
+          },
+          {
+            "asin": "B074P6MQB6",
+            "reason": "本体は幅176mm・奥行145mm・高さ280mm。奥行きと高さの両方を測って候補を絞りたいときに、数字で判断できます。机や家具が近い場合は、本体が収まることを使用可否の基準にせず、説明書の設置条件を確認してください。"
+          }
+        ]
+      },
+      {
+        "axis_id": "timer_stop",
+        "products": [
+          {
+            "asin": "B0DCDWQZXF",
+            "reason": "入・切タイマーが付いた機種です。例えば机で作業する時間が決まっていて、暖房を止めるまでの時間も先に設定したい方に。強弱を選ぶときは、強・弱それぞれで運転したときの消費電力も確認できます。"
+          },
+          {
+            "asin": "B0BFWLYLCZ",
+            "reason": "設定時間がたつと止まる切タイマーと、人の動きに応じて運転する人感センサーを備えます。ただしタイマー設定中は人感センサー運転を設定できません。作業の終わりが決まっている日と、立ち座りが多い日で機能を使い分けたい方に。"
+          }
+        ]
+      }
+    ]
   },
-  "products": [
-    {
-      "ref": "p1",
-      "product_id": "AMZ-B0DDKVS7HN",
-      "asin": "B0DDKVS7HN",
-      "amazon_title": "セラミックヒーター DSF-TL12(W) ホワイト",
-      "brand": "山善",
-      "image_url": "https://m.media-amazon.com/images/I/51E6Q5vizdL._AC_SL1500_.jpg",
-      "observed_price": 6480,
-      "discovery_score": 1,
-      "selection_score": 0.88,
-      "matched_comparison_axes": [
-        "heating_power",
-        "safety"
-      ],
-      "search_key": "山善(YAMAZEN) セラミックヒーター 人感センサー 1200W 小型 速暖 出力2",
-      "model": "DSF-TL12(W)",
-      "selected_variant": "ホワイト"
-    },
-    {
-      "ref": "p2",
-      "product_id": "AMZ-B0FL2C4GFD",
-      "asin": "B0FL2C4GFD",
-      "amazon_title": "セラミックファンヒーター DS-FAN1200-W ウォームホワイト",
-      "brand": "パナソニック",
-      "image_url": "https://m.media-amazon.com/images/I/61sPAQ7hKhL._AC_SL1500_.jpg",
-      "observed_price": 13999,
-      "discovery_score": 1,
-      "selection_score": 0.7,
-      "matched_comparison_axes": [
-        "noise"
-      ],
-      "search_key": "Higomm タワーファン 扇風機 ヒーター 10段階冷風&3段階温風 100",
-      "model": "DS-FAN1200-W",
-      "selected_variant": "ウォームホワイト"
-    },
-    {
-      "ref": "p3",
-      "product_id": "AMZ-B09FXJ3G3Z",
-      "asin": "B09FXJ3G3Z",
-      "amazon_title": "アイリスオーヤマ JCH-12TDS1-R レッド",
-      "brand": "アイリスオーヤマ",
-      "image_url": "https://m.media-amazon.com/images/I/41UtNRAFVXL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "observed_price": 999,
-      "discovery_score": 1,
-      "selection_score": 0.65,
-      "matched_comparison_axes": [
-        "portability"
-      ],
-      "search_key": "zenirun セラミックヒーター 小型 電気ストーブ 暖房器具、速暖足元ヒータ",
-      "model": "JCH-12TDS1-R",
-      "selected_variant": "レッド"
-    },
-    {
-      "ref": "p4",
-      "product_id": "AMZ-B0DCDWQZXF",
-      "asin": "B0DCDWQZXF",
-      "amazon_title": "セラミックファンヒーター EF-P1200H-W ホワイト",
-      "brand": "ダイニチ",
-      "image_url": "https://m.media-amazon.com/images/I/51BtyjpcXIL._AC_SL1450_.jpg",
-      "observed_price": 9599,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [
-        "noise"
-      ],
-      "search_key": "SOTCAR タワーファン 羽なし扇風機 スリム 10段階送風 空気清浄 自動",
-      "model": "EF-P1200H-W",
-      "selected_variant": "ホワイト"
-    },
-    {
-      "ref": "p5",
-      "product_id": "AMZ-B0BFWLYLCZ",
-      "asin": "B0BFWLYLCZ",
-      "amazon_title": "ポカCUBE SH-CF131",
-      "brand": "シロカ",
-      "image_url": "https://m.media-amazon.com/images/I/61J1+sIc-JL._AC_SL1500_.jpg",
-      "observed_price": 11599,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [
-        "noise"
-      ],
-      "search_key": "Holiwil セラミックヒーター タワーファン 温風 送風 扇風機 8段階送風",
-      "model": "SH-CF131",
-      "selected_variant": "ホワイト"
-    },
-    {
-      "ref": "p6",
-      "product_id": "AMZ-B0HJ5CR5FT",
-      "asin": "B0HJ5CR5FT",
-      "amazon_title": "セラミックヒーター KPH-1267/W グレイッシュホワイト",
-      "brand": "コイズミ",
-      "image_url": "https://m.media-amazon.com/images/I/51785xORS1L._AC_SY300_SX300_QL70_ML2_.jpg",
-      "observed_price": 3380,
-      "discovery_score": 1,
-      "selection_score": 0.47,
-      "matched_comparison_axes": [],
-      "search_key": "Dibuy セラミックヒーター 小型 2秒速暖 1200W/900W/600",
-      "model": "KPH-1267/W",
-      "selected_variant": "グレイッシュホワイト"
-    }
-  ]
+  "slug": "ceramic-fan-heaters-6-picks"
 }

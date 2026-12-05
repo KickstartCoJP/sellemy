@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e8d42c7de6ead00c25a7cf66518da2ac8e8dc59a2e120a8e87f6bbc1d7a3e290",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24298,
+    "member_binding_revision": 4,
+    "output_tokens": 1554,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 670,
+    "reused_product_qa": true,
+    "session_id": "01a24454-0af9-7bb0-9088-7344b92c2487",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4c2d26e69e3b569d6446246f18edc61128a70a7d2f2e1025110de772938f27d9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「キュレル 潤浸保湿 乳液ケアメイク落とし」。掲載文は「ふきとりタイプのメイク落とし」と明記し、花王の資料も「コットンに液を含ませて」と説明する。ふき取り式を求める読者に手順を具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「トリートメント クレンジング ミルク」。メーカー資料は「水またはぬるま湯で洗い流したあと、洗顔料で洗顔してください」と案内する。洗い流す手順に沿った紹介ができる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "refill",
+            "quote": "本体+替え セット 195mL+180ml"
+          }
+        ],
+        "reason": "掲載名に「モイスチャーミルククレンジング 本体+替え セット 195mL+180ml」とあり、本体と詰め替えのセットとして識別できる。掲載文の「濡れた手OK」は、使う場所に関する紹介の根拠になる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "refill",
+            "quote": "カウブランド 無添加 メイク落としミルク 詰替用 130mL"
+          }
+        ],
+        "reason": "掲載名に「無添加 メイク落としミルク 詰替用 130mL」とあり、詰め替え用として識別できる。詰め替えの販売を扱う指定グループに合う。記事では本体ボトルとして紹介しないことが必要。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bottle_size",
+            "quote": "商品寸法 (長さx幅x高さ) 5.5 x 5.5 x 18.1 cm"
+          }
+        ],
+        "reason": "掲載名にクレンジングミルクと「200ml」が明記され、掲載文には「商品寸法 (長さx幅x高さ) 5.5 x 5.5 x 18.1 cm」とある。容量と置き場所を考える切り口で紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bottle_size",
+            "quote": "サイズ:長さ70mm x 幅70mm x 高さ180mm"
+          }
+        ],
+        "reason": "掲載名は「パラドゥ スキンケアクレンジングＬ 240g 大容量」で、掲載文は「サイズ:長さ70mm x 幅70mm x 高さ180mm」と示す。大容量版の置き場所を考える切り口で紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された6商品は異なるブランド・商品系列として識別でき、各2商品が指定された3つの紹介切り口に収まる。各商品の掲載文と一部のメーカー資料から、使い方、販売形態、容量などに即した紹介が可能。記事本文は未提出のため、記事のみを対象とする項目は判定していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

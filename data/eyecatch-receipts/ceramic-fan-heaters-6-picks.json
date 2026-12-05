@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-ceramic-fan-heaters-6-picks-afc01136ec7b833b",
-  "request_sha256": "afc01136ec7b833b5bfc03aace88c315f8b719c5e614c0fd472545f67256bef2",
-  "image_sha256": "f8421d7184f4b62fe97ce3cf2f38ab79c2cd89ec1b12a319bd0236546f6e3a10",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:30:11.803624+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-22T21:29:44.619537+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f9ab025593f35c0bb3639d4f9944540396d1332518cd1d75b4c94161ca1d4a64",
+  "member_binding_revision": 86,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-25-16-01a244e0-d96a-7161-ad5a-e4fb885c84f5.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 6,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:30:11.805440+00:00",
+  "summary": "冬の在宅ワーク中、足元のセラミックファンヒーターを操作する場面。PNG形式と1536x1024の寸法を検証済み。",
+  "thread_id": "01a244e0-d96a-7161-ad5a-e4fb885c84f5",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 150656,
+    "input_tokens": 156745,
+    "output_tokens": 655,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 157400,
+    "uncached_input_tokens": 6089
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home work lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "f9ab025593f35c0bb3639d4f9944540396d1332518cd1d75b4c94161ca1d4a64",
+    "model": "gpt-6-sol",
+    "reason": "在宅ワーク中に足元のセラミックファンヒーターを操作する場面が写っており、明らかな手足の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
