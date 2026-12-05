@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-autumn-hair-irons-6-picks-3eeac62c72dc8781",
-  "request_sha256": "3eeac62c72dc8781d30bf31267e6a02e0178ebe209de94068d1c96fc936e734c",
-  "image_sha256": "47b7f9b73c714d2b2f5b735dd2bdbb0eaa7532a2138a420e80599093bd07961a",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:32:27.524619+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-24T04:13:53.659100+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0040685346c5dde68a70ffd82f3513d7ef4cbbc3a6845e2831e9ba8e47df6f26",
+  "member_binding_revision": 73,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-25-37-01a24473-5165-7e22-a4da-80b437b548fc.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 18,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:32:27.525976+00:00",
+  "summary": "ストレートアイロンのプレート、使用前の髪、収納場所を一つの洗面台シーンで表現。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a24478-9e8b-71e0-a243-7278e5c2a498",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 178560,
+    "input_tokens": 193841,
+    "output_tokens": 982,
+    "reasoning_output_tokens": 32,
+    "total_tokens": 194823,
+    "uncached_input_tokens": 15281
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "0040685346c5dde68a70ffd82f3513d7ef4cbbc3a6845e2831e9ba8e47df6f26",
+    "model": "gpt-6-sol",
+    "reason": "鏡の前でストレートアイロンを使う場面が写っており、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
