@@ -8,6 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'pipeline'))
 import purpose_auto_production as auto
 import purpose_feature_runtime as feature
+import article_feature_relations as relations_store
 import purpose_ui
 import eyecatch_router as router
 import codex_provider as cp
@@ -99,7 +100,7 @@ def test_artifact_root_routes_all_writes_to_registered_worktree(monkeypatch,tmp_
     for key in ('DB','ARTICLES','RELATION_SEED','FEATURE_SEED','SITEMAP','TOP','THEMES'):
         assert getattr(feature,key).is_relative_to(out)
     assert purpose_ui.FEATURES==out/'config/purpose_features_seed.json'
-    assert feature.article_related_features('missing')==[]
+    assert relations_store.article_related_features('missing',db_path=feature.DB)==[]
     with patch.object(router,'ensure_routed_eyecatch',return_value={'ok':True}) as gen:
         assert router.ensure_routed_feature_eyecatch(feature_slug='example',title='example',summary='x',cues=[],artifact_root=out)=={'ok':True}
     assert gen.call_args.kwargs['output']==out/'img/themes/example.png'

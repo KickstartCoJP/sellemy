@@ -1,0 +1,35 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-GROWTH-PURPOSE-BOUNDARY-20261205",
+  "instruction_ref": "CEO 2026-12-05 ちゃんと切り分けて実装しろ",
+  "instruction": "Extract shared article-feature relation I/O and seed reconciliation from Purpose page generation; Growth imports only shared functions. Preserve behavior, explicit source/DB paths, existing state and publication gates.",
+  "implementer": "sellemy-ops direct staging",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dc67ec6a100813fb69de3398acf690b",
+    "https://app.notion.com/p/3e967ec6a100819aa4b2ebdb6e459706",
+    "https://app.notion.com/p/3fa67ec6a10081f78584f112e37012b1"
+  ],
+  "allowed_paths": [
+    "pipeline/article_feature_relations.py",
+    "pipeline/publish_payload.py",
+    "pipeline/purpose_feature_runtime.py",
+    "tests/test_growth_purpose_relation_boundary_20261205.py",
+    "tests/test_purpose_binary_free_release.py",
+    "tests/test_purpose_feature_runtime.py",
+    "tests/test_purpose_outing_recovery.py",
+    "tests/test_purpose_shared_source_cutover_20261205.py",
+    "change-contracts/20261205-growth-purpose-relation-boundary.json"
+  ],
+  "preserved_rules": [
+    "No new DB, Writer, runtime, queue or data migration. Existing SQL and relation filters/order/cap, release seed gates, rendering and publication approval retained.",
+    "No change to Job/production data/recovery workflow/AI routing. Purpose artifact-root writes remain independent.",
+    "Old test for already-materialized feature uses only an in-memory deletion fixture to test missing-feature reconciliation; no production mutation."
+  ],
+  "acceptance_tests": [
+    "tests/test_growth_purpose_relation_boundary_20261205.py",
+    "tests/test_purpose_feature_runtime.py",
+    "tests/test_purpose_binary_free_release.py",
+    "tests/test_purpose_shared_source_cutover_20261205.py",
+    "tests/test_purpose_outing_recovery.py"
+  ]
+}

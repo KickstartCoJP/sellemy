@@ -9,7 +9,8 @@ from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'pipeline'))
-from purpose_feature_runtime import _ensure_css, replace_related_features_block, article_related_features
+from purpose_feature_runtime import _ensure_css, replace_related_features_block
+from article_feature_relations import article_related_features
 
 
 def test_feature_build_matches_revised_independent_semantic_evidence():
@@ -54,7 +55,7 @@ def test_purpose_regeneration_keeps_existing_site_css_and_rich_related_cards():
     assert css.read_bytes()==before
     assert b'related-feature-cards' in before
     assert b'category-catalog' in before
-    features=article_related_features('shopping-carry-carts')
+    features=article_related_features('shopping-carry-carts',db_path=ROOT/'data/sellemy.db')
     assert len(features)>=1
     path=ROOT/'article/dailygoods/shopping-carry-carts.html'
     original=path.read_text()
