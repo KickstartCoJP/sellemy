@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-autumn-cuticle-oils-6-picks-60c417a00921d367",
-  "request_sha256": "60c417a00921d3676a05f342b2d51db15e959368398e4a1de2c64d18d12fdbb4",
-  "image_sha256": "999fc214fb1aaef647abc40a0629a06b20e909f9bb90c93c48e29a7b9e6712ce",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:03:07.147580+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-29T08:05:20.695546+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1df16ba0c43e05bfaba82fbf94e395307f67f7ba25754a32ee02ccb5d4d057f2",
+  "member_binding_revision": 68,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-00-55-01a2445c-b2c3-7601-98d1-a80c253836ab.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 63,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:03:07.149092+00:00",
+  "summary": "秋の洗面台で爪まわりにオイルを塗る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2445d-e983-7110-aef0-07c035d82061",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 116864,
+    "input_tokens": 125406,
+    "output_tokens": 747,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 126153,
+    "uncached_input_tokens": 8542
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "1df16ba0c43e05bfaba82fbf94e395307f67f7ba25754a32ee02ccb5d4d057f2",
+    "model": "gpt-6-sol",
+    "reason": "ネイルオイルを爪に塗る場面で、見えている手指やブラシに明らかな形状の異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
