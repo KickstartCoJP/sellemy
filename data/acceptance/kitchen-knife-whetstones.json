@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f38567e62f8d374585b6850226ae3538ddb50f61c56e54d9af110c85d51bb4d7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23121,
+    "member_binding_revision": 4,
+    "output_tokens": 1214,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 277,
+    "reused_product_qa": true,
+    "session_id": "01a243fc-2af3-72d0-b3cb-e969becd155a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d9557f83d775b70b206e1c2a2617760d47ef0bcb53cd513b235587f0b15e91f5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "King Deluxe No. 1000 (Standard) 8.1 x 2.6 x 1.3 inches (207 x 66 x 34 mm) Grit Size: #1000 for Medium Finishing"
+          }
+        ],
+        "reason": "掲載情報の「King Deluxe No. 1000 (Standard)」「Grit Size: #1000 for Medium Finishing」から、標準型の中仕上げ用砥石として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "砥石サイズ：180＊60＊8mm\n粒度：荒研ぎ面400・中仕上げ面1000"
+          }
+        ],
+        "reason": "小売店資料の「砥石サイズ：180＊60＊8mm」「粒度：荒研ぎ面400・中仕上げ面1000」から、異なる番手を備えた砥石として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quick_start",
+            "quote": "表面：#400（荒砥石） / 裏面：#1000（中砥石）\n砥石上の水(とぎ汁)を受ける溝"
+          }
+        ],
+        "reason": "メーカー資料に「表面：#400（荒砥石） / 裏面：#1000（中砥石）」とあり、掲載名にも砥台付きとある。砥台と両面の番手を、研ぎ始めの準備に関わる情報として紹介できる。浸水不要とは主張しない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quick_start",
+            "quote": "砥石表面を水で濡らしてすぐにお使いいただけます。水に浸ける必要はありません。\nNK-2220 #2000"
+          }
+        ],
+        "reason": "メーカー資料に「砥石表面を水で濡らしてすぐにお使いいただけます。水に浸ける必要はありません」とあり、調理前に研ぎ始めやすい切り口を直接裏付ける。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "easy_cleanup_storage",
+            "quote": "Accessories: Storage case included"
+          }
+        ],
+        "reason": "メーカー資料で#1000・#4000のコンビ砥石と識別でき、掲載情報の「Storage Case Included」から収納ケース付きとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "easy_cleanup_storage",
+            "quote": "This whetstone set includes 400 and 1000, 3000 and 8000 double-sided whetstones and a storage case."
+          }
+        ],
+        "reason": "掲載情報の「400 and 1000, 3000 and 8000 double-sided whetstones and a storage case」から、2枚の両面砥石をケースに収納できるセットとして紹介できる。宣伝上の性能主張は採用しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも包丁用砥石として識別でき、確認された重複はない。各2商品が既存の3つの紹介切り口に収まり、番手、両面構成、研ぎ台や収納ケースなど、根拠のある情報で個別に紹介できる。記事本文がないため記事専用項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

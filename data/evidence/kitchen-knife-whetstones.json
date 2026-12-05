@@ -4,131 +4,376 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "blade_grit",
+      "id": "popular",
       "keywords": [
-        "刃の材質",
-        "片刃・両刃",
-        "番手表示"
+        "人気"
       ],
-      "label": "対応する刃と研ぐ工程"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "working_surface",
+      "id": "quick_start",
       "keywords": [
-        "作業面の長さ",
-        "幅・厚さ",
-        "台座"
+        "浸水不要",
+        "水をかけて使用",
+        "給水方法"
       ],
-      "label": "研ぐ面の寸法と固定方法"
+      "label": "調理前に研ぎ始めやすい"
     },
     {
-      "id": "stone_maintenance",
+      "id": "easy_cleanup_storage",
       "keywords": [
-        "吸水時間",
-        "保管方法",
-        "面直し方法"
+        "収納ケース",
+        "ケース兼用台",
+        "保管方法"
       ],
-      "label": "吸水・乾燥・面直しの条件"
+      "label": "使った後に片付けやすい"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/kitchen-knife-whetstones/kitchen-knife-whetstones.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "f38567e62f8d374585b6850226ae3538ddb50f61c56e54d9af110c85d51bb4d7",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23121,
+      "member_binding_revision": 4,
+      "output_tokens": 1214,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 277,
+      "session_id": "01a243fc-2af3-72d0-b3cb-e969becd155a",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "King Deluxe No. 1000 (Standard) 8.1 x 2.6 x 1.3 inches (207 x 66 x 34 mm) Grit Size: #1000 for Medium Finishing"
+            }
+          ],
+          "reason": "掲載情報の「King Deluxe No. 1000 (Standard)」「Grit Size: #1000 for Medium Finishing」から、標準型の中仕上げ用砥石として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "砥石サイズ：180＊60＊8mm\n粒度：荒研ぎ面400・中仕上げ面1000"
+            }
+          ],
+          "reason": "小売店資料の「砥石サイズ：180＊60＊8mm」「粒度：荒研ぎ面400・中仕上げ面1000」から、異なる番手を備えた砥石として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "quick_start",
+              "quote": "表面：#400（荒砥石） / 裏面：#1000（中砥石）\n砥石上の水(とぎ汁)を受ける溝"
+            }
+          ],
+          "reason": "メーカー資料に「表面：#400（荒砥石） / 裏面：#1000（中砥石）」とあり、掲載名にも砥台付きとある。砥台と両面の番手を、研ぎ始めの準備に関わる情報として紹介できる。浸水不要とは主張しない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "quick_start",
+              "quote": "砥石表面を水で濡らしてすぐにお使いいただけます。水に浸ける必要はありません。\nNK-2220 #2000"
+            }
+          ],
+          "reason": "メーカー資料に「砥石表面を水で濡らしてすぐにお使いいただけます。水に浸ける必要はありません」とあり、調理前に研ぎ始めやすい切り口を直接裏付ける。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "easy_cleanup_storage",
+              "quote": "Accessories: Storage case included"
+            }
+          ],
+          "reason": "メーカー資料で#1000・#4000のコンビ砥石と識別でき、掲載情報の「Storage Case Included」から収納ケース付きとして紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "easy_cleanup_storage",
+              "quote": "This whetstone set includes 400 and 1000, 3000 and 8000 double-sided whetstones and a storage case."
+            }
+          ],
+          "reason": "掲載情報の「400 and 1000, 3000 and 8000 double-sided whetstones and a storage case」から、2枚の両面砥石をケースに収納できるセットとして紹介できる。宣伝上の性能主張は採用しない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも包丁用砥石として識別でき、確認された重複はない。各2商品が既存の3つの紹介切り口に収まり、番手、両面構成、研ぎ台や収納ケースなど、根拠のある情報で個別に紹介できる。記事本文がないため記事専用項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "シャプトン 刃の黒幕 #1000 K0702",
-      "asin": "B001TPFT0G",
-      "brand": "SHAPTON",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61UEZ5FHAzL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B001TPFT0G",
-      "ref": "p1",
-      "search_key": "包丁研ぎ石 両面砥石セット 不吸水 #400#1000#3000",
-      "selection_score": 0.3,
-      "model": "K0702 / JAN4944509307023",
-      "selected_variant": "オレンジ#1000・1個・収納ケース付き"
-    },
-    {
-      "amazon_title": "キングデラックス No.1000 標準型",
+      "amazon_title": "キング砥石 キングデラックス No.1000(標準型) 207x66x34 粒度:#1000 中仕上げ用",
       "asin": "B0016VC46A",
-      "brand": "キング砥石",
+      "brand": "KING",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41Hd7UPS4eL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/41Hd7UPS4eL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B0016VC46A",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p1",
+      "review_count": 2095,
+      "selection_reason": "中仕上げ用#1000 標準型",
+      "sources": [
+        {
+          "brand": "KING",
+          "excerpt": "King Deluxe No. 1000 (Standard) 8.1 x 2.6 x 1.3 inches (207 x 66 x 34 mm) Grit Size: #1000 for Medium Finishing\nAbout this item\nItem model number: 3634\nColor: Brown\nCountry of Manufacture: Japan\nMaterial: Whetstone: Special abrasive material › See more product details\nMaterial Stone\nBrand KING\nColor gray\nProduct Dimensions 12L x 4W x 15H cm\nItem Weight 1.1 Pounds\nBrand: キング砥石",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "King Deluxe No. 1000 (Standard) 8.1 x 2.6 x 1.3 inches (207 x 66 x 34 mm) Grit Size: #1000 for Medium Finishing",
+          "url": "https://www.amazon.co.jp/dp/B0016VC46A?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "GOKEI 両面ダイヤモンド砥石 #400#1000 180×60×8mm 705g 仕上げ 包丁 ダイヤモンド砥石 セラミック砥石 砥石 面直し 研ぎ石 両面使える２役タイプ",
+      "asin": "B07R3CM5R9",
+      "brand": "",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71LTxm8qiXL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B07R3CM5R9",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p2",
-      "search_key": "両面砥石 1000 6000 中砥/仕上砥石 家庭用 面直し 角",
-      "selection_score": 0.3,
-      "model": "No.1000 標準型 / JAN4963188100206",
-      "selected_variant": "#1000・207×66×34mm・砥石1個"
+      "review_count": 902,
+      "search_key": "GOKEI 両面ダイヤモンド砥石 #400#1000 180×6",
+      "selection_reason": "厚さ8mmの両面ダイヤモンド#400／#1000",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "商品番号： b07r3cm5r9\n砥石サイズ：180＊60＊8mm\n粒度：荒研ぎ面400・中仕上げ面1000",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "GOKEI 両面ダイヤモンド砥石 B07R3CM5R9",
+          "url": "https://item.rakuten.co.jp/whitewings/b07r3cm5r9/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "貝印 コンビ砥石 #1000/#400 AP0320",
-      "asin": "B087Z6YS6X",
-      "brand": "貝印",
+      "amazon_title": "貝印 KAI コンビ 砥石 セット #400#1000 表面/荒砥石 裏面/中砥石 砥台付 AP0305",
+      "asin": "B000RVDN9C",
+      "brand": "",
+      "discovery_axis_id": "quick_start",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51ctglpdLFL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51NcZQLgUjL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B087Z6YS6X",
+      "product_id": "AMZ-B000RVDN9C",
+      "provisional": true,
+      "rating": 4.3,
       "ref": "p3",
-      "search_key": "両面砥石 3000 10000 超仕上げ砥石 家庭用 面直し 角",
-      "selection_score": 0.3,
-      "model": "AP0320 / JAN4901601173345",
-      "selected_variant": "#1000/#400・砥石1個・台座なし"
+      "review_count": 2512,
+      "search_key": "貝印 KAI コンビ 砥石 セット #400#1000 表面/荒",
+      "selection_reason": "滑り止め受け皿と水切りに使えるホルダー付き#400／#1000",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "表面：#400（荒砥石） / 裏面：#1000（中砥石）\n砥石上の水(とぎ汁)を受ける溝\nホルダーにセットしたままで、水切り、乾燥できます。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "貝印 コンビ砥石セット 000AP0305",
+          "url": "https://store.kai-group.com/shop/g/g457/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "SK11 両面ダイヤモンド砥石 #400/#1000",
-      "asin": "B0029LH3BW",
-      "brand": "SK11",
+      "amazon_title": "ナニワ(NANIWA) 本職用砥石 剛研 輝(かがやき) #2000 研ぎ台兼収納ケース付き 210×70×20mm NK-2220",
+      "asin": "B01JI9Y9L4",
+      "brand": "Naniwa",
+      "discovery_axis_id": "quick_start",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71YgvxQ96WL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51xuzN9fwAL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0029LH3BW",
+      "product_id": "AMZ-B01JI9Y9L4",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p4",
-      "search_key": "包丁研ぎ石 両面砥石セット 不吸水 #400#1000#3000",
-      "selection_score": 0.3,
-      "model": "JAN4977292156998",
-      "selected_variant": "#400/#1000・1個・滑り止め下敷き付"
+      "review_count": 263,
+      "search_key": "Naniwa ナニワ(NANIWA) 本職用砥石 剛研 輝(かがやき) #20",
+      "selection_reason": "事前浸水不要・台兼収納ケース付き#2000",
+      "sources": [
+        {
+          "brand": "Naniwa",
+          "excerpt": "Naniwa Professional Whetstone Gouken Kagayaki #2000 with Grinding Stand and Storage Case 210×70×20mm NK-2220\nAbout this item\nGrit: #2000\nWhetstone Size: Length 8.3 inches (210 mm) x Width 2.8 inches (70 mm) x Thickness 0.8 inches (20 mm)\nUsage: Medium sharpening/When the blade sharpness has deteriorated or for daily maintenance › See more product details\nMaterial Colandam\nBrand Naniwa\nProduct Dimensions 8.4L x 3.6W x 24.1H cm\nGrit Type Medium\nNumber of Items 1\nBrand: Naniwa",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Naniwa Professional Whetstone Gouken Kagayaki #2000 with Grinding Stand and Storage Case 210×70×20mm NK-2220",
+          "url": "https://www.amazon.co.jp/dp/B01JI9Y9L4?th=1",
+          "verified": true
+        },
+        {
+          "brand": "Naniwa",
+          "excerpt": "砥石ケースは砥石台としても使用できます。\n砥石表面を水で濡らしてすぐにお使いいただけます。水に浸ける必要はありません。\nNK-2220 #2000",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ナニワ研磨工業 剛研 輝 NK-2220",
+          "url": "https://www.naniwa-kenma.co.jp/products/post-81",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "剛研 新＜あらた＞#3000 NA-0300",
-      "asin": "B01MQ1KAYD",
-      "brand": "ナニワ研磨工業",
+      "amazon_title": "貝印 KAI 関孫六 コンビ 砥石 包丁 研ぎ器 #1000#4000 収納ケース付 日本製 ブラック AP0334",
+      "asin": "B0B1PD5NWP",
+      "brand": "KAI",
+      "discovery_axis_id": "easy_cleanup_storage",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/619G1txM49L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/616ZyZBE5uL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B01MQ1KAYD",
+      "product_id": "AMZ-B0B1PD5NWP",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p5",
-      "search_key": "両面包丁研ぎ石 400/1000 3000/8000 大型 新製",
-      "selection_score": 0.3,
-      "model": "NA-0300",
-      "selected_variant": "#3000・砥石1丁、研ぎ台兼用ケース付き"
+      "review_count": 320,
+      "search_key": "KAI 貝印 KAI 関孫六 コンビ 砥石 包丁 研ぎ器 #1000#4",
+      "selection_reason": "研ぎ台兼収納ケース付きの両面#1000／#4000",
+      "sources": [
+        {
+          "brand": "KAI",
+          "excerpt": "Kai Corporation AP0334 Seki Sonroku Combination Whetstone Knife Sharpener #1000 #4000 Storage Case Included, Made in Japan Black\nAbout this item\nSize: 9.4 x 3.7 x 2.0 inches (240\nMaterial: Combination whetstone: White alumina (#1000 & 4000), Storage case: Sharpening stand and lid: ABS resin (heat-resistant temperature 176°F (80°C)), Anti-slip: Thermoplastic elastomer (heat-resistant temperature 176°F (80°C))\nWeight: 33.4 oz (95\nCountry of Manufacture: Japan\nAccessories: Storage case included › See more product details\nMaterial White alumina (#1000 & 4000), ABS resin (heat-resistant temperature 80°C), thermoplastic elastomer (heat-resistant temperature 80°C)White alumina (#1000 & 4000), ABS resin (heat-resistant temperature 80°C), thermoplastic elastomer (heat-resistant te… See more\nBrand KAI\nColor Black\nProduct Dimensions 9.5L x 9.5W x 5H cm\nItem Weight 0.93 Kilograms\nVisit the KAI Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Kai Corporation AP0334 Seki Sonroku Combination Whetstone Knife Sharpener #1000 #4000 Storage Case Included, Made in Japan Black",
+          "url": "https://www.amazon.co.jp/dp/B0B1PD5NWP?th=1",
+          "verified": true
+        },
+        {
+          "brand": "KAI",
+          "excerpt": "関孫六 コンビ砥石 #1000 & 4000\nコンビ砥石：白色アルミナ（#1000&4000）",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "貝印 関孫六 コンビ砥石 000AP0334",
+          "url": "https://store.kai-group.com/shop/g/g13811/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "スエヒロ 理華5000 台付き",
-      "asin": "B00B96JIHU",
-      "brand": "スエヒロ",
+      "amazon_title": "Akizora 砥石 包丁研ぎ石 400 1000 3000 8000 両面砥石セット 面直し 角度固定ホルダー 竹製滑り止め台 収納ケース付き",
+      "asin": "B0DDL68QN7",
+      "brand": "Akizora",
+      "discovery_axis_id": "easy_cleanup_storage",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61rGm9HckUL._AC_SL1280_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61UQ-Iq-bhL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B00B96JIHU",
+      "product_id": "AMZ-B0DDL68QN7",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p6",
-      "search_key": "包丁研ぎ石 両面 400/1000 3000/10000 不吸水",
-      "selection_score": 0.3,
-      "model": "理華5000 / 台付き1号型",
-      "selected_variant": "白色#5000・台付き・1個"
+      "review_count": 341,
+      "search_key": "Akizora 砥石 包丁研ぎ石 400 1000 3000 8000 両面砥石",
+      "selection_reason": "異なる4番手の両面石2枚と付属品を収納するケース",
+      "sources": [
+        {
+          "brand": "Akizora",
+          "excerpt": "Akizora Whetstone Knife Sharpening Stone, 400, 1000, 3000, 8000\nAbout this item\n【Value Whetstone Set】: This whetstone set includes 400 and 1000, 3000 and 8000 double-sided whetstones and a storage case. It's cheaper than purchasing them separately, plus it comes with a sharpening stone, bamboo anti-slip mat, and an angle-fixing knife aid for added convenience\n【Coarse and Finishing Stones Included】: The 400 and 1000 coarse stones sharpen dull knives and damaged blades to the highest sharpness. The 3000 and 8000 finishing stones are useful when you want to pursue an even better sharpness, making it easy to polish your knives to a brilliant shine. 【Includes Storage Case】: This stone set comes with a storage case, so you'll never have trouble finding a place to store it\n-【Enhanced Anti-Slip Rubber Included】: This sharpening stone comes with an upgraded anti-slip rubber that significantly increases the anti-slip area, providing much better protection compared to traditional rubber anti-slip features. It also comes with a bamboo sharpening stand, preventing accidents during sharpening by keeping the knife from slipping out of your hands. -【Suitable for Beginners and Professionals】: This sharpening stone comes with a fixed-angle knife support tool, making it easy for both professionals and beginners to use effectively\n【Compatible with various knives】: Not only can it sharpen regular Western knives, sashimi knives, Santoku knives, Deba knives, Willow knives, Gyuto knives, Chinese knives, and scissors, but it can also sharpen knives made of steel or stainless steel to a keen edge\n【DIRECTLY FROM THE MANUFACTURER】: Our whetstone sets are rigorously inspected before shipping, and durability tests and functionality checks are also conducted in the kitchen. We strive to minimize defective products to zero. If there is any issue, please contact the seller through [Order History] - [Contact Seller] › See more product details\nMaterial Corundum\nBrand Akizora\nColor black\nProduct Dimensions 18L x 6W x 3H cm\nGrit Type 400/1000/3000/8000\nVisit the Akizora Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Akizora Whetstone Knife Sharpening Stone, 400, 1000, 3000, 8000",
+          "url": "https://www.amazon.co.jp/dp/B0DDL68QN7?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0016VC46A",
+            "reason": "中仕上げ用#1000 標準型"
+          },
+          {
+            "anchor": null,
+            "asin": "B07R3CM5R9",
+            "reason": "厚さ8mmの両面ダイヤモンド#400／#1000"
+          }
+        ]
+      },
+      {
+        "axis_id": "quick_start",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B000RVDN9C",
+            "reason": "滑り止め受け皿と水切りに使えるホルダー付き#400／#1000"
+          },
+          {
+            "anchor": null,
+            "asin": "B01JI9Y9L4",
+            "reason": "事前浸水不要・台兼収納ケース付き#2000"
+          }
+        ]
+      },
+      {
+        "axis_id": "easy_cleanup_storage",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0B1PD5NWP",
+            "reason": "研ぎ台兼収納ケース付きの両面#1000／#4000"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DDL68QN7",
+            "reason": "異なる4番手の両面石2枚と付属品を収納するケース"
+          }
+        ]
+      }
+    ],
+    "brand_count": 5,
+    "candidate_count": 20,
     "comparison_axes_covered": [],
     "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": []
   },
   "slug": "kitchen-knife-whetstones"
 }
