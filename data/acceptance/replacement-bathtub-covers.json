@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "95300619fb12eb23c30e13a01c9952ae16184e3068737c7f90f6dd49640c0385",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24157,
+    "member_binding_revision": 4,
+    "output_tokens": 1033,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 118,
+    "reused_product_qa": true,
+    "session_id": "01a243f3-50f7-73e2-b92f-939250b703fb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "80c10af0c06e047203cb80dbc1a2f5bf82c33e006222be214f5f8a346887899a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazon Bestseller #1 in Bathtub Lids"
+          }
+        ],
+        "reason": "東プレの折りたたみ式風呂ふたL14。メーカー資料に「L14 | 75×140cm用 | 750×1392×11」とあり、サイズを示して紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazon Bestseller #4 in Bathtub Lids"
+          }
+        ],
+        "reason": "Belcaの折りたたみ式風呂ふたMS-OM11-MO。掲載情報に「70 x 111.4 x 1.1 cm」とあり、p1とは寸法と型番が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 2499"
+          }
+        ],
+        "reason": "ミエ産業のシャッター式風呂ふたM10_WH。掲載情報に約70×101.5cmの寸法があり、価格を抑えたい候補として提示できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 2355"
+          }
+        ],
+        "reason": "オーエのシャッター式風呂ふたM-11 77032。掲載情報に「70 x 110 cm」とあり、p3とは型番と寸法が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 12798"
+          }
+        ],
+        "reason": "パナソニックのGTD74KN91は、メーカー資料で「断熱組フタ：１６００用」と識別できる。交換用の風呂ふたというテーマに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 13900"
+          }
+        ],
+        "reason": "LIXIL・INAXのBL-SC74154-Kは、メーカー資料でルキナ適合の巻フタと確認できる。p5とは構造と対象が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも交換用の風呂ふたとして識別でき、型番、寸法、構造などから相互の明白な重複はない。各商品は指定された紹介グループに適合し、掲載情報に基づく簡潔な紹介が可能。記事本文は未提出のため、本文に関する項目は判定しない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
