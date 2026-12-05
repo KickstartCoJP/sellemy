@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-streaming-media-players-6-picks-a69601841678ed90",
-  "request_sha256": "a69601841678ed90fda273dd6d22d0167a182c4a1cb427abaf634c6168b43f26",
-  "image_sha256": "ae4fb95c479b3bcb9cab9a6e0c19078a2bfa0e63ce9f20d45f1edba5b62e7651",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:58:10.569794+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T05:43:17.368140+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2425876fd7fc316c2b2913b22f30296b3f9665ef27d033dc6d7b85a084a0be4c",
+  "member_binding_revision": 78,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-55-30-01a2448e-a9cd-7de1-bf04-d2605af0678b.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 52,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:58:10.571050+00:00",
+  "summary": "テレビのHDMI接続とテレビ台からの有線LANの取り回しを考える、落ち着いたリビングの一場面。PNG形式と1536×1024を確認済み。",
+  "thread_id": "01a2448e-a9cd-7de1-bf04-d2605af0678b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115968,
+    "input_tokens": 120174,
+    "output_tokens": 655,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 120829,
+    "uncached_input_tokens": 4206
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "2425876fd7fc316c2b2913b22f30296b3f9665ef27d033dc6d7b85a084a0be4c",
+    "model": "gpt-6-sol",
+    "reason": "テレビ背面にストリーミング端末を取り付ける場面で、明らかな手指や物体の形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
