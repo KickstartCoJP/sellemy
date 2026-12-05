@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-highlighter-contour-palette-6-picks-7389b0fe24e02b36",
-  "request_sha256": "7389b0fe24e02b36ed98f318fa562fa81415fe3cd7096df5b542e2463bd76abc",
-  "image_sha256": "82b076c3a2e558659e1ee91adbd2d20c70dd6afc3d3430b6e8413d628e38c949",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:13:02.852752+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T15:15:13.067111+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0ea4e64ad0bad05ddf27dc83d6e8558cc597f9bbd333c01a63cc0ab8645f3c03",
+  "member_binding_revision": 70,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-06-02-01a24461-61a8-71b2-bd19-0ff0614dd65f.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 5,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:13:02.854070+00:00",
+  "summary": "朝の化粧台でハイライトとシェーディングのパレットを選ぶ場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a24466-df8b-7da1-84be-307e47ad1221",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 146176,
+    "input_tokens": 157818,
+    "output_tokens": 947,
+    "reasoning_output_tokens": 21,
+    "total_tokens": 158765,
+    "uncached_input_tokens": 11642
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity scene",
+  "visual_qa": {
+    "image_sha256": "0ea4e64ad0bad05ddf27dc83d6e8558cc597f9bbd333c01a63cc0ab8645f3c03",
+    "model": "gpt-6-sol",
+    "reason": "ハイライトとシェーディングのパレットをブラシで使う場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
