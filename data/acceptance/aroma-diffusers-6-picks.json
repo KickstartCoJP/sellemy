@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a49604fe09bef694b0791908a7237708752ceb5846c9a3c31cff008922640204",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 25510,
+    "member_binding_revision": 4,
+    "output_tokens": 1331,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 388,
+    "reused_product_qa": true,
+    "session_id": "01a24412-ed14-7402-9f76-e881def6bcfc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0a596425b26ebf7eef87fab944f8933a9a2cec83a782b07cfc2039b8d7c53ab7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 3910"
+          }
+        ],
+        "reason": "SALKINGの100 ml卓上加湿器として識別できる。掲載情報に「Aroma Diffuser」「8 Color LED Lights」とあり、香りと照明を使う卓上用として紹介できる。レビュー数3910件も人気・定番の切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.8; review_count: 102"
+          }
+        ],
+        "reason": "PowerMeshの小型卓上加湿器として識別できる。掲載情報に「water-soluble aroma oils」とあり、香りを楽しむ用途に適合する。レビュー数102件と評価4.8が提示されている。電池の稼働時間など掲載文中で食い違う数値は紹介根拠に使わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 1979; candidate_price_source: amazon_jp_listing"
+          }
+        ],
+        "reason": "Hommilyの木目調卓上加湿器として識別できる。掲載情報に「can also be used for aroma」とあり、テーマに適合する。観測価格1979円は低価格側の切り口を支える。除菌・健康効果などの宣伝文句は実証済みの効果として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 1978; candidate_price_source: amazon_jp_listing"
+          }
+        ],
+        "reason": "John's Blendのホワイトムスクのスティック式ディフューザーとして識別できる。掲載情報は「without using electricity or flame」「insert a stick into the container」と説明しており、電動式とは異なる香りの楽しみ方として紹介できる。観測価格は1978円。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 2849; candidate_price_source: amazon_jp_listing"
+          }
+        ],
+        "reason": "ASAKUKIの300 ml卓上加湿器として識別できる。掲載情報に「water-soluble aroma oil」と「1/2/3 hour timer」があり、香りを楽しむ卓上用として紹介できる。観測価格2849円は提示候補の低価格側2商品より高い。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 6997; candidate_price_source: amazon_jp_listing"
+          }
+        ],
+        "reason": "MUJIの型番MJ-UAD1のアロマディフューザーとして識別できる。掲載タイトルに「Moisture Aroma Diffuser MJ-UAD1」とあり、テーマに適合する。観測価格6997円は提示候補の高価格側の切り口を支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は提示情報上それぞれ異なる実物として識別でき、アロマディフューザーというテーマに適合する。p4はスティック式、ほかの5商品はミスト式として紹介できる。各価格グループには観測価格の根拠があり、各商品を事実に沿って簡潔に紹介できる。記事本文は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
