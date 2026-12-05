@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b73a85d13156d0316f78a18a231c1016254c8d2baa7e78e1c1b9161d225b6f29",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24774,
+    "member_binding_revision": 4,
+    "output_tokens": 1344,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 338,
+    "reused_product_qa": true,
+    "session_id": "01a244fa-2e5e-75b3-8e22-34858696ce08",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e89ba860b2dc269904ee88ccf0d30997cb1c6e287ad62f614aefb8891075859d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Size: width 23.2 inch (59 cm) x depth 23.2 inch (59 cm) x height 22.8 inch (58 cm)"
+          }
+        ],
+        "reason": "ニトリの商品番号8503178の二段式平干しネット。メーカー掲載文が商品を識別し、検証済みの商品掲載文に約59×59×58cmとある。干し場の下方向の空間を考えて選ぶ切り口に合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "When in use/ Outer diameter: 23.2 inches (59 cm), height: 30 inches (76 cm)"
+          }
+        ],
+        "reason": "パール金属HB-5064の二段式セーター干しネット。型番付きの掲載文で識別でき、使用時の外径約59cm・高さ約76cmを根拠に設置場所を考えられる。低い竿で使えると無条件には断定しない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide",
+            "quote": "ダイヤ公式、直径約69cm。二段は分離して一段でも使用できる。JAN 4901948572542。"
+          }
+        ],
+        "reason": "ダイヤ057254の二段式平干しネット。公式出典に直径約69cmと一段での使用が示され、衣類を広げる面を優先する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide",
+            "quote": "Product Dimensions 61D x 78W x 77H cm Brand まがり堂"
+          }
+        ],
+        "reason": "まがり堂の幅広平型グレー。検証済みの商品掲載文が幅約78cm・奥行き約61cmと明示しており、衣類を広げる面を優先する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate",
+            "quote": "アストロ公式、821-15、径約61cm・使用時高さ約87cm、二段、回転フックと収納用ゴム。"
+          }
+        ],
+        "reason": "アストロ821-15の二段式平干しネット。公式出典で二段、直径約61cm、使用時高さ約87cmを確認でき、衣類を段ごとに分ける切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate",
+            "quote": "The 3-tier flat drying net allows you to dry it on days with a lot of clothes"
+          }
+        ],
+        "reason": "Athvchtの三段式平干しネット。検証済みの商品掲載文が三段、ネット面約80×58cm、段間隔約18.5cmと明示しており、衣類を段ごとに分ける切り口に合う。掲載文中で不整合のある重量値は採用しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された商品名・型番と出典から、平干しネットとして識別できる異なる6商品であり、各商品を指定された紹介切り口で紹介できる。p1・p2は二段式で使用時の高さがそれぞれ約58cm・約76cm、p3・p4は直径約69cm・幅約78cmの面、p5・p6は二段・三段で衣類を分けられる。p6の重量など掲載文に不整合のある数値は推薦根拠に用いない。記事は未提出のため、記事のみを対象とする項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

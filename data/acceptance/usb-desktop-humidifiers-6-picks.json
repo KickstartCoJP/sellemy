@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f446017c924a78e3e2498d00b9a32cf3fad4c76a701b80c5654a1f8917daa289",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 20391,
+    "member_binding_revision": 4,
+    "output_tokens": 1084,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 157,
+    "reused_product_qa": true,
+    "session_id": "01a244fc-29b5-7a43-a32b-8a61f1d1aa0a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4bd39924863def8056c95fa32b400660eea4ca2fbb64195abd05e0f334119725",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "2600mAh バッテリー内蔵、Type-C 充電対応。"
+          }
+        ],
+        "reason": "HandFan HF503。確認済みの掲載情報に「2600mAh バッテリー内蔵、Type-C 充電対応」「カップ式で取り外して丸ごと水洗いでき」とあり、持ち運んで使う切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "USB Type-C給電と内蔵電池で動作。連続またはリズム運転。"
+          }
+        ],
+        "reason": "サンワサプライ USB-TOY102W。公式仕様に「USB Type-C給電と内蔵電池で動作」とあり、給電方法を使い分ける機種として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cleaning",
+            "quote": "上部給水、広口、吹き出し方向を手で調節。水が少なくなると自動停止。USB給電には5V/2.4A（12W）以上のACアダプターを別途準備。"
+          }
+        ],
+        "reason": "トップランド SH-RK25WT。公式仕様に「上部給水、広口」とあり、給水と掃除のしやすさを紹介できる。給電には指定条件のACアダプターが別途必要。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cleaning",
+            "quote": "GH-UAHA-BRはUSB給電の加湿器。給水芯のないスポンジレス構造。"
+          }
+        ],
+        "reason": "グリーンハウス GH-UAHA-BR。公式仕様に「給水芯のないスポンジレス構造」とあり、給水芯の交換を避けたい用途で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light",
+            "quote": "専用Type-Cケーブルで給電する非充電式。上部給水、LEDは3段階、切タイマー1・3・6時間、水不足時自動停止。給排水・手入れ前はUSBを抜き、毎回新しい常温の水道水。"
+          }
+        ],
+        "reason": "ヒロ・コーポレーション HED-2801。公式仕様に「LEDは3段階」とあり、灯りを取り入れる切り口で紹介できる。給排水前にUSBを抜く使用上の注意も確認できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light",
+            "quote": "USB Type-C給電。300mLタンク、連続・間欠噴霧と無段階調光。"
+          }
+        ],
+        "reason": "TOKAIZ THM-001。公式仕様に「連続・間欠噴霧と無段階調光」とあり、灯りの明るさを調整したい用途で紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも卓上USB加湿器として識別でき、ブランドと型番が異なる。各商品は割り当てられた紹介切り口に合い、確認済みの情報から個別に紹介できる。記事本文は未提出のため、記事に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

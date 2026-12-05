@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-osechi-jubako-boxes-6-picks-b2f0ab703fc2e1c8",
-  "request_sha256": "b2f0ab703fc2e1c8d19c7ce6b6bad9c6e4f96cc9463bd551ffcf96e12227ad39",
-  "image_sha256": "209c3362dfcb3ba316f1a75b60f315ca59ba0e1fbc864cb3f1a1dbac0a100685",
-  "width": 1536,
+  "generated_at": "2026-12-05T07:03:15.820019+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T09:15:42.464704+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b9d9441880cfe1dc147337e7fd162d2b940c0864a333323b333df2ff59443e0d",
+  "member_binding_revision": 91,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 78.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-53-47-01a244fa-f540-73e0-b09c-5cf6741cd96f.jsonl",
+      "used_percent": 22.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 78.0,
+    "roll": 28,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T07:03:15.822555+00:00",
+  "summary": "おせちを重箱に詰め、各段を食卓に広げる家庭の場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a24502-be3f-79e2-944c-912bd2f86c5e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 92032,
+    "input_tokens": 102415,
+    "output_tokens": 691,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 103106,
+    "uncached_input_tokens": 10383
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "b9d9441880cfe1dc147337e7fd162d2b940c0864a333323b333df2ff59443e0d",
+    "model": "gpt-6-sol",
+    "reason": "おせち料理を重箱に詰める場面で、手や重箱に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-mouthwash-oral-care-6-picks-88005e5041f55fe1",
-  "request_sha256": "88005e5041f55fe113c9b5ff1f7c57ba49a54670b50e3b79222375514ae209a3",
-  "image_sha256": "3344a8c120c10a8c1f0ec0714b290bece7396e34eacf52d2f3936783b38417de",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:56:12.260442+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T20:54:08.154624+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f3458aef2ab53de5bb826362832d6d1531c5a813959b59e3f75139c3273378e1",
+  "member_binding_revision": 90,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 78.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-55-09-01a244fc-38a7-7921-a841-d1b0ffdaf770.jsonl",
+      "used_percent": 22.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 78.0,
+    "roll": 82,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:56:12.261439+00:00",
+  "summary": "洗面台の大きな洗口液と、ポーチに入れる携帯用ボトルを一場面で表現。PNG、1536×1024を確認済み。",
+  "thread_id": "01a244fa-f540-73e0-b09c-5cf6741cd96f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 139392,
+    "input_tokens": 144192,
+    "output_tokens": 676,
+    "reasoning_output_tokens": 55,
+    "total_tokens": 144868,
+    "uncached_input_tokens": 4800
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "f3458aef2ab53de5bb826362832d6d1531c5a813959b59e3f75139c3273378e1",
+    "model": "gpt-6-sol",
+    "reason": "洗面台に大きな洗口液ボトルがあり、手で携帯用の小瓶をポーチに入れている。手や物の形に明らかな異常は見えない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

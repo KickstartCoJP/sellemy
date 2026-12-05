@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6d2cce5885e5e8b9df2dab9db7a90b3ebf1cdc7e6617e36fa0d94d76bb98062d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23335,
+    "member_binding_revision": 4,
+    "output_tokens": 1041,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 76,
+    "reused_product_qa": true,
+    "session_id": "01a24461-9956-7cd3-a901-e166ae161ad7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "978563b19b43e32bd6e0950691486e3508d5bdd2eb96b221e5c974c5ca0e6b6b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazon.co.jp限定サイズ325g、サクセス薬用育毛トニック無香料。医薬部外品。製品表示はミクロ炭酸ジェット。"
+          }
+        ],
+        "reason": "花王の男性向け薬用育毛トニックとして識別できる。資料に「無香料」「ミクロ炭酸ジェット」とあり、ジェット噴射の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "特殊ジェット噴射。メーカーは缶を上向きに使い、噴射口の向きを赤い印に合わせるよう記載。"
+          }
+        ],
+        "reason": "アンファーの薬用育毛スカルプトニックとして識別できる。メーカー資料に「特殊ジェット噴射」と噴射口の向きについての案内があり、指定の切り口に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "liquid",
+            "quote": "インセント アクティブエナジー 120mL、医薬部外品、無香料、スプレーを押して液を出すタイプ。"
+          }
+        ],
+        "reason": "インセント アクティブエナジーの男性用医薬部外品として識別できる。メーカー資料に「スプレーを押して液を出すタイプ」とあり、液をつける切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "liquid",
+            "quote": "薬用ブラック加美乃素PREMIUM 無香料、販売名ブラック加美乃素（Ｎ）、180mL、医薬部外品。適量を頭皮に塗布する。"
+          }
+        ],
+        "reason": "薬用ブラック加美乃素PREMIUMとして識別できる。資料には販売名が「ブラック加美乃素（Ｎ）」と示され、適量を頭皮に塗布する製品のため、液をつける切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam",
+            "quote": "BSTEP薬用育毛トニック（医薬部外品）、180g単品。専用の直塗りヘッド、炭酸泡。容器の先端を気になる箇所へ押し当てる使用方法。"
+          }
+        ],
+        "reason": "BSTEPの薬用育毛トニックとして識別できる。掲載資料に「専用の直塗りヘッド、炭酸泡」と使用方法があり、泡を頭皮につける切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam",
+            "quote": "製品を上下によく振り、頭皮に直接噴射し、泡を手のひらでおさえるとメーカー案内。"
+          }
+        ],
+        "reason": "大正製薬のホグスパ バブルスパークとして識別できる。メーカー資料に頭皮へ直接噴射した泡を手のひらでおさえる使い方が示され、泡の切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はブランド・製品名で識別でき、各2商品が指定された3つの紹介切り口に合う。製品ごとの使い方を示す資料があり、各商品を個別に紹介できる。記事未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
