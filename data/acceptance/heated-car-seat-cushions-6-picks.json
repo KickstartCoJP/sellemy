@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9092805f4ad1f457e2ff729855c5bbd34b6ccc2809904473ccbc381609d5dc38",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18090,
+    "member_binding_revision": 4,
+    "output_tokens": 1262,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 163,
+    "reused_product_qa": true,
+    "session_id": "01a245b0-9d56-74b1-85b8-205c9a8f67bf",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ed43807b9165d3d09b813092ba23b7147c0eca4d2f6952cafd4647354f82c39f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "back_seat",
+            "quote": "車の座席を使用場面に掲載。座面・背面。出力5V/3A以上のUSBモバイルバッテリー。AC電源での使用不可。"
+          }
+        ],
+        "reason": "QUICKCAMP QC-HCS93として識別できる。メーカー資料は車の座席での使用例、座面・背面、5V/3A以上のモバイルバッテリー給電とAC電源不可を示し、担当グループで紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "back_seat",
+            "quote": "座面と腰まわりの2箇所にヒーター。カバーはリバーシブル。車の座席での使用例。"
+          }
+        ],
+        "reason": "+α BWPA-005として識別できる。商品資料は車の座席での使用例と座面・腰まわりのヒーターを示す。背もたれ全体を暖める製品とは断定せず、腰まわりを含めて暖めたい選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flat_sheet",
+            "quote": "約45×40×0.3cm、約120g。USB給電、3段階、出力5V/2A以上。お尻の下に敷く、車のシートヒーターとして使う旨を販売元が記載。"
+          }
+        ],
+        "reason": "Makitsu NK-0007として識別できる。検証済みの商品掲載情報は約45×40×0.3cm、約120gのUSB給電マットで、車のシートヒーターとしての使用を明記している。薄いマットのグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flat_sheet",
+            "quote": "シートウォーマー、車などのUSB接続、約45×40cm、1.2m USB延長ケーブル付属、5V/2A以上の給電と明記。"
+          }
+        ],
+        "reason": "Gillevecaraの約45×40cm USBホットマットとして識別できる。検証済みの商品掲載情報は車でのUSB接続と延長ケーブル付属を示し、持ち運ぶマットとして紹介できる。厚さは未確認のため、薄さの数値や性能は主張しない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate_cushion",
+            "quote": "CUC401G-NR（JAN 4516748026531）、約40×40×12cm。USBクッションシリーズの使用場面に車内、電源に5V/2A以上を掲載。"
+          }
+        ],
+        "reason": "広電 CUC401G-NRとして識別できる。公式カタログは約40×40×12cmのUSBクッションと車内での使用場面を示し、座布団型のグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate_cushion",
+            "quote": "販売元グッドリビングの商品説明は椅子に敷くUSBホットクッション、車内でのUSB使用、横幅約38cmまたは約39cm。"
+          }
+        ],
+        "reason": "グッドリビングのUSBホットクッション「カワウソ君」として識別できる。販売元の商品説明は椅子に敷くクッション、車内でのUSB使用、約38〜39cmの横幅を示し、座布団型のグループで紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠資料には異なるブランド・商品名の車内利用に適したUSB電熱クッション／マットが6点示され、各商品を割り当てられた紹介切り口で個別に紹介できる。商品間の重複や対象外の商品を示す根拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
