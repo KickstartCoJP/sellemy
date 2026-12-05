@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "22b3ad5b71570087a464c3728d83e4de7c4476dd984175989fc4e0b177afef2e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 25646,
+    "member_binding_revision": 4,
+    "output_tokens": 1151,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 180,
+    "reused_product_qa": true,
+    "session_id": "01a24458-947a-7b21-bade-38f4a9be98a4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "eeb4b1f037079c27539956483bde91cc7f5ed35996e0764d79f8a02ba3855a2a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "manual_power",
+            "quote": "ダイヤルで切・弱・強を選択。温風の強さ（風量）は切り換わりません。"
+          }
+        ],
+        "reason": "山善 HF-L122(W)として識別できるセラミックファンヒーター。説明書が手動の切・弱・強の選択と、風量は切り替わらない点を裏付ける。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "manual_power",
+            "quote": "消費電力(50/60Hz) 温風｢強｣：1150/1100W。温風｢弱｣：640/615W。スイッチの種類 切換 強･弱･切。"
+          }
+        ],
+        "reason": "パナソニック DS-FAN1200-Wとして識別できるセラミックファンヒーター。メーカー仕様が強・弱・切の切り替えと各設定の消費電力を裏付ける。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "body_space",
+            "quote": "本体サイズ Ｗ131mm×Ｈ75mm×Ｄ84mm。消費電力200W。前方50cm以上、上方50cm以上。"
+          }
+        ],
+        "reason": "トップランド SC-CH23WTとして識別できる小型セラミックヒーター。メーカー資料に本体寸法と前方・上方に必要な空間が示され、設置場所を考える切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "body_space",
+            "quote": "幅176×奥行145×高さ280 mm。人感センサー付セラミックファンヒーター800W JCH-M082T。"
+          }
+        ],
+        "reason": "アイリスオーヤマ JCH-M082Tとして識別できるセラミックファンヒーター。説明書の本体寸法が、置き場所と周囲の余白を考えるための根拠になる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "timer_stop",
+            "quote": "型名 EF-P1200H。温風「強」1200/1200 W、温風「弱」670/670 W。切タイマー、入タイマー。"
+          }
+        ],
+        "reason": "ダイニチ EF-P1200H-Wとして識別できるセラミックファンヒーター。メーカー資料が入・切タイマーを示し、停止時刻を設定する切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "timer_stop",
+            "quote": "タイマー設定時は人感センサー運転は設定できません。設定した時間が経過すると、自動的に運転を停止する切タイマー。"
+          }
+        ],
+        "reason": "シロカ SH-CF131として識別できるセラミックファンヒーター。メーカー資料が切タイマーと人感センサー運転、およびタイマー設定時の併用制限を裏付ける。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報のみを審査。6商品は掲載タイトルと型番からそれぞれ識別でき、各2商品が指定された3つの紹介切り口に適合する。商品選定理由の判断に必要な事実は、各商品の資料で裏付けられている。未確定とされた3組にも重複を示す積極的な証拠はない。記事本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

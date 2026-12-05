@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-autumn-cleansing-milks-6-picks-e93aa1f38d66cb31",
-  "request_sha256": "e93aa1f38d66cb31b4163a5be09e5d8c6359dc2bbab3cc89842536db38506de6",
-  "image_sha256": "2dd2fafdd7a753db3c221bb5807515b8e055dd2feb1aba67915195d91212999f",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:24:08.388844+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-29T09:02:37.464904+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7847a97e582eef328dc5fd194787b31e1fd78a911d9d8a27e69945592f16a997",
+  "member_binding_revision": 85,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-16-58-01a244d9-4047-7120-b42d-ec6e79779cf4.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 84,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:24:08.390837+00:00",
+  "summary": "洗面台でクレンジングミルクを手に取る場面。コットン、洗面ボウル、ボトルの置き場所を一つの構図に収めた。PNG、1536×1024を確認済み。",
+  "thread_id": "01a244de-dde8-7c20-9d66-cc3a7e8c2ea0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 171008,
+    "input_tokens": 182693,
+    "output_tokens": 957,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 183650,
+    "uncached_input_tokens": 11685
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "7847a97e582eef328dc5fd194787b31e1fd78a911d9d8a27e69945592f16a997",
+    "model": "gpt-6-sol",
+    "reason": "ポンプボトルからミルク状の液を手に取る場面で、手指やボトルに明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

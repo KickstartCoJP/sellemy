@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-air-conditioners-6-picks-480c33e0307c5708",
-  "request_sha256": "480c33e0307c5708f096e0abe976a172e5d4affb5f2a6208a9d4f4bac0ea380a",
-  "image_sha256": "a1b1fee623470916a9cbb2db46be948c47410f1ccc6d5d8e20e2845ea693738d",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:19:54.915927+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T06:07:58.809389+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3ee80f6a86777c9556d00128665601696b114b453b9492f4333746cea0c8e937",
+  "member_binding_revision": 84,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-16-05-01a244d8-7014-7420-ad38-f1b2c23f879c.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 64,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:19:54.917444+00:00",
+  "summary": "小さな居室でエアコンと天井・カーテンレールの間隔を確認する場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a244d9-4047-7120-b42d-ec6e79779cf4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 158336,
+    "input_tokens": 164259,
+    "output_tokens": 776,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 165035,
+    "uncached_input_tokens": 5923
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "3ee80f6a86777c9556d00128665601696b114b453b9492f4333746cea0c8e937",
+    "model": "gpt-6-sol",
+    "reason": "エアコンの設置寸法を確認する場面で、手足や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
