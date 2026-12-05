@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "CEO Sentinel_a3c877bb6d748191b881ae8ebe6bcd08 replying to Sentinel_d913dc6b90d8819196f71692b9bb497a; reiterated Sentinel_24d31ac1b5fc8191bb3d8a0297d6de54",
+  "instruction": "復旧記事だけの商品一覧を承認済み記事本文と一致させる。承認済み本文、共有商品、他記事、審査と通常運転は変えない。",
+  "implementer": "COO; direct staging implementation, no Codex delegation",
+  "canonical_refs": [
+    "Sellemy 20 Operating Model",
+    "Sellemy 30 Content Production Pipeline",
+    "55 Growth通常運用｜品質設計・改修受入契約"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-legacy-product-listing-20261205.json",
+    "pipeline/publish_payload.py",
+    "pipeline/reconcile_legacy_product_catalog.py",
+    "tests/test_legacy_product_catalog_repair.py"
+  ],
+  "preserved_rules": [
+    "Replace only product-listing associations for the same legacy article slug with six already approved products. Other slugs and their shared product rows stay byte-equivalent as JSON data.",
+    "No changes to article URLs, approved text, existing quality gates or normal publishing. The optional staging preparation never publishes or changes the database.",
+    "No platform settings, auth or new approval route. Deployment remains on the existing CEO-approved path."
+  ],
+  "acceptance_tests": [
+    "tests/test_legacy_product_catalog_repair.py"
+  ]
+}

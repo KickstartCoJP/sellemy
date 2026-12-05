@@ -195,30 +195,64 @@ def _upsert_products(payload: dict, evidence: dict) -> list[str]:
     return canonical_ids
 
 
-def _sync_products_json(payload: dict, evidence: dict) -> dict:
-    rows = json.loads(PRODUCTS_JSON.read_text(encoding='utf-8'))
-    backfilled = _backfill_catalog_identities(rows)
+def _catalog_product_entries(payload: dict, evidence: dict) -> list[dict]:
     payload_by_ref = {p['ref']: p for p in payload['products']}
+    return [
+        {
+            'productId': product['product_id'], 'asin': product['asin'],
+            'name': payload_by_ref[product['ref']]['h3'],
+            'brand': product.get('brand') or '', 'amazonUrl': amazon_url(product['asin']),
+            'imageUrl': product['image_url'], 'description': payload_by_ref[product['ref']]['description'],
+            'articleSlug': evidence['slug'], 'articleTitle': payload['h1'], 'category': evidence['category'],
+        }
+        for product in evidence['products']
+    ]
+
+
+def _replace_article_catalog_rows(rows: list[dict], slug: str, desired: list[dict]) -> list[dict]:
+    """Only replace links belonging to this article, including shared ASINs."""
+    asins = [row.get('asin') for row in desired]
+    if (not slug or len(asins) != 6 or len(set(asins)) != 6
+            or any(not isinstance(asin, str) or not re.fullmatch(r'[A-Z0-9]{10}', asin) for asin in asins)
+            or any(row.get('articleSlug') != slug for row in desired)):
+        raise ValueError('unexpected article product listing')
+    result = []
+    inserted = False
+    for row in rows:
+        if row.get('articleSlug') == slug:
+            if not inserted:
+                result.extend(desired)
+                inserted = True
+        else:
+            result.append(row)
+    if not inserted:
+        result.extend(desired)
+    return result
+
+
+def _sync_products_json(payload: dict, evidence: dict, *, legacy_repair: bool = False) -> dict:
+    rows = json.loads(PRODUCTS_JSON.read_text(encoding='utf-8'))
+    desired = _catalog_product_entries(payload, evidence)
+    if legacy_repair:
+        slug = evidence['slug']
+        previous = [row for row in rows if row.get('articleSlug') == slug]
+        fresh = _replace_article_catalog_rows(rows, slug, desired)
+        if fresh != rows:
+            PRODUCTS_JSON.write_text(json.dumps(fresh, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        return {'reconciled_article': slug, 'replaced_rows': len(previous), 'total': len(fresh)}
+    backfilled = _backfill_catalog_identities(rows)
     index = {str(row.get('asin', '')).upper(): i for i, row in enumerate(rows) if row.get('asin')}
     image_index = {row.get('imageUrl'): i for i, row in enumerate(rows) if row.get('imageUrl')}
     added = updated = 0
-    for product in evidence['products']:
-        copy = payload_by_ref[product['ref']]
-        entry = {
-            'productId': product['product_id'], 'asin': product['asin'], 'name': copy['h3'],
-            'brand': product.get('brand') or '',
-            'amazonUrl': amazon_url(product['asin']),
-            'imageUrl': product['image_url'], 'description': copy['description'],
-            'articleSlug': evidence['slug'], 'articleTitle': payload['h1'], 'category': evidence['category'],
-        }
-        position = index.get(product['asin'], image_index.get(product['image_url']))
+    for entry in desired:
+        position = index.get(entry['asin'], image_index.get(entry['imageUrl']))
         if position is not None:
             rows[position] = entry
-            index[product['asin']] = position
-            image_index[product['image_url']] = position
+            index[entry['asin']] = position
+            image_index[entry['imageUrl']] = position
             updated += 1
         else:
-            index[product['asin']] = len(rows)
+            index[entry['asin']] = len(rows)
             rows.append(entry)
             added += 1
     PRODUCTS_JSON.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -321,7 +355,8 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
         return {'slug': slug, 'review_findings': [repr(f) for f in findings], 'qa': qa, 'applied': False}
     from growth_recovery import read_artifact, load_job
     from unified_article_review import publication_review
-    if load_job(slug).get('current_stage') != 'PUBLISH_PENDING':
+    job = load_job(slug)
+    if job.get('current_stage') != 'PUBLISH_PENDING':
         raise RuntimeError('article is not pending publication')
     publication_review(slug, payload=payload, evidence=evidence)
     eyecatch_path = ROOT / 'img' / slug / f'{slug}.png'
@@ -335,7 +370,7 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
     article_path.write_text(rendered + '\n', encoding='utf-8')
     result['articles_json'] = article_metadata
     result['canonical_product_ids'] = _upsert_products(payload, evidence)
-    result['products_json'] = _sync_products_json(payload, evidence)
+    result['products_json'] = _sync_products_json(payload, evidence, legacy_repair=job.get('source') == 'legacy_repair')
     result['top'] = _update_top()
     result['static_catalogs'] = sync_static_catalogs()
     result['sitemap'] = _update_sitemap(evidence, updated_at=article_metadata['metadata']['updated_at'])
