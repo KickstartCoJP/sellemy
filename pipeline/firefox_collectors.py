@@ -121,135 +121,17 @@ def _first(browser: webdriver.Firefox, selectors: list[str]):
             pass
     return None
 def collect_amazon(start: str, end: str, raw_dir: Path = RAW_DIR) -> list[Path]:
-    temp = Path(tempfile.mkdtemp(prefix="sellemy-amazon-"))
-    browser = driver("amazon-associates", temp)
+    from datetime import timedelta
+    from pipeline.amazon_vm_collector import collect as collect_vm, AmazonVMAuthRequired, AmazonVMCollectorError
+    end = min(end, (date.today()-timedelta(days=1)).isoformat())
+    if start > end:
+        raise CollectorError("No completed Amazon reporting day")
     try:
-        browser.get("https://affiliate.amazon.co.jp/home/reports")
-        if "/ap/signin" in browser.current_url or browser.find_elements(By.CSS_SELECTOR, "input[type=password]"):
-            raise AuthenticationRequired("Amazon Firefox session requires interactive reauthentication")
-
-        launcher = browser.find_element(By.ID, "ac-report-download-launcher-osp")
-        browser.execute_script("arguments[0].click()", launcher)
-        time.sleep(1)
-        from_value = date.fromisoformat(start).strftime("%m/%d/%Y")
-        to_value = date.fromisoformat(end).strftime("%m/%d/%Y")
-        date_values = (
-            ("ac-daterange-custom-filter-report-download-timeInterval", "custom"),
-            ("ac-daterange-val-from-report-download-timeInterval", from_value),
-            ("ac-daterange-val-to-report-download-timeInterval", to_value),
-            ("ac-daterange-cal-input-from-report-download-timeInterval", from_value),
-            ("ac-daterange-cal-input-to-report-download-timeInterval", to_value),
-        )
-        for element_id, value in date_values:
-            element = browser.find_element(By.ID, element_id)
-            browser.execute_script(
-                "arguments[0].value=arguments[1];"
-                "arguments[0].dispatchEvent(new Event('input',{bubbles:true}));"
-                "arguments[0].dispatchEvent(new Event('change',{bubbles:true}));",
-                element,
-                value,
-            )
-        filter_element = browser.find_element(By.ID, "ac-daterange-custom-filter-report-download-timeInterval")
-        browser.execute_script("arguments[0].setAttribute('data-ac-daterange-filter','custom')", filter_element)
-        ok_button = browser.find_element(By.ID, "ac-daterange-ok-button-report-download-timeInterval-announce")
-        browser.execute_script("arguments[0].click()", ok_button)
-        time.sleep(1)
-
-        formats = browser.find_elements(By.CSS_SELECTOR, "input[name=reportDownloadExportFormat]")
-        csv_format = next((element for element in formats if (element.get_attribute("value") or "").upper() == "CSV"), None)
-        if csv_format is None:
-            raise CollectorError("Amazon official CSV format control was not found")
-        browser.execute_script("arguments[0].click()", csv_format)
-
-        snapshot_script = r"""
-            return Array.from(document.querySelectorAll('tr')).map(function(row) {
-                const link = row.querySelector("a[title='ダウンロード']");
-                return {text: row.textContent.trim().replace(/\s+/g, ' '), href: link ? link.href : null};
-            }).filter(function(row) { return row.text; });
-        """
-        prior_snapshot = browser.execute_script(snapshot_script)
-        prior_rows = {row["text"] for row in prior_snapshot}
-        prior_hrefs = {row["href"] for row in prior_snapshot if row["href"]}
-        generate = browser.find_element(By.ID, "ac-reports-download-generate-osp-announce")
-        browser.execute_script("arguments[0].click()", generate)
-
-        deadline = time.time() + 180
-        export_href = None
-        zero_result = None
-        polls = 0
-        while time.time() < deadline:
-            time.sleep(5)
-            refresh = browser.find_element(By.ID, "ac-report-download-refresh-link-osp")
-            browser.execute_script("arguments[0].click()", refresh)
-            time.sleep(2)
-            polls += 1
-            snapshot = browser.execute_script(snapshot_script)
-            new_rows = [row for row in snapshot if row["text"] not in prior_rows]
-            candidates = [
-                row for row in snapshot
-                if row["href"] or "データがありませんでした" in row["text"]
-            ]
-            eligible_new = [
-                row for row in new_rows
-                if row["href"] or "データがありませんでした" in row["text"]
-            ]
-            result_rows = eligible_new
-            export_href = next(
-                (row["href"] for row in result_rows if row["href"]),
-                None,
-            )
-            zero_result = next(
-                (row["text"] for row in result_rows if "データがありませんでした" in row["text"]),
-                None,
-            )
-            visible_zero = browser.execute_script("""
-                return Array.from(document.querySelectorAll('body *')).some(function(element) {
-                    const style = window.getComputedStyle(element);
-                    return element.children.length === 0
-                        && style.display !== 'none' && style.visibility !== 'hidden'
-                        && element.textContent.includes('成果データがありません');
-                });
-            """)
-            if visible_zero and polls >= 1:
-                zero_result = "成果データがありません"
-            if export_href is not None or zero_result is not None:
-                break
-        if zero_result is not None:
-            destination = raw_dir / f"amazon-official-zero-{start}-{end}.json"
-            payload = {
-                "provider": "amazon",
-                "period_start": start,
-                "period_end": end,
-                "status": "explicit_zero",
-                "evidence": zero_result,
-                "observed_url": browser.current_url,
-            }
-            destination.parent.mkdir(parents=True, exist_ok=True)
-            destination.write_text(json.dumps(payload, ensure_ascii=False, sort_keys=True), encoding="utf-8")
-            return [destination]
-        if export_href is None:
-            raise CollectorError("Amazon official report generation timed out")
-
-        cookie = "; ".join(f"{item['name']}={item['value']}" for item in browser.get_cookies())
-        request = urllib.request.Request(
-            export_href,
-            headers={"Cookie": cookie, "User-Agent": "Mozilla/5.0"},
-        )
-        archive = temp / "amazon-report.zip"
-        context = ssl.create_default_context(cafile=certifi.where())
-        with urllib.request.urlopen(request, timeout=60, context=context) as response:
-            archive.write_bytes(response.read())
-        with zipfile.ZipFile(archive) as package:
-            csv_names = [name for name in package.namelist() if name.lower().endswith(".csv")]
-            if len(csv_names) != 1:
-                raise CollectorError(f"Amazon report ZIP contained {len(csv_names)} CSV files")
-            extracted = temp / "amazon-report.csv"
-            extracted.write_bytes(package.read(csv_names[0]))
-        destination = raw_dir / f"amazon-official-{start}-{end}.csv"
-        return [install(extracted, destination)]
-    finally:
-        browser.quit()
-        shutil.rmtree(temp, ignore_errors=True)
+        return collect_vm(start, end, raw_dir)
+    except AmazonVMAuthRequired as exc:
+        raise AuthenticationRequired(str(exc)) from exc
+    except AmazonVMCollectorError as exc:
+        raise CollectorError(str(exc)) from exc
 
 
 def collect(providers: list[str], start: str, end: str) -> dict[str, object]:

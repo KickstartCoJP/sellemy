@@ -1,0 +1,23 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-OS-BI-INCIDENT-708240D042F1",
+  "instruction_ref": "CEO data-architect 2026-12-05",
+  "instruction": "Restore existing scheduled Amazon affiliate acquisition and correctly parse its current report.",
+  "implementer": "data-architect direct staging, no Codex",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3"
+  ],
+  "allowed_paths": [
+    "pipeline/amazon_vm_collector.py",
+    "pipeline/firefox_collectors.py",
+    "pipeline/affiliate_pipeline.py",
+    "tests/test_amazon_vm_recovery.py",
+    "change-contracts/20261205-amazon-bi-recovery.json"
+  ],
+  "preserved_rules": [
+    "Existing authenticated VM; no new credentials or external paid APIs. Rakuten and ValueCommerce unaffected. Tracking attribution must be verified, exact report periods."
+  ],
+  "acceptance_tests": [
+    "tests/test_amazon_vm_recovery.py"
+  ]
+}
