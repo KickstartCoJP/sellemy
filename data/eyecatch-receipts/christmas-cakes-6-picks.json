@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-christmas-cakes-6-picks-6c932270e00ad237",
-  "request_sha256": "6c932270e00ad237bd34b46469145a001cc34fa6c40fd029f8afc54590318d37",
-  "image_sha256": "f9876f4daa75a90ccd0dce087b438ac33963198f7cd09c962004642bf88ee47f",
-  "width": 1536,
+  "generated_at": "2026-12-05T00:19:53.329979+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T08:20:20.636859+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b8e2ab42f2062f70ac4df4b4a439b7fba91d197f73bbd8c0552dbb3f52e32cbf",
+  "member_binding_revision": 50,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 92.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T09-04-47-01a24384-833f-79a2-96e3-9dc433eb2f0a.jsonl",
+      "used_percent": 8.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 92.0,
+    "roll": 10,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T00:19:53.332641+00:00",
+  "summary": "届いたクリスマスケーキを家族の食卓に置く場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24379-fed8-74d3-8b96-babbb9b6e1b6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152960,
+    "input_tokens": 159167,
+    "output_tokens": 676,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 159843,
+    "uncached_input_tokens": 6207
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "b8e2ab42f2062f70ac4df4b4a439b7fba91d197f73bbd8c0552dbb3f52e32cbf",
+    "model": "gpt-6-sol",
+    "reason": "クリスマスの食卓でケーキを置く場面が写っており、明らかな手指の異常や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
