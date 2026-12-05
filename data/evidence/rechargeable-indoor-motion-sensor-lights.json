@@ -4,149 +4,460 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "activation_conditions",
+      "id": "popular",
       "keywords": [
-        "検知距離",
-        "検知角度",
-        "明暗条件",
-        "点灯時間",
-        "常時点灯モード"
+        "取り付けたい面の横幅で、本体の長さを選ぶ"
       ],
-      "label": "人感・明暗センサーの点灯条件"
+      "label": "棚や戸棚にバーを付ける"
     },
     {
-      "id": "light_and_installation",
+      "id": "timed",
       "keywords": [
-        "光束",
-        "色温度",
-        "本体寸法",
-        "マグネット",
-        "設置面の条件"
+        "その場所を通るだけか、立ち止まることもあるかで、点灯時間を選ぶ"
       ],
-      "label": "光の仕様と取り付け条件"
+      "label": "短い自動点灯を廊下や玄関に"
     },
     {
-      "id": "charging_and_runtime",
+      "id": "visible",
       "keywords": [
-        "充電端子",
-        "入力条件",
-        "充電時間",
-        "連続点灯時間",
-        "センサーモードの使用条件"
+        "つけていない時間にも目に入る、木目調と猫形を選ぶ"
       ],
-      "label": "充電方法と使用時間の測定条件"
+      "label": "本体が見える場所に付ける"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/rechargeable-indoor-motion-sensor-lights/rechargeable-indoor-motion-sensor-lights.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "e72c4e56d8044a35c129e0a5c7500e633ae9ddaa516b7d72d1e06a915352d599",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23954,
+      "member_binding_revision": 4,
+      "output_tokens": 1280,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 151,
+      "session_id": "01a24448-d69d-7093-8a1c-7d6c024839cd",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "屋内用・充電式の人感ライト。磁石で固定し、人が近づくと自動点灯。常時点灯への切替可。メーカー仕様表の外形 W203×D9×H40mm。"
+            }
+          ],
+          "reason": "ASC-801は屋内用の充電式人感ライト。幅203mmのバー型で、棚や戸棚に付ける長さを考える切り口に合う。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "800-LED074SV（シルバー）、長さ60cm、充電式、人感・常時点灯、３色切替、磁石または両面テープを使った取り付け。"
+            }
+          ],
+          "reason": "800-LED074SVは長さ60cmの充電式人感ライト。p1とは型番と長さが異なり、取り付ける面の横幅を考える切り口に合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "timed",
+              "quote": "USB充電式。暗いときに人を検知して点灯、点灯保持時間約10秒。"
+            }
+          ],
+          "reason": "NIT-BLA60JR-Wは暗いときに人を検知して約10秒点灯する充電式ライト。短い自動点灯を選ぶ切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "timed",
+              "quote": "SL-RSP030AD-W・USB充電式・屋内用。明暗＋人感で自動点灯、点灯時間約30秒固定。"
+            }
+          ],
+          "reason": "SL-RSP030AD-Wは明暗・人感センサーで約30秒点灯する屋内用充電式ライト。p3とは型番と点灯時間が異なり、通過や立ち止まる場面を考える切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "visible",
+              "quote": "NIT-BK10-W、明るい木目調・室内用・USB Type-C充電。AUTOでは人が近づくと約10秒点灯。"
+            }
+          ],
+          "reason": "NIT-BK10-Wは明るい木目調の屋内用充電式ライト。本体が見える場所で外観を選ぶ切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "visible",
+              "quote": "屋内向け充電式グレーの猫形ライト、品番WAM-052GR。着脱にマグネット、USB Type-C充電、AUTO（15秒点灯）／OFF／ON（常時点灯）。"
+            }
+          ],
+          "reason": "WAM-052GRはグレーの猫形をした屋内向け充電式センサーライト。p5とは型番・外形が異なり、本体が見える場所で外観を選ぶ切り口に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも屋内用の充電式センサーライトとして識別でき、各紹介切り口に2商品ずつ適合する。提示された型番と製品情報に、同一本体の色違い・数量違いを示す証拠はない。記事本文がないため、記事に関する判定項目は評価対象外としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "WESTBERRY 人感センサーライト 室内 USB-C充電式 マグネット 足元灯 3色切替 無段階調光",
-      "asin": "B0H9CSG55S",
-      "brand": "WESTBERRY",
+      "amazon_title": "ムサシ 充電式うすうす熱センサーライト ASC-801",
+      "asin": "B0F1M5W1H8",
+      "brand": "ムサシ",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61l8MFyFNqL._AC_UL320_.jpg",
-      "matched_comparison_axes": [
-        "light_and_installation"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H9CSG55S",
+      "image_url": "https://m.media-amazon.com/images/I/31OE3+qIWUL._AC_SL1000_.jpg",
+      "model": "ASC-801",
+      "observed_price": 2000,
+      "product_id": "AMZ-B0F1M5W1H8",
+      "provisional": false,
+      "rating": 5,
       "ref": "p1",
-      "search_key": "WESTBERRY 人感センサーライト 室内 USB-C充電式",
-      "selection_score": 0.49,
-      "model": "WB-MSL01",
-      "selected_variant": "シルバー／1個"
+      "review_count": 2,
+      "search_key": "ASC-801",
+      "selection_reason": "幅約20cm、マグネットで外して充電",
+      "sources": [
+        {
+          "brand": "ムサシ",
+          "excerpt": "ムサシ 充電式うすうす熱センサーライト ASC-801",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ムサシ 充電式うすうす熱センサーライト ASC-801",
+          "url": "https://www.amazon.co.jp/dp/B0F1M5W1H8?th=1",
+          "verified": true
+        },
+        {
+          "brand": "ムサシ",
+          "excerpt": "屋内用・充電式の人感ライト。磁石で固定し、人が近づくと自動点灯。常時点灯への切替可。メーカー仕様表の外形 W203×D9×H40mm。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー製品情報 ASC-801",
+          "url": "https://musashi.inc/products/asc-801/",
+          "verified": true
+        },
+        {
+          "brand": "ムサシ",
+          "excerpt": "取扱説明書の対象型番：ASC-801。屋内用・充電式の人感ライト。磁石で固定し、人が近づくと自動点灯。常時点灯への切替可。メーカー仕様表の外形 W203×D9×H40mm。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー取扱説明書 ASC-801",
+          "url": "https://musashi.inc/wp/wp-content/uploads/2025/02/ASC-801.pdf",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ZHOUMIN 人感センサーライト LED、Type-C 充電式、自動人感点灯、無段階調光機能搭載、薄型デザイン、間接照明・足元灯として活用可能、寝室、浴室、階段、収納棚、廊下など屋内全シーン適用、1個セット、日本語取扱説明書付き",
-      "asin": "B0H6T9N5HQ",
-      "brand": "ZHOUMIN",
+      "amazon_title": "サンワダイレクト LEDライト 人感センサー 室内 充電式 800-LED074SV",
+      "asin": "B0CCT7J256",
+      "brand": "サンワダイレクト",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61XBEKS+IZL._AC_UL320_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0H6T9N5HQ",
+      "image_url": "https://m.media-amazon.com/images/I/512E0nSKLgL._AC_SL1280_.jpg",
+      "model": "800-LED074SV",
+      "observed_price": 3820,
+      "product_id": "AMZ-B0CCT7J256",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p2",
-      "search_key": "ZHOUMIN 人感センサーライト LED、Type-C 充電式",
-      "selection_score": 0.31,
-      "model": "Zhoumin-sensor-light-02",
-      "selected_variant": "ホワイト／1個セット／電球色"
+      "review_count": 66,
+      "search_key": "800-LED074SV",
+      "selection_reason": "長さ60cmで3色切替",
+      "sources": [
+        {
+          "brand": "サンワダイレクト",
+          "excerpt": "サンワダイレクト LEDライト 人感センサー 室内 充電式 800-LED074SV",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "サンワダイレクト LEDライト 人感センサー 室内 充電式 800-LED074SV",
+          "url": "https://www.amazon.co.jp/dp/B0CCT7J256?th=1",
+          "verified": true
+        },
+        {
+          "brand": "サンワダイレクト",
+          "excerpt": "メーカー直販仕様：800-LED074SV（シルバー）、長さ60cm、充電式、人感・常時点灯、３色切替、磁石または両面テープを使った取り付け。取扱説明書に800-LED074SVの記載。",
+          "http_status": 200,
+          "source_type": "retailer",
+          "title": "メーカー製品情報 800-LED074SV",
+          "url": "https://item.rakuten.co.jp/sanwadirect/800-led074/",
+          "verified": true
+        },
+        {
+          "brand": "サンワダイレクト",
+          "excerpt": "取扱説明書の対象型番：800-LED074SV。メーカー直販仕様：800-LED074SV（シルバー）、長さ60cm、充電式、人感・常時点灯、３色切替、磁石または両面テープを使った取り付け。取扱説明書に800-LED074SVの記載。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー取扱説明書 800-LED074SV",
+          "url": "https://cdn.sanwa.co.jp/support/setsumeisyo/pdf/direct/800-LED072_073_074_ver1-0.pdf#page=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Mirela 人感センサーライト 室内 充電式 LEDバー キッチン用ライト 25cm クローゼット 3色調色 無段階調光 マグネット式 工事不要 薄型 収納 玄関 廊下",
-      "asin": "B0H2W6DKV2",
-      "brand": "‎Mirela",
+      "amazon_title": "オーム電機 LEDセンサーライト 明暗・人感センサー 充電式 NIT-BLA60JR-W 06-0858",
+      "asin": "B0DF2FJZQR",
+      "brand": "オーム電機",
+      "discovery_axis_id": "timed",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81q-SoRPfrL._AC_UL320_.jpg",
-      "matched_comparison_axes": [
-        "light_and_installation"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H2W6DKV2",
+      "image_url": "https://m.media-amazon.com/images/I/51qlX1ABuiL._AC_SL1500_.jpg",
+      "model": "NIT-BLA60JR-W",
+      "observed_price": 1000,
+      "product_id": "AMZ-B0DF2FJZQR",
+      "provisional": false,
+      "rating": 3.7,
       "ref": "p3",
-      "search_key": "Mirela 人感センサーライト 室内 充電式 LEDバー キッ",
-      "selection_score": 0.31,
-      "model": "603085",
-      "selected_variant": "シルバー／長さ25cm／1個"
+      "review_count": 22,
+      "search_key": "NIT-BLA60JR-W",
+      "selection_reason": "暗いときの人感点灯、保持約10秒",
+      "sources": [
+        {
+          "brand": "オーム電機",
+          "excerpt": "オーム電機 LEDセンサーライト 明暗・人感センサー 充電式 NIT-BLA60JR-W 06-0858",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "オーム電機 LEDセンサーライト 明暗・人感センサー 充電式 NIT-BLA60JR-W 06-0858",
+          "url": "https://www.amazon.co.jp/dp/B0DF2FJZQR?th=1",
+          "verified": true
+        },
+        {
+          "brand": "オーム電機",
+          "excerpt": "取扱説明書：NIT-BLA60JR-W、USB充電式。暗いときに人を検知して点灯、点灯保持時間約10秒。背面マグネットと両面テープ付き鉄製プレートで着脱。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー製品情報 NIT-BLA60JR-W",
+          "url": "https://www.ohm-electric.co.jp/product/c06/c0610/881063/",
+          "verified": true
+        },
+        {
+          "brand": "オーム電機",
+          "excerpt": "取扱説明書の対象型番：NIT-BLA60JR-W。取扱説明書：NIT-BLA60JR-W、USB充電式。暗いときに人を検知して点灯、点灯保持時間約10秒。背面マグネットと両面テープ付き鉄製プレートで着脱。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー取扱説明書 NIT-BLA60JR-W",
+          "url": "https://www.ohm-electric.co.jp/pdf/manual/060858Manual.pdf#page=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "【30cm 2本】人感センサーライト 室内 充電式 薄型 バーライト クローゼット照明（3色切替・無段階調光・900mAh）マグネット 足元照明",
-      "asin": "B0H1MK1PW7",
-      "brand": "WOBANE",
+      "amazon_title": "オーム電機 充電LED多目的ライト センサー式 3W 昼光色 SL-RSP030AD-W 06-3519",
+      "asin": "B07R5LRT2F",
+      "brand": "オーム電機",
+      "discovery_axis_id": "timed",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71SBbuAEHPL._AC_UL320_.jpg",
-      "matched_comparison_axes": [
-        "light_and_installation"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H1MK1PW7",
+      "image_url": "https://m.media-amazon.com/images/I/61-RAygCMMS._AC_SL1500_.jpg",
+      "model": "SL-RSP030AD-W",
+      "observed_price": 3009,
+      "product_id": "AMZ-B07R5LRT2F",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p4",
-      "search_key": "人感センサーライト 室内 充電式 薄型 バーライト クローゼット",
-      "selection_score": 0.31,
-      "model": "WBE037-2PC-JP",
-      "selected_variant": "30cm／2本／電球色・温白色・昼白色"
+      "review_count": 7,
+      "search_key": "SL-RSP030AD-W",
+      "selection_reason": "明暗＋人感、約30秒。フックと磁石",
+      "sources": [
+        {
+          "brand": "オーム電機",
+          "excerpt": "オーム電機 充電LED多目的ライト センサー式 3W 昼光色 SL-RSP030AD-W 06-3519",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "オーム電機 充電LED多目的ライト センサー式 3W 昼光色 SL-RSP030AD-W 06-3519",
+          "url": "https://www.amazon.co.jp/dp/B07R5LRT2F?th=1",
+          "verified": true
+        },
+        {
+          "brand": "オーム電機",
+          "excerpt": "SL-RSP030AD-W・USB充電式・屋内用。明暗＋人感で自動点灯、点灯時間約30秒固定。説明書では上部フックを起こして使用でき、金属面には磁石で固定。取付け用鉄板、両面テープ、ネジ付属。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー製品情報 SL-RSP030AD-W",
+          "url": "https://www.ohm-direct.com/shopdetail/000000024269/",
+          "verified": true
+        },
+        {
+          "brand": "オーム電機",
+          "excerpt": "取扱説明書の対象型番：SL-RSP030AD-W。SL-RSP030AD-W・USB充電式・屋内用。明暗＋人感で自動点灯、点灯時間約30秒固定。説明書では上部フックを起こして使用でき、金属面には磁石で固定。取付け用鉄板、両面テープ、ネジ付属。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー取扱説明書 SL-RSP030AD-W",
+          "url": "https://www.ohm-electric.co.jp/pdf/manual/063519Manual.pdf#page=2",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "人感センサーライト 室内 360度回転 足元灯 壁灯 間接照明 省エネ 自動点灯 マグネット 木製 玄関 おしゃれ LEDライト USB充電式 廊下",
-      "asin": "B0H14FXQDP",
-      "brand": "funttogo",
+      "amazon_title": "オーム電機 LEDナイトライト 人感＆明暗センサー付き 明るい木目調 NIT-BK10-W 06-3813",
+      "asin": "B0GHY1PSL2",
+      "brand": "オーム電機",
+      "discovery_axis_id": "visible",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71k7CuUSaKL._AC_UL320_.jpg",
-      "matched_comparison_axes": [
-        "light_and_installation"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H14FXQDP",
+      "image_url": "https://m.media-amazon.com/images/I/7130HyQjm6L._AC_SL1500_.jpg",
+      "model": "NIT-BK10-W",
+      "observed_price": 2545,
+      "product_id": "AMZ-B0GHY1PSL2",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p5",
-      "search_key": "人感センサーライト 室内 360度回転 足元灯 壁灯 間接照明",
-      "selection_score": 0.31,
-      "model": "1625",
-      "selected_variant": "ダックブラウン／1個"
+      "review_count": 2,
+      "search_key": "NIT-BK10-W",
+      "selection_reason": "明るい木目調と電球色",
+      "sources": [
+        {
+          "brand": "オーム電機",
+          "excerpt": "オーム電機 LEDナイトライト 人感＆明暗センサー付き 明るい木目調 NIT-BK10-W 06-3813",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "オーム電機 LEDナイトライト 人感＆明暗センサー付き 明るい木目調 NIT-BK10-W 06-3813",
+          "url": "https://www.amazon.co.jp/dp/B0GHY1PSL2?th=1",
+          "verified": true
+        },
+        {
+          "brand": "オーム電機",
+          "excerpt": "NIT-BK10-W、明るい木目調・室内用・USB Type-C充電。AUTOでは人が近づくと約10秒点灯。非金属壁面には両面テープ付きステンレスプレートを貼り本体を固定。電球色LED。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー製品情報 NIT-BK10-W",
+          "url": "https://www.ohm-direct.com/shopdetail/000000031753/",
+          "verified": true
+        },
+        {
+          "brand": "オーム電機",
+          "excerpt": "取扱説明書の対象型番：NIT-BK10-W。NIT-BK10-W、明るい木目調・室内用・USB Type-C充電。AUTOでは人が近づくと約10秒点灯。非金属壁面には両面テープ付きステンレスプレートを貼り本体を固定。電球色LED。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー取扱説明書 NIT-BK10-W",
+          "url": "https://www.ohm-electric.co.jp/pdf/manual/063813Manual.pdf#page=3",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "レーダー人感センサーライト 充電式 マグネット 棚下 Type-C 30cm 2本",
-      "asin": "B0GKY8KPVV",
-      "brand": "Pinaned",
+      "amazon_title": "ムサシ 充電式 まんまるねこちゃんセンサーライト グレー WAM-052GR",
+      "asin": "B0BS6FCLWZ",
+      "brand": "ムサシ",
+      "discovery_axis_id": "visible",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71LSLeFcr6L._AC_UL320_.jpg",
-      "matched_comparison_axes": [
-        "light_and_installation"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0GKY8KPVV",
+      "image_url": "https://m.media-amazon.com/images/I/31j+LdbfGuL._AC_SL1000_.jpg",
+      "model": "WAM-052GR",
+      "observed_price": 2420,
+      "product_id": "AMZ-B0BS6FCLWZ",
+      "provisional": false,
+      "rating": 4,
       "ref": "p6",
-      "search_key": "レーダー人感センサーライト 充電式 マグネット 棚下 Type-",
-      "selection_score": 0.31,
-      "model": "ZF-2M-30CM-LD",
-      "selected_variant": "レーダー式／30cm／2本"
+      "review_count": 12,
+      "search_key": "WAM-052GR",
+      "selection_reason": "猫形グレー、AUTO約15秒と常時点灯",
+      "sources": [
+        {
+          "brand": "ムサシ",
+          "excerpt": "ムサシ 充電式 まんまるねこちゃんセンサーライト グレー WAM-052GR",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ムサシ 充電式 まんまるねこちゃんセンサーライト グレー WAM-052GR",
+          "url": "https://www.amazon.co.jp/dp/B0BS6FCLWZ?th=1",
+          "verified": true
+        },
+        {
+          "brand": "ムサシ",
+          "excerpt": "屋内向け充電式グレーの猫形ライト、品番WAM-052GR。着脱にマグネット、USB Type-C充電、AUTO（15秒点灯）／OFF／ON（常時点灯）。説明書にWAM-052GR明記。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー製品情報 WAM-052GR",
+          "url": "https://musashi.inc/products/wam-052gr/",
+          "verified": true
+        },
+        {
+          "brand": "ムサシ",
+          "excerpt": "取扱説明書の対象型番：WAM-052GR。屋内向け充電式グレーの猫形ライト、品番WAM-052GR。着脱にマグネット、USB Type-C充電、AUTO（15秒点灯）／OFF／ON（常時点灯）。説明書にWAM-052GR明記。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカー取扱説明書 WAM-052GR",
+          "url": "https://musashi.inc/wp/wp-content/uploads/2023/01/WAM051BK-052GR-053AC.pdf#page=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "light_and_installation"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0F1M5W1H8",
+            "reason": "幅約20cm、マグネットで外して充電"
+          },
+          {
+            "asin": "B0CCT7J256",
+            "reason": "長さ60cmで3色切替"
+          }
+        ]
+      },
+      {
+        "axis_id": "timed",
+        "products": [
+          {
+            "asin": "B0DF2FJZQR",
+            "reason": "暗いときの人感点灯、保持約10秒"
+          },
+          {
+            "asin": "B07R5LRT2F",
+            "reason": "明暗＋人感、約30秒。フックと磁石"
+          }
+        ]
+      },
+      {
+        "axis_id": "visible",
+        "products": [
+          {
+            "asin": "B0GHY1PSL2",
+            "reason": "明るい木目調と電球色"
+          },
+          {
+            "asin": "B0BS6FCLWZ",
+            "reason": "猫形グレー、AUTO約15秒と常時点灯"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 8,
+    "grouping_mode": "legacy_verified_use_case",
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "rechargeable-indoor-motion-sensor-lights"
 }

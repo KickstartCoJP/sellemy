@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c29d087bc1d84cb192da25e9e2ce01e1b6e8c3161b17f8167e0f9b54e341d0fe",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24929,
+    "member_binding_revision": 4,
+    "output_tokens": 1300,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 206,
+    "reused_product_qa": true,
+    "session_id": "01a2444f-417e-7141-98ad-24d5e9578159",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ea66077a51fcd4c04682e1f2648487afb4f9b9e874d7702a27c1e45c6e6c1427",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "targeted_detail_cleaning",
+            "quote": "スチームクリーナーハンディタイプ STM-305R-C アイボリー、JAN 4967576638128。アングルノズル、すきま用ブラシ"
+          }
+        ],
+        "reason": "メーカー資料がSTM-305R-Cをハンディ型と識別し、アングルノズルとすきま用ブラシを示している。細部を手元で狙う切り口に合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "targeted_detail_cleaning",
+            "quote": "ハンドブラシ 1個、ハンドブラシ用マイクロファイバーカバー。イージーフィックス フロアノズル（別売り）で床を清掃する"
+          }
+        ],
+        "reason": "掲載タイトルでSC 1 MINIをハンディ型と識別でき、取扱説明書がハンドブラシとカバーを示している。床用ノズルは別売りとされ、細部向けの紹介切り口に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_floor_cleaning",
+            "quote": "スチームモップ S1000J。専用パッド"
+          }
+        ],
+        "reason": "掲載タイトルとメーカー資料がS1000Jをスチームモップと識別し、専用パッドを示している。床掃除の切り口に合い、シーリング加工されていない木の床への使用制限も確認できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_floor_cleaning",
+            "quote": "イージーフィックス UR フロアノズル。使用中に給水する。タンクに給水することで連続使用可能"
+          }
+        ],
+        "reason": "掲載タイトルでSC 2 Uprightを床掃除向けのアップライト型と識別でき、取扱説明書がフロアノズルと使用中の給水を示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_and_detail",
+            "quote": "フロアノズル、ハンドブラシ、ノズルヘッド、ブラシ黒、ブラシ黄"
+          }
+        ],
+        "reason": "SC 2 EasyFix Wの取扱説明書がフロアノズル、ハンドブラシ、ノズルヘッドを示している。床と細部の両方を扱う切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_and_detail",
+            "quote": "フロアノズル、ハンドブラシ、給水タンク：1.3 L。使用中に給水する"
+          }
+        ],
+        "reason": "SC 4 Deluxeの取扱説明書がフロアノズル、ハンドブラシ、使用中の給水を示している。床と細部を一台で掃除する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は資料上それぞれ異なる製品として識別でき、各商品が指定された紹介切り口に適合する。各商品の用途を説明できる根拠があり、重複を示す積極的な証拠はない。記事本文は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

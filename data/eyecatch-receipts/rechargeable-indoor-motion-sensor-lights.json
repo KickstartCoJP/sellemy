@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 362,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 362
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1734
-  },
-  "generated_at": "2026-10-09T01:54:42.472983+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-05T06:01:29.290191+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "fc96461914b857591b3d4a81069225c51781a8444c88411fd6d3f0f91a4fc189",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-rechargeable-indoor-motion-sensor-lights-e2f640def81e6487",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "e2f640def81e6487c3a80be09bfc1fd474be90297f84b1359d2b38d164af2ab4",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b00192d8d247cff8fe8e244f2491ea0435424079856c8c6bf5ed6a0b97f1520e",
+  "member_binding_revision": 81,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T14-59-19-01a244c9-1ab4-7d50-9a6d-16e24b513371.jsonl",
+      "used_percent": 20.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 18,
-    "selected_route": "openai_api",
+    "remaining_percent": 80.0,
+    "roll": 58,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T01:54:42.473495+00:00",
+  "routing_recorded_at": "2026-12-05T06:01:29.291841+00:00",
+  "summary": "夕方の玄関で、人が通る床を壁付けのセンサーライトが照らす一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a244a0-7780-7063-84d6-8100df1eff84",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 201472,
+    "input_tokens": 207798,
+    "output_tokens": 789,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 208587,
+    "uncached_input_tokens": 6326
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "b00192d8d247cff8fe8e244f2491ea0435424079856c8c6bf5ed6a0b97f1520e",
+    "model": "gpt-6-sol",
+    "reason": "玄関の壁に人感センサーライトが設置され、足元を照らしている。人物の脚や周囲の物に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }

@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "85269f0c6569bbed84a9dbea89f6570257b2e3a442c6474f19cd7ec20608e548",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 25731,
+    "member_binding_revision": 4,
+    "output_tokens": 1000,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 57,
+    "reused_product_qa": true,
+    "session_id": "01a24451-b805-7410-96b0-91150414e0ed",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "31f3575363e0e78eeb50051f5898a9d748d767bfb9139caa3d816be612b41dfc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Pecute ペット用ホットカーペット ペットヒーター定温ホットカーペット 猫犬兼用"
+          }
+        ],
+        "reason": "型番TK-HPP5040Nの犬猫用電気マットとして識別できる。製品資料に「TK-HPP5040N (50x40cm, 30 Watts)」とあり、下から暖める寝床として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ペティオ (Petio) ペットのための電気ヒーター ハード2 S"
+          }
+        ],
+        "reason": "品番W26996のペット用電気ヒーターとして識別できる。掲載情報の「2つの温度で使い分けできる電気ヒーター」に基づき、電気マットの切り口で紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unpowered_bedding",
+            "quote": "ペットホットマット 54*40cm 電気不用 体温で蓄熱"
+          }
+        ],
+        "reason": "MARUNDAの54×40cmの非電気式ペットマットとして識別できる。掲載情報に「電気を使わず」「中にアルミシートがあります」とあり、電源不要の寝具に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unpowered_bedding",
+            "quote": "犬用ベッドクッション"
+          },
+          {
+            "axis_id": "unpowered_bedding",
+            "quote": "蓄熱保温中綿・全周断熱アルミシート"
+          }
+        ],
+        "reason": "Lazy Skyの縁があるペット用クッションとして識別できる。掲載情報に「蓄熱保温中綿・全周断熱アルミシート」とあり、電源不要の寝具に適合する。p3とはマットと縁のあるクッションという形状の違いがある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "covered_nests",
+            "quote": "ボアドームペットベッド PBB-480 グレー"
+          }
+        ],
+        "reason": "型番PBB-480のボアドーム型ペットベッドとして識別できる。掲載情報に「小型犬、猫対応のボアドームペットベッド」とあり、もぐれる寝床に適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "covered_nests",
+            "quote": "ドギーマンハヤシ キャティーマン 遠赤外線 ねこの夢こたつ"
+          },
+          {
+            "axis_id": "covered_nests",
+            "quote": "こたつと床敷きマット、掛ふとんのセット"
+          }
+        ],
+        "reason": "ドギーマンのペット用こたつとして識別できる。掲載情報に「こたつと床敷きマット、掛ふとんのセット」とあり、もぐれる寝床に適合する。p2のドーム型ベッドとは構造と電源の使用が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は電気マット、電源不要の寝具、もぐれる寝床の各切り口に2商品ずつ適合する。掲載情報からそれぞれを識別でき、同一商品の色・数量違いなどを示す証拠はない。記事が未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

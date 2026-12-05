@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-compact-dishwashers-6-picks-d7b02188cf052da5",
-  "request_sha256": "d7b02188cf052da56a2def9bd5c5896103437e1e7a8e15d9f278d35d0f318c04",
-  "image_sha256": "32d1ef615036ab601e7e6b8957e5c0ce230fce12fb0b5ceb126065385cb30146",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:05:37.936800+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-22T21:45:56.713166+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6a914b69e0ddfcfeec3f4098a4f0d8c2e405458b48b39df9728b54f2510413d7",
+  "member_binding_revision": 82,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-01-26-01a244cb-09ef-7492-bfa2-3833d0927ed9.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 44,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:05:37.938208+00:00",
+  "summary": "卓上食洗機に食器を入れるキッチンの場面。給水と排水、扉前の空間が伝わる構図。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a244cc-1cf3-7932-9e63-d18ef8735ca8",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 158848,
+    "input_tokens": 164872,
+    "output_tokens": 761,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 165633,
+    "uncached_input_tokens": 6024
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "6a914b69e0ddfcfeec3f4098a4f0d8c2e405458b48b39df9728b54f2510413d7",
+    "model": "gpt-6-sol",
+    "reason": "卓上食洗機に食器を入れる場面で、手や食洗機に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

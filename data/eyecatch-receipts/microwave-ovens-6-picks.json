@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-microwave-ovens-6-picks-3df41523c0dcc5a5",
-  "request_sha256": "3df41523c0dcc5a5576ac25fcc3bf9e8ca48b0154328608b84eb3c8061040cab",
-  "image_sha256": "f40b936a78d5e558ed716205cec5c65f02ebee97838e39951703883c21587e0c",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:03:44.070911+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-24T23:06:15.572100+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3f0b311524bf42d7170a57d1139a82f27be7a7c564a960208d32553a7df02818",
+  "member_binding_revision": 82,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T14-14-56-01a244a0-7780-7063-84d6-8100df1eff84.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 38,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:03:44.071906+00:00",
+  "summary": "電子レンジに容器を入れる家庭の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a244cc-1cf3-7932-9e63-d18ef8735ca8",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 164992,
+    "input_tokens": 176514,
+    "output_tokens": 869,
+    "reasoning_output_tokens": 15,
+    "total_tokens": 177383,
+    "uncached_input_tokens": 11522
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "3f0b311524bf42d7170a57d1139a82f27be7a7c564a960208d32553a7df02818",
+    "model": "gpt-6-sol",
+    "reason": "電子レンジに食品容器を入れる場面で、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

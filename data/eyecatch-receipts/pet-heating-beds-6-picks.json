@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-pet-heating-beds-6-picks-e2051fa9348709dc",
-  "request_sha256": "e2051fa9348709dcaaa2ce3b38d62f436ea12727dd540085eec6d1ee21b9dd70",
-  "image_sha256": "2b124a83754c572744e27e181c5dbcca903d44d297bb28bd80adb453ba08a473",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:11:12.696141+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T17:05:57.467251+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d5d5a4e41186a460c8a19dfe6ff6dd5109635043a4b88a2d77430f935a73e962",
+  "member_binding_revision": 83,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-08-44-01a244d1-b81e-72b0-b6af-13d13cd5436d.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 97,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:11:12.697505+00:00",
+  "summary": "冬の室内で、寝床で休む犬とそばにいる猫を描いた。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a244d1-b4a7-7742-8073-6fad34f73ac1",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 140672,
+    "input_tokens": 145374,
+    "output_tokens": 709,
+    "reasoning_output_tokens": 45,
+    "total_tokens": 146083,
+    "uncached_input_tokens": 4702
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "d5d5a4e41186a460c8a19dfe6ff6dd5109635043a4b88a2d77430f935a73e962",
+    "model": "gpt-6-sol",
+    "reason": "犬と猫が冬の室内におり、犬は暖かそうなベッドで休んでいる。明らかな解剖学的異常や破綻した形状は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

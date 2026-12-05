@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7141d2d8f085a18e54bdbc057dd1bb791901095be03e37e95c739f393c609cdf",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 26632,
+    "member_binding_revision": 4,
+    "output_tokens": 1100,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 245,
+    "reused_product_qa": true,
+    "session_id": "01a2444c-a5dc-7e90-98e1-cc28a4c84be6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9426b85a7b790c6ecbe5f1e24b61a6eca69b315ac1d9954ce87468d6f269eaa1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【柔らかく暖かいシェニール織】空気を含みやすいシェニール織を採用。"
+          }
+        ],
+        "reason": "OZEROのシェニール織ニット手袋。掲載情報に素材の種類と洗濯機洗いの表示があり、定番候補として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "内層に密な起毛加工を施した二層構造を採用しました。"
+          }
+        ],
+        "reason": "MOWOの厚手ニット手袋。掲載情報に二層構造と内側の起毛加工が記され、p1とは異なる構造の定番候補として紹介できる。発熱速度などの性能表現は裏付けられていない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "phone_use",
+            "quote": "親指、人差し指の2つ指部分にはスマートフォン対応生地が編み込まれており"
+          }
+        ],
+        "reason": "HORADONの指を覆うニット手袋。親指と人差し指のスマートフォン対応生地が、スマホ操作の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "phone_use",
+            "quote": "【841 ハンドウォーマー】の指部分を更に長くした指なし手袋です。"
+          }
+        ],
+        "reason": "841（ヤヨイ）の指なしハンドウォーマー。指先を出して操作する形として、p3とは異なるスマホ使用時の選択肢になる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wrist_coverage",
+            "quote": "カフは手首にフィットします"
+          }
+        ],
+        "reason": "ARZERのニット手袋。手首に沿うカフが記されており、袖口付近の形を扱うグループに適合する。長めの手首部分や袖との重なりまでは確認されていないため、そのようには主張できない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wrist_coverage",
+            "quote": "手袋防寒は普通の手袋より長く、履き口部分を折り畳むと二重構造になり"
+          }
+        ],
+        "reason": "SLEEPSINEROのニット手袋。全長28cmの記載と、長めの手袋口を折り返せる説明があり、袖口まで覆いやすい形の切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はそれぞれ異なるブランドのニット手袋または指なし手袋として識別でき、明白な重複や対象外の商品はない。各商品の掲載情報から、割り当てられた紹介切り口に沿って個別に紹介できる。記事は未提出のため、記事に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
