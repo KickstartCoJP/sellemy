@@ -1,25 +1,55 @@
 {
+  "generated_at": "2026-12-05T03:45:45.127707+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
-  "role_id": "bu-codex-sellemy-designer",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
-  "member_binding_revision": 6,
-  "model": "gpt-6-astra",
-  "visual_family": "Top View / Flat Lay",
-  "summary": "庭のベンチに剪定のこぎりと手袋、枝を置いた単一シーン。刃全体と折込部を俯瞰で表現。ファイルの存在、PNG形式、1536×1024を検証済み。",
-  "image_sha256": "4bc8c1eb24418b45582c50503fb9c71cb0740ad39910efaf7c438d9752f8687e",
-  "width": 1536,
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-07T09:13:58.598110+00:00",
-  "token_usage_source": "codex_rollout.turn_token_usage",
   "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2e8cfc9ee18efc478bd1c991aeb02a32b8dcb14fb2e5b063be422237f151d0b7",
+  "member_binding_revision": 65,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 83.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-42-58-01a2444c-41e9-7951-82e5-3de113a14913.jsonl",
+      "used_percent": 17.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 0,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:45:45.130020+00:00",
+  "summary": "庭木の込み合う枝に手動の剪定のこぎりを当てる場面。PNG、1536x1024を確認済み。",
+  "thread_id": "01a2444c-41e9-7951-82e5-3de113a14913",
   "token_usage": {
-    "input_tokens": 16202649,
-    "cached_input_tokens": 15594752,
     "cache_write_input_tokens": 0,
-    "uncached_input_tokens": 607897,
-    "output_tokens": 28730,
-    "reasoning_output_tokens": 54,
-    "total_tokens": 16231379
-  }
+    "cached_input_tokens": 126336,
+    "input_tokens": 132303,
+    "output_tokens": 618,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 132921,
+    "uncached_input_tokens": 5967
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "2e8cfc9ee18efc478bd1c991aeb02a32b8dcb14fb2e5b063be422237f151d0b7",
+    "model": "gpt-6-sol",
+    "reason": "手袋を着けた両手で枝と剪定のこぎりを持っており、手や道具に明らかな形状の破綻は見られない。記事の題材にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
