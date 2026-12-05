@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-pore-care-nose-strips-6-picks-a5b01b1ee677191f",
-  "request_sha256": "a5b01b1ee677191ffcb306390929dbae9b711ab45415e5300890ab2efadd0583",
-  "image_sha256": "d099eae305edc6bf0877fc43406f2dde0a7f9e539597ec9cd48146041f679f85",
-  "width": 1536,
+  "generated_at": "2026-12-05T07:16:15.334763+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-27T13:02:02.541705+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f0350f2e70923d98bedbb4274b14987a8c21083f8fa7b7d81625806b3ac762ee",
+  "member_binding_revision": 92,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 78.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T16-02-17-01a24502-be3f-79e2-944c-912bd2f86c5e.jsonl",
+      "used_percent": 22.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 78.0,
+    "roll": 20,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T07:16:15.335900+00:00",
+  "summary": "鼻用シートを鏡の前で当てる場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a2450e-b4a4-7790-8316-98a33f14163a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 143488,
+    "input_tokens": 154159,
+    "output_tokens": 811,
+    "reasoning_output_tokens": 59,
+    "total_tokens": 154970,
+    "uncached_input_tokens": 10671
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "f0350f2e70923d98bedbb4274b14987a8c21083f8fa7b7d81625806b3ac762ee",
+    "model": "gpt-6-sol",
+    "reason": "鼻にシートを当てる場面で、見えている手や指、物の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
