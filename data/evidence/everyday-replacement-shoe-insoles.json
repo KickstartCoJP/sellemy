@@ -4,131 +4,367 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "shoe_fit",
+      "id": "fit_shape",
       "keywords": [
-        "対応靴種",
-        "全長",
-        "前足部の厚さ",
-        "かかとの厚さ",
-        "元の中敷きの取り外し"
+        "靴に入れる形と寸法を見て選ぶ"
       ],
-      "label": "対応する靴と厚さ・寸法"
+      "label": "靴に入れる形と寸法を見て選ぶ"
     },
     {
-      "id": "shape_material",
+      "id": "airflow_structure",
       "keywords": [
-        "フラット",
-        "アーチ形状",
-        "ヒールカップ",
-        "表面素材",
-        "クッション材"
+        "メッシュや穴のある構造で選ぶ"
       ],
-      "label": "足を受ける形と素材構成"
+      "label": "メッシュや穴のある構造で選ぶ"
     },
     {
-      "id": "adjustment_care",
+      "id": "surface_material",
       "keywords": [
-        "カット可否",
-        "サイズ目安",
-        "左右",
-        "水洗い",
-        "乾燥方法"
+        "靴下に触れる面の素材で選ぶ"
       ],
-      "label": "サイズ調整と手入れの条件"
+      "label": "靴下に触れる面の素材で選ぶ"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/everyday-replacement-shoe-insoles/everyday-replacement-shoe-insoles.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "2a046417cdc294402b4c00c2172bdab63aaceda793e0d5088d555e1659d7c43c",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23580,
+      "member_binding_revision": 4,
+      "output_tokens": 1057,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 244,
+      "session_id": "01a24436-aaa3-79a2-8fa5-dae06a7f143a",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "fit_shape",
+              "quote": "Size M (10.0 - 11.6 inches (25.5 - 29.5 cm)"
+            }
+          ],
+          "reason": "Dr. Scholl'sのGel Active Workインソール。掲載タイトルにMサイズの25.5～29.5cm、掲載説明にジェル素材が示され、形と寸法の切り口で紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "fit_shape",
+              "quote": "The heel cup reduces wobbling and shaking around the heel area."
+            }
+          ],
+          "reason": "Rela Kinoのインソール。掲載説明にかかとを囲む形とサイズ展開が示され、形と寸法の切り口で紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "airflow_structure",
+              "quote": "メッシュ状の表面基布"
+            }
+          ],
+          "reason": "小林製薬のオドイーター足ムレ対策 さらさらメッシュ。メーカー資料に表面のメッシュ状基布、掲載情報に表面素材と20～28cmのサイズが示されている。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "airflow_structure",
+              "quote": "honeycomb construction, the \"multi-hole mesh\""
+            }
+          ],
+          "reason": "KicksWrapのAir Insole。掲載説明にハニカム構造と穴のあるメッシュ、掲載タイトルにMサイズの25～27.5cmが示されている。通気性能の程度は断定せず、構造で紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "surface_material",
+              "quote": "First Layer: Made with antibacterial and deodorizing pile fabric"
+            }
+          ],
+          "reason": "コロンブスのインソール。掲載説明に足に触れる面のパイル生地とカット用サイズ表が示され、表面素材の切り口で紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "surface_material",
+              "quote": "Made of Premium Genuine Leather"
+            }
+          ],
+          "reason": "NIJISoRa156の革靴用インソール。掲載タイトルと説明に天然皮革の表面素材とMサイズの25.5～26.0cmが示され、表面素材の切り口で紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠のみの審査。6商品は掲載タイトルと取得資料からそれぞれ異なる靴用インソールとして識別でき、各商品は割り当てられた紹介切り口に適合する。寸法・形、メッシュ構造、表面素材について、各商品を簡潔に紹介できる根拠がある。使用効果を示す宣伝文句は性能の証明として扱わない。記事本文は未提出のため、記事に関する項目は判定対象外とした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Dr.Scholl インソール 日常使い 【ジェルアクティブ エブリデイ】 毎日の歩行を快適に Mサイズ (25.5-29.5㎝)",
-      "asin": "B06WVJHM2H",
-      "brand": "ドクター・ショール",
+      "amazon_title": "Dr. Scholl Insoles for Standing Work [Gel Active Work] Reduces the burden on your feet when walking around for a long time, Size M (10.0 - 11.6 inches (25.5 - 29.5 cm)",
+      "asin": "B06WGWRBDP",
+      "brand": "Dr. Scholl's",
+      "discovery_axis_id": "fit_shape",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61RfvU5YlGL._AC_SL1010_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71hZTHkVjZL._AC_SL1471_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B06WVJHM2H",
+      "product_id": "AMZ-B06WGWRBDP",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p1",
-      "search_key": "インソール 疲れない 立ち仕事 中敷き 男女兼用",
-      "selection_score": 0.3,
-      "selected_variant": "ブルー、M（25.5〜29.5cm）、1足分"
+      "review_count": 8644,
+      "search_key": "Dr. Scholl's Dr. Scholl Insoles for Standing",
+      "selection_reason": "M 25.5～29.5cm・ジェル素材と通気孔",
+      "sources": [
+        {
+          "brand": "Dr. Scholl's",
+          "excerpt": "Dr. Scholl Insoles for Standing Work [Gel Active Work] Reduces the burden on your feet when walking around for a long time, Size M (10.0 - 11.6 inches (25.5 - 29.5 cm)\nAbout this item Gel Insole: Gel absorbs the shock of your feet. Reduces foot fatigue by relieving impact on the arch and especially on the heel. This product is based on the design of the insole. Comfortable when worn 16 Hour Shock Absorption: Reduces the burden on your feet for long periods of time and keeps you comfortable all day when you are on your feet. After 16 hours of use, comparing the heel part of this product to the brand new condition and confirm that the shock absorption is equal Deodorizing and Odor Resistant: The insole surface is made of fresh-dry fabric with Zeolite, which has deodorizing and purifying properties. In addition, the ventilation holes prevent stuffiness and keep you dry even after prolonged use (Precautions for Use) If the insole of the shoe you use is removable, please remove it before inserting the product The No. 1 Share in the World Foot Care Brand: Dr. Scholl's specialized foot care brand with over 100 years of history. Nielsen IQ study (9 major countries, as of December 2024) › See more product details\nBrand Dr. Scholl's Color Blue; Orange; Grey Product Benefits Shock Absorption Use for Heel Material Gel Recommended Uses For Product Shoe Item Form Gel Special Feature Breathable|Shockproof|Cushioning|Comfortable Unit Count 1 Count Number of Items 1 See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Dr. Scholl Insoles for Standing Work [Gel Active Work] Reduces the burden on your feet when walking around for a long time, Size M (10.0 - 11.6 inches (25.5 - 29.5 cm)",
+          "url": "https://www.amazon.co.jp/dp/B06WGWRBDP?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "[アクティカ] インソール やわらかく包み込む極上のはき心地 25.0~26.5cmマシュマロインブルー",
-      "asin": "B0778Y152Y",
-      "brand": "ACTIKA",
+      "amazon_title": "Rela Kino Insoles [All Day Comfort] Physical The Supervised Footbed",
+      "asin": "B09HK3Y1LM",
+      "brand": "Rela Kino",
+      "discovery_axis_id": "fit_shape",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/815+Za40fRL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71KraTsWTEL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0778Y152Y",
+      "product_id": "AMZ-B09HK3Y1LM",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p2",
-      "search_key": "インソール 衝撃吸収 土踏まず 中敷き アーチサポート メンズ",
-      "selection_score": 0.3,
-      "selected_variant": "ブルー、M（25.0〜26.5cm）、1足分"
+      "review_count": 7543,
+      "search_key": "Rela Kino Insoles Physical The Supervised",
+      "selection_reason": "EVA・TPU素材、かかとがカップ状のインソール",
+      "sources": [
+        {
+          "brand": "Rela Kino",
+          "excerpt": "Rela Kino Insoles [All Day Comfort] Physical The Supervised Footbed\nAbout this item 【Confidence in stability and fit】The heel cup reduces wobbling and shaking around the heel area. Stability supports concerns such as O-legs, flat feet, bunions, plantar fasciitis, and plantar aponeurosis. It makes it easier to maintain balance, making it perfect for those who easily get tired 【Moderate Arch Support】TPU support supports the arch and metatarsal to promote smooth center of gravity movement. It can also be used for sports such as walking, running, hiking, golf, etc. for easier movement 【Adequate Basic Performance】 These insoles are equipped with basic performance features including shock absorption, non-slip, grip, odor control, and lightweight. Suitable for both men and women, not only for sports but also for standing work and everyday use 【A Variety of Sizes Available】XS: 8.5 inches (21.5 cm) ~ 9.3 inches (23.5 cm), S: 9.4 inches (24 cm) ~ 9.8 inches (25 cm), M: 10.0 inches (25.5 cm) ~ 10.4 inches (26.5 cm), L: 10.6 inches (27 cm) ~ 11.0 inches (28 cm), XL: 11.2 inches (28.5 cm) ~ 11.8 inches (30 cm) in 5 sizes, available in 2 colors: black and gray. You can choose the size and color that suits you best. *Please note that using this product with shoes that fit perfectly may cause discomfort About the size selection: This product is an insole designed to match your shoe size. Please choose the size closest to your shoe size. However, the fit may vary depending on the shape and design of the shoe › See more product details\nBrand Rela Kino Color Black Product Benefits Flat Feet, Foot Pain, Moisture Wicking, Shock Absorption, Weight Distribution Use for Foot Material EVA, TPU, Ortholite Recommended Uses For Product Daily Life, Standing Work, Shoe, Sneaker Item Form Pad Special Feature Shock absorbent, lightweight, arch support Unit Count 1.0 Feet Number of Items 1 See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Rela Kino Insoles [All Day Comfort] Physical The Supervised Footbed",
+          "url": "https://www.amazon.co.jp/dp/B09HK3Y1LM?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "【SIDAS】シダス マックスプロテクト・ウォーク 3207661 インソール 中敷き アーチサポート 衝撃吸収 軽量 ウォーキング 日常 普段使い",
-      "asin": "B08YK4CDBL",
-      "brand": "シダス",
+      "amazon_title": "Odoeater Urethane Unisex Foot Stuffiness Countermeasures Smooth Mesh Insole Free Size 20cm-28cm 1 Pair Brown",
+      "asin": "B0012PD5SQ",
+      "brand": "小林製薬",
+      "discovery_axis_id": "airflow_structure",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/719riNFX+gL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/91ynq6tq6eL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B08YK4CDBL",
+      "product_id": "AMZ-B0012PD5SQ",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p3",
-      "search_key": "クツグッズ （雲のような） インソール 疲れない 立ち仕事 なか",
-      "selection_score": 0.3,
-      "selected_variant": "M（25.0〜26.5cm）、1足分（2枚）"
+      "review_count": 376,
+      "search_key": "小林製薬 Odoeater Urethane Unisex Foot St",
+      "selection_reason": "足に触れる面はポリエステルのメッシュ、20～28cm",
+      "sources": [
+        {
+          "brand": "小林製薬",
+          "excerpt": "Odoeater Urethane Unisex Foot Stuffiness Countermeasures Smooth Mesh Insole Free Size 20cm-28cm 1 Pair Brown\nAbout this item Country of Origin: Unknown Quantity: 1 pair Product size (WxDxH): 110 x 320 x 5 mm Material: Surface: Polyester; Padding/Back: Polyurethane foam › See more product details\nBrand ABB Color Braun Product Benefits Smooth mesh to protect your feet from stuffiness Use for Foot Material Urethane Recommended Uses For Product Shoe Item Form Pad Special Feature Smooth mesh, cushioned Unit Count 1 Count Number of Items 1 See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Odoeater Urethane Unisex Foot Stuffiness Countermeasures Smooth Mesh Insole Free Size 20cm-28cm 1 Pair Brown",
+          "url": "https://www.amazon.co.jp/dp/B0012PD5SQ?th=1",
+          "verified": true
+        },
+        {
+          "brand": "小林製薬",
+          "excerpt": "オドイーター足ムレ対策 さらさらメッシュ\nメッシュ状の表面基布",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "オドイーター足ムレ対策 さらさらメッシュ",
+          "url": "https://www.kobayashi.co.jp/seihin/oe_a/index.html",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "[superfeet] スーパーフィート インソール トリムフィット 1410 グリーン CORE Green ランニング ウォーキング 足骨格矯正 中敷き [並行輸入品]",
-      "asin": "B06XW3YPZC",
-      "brand": "スーパーフィート",
+      "amazon_title": "KicksWrap Air Insole High-Cut Sneakers, Cushioned, Breathable, Comfortable, Non-stuffy, Improved Comfort (M(9.8 - 10.8 inches (25 - 27.5 cm))",
+      "asin": "B081CCSMFY",
+      "brand": "KicksWrap",
+      "discovery_axis_id": "airflow_structure",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41UXnplF7bL._AC_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61dYZ7hhOYL._AC_SL1000_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B06XW3YPZC",
+      "product_id": "AMZ-B081CCSMFY",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p4",
-      "search_key": "インソール 衝撃吸収 中敷き なかじき 靴 疲れない 姿勢矯正",
-      "selection_score": 0.3,
-      "selected_variant": "CORE Green/トリムフィット1410、グリーン、E（26〜28cm）、並行輸入品1足分"
+      "review_count": 543,
+      "search_key": "KicksWrap Air Insole High-Cut Sneakers, Cu",
+      "selection_reason": "ハニカム構造と穴のあるメッシュ、M 25～27.5cm",
+      "sources": [
+        {
+          "brand": "KicksWrap",
+          "excerpt": "KicksWrap Air Insole High-Cut Sneakers, Cushioned, Breathable, Comfortable, Non-stuffy, Improved Comfort (M(9.8 - 10.8 inches (25 - 27.5 cm))\nAbout this item High resilience EVA foam construction Sneakers such as the Nike Air Jordan 1, which is relatively hard to walk, will quickly change the feeling of walking on air Made of ultra-thin fiber with excellent breathability. Thanks to the synergistic effect of honeycomb construction, the \"multi-hole mesh\" allows for breathability in all insoles No more worries about the print off of the insoles of the legendary Premier Sneakers or replacing the Air Insole › See more product details\nBrand KicksWrap Color Black Product Benefits Improved breathability and comfort Use for Foot Material Polyester Recommended Uses For Product Shoe Unit Count 1.0 Count Number of Items 2 Size M(25~27.5cm) Item dimensions L x W x H 34 x 1 x 11 cm See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "KicksWrap Air Insole High-Cut Sneakers, Cushioned, Breathable, Comfortable, Non-stuffy, Improved Comfort (M(9.8 - 10.8 inches (25 - 27.5 cm))",
+          "url": "https://www.amazon.co.jp/dp/B081CCSMFY?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "[コロンブス] たくさん歩く人に 高反発 衝撃吸収 高反発抗菌インソール 男女兼用(21~28cm)",
+      "amazon_title": "Columbus High Resilience, Shock Absorption, High Rebound, Antibacterial",
       "asin": "B00D3GPHOC",
       "brand": "コロンブス",
+      "discovery_axis_id": "surface_material",
       "discovery_score": 1,
       "image_url": "https://m.media-amazon.com/images/I/81fS754c+yL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
       "observed_price": null,
       "product_id": "AMZ-B00D3GPHOC",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p5",
-      "search_key": "ハーフ インソール 扁平足 インソール 疲れない 中敷き（Ｓサイ",
-      "selection_score": 0.3,
-      "selected_variant": "ブラック、男女兼用21〜28cmカット用、1足分（2枚）"
+      "review_count": 701,
+      "search_key": "コロンブス Columbus High Resilience, Shock",
+      "selection_reason": "足に触れる面がパイル生地、カット用サイズ表付き",
+      "sources": [
+        {
+          "brand": "コロンブス",
+          "excerpt": "Columbus High Resilience, Shock Absorption, High Rebound, Antibacterial\nAbout this item This insole is recommended for those who walk a lot. High resilience assists the force of kicking the ground, reducing fatigue from the feet of people who walk First Layer: Made with antibacterial and deodorizing pile fabric that is highly absorbent and soft to the touch. Controls bacterial growth and prevents sweat odor Second layer: Uses a slim flex BB, which is highly durable. Excellent shock absorption reduces the burden of walking. The high resilience also assists the power to kick the ground while walking Third layer: Non-woven fabric is used to reduce slippage in the shoes Usage: One size fits most, cut to desired size. Comes with a size chart required for cutting. Place the fabric surface (pile fabric) on the front (top) and place it inside your shoes › See more product details\nBrand Columbus Color Black Product Benefits Foot Odor, High Rebound Use for Foot Material Anti-microbial deodorizing pile fabric, slim flex BB, non-woven fabric Recommended Uses For Product Shoe, Sneaker Item Form クッション Special Feature Antimicrobial, Cushioning, Durable, Shock Absorption Unit Count 1.0 Feet Number of Items 1 See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Columbus High Resilience, Shock Absorption, High Rebound, Antibacterial",
+          "url": "https://www.amazon.co.jp/dp/B00D3GPHOC?th=1",
+          "verified": true
+        },
+        {
+          "brand": "コロンブス",
+          "excerpt": "高反発抗菌インソール\n3層構造の優れたインソール",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "高反発抗菌インソール",
+          "url": "https://columbus-shop.com/item-detail/1053257",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "MIZUNO SORBO(ソルボ) ソルボライト J6JYA606052S ダークグレー 2S(22.0~23.0cm)",
-      "asin": "B00NN3YVD8",
-      "brand": "ソルボ",
+      "amazon_title": "Men's Leather Shoes Insole for Long Walking, Nume Leather Insole, Business Shoes, Black, M (9.0 - 10.2 inches (25.5 - 26.0 cm)",
+      "asin": "B0C4JPYGDJ",
+      "brand": "NIJISoRa156",
+      "discovery_axis_id": "surface_material",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51WpkzqKadL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71fdZ64-MbL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B00NN3YVD8",
+      "product_id": "AMZ-B0C4JPYGDJ",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "インソール 衝撃吸収 中敷き なかじき 靴 疲れない 姿勢矯正",
-      "selection_score": 0.3,
-      "selected_variant": "05ダークグレー、2S（22.0〜23.0cm）、1ペア"
+      "review_count": 353,
+      "search_key": "NIJISoRa156 Men's Leather Shoes Insole for L",
+      "selection_reason": "表面に天然皮革を使用した革靴用、M 25.5～26.0cm",
+      "sources": [
+        {
+          "brand": "NIJISoRa156",
+          "excerpt": "Men's Leather Shoes Insole for Long Walking, Nume Leather Insole, Business Shoes, Black, M (9.0 - 10.2 inches (25.5 - 26.0 cm)\nAbout this item Made of Premium Genuine Leather: Provides the best underfoot feel and excellent cushioning. High quality insole with carefully selected natural leather 【Comfort in Sneakers】 The back of the insole is made with highly elastic latex sponge, so even hard business shoes can have a sneaker-like comfort 【Moisture Absorption and Quick Drying】Natural leather is excellent in water absorption (sweat absorption), so even if you sweat a lot in your shoes, it won't cause an uncomfortable dampness 【Antibacterial and Deodorizing】 The natural latex sponge has antibacterial and deodorizing properties, effectively suppressing unpleasant foot odor 【Environmental Measures】 Our products are eco-friendly. We minimize the use of chemical substances to reduce the impact on the environment as much as possible › See more product details\nBrand NIJISoRa156 Color Black Product Benefits Reduces foot fatigue Use for Foot Material Leather, Rubber, Sponge Recommended Uses For Product Shoe Item Form Molded Special Feature Absorbent, antibacterial, deodorizing, high elasticity, cushioning Unit Count 1.0 Piece Number of Items 1 See more",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Men's Leather Shoes Insole for Long Walking, Nume Leather Insole, Business Shoes, Black, M (9.0 - 10.2 inches (25.5 - 26.0 cm)",
+          "url": "https://www.amazon.co.jp/dp/B0C4JPYGDJ?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "fit_shape",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B06WGWRBDP",
+            "reason": "M 25.5～29.5cm・ジェル素材と通気孔"
+          },
+          {
+            "anchor": null,
+            "asin": "B09HK3Y1LM",
+            "reason": "EVA・TPU素材、かかとがカップ状のインソール"
+          }
+        ]
+      },
+      {
+        "axis_id": "airflow_structure",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0012PD5SQ",
+            "reason": "足に触れる面はポリエステルのメッシュ、20～28cm"
+          },
+          {
+            "anchor": null,
+            "asin": "B081CCSMFY",
+            "reason": "ハニカム構造と穴のあるメッシュ、M 25～27.5cm"
+          }
+        ]
+      },
+      {
+        "axis_id": "surface_material",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B00D3GPHOC",
+            "reason": "足に触れる面がパイル生地、カット用サイズ表付き"
+          },
+          {
+            "anchor": null,
+            "asin": "B0C4JPYGDJ",
+            "reason": "表面に天然皮革を使用した革靴用、M 25.5～26.0cm"
+          }
+        ]
+      }
+    ]
   },
   "slug": "everyday-replacement-shoe-insoles"
 }
