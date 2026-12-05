@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ee210b00935318e0a4280e9913d38a67b90164a3fe1ce1e76ca848e6a3b13a71",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24651,
+    "member_binding_revision": 4,
+    "output_tokens": 1160,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 338,
+    "reused_product_qa": true,
+    "session_id": "01a243fc-bd35-72e3-af36-1599bbab4ca0",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6183783a25625eae27a26ece4417be8dfbfccfee3f5997ef985f674c5511fb92",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "インテンスリペア ハンドクリーム"
+          }
+        ],
+        "reason": "Amazon掲載名とメーカー資料で、ニュートロジーナのインテンスリペア ハンドクリームと識別できる。無香料50gという確認済みの情報で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Atrix Beauty Charge, Unscented, 3 Piece Set (2.8 oz (80 g) x 3 Pieces), Hand Cream"
+          }
+        ],
+        "reason": "Amazon掲載情報で、アトリックス ビューティーチャージの無香料80g×3本セットと識別できる。セット品だが、他の選定商品と同一の本体を重複して数えてはいない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載名とメーカー資料で、健栄製薬のヒルマイルド ライトハンドクリーム25gと識別できる。提示された観測価格は406円で、価格を抑えたいグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "ディープモイスチャー ハンドクリーム"
+          }
+        ],
+        "reason": "Amazon掲載名とメーカー資料で、ニュートロジーナのディープモイスチャー ハンドクリームと識別できる。p1とは商品ラインが異なる。提示された観測価格は425円で、価格を抑えたいグループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "「手」と「首」、2つのパーツを同時にケアすることができるクリームです。35g"
+          }
+        ],
+        "reason": "メーカー資料で、手と首に使うキユートピア ハンデコルテ35gと識別できる。提示された観測価格は2859円で、予算に余裕があるときのグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "フレグランスハンドクリーム。ホワイトムスク。内容量38g"
+          }
+        ],
+        "reason": "メーカー資料で、John’s Blendのホワイトムスクの香りのフレグランスハンドクリーム38gと識別できる。提示された観測価格は821円で、価格を抑えたいグループの2商品より高い。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもハンドクリームとして識別でき、各紹介グループに配置できる。p1とp4は同じブランドだが、メーカー資料で異なる商品ラインとして確認できる。価格グループは提示された観測価格に沿っている。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
