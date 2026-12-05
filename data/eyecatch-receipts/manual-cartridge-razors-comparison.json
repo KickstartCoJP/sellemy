@@ -1,27 +1,55 @@
 {
-  "generated_at": "2026-10-07T14:59:55.301574+00:00",
+  "generated_at": "2026-12-05T04:09:00.163460+00:00",
   "generation_method": "codex_cli_imagegen",
   "generation_route": "built-in_image_gen",
   "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
   "image_generation_internal_usage_exposed": false,
-  "image_sha256": "0dc67d545d844c61d29463160a111e1da75bab90f92145e201e2154091823a69",
-  "member_binding_revision": 8,
-  "model": "gpt-6-astra",
+  "image_sha256": "0a8163803020f559a0b8d2de10b2ab6d69a4c8249a00b9864a1f14b88b2d1338",
+  "member_binding_revision": 69,
+  "model": "gpt-6-sol",
   "model_reported_generation_route": "built-in_image_gen",
   "role_id": "bu-codex-sellemy-designer",
-  "summary": "洗面台でT字カミソリを手に取る準備の単一シーン。ヘッドと持ち手を俯瞰で表現。ファイルの存在、PNG形式、1536×1024を検証済み。",
-  "thread_id": "01a111a0-344e-74b1-99da-7cee59ca6cf0",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-02-15-01a2445d-e983-7110-aef0-07c035d82061.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 32,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:09:00.164940+00:00",
+  "summary": "洗面台で替刃式T字カミソリのヘッドを確かめる、落ち着いた編集写真。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24463-3ca1-7171-af23-49f447b73651",
   "token_usage": {
     "cache_write_input_tokens": 0,
-    "cached_input_tokens": 889984,
-    "input_tokens": 903449,
-    "output_tokens": 841,
-    "reasoning_output_tokens": 0,
-    "total_tokens": 904290,
-    "uncached_input_tokens": 13465
+    "cached_input_tokens": 146816,
+    "input_tokens": 158913,
+    "output_tokens": 862,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 159775,
+    "uncached_input_tokens": 12097
   },
   "token_usage_source": "codex_rollout.turn_token_usage",
-  "visual_family": "Top View / Flat Lay",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "0a8163803020f559a0b8d2de10b2ab6d69a4c8249a00b9864a1f14b88b2d1338",
+    "model": "gpt-6-sol",
+    "reason": "手とカミソリの形状に明らかな破綻はなく、替刃式T字カミソリの記事内容にも合っている。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
