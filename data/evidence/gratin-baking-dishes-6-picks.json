@@ -4,178 +4,371 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "capacity_dimensions",
+      "id": "table_service",
       "keywords": [
-        "容量",
-        "外寸",
-        "深さ",
-        "持ち手を含む幅"
+        "一人分を皿ごと食卓へ"
       ],
-      "label": "作る量と庫内への収まり"
+      "label": "一人分を皿ごと食卓へ"
     },
     {
-      "id": "heating_compatibility",
+      "id": "compact",
       "keywords": [
-        "耐熱ガラス",
-        "陶磁器",
-        "オーブン対応",
-        "トースター対応",
-        "電子レンジ対応"
+        "小さめの庫内に収まる寸法で選ぶ"
       ],
-      "label": "素材と使える加熱機器"
+      "label": "小さめの庫内に収まる寸法で選ぶ"
     },
     {
-      "id": "serving_care",
+      "id": "batch",
       "keywords": [
-        "持ち手",
-        "本体重量",
-        "食洗機対応",
-        "重ね収納",
-        "急冷の注意"
+        "まとめて焼く容量で選ぶ"
       ],
-      "label": "食卓への出し方と後片付け"
+      "label": "まとめて焼く容量で選ぶ"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/gratin-baking-dishes-6-picks/gratin-baking-dishes-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "16fdc83080f384af492f70ed9bf6da02b84baad3c1802ebc0a5876fbba34f0b1",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23068,
+      "member_binding_revision": 4,
+      "output_tokens": 1153,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 265,
+      "session_id": "01a243f2-8214-75d1-95fd-62de01fd862b",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "table_service",
+              "quote": "Accessories: Cork mat"
+            }
+          ],
+          "reason": "KINTO 16476の丸型グラタン皿として識別できる。掲載情報の「Accessories: Cork mat」が、一人分を皿ごと食卓へ出す切り口に沿う紹介を支える。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "table_service",
+              "quote": "For One Person, Oval"
+            }
+          ],
+          "reason": "三陶06282の一人用楕円形グラタン皿として識別できる。掲載タイトルの「For One Person, Oval」が担当する切り口に直接合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "compact",
+              "quote": "Size: (Approx.) 18.5 x 11.7 x H 4.8 cm (7.3 x 4.6 x 1.9 in)"
+            },
+            {
+              "axis_id": "compact",
+              "quote": "Product Capacity: Approx. 16.2 fl oz (480 ml)"
+            }
+          ],
+          "reason": "Tamaki T-763049のグラタン皿として識別できる。掲載情報に寸法と約480mLの容量があり、小さめの庫内を想定して寸法から選ぶ切り口で紹介できる。特定の庫内に収まるとの断定は、この情報からはできない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "compact",
+              "quote": "Size (approx.): 6.5 x 5.5 x 2.0 inches (16.5 x 14 x 5 cm), Capacity (approx.) 20.3 fl oz (600 ml)"
+            }
+          ],
+          "reason": "イシガキ産業4612の角型耐熱ガラス製グラタン皿として識別できる。掲載情報に約16.5×14cmの寸法があり、寸法から選ぶ切り口に合う。特定の庫内への収まりは未確認。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "batch",
+              "quote": "Full capacity 1300 mL"
+            }
+          ],
+          "reason": "HARIO HKOZ-130-BKの角型グラタン皿として識別できる。掲載情報に満水容量1300mLがあり、まとめて焼く容量を検討する切り口で紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "batch",
+              "quote": "Full Capacity: 0.7 gal (2.4 L)"
+            }
+          ],
+          "reason": "STAUB 40508-590の長方形セラミック製グラタン皿として識別できる。掲載情報に満水容量2.4Lがあり、まとめて焼く容量を検討する切り口で紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品は掲載タイトルと型番・商品情報からそれぞれ識別でき、グラタン皿という企画に適合する。各2商品を割り当てた3つの紹介切り口も、掲載情報にある形状・寸法・容量で説明できる。記事本文がないため、記事固有の判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "TAMAKI ギャザー オーバルグラタンS ブラウン T-763049",
-      "asin": "B07144RV8J",
-      "brand": "TAMAKI",
+      "amazon_title": "KINTO 16476 Round Gratin Tea, Oven, Microwave, Dishwasher Safe",
+      "asin": "B006B3J2YU",
+      "brand": "Kinto",
+      "discovery_axis_id": "table_service",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71-BdYclAxL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "heating_compatibility",
-        "serving_care"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51Irt7UL5fL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B006B3J2YU",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p1",
+      "review_count": 424,
+      "search_key": "Kinto 16476 Round Gratin Tea, Oven, Mi",
+      "selection_reason": "丸型の陶器皿、置くときに使えるコルクマット付属",
+      "sources": [
+        {
+          "brand": "Kinto",
+          "excerpt": "KINTO 16476 Round Gratin Tea, Oven, Microwave, Dishwasher Safe\nAbout this item\nSize: Ceramic: Diameter 5.4 x Height 1.9 x Width 6.8 inches (138 x 48 x 173 mm), Mat: Diameter 5.1 x Width\nWeight: 13.5 oz (370\nMaterial: stone, natural cork\nCountry of Origin: China\nFeatures: Stones Only, Microwave, Dishwasher and Oven Safe\nAccessories: Cork mat › See more product details\nBowl Material Earthenware\nNumber of Pieces 1\nBrand Kinto\nColor tea\nStyle Westernware\nVisit the KINTO(キントー) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "KINTO 16476 Round Gratin Tea, Oven, Microwave, Dishwasher Safe",
+          "url": "https://www.amazon.co.jp/dp/B006B3J2YU?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Santo 06282 Banko Ware Gratin Plate, For One Person, Oval, Diameter Approx. 8.3 inches (21 cm), Monotone, Heat Resistant, Ceramic, Oven Safe, Microwave Safe, Dishwasher Safe, Brown, Made in Japan",
+      "asin": "B00TS9E33E",
+      "brand": "三陶",
+      "discovery_axis_id": "table_service",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61xxeYbTzeL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B00TS9E33E",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 265,
+      "search_key": "三陶 Santo 06282 Banko Ware Gratin Pl",
+      "selection_reason": "一人用の楕円、幅約20.5cmの耐熱陶器",
+      "sources": [
+        {
+          "brand": "三陶",
+          "excerpt": "Santo 06282 Banko Ware Gratin Plate, For One Person, Oval, Diameter Approx. 8.3 inches (21 cm), Monotone, Heat Resistant, Ceramic, Oven Safe, Microwave Safe, Dishwasher Safe, Brown, Made in Japan\nAbout this item\nThis is a heat-resistant ceramic gratin dish suitable for use in the oven or microwave\nSize: Approx. Width 8.1 x Depth 4.3 x Height 1.6 inches (20.5 x 11 x 4 cm)\nWeight: Approx. 12.0 oz (340 g)\nMaterial: Ceramic\nCountry of Manufacture: Japan (Yokkaichi City, Mie Prefecture) › See more product details\nMaterial Earthenware\nBrand 三陶\nColor Braun\nFinish Type Painted\nShape Oval\nVisit the 三陶 Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Santo 06282 Banko Ware Gratin Plate, For One Person, Oval, Diameter Approx. 8.3 inches (21 cm), Monotone, Heat Resistant, Ceramic, Oven Safe, Microwave Safe, Dishwasher Safe, Brown, Made in Japan",
+          "url": "https://www.amazon.co.jp/dp/B00TS9E33E?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Tamaki T-763049 Gratin Plate, Gather Brown, Diameter 7.3 x Depth 4.6 x Height 1.9 inches (480 ml), Microwave, Dishwasher, Oven Safe",
+      "asin": "B07144RV8J",
+      "brand": "Tamaki",
+      "discovery_axis_id": "compact",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71-BdYclAxL._AC_UL320_.jpg",
       "observed_price": null,
       "product_id": "AMZ-B07144RV8J",
-      "ref": "p1",
-      "search_key": "三陶(Santo) 萬古焼 グラタン皿 一人用 楕円 オーバル",
-      "selection_score": 0.67,
-      "model": "T-763049",
-      "selected_variant": {
-        "model": "T-763049",
-        "color": "ブラウン",
-        "capacity_ml": 480,
-        "quantity": 1,
-        "jan": "4965643763049"
-      }
-    },
-    {
-      "amazon_title": "HARIO HTZ-40-BK",
-      "asin": "B0GGH9CK3G",
-      "brand": "HARIO",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51uQMO-qoDL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "heating_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0GGH9CK3G",
-      "ref": "p2",
-      "search_key": "HARIO(ハリオ) 日本製 耐熱ガラス製 トースター皿 400",
-      "selection_score": 0.31,
-      "model": "HTZ-40-BK",
-      "selected_variant": {
-        "model": "HTZ-40-BK",
-        "capacity_ml": 400,
-        "pack_count": 2
-      }
-    },
-    {
-      "amazon_title": "STAUB Ceramiqueオーバル23cm 40508-604-0",
-      "asin": "B0758JJS1J",
-      "brand": "STAUB",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51TZv3cw+yL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0758JJS1J",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p3",
-      "search_key": "グリルパン 焼肉プレート 鉄鋳物 魚焼き グリルプレート グラタ",
-      "selection_score": 0.31,
-      "model": "40508-604-0",
-      "selected_variant": {
-        "model": "40508-604-0",
-        "color": "グランブルー",
-        "size": "23cm",
-        "pack_count": 1
-      }
+      "review_count": 565,
+      "search_key": "Tamaki T-763049 Gratin Plate, Gather Br",
+      "selection_reason": "長さ18.5cm・奥行11.7cm、容量約480mL",
+      "sources": [
+        {
+          "brand": "Tamaki",
+          "excerpt": "Tamaki T-763049 Gratin Plate, Gather Brown, Diameter 7.3 x Depth 4.6 x Height 1.9 inches (480 ml), Microwave, Dishwasher, Oven Safe\nAbout this item\nSize: (Approx.) 18.5 x 11.7 x H 4.8 cm (7.3 x 4.6 x 1.9 in)\nWeight: Approx. 13.1 oz (370 g)\nProduct Capacity: Approx. 16.2 fl oz (480 ml)\nMaterial: Ceramic\nCountry of Manufacture: China › See more product details\nMaterial Earthenware\nBrand Tamaki\nColor Braun\nFinish Type Painted\nShape Round\nVisit the TAMAKI Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Tamaki T-763049 Gratin Plate, Gather Brown, Diameter 7.3 x Depth 4.6 x Height 1.9 inches (480 ml), Microwave, Dishwasher, Oven Safe",
+          "url": "https://www.amazon.co.jp/dp/B07144RV8J?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "KINTO ほっくり オーバルグラタン 茶 16477",
-      "asin": "B006B3J1PA",
-      "brand": "KINTO",
+      "amazon_title": "イシガキ デリッシュライフ 耐熱ガラス 食器 ケーキ型 グラタン皿 スクエア型 角型 600ml 4612",
+      "asin": "B0F2H3PZG9",
+      "brand": "イシガキ産業",
+      "discovery_axis_id": "compact",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51vcyUT5ymL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/41gb0N3-zDL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B006B3J1PA",
+      "product_id": "AMZ-B0F2H3PZG9",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "ハーフサイズ オーブントースター 皿 ブラック 2個組",
-      "selection_score": 0.31,
-      "model": "16477",
-      "selected_variant": {
-        "model": "16477",
-        "color": "茶",
-        "jan": "4963264493161",
-        "quantity": 1,
-        "included": "コルクマット"
-      }
+      "review_count": 114,
+      "search_key": "イシガキ産業 イシガキ デリッシュライフ 耐熱ガラス 食器 ケーキ型 グラタン",
+      "selection_reason": "角型の耐熱ガラス、約16.5×14cmで600mL",
+      "sources": [
+        {
+          "brand": "イシガキ産業",
+          "excerpt": "Ishigaki Delish Life Heat Resistant Glass Dish, Cake Mold, Gratin Dish, Square Type, Square, 600ml, 4612\nAbout this item\nSize (approx.): 6.5 x 5.5 x 2.0 inches (16.5 x 14 x 5 cm), Capacity (approx.) 20.3 fl oz (600 ml)\nProduct weight (approx.): 0.83 lbs (0.375 kg)\nMaterial and Quality: Main body/Heat-resistant glass\nCountry of Manufacture: China\nMicrowave, Oven, Dishwasher: Safe to use › See more product details\nMaterial Glass\nBrand イシガキ産業\nColor clear\nFinish Type Painted\nShape Square\nBrand: イシガキ(Ishigaki)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Ishigaki Delish Life Heat Resistant Glass Dish, Cake Mold, Gratin Dish, Square Type, Square, 600ml, 4612",
+          "url": "https://www.amazon.co.jp/dp/B0F2H3PZG9?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "iwaki BC3840",
-      "asin": "B0B5QJXX81",
-      "brand": "iwaki",
+      "amazon_title": "HARIO HKOZ-130-BK Heat-resistant Glass Square Plate, 46.6 fl oz (1300 ml), BUONO Kitchen, Gratin Dish, Made in Japan, Clear",
+      "asin": "B09V2DT8BB",
+      "brand": "HARIO",
+      "discovery_axis_id": "batch",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51VJa1aSJ2L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "heating_compatibility"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/41LUPSzQ-NL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0B5QJXX81",
+      "product_id": "AMZ-B09V2DT8BB",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p5",
-      "search_key": "iwaki(イワキ) 耐熱ガラス オーブントースター皿 ベーシッ",
-      "selection_score": 0.31,
-      "model": "BC3840",
-      "selected_variant": {
-        "model": "BC3840",
-        "capacity_ml": 340,
-        "pack_count": 1
-      }
+      "review_count": 305,
+      "search_key": "HARIO HKOZ-130-BK Heat-resistant Glass",
+      "selection_reason": "オーブン対応の角皿、満水容量1300mL",
+      "sources": [
+        {
+          "brand": "HARIO",
+          "excerpt": "HARIO HKOZ-130-BK Heat-resistant Glass Square Plate, 46.6 fl oz (1300 ml), BUONO Kitchen, Gratin Dish, Made in Japan, Clear\nAbout this item\nHeat-resistant glass: Not only is it a tableware, it is also compatible with toasters, ovens, and microwaves, so it can be used in a variety of cooking situations\n【Dishwasher-safe】Compatible with dishwashing dryers, making cleaning easy\nHandle Included: Comes with a textured handle that is easy to grip even when wearing thick mittens\n【Product Details】Body size: Width 22.5 × Depth 18.9 × Height 5.5 cm, Body weight: 790 g, Full capacity 1300 mL, Body material: Heat-resistant glass, Made in Japan\nBrand: Hario › See more product details\nMaterial Glass\nBrand HARIO\nColor clear\nSpecial Feature Dairy Use\nStyle Square shape",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "HARIO HKOZ-130-BK Heat-resistant Glass Square Plate, 46.6 fl oz (1300 ml), BUONO Kitchen, Gratin Dish, Made in Japan, Clear",
+          "url": "https://www.amazon.co.jp/dp/B09V2DT8BB?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "アデリア セラベイク スクエアロースターS K-9426",
-      "asin": "B0BD4LP9BL",
-      "brand": "アデリア",
+      "amazon_title": "Staub Staub 「 Rectangular Dish Cherry 10.6 x 7.9 inches (27 x 20 cm) 」 Ceramic Gratin Dish, Oven and Microwave Safe 【Japan Regular Sales Item】 Dish 40508-590",
+      "asin": "B0758JJRZK",
+      "brand": "STAUB",
+      "discovery_axis_id": "batch",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51HFAlHumNL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "heating_compatibility"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61bsEhNqweL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0BD4LP9BL",
+      "product_id": "AMZ-B0758JJRZK",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p6",
-      "search_key": "HARIO(ハリオ) 日本製 耐熱ガラス製 トースター皿 900",
-      "selection_score": 0.31,
-      "model": "K-9426",
-      "selected_variant": {
-        "model": "K-9426",
-        "color": "透明（セラミックコーティング）",
-        "capacity_ml": 400,
-        "quantity": 1
-      }
+      "review_count": 360,
+      "search_key": "STAUB Staub 「 Rectangular Dish Cherry",
+      "selection_reason": "オーブン対応の長方形セラミック皿、満水容量2.4L",
+      "sources": [
+        {
+          "brand": "STAUB",
+          "excerpt": "Staub Staub 「 Rectangular Dish Cherry 10.6 x 7.9 inches (27 x 20 cm) 」 Ceramic Gratin Dish, Oven and Microwave Safe 【Japan Regular Sales Item】 Dish 40508-590\nAbout this item\nProduct Size (W x D x H): Approx. 12.9 x 8.1 x 2.4 inches (329 x 205 x 62 mm); 3.3 lbs (\nFull Capacity: 0.7 gal (2.4 L)\nMaterial: Body: Ceramic (heat-resistant ceramic)\nDishwasher safe, microwave safe, oven safe (up to 300°C). Freezer safe up to -20℃ Cannot be used on gas fire, induction or stovetop grill\nMade in China › See more product details\nMaterial Ceramic\nBrand STAUB\nColor red (cherry)\nFinish Type Painted\nShape Square",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Staub Staub 「 Rectangular Dish Cherry 10.6 x 7.9 inches (27 x 20 cm) 」 Ceramic Gratin Dish, Oven and Microwave Safe 【Japan Regular Sales Item】 Dish 40508-590",
+          "url": "https://www.amazon.co.jp/dp/B0758JJRZK?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "heating_compatibility",
-      "serving_care"
-    ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "table_service",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Accessories: Cork mat",
+              "source_url": "https://www.amazon.co.jp/dp/B006B3J2YU?th=1"
+            },
+            "asin": "B006B3J2YU",
+            "reason": "丸型の陶器皿、置くときに使えるコルクマット付属"
+          },
+          {
+            "anchor": {
+              "quote": "For One Person, Oval",
+              "source_url": "https://www.amazon.co.jp/dp/B00TS9E33E?th=1"
+            },
+            "asin": "B00TS9E33E",
+            "reason": "一人用の楕円、幅約20.5cmの耐熱陶器"
+          }
+        ]
+      },
+      {
+        "axis_id": "compact",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Size: (Approx.) 18.5 x 11.7 x H 4.8 cm",
+              "source_url": "https://www.amazon.co.jp/dp/B07144RV8J?th=1"
+            },
+            "asin": "B07144RV8J",
+            "reason": "長さ18.5cm・奥行11.7cm、容量約480mL"
+          },
+          {
+            "anchor": {
+              "quote": "Size (approx.): 6.5 x 5.5 x 2.0 inches (16.5 x 14 x 5 cm), Capacity (approx.) 20.3 fl oz (600 ml)",
+              "source_url": "https://www.amazon.co.jp/dp/B0F2H3PZG9?th=1"
+            },
+            "asin": "B0F2H3PZG9",
+            "reason": "角型の耐熱ガラス、約16.5×14cmで600mL"
+          }
+        ]
+      },
+      {
+        "axis_id": "batch",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Full capacity 1300 mL",
+              "source_url": "https://www.amazon.co.jp/dp/B09V2DT8BB?th=1"
+            },
+            "asin": "B09V2DT8BB",
+            "reason": "オーブン対応の角皿、満水容量1300mL"
+          },
+          {
+            "anchor": {
+              "quote": "Full Capacity: 0.7 gal (2.4 L)",
+              "source_url": "https://www.amazon.co.jp/dp/B0758JJRZK?th=1"
+            },
+            "asin": "B0758JJRZK",
+            "reason": "オーブン対応の長方形セラミック皿、満水容量2.4L"
+          }
+        ]
+      }
+    ]
   },
   "slug": "gratin-baking-dishes-6-picks"
 }
