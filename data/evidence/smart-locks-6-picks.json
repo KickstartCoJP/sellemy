@@ -1,173 +1,407 @@
 {
-  "slug": "smart-locks-6-picks",
-  "category": "gadget",
-  "canonical_url": "https://www.sellemy.jp/article/gadget/smart-locks-6-picks.html",
-  "eyecatch_image": "https://www.sellemy.jp/img/smart-locks-6-picks/smart-locks-6-picks.png",
   "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/smart-locks-6-picks.html",
+  "category": "gadget",
   "comparison_axes": [
     {
-      "id": "install_type",
-      "label": "施錠方式（後付け/交換）",
+      "id": "popular",
       "keywords": [
-        "後付け",
-        "サムターン式",
-        "工事不要"
+        "つまみの形と、土台を置く面を見る"
+      ],
+      "label": "つまみの形と、土台を置く面を見る"
+    },
+    {
+      "id": "adapter_fit",
+      "keywords": [
+        "別売の部品が必要かを確かめる"
+      ],
+      "label": "別売の部品が必要かを確かめる"
+    },
+    {
+      "id": "kit_storage",
+      "keywords": [
+        "室内側の本体と、セットの付属機器を分けて考える"
+      ],
+      "label": "室内側の本体と、セットの付属機器を分けて考える"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/smart-locks-6-picks/smart-locks-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "ca676f110c94128b7fc32b19b4b497d5fcee85cb89f517a684c2a156223a6cf3",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23233,
+      "member_binding_revision": 4,
+      "output_tokens": 1552,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 516,
+      "session_id": "01a24442-a420-7fb0-baa7-0354751d800f",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "3つサイズのサムターンアダプターと設置高度が調整可能の土台"
+            }
+          ],
+          "reason": "SwitchBot ロックの本体。メーカー資料には「3つサイズのサムターンアダプターと設置高度が調整可能の土台」とあり、つまみと設置面を考えるグループに合う。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "つまみ中心からドア枠までの距離が40㎜以上あることを確認"
+            }
+          ],
+          "reason": "掲載タイトルでSwitchBotのPro本体と識別できる。メーカー資料には「つまみ中心からドア枠までの距離が40㎜以上あることを確認」とあり、取付位置を考えるグループに合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載タイトルは「Sesame 5+ Sesame Touch 2 Pro Smart Lock」と明記し、ロック本体と別体機器のセットを識別できる。別売部品を考えるグループに置けるが、添付のSESAME 5メーカー資料にある特殊アダプターの記述をSESAME 5+固有の仕様として扱ってはならない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載タイトルとメーカー資料の双方にSESAME 6 Proとあり、p3のSESAME 5+を含むセットとは異なるロック本体として識別できる。別売部品の要否は提示資料から断定せず、このグループでは購入時に考える項目として扱える。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "kit_storage",
+              "quote": "【Entry Model】SwitchBot Smart Lock Lite Fingerprint Keypad Passcode"
+            }
+          ],
+          "reason": "掲載情報の「SwitchBot Smart Lock Lite Fingerprint Keypad Passcode」から、ロックLiteと指紋認証パッドを含む商品と識別できる。本体とセット機器を分けて考えるグループに合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "kit_storage",
+              "quote": "The \"One-Piece Cover Design\" completely covers the thumbturn and height adjustment plate"
+            }
+          ],
+          "reason": "掲載タイトルとメーカー資料にSwitchBot ロックUltraとあり、Liteなどとは異なる本体として識別できる。掲載情報には「One-Piece Cover Design」とあり、室内側の本体構造を考えるグループに合う。別体機器の同梱は断定しない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "記事なしのEvidence審査。掲載タイトルと取得済み資料から、6件はスマートロックの異なる本体または異なる本体を含むセットとして識別でき、各2件の紹介グループに配置できる。商品ごとの簡潔な紹介は成立する。p3に添付されたメーカー資料はSESAME 5のページであり、掲載タイトルのSESAME 5+に仕様を転用しない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "SwitchBot Smart Lock, Alexa Smart Key, Smart Home, Switch Bot, Entryway, Auto Lock, Key, Smartphone Control, Compatible with Alexa, Google Home Siri, Remote Support, No Construction Required, Easy Installation, Crime Prevention",
+      "asin": "B09KCHLWH4",
+      "brand": "SwitchBot",
+      "candidate_price_observed_at": "2026-12-01T22:41:58.549605+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61tUags16zL._AC_UL320_.jpg",
+      "observed_price": 10183,
+      "product_id": "AMZ-B09KCHLWH4",
+      "provisional": true,
+      "rating": 4.0,
+      "ref": "p1",
+      "review_count": 5531,
+      "search_key": "SwitchBot スマートロック Alexa スマートキー ス",
+      "selection_reason": "3サイズのアダプターと調整可能な台",
+      "sources": [
+        {
+          "brand": "SwitchBot",
+          "excerpt": "Comes with three thumb turn adapters and an adjustable base adapter",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SwitchBot Smart Lock, Alexa Smart Key, Smart Home, Switch Bot, Entryway, Auto Lock, Key, Smartphone Control, Compatible with Alexa, Google Home Siri, Remote Support, No Construction Required, Easy Installation, Crime Prevention",
+          "url": "https://www.amazon.co.jp/dp/B09KCHLWH4?th=1",
+          "verified": true
+        },
+        {
+          "brand": "SwitchBot",
+          "excerpt": "3つサイズのサムターンアダプターと設置高度が調整可能の土台",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SwitchBot ロック",
+          "url": "https://www.switchbot.jp/products/switchbot-lock",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "app_features",
-      "label": "スマホ連携・オートロック",
-      "keywords": [
-        "アプリ操作",
-        "オートロック",
-        "遠隔操作"
+      "amazon_title": "SwitchBot Smart Lock, Pro Key, Smart Key, Switch Bot, Auto Lock, Door Lock, Entryway, Smart Home, Smartphone Operation, Alexa, Google Home Siri, Remote Support, No Construction Required, Easy",
+      "asin": "B0CK2CB93H",
+      "brand": "SwitchBot",
+      "candidate_price_observed_at": "2026-12-01T22:41:58.549605+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61zWkaWoB1L._AC_UL320_.jpg",
+      "observed_price": 15283,
+      "product_id": "AMZ-B0CK2CB93H",
+      "provisional": true,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 5531,
+      "search_key": "SwitchBot スマートロック プロ 鍵 スマートキー -",
+      "selection_reason": "Pro本体・無段階調整・取付余白",
+      "sources": [
+        {
+          "brand": "SwitchBot",
+          "excerpt": "With a stepless adjustable structure (compatible range 0~23mm)\nMoreover, the height of the plate (up to 62mm) can be freely adjusted",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SwitchBot Smart Lock, Pro Key, Smart Key, Switch Bot, Auto Lock, Door Lock, Entryway, Smart Home, Smartphone Operation, Alexa, Google Home Siri, Remote Support, No Construction Required, Easy",
+          "url": "https://www.amazon.co.jp/dp/B0CK2CB93H?th=1",
+          "verified": true
+        },
+        {
+          "brand": "SwitchBot",
+          "excerpt": "つまみ中心からドア枠までの距離が40㎜以上あることを確認\n高さ調節プレート",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SwitchBot ロックPro 取り付け可否",
+          "url": "https://www.switchbot.jp/pages/compatibility-of-lock-pro",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "door_compatibility",
-      "label": "設置対応ドアの幅",
-      "keywords": [
-        "対応サムターン",
-        "ドア厚",
-        "賃貸対応"
+      "amazon_title": "Candy House Sesame 5+ Sesame Touch 2 Pro Smart Lock Black Aftermarket Fingerprint IC Card Password",
+      "asin": "B0CJCG4Q4J",
+      "brand": "CANDY HOUSE",
+      "candidate_price_observed_at": "2026-12-01T22:41:58.549605+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "adapter_fit",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71MMEsLWe4L._AC_UL320_.jpg",
+      "observed_price": 10948,
+      "product_id": "AMZ-B0CJCG4Q4J",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p3",
+      "review_count": 1254,
+      "search_key": "CANDY HOUSE キャンディハウス(Candy House) セサミ5+セサミタッ",
+      "selection_reason": "SESAME 5本体＋別体タッチ2 Pro",
+      "sources": [
+        {
+          "brand": "CANDY HOUSE",
+          "excerpt": "Candy House Sesame 5+ Sesame Touch 2 Pro Smart Lock Black Aftermarket Fingerprint IC Card Password",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Candy House Sesame 5+ Sesame Touch 2 Pro Smart Lock Black Aftermarket Fingerprint IC Card Password",
+          "url": "https://www.amazon.co.jp/dp/B0CJCG4Q4J?th=1",
+          "verified": true
+        },
+        {
+          "brand": "CANDY HOUSE",
+          "excerpt": "取付方法：3Mテープ（付属品）、SESAMEマグネット（別売）\n別途特殊アダプターが必要な鍵の場合",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SESAME 5",
+          "url": "https://jp.candyhouse.co/products/sesame5?variant=40074599792703",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Candy House Sesame 6 Pro Smart Lock, Black, Aftermarket Brushless Motor, Quiet, Auto Lock, Successor to Pro",
+      "asin": "B0C22VNG6M",
+      "brand": "CANDY HOUSE",
+      "candidate_price_observed_at": "2026-12-01T22:41:58.549605+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "adapter_fit",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/516PlG0Tu2L._AC_UL320_.jpg",
+      "observed_price": 7007,
+      "product_id": "AMZ-B0C22VNG6M",
+      "provisional": true,
+      "rating": 4.0,
+      "ref": "p4",
+      "review_count": 471,
+      "search_key": "キャンディハウス(Candy House) セサミ6 Pro ス",
+      "selection_reason": "独立したSESAME 6 Pro本体",
+      "sources": [
+        {
+          "brand": "CANDY HOUSE",
+          "excerpt": "Candy House Sesame 6 Pro Smart Lock, Black, Aftermarket Brushless Motor, Quiet, Auto Lock, Successor to Pro",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Candy House Sesame 6 Pro Smart Lock, Black, Aftermarket Brushless Motor, Quiet, Auto Lock, Successor to Pro",
+          "url": "https://www.amazon.co.jp/dp/B0C22VNG6M?th=1",
+          "verified": true
+        },
+        {
+          "brand": "CANDY HOUSE",
+          "excerpt": "SESAME 6 Pro。ブラシレスモーター搭載",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SESAME 6 Pro",
+          "url": "https://jp.candyhouse.co/products/sesame5-pro",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【Entry Model】SwitchBot Smart Lock Lite Fingerprint Keypad Passcode - SwitchBot Key Smart Key Door Lock Entryway Smart Home Compatible with Alexa Google Home Siri Remote Operation No Construction",
+      "asin": "B0D3QT5RP2",
+      "brand": "SwitchBot",
+      "discovery_axis_id": "kit_storage",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71discsv4tL._AC_UL320_.jpg",
+      "product_id": "AMZ-B0D3QT5RP2",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 4600,
+      "search_key": "SwitchBot ロックLite 指紋認証パッドセット",
+      "selection_reason": "Lite本体と別体指紋認証パッド",
+      "sources": [
+        {
+          "brand": "SwitchBot",
+          "excerpt": "【Entry Model】SwitchBot Smart Lock Lite Fingerprint Keypad Passcode",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【Entry Model】SwitchBot Smart Lock Lite Fingerprint Keypad Passcode - SwitchBot Key Smart Key Door Lock Entryway Smart Home Compatible with Alexa Google Home Siri Remote Operation No Construction",
+          "url": "https://www.amazon.co.jp/dp/B0D3QT5RP2?th=1",
+          "verified": true
+        },
+        {
+          "brand": "SwitchBot",
+          "excerpt": "さらに詳細な取付具体例はこちらを参照",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SwitchBot ロックLite",
+          "url": "https://www.switchbot.jp/products/switchbot-lock-lite",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "SwitchBot Smart Lock, Ultra Key, Smart Key, Switch Bot, Door Lock, Smartphone Operation, Alexa, Google Home Siri, Remote Support, No Construction Required, Easy to Install, Black",
+      "asin": "B0DSPZL959",
+      "brand": "SwitchBot",
+      "candidate_price_observed_at": "2026-12-01T22:41:58.549605+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "kit_storage",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71qsNWsy1dL._AC_UL320_.jpg",
+      "observed_price": 19178,
+      "product_id": "AMZ-B0DSPZL959",
+      "provisional": true,
+      "rating": 4.0,
+      "ref": "p6",
+      "review_count": 5531,
+      "search_key": "SwitchBot スマートロック Ultra 鍵 スマートキー",
+      "selection_reason": "Ultra本体、一体型カバー",
+      "sources": [
+        {
+          "brand": "SwitchBot",
+          "excerpt": "The \"One-Piece Cover Design\" completely covers the thumbturn and height adjustment plate",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SwitchBot Smart Lock, Ultra Key, Smart Key, Switch Bot, Door Lock, Smartphone Operation, Alexa, Google Home Siri, Remote Support, No Construction Required, Easy to Install, Black",
+          "url": "https://www.amazon.co.jp/dp/B0DSPZL959?th=1",
+          "verified": true
+        },
+        {
+          "brand": "SwitchBot",
+          "excerpt": "ロックUltra\n特殊なサムターンやドアロックの場合",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SwitchBot ロックUltra",
+          "url": "https://www.switchbot.jp/products/switchbot-lock-ultra",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "comparison_axes_covered": [
-      "app_features",
-      "install_type"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09KCHLWH4",
+            "reason": "3サイズのアダプターと調整可能な台"
+          },
+          {
+            "anchor": null,
+            "asin": "B0CK2CB93H",
+            "reason": "Pro本体・無段階調整・取付余白"
+          }
+        ]
+      },
+      {
+        "axis_id": "adapter_fit",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0CJCG4Q4J",
+            "reason": "SESAME 5本体＋別体タッチ2 Pro"
+          },
+          {
+            "anchor": null,
+            "asin": "B0C22VNG6M",
+            "reason": "独立したSESAME 6 Pro本体"
+          }
+        ]
+      },
+      {
+        "axis_id": "kit_storage",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0D3QT5RP2",
+            "reason": "Lite本体と別体指紋認証パッド"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DSPZL959",
+            "reason": "Ultra本体、一体型カバー"
+          }
+        ]
+      }
     ],
-    "brand_count": 5,
-    "price_used_as_constraint_only": true
+    "candidate_count": 7,
+    "method": "ai_selection_three_axes_two_each"
   },
-  "products": [
-    {
-      "ref": "p1",
-      "product_id": "AMZ-B0DTKK3W58",
-      "asin": "B0DTKK3W58",
-      "amazon_title": "SwitchBot スマートロック Ultra 顔認証パッド 指紋認証 - スイッチボット 暗証番号 鍵 スマートキー ドアロック オートロック スマホで操作 交通系ICカード Suica PASMO Alexa/Google Home/Siri対応 遠隔対応 工事不要 取付カンタン 後付け 防犯対策助成金あり",
-      "brand": "SwitchBot",
-      "image_url": "https://m.media-amazon.com/images/I/71X0WIum1fL._AC_SL1500_.jpg",
-      "observed_price": 12226,
-      "discovery_score": 1,
-      "selection_score": 0.93,
-      "matched_comparison_axes": [
-        "app_features",
-        "install_type"
-      ],
-      "search_key": "スイッチボット(SwitchBot) SwitchBot 顔認証パッド 指紋認証 暗証番号 スマ",
-      "model": "SwitchBot ロックUltra＋顔認証パッド",
-      "selected_variant": {
-        "bundle": "LockUltra + facepad",
-        "hub": "別途要確認"
-      }
-    },
-    {
-      "ref": "p2",
-      "product_id": "AMZ-B0G4QWQ4HR",
-      "asin": "B0G4QWQ4HR",
-      "amazon_title": "Xiaomi セルフインストールスマートロック (キーパッド付属) 指紋認証パッド 暗証番号 アレクサ対応 鍵 スマートキー ドアロック オートロック スマホ対応 iPhone対応 matter/Alexa/Google Home/Siri対応 遠隔対応 工事不要 取付カンタン 後付け 充電バッテリー付き ゲートウェイ内蔵",
-      "brand": "Xiaomi",
-      "image_url": "https://m.media-amazon.com/images/I/61IKbkWmEBL._AC_SL1500_.jpg",
-      "observed_price": 18500,
-      "discovery_score": 1,
-      "selection_score": 0.57,
-      "matched_comparison_axes": [
-        "app_features",
-        "install_type"
-      ],
-      "search_key": "Xiaomi セルフインストールスマートロック (キーパッド付属) 指紋認証パ",
-      "model": "Xiaomi セルフインストールスマートロック（キーパッド付属）",
-      "selected_variant": {
-        "bundle": "lock + keypad",
-        "gateway": "integrated"
-      }
-    },
-    {
-      "ref": "p3",
-      "product_id": "AMZ-B0H6L47FTK",
-      "asin": "B0H6L47FTK",
-      "amazon_title": "Arpha Aku スマートロック カメラ付き 玄関ドア 後付け 指紋認証 Wi-Fi対応 遠隔解錠 双方向通話 見守り機能 ドアベル一体型 オートロック 工事不要 Alexa/Google Home対応",
-      "brand": "ARPHA",
-      "image_url": "https://m.media-amazon.com/images/I/61ilmn3eakL._AC_SL1500_.jpg",
-      "observed_price": 19074,
-      "discovery_score": 1,
-      "selection_score": 0.57,
-      "matched_comparison_axes": [
-        "install_type"
-      ],
-      "search_key": "キャンディハウス(CANDY HOUSE) セサミ5 Pro+セサミタッチPro スマートロック",
-      "model": "ARPHA Aku",
-      "selected_variant": {
-        "color": "ブラック",
-        "bundle": "Aku outside+inside+door sensor+2 rechargeable batteries",
-        "wifi": "integrated"
-      }
-    },
-    {
-      "ref": "p4",
-      "product_id": "AMZ-B0FN79Q33T",
-      "asin": "B0FN79Q33T",
-      "amazon_title": "【セット買い】【最上位モデル】キャンディハウス(CANDY HOUSE) スマートロック SESAME ５Pro 100万回でも壊れないブラシレスモーター搭載 静音 玄関 オートロック 鍵 + Hub 3 ホワイト",
-      "brand": "CANDY HOUSE",
-      "image_url": "https://m.media-amazon.com/images/I/41t7Dd1EayL._AC_SL1001_.jpg",
-      "observed_price": 10336,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [
-        "app_features"
-      ],
-      "search_key": "キャンディハウス(CANDY HOUSE) スマートロック SESAME ５Pro 100万回で",
-      "model": "SESAME 5 Pro＋Hub3 ホワイト",
-      "selected_variant": {
-        "bundle": "SESAME5Pro+Hub3white",
-        "keypad": "not included"
-      }
-    },
-    {
-      "ref": "p5",
-      "product_id": "AMZ-B0GZ3TSXBJ",
-      "asin": "B0GZ3TSXBJ",
-      "amazon_title": "Nature Lock 単品 スマートロック スマートキー オートロック 玄関ドア スマホ操作 Bluetooth対応 電池式 後付け",
-      "brand": "Nature",
-      "image_url": "https://m.media-amazon.com/images/I/41jj6WLwenL._AC_SL1500_.jpg",
-      "observed_price": 14500,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [
-        "app_features",
-        "install_type"
-      ],
-      "search_key": "スマボット Smabot(スマボット）スマートロック+暗証番号パッド 玄関",
-      "model": "Nature Lock Lock-8B1 単品（Nature Keyなし）",
-      "selected_variant": {
-        "model": "Lock-8B1",
-        "quantity": 1,
-        "color": "ブラック",
-        "bundle": "Nature Lock単品、ドアセンサー付き",
-        "Nature_Key": "not included",
-        "Nature_Remo": "not included",
-        "keypad": "not included"
-      }
-    },
-    {
-      "ref": "p6",
-      "product_id": "AMZ-B0GGGQZHJ6",
-      "asin": "B0GGGQZHJ6",
-      "amazon_title": "Aqara J200セット スマートロック指紋認証パッド キーボード付属、交通系ICカード/Suicaカード解錠 工具不要 取付カンタン",
-      "brand": "Aqara",
-      "image_url": "https://m.media-amazon.com/images/I/71gvfKpVr6L._AC_SL1500_.jpg",
-      "observed_price": 22980,
-      "discovery_score": 1,
-      "selection_score": 0.45,
-      "matched_comparison_axes": [],
-      "search_key": "Aqara J200セット スマートロック指紋認証パッド キーボ",
-      "model": "Aqara J200セット",
-      "selected_variant": {
-        "color": "ブラック",
-        "bundle": "lock+keypad"
-      }
-    }
-  ]
+  "slug": "smart-locks-6-picks"
 }

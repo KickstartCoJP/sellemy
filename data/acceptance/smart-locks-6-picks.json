@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ca676f110c94128b7fc32b19b4b497d5fcee85cb89f517a684c2a156223a6cf3",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23233,
+    "member_binding_revision": 4,
+    "output_tokens": 1552,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 516,
+    "reused_product_qa": true,
+    "session_id": "01a24442-a420-7fb0-baa7-0354751d800f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "029142179d13e3672c59a7d9a245f1167d04972bda4e361ba1b0ab618838923d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "3つサイズのサムターンアダプターと設置高度が調整可能の土台"
+          }
+        ],
+        "reason": "SwitchBot ロックの本体。メーカー資料には「3つサイズのサムターンアダプターと設置高度が調整可能の土台」とあり、つまみと設置面を考えるグループに合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "つまみ中心からドア枠までの距離が40㎜以上あることを確認"
+          }
+        ],
+        "reason": "掲載タイトルでSwitchBotのPro本体と識別できる。メーカー資料には「つまみ中心からドア枠までの距離が40㎜以上あることを確認」とあり、取付位置を考えるグループに合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「Sesame 5+ Sesame Touch 2 Pro Smart Lock」と明記し、ロック本体と別体機器のセットを識別できる。別売部品を考えるグループに置けるが、添付のSESAME 5メーカー資料にある特殊アダプターの記述をSESAME 5+固有の仕様として扱ってはならない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルとメーカー資料の双方にSESAME 6 Proとあり、p3のSESAME 5+を含むセットとは異なるロック本体として識別できる。別売部品の要否は提示資料から断定せず、このグループでは購入時に考える項目として扱える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kit_storage",
+            "quote": "【Entry Model】SwitchBot Smart Lock Lite Fingerprint Keypad Passcode"
+          }
+        ],
+        "reason": "掲載情報の「SwitchBot Smart Lock Lite Fingerprint Keypad Passcode」から、ロックLiteと指紋認証パッドを含む商品と識別できる。本体とセット機器を分けて考えるグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kit_storage",
+            "quote": "The \"One-Piece Cover Design\" completely covers the thumbturn and height adjustment plate"
+          }
+        ],
+        "reason": "掲載タイトルとメーカー資料にSwitchBot ロックUltraとあり、Liteなどとは異なる本体として識別できる。掲載情報には「One-Piece Cover Design」とあり、室内側の本体構造を考えるグループに合う。別体機器の同梱は断定しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしのEvidence審査。掲載タイトルと取得済み資料から、6件はスマートロックの異なる本体または異なる本体を含むセットとして識別でき、各2件の紹介グループに配置できる。商品ごとの簡潔な紹介は成立する。p3に添付されたメーカー資料はSESAME 5のページであり、掲載タイトルのSESAME 5+に仕様を転用しない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
