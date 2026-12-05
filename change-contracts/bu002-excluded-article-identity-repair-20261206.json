@@ -1,0 +1,32 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_8fd798a3b83081918a320f35d5265cba",
+  "instruction": "本文・実商品・画像・購入先が一致しない6商品枠と、浄水ボトルの用途誤認だけを直す。確認済みの不備以外は変更しない。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "全Role共通｜Chat実行品質・回答規範 正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/gadget/essential-portable-water-bottles-6-choices.html",
+    "article/gadget/home-projectors-6-recommendations.html",
+    "article/gadget/smart-home-appliances-top-6.html",
+    "articles.html",
+    "change-contracts/bu002-excluded-article-identity-repair-20261206.json",
+    "json/articles.json",
+    "json/products.json",
+    "products.html",
+    "tests/test_excluded_article_identity_repair_20261206.py",
+    "themes/easy-outings.html",
+    "themes/summer-comfort.html"
+  ],
+  "preserved_rules": [
+    "掲載対象と違う商品ID・画像・購入先およびその台帳行だけを正しい同一製品へ復旧する。本人確認できない販売先は対象カード限定で出さない。記事URLとcanonical、他記事の商品、在庫は維持。",
+    "通常広報、制作、承認、公開機構、Runtime、cron、Codex、価格には変更を加えない。商品一覧は対象商品の静的表示と既存JSONの対象行だけを同期する。"
+  ],
+  "acceptance_tests": [
+    "tests/test_excluded_article_identity_repair_20261206.py"
+  ]
+}
