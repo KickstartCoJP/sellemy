@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-knit-flat-drying-nets-6-picks-1fd4d757a92b9a5a",
-  "request_sha256": "1fd4d757a92b9a5a206d28844a661ed4dac087d37a2ff6477d96e96f54d2ee58",
-  "image_sha256": "0434b5dcdfc381795c0706765a28701927525a98ff8f2c943d1ff33b33dbd7dc",
-  "width": 1536,
+  "generated_at": "2026-12-05T07:00:23.438894+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-29T07:54:19.326290+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8cdc1295656bff8b2617436eb56039344482f4007cc5082ad8da243510f3a2c3",
+  "member_binding_revision": 90,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 78.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-53-47-01a244fa-f540-73e0-b09c-5cf6741cd96f.jsonl",
+      "used_percent": 22.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 78.0,
+    "roll": 7,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T07:00:23.440409+00:00",
+  "summary": "二段の平干しネットにニットを広げる生活場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a244fa-f540-73e0-b09c-5cf6741cd96f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 198656,
+    "input_tokens": 204874,
+    "output_tokens": 687,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 205561,
+    "uncached_input_tokens": 6218
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "8cdc1295656bff8b2617436eb56039344482f4007cc5082ad8da243510f3a2c3",
+    "model": "gpt-6-sol",
+    "reason": "ニットを平干しネットに載せている場面で、手足やネットに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-womens-hair-growth-serums-6-picks-b79e91ff24c2df1d",
-  "request_sha256": "b79e91ff24c2df1db7f5525ab4351a6007b344743c008b04ed76a90c4ccccd79",
-  "image_sha256": "c68e84313a38a865aa6b7e44c58f04bd17c7e869581b5f3b03cb2500074791e6",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:52:39.216154+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T07:06:28.915841+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "882d22c2332c0e1f585f66ea98ebe4e09b45e0152309c99272e15742a5136ff4",
+  "member_binding_revision": 89,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 78.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-51-29-01a244f8-dc89-7793-9b32-91b296172796.jsonl",
+      "used_percent": 22.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 78.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:52:39.217769+00:00",
+  "summary": "洗髪後、鏡の前で髪を分け、ノズルを頭皮へ近づける場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a244f5-4981-7ab0-a2a9-dce40c098e81",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 189056,
+    "input_tokens": 195197,
+    "output_tokens": 786,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 195983,
+    "uncached_input_tokens": 6141
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_vanity",
+  "visual_qa": {
+    "image_sha256": "882d22c2332c0e1f585f66ea98ebe4e09b45e0152309c99272e15742a5136ff4",
+    "model": "gpt-6-sol",
+    "reason": "女性が頭皮にボトルの液を塗布しており、手や腕に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
