@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "CEO Sentinel_a3c877bb6d748191b881ae8ebe6bcd08 / Sentinel_24d31ac1b5fc8191bb3d8a0297d6de54 / Sentinel_3b8c7a93f35881918f00c5aa6a199c17; portal approval of #425 conflicted with normal publication",
+  "instruction": "承認した既公開56記事および同じ現象を確認した剪定のこぎり1記事の公開一覧補正を、次の既存の公開処理内で最新一覧に適用。通常公開の停止と古い生成済み一覧の上書きは禁止。",
+  "implementer": "COO direct, no Codex development",
+  "canonical_refs": [
+    "Sellemy 20 Operating Model",
+    "Sellemy 30 Content Production Pipeline",
+    "Sellemy 55 Growth通常運用｜品質設計・改修受入契約"
+  ],
+  "allowed_paths": [
+    "pipeline/publish_payload.py",
+    "config/legacy-catalog-repair-20261205.json",
+    "tests/test_legacy_product_catalog_replay.py",
+    "change-contracts/bu002-legacy-product-catalog-runtime-20261205.json"
+  ],
+  "preserved_rules": [
+    "Allow only the 57 verified legacy article slugs (the 56 from #425 and the reproduced issue in manual-pruning-saws), only if still PUBLISHED with matching canonical URL and confirmed article ASINs.",
+    "No article content changes, historical product DB changes, shared product movement, development of new release paths, or changes to CEO approval. Keep ordinary publication running and union with latest other-article listing.",
+    "No forced rerun or deployment of an older commit. Validation failures skip the affected target and are surfaced in the normal publication receipt."
+  ],
+  "acceptance_tests": [
+    "tests/test_legacy_product_catalog_replay.py"
+  ]
+}
