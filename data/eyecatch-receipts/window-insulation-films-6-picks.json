@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-window-insulation-films-6-picks-cb0243a02de1f2bc",
-  "request_sha256": "cb0243a02de1f2bc48773cb7729f754fd9262103c303c336c05fce5fcc34f460",
-  "image_sha256": "cce3726c3cd382849f5e63da12a0968b3f7e043150149ffdf6c2a775d0e35b9e",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:43:46.800160+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-29T07:26:24.299967+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7b1fb765f1eaad150c275e222a2ceceb8efdb626136d2878fd5402f3a2368ee1",
+  "member_binding_revision": 65,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 83.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-07-20-01a2442b-a278-7b53-a387-7cad3e513d13.jsonl",
+      "used_percent": 17.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 97,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:43:46.802733+00:00",
+  "summary": "賃貸の窓辺でカーテンライナーを整える冬の生活場面。PNG、1536x1024を確認済み。",
+  "thread_id": "01a2444c-41e9-7951-82e5-3de113a14913",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 114688,
+    "input_tokens": 125349,
+    "output_tokens": 653,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 126002,
+    "uncached_input_tokens": 10661
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "7b1fb765f1eaad150c275e222a2ceceb8efdb626136d2878fd5402f3a2368ee1",
+    "model": "gpt-6-sol",
+    "reason": "冬の窓に透明シートを取り付ける場面で、明らかな手足の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
