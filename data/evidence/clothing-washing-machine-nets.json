@@ -4,176 +4,353 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "load_shape",
+      "id": "popular",
       "keywords": [
-        "角型",
-        "丸型",
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "bra_shape",
+      "keywords": [
+        "ブラ用洗濯ネット",
         "立体型",
-        "衣類の枚数",
-        "内寸",
-        "確認先：[レック公式](https://www.lec-online.com/c/09laundry/laundry_net)"
+        "カップを収める"
       ],
-      "label": "入れる衣類に合う形と投入量"
+      "label": "ブラのカップを収めやすい立体型"
     },
     {
-      "id": "mesh_structure",
+      "id": "knit_folded",
       "keywords": [
-        "細かい網目",
-        "粗い網目",
-        "クッション構造",
-        "ファスナーカバー"
+        "ニット用洗濯ネット",
+        "ボックス型",
+        "平型",
+        "畳んで入れる"
       ],
-      "label": "網目・生地構成とファスナーの保護"
-    },
-    {
-      "id": "machine_compatibility",
-      "keywords": [
-        "縦型",
-        "ドラム式",
-        "乾燥機対応",
-        "耐熱条件",
-        "衣類の洗濯表示"
-      ],
-      "label": "対応洗濯機と乾燥工程の使用条件"
+      "label": "ニットを畳んで入れるボックス型・平型"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/clothing-washing-machine-nets/clothing-washing-machine-nets.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "124c112c56de3c9d4fd8f31fd50c3748c15667a0cf2b6585a21161e44b285dbc",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24693,
+      "member_binding_revision": 4,
+      "output_tokens": 1206,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 417,
+      "session_id": "01a24404-8b0a-7cf3-b626-db7908849562",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "ダイヤ057005。掲載情報に40×50cmの角型、粗めの網とあり、日常用の洗濯ネットとして紹介できる。p6とは型番、寸法、網目が異なる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "ダイヤ058136。掲載情報に平たい角型とL字ファスナーが明記され、畳んだ衣類を入れる用途を説明できる。p5のボックス型とは構造が異なる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "bra_shape",
+              "quote": "Domed Bra Net, Diameter 7.1 x Height 4.7 inches (18 x 12 cm)"
+            }
+          ],
+          "reason": "ダイヤ057223。ブラ用のドーム型ネットで、カップを収める立体型の切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "bra_shape",
+              "quote": "Kimmama Bra Wash Bags, Branette Anti-deformation Sandwich Mesh, 17x17x17cm"
+            }
+          ],
+          "reason": "Kimmamaのブラ用洗濯ネット。掲載情報に17×17×17cm、3枚組とあり、立体型のブラ用ネットとして紹介できる。3枚組という数量だけを独立商品の根拠にはしていない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "knit_folded",
+              "quote": "Box-shaped design that keeps clothing fitted and prevents movement; Comes with a separate sheet to prevent tangling between clothes"
+            }
+          ],
+          "reason": "ダイヤ057943。35×20×10cmのボックス型で、衣類を分けるシート付きと記載され、ニットを畳んで入れる切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "knit_folded",
+              "quote": "AL Square Guard Net, Large Size, Width 19.7 x Height 21.7 inches (50 x 55 cm), Drum Type, Dryer Compatible, YKK Zipper, Fine Mesh Fabric, Sweater Dress Shirt"
+            }
+          ],
+          "reason": "ダイヤ057010。掲載タイトルに50×55cmの角型、細かい網、セーター向けとあり、ニットを畳んで入れる切り口に合う。p1とは型番、寸法、網目が異なる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠のみの審査。6商品はいずれも洗濯ネットで、指定された3つの紹介切り口に各2商品が適合する。型番、形状、網目や構造の記載から個別に紹介できる。記事は未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ダイヤ SS角型洗たくネットビッグ057991",
-      "asin": "B0GGGX373P",
+      "amazon_title": "Daiya 057005 Laundry Net, AL Square Laundry Net, Large Size, Width 15.7 x Height 19.7 inches (40 x 50 cm), Large Size, Drum Type, Dryer Compatible, Shape Degradation, Pilling, Prevents Lints, YKK Zipper, Coarse Mesh Fabric, Coarse T-shirt, Shirt",
+      "asin": "B001AFYE24",
       "brand": "ダイヤ",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/616mW5HV9AL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "load_shape",
-        "machine_compatibility"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/71+EbGLzKFL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GGGX373P",
+      "product_id": "AMZ-B001AFYE24",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p1",
-      "search_key": "ダイヤ (Daiya) 洗濯ネット ランドリーネット SS角型洗",
-      "selection_score": 0.66,
-      "model": "057991 SS角型洗たくネットビッグ",
-      "selected_variant": {
-        "model": "057991 SS角型洗たくネットビッグ",
-        "colour": "本体ホワイト・ファスナーネイビー",
-        "size": "30×34cm",
-        "pack_count": 1
-      }
+      "review_count": 539,
+      "search_key": "ダイヤ Daiya 057005 Laundry Net, AL Squ",
+      "selection_reason": "40×50cmの角型。日常使いに選べる粗めの網とファスナーカバー",
+      "sources": [
+        {
+          "brand": "ダイヤ",
+          "excerpt": "Daiya 057005 Laundry Net, AL Square Laundry Net, Large Size, Width 15.7 x Height 19.7 inches (40 x 50 cm), Large Size, Drum Type, Dryer Compatible, Shape Degradation, Pilling, Prevents Lints, YKK Zipper, Coarse Mesh Fabric, Coarse T-shirt, Shirt\nAbout this item Feature 1: Corner-shaped laundry net with coarse mesh fabric Feature 2: Sewn to prevent damage to laundry wrapped in a net Feature 3: Large opening for easy access to laundry Feature 4: Easy to open and close, high heat-resistant zipper specifically for laundry nets Feature 5: Coarse-grained fabric that effectively washes away dirt › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Daiya 057005 Laundry Net, AL Square Laundry Net, Large Size, Width 15.7 x Height 19.7 inches (40 x 50 cm), Large Size, Drum Type, Dryer Compatible, Shape Degradation, Pilling, Prevents Lints, YKK Zipper, Coarse Mesh Fabric, Coarse T-shirt, Shirt",
+          "url": "https://www.amazon.co.jp/dp/B001AFYE24?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "レック HLa 丸型洗濯ネット 特大 粗目 W-443 3個セット",
-      "asin": "B0DP3ZG97V",
-      "brand": "レック",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71Dr+ptRV9L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "mesh_structure"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0DP3ZG97V",
-      "ref": "p2",
-      "search_key": "洗濯ネット 細かい網目 衣類保護 絡み防止 型崩れ防止",
-      "selection_score": 0.48,
-      "model": "W-443",
-      "selected_variant": {
-        "model": "W-443",
-        "shape": "丸型",
-        "diameter_cm": 38,
-        "mesh": "粗目",
-        "pack_count": 3
-      }
-    },
-    {
-      "amazon_title": "ダイヤ フランドリー・やさしくキープネットワイド058195",
-      "asin": "B0HB9NBDDX",
+      "amazon_title": "Flundry Daiya 058136 Laundry Bag, Saborun, Looks Like Hand Wash, Stylish Clothing Net, Square, Width 11.0 x Height 13.8 inches (28 x 35 cm), Shape Fade, Pilling, Prevents Lints, Stylish Washing, Home Cleaning, Shock Absorbing, Non-Fluorescent, Marshmallow Mesh, Knit Sweater, Cardigan, Drum Type, Laundry Net, Diamond",
+      "asin": "B0CF11R1C3",
       "brand": "ダイヤ",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51NnWe7AFML._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51Dv8B1jfbL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0HB9NBDDX",
+      "product_id": "AMZ-B0CF11R1C3",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 168,
+      "search_key": "ダイヤ Flundry Daiya 058136 Laundry Bag",
+      "selection_reason": "28×35cmの平たいスクエア型。衣類を畳んで入れやすいL字ファスナー",
+      "sources": [
+        {
+          "brand": "ダイヤ",
+          "excerpt": "Flundry Daiya 058136 Laundry Bag, Saborun, Looks Like Hand Wash, Stylish Clothing Net, Square, Width 11.0 x Height 13.8 inches (28 x 35 cm), Shape Fade, Pilling, Prevents Lints, Stylish Washing, Home Cleaning, Shock Absorbing, Non-Fluorescent, Marshmallow Mesh, Knit Sweater, Cardigan, Drum Type, Laundry Net, Diamond\nAbout this item Feature 1: A laundry net that allows you to wash your fashionable clothes in a washing machine as if hand-washing Feature 2: L-shaped zipper that opens wide for easy storage of clothes Feature 3: Flat rectangular shape that fits folded clothes Feature 4: In addition to thin knits and blouses, it can also be used with thick knits that are large in size Feature 5: Marshmallow mesh fabric that prevents lint from entering and absorbs shock during washing › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Flundry Daiya 058136 Laundry Bag, Saborun, Looks Like Hand Wash, Stylish Clothing Net, Square, Width 11.0 x Height 13.8 inches (28 x 35 cm), Shape Fade, Pilling, Prevents Lints, Stylish Washing, Home Cleaning, Shock Absorbing, Non-Fluorescent, Marshmallow Mesh, Knit Sweater, Cardigan, Drum Type, Laundry Net, Diamond",
+          "url": "https://www.amazon.co.jp/dp/B0CF11R1C3?th=1",
+          "verified": true
+        },
+        {
+          "brand": "Ｄａｉｙａ　Ｊｏｙ　Ｌｉｆｅ　Ｄｅｓｉｇｎ",
+          "excerpt": "Flundry Daiya 058136 Laundry Bag, Saborun, Looks Like Hand Wash, Stylish Clothing Net, Square, Width 11.0 x Height 13.8 inches (28 x 35 cm), Shape Fade, Pilling, Prevents Lints, Stylish Washing, Home Cleaning, Shock Absorbing, Non-Fluorescent, Marshmallow Mesh, Knit Sweater, Cardigan, Drum Type, Laundry Net, Diamond\nAbout this item\nFeature 1: A laundry net that allows you to wash your fashionable clothes in a washing machine as if hand-washing\nFeature 2: L-shaped zipper that opens wide for easy storage of clothes\nFeature 3: Flat rectangular shape that fits folded clothes\nFeature 4: In addition to thin knits and blouses, it can also be used with thick knits that are large in size\nFeature 5: Marshmallow mesh fabric that prevents lint from entering and absorbs shock during washing › See more product details\nBrand Ｄａｉｙａ　Ｊｏｙ　Ｌｉｆｅ　Ｄｅｓｉｇｎ\nMaterial Polyester\nColor White (non-fluorescent fabric)\nProduct Dimensions 35L x 28W x 1.2H cm\nSpecial Feature Shock absorbing marshmallow mesh\nVisit the ダイヤ (Daiya) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Flundry Daiya 058136 Laundry Bag, Saborun, Looks Like Hand Wash, Stylish Clothing Net, Square, Width 11.0 x Height 13.8 inches (28 x 35 cm), Shape Fade, Pilling, Prevents Lints, Stylish Washing, Home Cleaning, Shock Absorbing, Non-Fluorescent, Marshmallow Mesh, Knit Sweater, Cardigan, Drum Type, Laundry Net, Diamond",
+          "url": "https://www.amazon.co.jp/dp/B0CF11R1C3?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Daiya 057223 Premium Laundry Bag for Bra, Domed Bra Net, Diameter 7.1 x Height 4.7 inches (18 x 12 cm), Thick Cushion Mesh Fabric, Gently Wash Around Bra, Stockings, Camisole",
+      "asin": "B0013CLDJQ",
+      "brand": "ダイヤ",
+      "discovery_axis_id": "bra_shape",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61j1QskspfL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0013CLDJQ",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p3",
-      "search_key": "フランドリー (FLaundry) 洗濯ネット 美しさ続く やさ",
-      "selection_score": 0.3,
-      "model": "058195 やさしくキープネットワイド",
-      "selected_variant": {
-        "model": "058195 やさしくキープネットワイド",
-        "colour": "ホワイト 無蛍光生地",
-        "size": "52×17×底マチ10cm",
-        "pack_count": 1
-      }
+      "review_count": 165,
+      "search_key": "ダイヤ Daiya 057223 Premium Laundry Bag",
+      "selection_reason": "カップを入れる空間があるドーム型、直径18cm・高さ12cm",
+      "sources": [
+        {
+          "brand": "ダイヤ",
+          "excerpt": "Daiya 057223 Premium Laundry Bag for Bra, Domed Bra Net, Diameter 7.1 x Height 4.7 inches (18 x 12 cm), Thick Cushion Mesh Fabric, Gently Wash Around Bra, Stockings, Camisole\nFeature 1: Cushion mesh suitable for washing bras and underwear Feature 2: Easy-to-hold and easy-to-open zipper (co-developed with YKK) Estimated: 2 bras, 3 pairs of stockings, 1 camisole Size (approx): Diameter 18 cm x Height 12 cm (Diameter 7.1 inches x Height 4.7 inches) Material: Polyester, nylon Country of Manufacture: China › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Daiya 057223 Premium Laundry Bag for Bra, Domed Bra Net, Diameter 7.1 x Height 4.7 inches (18 x 12 cm), Thick Cushion Mesh Fabric, Gently Wash Around Bra, Stockings, Camisole",
+          "url": "https://www.amazon.co.jp/dp/B0013CLDJQ?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "藤栄 HUG COTTONランドリーネットS HG-001",
-      "asin": "B0H4QTQK9Y",
-      "brand": "藤栄",
+      "amazon_title": "Kimmama Bra Wash Bags, Branette Anti-deformation Sandwich Mesh, 17x17x17cm",
+      "asin": "B07H936FDT",
+      "brand": "Kimmama",
+      "discovery_axis_id": "bra_shape",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71RN8NVM8zL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/81p8yvv5KRL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H4QTQK9Y",
+      "product_id": "AMZ-B07H936FDT",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p4",
-      "search_key": "藤栄(FUJIEI) HUG COTTON オーガニックコットン",
-      "selection_score": 0.3,
-      "model": "HG-001 HUG COTTON",
-      "selected_variant": {
-        "model": "HG-001 HUG COTTON",
-        "size": "S・20×30cm",
-        "pack_count": 1
-      }
+      "review_count": 3438,
+      "search_key": "Kimmama Bra Wash Bags, Branette Anti-def",
+      "selection_reason": "約17×17×17cmのブラ用ネットが3枚付く",
+      "sources": [
+        {
+          "brand": "Kimmama",
+          "excerpt": "Kimmama Bra Wash Bags, Branette Anti-deformation Sandwich Mesh, 17x17x17cm\nAbout this item 【100% polyester】 【3-piece set】7 x 7 inches, suitable for small clothing items such as A to D cup bras, underwear, socks, etc You can put 2 bras in one laundry bag, saving you the hassle of hand washing 【Upgraded Fabric】The fabric of the laundry net is reinforced and thickened The polyester fabric weave has been reinforced, and a high-transparency sandwich fabric has been added Improves water permeability, allows for fine filtration and cleaning The laundry net is designed with wear resistance and corrosion resistance to prevent clothing deformation and pilling, and to keep clothes from tangling or buttons from coming off 【Automatic Lock Zipper】Equipped with a high-quality automatic lock zipper to prevent the zipper from opening during washing The zipper head protector is designed to prevent clothing from getting damaged during high-speed washing The laundry net is durable and can be used repeatedly 【Durability & Practicality】The laundry bag is surrounded by a mesh fabric, well-made, beautiful, and durable, meeting the needs of everyone The mesh laundry net holder is flexible yet sturdy › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Kimmama Bra Wash Bags, Branette Anti-deformation Sandwich Mesh, 17x17x17cm",
+          "url": "https://www.amazon.co.jp/dp/B07H936FDT?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "無印良品 ポリエステル両面使える洗濯ネット丸型・小83932350",
-      "asin": "B0F6CKTX3Q",
-      "brand": "無印良品",
+      "amazon_title": "Daiya 057943 Laundry Net, Savorun Washable Like Hand Wash, Stylish Clothes, Net Box, Width 13.8 x Length 7.9 x Height 3.9 inches (35 x 20 x 10 cm), Shape Degradation, Pilling, Lint-free, Home Cleaning, Stylish Washing, Large Capacity, Bulk Washing, Shock Absorbing, Marshmallow Mesh, Sweater, Knit Laundry Net, Drum Type, Dryer Safe",
+      "asin": "B083WMFJB9",
+      "brand": "ダイヤ",
+      "discovery_axis_id": "knit_folded",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51FWJMHBbGL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61sBEsdwZTL._AC_SL1000_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0F6CKTX3Q",
+      "product_id": "AMZ-B083WMFJB9",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p5",
-      "search_key": "洗濯ネット バリエーションセット 7枚セット S/M/L/XL（",
-      "selection_score": 0.3,
-      "model": "83932350",
-      "selected_variant": {
-        "model": "83932350",
-        "variant": "ポリエステル両面使える洗濯ネット丸型・小",
-        "colour": "ホワイト",
-        "size": "36.5×25×25cm",
-        "pack_count": 1
-      }
+      "review_count": 470,
+      "search_key": "ダイヤ Daiya 057943 Laundry Net, Savoru",
+      "selection_reason": "高さ10cmのボックス型。セパレートシートが付属",
+      "sources": [
+        {
+          "brand": "ダイヤ",
+          "excerpt": "Daiya 057943 Laundry Net, Savorun Washable Like Hand Wash, Stylish Clothes, Net Box, Width 13.8 x Length 7.9 x Height 3.9 inches (35 x 20 x 10 cm), Shape Degradation, Pilling, Lint-free, Home Cleaning, Stylish Washing, Large Capacity, Bulk Washing, Shock Absorbing, Marshmallow Mesh, Sweater, Knit Laundry Net, Drum Type, Dryer Safe\nAbout this item Feature 1: A laundry net that allows you to wash your fashion items in the washing machine as if you were hand washing them Feature 2: Box-shaped design that keeps clothing fitted and prevents movement Feature 3: Comes with a separate sheet to prevent tangling between clothes Feature 4: Marshmallow mesh fabric that prevents lint from entering and absorbs shock during washing Feature 5: Uses YKK zippers › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Daiya 057943 Laundry Net, Savorun Washable Like Hand Wash, Stylish Clothes, Net Box, Width 13.8 x Length 7.9 x Height 3.9 inches (35 x 20 x 10 cm), Shape Degradation, Pilling, Lint-free, Home Cleaning, Stylish Washing, Large Capacity, Bulk Washing, Shock Absorbing, Marshmallow Mesh, Sweater, Knit Laundry Net, Drum Type, Dryer Safe",
+          "url": "https://www.amazon.co.jp/dp/B083WMFJB9?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "アイセン 洗濯ネット角型色柄物用LE218",
-      "asin": "B009SJG0DU",
-      "brand": "アイセン",
+      "amazon_title": "Daiya 057010 Laundry Net, AL Square Guard Net, Large Size, Width 19.7 x Height 21.7 inches (50 x 55 cm), Drum Type, Dryer Compatible, YKK Zipper, Fine Mesh Fabric, Sweater Dress Shirt",
+      "asin": "B006DPP93O",
+      "brand": "ダイヤ",
+      "discovery_axis_id": "knit_folded",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71HVs2euMxL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/718W+qWHoAL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B009SJG0DU",
+      "product_id": "AMZ-B006DPP93O",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p6",
-      "search_key": "洗濯ネット 大型 増量8枚セット 快適ファスナー L40×50c",
-      "selection_score": 0.3,
-      "model": "LE218",
-      "selected_variant": {
-        "model": "LE218",
-        "size": "40×50cm",
-        "pack_count": 1
-      }
+      "review_count": 101,
+      "search_key": "ダイヤ Daiya 057010 Laundry Net, AL Squ",
+      "selection_reason": "畳んだセーターを入れる角型。丸型ではない別製品",
+      "sources": [
+        {
+          "brand": "ダイヤ",
+          "excerpt": "Daiya 057010 Laundry Net, AL Square Guard Net, Large Size, Width 19.7 x Height 21.7 inches (50 x 55 cm), Drum Type, Dryer Compatible, YKK Zipper, Fine Mesh Fabric, Sweater Dress Shirt\nAbout this item Feature 1: Corner-shaped laundry net with fine mesh fabric Feature 2: The fine guard mesh fabric prevents lint from entering and gently washes laundry Feature 3: Square shape prevents clothes from moving during washing and prevents deformation and damage Feature 4: Sewn with net seam allowances to prevent damage to laundry Feature 5: Large opening for easy insertion and removal of laundry Feature 6: Easy to open and close high heat-resistant YKK laundry net dedicated fasteners Product Size (Approx.): Width 19.7 inches x Height 21.7 inches (50 x 55 cm) › See more product details",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Daiya 057010 Laundry Net, AL Square Guard Net, Large Size, Width 19.7 x Height 21.7 inches (50 x 55 cm), Drum Type, Dryer Compatible, YKK Zipper, Fine Mesh Fabric, Sweater Dress Shirt",
+          "url": "https://www.amazon.co.jp/dp/B006DPP93O?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "load_shape",
-      "machine_compatibility",
-      "mesh_structure"
-    ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B001AFYE24",
+            "reason": "40×50cmの角型。日常使いに選べる粗めの網とファスナーカバー"
+          },
+          {
+            "anchor": null,
+            "asin": "B0CF11R1C3",
+            "reason": "28×35cmの平たいスクエア型。衣類を畳んで入れやすいL字ファスナー"
+          }
+        ]
+      },
+      {
+        "axis_id": "bra_shape",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0013CLDJQ",
+            "reason": "カップを入れる空間があるドーム型、直径18cm・高さ12cm"
+          },
+          {
+            "anchor": null,
+            "asin": "B07H936FDT",
+            "reason": "約17×17×17cmのブラ用ネットが3枚付く"
+          }
+        ]
+      },
+      {
+        "axis_id": "knit_folded",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B083WMFJB9",
+            "reason": "高さ10cmのボックス型。セパレートシートが付属"
+          },
+          {
+            "anchor": null,
+            "asin": "B006DPP93O",
+            "reason": "畳んだセーターを入れる角型。丸型ではない別製品"
+          }
+        ]
+      }
+    ]
   },
   "slug": "clothing-washing-machine-nets"
 }
