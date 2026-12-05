@@ -4,127 +4,355 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "head_structure",
+      "id": "popular",
       "keywords": [
-        "刃数",
-        "首振り",
-        "可動方向",
-        "仕上げ用刃"
+        "人気・定番"
       ],
-      "label": "刃数とヘッドの可動構造"
+      "label": "人気・定番"
     },
     {
-      "id": "handle",
+      "id": "detail_control",
       "keywords": [
-        "グリップ",
-        "重量",
-        "ホルダー",
-        "保護キャップ"
+        "角度可変",
+        "ピンポイントトリマー"
       ],
-      "label": "持ち手の形状と収納"
+      "label": "細部に合わせた角度変更・専用トリマー"
     },
     {
-      "id": "replacement",
+      "id": "kit_contents",
       "keywords": [
-        "対応替刃",
-        "交換機構",
-        "替刃単体販売"
+        "スタンド",
+        "替刃",
+        "付属"
       ],
-      "label": "替刃の互換性と交換方法"
+      "label": "本体セットの付属品"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/manual-cartridge-razors-comparison/manual-cartridge-razors-comparison.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "3e69d339d88d4fa2963fd29aa6a70326162dacc25c184bacb356aa8547b132d7",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24982,
+      "member_binding_revision": 4,
+      "output_tokens": 1138,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 252,
+      "session_id": "01a24434-76b6-7663-a120-0ac013246913",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "【肌に合わせて動く3Dの首振りヘッド】Xfitは独自の3D首振り機構を備えています。"
+            }
+          ],
+          "reason": "掲載タイトルはXfit GA0070の本体と替刃のセットを示す。掲載説明には3D首振りヘッドがあり、定番候補として具体的に紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "【うるおい抜群なダブルスムーザー搭載】上下のダブルスムーザーにより抜群の潤いを実現。"
+            }
+          ],
+          "reason": "掲載タイトルはaxiaの5枚刃カミソリを示し、掲載説明は上下のスムーザーとサスペンションアームを示す。替刃9個という表記だけで替刃単体とは判断しない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "detail_control",
+              "quote": "レバーを引くことでヘッドが30゜可動する独自のヘッド角度可変機構"
+            }
+          ],
+          "reason": "掲載タイトルはAUGERのホルダーと替刃のセットを示す。掲載説明にレバーによるヘッド角度変更が明記され、担当グループに合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "detail_control",
+              "quote": "ジレット独自の+1ピンポイントトリマー"
+            }
+          ],
+          "reason": "掲載タイトルはプロシールドの本体セットを示す。掲載説明にピンポイントトリマーが明記され、細部向けの紹介ができる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "kit_contents",
+              "quote": "ジレット【本体+替刃4個 スタンド付】ラボ 角質除去バー搭載"
+            }
+          ],
+          "reason": "掲載タイトルはジレットラボの本体・替刃・スタンドのセットを示す。プロシールドとは異なり、掲載説明に角質除去バーも明記されている。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "kit_contents",
+              "quote": "ハイドロ5プレミアム 敏感肌用 5枚刃 ホルダー(刃付き+替刃15コ入)"
+            }
+          ],
+          "reason": "掲載タイトルはハイドロ5プレミアム敏感肌用のホルダー入りセットを示し、付属品の切り口に合う。替刃数はタイトルと説明で食い違うため、記事で正確な個数を断定する際は注意が必要。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6件はXfit、axia、AUGER、プロシールド、ジレットラボ、ハイドロ5プレミアム敏感肌用として識別でき、各掲載情報に担当グループで紹介できる事実がある。p4とp5は同じブランドだが、掲載資料は異なる製品系列と機能を示している。記事は未提出のため、本文に関する項目は判定対象外。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Schick ハイドロ 敏感肌 ホルダー",
-      "asin": "B0GKH9QDGM",
-      "brand": "Schick",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71a9yPKYUlL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0GKH9QDGM",
-      "ref": "p1",
-      "search_key": "替刃 12個 ハイドロ5 カスタム 5枚刃 スキンガード付 T字",
-      "selection_score": 0.325,
-      "selected_variant": "2026標準手動・本体＋刃3コ"
-    },
-    {
-      "amazon_title": "Gillette フュージョン マニュアル",
-      "asin": "B098W87435",
-      "brand": "Gillette",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71prJwtv+xL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B098W87435",
-      "ref": "p2",
-      "search_key": "ジレット 替刃 プログライド 替刃 電動 5枚刃 フレックスボー",
-      "selection_score": 0.325,
-      "selected_variant": "Amazon.co.jp限定・本体＋替刃3個付"
-    },
-    {
-      "amazon_title": "Gillette プログライド フレックスボール マニュアル",
-      "asin": "B09DC76PWQ",
-      "brand": "Gillette",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71WBrZYcLfL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B09DC76PWQ",
-      "ref": "p3",
-      "search_key": "Schick(シック) ハイドロ 敏感肌 替刃（１０コ）男性用",
-      "selection_score": 0.325,
-      "selected_variant": "本体1コ＋刃2コ（本体装着1コ含む）"
-    },
-    {
-      "amazon_title": "Schick クアトロ5 チタニウム SMR020",
-      "asin": "B0BS3J68B1",
-      "brand": "Schick",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71mrM4lywSL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0BS3J68B1",
-      "ref": "p4",
-      "search_key": "替刃 4個 純正品 簡易パッケージ カスタム ハイドレート 5枚",
-      "selection_score": 0.325,
-      "selected_variant": "本体装着刃＋替刃1コ"
-    },
-    {
-      "amazon_title": "FEATHER エフシステム サムライエッジ",
-      "asin": "B0831DT8G9",
-      "brand": "FEATHER",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71wx+qLzMIL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0831DT8G9",
-      "ref": "p5",
-      "search_key": "替刃 4個×2P 計8個 純正品 簡易パッケージ ハイドロ5 カ",
-      "selection_score": 0.325,
-      "selected_variant": "Amazon.co.jp限定・本体装着刃1＋替刃12（刃合計13）"
-    },
-    {
-      "amazon_title": "貝印 Xfit GA0070",
+      "amazon_title": "貝印 Xfit カミソリ 『3D HEADで肌にフィット』敏感肌用スムーザー搭載 5枚刃 メンズ 髭剃り 本体+替刃8個付 GA0070",
       "asin": "B07QNJBJTP",
       "brand": "貝印",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71tkQ+nj5SL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
+      "discovery_axis_id": "popular",
+      "image_url": "https://m.media-amazon.com/images/I/71tkQ+nj5SL._AC_SL1500_.jpg",
+      "model": "Xfit GA0070",
+      "observed_price": 669,
       "product_id": "AMZ-B07QNJBJTP",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p1",
+      "review_count": 2101,
+      "search_key": "貝印 Xfit GA0070",
+      "selection_reason": "3D首振り機構で、ヘッドの向きが肌の面に合わせて変わります。本体と交換用の刃がセットになっており、今使っているホルダーごと買い替えたいときの候補です。",
+      "sources": [
+        {
+          "brand": "貝印",
+          "excerpt": "貝印 Xfit カミソリ 『3D HEADで肌にフィット』敏感肌用スムーザー搭載 5枚刃 メンズ 髭剃り 本体+替刃8個付 GA0070\nこの商品について\n【肌に合わせて動く3Dの首振りヘッド】Xfitは独自の3D首振り機構を備えています。肌に合わせて自在に動いてくれるので凹凸のある面もしっかりとフィット。頬や顎下など、広い肌面をよく剃る方は特に重宝するでしょう。スムーズな剃り心地を体感ください。\n【2週間ごとに刃を取り替えるスタイルを確立】替刃は、2週間のスパンで定期的に交換することで、肌に優しいシェービングを続けられます。また、使う刃も常に清潔なので衛生的。使い捨てのカミソリのような手軽さと替刃式の機能性を両立したモデルです。\n【手になじむデザイン】人間生活工学を駆使した手になじむデザイン。環境に配慮し、樹脂量を大幅に削減しております。\n敏感肌にも対応する仕様に優れた切れ味を持ちながら、肌への優しさを兼ね備えているのもこだわりです。上部には敏感肌向けにパッチテストをクリアした、セラミドやアロエ、ビタミンE配合のスムーザーを使用。\n【買い替えに適した本体と替刃のセット】本体と替刃をセットでお届け。セットで16週間分お使いいただけます。替刃の付け外しも簡単。カミソリを一式買い換えたいという方に適しています。内容量:本体+替刃8個、原産国 刃:日本 ホルダー(本体):中国、替刃の取り換えの目安は2週間に一回です。\n› もっと見る\nブランド\tKAI\nブレード数\t8\n特徴\t替刃式\n商品の個数\t1\nハンドル材質\tプラスチック\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "貝印 Xfit カミソリ 『3D HEADで肌にフィット』敏感肌用スムーザー搭載 5枚刃 メンズ 髭剃り 本体+替刃8個付 GA0070",
+          "url": "https://www.amazon.co.jp/dp/B07QNJBJTP?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "貝印 axia カミソリ バリューパックスリム 替刃 9個 メンズ 剃刀 ひげそり T字 5枚刃 カイレザー kai razor",
+      "asin": "B07DKH2BX7",
+      "brand": "貝印",
+      "discovery_axis_id": "popular",
+      "image_url": "https://m.media-amazon.com/images/I/71fqCJT5xSL._AC_SL1500_.jpg",
+      "model": "axia",
+      "observed_price": 1445,
+      "product_id": "AMZ-B07DKH2BX7",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 1340,
+      "search_key": "貝印 axia",
+      "selection_reason": "刃体を支えるサスペンションアームと、上下に配置したスムーザーが特徴です。5枚刃でも刃まわりが細めのものを選びたい人は、刃体の形状を見ておくと選びやすくなります。",
+      "sources": [
+        {
+          "brand": "貝印",
+          "excerpt": "貝印 axia カミソリ バリューパックスリム 替刃 9個 メンズ 剃刀 ひげそり T字 5枚刃 カイレザー kai razor\nこの商品について\n【うるおい抜群なダブルスムーザー搭載】上下のダブルスムーザーにより抜群の潤いを実現。よりなめらか、よりやさしい5枚刃システムレザー\n【シルクプロテイン配合スムーザー】刃の上部には、保湿効果の高いシルクプロテイン配合スムーザーを搭載\n【モイストキープスムーザー】刃の下部には水を含むと潤滑性能が上がるモイストキープスムーザーを搭載\n【スリム刃体により剃った毛が詰まりにくい】刃体はスリムなので、剃った毛が詰まりにくいのも魅力です。\n【サスペンションアームで肌負担に配慮】肌への負担を抑えてくれるサスペンションアーム付きで、肌に程よくフィット。商品サイズ (幅×奥行×高さ) :110mm×55mm×200mm、原産国:日本、材質:刃部:ステンレス刃物鋼、スムーザー水溶性樹脂、吸水性樹脂、樹脂部:ABS、TPE、PP(キャップ)、ホルダー:樹脂部:ABS、TPE、ポリアセタール、金属部:ステンレス、亜鉛(銅・ニッケル・クロムメッキ)\n› もっと見る\nブランド\tKAI\nブレード数\t5\nユニット数\t1 個\n特徴\tダブルスムーザー、モイストキープスムーザー、サスペンションアーム\n商品の個数\t1\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "貝印 axia カミソリ バリューパックスリム 替刃 9個 メンズ 剃刀 ひげそり T字 5枚刃 カイレザー kai razor",
+          "url": "https://www.amazon.co.jp/dp/B07DKH2BX7?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "AUGER 5枚刃 カミソリ コンボパック ホルダー+替刃 6個付 (貝印(Kai Corporation) AUGER (オーガー) 髭剃り 替刃交換式 男性 メンズ)",
+      "asin": "B09SPNK73P",
+      "brand": "貝印",
+      "discovery_axis_id": "detail_control",
+      "image_url": "https://m.media-amazon.com/images/I/61vbSWzZc2L._AC_SL1500_.jpg",
+      "model": "AUGER",
+      "observed_price": 1450,
+      "product_id": "AMZ-B09SPNK73P",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p3",
+      "review_count": 689,
+      "search_key": "貝印 AUGER",
+      "selection_reason": "レバー操作でヘッドの角度を変えられます。あご下と頬で本体を持つ角度を調整する機会が多く、手元で先端の向きを変えたい人に向く構造です。",
+      "sources": [
+        {
+          "brand": "貝印",
+          "excerpt": "AUGER 5枚刃 カミソリ コンボパック ホルダー+替刃 6個付 (貝印(Kai Corporation) AUGER (オーガー) 髭剃り 替刃交換式 男性 メンズ)\nこの商品について\n【AUGER　SYSTEM　RAZOR】肌へのやさしいフィッティング、逆剃りもしやすいヘッド角度可変機構、ハンドルのグリップ感や衛生面のケアまでKAI品質が凝固された新システムカミソリが誕生。\n【業界No.1※①の首振り可動域を実現】独立サスペンション＋３D首振りからなるシームレスフィッティングシステムを採用。これまでにないやさしい肌あたりで※②、快適に深剃りすることができます。 ※①2021年8月現在当社調べ ※②当社比\n【世界初※のヘッド角度可変機能】レバーを引くことでヘッドが30゜可動する独自のヘッド角度可変機構により、手を持ち替えることなく逆剃りもしやすくなっております。 ※特許取得済　特許第6900140号\n【安定したホールド感】ハンドル中央部に凸型のエラストマーを配置することでグリップ性能を高め、逆剃りもしやすく安定した保持が可能になります。\n【ヘッド接地防止形状】凸形状を配置することにより、保管時に平置きしてもヘッド部分が床面に接地しないため、刃部を清潔に保てます。\n› もっと見る\nブランド\tKAI\nブレード数\t5\nユニット数\t1 個\n特徴\tAUGER システム カミソリ\n商品の個数\t1\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "AUGER 5枚刃 カミソリ コンボパック ホルダー+替刃 6個付 (貝印(Kai Corporation) AUGER (オーガー) 髭剃り 替刃交換式 男性 メンズ)",
+          "url": "https://www.amazon.co.jp/dp/B09SPNK73P?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ジレット【本体+替刃16個】プロシールド 肌守る最高ジェル搭載 アゴ下密着 剃り残しゼロへ 極薄5枚刃 Gillette カミソリ 剃刀 メンズ【Amazon.co.jp限定】",
+      "asin": "B098W51QFF",
+      "brand": "ジレット",
+      "discovery_axis_id": "detail_control",
+      "image_url": "https://m.media-amazon.com/images/I/81YQa7xO90L._AC_SL1500_.jpg",
+      "model": "プロシールド",
+      "observed_price": 6480,
+      "product_id": "AMZ-B098W51QFF",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 1254,
+      "search_key": "ジレット プロシールド",
+      "selection_reason": "通常の5枚刃とは別にピンポイントトリマーを備えています。広い頬を剃る部分と、鼻のすぐ下や輪郭の細いラインを整える部分を使い分けたいときの候補です。",
+      "sources": [
+        {
+          "brand": "ジレット",
+          "excerpt": "ジレット【本体+替刃16個】プロシールド 肌守る最高ジェル搭載 アゴ下密着 剃り残しゼロへ 極薄5枚刃 Gillette カミソリ 剃刀 メンズ【Amazon.co.jp限定】\nこの商品について\nジレット5枚刃カミソリ プレミアムモデル・深剃り+やさしさタイプ 【本体+替刃16個付】 最大20日間*深剃りできる長持ち刃。20日間切れ味長続き。 *1日1回のシェービング\nW潤滑ジェルスムーサー カミソリの刃があたる前にコーティングして、肌を守る。\nフレックスボール 凹凸に密着し剃り残しゼロへ。\n極薄5枚刃カミソリ 極薄刃で肌へのひっかかりを最小化。\nジレット独自の+1ピンポイントトリマー\nこちらの商品はAmazonにより、販売・配送された商品のみが保証の対象です\n› もっと見る\nブランド\tGillette\nブレード数\t5\n製品の推奨用途\tシェービング\nユニット数\t1.0 個\n商品の個数\t1\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ジレット【本体+替刃16個】プロシールド 肌守る最高ジェル搭載 アゴ下密着 剃り残しゼロへ 極薄5枚刃 Gillette カミソリ 剃刀 メンズ【Amazon.co.jp限定】",
+          "url": "https://www.amazon.co.jp/dp/B098W51QFF?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ジレット【本体+替刃4個 スタンド付】ラボ 角質除去バー搭載 深剃りとやさしさの両立 極薄5枚刃 替刃長持ち Gillette カミソリ 剃刀 メンズ【Amazon.co.jp限定】",
+      "asin": "B0BVST4RYT",
+      "brand": "ジレット",
+      "discovery_axis_id": "kit_contents",
+      "image_url": "https://m.media-amazon.com/images/I/71L3vuqRAlL._AC_SL1500_.jpg",
+      "model": "ジレットラボ",
+      "observed_price": 3429,
+      "product_id": "AMZ-B0BVST4RYT",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 1377,
+      "search_key": "ジレット ジレットラボ",
+      "selection_reason": "本体と替刃に加えてスタンドが付くセットです。使い終えた後に横に置く場所を取らず、洗面台で立てて収納したい人はスタンドの置き場所を決めてから選べます。",
+      "sources": [
+        {
+          "brand": "ジレット",
+          "excerpt": "ジレット【本体+替刃4個 スタンド付】ラボ 角質除去バー搭載 深剃りとやさしさの両立 極薄5枚刃 替刃長持ち Gillette カミソリ 剃刀 メンズ【Amazon.co.jp限定】\nこの商品について\n新しいジレットラボは、角質除去バー搭載でシェービングと角質除去を1度で素早く、簡単にシェービングを次の次元に。 新次元のシェービングで、ツルスベな肌へ。 替刃１個＝１カ月での交換がおすすめです。\n角質除去カミソリ ヒゲを剃る前に、汚れや皮膚の古い角質を取り除く\nカミソリスタンドは、刃を清潔に保ち、乾燥させ、使いやすくします。\n2Dフレックスディスクで顔の凹凸にフィットし、快適な剃り心地へ。\n剃り残しの原因の一つである埋もれたヒゲ。Gillette Labsの角質除去テクノロジーはヒゲを剃る際に古い角質を取り除き、埋もれたヒゲを持ち上げて深剃りすること可能にします。\n› もっと見る\nブランド\tGillette\nブレード数\t5\n製品の推奨用途\tシェービング\nユニット数\t1.0 個\n商品の個数\t1\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ジレット【本体+替刃4個 スタンド付】ラボ 角質除去バー搭載 深剃りとやさしさの両立 極薄5枚刃 替刃長持ち Gillette カミソリ 剃刀 メンズ【Amazon.co.jp限定】",
+          "url": "https://www.amazon.co.jp/dp/B0BVST4RYT?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Schick(シック) ハイドロ5プレミアム 敏感肌用 5枚刃 ホルダー(刃付き+替刃15コ入) 髭剃り カミソリ",
+      "asin": "B09F2H1Y9H",
+      "brand": "シック",
+      "discovery_axis_id": "kit_contents",
+      "image_url": "https://m.media-amazon.com/images/I/51gXHkuGGsL._AC_.jpg",
+      "model": "ハイドロ5 プレミアム 敏感肌用",
+      "observed_price": 4900,
+      "product_id": "AMZ-B09F2H1Y9H",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p6",
-      "search_key": "互換 替刃 5枚刃 メンズ カミソリ 髭剃り フュージョン プロ",
-      "selection_score": 0.325,
-      "selected_variant": "敏感肌用バリューパック・刃8個・1セット"
+      "review_count": 1130,
+      "search_key": "シック ハイドロ5 プレミアム 敏感肌用",
+      "selection_reason": "本体と複数の替刃を一緒に買えるセットです。ヘッドはコンパクトと案内されています。刃だけのパッケージもあるので、本体を買い替える場合はホルダー入りの表示を確認します。",
+      "sources": [
+        {
+          "brand": "シック",
+          "excerpt": "Schick(シック) ハイドロ5プレミアム 敏感肌用 5枚刃 ホルダー(刃付き+替刃15コ入) 髭剃り カミソリ\nこの商品について\nスキンガード付5枚刃で、滑らかな剃り味\n濃密ジェル搭載のスムーサーで、肌への摩擦軽減\nコンパクトヘッドで細かい部分も簡単ケア\n本体(刃付き)＋替刃16個付\n› もっと見る\nブランド\tSchick(シック)\nブレード数\t5\nユニット数\t16 本\n特徴\tコンパクト\n商品の個数\t1\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Schick(シック) ハイドロ5プレミアム 敏感肌用 5枚刃 ホルダー(刃付き+替刃15コ入) 髭剃り カミソリ",
+          "url": "https://www.amazon.co.jp/dp/B09F2H1Y9H?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07QNJBJTP",
+            "reason": "3D首振り機構で、ヘッドの向きが肌の面に合わせて変わります。本体と交換用の刃がセットになっており、今使っているホルダーごと買い替えたいときの候補です。"
+          },
+          {
+            "anchor": null,
+            "asin": "B07DKH2BX7",
+            "reason": "刃体を支えるサスペンションアームと、上下に配置したスムーザーが特徴です。5枚刃でも刃まわりが細めのものを選びたい人は、刃体の形状を見ておくと選びやすくなります。"
+          }
+        ]
+      },
+      {
+        "axis_id": "detail_control",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09SPNK73P",
+            "reason": "レバー操作でヘッドの角度を変えられます。あご下と頬で本体を持つ角度を調整する機会が多く、手元で先端の向きを変えたい人に向く構造です。"
+          },
+          {
+            "anchor": null,
+            "asin": "B098W51QFF",
+            "reason": "通常の5枚刃とは別にピンポイントトリマーを備えています。広い頬を剃る部分と、鼻のすぐ下や輪郭の細いラインを整える部分を使い分けたいときの候補です。"
+          }
+        ]
+      },
+      {
+        "axis_id": "kit_contents",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0BVST4RYT",
+            "reason": "本体と替刃に加えてスタンドが付くセットです。使い終えた後に横に置く場所を取らず、洗面台で立てて収納したい人はスタンドの置き場所を決めてから選べます。"
+          },
+          {
+            "anchor": null,
+            "asin": "B09F2H1Y9H",
+            "reason": "本体と複数の替刃を一緒に買えるセットです。ヘッドはコンパクトと案内されています。刃だけのパッケージもあるので、本体を買い替える場合はホルダー入りの表示を確認します。"
+          }
+        ]
+      }
+    ],
+    "brand_count": 3,
+    "candidate_count": 7,
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "manual-cartridge-razors-comparison"
 }

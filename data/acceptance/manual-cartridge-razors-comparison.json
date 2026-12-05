@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3e69d339d88d4fa2963fd29aa6a70326162dacc25c184bacb356aa8547b132d7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24982,
+    "member_binding_revision": 4,
+    "output_tokens": 1138,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 252,
+    "reused_product_qa": true,
+    "session_id": "01a24434-76b6-7663-a120-0ac013246913",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0b40826083f5ba34a9700e165e43b47e9b5f641bc13ea6225886fda3d77b067b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【肌に合わせて動く3Dの首振りヘッド】Xfitは独自の3D首振り機構を備えています。"
+          }
+        ],
+        "reason": "掲載タイトルはXfit GA0070の本体と替刃のセットを示す。掲載説明には3D首振りヘッドがあり、定番候補として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【うるおい抜群なダブルスムーザー搭載】上下のダブルスムーザーにより抜群の潤いを実現。"
+          }
+        ],
+        "reason": "掲載タイトルはaxiaの5枚刃カミソリを示し、掲載説明は上下のスムーザーとサスペンションアームを示す。替刃9個という表記だけで替刃単体とは判断しない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detail_control",
+            "quote": "レバーを引くことでヘッドが30゜可動する独自のヘッド角度可変機構"
+          }
+        ],
+        "reason": "掲載タイトルはAUGERのホルダーと替刃のセットを示す。掲載説明にレバーによるヘッド角度変更が明記され、担当グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detail_control",
+            "quote": "ジレット独自の+1ピンポイントトリマー"
+          }
+        ],
+        "reason": "掲載タイトルはプロシールドの本体セットを示す。掲載説明にピンポイントトリマーが明記され、細部向けの紹介ができる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kit_contents",
+            "quote": "ジレット【本体+替刃4個 スタンド付】ラボ 角質除去バー搭載"
+          }
+        ],
+        "reason": "掲載タイトルはジレットラボの本体・替刃・スタンドのセットを示す。プロシールドとは異なり、掲載説明に角質除去バーも明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kit_contents",
+            "quote": "ハイドロ5プレミアム 敏感肌用 5枚刃 ホルダー(刃付き+替刃15コ入)"
+          }
+        ],
+        "reason": "掲載タイトルはハイドロ5プレミアム敏感肌用のホルダー入りセットを示し、付属品の切り口に合う。替刃数はタイトルと説明で食い違うため、記事で正確な個数を断定する際は注意が必要。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はXfit、axia、AUGER、プロシールド、ジレットラボ、ハイドロ5プレミアム敏感肌用として識別でき、各掲載情報に担当グループで紹介できる事実がある。p4とp5は同じブランドだが、掲載資料は異なる製品系列と機能を示している。記事は未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
