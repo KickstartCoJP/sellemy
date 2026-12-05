@@ -4,148 +4,398 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "object_compatibility",
+      "id": "popular",
       "keywords": [
-        "眼鏡",
-        "金属小物",
-        "対象外の素材",
-        "接着部分"
+        "人気・定番"
       ],
-      "label": "洗える物と対象外の素材・構造"
+      "label": "人気・定番"
     },
     {
-      "id": "tank_dimensions",
+      "id": "price_lower",
       "keywords": [
-        "槽内寸",
-        "最大水位",
-        "使用水量",
-        "付属かご"
+        "候補の中で価格を抑えたいとき"
       ],
-      "label": "洗浄槽の内寸と給水量"
+      "label": "候補の中で価格を抑えたいとき"
     },
     {
-      "id": "cycle_and_drainage",
+      "id": "price_higher",
       "keywords": [
-        "タイマー",
-        "連続使用条件",
-        "槽の取り外し",
-        "排水方法"
+        "候補の中で予算に余裕があるとき"
       ],
-      "label": "運転時間と給排水の方法"
+      "label": "候補の中で予算に余裕があるとき"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/home-ultrasonic-cleaners/home-ultrasonic-cleaners.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "22cead0a99d405d456c11cf51f77c292e466007f96618b673f64a4ff24ca6255",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23187,
+      "member_binding_revision": 4,
+      "output_tokens": 1348,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 460,
+      "session_id": "01a24437-8532-7a01-bd38-17d220166b67",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "ツインバードの型番EC-4518W。メーカー資料に「MAXライン 600 ml」「洗浄かご内寸法」「付属品 洗浄カゴ」とあり、家庭での置き方を含めて紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "シチズンの型番SWS510。メーカー資料にカウントダウン表示と「タイマー 5段階」があり、操作に着目して紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_lower",
+              "quote": "observed_price: 4980; candidate_price_source: amazon_jp_listing; candidate_price_observed_at: 2026-12-05T03:18:33.256318+00:00"
+            }
+          ],
+          "reason": "ツインバードの型番EC-4548W。メーカー資料に「約330 ml ( MAXライン )」とタッチ式のON/OFF操作がある。候補内の観測価格は4,980円。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_lower",
+              "quote": "observed_price: 5579; candidate_price_source: amazon_jp_listing; candidate_price_observed_at: 2026-12-05T03:18:33.256318+00:00"
+            }
+          ],
+          "reason": "LifeBasisの型番CDS-100。メーカー資料に「20 oz (600 ML) capacity」「White JP Plug」とある。候補内の観測価格は5,579円。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_higher",
+              "quote": "observed_price: 6780; candidate_price_source: amazon_jp_listing; candidate_price_observed_at: 2026-12-05T03:18:33.256318+00:00"
+            }
+          ],
+          "reason": "サンワダイレクトの型番200-CD037。メーカー取扱説明書に洗浄槽を取り外せることと「上限基準線／600ml」がある。候補内の観測価格は6,780円。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_higher",
+              "quote": "observed_price: 7964; candidate_price_source: amazon_jp_listing; candidate_price_observed_at: 2026-12-05T03:18:33.256318+00:00"
+            }
+          ],
+          "reason": "シチズンの型番SWT710。メーカー資料に洗浄槽内寸法と「上限基準線：約650ml」がある。候補内の観測価格は7,964円。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠のみの審査。6商品はいずれも家庭用超音波洗浄器で、型番と取得済み資料から識別できる。p1とp3、p2とp6はそれぞれ異なる型番であり、同一品の色・数量違いと示す根拠はない。価格別の4商品には同日時点のAmazon観測価格があり、各商品を紹介するための事実もある。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ツインバード EC-4548W",
+      "amazon_title": "ツインバード 超音波洗浄器 600ml アクセサリーホルダー付 メガネ アクセサリー 時計 プラモデル 指輪 入れ歯 ホワイト 白 EC-4518W",
+      "asin": "B000LUKM5M",
+      "brand": "ツインバード",
+      "candidate_price_observed_at": "2026-12-05T03:18:33.256318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/510HIxO5fJL._AC_UL320_.jpg",
+      "model": "EC-4518W",
+      "observed_price": 5629,
+      "product_id": "AMZ-B000LUKM5M",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p1",
+      "review_count": 2119,
+      "search_key": "ツインバード 超音波洗浄器 600ml アクセサリーホルダー付 メガネ アクセ",
+      "selection_reason": "上限600mL、付属かごの内寸で置き方を判断できる家庭向け。",
+      "sources": [
+        {
+          "brand": "ツインバード",
+          "excerpt": "商品コード : EC-4518W。洗浄槽容積 725 ml ( MAXライン 600 ml )。洗浄かご内寸法 [ W x D x H ] 約 150 × 80 × 45 mm。付属品 洗浄カゴ。宝石の付いた宝飾類の洗浄には適しておりません。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ツインバード 超音波洗浄器 EC-4518W",
+          "url": "https://store.twinbird.jp/products/ec4518",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "CITIZEN 超音波洗浄器 SWS510 42KHzの強力洗浄 約600ml大容量 過熱防止機能 サーモスタット搭載の安全設計 ５段階タイマー機能",
+      "asin": "B07FMN7PPX",
+      "brand": "シチズン",
+      "candidate_price_observed_at": null,
+      "candidate_price_source": null,
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61JOzwtO4eL._AC_UL320_.jpg",
+      "model": "SWS510",
+      "observed_price": null,
+      "product_id": "AMZ-B07FMN7PPX",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 279,
+      "search_key": "シチズン CITIZEN 超音波洗浄器 SWS510 42KHzの強力洗浄",
+      "selection_reason": "家庭用、5段階と残時間表示を備える。",
+      "sources": [
+        {
+          "brand": "シチズン",
+          "excerpt": "型式 SWS510。タイマーはカウントダウン表示で、残りの洗浄時間がひと目で分かります。タイマー 5段階（300秒、240秒、180秒、120秒、60秒）。時計バンド洗浄ホルダー、洗浄カゴを付属。洗浄できないもの：腕時計本体（防水型を含む）。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "シチズン 超音波洗浄器 SWS510",
+          "url": "https://www.citizen-systems.co.jp/health/products/sws510.html",
+          "verified": true
+        },
+        {
+          "brand": "シチズン",
+          "excerpt": "SWS510 在庫あり",
+          "http_status": 200,
+          "source_type": "retailer",
+          "title": "ケーズデンキ シチズン・システムズ 超音波洗浄器 SWS510",
+          "url": "https://www.ksdenki.com/shop/g/g4562191602433/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ツインバード 超音波洗浄器 メガネクリーナー 眼鏡クリーナー メガネ洗浄機 眼鏡洗浄機 アクセサリー 洗浄 コンパクト ホワイト EC-4548W",
       "asin": "B01BD8K39A",
       "brand": "ツインバード",
+      "candidate_price_observed_at": "2026-12-05T03:18:33.256318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61QKr-XiPvL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cycle_and_drainage",
-        "object_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B01BD8K39A",
-      "ref": "p1",
-      "search_key": "超音波洗浄機 小型家庭用・5 段階タイマー搭載・400ml 大容",
-      "selection_score": 0.685,
+      "image_url": "https://m.media-amazon.com/images/I/61QKr-XiPvL._AC_UL320_.jpg",
       "model": "EC-4548W",
-      "selected_variant": "ホワイト・本体1台、アクセサリーホルダー付き"
+      "observed_price": 4980,
+      "product_id": "AMZ-B01BD8K39A",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 2119,
+      "search_key": "ツインバード 超音波洗浄器 メガネクリーナー 眼鏡クリーナー メガネ洗浄機 眼",
+      "selection_reason": "候補内の当日Amazon価格帯が低い家庭用、使用上限330mL。",
+      "sources": [
+        {
+          "brand": "ツインバード",
+          "excerpt": "商品コード : EC-4548W。タイマー 約 3 分間 オートオフ。洗浄漕容積 約450 ml、約330 ml ( MAXライン )。タッチ式スイッチで ON/OFFだけのかんたん操作。水と中性洗剤を入れてスイッチをONにするだけ。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ツインバード 超音波洗浄器 EC-4548W",
+          "url": "https://store.twinbird.jp/products/ec4548",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "シチズン SWT710",
+      "amazon_title": "LifeBasis 超音波洗浄機 600ml 強い振動子で強力洗浄 改善仕様 42,000Hz メガネ洗浄機 5段階タイマー搭載 超音波洗浄器 CDS-100 卓上クリーナー 時計 宝石 日用小物 精密部品洗浄機 タッチパネル採用",
+      "asin": "B07BBK51BL",
+      "brand": "LifeBasis",
+      "candidate_price_observed_at": "2026-12-05T03:18:33.256318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61B+AfsytxL._AC_UL320_.jpg",
+      "model": "CDS-100",
+      "observed_price": 5579,
+      "product_id": "AMZ-B07BBK51BL",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p4",
+      "review_count": 3567,
+      "search_key": "LifeBasis 超音波洗浄機 600ml 強い振動子で強力洗浄 改善仕様 42",
+      "selection_reason": "候補内の当日Amazon価格帯が低い、600mL、JPプラグ仕様がある。",
+      "sources": [
+        {
+          "brand": "LifeBasis",
+          "excerpt": "LifeBasis CDS-100 digital ultrasonic cleaner comes with touch button. 20 oz (600 ML) capacity. Removable power cord. Do not clean glasses/sunglasses with protective film. White JP Plug.",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "LifeBasis 超音波洗浄機 CDS-100",
+          "url": "https://lifebasis.com/products/life-basis-ultrasonic-jewelry-cleaner-600ml-with-touch-button-for-eyeglasses-retainer-watches-dentures-rings-coins",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "サンワダイレクト 超音波洗浄機 分離式 ＜給水簡単＞750ml タイマー機能 プラモデル 腕時計 メガネ 入れ歯 アクセサリー 200-CD037",
+      "asin": "B07G8QM8KG",
+      "brand": "サンワサプライ",
+      "candidate_price_observed_at": "2026-12-05T03:18:33.256318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51LCfqsVYTL._AC_UL320_.jpg",
+      "model": "200-CD037",
+      "observed_price": 6780,
+      "product_id": "AMZ-B07G8QM8KG",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p5",
+      "review_count": 1582,
+      "search_key": "サンワサプライ サンワダイレクト 超音波洗浄機 分離式 ＜給水簡単＞750ml",
+      "selection_reason": "候補内の当日Amazon価格帯が高い、600mL上限の脱着槽。",
+      "sources": [
+        {
+          "brand": "サンワサプライ",
+          "excerpt": "型番 200-CD037。洗浄槽の取外しができるので、水の交換がお手軽にできます。洗浄槽容積 約750ml（上限基準線／600ml）。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "サンワダイレクト 超音波洗浄機 200-CD037",
+          "url": "https://direct.sanwa.co.jp/contents/torisetsu/200-CD037_m.pdf",
+          "verified": true
+        },
+        {
+          "brand": "サンワサプライ",
+          "excerpt": "洗浄槽容積：約750ml（上限基準線/600ml）。洗浄槽内寸：約W150×D125×H45mm（最大幅）。洗浄槽に水を入れてから使用してください。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "サンワダイレクト 200-CD037 製品仕様",
+          "url": "https://direct.sanwa.co.jp/disp/CCtViewCartPrintGoodsInfo.jsp?gn=103137",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "シチズン 超音波洗浄器 SWT710 2つの振動子で強力洗浄 約800ml大容量 過熱防止機能 サーモスタット搭載の安全設計 ５段階タイマー機能",
       "asin": "B01835WAB0",
       "brand": "シチズン",
+      "candidate_price_observed_at": "2026-12-05T03:18:33.256318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51N+w29aeiL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "cycle_and_drainage"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B01835WAB0",
-      "ref": "p2",
-      "search_key": "超音波洗浄機 2L 40kHz 60W 20〜80℃加熱 0〜3",
-      "selection_score": 0.325,
+      "image_url": "https://m.media-amazon.com/images/I/51N+w29aeiL._AC_UL320_.jpg",
       "model": "SWT710",
-      "selected_variant": "ピュアホワイト・本体1台、カゴ・時計バンドホルダー付き"
-    },
-    {
-      "amazon_title": "ドリテック らくらく洗イッパー UC-508WT",
-      "asin": "B0DKFJ436D",
-      "brand": "ドリテック",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61vCikLGDNL._SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0DKFJ436D",
-      "ref": "p3",
-      "search_key": "超音波洗浄機 Rimsge メガネクリーナー メガネ洗浄機 超軽",
-      "selection_score": 0.325,
-      "model": "UC-508WT / JAN4536117046755",
-      "selected_variant": "ホワイト・本体1台・専用ACアダプター/ホルダー付"
-    },
-    {
-      "amazon_title": "ケンコー KHB-201UC",
-      "asin": "B0C5C23NRQ",
-      "brand": "ケンコー",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51Yyyf7DoqL._SL1417_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0C5C23NRQ",
-      "ref": "p4",
-      "search_key": "超音波洗浄機 50000Hz 高周波振動 メガネ洗浄機 メガネク",
-      "selection_score": 0.325,
-      "model": "KHB-201UC / JAN4961607144084",
-      "selected_variant": "ホワイト・本体1台・洗浄カゴ/時計バンドホルダー付"
-    },
-    {
-      "amazon_title": "サンワダイレクト 200-CD037",
-      "asin": "B07G8QM8KG",
-      "brand": "サンワダイレクト",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51LCfqsVYTL._SL1280_.jpg",
-      "matched_comparison_axes": [
-        "cycle_and_drainage",
-        "object_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B07G8QM8KG",
-      "ref": "p5",
-      "search_key": "超音波洗浄機 メガネ洗浄機 80000Hz高頻度 5段階タイマー",
-      "selection_score": 0.325,
-      "model": "200-CD037",
-      "selected_variant": "分離式本体1台、カゴ・ホルダー付き"
-    },
-    {
-      "amazon_title": "オーム電機 SEN-U210R",
-      "asin": "B0BV5LGZMG",
-      "brand": "オーム電機",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/4155Sq8D5-L._SL1000_.jpg",
-      "matched_comparison_axes": [
-        "cycle_and_drainage",
-        "object_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0BV5LGZMG",
+      "observed_price": 7964,
+      "product_id": "AMZ-B01835WAB0",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "超音波洗浄器 強力洗浄 73800Hz高頻度 眼鏡洗浄 アクセサ",
-      "selection_score": 0.325,
-      "model": "SEN-U210R / 08-3871",
-      "selected_variant": "500mL槽・本体1台、洗浄かご・腕時計ホルダー付属"
+      "review_count": 3860,
+      "search_key": "シチズン 超音波洗浄器 SWT710 2つの振動子で強力洗浄 約800ml",
+      "selection_reason": "候補内の当日Amazon価格帯が高い家庭用、使用上限650mL。",
+      "sources": [
+        {
+          "brand": "シチズン",
+          "excerpt": "型式 SWT710。操作部分はタッチパネル。洗浄槽内寸法 約180（幅）×87（奥行）×58（高さ）mm。洗浄槽容積 約800ml、上限基準線：約650ml。洗浄できないもの：偏光レンズ付のメガネやサングラス。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "シチズン 超音波洗浄器 SWT710",
+          "url": "https://www.citizen-systems.co.jp/health/products/swt710.html",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "cycle_and_drainage",
-      "object_compatibility"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B000LUKM5M",
+            "reason": "上限600mL、付属かごの内寸で置き方を判断できる家庭向け。"
+          },
+          {
+            "anchor": null,
+            "asin": "B07FMN7PPX",
+            "reason": "家庭用、5段階と残時間表示を備える。"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_lower",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T03:18:33.256318+00:00",
+              "observed_price": 4980,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B01BD8K39A",
+            "reason": "候補内の当日Amazon価格帯が低い家庭用、使用上限330mL。"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T03:18:33.256318+00:00",
+              "observed_price": 5579,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B07BBK51BL",
+            "reason": "候補内の当日Amazon価格帯が低い、600mL、JPプラグ仕様がある。"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_higher",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T03:18:33.256318+00:00",
+              "observed_price": 6780,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B07G8QM8KG",
+            "reason": "候補内の当日Amazon価格帯が高い、600mL上限の脱着槽。"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T03:18:33.256318+00:00",
+              "observed_price": 7964,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B01835WAB0",
+            "reason": "候補内の当日Amazon価格帯が高い家庭用、使用上限650mL。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 89,
+    "comparison_axes_covered": [
+      "price_lower",
+      "price_higher"
+    ],
+    "grouping_mode": "price",
+    "method": "coo_direct_six_from_candidate_pool"
   },
   "slug": "home-ultrasonic-cleaners"
 }
