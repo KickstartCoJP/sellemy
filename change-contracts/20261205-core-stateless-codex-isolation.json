@@ -1,0 +1,32 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-CODEX-ENV-ISOLATION-20261205",
+  "instruction_ref": "CTO-CODEX-ENV-ISOLATION-20261205-sellemy-ops",
+  "instruction": "Isolate existing Core stateless Planner/Writer/Reviewer invocations; preserve account, model, effort, workflow and usage. Persistent Designer, Purpose and Short are explicitly outside this partial release pending coordinated cutover.",
+  "implementer": "sellemy-ops",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "AI運用ルール",
+    "Sellemy事業正本",
+    "CTO delivery 2026-12-05"
+  ],
+  "allowed_paths": [
+    "pipeline/core_codex_environment.py",
+    "pipeline/codex_provider.py",
+    "pipeline/independent_quality_gate.py",
+    "pipeline/eyecatch_visual_qa.py",
+    "pipeline/writer_session_ab.py",
+    "tests/test_core_codex_environment.py",
+    "change-contracts/20261205-core-stateless-codex-isolation.json"
+  ],
+  "preserved_rules": [
+    "Existing account auth reference only; no credentials copied",
+    "Existing Core models, effort and article output schema",
+    "No production Job, task or persistent-session mutation",
+    "Preserve approved Purpose #434 and all existing Designer/Short routes",
+    "No Codex use for development"
+  ],
+  "acceptance_tests": [
+    "tests/test_core_codex_environment.py"
+  ]
+}

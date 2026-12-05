@@ -8,6 +8,7 @@ import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from core_codex_environment import prepare, command_with_policy, CodexEnvironmentError, REVIEWER, WRITER
 
 from codex_provider import _strict_schema, _usage
 from growth_recovery import job_dir, read_artifact
@@ -28,7 +29,7 @@ def _fresh(topic: dict, evidence: dict, previous: dict | None, feedback: dict | 
     brief = ROOT / '.runtime' / 'sellemy-codex' / 'brief.md'
     prompt = (
         'Fresh-session AB variant. This is evaluation only; do not edit files or publish. '
-        f'Read {canon} and {brief}, then execute the Writer task.\n\n' + base
+        'Use the supplied canon and Brief, then execute the Writer task.\nCANON_BRIDGE:\n' + canon.read_text(encoding='utf-8') + '\nBRIEF:\n' + brief.read_text(encoding='utf-8') + '\nTASK:\n' + base
     )
     with tempfile.TemporaryDirectory(prefix='sellemy-writer-ab-') as tmp:
         tmp = Path(tmp); schema_path = tmp / 'schema.json'; output = tmp / 'response.json'
@@ -37,7 +38,8 @@ def _fresh(topic: dict, evidence: dict, previous: dict | None, feedback: dict | 
                 '--cd', str(ROOT), '--model', model, '--config', f'model_reasoning_effort={effort}', '--output-schema', str(schema_path),
                 '--output-last-message', str(output), '-']
         started = time.monotonic()
-        completed = subprocess.run(args, input=prompt, text=True, capture_output=True, timeout=900, check=False)
+        _, env, policy = prepare(WRITER)
+        completed = subprocess.run(command_with_policy(args,policy), input=prompt, text=True, capture_output=True, timeout=900, check=False, env=env)
         duration_ms = int((time.monotonic() - started) * 1000)
         if completed.returncode:
             raise RuntimeError((completed.stderr or completed.stdout)[-1000:])
