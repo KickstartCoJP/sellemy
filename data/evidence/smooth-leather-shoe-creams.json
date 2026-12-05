@@ -4,153 +4,427 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "leather_compatibility",
+      "id": "popular",
       "keywords": [
-        "スムースレザー",
-        "起毛革の使用可否",
-        "特殊加工の注意"
+        "人気"
       ],
-      "label": "使える革と対象外の加工"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "color_finish",
+      "id": "black_care",
       "keywords": [
-        "無色",
-        "補色",
-        "ツヤの用途表示"
+        "black",
+        "ブラック"
       ],
-      "label": "色の選び方と仕上がりの表示"
+      "label": "黒いスムース革の手入れ"
     },
     {
-      "id": "application_care",
+      "id": "spread_for_polish",
       "keywords": [
-        "塗布用具",
-        "乾燥の指示",
-        "余分なクリームの除去"
+        "乳化性",
+        "布"
       ],
-      "label": "塗布量と磨き上げの手順"
+      "label": "布で薄く伸ばす日常の磨き方"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/smooth-leather-shoe-creams/smooth-leather-shoe-creams.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "2cb03075152e8b88a4bafc453bbd7e233ab46591aba142a9876cbc85601fb701",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23932,
+      "member_binding_revision": 4,
+      "output_tokens": 1160,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 217,
+      "session_id": "01a24433-7009-72a2-af7b-2bdd51d8d369",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ASIN B076HKMQXK Customer Reviews 4.4 4.4 out of 5 stars (2,892)"
+            }
+          ],
+          "reason": "コロニルの1909シュプリームクリームデラックス。メーカー資料が「対象素材：スムースレザー」と明記し、革靴向けの定番候補として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ゼリー状のソフトタイプの皮革用栄養クリーム。用途：スムースレザー（表革）の靴、パンプス、ブーツなど。カラー：無色。"
+            }
+          ],
+          "reason": "M.モゥブレィのデリケートクリーム。メーカー資料が「スムースレザー（表革）の靴、パンプス、ブーツなど」を用途として示す。Amazon抜粋中の別ASINは対象商品の仕様根拠に使わない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "black_care",
+              "quote": "Saphir Creme Surfine Cream Shoe Polish Black 50ml"
+            }
+          ],
+          "reason": "サフィールの黒色靴クリーム。掲載タイトルが黒色50mlを示し、メーカー資料はツヤ革用と明記する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "black_care",
+              "quote": "[DABLOCKS] 鞋霜 乳化性 鞋油 皮鞋 45g 日本製造 (黑色)。產品 # B0BTYFJ12K"
+            }
+          ],
+          "reason": "DABLOCKSの黒色乳化性靴クリーム。別の掲載資料が対象ASINと黒色45gを結び付けている。Amazon抜粋中の別ASINは対象商品の仕様根拠に使わない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "spread_for_polish",
+              "quote": "ツヤ革靴専用クリーム。レザーローションで汚れを落とし、シュークリームを布で薄く伸ばしながら塗ってください。"
+            }
+          ],
+          "reason": "コロンブスのブートブラックシルバーラインシュークリーム。メーカー資料がツヤ革靴用で、布で薄く伸ばす使い方を明記する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "spread_for_polish",
+              "quote": "プレミアムシュークリーム。スムースレザー用。"
+            }
+          ],
+          "reason": "DASCOのプレミアムシュークリーム。正規代理店資料がスムースレザー用と示し、日常の革靴磨きの紹介切り口に適合する。布を使う具体的な方法は、この資料だけでは断定しない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品はいずれも革靴用クリームとして識別でき、割り当てられた3つの紹介切り口に各2商品が適合する。別商品の重複を示す証拠はない。p2とp4のAmazon抜粋には対象ASINと異なるASINが含まれるため、記事で当該抜粋から対象商品の仕様を断定しないこと。記事は未提出のため、記事固有の判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "M.モゥブレィ キズ補修・補色用クリーム 革靴/小物/コバ 調色可 セルフケア 傷隠し レザーコンシーラー",
-      "asin": "B07FCXT25M",
-      "brand": "M.MOWBRAY",
+      "amazon_title": "Colonil 1909 Supreme Cream Deluxe Colorless 3.4 fl oz (100 ml)",
+      "asin": "B076HKMQXK",
+      "brand": "コロニル",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81dp-SLK8uL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "color_finish",
-        "leather_compatibility"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B07FCXT25M",
+      "image_url": "https://m.media-amazon.com/images/I/71p-nGcJYhL._AC_SL1500_.jpg",
+      "observed_price": 1700,
+      "product_id": "AMZ-B076HKMQXK",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p1",
-      "search_key": "レザー 補修クリーム 靴クリーム キズ補修 革専用 靴磨き 保湿",
-      "selection_score": 0.66,
-      "selected_variant": [
-        "15ml",
-        "ネイビーブルー"
+      "review_count": 2892,
+      "search_key": "コロニル Colonil 1909 Supreme Cream Delux",
+      "selection_reason": "Colorless 100ml。スムース革靴やバッグ向け。",
+      "sources": [
+        {
+          "brand": "コロニル",
+          "excerpt": "Colonil 1909 Supreme Cream Deluxe Colorless 3.4 fl oz (100 ml)\nPackage Weight: 0.26 lbs (0.12 kg) Target Gender: Unisex Age: Adult Color: Clear › See more product details\nASIN B076HKMQXK Customer Reviews 4.4 4.4 out of 5 stars (2,892) 4.4 out of 5 stars Amazon Bestseller #1,345 in Clothing, Shoes & Jewelry ( See Top 100 in Clothing, Shoes & Jewelry ) #13 in Shoe Protective Treatments Date First Available January 22, 2023\nPackage Dimensions ‎8.6 x 7.5 x 3.9 cm; 120 g Special Features ‎Moisturizes Skin Type ‎Normal skin Item Form ‎Cream Target Gender ‎Unisex Color Name ‎transparent Size Name ‎100ミリリットル (x 1)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Colonil 1909 Supreme Cream Deluxe Colorless 3.4 fl oz (100 ml)",
+          "url": "https://www.amazon.co.jp/dp/B076HKMQXK?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "コロニル",
+          "excerpt": "靴やバッグ、革小物にも幅広くご使用いただけます。対象素材：スムースレザー。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "1909シュプリームクリームデラックス 100ml",
+          "url": "https://www.collonil.jp/products/1909-supreme-creme-deluxe?variant=53128256782703",
+          "verified": true
+        }
       ]
     },
     {
-      "amazon_title": "ガラスレザー ツヤ出し 簡単お手入れ ローファー 学生靴 就活 無色 ガラスレザークリーム",
-      "asin": "B0F8MXXC61",
-      "brand": "M.MOWBRAY",
+      "amazon_title": "M Mowbray Nutrition and Protection Cream for Leather Accessories, Compatible with Soft Leather, Delicate Cream, Emulsifier, Stain Resistant, Also for Tanned Leather",
+      "asin": "B002A7L8OS",
+      "brand": "M.モゥブレィ",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/613LtFqykiL._AC_SL1184_.jpg",
-      "matched_comparison_axes": [
-        "color_finish"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0F8MXXC61",
+      "image_url": "https://m.media-amazon.com/images/I/61lRkJxpqiL._AC_SL1261_.jpg",
+      "observed_price": 1200,
+      "product_id": "AMZ-B002A7L8OS",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "ガラスレザー ツヤ出し 簡単お手入れ ローファー 学生靴 就活",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "color": "無色",
-        "size": "N/A: 容器外寸は比較対象外。選択色・内容量で商品を識別"
-      }
+      "review_count": 7567,
+      "search_key": "M.モゥブレィ M Mowbray Nutrition and Protecti",
+      "selection_reason": "ゼリー状・無色。ソフトな表革の靴にも対応。",
+      "sources": [
+        {
+          "brand": "M.モゥブレィ",
+          "excerpt": "M Mowbray Nutrition and Protection Cream for Leather Accessories, Compatible with Soft Leather, Delicate Cream, Emulsifier, Stain Resistant, Also for Tanned Leather\nneutral\n60ml\nPackage Dimensions\n                                            ‏\n                                            :\n                                            ‎ 5.8 x 5.8 x 5 cm; 186 g Date First Available\n                                            ‏\n                                            :\n                                            ‎ June 6, 2013 Manufacturer\n                                            ‏\n                                            :\n                                            ‎ M.MOWBRAY ASIN\n                                            ‏\n                                            :\n                                            ‎ B00D8UMW3W Item model number\n                                            ‏\n                                            :\n                                            ‎ 2026 Department\n                                            ‏\n                                            :\n                                            ‎ unisex-adult Amazon Bestseller: #223 in Clothing, Shoes & Jewelry ( See Top 100 in Clothing, Shoes & Jewelry ) #1 in Leather Care Supplies for Luggage #22 in Shoe Care & Accessories Customer Reviews: 4.4 4.4 out of 5 stars (7,567)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "M Mowbray Nutrition and Protection Cream for Leather Accessories, Compatible with Soft Leather, Delicate Cream, Emulsifier, Stain Resistant, Also for Tanned Leather",
+          "url": "https://www.amazon.co.jp/dp/B002A7L8OS?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "M.モゥブレィ",
+          "excerpt": "ゼリー状のソフトタイプの皮革用栄養クリーム。用途：スムースレザー（表革）の靴、パンプス、ブーツなど。カラー：無色。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "M.モゥブレィ デリケートクリーム",
+          "url": "https://www.shoefootcare.net/e100.html",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "DEWEL 革 補修 レザーケアキット 革 補修クリーム レザーリペア 革色落ち補修 レザー補修クリーム 革 色 補修 革製品 キズ補修 皮革用",
-      "asin": "B0CHHTYQ5H",
-      "brand": "DEWEL",
+      "amazon_title": "Saphir Creme Surfine Cream Shoe Polish Black 50ml",
+      "asin": "B002QET03G",
+      "brand": "サフィール",
+      "discovery_axis_id": "black_care",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/717fzZc51oL._SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0CHHTYQ5H",
+      "image_url": "https://m.media-amazon.com/images/I/715e8-WxLNL._AC_SL1500_.jpg",
+      "observed_price": 1430,
+      "product_id": "AMZ-B002QET03G",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p3",
-      "search_key": "革 補修 レザーケアキット 革 補修クリーム レザーリペア 革色",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "color": "ブラック・ホワイト・タン・ウォルナット・チョコレート",
-        "size": "N/A: 容器外寸は比較対象外。選択色・内容量で商品を識別"
-      }
+      "review_count": 12572,
+      "search_key": "サフィール Saphir Creme Surfine Cream Shoe",
+      "selection_reason": "ブラック 50mL。ツヤ革表面の手入れに。",
+      "sources": [
+        {
+          "brand": "サフィール",
+          "excerpt": "Saphir Creme Surfine Cream Shoe Polish Black 50ml\n【High-quality shoe cream loved by luxury brands】 Renowned for its quality, this emulsified shoe cream is recognized by buyers from luxury department stores and high-end select shops worldwide, starting with the luxury brands that everyone knows from France 【Contains cosmetic-grade natural ingredients】Made with high-quality natural ingredients (beeswax, almond oil, etc.) commonly used in luxury cosmetics. Unlike traditional shoe creams, it does not have the unpleasant petroleum-based odor 【Provides intense moisture and restores shine】With highly effective moisturizing and nourishing properties, it prevents leather deterioration and maintains flexibility. By maintaining the condition, it restores the natural, beautiful luster of the leather High-concentration pigments repair scratches and color fading: Contains a high proportion of coloring components (pigments) with excellent color adherence. Restores beautiful color and repairs scratches and color fading to make it look as good as new 【Find the perfect color for your shoes】The color lineup features over 80 colors, the most in the world! You can choose the perfect color and mix two or more colors to create your favorite color › See more product details\nASIN B002QET03G Customer Reviews 4.4 4.4 out of 5 stars (12,572) 4.4 out of 5 stars Amazon Bestseller #1,238 in Clothing, Shoes & Jewelry ( See Top 100 in Clothing, Shoes & Jewelry ) #3 in Shoe Polishes Date First Available April 2, 2010\nManufacturer ‎SAPHIR BLEU Model Number ‎3324010032019 Package Dimensions ‎8.9 x 8.3 x 4.4 cm Color ‎black (01 black) Volume ‎50 Milliliters Size ‎F Package Weight ‎0.14 Kilograms Batteries Required ‎No Batteries Included ‎No Brand Name ‎SAPHIR Country of Origin ‎France Item Weight ‎0.1 Kilograms",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Saphir Creme Surfine Cream Shoe Polish Black 50ml",
+          "url": "https://www.amazon.co.jp/dp/B002QET03G?th=1",
+          "verified": true
+        },
+        {
+          "brand": "サフィール",
+          "excerpt": "ビーズワックスをベースに、アーモンドオイルを配合したツヤ革専用の保革・ツヤ出し高級靴クリーム。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ビーズワックスファインクリーム｜日本公式",
+          "url": "https://saphir-jp.com/product/%E3%83%93%E3%83%BC%E3%82%BA%E3%83%AF%E3%83%83%E3%82%AF%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "[コロンブス] キズも色あせもクリームで上書き カラーリペア 手軽に使える 革靴専用の補色剤",
-      "asin": "B09PY4DMHP",
-      "brand": "コロンブス",
+      "amazon_title": "DABLOCKS Emulsified Shoe Cream Shoe Polish Leather Shoes 45g Made in Japan",
+      "asin": "B0BTYFJ12K",
+      "brand": "DABLOCKS",
+      "discovery_axis_id": "black_care",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71RI9u6U+EL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "color_finish"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B09PY4DMHP",
+      "image_url": "https://m.media-amazon.com/images/I/615a5JcYWhL._AC_SL1500_.jpg",
+      "observed_price": 880,
+      "product_id": "AMZ-B0BTYFJ12K",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "キズも色あせもクリームで上書き カラーリペア 手軽に使える 革靴",
-      "selection_score": 0.3,
-      "selected_variant": [
-        "ディープブラウン"
+      "review_count": 357,
+      "search_key": "DABLOCKS Emulsified Shoe Cream Shoe Polis",
+      "selection_reason": "ブラック 45g。日本製の乳化性靴クリーム。",
+      "sources": [
+        {
+          "brand": "DABLOCKS",
+          "excerpt": "DABLOCKS Emulsified Shoe Cream Shoe Polish Leather Shoes 45g Made in Japan\nBlack\nDate First Available\n                                            ‏\n                                            :\n                                            ‎ February 6, 2023 ASIN\n                                            ‏\n                                            :\n                                            ‎ B0BTYK946R Department\n                                            ‏\n                                            :\n                                            ‎ unisex-adult Amazon Bestseller: #11,084 in Clothing, Shoes & Jewelry ( See Top 100 in Clothing, Shoes & Jewelry ) #26 in Shoe Polishes Customer Reviews: 4.2 4.2 out of 5 stars (357)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "DABLOCKS Emulsified Shoe Cream Shoe Polish Leather Shoes 45g Made in Japan",
+          "url": "https://www.amazon.co.jp/dp/B0BTYFJ12K?th=1",
+          "verified": true
+        },
+        {
+          "brand": "DABLOCKS",
+          "excerpt": "[DABLOCKS] 鞋霜 乳化性 鞋油 皮鞋 45g 日本製造 (黑色)。產品 # B0BTYFJ12K",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "DABLOCKS 靴クリーム 乳化性 45g 日本製 ブラック",
+          "url": "https://zenplus.jp/hk/dablocks-shoe-cream-emulsified-shoe-polish-leather-shoes-45g-made-in-japan-bla/p/ata_shop%3A0c30dbfa-d502-4f1f-a405-540920752af5",
+          "verified": true
+        }
       ]
     },
     {
-      "amazon_title": "[SEISSO] 革 補修 クリーム レザー 補修 靴 補修 革色落ち補修 革クリーム レザーシート 補修 革ハンドル 補修 合成皮革 補修 ソファ 財布 チャイルドシート ベルト補修 靴 傷消し",
-      "asin": "B0CXNY7525",
-      "brand": "SEISSO",
+      "amazon_title": "Columbus Shoe Cream Boot Black Silver Line Shoe Cream",
+      "asin": "B004IDB4JQ",
+      "brand": "コロンブス",
+      "discovery_axis_id": "spread_for_polish",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51yvHbHzgtL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "color_finish"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0CXNY7525",
+      "image_url": "https://m.media-amazon.com/images/I/71u-3JQpJzL._AC_SL1498_.jpg",
+      "observed_price": 755,
+      "product_id": "AMZ-B004IDB4JQ",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p5",
-      "search_key": "レザークリーム 補修クリーム 補色クリーム 革製品 保革・補色",
-      "selection_score": 0.3,
-      "selected_variant": [
-        "アンバーイエロー"
+      "review_count": 3973,
+      "search_key": "コロンブス Columbus Shoe Cream Boot Black S",
+      "selection_reason": "スムース革靴用。布で薄く塗り広げるビン入り。",
+      "sources": [
+        {
+          "brand": "コロンブス",
+          "excerpt": "Columbus Shoe Cream Boot Black Silver Line Shoe Cream\nBlack\nIs Discontinued By Manufacturer\n                                            ‏\n                                            :\n                                            ‎ No Product Dimensions\n                                            ‏\n                                            :\n                                            ‎ 6 x 6 x 4 cm; 167 g Date First Available\n                                            ‏\n                                            :\n                                            ‎ January 8, 2011 Manufacturer\n                                            ‏\n                                            :\n                                            ‎ columbus(コロンブス) ASIN\n                                            ‏\n                                            :\n                                            ‎ B004IDB4JQ Item model number\n                                            ‏\n                                            :\n                                            ‎ BBSLSC Country of Origin\n                                            ‏\n                                            :\n                                            ‎ Japan Department\n                                            ‏\n                                            :\n                                            ‎ unisex-adult Amazon Bestseller: #2,217 in Clothing, Shoes & Jewelry ( See Top 100 in Clothing, Shoes & Jewelry ) #6 in Shoe Polishes Customer Reviews: 4.3 4.3 out of 5 stars (3,973)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Columbus Shoe Cream Boot Black Silver Line Shoe Cream",
+          "url": "https://www.amazon.co.jp/dp/B004IDB4JQ?th=1",
+          "verified": true
+        },
+        {
+          "brand": "コロンブス",
+          "excerpt": "ツヤ革靴専用クリーム。レザーローションで汚れを落とし、シュークリームを布で薄く伸ばしながら塗ってください。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ブートブラックシルバーラインシュークリーム｜コロンブス",
+          "url": "https://www.columbus.co.jp/product/174429/",
+          "verified": true
+        },
+        {
+          "brand": "コロンブス",
+          "excerpt": "ビン入りクリーム。スエード・ヌバックなどの起毛革や素仕上ヌメ革・ヘビ革・エナメル革には使用できません。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ブートブラックシルバーライン ビン入りクリーム｜公式通販",
+          "url": "https://columbus-shop.com/item-detail/1055584",
+          "verified": true
+        }
       ]
     },
     {
-      "amazon_title": "[サフィール] 圧倒的なツヤ 保湿力 靴クリーム クレム1925 高級 靴磨き シュークリーム 革靴 クリーム 手入れ 傷 靴墨 保湿 保革 着色",
-      "asin": "B083NQ4521",
-      "brand": "SAPHIR",
+      "amazon_title": "DASCO Premium Shoe Cream 50ml Emulsifying British Traditional Shoe Cream Loved by Global Shoe Manufacturers",
+      "asin": "B00D0X2TOO",
+      "brand": "DASCO",
+      "discovery_axis_id": "spread_for_polish",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61wTvnluncL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B083NQ4521",
+      "image_url": "https://m.media-amazon.com/images/I/71CjbrzgVrL._AC_SL1500_.jpg",
+      "observed_price": 1089,
+      "product_id": "AMZ-B00D0X2TOO",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "圧倒的なツヤ 保湿力 靴クリーム クレム1925 高級 靴磨き",
-      "selection_score": 0.3,
-      "selected_variant": [
-        "75ml",
-        "16 ベージュ"
+      "review_count": 156,
+      "search_key": "DASCO Premium Shoe Cream 50ml Emulsify",
+      "selection_reason": "スムースレザー靴用。乳化性50mL。",
+      "sources": [
+        {
+          "brand": "DASCO",
+          "excerpt": "DASCO Premium Shoe Cream 50ml Emulsifying British Traditional Shoe Cream Loved by Global Shoe Manufacturers\nBlack\nIs Discontinued By Manufacturer\n                                            ‏\n                                            :\n                                            ‎ No Product Dimensions\n                                            ‏\n                                            :\n                                            ‎ 19.5 x 14.5 x 6 cm; 140 g Date First Available\n                                            ‏\n                                            :\n                                            ‎ June 16, 2013 Manufacturer\n                                            ‏\n                                            :\n                                            ‎ DASCO(ダスコ) ASIN\n                                            ‏\n                                            :\n                                            ‎ B00D0X2TOO Item model number\n                                            ‏\n                                            :\n                                            ‎ 9531100 Country of Origin\n                                            ‏\n                                            :\n                                            ‎ France Department\n                                            ‏\n                                            :\n                                            ‎ Unisex Adult Amazon Bestseller: #38,420 in Clothing, Shoes & Jewelry ( See Top 100 in Clothing, Shoes & Jewelry ) #57 in Shoe Polishes Customer Reviews: 4.1 4.1 out of 5 stars (156)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "DASCO Premium Shoe Cream 50ml Emulsifying British Traditional Shoe Cream Loved by Global Shoe Manufacturers",
+          "url": "https://www.amazon.co.jp/dp/B00D0X2TOO?th=1",
+          "verified": true
+        },
+        {
+          "brand": "DASCO",
+          "excerpt": "プレミアムシュークリーム。スムースレザー用。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "DASCO 日本正規代理店｜スムースレザー用",
+          "url": "https://dasco-jp.com/product-a/",
+          "verified": true
+        },
+        {
+          "brand": "DASCO",
+          "excerpt": "スムースレザー（天然・合成）の靴に栄養と光沢を与えます。内容量50ml。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "DASCO プレミアムシュークリーム 50ml",
+          "url": "https://store.shoeslife.jp/products/detail/2140",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "color_finish",
-      "leather_compatibility"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B076HKMQXK",
+            "reason": "Colorless 100ml。スムース革靴やバッグ向け。"
+          },
+          {
+            "anchor": null,
+            "asin": "B002A7L8OS",
+            "reason": "ゼリー状・無色。ソフトな表革の靴にも対応。"
+          }
+        ]
+      },
+      {
+        "axis_id": "black_care",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B002QET03G",
+            "reason": "ブラック 50mL。ツヤ革表面の手入れに。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0BTYFJ12K",
+            "reason": "ブラック 45g。日本製の乳化性靴クリーム。"
+          }
+        ]
+      },
+      {
+        "axis_id": "spread_for_polish",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B004IDB4JQ",
+            "reason": "スムース革靴用。布で薄く塗り広げるビン入り。"
+          },
+          {
+            "anchor": null,
+            "asin": "B00D0X2TOO",
+            "reason": "スムースレザー靴用。乳化性50mL。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 6,
+    "candidate_count": 74,
+    "grouping_mode": "axes",
+    "method": "coo_direct_candidate_first"
   },
   "slug": "smooth-leather-shoe-creams"
 }

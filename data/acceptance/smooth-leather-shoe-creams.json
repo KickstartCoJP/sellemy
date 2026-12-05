@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2cb03075152e8b88a4bafc453bbd7e233ab46591aba142a9876cbc85601fb701",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23932,
+    "member_binding_revision": 4,
+    "output_tokens": 1160,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 217,
+    "reused_product_qa": true,
+    "session_id": "01a24433-7009-72a2-af7b-2bdd51d8d369",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "da152b3790ea0fc42326de309642052d622f77e94c8dffcf167f341570294eb3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ASIN B076HKMQXK Customer Reviews 4.4 4.4 out of 5 stars (2,892)"
+          }
+        ],
+        "reason": "コロニルの1909シュプリームクリームデラックス。メーカー資料が「対象素材：スムースレザー」と明記し、革靴向けの定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ゼリー状のソフトタイプの皮革用栄養クリーム。用途：スムースレザー（表革）の靴、パンプス、ブーツなど。カラー：無色。"
+          }
+        ],
+        "reason": "M.モゥブレィのデリケートクリーム。メーカー資料が「スムースレザー（表革）の靴、パンプス、ブーツなど」を用途として示す。Amazon抜粋中の別ASINは対象商品の仕様根拠に使わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "black_care",
+            "quote": "Saphir Creme Surfine Cream Shoe Polish Black 50ml"
+          }
+        ],
+        "reason": "サフィールの黒色靴クリーム。掲載タイトルが黒色50mlを示し、メーカー資料はツヤ革用と明記する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "black_care",
+            "quote": "[DABLOCKS] 鞋霜 乳化性 鞋油 皮鞋 45g 日本製造 (黑色)。產品 # B0BTYFJ12K"
+          }
+        ],
+        "reason": "DABLOCKSの黒色乳化性靴クリーム。別の掲載資料が対象ASINと黒色45gを結び付けている。Amazon抜粋中の別ASINは対象商品の仕様根拠に使わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spread_for_polish",
+            "quote": "ツヤ革靴専用クリーム。レザーローションで汚れを落とし、シュークリームを布で薄く伸ばしながら塗ってください。"
+          }
+        ],
+        "reason": "コロンブスのブートブラックシルバーラインシュークリーム。メーカー資料がツヤ革靴用で、布で薄く伸ばす使い方を明記する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spread_for_polish",
+            "quote": "プレミアムシュークリーム。スムースレザー用。"
+          }
+        ],
+        "reason": "DASCOのプレミアムシュークリーム。正規代理店資料がスムースレザー用と示し、日常の革靴磨きの紹介切り口に適合する。布を使う具体的な方法は、この資料だけでは断定しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも革靴用クリームとして識別でき、割り当てられた3つの紹介切り口に各2商品が適合する。別商品の重複を示す証拠はない。p2とp4のAmazon抜粋には対象ASINと異なるASINが含まれるため、記事で当該抜粋から対象商品の仕様を断定しないこと。記事は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
