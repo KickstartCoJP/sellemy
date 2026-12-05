@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "22cead0a99d405d456c11cf51f77c292e466007f96618b673f64a4ff24ca6255",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23187,
+    "member_binding_revision": 4,
+    "output_tokens": 1348,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 460,
+    "reused_product_qa": true,
+    "session_id": "01a24437-8532-7a01-bd38-17d220166b67",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "89adbd2ba13b495b867ed4f0832a2a0a3b845aac796093f84fdd5efabc2a84ad",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ツインバードの型番EC-4518W。メーカー資料に「MAXライン 600 ml」「洗浄かご内寸法」「付属品 洗浄カゴ」とあり、家庭での置き方を含めて紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "シチズンの型番SWS510。メーカー資料にカウントダウン表示と「タイマー 5段階」があり、操作に着目して紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 4980; candidate_price_source: amazon_jp_listing; candidate_price_observed_at: 2026-12-05T03:18:33.256318+00:00"
+          }
+        ],
+        "reason": "ツインバードの型番EC-4548W。メーカー資料に「約330 ml ( MAXライン )」とタッチ式のON/OFF操作がある。候補内の観測価格は4,980円。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 5579; candidate_price_source: amazon_jp_listing; candidate_price_observed_at: 2026-12-05T03:18:33.256318+00:00"
+          }
+        ],
+        "reason": "LifeBasisの型番CDS-100。メーカー資料に「20 oz (600 ML) capacity」「White JP Plug」とある。候補内の観測価格は5,579円。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 6780; candidate_price_source: amazon_jp_listing; candidate_price_observed_at: 2026-12-05T03:18:33.256318+00:00"
+          }
+        ],
+        "reason": "サンワダイレクトの型番200-CD037。メーカー取扱説明書に洗浄槽を取り外せることと「上限基準線／600ml」がある。候補内の観測価格は6,780円。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 7964; candidate_price_source: amazon_jp_listing; candidate_price_observed_at: 2026-12-05T03:18:33.256318+00:00"
+          }
+        ],
+        "reason": "シチズンの型番SWT710。メーカー資料に洗浄槽内寸法と「上限基準線：約650ml」がある。候補内の観測価格は7,964円。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6商品はいずれも家庭用超音波洗浄器で、型番と取得済み資料から識別できる。p1とp3、p2とp6はそれぞれ異なる型番であり、同一品の色・数量違いと示す根拠はない。価格別の4商品には同日時点のAmazon観測価格があり、各商品を紹介するための事実もある。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
