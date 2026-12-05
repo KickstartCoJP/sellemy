@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-automatic-soup-makers-8db3dcfcac538476",
-  "request_sha256": "8db3dcfcac5384762b1bbb03dd9c0dfff0d5fc61a4e766ae415873d655ebfde7",
-  "image_sha256": "45899935cf5d48abba5bda3fc1075eb83e4400140f17dd1e6fbef13a43676b21",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:27:11.946185+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-29T10:28:10.902311+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f80080bceb8e26e53cf7928bff8d5201fba9b8a70dc4926e3d8548a3a4044453",
+  "member_binding_revision": 61,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-19-39-01a24436-ec34-7780-b741-d5c617ec1a63.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:27:11.948234+00:00",
+  "summary": "自動スープメーカーで作ったスープと、使用後にふたを外す場面を描いた。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2443c-c6e9-7ff3-a836-c99cb15028b7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 145152,
+    "input_tokens": 156536,
+    "output_tokens": 880,
+    "reasoning_output_tokens": 74,
+    "total_tokens": 157416,
+    "uncached_input_tokens": 11384
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "f80080bceb8e26e53cf7928bff8d5201fba9b8a70dc4926e3d8548a3a4044453",
+    "model": "gpt-6-sol",
+    "reason": "手や腕に明らかな異常はなく、スープメーカーで調理する場面が記事の内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

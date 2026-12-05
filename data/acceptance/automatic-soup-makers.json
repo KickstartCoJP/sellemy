@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6139aaafffb9e97115a49ca9497535ee86b3f86af6b29025996a43106436840e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 32281,
+    "member_binding_revision": 4,
+    "output_tokens": 1034,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 168,
+    "reused_product_qa": true,
+    "session_id": "01a243fb-ccb2-7090-92d6-0732d466afed",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "798d02958877792237108553bf59ff0bb6a4a77b4663543999e713265a113bc7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "容量約600ml。"
+          }
+        ],
+        "reason": "メーカー資料はRSY-2の容量を「約600ml」とし、ポタージュと具材の形を残すスープのモードを示す。600mLクラスのスープメーカーとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "プリセットメニュー：8（ポタージュ/たべるスープ/カレー/豆乳/ジュース/スムージー/保温/洗浄）"
+          }
+        ],
+        "reason": "BRUNO公式店舗の資料に「BOE126-IV」「容量：600mL」とあり、ポタージュとたべるスープのプリセットも示される。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hot_cold",
+            "quote": "最大800mlのスープが作れる大容量モデルが登場。7つの調理モードを搭載し、なめらかなポタージュはもちろん、具材感のあるスープ、豆乳、冷たいスムージーなど幅広いメニューが楽しめます。"
+          }
+        ],
+        "reason": "メーカー資料はRSY-3をスープ最大800mLのモデルとし、冷たいスムージーにも対応すると示す。RSY-2とは型番、容量、モード構成が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hot_cold",
+            "quote": "これ一台でスープやスムージーも"
+          }
+        ],
+        "reason": "メーカー資料はSM-S151について、ヒーターによる温かいスープと、加熱しないスムージーの調理を示す。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separable_cleaning",
+            "quote": "【着脱式10枚刃ステンレスブレード】"
+          }
+        ],
+        "reason": "確認済みの商品掲載文はスープ対応と刃の着脱を明記し、JE-B08用の交換刃にも言及する。掲載文内でモード数に食い違いがあるため、その数は推薦根拠に含めない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separable_cleaning",
+            "quote": "【上下分離＆丸洗いOK】ポットを本体からパカッとはずして"
+          }
+        ],
+        "reason": "確認済みの商品掲載文はMK-SE17Aをスープ対応の調理ポットとし、容器を本体から外せる構造を示す。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもスープを作れる本体として識別でき、各紹介切り口に沿う特徴が資料で確認できる。p1とp3は同じブランドだが、メーカー資料で型番がRSY-2とRSY-3、容量も約600mLと最大800mLと示されており、同一商品の色違いとは認められない。記事は未提出のため、記事本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
