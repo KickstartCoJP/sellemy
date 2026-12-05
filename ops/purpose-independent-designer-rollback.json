@@ -1,0 +1,18 @@
+{
+  "schema": "sellemy-purpose-exact-file-patch/v1",
+  "target": "pipeline/purpose_auto_production.py",
+  "before_sha256": "30703f44dc35fae8cc1b40eae8cf25dd31274395655039a05f7b12a16d8d38d0",
+  "after_sha256": "0546a8d296db6df67d3a99257022eff3d8a178c6fa2119c7795115b9e26d507c",
+  "replacements": [
+    {
+      "old": "        output=_call(str(PYTHON),'pipeline/purpose_feature_runtime.py','--feature-id',fid,'--apply',cwd=worktree,timeout=480)",
+      "new": "        # Reuse only the isolated Designer; feature build stays in its own worktree.\n        _call(str(PYTHON),str(PROD/'pipeline/eyecatch_router.py'),\n              '--artifact-root',str(worktree),'--feature-id',fid,cwd=worktree,timeout=480)\n        output=_call(str(PYTHON),'pipeline/purpose_feature_runtime.py','--feature-id',fid,'--apply',cwd=worktree,timeout=480)",
+      "count": 1
+    },
+    {
+      "old": "'ops/change_contract_gate.py'",
+      "new": "str(PROD/'ops/change_contract_gate.py')",
+      "count": 2
+    }
+  ]
+}
