@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ede8976feed00306c654c1bcf260778b5ad8b81291497cfcc30dadc3446b8cde",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23817,
+    "member_binding_revision": 4,
+    "output_tokens": 1149,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 251,
+    "reused_product_qa": true,
+    "session_id": "01a2442b-7315-7740-8281-b2a21ec7c218",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ac7b6dc2a768f2a6a64ca945fbf883e064aba842ee2a659e166d1a8de3116591",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "サヤ付替刃式鋸 万能目 210mm"
+          }
+        ],
+        "reason": "メーカー資料の「サヤ付替刃式鋸 万能目 210mm」と掲載資料の「庭木の剪定(生木も切れる)」が、商品識別、用途、鞘付きの切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Sheath type that allows you to insert and remove the saw with one hand"
+          }
+        ],
+        "reason": "メーカー資料の「ズバット　本体　２７０」「270-27」と掲載資料の「Ideal for pruning」「Sheath type」が、本体の識別と庭木の手入れに使う鞘付きの切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dense_branch_access",
+            "quote": "曲刃折込鋸替刃式"
+          }
+        ],
+        "reason": "メーカー資料の「騎士　FC-240-LH」「■刃長:240mm」と掲載資料の「曲刃折込鋸替刃式」が、商品識別と折込式の切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dense_branch_access",
+            "quote": "ゴムボーイカーブ　万能目　本体　２１０：\n460-21\n〖収納時〗240×60×20"
+          }
+        ],
+        "reason": "メーカー資料の「ゴムボーイカーブ　万能目　本体　２１０」「460-21」「〖収納時〗240×60×20」が、本体の識別と収納を考える切り口を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stroke_room",
+            "quote": "チャレンジ　GCM-240-MH\n■刃長:240mm\n■ピッチ:3.0mm"
+          }
+        ],
+        "reason": "メーカー資料の「チャレンジ　GCM-240-MH」「■刃長:240mm」「■ピッチ:3.0mm」が、p3とは異なる商品系列の識別と刃長による紹介を支える。掲載タイトルの「替刃式 (鞘付)」だけを交換刃単体とは解釈しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stroke_room",
+            "quote": "シルキー ゴム太郎 荒目 300mm 102-30"
+          }
+        ],
+        "reason": "小売資料の「シルキー ゴム太郎 荒目 300mm 102-30」「目の粗さ荒目」「刃長(mm)300」が商品識別と刃長による紹介を支える。切断可能径など、資料にない性能は推薦根拠に含めない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された資料では、6商品はいずれも剪定用の手引き鋸として識別でき、各紹介切り口に2商品ずつ配置できる。未確定とされた組み合わせにも、同一品の色・数量違いなどを示す肯定的根拠はない。記事本文がないため、本文に関する判定項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
