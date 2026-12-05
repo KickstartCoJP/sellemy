@@ -4,148 +4,432 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "container_fit",
+      "id": "popular",
       "keywords": [
         "差し込み式",
-        "容器固定式",
+        "充電",
+        "乾電池"
+      ],
+      "label": "差し込み式は、充電か電池かを先に決める"
+    },
+    {
+      "id": "fixed_fit",
+      "keywords": [
+        "直付け",
+        "固定式",
         "口径",
-        "ホース長"
+        "タンク"
       ],
-      "label": "灯油容器と給油口への適合"
+      "label": "取り付けたまま使うなら、灯油かんと給油口を確かめる"
     },
     {
-      "id": "flow_stop",
+      "id": "tidy_storage",
       "keywords": [
-        "吐出量",
-        "測定条件",
-        "液面感知",
-        "自動停止"
+        "収納ケース",
+        "保管",
+        "灯油かん"
       ],
-      "label": "給油量と停止機能"
-    },
-    {
-      "id": "power_storage",
-      "keywords": [
-        "乾電池式",
-        "充電式",
-        "電池本数",
-        "ノズルホルダー"
-      ],
-      "label": "電源と使用後の収納"
+      "label": "外してしまうか、灯油かんに残すか"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/electric-kerosene-transfer-pumps/electric-kerosene-transfer-pumps.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "b9100c666360c012ae2860548f7dbc51b1fe806e932e8932b4b5bf378238f869",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23620,
+      "member_binding_revision": 4,
+      "output_tokens": 1075,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 223,
+      "session_id": "01a2445f-8242-7550-a66b-2fce0ccc87b1",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Koshin BEP-10 Rechargeable Kerosene Pump, Compatible with Type-C Charging"
+            }
+          ],
+          "reason": "工進BEP-10。確認済みの商品掲載文に「Rechargeable Kerosene Pump」、メーカー説明書に「BEP-10」とあり、充電式を選ぶ切り口で紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "乾電池式灯油ポンプ EP-306B。差込み式。満タンになるとブザーで知らせて自動でストップ。単3形アルカリ乾電池2本（別売）。"
+            }
+          ],
+          "reason": "工進EP-306B。メーカー仕様に「差込み式」「単3形アルカリ乾電池2本」とあり、乾電池式を選ぶ切り口に合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "fixed_fit",
+              "quote": "灯油ポリタンク固定式で自動停止のセンサー付き。JIS、推奨・認定マーク付灯油タンク口径50mm専用。"
+            }
+          ],
+          "reason": "三宅化学TP-MS20。メーカー資料が固定式と灯油タンク口径50mm専用であることを示しており、取り付け条件を考える切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "fixed_fit",
+              "quote": "乾電池式灯油ポンプ[固定式] EPF-803。液面感知センサー。付属品：取扱説明書、吐出カバー。"
+            }
+          ],
+          "reason": "工進EPF-803。メーカー仕様に「固定式」とあり、説明書には給油後の吐出ホースとカバーの扱いが記されている。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "tidy_storage",
+              "quote": "満タンで自動停止のセンサーがついた電動ポンプ。便利な収納ケース付。"
+            }
+          ],
+          "reason": "三宅化学PS-N20R。確認済みの商品掲載文が型番を示し、メーカー資料に収納ケース付きとあるため、外してしまう切り口で紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "tidy_storage",
+              "quote": "灯油ポリタンクへ固定。マグネットホルダー付。満タンで自動停止。"
+            }
+          ],
+          "reason": "三宅化学MG-SW20。メーカー資料に灯油ポリタンクへの固定とマグネットホルダーが記されており、灯油かんに残す切り口に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも型番で識別できる灯油用電動ポンプで、各紹介切り口に2商品ずつ適合する。提示資料に同一本体の色・包装違いを示す根拠はない。記事本文がないため、本文に関する項目は未評価としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "工進(KOSHIN) 乾電池式 タンク 直付け 灯油 ポンプ EPF-803 自動停止 単三電池 4本 使用 ストーブ 給油 ベージュ",
-      "asin": "B0DDKNZL9L",
-      "brand": "工進",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51F1PW2JnML._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "flow_stop",
-        "power_storage"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0DDKNZL9L",
-      "ref": "p1",
-      "search_key": "工進(KOSHIN) 乾電池式 タンク 直付け 灯油 ポンプ E",
-      "selection_score": 0.685,
-      "model": "工進 EPF-803",
-      "selected_variant": "通常型、ベージュ、1台、乾電池別売"
-    },
-    {
-      "amazon_title": "三宅化学 電動灯油ポンプ ポリタンク固定式 マグネットタイプ オートストップ 自動停止 単3形乾電池対応 MG-SW20 レッド ホワイト 21×7.2×54.5cm",
-      "asin": "B0B6DRC6TT",
-      "brand": "三宅化学",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61CTsZ+Yi1L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "flow_stop"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0B6DRC6TT",
-      "ref": "p2",
-      "search_key": "電動オイルポンプ 給油ポンプ 自動停止機能付き 高速給油 灯油",
-      "selection_score": 0.325,
-      "model": "三宅化学 MG-SW20",
-      "selected_variant": "レッド/ホワイト、1台、乾電池別売"
-    },
-    {
-      "amazon_title": "工進(KOSHIN) 乾電池式 灯油 ポンプ EP-306 自動停止 単三電池 2本 使用 ストーブ 給油 白/茶",
-      "asin": "B09KZKZPVV",
-      "brand": "工進",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/513RPaWCoRL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B09KZKZPVV",
-      "ref": "p3",
-      "search_key": "電動オイルポンプ 電動燃料移送ポンプ 12v/24v 自吸式 ポ",
-      "selection_score": 0.325,
-      "model": "工進 EP-306",
-      "selected_variant": "白/茶、通常型1台、乾電池別売"
-    },
-    {
-      "amazon_title": "工進 充電式灯油ポンプ BEP-10",
+      "amazon_title": "Koshin BEP-10 Rechargeable Kerosene Pump, Compatible with Type-C Charging, 1 Minute Charging, 10 L (10 L) Fuel Supply, LED Light, 3 Levels of Dimming, Disaster Prevention, Built-in Battery, Supports 45 Servings of 5.8 gal (18 L) Cans, Kerosene Tank, Fuel Pump",
       "asin": "B0FL5T1DNL",
       "brand": "工進",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
       "image_url": "https://m.media-amazon.com/images/I/51hyGNCdvJL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "flow_stop"
-      ],
-      "observed_price": null,
+      "observed_price": 1782,
       "product_id": "AMZ-B0FL5T1DNL",
-      "ref": "p4",
-      "search_key": "三 宅化学 電動灯油ポンプ ケース付 オートストップ 自動停止",
-      "selection_score": 0.325,
-      "model": "工進 BEP-10（BEP-10-AAA-0）",
-      "selected_variant": "USB Type-C充電式・差し込み式、1台、USB充電ケーブル30cm付き、USB充電器別売"
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p1",
+      "review_count": 2771,
+      "search_key": "工進 BEP-10",
+      "selection_reason": "差し込み式でUSB充電、自動停止あり",
+      "sources": [
+        {
+          "brand": "工進",
+          "excerpt": "Koshin BEP-10 Rechargeable Kerosene Pump, Compatible with Type-C Charging, 1 Minute Charging, 10 L (10 L) Fuel Supply, LED Light, 3 Levels of Dimming, Disaster Prevention, Built-in Battery, Supports 45 Servings of 5.8 gal (18 L) Cans, Kerosene Tank, Fuel Pump",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Koshin BEP-10 Rechargeable Kerosene Pump, Compatible with Type-C Charging, 1 Minute Charging, 10 L (10 L) Fuel Supply, LED Light, 3 Levels of Dimming, Disaster Prevention, Built-in Battery, Supports 45 Servings of 5.8 gal (18 L) Cans, Kerosene Tank, Fuel Pump",
+          "url": "https://www.amazon.co.jp/dp/B0FL5T1DNL?th=1",
+          "verified": true
+        },
+        {
+          "brand": "工進",
+          "excerpt": "BEP-10。自動給油停止装置：液面感知センサー。付属品：USB充電ケーブル、保護キャップ。灯油戻し口が灯油かん内に収まる必要がある。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "工進 BEP-10 充電式灯油ポンプ取扱説明書",
+          "url": "https://www.koshin-ltd.jp/data/kfiles/19649/68957c24a2d43.pdf#page=2",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "徳信洋行 DAKSHIN タンク直付電動灯油ポンプ DP-101",
-      "asin": "B005MUPS82",
-      "brand": "徳信洋行",
+      "amazon_title": "Koshin EP-306B Battery-Operated Kerosene Pump, Automatic Shutoff, Buzzer Notification, Uses 2 AA Batteries, Stove, Refueling, White/Brown",
+      "asin": "B09KZRFTMY",
+      "brand": "工進",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/5164uc9bd0L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "flow_stop"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B005MUPS82",
-      "ref": "p5",
-      "search_key": "三宅化学 電動灯油ポンプ ケース付 オートストップ 自動停止 単",
-      "selection_score": 0.325,
-      "model": "徳信洋行 DAKSHIN/DUKSHIN タンク直付電動灯油ポンプ DP-101",
-      "selected_variant": "DP-101、ポリタンク直付け用1台（タンク別売）"
+      "image_url": "https://m.media-amazon.com/images/I/51AeKdyjb8L._AC_SL1500_.jpg",
+      "observed_price": 1898,
+      "product_id": "AMZ-B09KZRFTMY",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p2",
+      "review_count": 2771,
+      "search_key": "工進 EP-306B",
+      "selection_reason": "差し込み式、単3形乾電池2本、満量でブザーと自動停止",
+      "sources": [
+        {
+          "brand": "工進",
+          "excerpt": "Koshin EP-306B Battery-Operated Kerosene Pump, Automatic Shutoff, Buzzer Notification, Uses 2 AA Batteries, Stove, Refueling, White/Brown",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Koshin EP-306B Battery-Operated Kerosene Pump, Automatic Shutoff, Buzzer Notification, Uses 2 AA Batteries, Stove, Refueling, White/Brown",
+          "url": "https://www.amazon.co.jp/dp/B09KZRFTMY?th=1",
+          "verified": true
+        },
+        {
+          "brand": "工進",
+          "excerpt": "乾電池式灯油ポンプ EP-306B。差込み式。満タンになるとブザーで知らせて自動でストップ。単3形アルカリ乾電池2本（別売）。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "工進 EP-306B-AAA-0 製品仕様",
+          "url": "https://www.koshin-ltd.jp/products/1968.html",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "三宅化学 電動灯油ポンプ オートストップ 自動停止・ブザー付 単3形乾電池対応 TP-L30 ホワイト/グリーン 15×5×70cm",
-      "asin": "B0B6DTJPWV",
+      "amazon_title": "TP-miyake Electric Kerosene Pump Slim Fixed Auto Stop Automatic Shutdown AA Battery Compatible TP-MS20 White 21×7.2×57cm",
+      "asin": "B0B6DDCQ4D",
       "brand": "三宅化学",
+      "discovery_axis_id": "fixed_fit",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51gd+39NglL._AC_SL1499_.jpg",
-      "matched_comparison_axes": [
-        "flow_stop"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0B6DTJPWV",
+      "image_url": "https://m.media-amazon.com/images/I/51SfPLUDbJL._AC_SL1373_.jpg",
+      "observed_price": 2220,
+      "product_id": "AMZ-B0B6DDCQ4D",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p3",
+      "review_count": 263,
+      "search_key": "三宅化学 TP-MS20",
+      "selection_reason": "薄型の直付け式、口径50mm専用、自動停止",
+      "sources": [
+        {
+          "brand": "三宅化学",
+          "excerpt": "TP-miyake Electric Kerosene Pump Slim Fixed Auto Stop Automatic Shutdown AA Battery Compatible TP-MS20 White 21×7.2×57cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TP-miyake Electric Kerosene Pump Slim Fixed Auto Stop Automatic Shutdown AA Battery Compatible TP-MS20 White 21×7.2×57cm",
+          "url": "https://www.amazon.co.jp/dp/B0B6DDCQ4D?th=1",
+          "verified": true
+        },
+        {
+          "brand": "三宅化学",
+          "excerpt": "TP-MS20 固定式灯油ポンプ。単三形アルカリ乾電池専用。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "三宅化学 TP-MS20 固定式灯油ポンプ取扱説明書",
+          "url": "https://tp-miyake.co.jp/wordpress/wp-content/uploads/2024/02/18ab6d123c08d31635f1372a0753e4b5.pdf#page=1",
+          "verified": true
+        },
+        {
+          "brand": "三宅化学",
+          "excerpt": "灯油ポリタンク固定式で自動停止のセンサー付き。JIS、推奨・認定マーク付灯油タンク口径50mm専用。灯油缶の機種によっては取り付けたままベランダコンテナへ収納できない。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "三宅化学 TP-MS20 トーヨーオートポンプ",
+          "url": "https://tp-miyake.co.jp/products/tp-ms20",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Koshin EPF-803 Battery-operated Tank, Direct Installation, Kerosene Pump, Automatic Shut-off, Uses 4 AA Batteries, For Kerosene Stove Refueling, Beige",
+      "asin": "B0DDKNZL9L",
+      "brand": "工進",
+      "discovery_axis_id": "fixed_fit",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51J-wNswwDL._AC_SL1500_.jpg",
+      "observed_price": 1971,
+      "product_id": "AMZ-B0DDKNZL9L",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p4",
+      "review_count": 2771,
+      "search_key": "工進 EPF-803",
+      "selection_reason": "灯油かんへの固定式、自動停止、吐出カバー付属",
+      "sources": [
+        {
+          "brand": "工進",
+          "excerpt": "Koshin EPF-803 Battery-operated Tank, Direct Installation, Kerosene Pump, Automatic Shut-off, Uses 4 AA Batteries, For Kerosene Stove Refueling, Beige",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Koshin EPF-803 Battery-operated Tank, Direct Installation, Kerosene Pump, Automatic Shut-off, Uses 4 AA Batteries, For Kerosene Stove Refueling, Beige",
+          "url": "https://www.amazon.co.jp/dp/B0DDKNZL9L?th=1",
+          "verified": true
+        },
+        {
+          "brand": "工進",
+          "excerpt": "乾電池式灯油ポンプ[固定式] EPF-803。液面感知センサー。付属品：取扱説明書、吐出カバー。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "工進 EPF-803 製品仕様",
+          "url": "https://www.koshin-ltd.jp/products/3782.html",
+          "verified": true
+        },
+        {
+          "brand": "工進",
+          "excerpt": "EPF-803。給油後は吐出ホースに残った灯油を出し切る。吐出ホース先端に吐出カバーをかぶせて保管。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "工進 EPF-803シリーズ取扱説明書（EPF-803）",
+          "url": "https://www.koshin-ltd.jp/data/kfiles/19557/6891907da9673.pdf#page=2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Miyake Chemical PS-N20R Electric Kerosene Pump with Case, Auto Stop, Compatible with AA Batteries, White/Gray, 5.9 x 2.2 x 2.9 inches (15 x 5.5 x 75 cm)",
+      "asin": "B0B6F1Q14F",
+      "brand": "三宅化学",
+      "discovery_axis_id": "tidy_storage",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41IPb1RTK+L._AC_SL1459_.jpg",
+      "observed_price": 1630,
+      "product_id": "AMZ-B0B6F1Q14F",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 321,
+      "search_key": "三宅化学 PS-N20R",
+      "selection_reason": "取り外してしまうための収納ケース付属、自動停止",
+      "sources": [
+        {
+          "brand": "三宅化学",
+          "excerpt": "Miyake Chemical PS-N20R Electric Kerosene Pump with Case, Auto Stop, Compatible with AA Batteries, White/Gray, 5.9 x 2.2 x 2.9 inches (15 x 5.5 x 75 cm)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Miyake Chemical PS-N20R Electric Kerosene Pump with Case, Auto Stop, Compatible with AA Batteries, White/Gray, 5.9 x 2.2 x 2.9 inches (15 x 5.5 x 75 cm)",
+          "url": "https://www.amazon.co.jp/dp/B0B6F1Q14F?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "三宅化学",
+          "excerpt": "満タンで自動停止のセンサーがついた電動ポンプ。便利な収納ケース付。JIS、推奨・認定マーク付灯油タンク口径50mm専用。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "三宅化学 PS-N20R トーヨーオートポンプ",
+          "url": "https://tp-miyake.co.jp/products/ps-n20",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Miyake Chemical MG-SW20 Electric Kerosene Pump, Poly Tank, Fixed Type, Magnetic Type, Auto Stop, Auto Shutoff, AA Batteries, Red, White, 8.3 x 2.8 x 2.5 inches (21 x 7.2 x 54.5 cm)",
+      "asin": "B0B6DRC6TT",
+      "brand": "三宅化学",
+      "discovery_axis_id": "tidy_storage",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61CTsZ+Yi1L._AC_SL1500_.jpg",
+      "observed_price": 2720,
+      "product_id": "AMZ-B0B6DRC6TT",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "三宅化学 電動灯油ポンプ オートストップ 自動停止・ブザー付 単",
-      "selection_score": 0.325,
-      "model": "三宅化学 TP-L30",
-      "selected_variant": "ホワイト/グリーン、1台、乾電池別売"
+      "review_count": 257,
+      "search_key": "三宅化学 MG-SW20",
+      "selection_reason": "灯油かん直付け、マグネットホルダーで給油側固定、自動停止",
+      "sources": [
+        {
+          "brand": "三宅化学",
+          "excerpt": "Miyake Chemical MG-SW20 Electric Kerosene Pump, Poly Tank, Fixed Type, Magnetic Type, Auto Stop, Auto Shutoff, AA Batteries, Red, White, 8.3 x 2.8 x 2.5 inches (21 x 7.2 x 54.5 cm)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Miyake Chemical MG-SW20 Electric Kerosene Pump, Poly Tank, Fixed Type, Magnetic Type, Auto Stop, Auto Shutoff, AA Batteries, Red, White, 8.3 x 2.8 x 2.5 inches (21 x 7.2 x 54.5 cm)",
+          "url": "https://www.amazon.co.jp/dp/B0B6DRC6TT?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "三宅化学",
+          "excerpt": "灯油ポリタンクへ固定。マグネットホルダー付。満タンで自動停止。灯油缶の機種によっては取り付けたままベランダコンテナへの収納不可。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "三宅化学 MG-SW20 トーヨーオートポンプ",
+          "url": "https://tp-miyake.co.jp/products/%E3%83%88%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AA%E3%83%BC%E3%83%88%E3%83%9D%E3%83%B3%E3%83%97mg-sw20",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "flow_stop",
-      "power_storage"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0FL5T1DNL",
+            "reason": "差し込み式でUSB充電、自動停止あり"
+          },
+          {
+            "anchor": null,
+            "asin": "B09KZRFTMY",
+            "reason": "差し込み式、単3形乾電池2本、満量でブザーと自動停止"
+          }
+        ]
+      },
+      {
+        "axis_id": "fixed_fit",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0B6DDCQ4D",
+            "reason": "薄型の直付け式、口径50mm専用、自動停止"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DDKNZL9L",
+            "reason": "灯油かんへの固定式、自動停止、吐出カバー付属"
+          }
+        ]
+      },
+      {
+        "axis_id": "tidy_storage",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0B6F1Q14F",
+            "reason": "取り外してしまうための収納ケース付属、自動停止"
+          },
+          {
+            "anchor": null,
+            "asin": "B0B6DRC6TT",
+            "reason": "灯油かん直付け、マグネットホルダーで給油側固定、自動停止"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 2,
+    "candidate_count": 16,
+    "grouping_mode": "axes",
+    "method": "coo_direct_candidate_first"
   },
   "slug": "electric-kerosene-transfer-pumps"
 }

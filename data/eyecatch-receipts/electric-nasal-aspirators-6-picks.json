@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-electric-nasal-aspirators-6-picks-6ea6f4eb77e56572",
-  "request_sha256": "6ea6f4eb77e5657271c0617f3b93f9ad797dde1cac676e1a8644a77ab57e8dc3",
-  "image_sha256": "debad5cadb94695c105f913421106289bb80d0f73d00261882828354d760bc47",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:44:32.658562+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-02T02:44:52.241333+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6c2452432121dd55be3038ef57b005fbee8b42b94a17c83c1064cd708eb21dc6",
+  "member_binding_revision": 88,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-39-13-01a244ed-a141-72a3-a230-3b964fc67339.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 60,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:44:32.659772+00:00",
+  "summary": "電動鼻吸い器の部品を洗面台で外して乾かす場面に、電源コードと収納ポーチを添えた。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a244ed-a141-72a3-a230-3b964fc67339",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 149376,
+    "input_tokens": 155348,
+    "output_tokens": 676,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 156024,
+    "uncached_input_tokens": 5972
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "6c2452432121dd55be3038ef57b005fbee8b42b94a17c83c1064cd708eb21dc6",
+    "model": "gpt-6-sol",
+    "reason": "手や指に明らかな異常はなく、電動鼻吸い器の部品を扱う場面は記事の内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

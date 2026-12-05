@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-self-gel-nail-kits-6-picks-b642c3a049c75846",
-  "request_sha256": "b642c3a049c7584699dc809127c51d06a6489f898ad9b035187a713ceb7c2d16",
-  "image_sha256": "f24bac956e8681abf87aa41ef51960f5d759fd2fb52a1cc87053143af867aa95",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:40:07.333456+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-27T18:35:08.664571+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7a2d13ba039febeb0d7507bac8d0fc5d3c839f546f12fab65e09c173424a0214",
+  "member_binding_revision": 88,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-33-14-01a244e8-264d-7271-b53a-dbadf27a31bb.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 78,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:40:07.334630+00:00",
+  "summary": "セルフジェルネイルのライト、色、オフ用品、収納を一つの洗面台シーンで表現。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a244ed-a141-72a3-a230-3b964fc67339",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 92032,
+    "input_tokens": 102439,
+    "output_tokens": 744,
+    "reasoning_output_tokens": 26,
+    "total_tokens": 103183,
+    "uncached_input_tokens": 10407
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "7a2d13ba039febeb0d7507bac8d0fc5d3c839f546f12fab65e09c173424a0214",
+    "model": "gpt-6-sol",
+    "reason": "ジェルネイル用品とライトを使う場面が写っており、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

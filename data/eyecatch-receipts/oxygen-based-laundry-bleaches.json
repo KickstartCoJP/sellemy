@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 364,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 364
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1736
-  },
-  "generated_at": "2026-10-09T05:57:06.543887+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-05T06:36:12.650178+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "289e967dd3eec1cdf05630f6c36c5498a13e37e75fbc4b1800518792f7f11760",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-oxygen-based-laundry-bleaches-e0edb26b04e6670c",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "e0edb26b04e6670cc0c21db0976a4254aa2c8b6b040fa9e1cbecdafa698b389e",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2f7bf31341f42a5cafa9ce798da364be1e54bad1adbafc3cf9655b6905404865",
+  "member_binding_revision": 87,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-33-14-01a244e8-264d-7271-b53a-dbadf27a31bb.jsonl",
+      "used_percent": 21.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 11,
-    "selected_route": "openai_api",
+    "remaining_percent": 79.0,
+    "roll": 76,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T05:57:06.544579+00:00",
+  "routing_recorded_at": "2026-12-05T06:36:12.651675+00:00",
+  "summary": "洗濯前に衣類の表示を確かめる場面。液体と粉末の容器を添えた。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a244e8-264d-7271-b53a-dbadf27a31bb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 158208,
+    "input_tokens": 164155,
+    "output_tokens": 804,
+    "reasoning_output_tokens": 30,
+    "total_tokens": 164959,
+    "uncached_input_tokens": 5947
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "2f7bf31341f42a5cafa9ce798da364be1e54bad1adbafc3cf9655b6905404865",
+    "model": "gpt-6-sol",
+    "reason": "衣類の洗濯表示を確認する場面で、手指や物の形に明らかな異常は見られない。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }

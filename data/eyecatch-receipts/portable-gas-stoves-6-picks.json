@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-portable-gas-stoves-6-picks-e3af8f7a77f24b3e",
-  "request_sha256": "e3af8f7a77f24b3e4a945e6a7af36657d49f45f51f0a5baee11113762cba0d5e",
-  "image_sha256": "54433b91804f03fc78914017873a76d7e4982a878583e8ffcbd23a7f778e874f",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:42:38.469971+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-26T20:21:37.928093+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "29117e7948d90e684d39bf2803002abf0ec82248f68c0a394e6501e25f0aa2ff",
+  "member_binding_revision": 88,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-39-13-01a244ed-a141-72a3-a230-3b964fc67339.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:42:38.471152+00:00",
+  "summary": "卓上コンロのごとくと鍋の高さ、食卓の置き場所、収納ケースが伝わる一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a244ed-a141-72a3-a230-3b964fc67339",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 125056,
+    "input_tokens": 130924,
+    "output_tokens": 658,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 131582,
+    "uncached_input_tokens": 5868
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "29117e7948d90e684d39bf2803002abf0ec82248f68c0a394e6501e25f0aa2ff",
+    "model": "gpt-6-sol",
+    "reason": "卓上カセットコンロを囲んで鍋を楽しむ場面で、明らかな人体や物の形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

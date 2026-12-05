@@ -1,150 +1,445 @@
 {
-  "slug": "digital-thermometers-6-picks",
-  "category": "gadget",
-  "canonical_url": "https://www.sellemy.jp/article/gadget/digital-thermometers-6-picks.html",
-  "eyecatch_image": "https://www.sellemy.jp/img/digital-thermometers-6-picks/digital-thermometers-6-picks.png",
   "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/digital-thermometers-6-picks.html",
+  "category": "gadget",
   "comparison_axes": [
     {
-      "id": "measurement_time",
-      "label": "測定時間",
+      "id": "timing",
       "keywords": [
-        "予測式",
-        "実測式",
-        "秒で測定"
+        "予測",
+        "実測"
+      ],
+      "label": "予測値が表示されるまでの流れを見る"
+    },
+    {
+      "id": "display",
+      "keywords": [
+        "表示",
+        "バックライト"
+      ],
+      "label": "寝室では画面の照明を確認する"
+    },
+    {
+      "id": "battery",
+      "keywords": [
+        "電池",
+        "交換"
+      ],
+      "label": "交換用電池の種類まで確認する"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/digital-thermometers-6-picks/digital-thermometers-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "f1985d7af603ee94261fd2cf429f0047a3019de703d8a35201cfd61b3bbb37d8",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24699,
+      "member_binding_revision": 4,
+      "output_tokens": 914,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 77,
+      "session_id": "01a2445c-00b7-7a81-9b33-676bfd6c9cfc",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "timing",
+              "quote": "わき下専用／予測方式 約10秒／実測方式"
+            }
+          ],
+          "reason": "DT-701として識別でき、わき下用の予測・実測式体温計として紹介できる。取扱説明書に「わき下専用／予測方式 約10秒／実測方式」とある。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "timing",
+              "quote": "約15秒で予測／わき専用／予測・実測式"
+            }
+          ],
+          "reason": "CTE707として識別でき、わき用の予測・実測式体温計として紹介できる。メーカー資料に「約15秒で予測／わき専用／予測・実測式」とある。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "display",
+              "quote": "コード番号 ET-C231P／ワキ下用／検温終了時にバックライトが点灯"
+            }
+          ],
+          "reason": "C231として識別でき、画面の照明を切り口に紹介できる。メーカー資料に「コード番号 ET-C231P／ワキ下用／検温終了時にバックライトが点灯」とある。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "display",
+              "quote": "型式：CTEB532／わき下専用／バックライト"
+            }
+          ],
+          "reason": "CTEB532として識別でき、画面の照明を切り口に紹介できる。取扱説明書に「型式：CTEB532／わき下専用／バックライト」とある。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "battery",
+              "quote": "わき専用／電源：リチウム電池 CR2016 × 1個"
+            }
+          ],
+          "reason": "MC-681として識別でき、交換用電池の種類を切り口に紹介できる。添付文書に「わき専用／電源：リチウム電池 CR2016 × 1個」とある。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "battery",
+              "quote": "リチウム電池 CR2032×１個／予測はわき下"
+            }
+          ],
+          "reason": "掲載タイトルのTO-204AWTDIと添付文書のTO-204系列で識別でき、電池の種類を切り口に紹介できる。添付文書に「リチウム電池 CR2032×１個／予測はわき下」とある。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品は型番で識別できるわき用電子体温計で、各紹介切り口に2商品ずつ適合する。p2のCTE707とp4のCTEB532は異なる型番で、同一商品と示す積極的な根拠はない。記事が未提出のため、記事本文に関する項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "【簡単10秒測定】 アイリスオーヤマ(IRIS OHYAMA) 体温計 脇下体温計 ホワイト 医療機器認証 DT-701",
+      "asin": "B0C6LW78X7",
+      "brand": "アイリスオーヤマ",
+      "discovery_axis_id": "timing",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31gzv6oDKyL._SL1000_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0C6LW78X7",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p1",
+      "review_count": 1932,
+      "search_key": "アイリスオーヤマ (IRIS OHYAMA) 体温計 脇下体温計 ホワイト 医療機",
+      "selection_reason": "DT-701、わき下専用、予測約10秒と実測に対応",
+      "sources": [
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "【簡単10秒測定】 アイリスオーヤマ(IRIS OHYAMA) 体温計 脇下体温計 ホワイト 医療機器認証 DT-701\\nアイリスオーヤマ(IRIS OHYAMA)のストアを表示\\nこの商品について 医療機器分類：管理医療機器（クラスII） ／ 一般的名称：電子体温計 ／ 販売名：ピッと測る脇下体温計DT-701 ／ 医療機器認証番号：305AGBZX00026000 測定方式：予測約10秒及び実測約12分30秒での検温 ／ 測定範囲：32.0～42.9℃（31.9℃以下：Lo/43.℃以上：Hi表示） ／ 測温精度：±0.1℃（環境温度23℃、恒温水槽で実測測定した場合） ／ 温度表示：3桁（0.1℃単位） 電源電圧：DC1.5V（LR41） ／ 電撃保護：内部電源機器 BF形装着部 ／ 電池寿命：約2年 ／ 防水性能：IP22 ／ 環境条件（温度/湿度）：［使用］10～40℃/30～85％RH［保管］－20～60℃/30～95％RH 製品サイズ（cm）：幅約13×奥行約1.95×高さ約1.08 ／ 本体質量：約10g（電池含む） › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【簡単10秒測定】 アイリスオーヤマ(IRIS OHYAMA) 体温計 脇下体温計 ホワイト 医療機器認証 DT-701",
+          "url": "https://www.amazon.co.jp/dp/B0C6LW78X7",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "ピッと測る脇下体温計 DT-701／わき下専用／予測方式 約10秒／実測方式",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "アイリスオーヤマ DT-701 取扱説明書",
+          "url": "https://www.irisohyama.co.jp/products/manual/pdf/103704.pdf",
+          "verified": true
+        },
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "医療機器認証番号：305AGBZX00026000／電子体温計 DT-701／腋下での検温を目的",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "電子体温計 DT-701 添付文書",
+          "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/111157_305AGBZX00026A01_A_01_01",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "measurement_site",
-      "label": "測定部位（脇/耳）",
-      "keywords": [
-        "わき下",
-        "耳式",
-        "非接触"
+      "amazon_title": "シチズン 電子体温計 わき専用 CTE707【予測式15秒＆実測式】洗えて清潔 防水 先が曲がってやさしくフィット",
+      "asin": "B08CMV64JX",
+      "brand": "シチズン",
+      "discovery_axis_id": "timing",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51v0rQGMGzL._SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B08CMV64JX",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 125,
+      "search_key": "シチズン 電子体温計 わき専用 CTE707 洗えて清潔 防水 先が曲がっ",
+      "selection_reason": "CTE707、わき専用、予測約15秒・実測",
+      "sources": [
+        {
+          "brand": "シチズン",
+          "excerpt": "シチズン 電子体温計 わき専用 CTE707【予測式15秒＆実測式】洗えて清潔 防水 先が曲がってやさしくフィット\\nCITIZENのストアを表示\\nこの商品について 管理医療機器 医療機器認証番号：227ADBZX00109000 一般名称：体温計 製造国：日本 オープン価格 › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "シチズン 電子体温計 わき専用 CTE707【予測式15秒＆実測式】洗えて清潔 防水 先が曲がってやさしくフィット",
+          "url": "https://www.amazon.co.jp/dp/B08CMV64JX",
+          "verified": true
+        },
+        {
+          "brand": "シチズン",
+          "excerpt": "電子体温計CTE707／腋窩の体温を測定／予測検温／実測検温",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "シチズン電子体温計 CTE707 医療機器添付文書",
+          "url": "https://www.citizen-systems.co.jp/cms/c-s/health/data/pdf/thermometer/CTE707-E_707-BA_707AS_PI_2501.pdf",
+          "verified": true
+        },
+        {
+          "brand": "シチズン",
+          "excerpt": "シチズン電子体温計CTE707／約15秒で予測／わき専用／予測・実測式",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "シチズン CTE707",
+          "url": "https://www.citizen-systems.co.jp/health/products/cte707.html",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "memory_app",
-      "label": "記憶機能・アプリ連携",
-      "keywords": [
-        "メモリー機能",
-        "Bluetooth連携",
-        "記録"
+      "amazon_title": "テルモ 電子体温計 C231",
+      "asin": "B003RWTML6",
+      "brand": "テルモ",
+      "discovery_axis_id": "display",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61cti4+7izL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B003RWTML6",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p3",
+      "review_count": 5248,
+      "search_key": "テルモ 電子体温計 C231",
+      "selection_reason": "ET-C231P、検温終了時のバックライト",
+      "sources": [
+        {
+          "brand": "テルモ",
+          "excerpt": "テルモ 電子体温計 C231\\nブランド: テルモ\\nこの商品について 医療機器認証情報: 管理医療機器として認証されており、医療機器認証番号は221AABZX00109です 測定温度範囲: 32.0度から42.0度までの体温を正確に測定できる温度範囲を備えています スピード検温機能: 約20秒で検温が完了するスピード検温式を採用し、忙しい朝でも素早く体温測定が可能です 防水仕様: 水で洗える設計により、使用後のお手入れが簡単で清潔に保つことができます 軽量設計: 電池を含めて約12.8グラムの軽量ボディで、持ち運びや保管に便利なコンパクトサイズです › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "テルモ 電子体温計 C231",
+          "url": "https://www.amazon.co.jp/dp/B003RWTML6",
+          "verified": true
+        },
+        {
+          "brand": "テルモ",
+          "excerpt": "コード番号 ET-C231P／ワキ下用／検温終了時にバックライトが点灯",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "テルモ電子体温計 C231",
+          "url": "https://www.terumo.co.jp/consumer/products/healthcare/thermometer/c231.html",
+          "verified": true
+        },
+        {
+          "brand": "テルモ",
+          "excerpt": "認証番号221AABZX00109000／テルモ電子体温計C231／腋窩の体温を測定",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "テルモ電子体温計 C231 添付文書",
+          "url": "https://www.terumo.co.jp/consumer/products/healthcare/thermometer/pdf/ET_221AABZX00109_501_05.pdf",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "price",
-      "label": "価格帯",
-      "keywords": [
-        "プチプラ",
-        "家族用",
-        "コスパ"
+      "amazon_title": "CITIZEN(シチズン) 電子 体温計 CTEB532 暗い部屋でも見えるバックライト付き 予測式30秒+実測式 SIAA抗菌 大きなピポピポ音",
+      "asin": "B0F1Y9MSYW",
+      "brand": "シチズン",
+      "discovery_axis_id": "display",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71j6way0sKL._SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0F1Y9MSYW",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 574,
+      "search_key": "シチズン CITIZEN(シチズン) 電子 体温計 CTEB532 暗い部",
+      "selection_reason": "CTEB532、わき下用、バックライト付き",
+      "sources": [
+        {
+          "brand": "シチズン",
+          "excerpt": "CITIZEN(シチズン) 電子 体温計 CTEB532 暗い部屋でも見えるバックライト付き 予測式30秒+実測式 SIAA抗菌 大きなピポピポ音\\nこの商品について 医療機器認証(承認)番号：304ADBZX00068000 【予測式約30秒＋実測式】検温開始後、30秒で予測検温が完了します。そのまま継続して約10分検温すると実測検温も可能です。 【測定結果が見やすいバックライト機能】体温計の電源を入れるとバックライトが点灯します。体温計の操作中はバックライトが常に点灯しているので、測定結果の確認が快適に行えます。 【防水・抗菌仕様】水洗いできる防水仕様や抗菌樹脂仕様(SIAA抗菌加工)で清潔にお使いいただけます。 【かんたん電池交換】電池交換も可能なので、体温計を使い捨てずに長くお使い頂けます。 【収納ケース付き】ケース付きなので、しまう際にも傷や汚れから守れます。上部解放されているタイプのケースのため、体温計を取り出す際にいちいちケースを開閉する必要がありません。 › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "CITIZEN(シチズン) 電子 体温計 CTEB532 暗い部屋でも見えるバックライト付き 予測式30秒+実測式 SIAA抗菌 大きなピポピポ音",
+          "url": "https://www.amazon.co.jp/dp/B0F1Y9MSYW",
+          "verified": true
+        },
+        {
+          "brand": "シチズン",
+          "excerpt": "型式：CTEB532／わき下専用／バックライト",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "シチズン CTE53シリーズ CTEB532 取扱説明書",
+          "url": "https://www.citizen-systems.co.jp/cms/c-s/health/data/pdf/thermometer/WM_CTEB532_IM_2401.pdf",
+          "verified": true
+        },
+        {
+          "brand": "シチズン",
+          "excerpt": "シチズン 電子体温計 CTE53 シリーズ（CTEB532）／わき下の体温を測定",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "シチズン CTEB532 医療機器添付文書",
+          "url": "https://www.citizen-systems.co.jp/cms/c-s/health/data/pdf/thermometer/WM_CTEB532_PL_2401_0730.pdf",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "オムロンヘルスケア オムロン 電子体温計 けんおんくん MC-681",
+      "asin": "B00F5VR11A",
+      "brand": "オムロン",
+      "discovery_axis_id": "battery",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71j9gMNOSnL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B00F5VR11A",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 12604,
+      "search_key": "オムロン ヘルスケア オムロン 電子体温計 けんおんくん MC-681",
+      "selection_reason": "MC-681、わき専用、リチウム電池CR2016×1",
+      "sources": [
+        {
+          "brand": "オムロン",
+          "excerpt": "オムロンヘルスケア オムロン 電子体温計 けんおんくん MC-681\\nOMRONのストアを表示\\nこの商品について 管理医療機器 医療機器認証(承認)番号:225ACBZX00050000 商品サイズ (幅×奥行×高さ) :幅30×長さ110×厚さ14mm 原産国:中国 内容量:1本 付属品:・お試し用電池(リチウム電池CR2016×1個)・収納ケース・取扱説明書(医療機器添付文書・品質保証書付き)・EMC技術資料 原産国:中国 内容量:1本 › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "オムロンヘルスケア オムロン 電子体温計 けんおんくん MC-681",
+          "url": "https://www.amazon.co.jp/dp/B00F5VR11A",
+          "verified": true
+        },
+        {
+          "brand": "オムロン",
+          "excerpt": "オムロン 電子体温計 MC-681／わき専用／電源：リチウム電池 CR2016 × 1個",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "オムロン電子体温計 MC-681 添付文書",
+          "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/180860_225ACBZX00050000_A_01_04",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ドリテック(dretec) 体温計 予測式 15秒 早い 赤ちゃん 子供 先が曲がるやわらかタッチ わき用 音が大きい 光る バックライト 抗菌 電子体温計 大画面 デジタル TO-204AWTDI",
+      "asin": "B0BB1NLN33",
+      "brand": "ドリテック",
+      "discovery_axis_id": "battery",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51kCJBDWy-L._SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0BB1NLN33",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p6",
+      "review_count": 1209,
+      "search_key": "ドリテック (dretec) 体温計 予測式 15秒 早い 赤ちゃん 子供",
+      "selection_reason": "TO-204AWTDI、わき下予測対応、CR2032×1",
+      "sources": [
+        {
+          "brand": "ドリテック",
+          "excerpt": "ドリテック(dretec) 体温計 予測式 15秒 早い 赤ちゃん 子供 先が曲がるやわらかタッチ わき用 音が大きい 光る バックライト 抗菌 電子体温計 大画面 デジタル TO-204AWTDI\\nドリテック(dretec)のストアを表示\\nこの商品について 【先が曲がるやわらかタッチ体温計】先が曲がる便利な体温計です。先端部分が曲がるため、暴れてしまう赤ちゃんや小さな子どもの熱を簡単に測ることができる、はかりやすい体温計です。やわらかいから、わきに挟んでも痛くありません。もちろん大人の方にもおすすめです。 【検温時間15秒の予測式】検温スピードわずか15秒の予測式体温計です。「非接触は正確性が不安だけど、実測式では時間がかかる」という方にぴったりの検温が早い体温計です。抗菌樹脂仕様だから衛生的に使えます。 【大音量の2種類のブザー音で体温をお知らせ】測定結果が37.8℃以上の時は、通常とは異なるブザー音でお知らせしてくれます。高熱の時は、数字を実際に見なくても素早く気づくことができます。大音量なので、服の中でも十分聞こえます。 【大画面とバックライト】大きな画面で表示が見やすく、バックライトで暗い場所でも使えます。 医療機器認証番号：第304AKBZX00028000号 › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ドリテック(dretec) 体温計 予測式 15秒 早い 赤ちゃん 子供 先が曲がるやわらかタッチ わき用 音が大きい 光る バックライト 抗菌 電子体温計 大画面 デジタル TO-204AWTDI",
+          "url": "https://www.amazon.co.jp/dp/B0BB1NLN33",
+          "verified": true
+        },
+        {
+          "brand": "ドリテック",
+          "excerpt": "認証番号 第304AKBZX00028000号／販売名 電子体温計 TO-204／リチウム電池 CR2032×１個／予測はわき下",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "ドリテック 電子体温計 TO-204 医療機器添付文書",
+          "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/501062_304AKBZX00028000_A_01_04",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "comparison_axes_covered": [
-      "measurement_site",
-      "measurement_time",
-      "memory_app"
-    ],
-    "brand_count": 5,
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "timing",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0C6LW78X7",
+            "reason": "DT-701、わき下専用、予測約10秒と実測に対応"
+          },
+          {
+            "anchor": null,
+            "asin": "B08CMV64JX",
+            "reason": "CTE707、わき専用、予測約15秒・実測"
+          }
+        ]
+      },
+      {
+        "axis_id": "display",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B003RWTML6",
+            "reason": "ET-C231P、検温終了時のバックライト"
+          },
+          {
+            "anchor": null,
+            "asin": "B0F1Y9MSYW",
+            "reason": "CTEB532、わき下用、バックライト付き"
+          }
+        ]
+      },
+      {
+        "axis_id": "battery",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B00F5VR11A",
+            "reason": "MC-681、わき専用、リチウム電池CR2016×1"
+          },
+          {
+            "anchor": null,
+            "asin": "B0BB1NLN33",
+            "reason": "TO-204AWTDI、わき下予測対応、CR2032×1"
+          }
+        ]
+      }
+    ]
   },
-  "products": [
-    {
-      "ref": "p1",
-      "product_id": "AMZ-B0HCN2DCHT",
-      "asin": "B0HCN2DCHT",
-      "amazon_title": "ドリテック(dretec) 電子体温計 TO-601 約10秒予測式 わき用 メモリー機能 発熱アラーム ケース付",
-      "brand": "ドリテック",
-      "image_url": "https://m.media-amazon.com/images/I/41Ahmfs1ooL._SL1500_.jpg",
-      "observed_price": 1280,
-      "discovery_score": 1,
-      "selection_score": 0.93,
-      "matched_comparison_axes": [
-        "measurement_time",
-        "memory_app"
-      ],
-      "search_key": "ドリテック(dretec) 電子体温計 TO-601 約10秒予測式 わき用 メモリー機能",
-      "selected_variant": "ホワイト、ケース付1本"
-    },
-    {
-      "ref": "p2",
-      "product_id": "AMZ-B0BZHYC2NG",
-      "asin": "B0BZHYC2NG",
-      "amazon_title": "シチズン 電子体温計CTE707-E",
-      "brand": "シチズン・システムズ",
-      "image_url": "https://m.media-amazon.com/images/I/51sd-hvpP3L._SL1500_.jpg",
-      "observed_price": 2320,
-      "discovery_score": 1,
-      "selection_score": 0.7,
-      "matched_comparison_axes": [
-        "measurement_site",
-        "memory_app"
-      ],
-      "search_key": "KIRASTART インセカンズ inSeconds 非接触式温度計 1秒測定 50",
-      "selected_variant": "1本、収納ケース付"
-    },
-    {
-      "ref": "p3",
-      "product_id": "AMZ-B00F5VR11A",
-      "asin": "B00F5VR11A",
-      "amazon_title": "オムロンヘルスケア オムロン 電子体温計 けんおんくん MC-681",
-      "brand": "オムロン",
-      "image_url": "https://m.media-amazon.com/images/I/71j9gMNOSnL._AC_SL1500_.jpg",
-      "observed_price": 3000,
-      "discovery_score": 1,
-      "selection_score": 0.57,
-      "matched_comparison_axes": [
-        "measurement_time"
-      ],
-      "search_key": "ノー品 オムロン 純正品 電子体温計 けんおんくん MC-682 バック",
-      "selected_variant": "ホワイト、収納ケース付1本"
-    },
-    {
-      "ref": "p4",
-      "product_id": "AMZ-B08WXDLYD8",
-      "asin": "B08WXDLYD8",
-      "amazon_title": "エーアンドデイ 通信機能付き体温計 UT-201BLE Plus",
-      "brand": "A&D",
-      "image_url": "https://m.media-amazon.com/images/I/315Fobu-mCL.jpg",
-      "observed_price": 7036,
-      "discovery_score": 1,
-      "selection_score": 0.57,
-      "matched_comparison_axes": [
-        "measurement_time"
-      ],
-      "search_key": "Omron オムロン 電子体温計 MC-6810T2 予測式 20秒 アプリ",
-      "selected_variant": "ホワイト、1本"
-    },
-    {
-      "ref": "p5",
-      "product_id": "AMZ-B088R6Q51L",
-      "asin": "B088R6Q51L",
-      "amazon_title": "テルモ 病院用 電子体温計 C207 ET-C207S （旧ET-C205S)",
-      "brand": "テルモ",
-      "image_url": "https://m.media-amazon.com/images/I/51Ddn0a80gL._SL1000_.jpg",
-      "observed_price": 2674,
-      "discovery_score": 1,
-      "selection_score": 0.57,
-      "matched_comparison_axes": [],
-      "search_key": "テルモ 病院用 電子体温計 C207 ET-C207S （旧ET-C20",
-      "selected_variant": "1本、収納ケース付"
-    },
-    {
-      "ref": "p6",
-      "product_id": "AMZ-B0GV2B45DG",
-      "asin": "B0GV2B45DG",
-      "amazon_title": "タニタ電子体温計 BT-47A",
-      "brand": "タニタ",
-      "image_url": "https://m.media-amazon.com/images/I/41TtBH67ooL._SL1500_.jpg",
-      "observed_price": 2728,
-      "discovery_score": 1,
-      "selection_score": 0.45,
-      "matched_comparison_axes": [],
-      "search_key": "タニタ電子体温計 BT-47A",
-      "selected_variant": "1本"
-    }
-  ]
+  "slug": "digital-thermometers-6-picks"
 }

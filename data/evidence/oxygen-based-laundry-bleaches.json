@@ -4,142 +4,381 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "fabric_compatibility",
+      "id": "popular",
       "keywords": [
-        "対応繊維",
-        "色柄物",
-        "使用不可",
-        "表示確認",
-        "試し洗い"
+        "人気・定番"
       ],
-      "label": "使える繊維・色柄と使えない衣類"
+      "label": "人気・定番"
     },
     {
-      "id": "formula_dosing",
+      "id": "powder_container",
       "keywords": [
         "粉末",
-        "液体",
-        "成分",
-        "水量",
-        "使用量",
-        "洗剤との併用"
+        "本体"
       ],
-      "label": "粉末・液体の成分表示と洗濯時の使用量"
+      "label": "容器入りの粉末"
     },
     {
-      "id": "soaking_conditions",
+      "id": "powder_bags",
       "keywords": [
-        "つけ置き",
-        "水温",
-        "放置時間",
-        "すすぎ",
-        "併用禁止"
+        "袋",
+        "粉末"
       ],
-      "label": "つけ置きの水温・時間・すすぎ条件"
+      "label": "袋入り粉末"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/oxygen-based-laundry-bleaches/oxygen-based-laundry-bleaches.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "a4a66b8542b5a2cb8b20eb9d14a346d81a132e7b55d4ef5eacfe9d1e6db0633e",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24558,
+      "member_binding_revision": 4,
+      "output_tokens": 1931,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 856,
+      "session_id": "01a2445d-6d82-7bb1-840a-9b7622a2b728",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ワイドハイター ＥＸパワー 本体"
+            }
+          ],
+          "reason": "販売ページに「ワイドハイター ＥＸパワー 本体」「商品の形状 液体」「メーカー 花王」とあり、衣料用漂白剤として個別に紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ワイドハイター ＰＲＯ 抗菌リキッド 本体"
+            }
+          ],
+          "reason": "販売ページに「ワイドハイター ＰＲＯ 抗菌リキッド 本体」「商品の形状 液体」とあり、p1とは異なる製品名の液体漂白剤として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "powder_container",
+              "quote": "オキシクリーン 1500g 粉末 つけ置き 無香料 界面活性剤不使用 マルチクリーナー 洗濯"
+            }
+          ],
+          "reason": "販売ページに「オキシクリーン 1500g 粉末」「洗濯」とあり、衣類への使用が案内されている。容器形態は抜粋からは未確認。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "powder_container",
+              "quote": "ワイドハイター PRO 衣料用漂白剤 パワフルな汚れ落ち・消臭力。おしゃれ着・赤ちゃん服にもOK！ 粉末 本体 500g"
+            }
+          ],
+          "reason": "販売ページに「ワイドハイター PRO 衣料用漂白剤」「粉末 本体 500g」とある。メーカー出典には「ウールや絹、『中性』または『中性洗剤使用』の表示がある衣類にはお使いいただけません」とあり、使用上の制限も示されている。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "powder_bags",
+              "quote": "【公式】MIYOSHI 酸素系漂白剤 暮らしの酸素系漂白剤 粉末 漂白剤 衣類 黄ばみ 洗濯 キッチン 排水口 消臭 除菌 シミ抜き 汚れ 750g"
+            }
+          ],
+          "reason": "販売ページに「暮らしの酸素系漂白剤 粉末」「750g」、メーカー出典に「用途 : 衣類・食器・洗濯槽の漂白、除菌、消臭」とあり、衣類向けの粉末として紹介できる。袋入りかは抜粋からは未確認。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "powder_bags",
+              "quote": "シャボン玉 酸素系漂白剤 750g 漂白 消臭 除菌 染み抜き ナチュラルクリーニング"
+            }
+          ],
+          "reason": "販売ページに「シャボン玉 酸素系漂白剤 750g」「商品の形状 粉末」とある。メーカー出典には使えない衣類として「水洗いの出来ない衣類、水や洗濯用石けんで色が出るもの」が示されている。袋入りかは抜粋からは未確認。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "提示された商品名と出典から、衣料の洗濯に使える酸素系漂白剤を6つ識別できる。p1とp2は同じブランドの液体でも「EXパワー」と「PRO 抗菌リキッド」、p2とp4は同じPRO系列でも液体と粉末であり、同一商品の色・容量違いを示す証拠はない。各商品は担当グループで紹介できる。p3、p5、p6の容器・袋という包装形態は提示された抜粋だけでは未確認のため、記事で個別の包装形態を断定する際は根拠が必要。記事本文は未提出。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "MIYOSHI 暮らしの酸素系漂白剤 粉末 750g (× 2)",
-      "asin": "B0H99P6XFT",
-      "brand": "ミヨシ石鹸",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71YFaMHtZdL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "formula_dosing"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0H99P6XFT",
+      "amazon_title": "ワイドハイター ＥＸパワー 本体",
+      "asin": "B0C9465YD2",
+      "brand": "花王",
+      "discovery_axis_id": "popular",
+      "image_url": "https://m.media-amazon.com/images/I/71I2HpcD7LL._AC_SL1500_.jpg",
+      "model": "ワイドハイター EXパワー 本体",
+      "observed_price": 337,
+      "product_id": "AMZ-B0C9465YD2",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p1",
-      "search_key": "MIYOSHI 暮らしの酸素系漂白剤 粉末 750g (× 2)",
-      "selection_score": 0.49,
-      "selected_variant": "粉末750g×2袋"
+      "review_count": 242,
+      "search_key": "花王 ワイドハイター EXパワー 本体",
+      "selection_reason": "液体の衣料用酸素系漂白剤です。日頃の洗濯で使うなら、衣類の取り扱い表示と洗濯機の投入口の案内を照らし合わせます。本体と詰め替えは商品名を確認して買い分けます。",
+      "sources": [
+        {
+          "brand": "花王",
+          "excerpt": "ワイドハイター ＥＸパワー 本体\nこの商品について\n洗剤にプラスするだけで汚れ・ニオイ　超絶スッキリ！\n› もっと見る\nブランド\tワイドハイター\n商品の形状\t液体\n香り\tフローラル\nユニット数\t560.0 ミリリットル\n素材タイプフリー\t酵素フリー\n商品の個数\t1\n商品特長\tSeptic Safe\nメーカー\t花王\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ワイドハイター ＥＸパワー 本体",
+          "url": "https://www.amazon.co.jp/dp/B0C9465YD2?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Pix オキシフィニッシュ 1kg スプーン付 漂白 消臭 除菌",
-      "asin": "B0FPWLV5M4",
-      "brand": "ライオンケミカル Pix",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71FVgcZvPcL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0FPWLV5M4",
+      "amazon_title": "ワイドハイター ＰＲＯ 抗菌リキッド 本体",
+      "asin": "B0CBMWJGF5",
+      "brand": "花王",
+      "discovery_axis_id": "popular",
+      "image_url": "https://m.media-amazon.com/images/I/71EQWfe51LL._AC_SL1500_.jpg",
+      "model": "ワイドハイター PRO 抗菌リキッド 本体",
+      "observed_price": 458,
+      "product_id": "AMZ-B0CBMWJGF5",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p2",
-      "search_key": "Pix オキシフィニッシュ 1kg スプーン付 漂白 消臭 除菌",
-      "selection_score": 0.31,
-      "selected_variant": "1000g本体1個、スプーン付き"
+      "review_count": 172,
+      "search_key": "花王 ワイドハイター PRO 抗菌リキッド 本体",
+      "selection_reason": "ワイドハイター PROの液体タイプです。同じシリーズには粉末もあるため、商品名に「リキッド」とあるかを確かめます。衣類に使えるかは、洗濯表示とこの製品の注意書きを確認します。",
+      "sources": [
+        {
+          "brand": "花王",
+          "excerpt": "ワイドハイター ＰＲＯ 抗菌リキッド 本体\nこの商品について\nニオイ菌　抗菌シールド！洗濯槽の防カビも！\n› もっと見る\nブランド\tワイドハイター\n香り\tツンとしないさわやかな花の香り\n商品の形状\t液体\nユニット数\t560.0 ミリリットル\n商品の個数\t1\nメーカー\t花王\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ワイドハイター ＰＲＯ 抗菌リキッド 本体",
+          "url": "https://www.amazon.co.jp/dp/B0CBMWJGF5?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "オキシクリーン 1500g 粉末 つけ置き 無香料 界面活性剤不使用 マルチクリーナー 洗濯 掃除 シミ取り シミ抜き オキシ漬け 色柄物OK",
+      "asin": "B099MTRBD4",
+      "brand": "オキシクリーン",
+      "discovery_axis_id": "powder_container",
+      "image_url": "https://m.media-amazon.com/images/I/71k-fAYEXiL._AC_SL1500_.jpg",
+      "model": "粉末タイプ 1500g",
+      "observed_price": 1173,
+      "product_id": "AMZ-B099MTRBD4",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p3",
+      "review_count": 10703,
+      "search_key": "オキシクリーン 粉末タイプ 1500g",
+      "selection_reason": "1500gの粉末で、販売ページは衣類の洗濯やつけ置きでの使用を案内しています。扱える素材かを表示で確認し、使用量は容器に記載された用途別の案内を優先します。",
+      "sources": [
+        {
+          "brand": "オキシクリーン",
+          "excerpt": "オキシクリーン 1500g 粉末 つけ置き 無香料 界面活性剤不使用 マルチクリーナー 洗濯 掃除 シミ取り シミ抜き オキシ漬け 色柄物OK\nこの商品について\n【シミ抜きの場合（衣類やカーペットについた部分的シミなど）】 オキシクリーン 1/8杯　お湯 (40～60℃) 80mL あらかじめ汚れをふき取っておきます。本品をお湯に溶かし、溶液を直接汚れにつけ、1～5分ほどおきます。その後、表面が乾ききる前に柔らかい布でふき取るか、しっかりすすいでください。 布張り製品には、溶液をしみこませた白い布で汚れをふき取ってください。その後、きれいな白い布でしっかりふき取ってください。 ※汚れが残っている場合は、再度シミ抜きをおこなってください。\n漬けおき洗いの場合（食器や衣類についた広範囲のしつこいシミ汚れなど） 【オキシ漬け】 オキシクリーン 1杯　お湯 (40～60℃) 4L 本品をお湯に溶かし（衣類の場合は、洗濯表示に表記されている最高温度で使用してください）、溶液に20分～6時間ほど漬けおきします。その後、衣類は通常通り洗濯してください（汚れがひどい場合は上記「お洗濯の場合」の方法で洗濯してください）。食器等はよくすすぎ、台所洗剤で洗ってください。\n硬い表面の場合（床・壁・カウンター・玄関周りなど） 【こすり洗い】 オキシクリーン 1/8杯　お湯 (40～60℃) 100mL あらかじめ汚れをふき取っておきます。本品をお湯に溶かし、溶液を直接汚れにつけ、5～10分ほどおきます（または布やスポンジ、ブラシに取り、こすり洗いしてください）。その後、表面が乾ききる前に柔らかい布でふき取るか、しっかりすすいでください。また、色つきの素材などは変色することがありますので、十分注意してください。※洗浄する面積が広い場合は、範囲を分けて洗ってください。 目地やサッシなどにはペースト状での使用をおすすめします。\n› もっと見る\nブランド\tOXICLEAN(オキシクリーン)\n香り\t無香\n商品特長\t幅広い使用用途, 汚れ除去, 消臭\n商品の形状\t粉末\n推奨使用場所\t衣類・食器・床・タイル・ラグ・ベランダ・玄関タイル\n商品の重量\t1588 グラム\nユニット数\t1500.0 グラム\n商品のハイライト\t漂白 消臭 除菌 bleach 粉末 衣類 oxiclean キッチン 食器 風呂 洗濯槽 業務用 清掃 洗濯 掃除 タイル ラグ 大容量\n商品の個数\t1\nメーカー\tグラフィコ\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "オキシクリーン 1500g 粉末 つけ置き 無香料 界面活性剤不使用 マルチクリーナー 洗濯 掃除 シミ取り シミ抜き オキシ漬け 色柄物OK",
+          "url": "https://www.amazon.co.jp/dp/B099MTRBD4?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
       "amazon_title": "ワイドハイター PRO 衣料用漂白剤 パワフルな汚れ落ち・消臭力。おしゃれ着・赤ちゃん服にもOK！ 粉末 本体 500g",
       "asin": "B0F634XSCC",
-      "brand": "花王 ワイドハイター",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71DqgQlVcVL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "formula_dosing"
-      ],
-      "observed_price": null,
+      "brand": "花王",
+      "discovery_axis_id": "powder_container",
+      "image_url": "https://m.media-amazon.com/images/I/71Oj9MdJQdL._AC_SL1500_.jpg",
+      "model": "ワイドハイター PRO 粉末 本体",
+      "observed_price": 529,
       "product_id": "AMZ-B0F634XSCC",
-      "ref": "p3",
-      "search_key": "ワイドハイター PRO 衣料用漂白剤 パワフルな汚れ落ち・消臭力",
-      "selection_score": 0.31,
-      "selected_variant": "本体500g1個"
-    },
-    {
-      "amazon_title": "オキシクリーン パワーリキッド 660ml 液体 酸素系漂白剤 衣類用 洗濯 クリーンフローラルの香り",
-      "asin": "B0CVQ8NWLJ",
-      "brand": "オキシクリーン",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71o1VDQbvIL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "formula_dosing"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0CVQ8NWLJ",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p4",
-      "search_key": "ワイドハイター PRO 衣料用漂白剤 パワフルな汚れ落ち・消臭力",
-      "selection_score": 0.31,
-      "selected_variant": "660mL本体1本、クリーンフローラルの香り"
+      "review_count": 618,
+      "search_key": "花王 ワイドハイター PRO 粉末 本体",
+      "selection_reason": "500gの粉末タイプです。メーカーは、ウールや絹など使えない衣類も案内しています。液体の容器につめかえず、洗濯表示と商品の注意書きで対象の衣類を確かめます。",
+      "sources": [
+        {
+          "brand": "花王",
+          "excerpt": "ワイドハイター PRO 衣料用漂白剤 パワフルな汚れ落ち・消臭力。おしゃれ着・赤ちゃん服にもOK！ 粉末 本体 500g\nこの商品について\nパワフルな汚れ落ち・消臭力\n黄ばみ・黒ずみ・血液・食べこぼしに\nガンコ汚れ、面白いほど落ちまくる！\n生地を傷みにくく、おしゃれ着にも赤ちゃん服にもOK！\n色柄物にも安心な酸素系漂白剤（粉末タイプ）\n清潔なホワイトフローラルの香り\n› もっと見る\nブランド\tワイドハイター\n商品の形状\t粉末\nユニット数\t500.0 グラム\n商品の個数\t1\nメーカー\t花王\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ワイドハイター PRO 衣料用漂白剤 パワフルな汚れ落ち・消臭力。おしゃれ着・赤ちゃん服にもOK！ 粉末 本体 500g",
+          "url": "https://www.amazon.co.jp/dp/B0F634XSCC?language=ja_JP&th=1",
+          "verified": true
+        },
+        {
+          "brand": "花王",
+          "excerpt": "ウールや絹、「中性」または「中性洗剤使用」の表示がある衣類にはお使いいただけません。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ワイドハイター PRO 粉末と液体シリーズの違い｜花王",
+          "url": "https://www.kao.com/jp/qa/detail/16470/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "arau. アラウ. 酸素系漂白剤 850g 無添加 ラベンダー＆スペアミントの香り",
-      "asin": "B0DZ2M92M4",
-      "brand": "サラヤ アラウ.",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71hT2huI9XL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0DZ2M92M4",
+      "amazon_title": "【公式】MIYOSHI 酸素系漂白剤 暮らしの酸素系漂白剤 粉末 漂白剤 衣類 黄ばみ 洗濯 キッチン 排水口 消臭 除菌 シミ抜き 汚れ 750g",
+      "asin": "B096TSC324",
+      "brand": "ミヨシ石鹸",
+      "discovery_axis_id": "powder_bags",
+      "image_url": "https://m.media-amazon.com/images/I/61F0-UcrM-L._AC_SL1500_.jpg",
+      "model": "暮らしの酸素系漂白剤",
+      "observed_price": 551,
+      "product_id": "AMZ-B096TSC324",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p5",
-      "search_key": "arau. アラウ. 酸素系漂白剤 850g 無添加 ラベンダー",
-      "selection_score": 0.31,
-      "selected_variant": "850g1袋、ラベンダー＆スペアミント"
+      "review_count": 514,
+      "search_key": "ミヨシ石鹸 暮らしの酸素系漂白剤",
+      "selection_reason": "750g入りの粉末です。メーカーは衣類への使用を案内しています。毎回の洗濯に使う場合も、使いたい衣類に酸素系漂白剤を使用できるかを洗濯表示で先に確かめます。",
+      "sources": [
+        {
+          "brand": "ミヨシ石鹸",
+          "excerpt": "【公式】MIYOSHI 酸素系漂白剤 暮らしの酸素系漂白剤 粉末 漂白剤 衣類 黄ばみ 洗濯 キッチン 排水口 消臭 除菌 シミ抜き 汚れ 750g\nこの商品について\nセスキより強いアルカリに発泡力が加わった「暮らしの酸素系漂白剤」。強力なパワーで漂白・除菌・消臭。\n色物衣類からキッチン用品、排水口のお掃除など、さまざまな暮らしのシーンで活躍。\n使用後は炭酸ソーダ水と空気に還るエコな洗浄剤です。\n内容量：750g\n商品サイズ（幅×高さ×奥行）：160×250×80mm\n› もっと見る\nブランド\tMIYOSHI\n商品特長\t粉末, 酸素系\n商品の形状\t粉\n推奨使用場所\t食器\n商品の重量\t750 グラム\nユニット数\t750.0 グラム\n商品の個数\t1\nメーカー\tミヨシ石鹸\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【公式】MIYOSHI 酸素系漂白剤 暮らしの酸素系漂白剤 粉末 漂白剤 衣類 黄ばみ 洗濯 キッチン 排水口 消臭 除菌 シミ抜き 汚れ 750g",
+          "url": "https://www.amazon.co.jp/dp/B096TSC324?language=ja_JP&th=1",
+          "verified": true
+        },
+        {
+          "brand": "ミヨシ石鹸",
+          "excerpt": "用途 : 衣類・食器・洗濯槽の漂白、除菌、消臭",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "暮らしの酸素系漂白剤 750g｜MIYOSHI公式",
+          "url": "https://miyoshisoap.co.jp/products/4537130102503",
+          "verified": true
+        }
+      ]
     },
     {
       "amazon_title": "シャボン玉 酸素系漂白剤 750g 漂白 消臭 除菌 染み抜き ナチュラルクリーニング",
       "asin": "B07HFMH2F3",
       "brand": "シャボン玉石けん",
-      "discovery_score": 1,
+      "discovery_axis_id": "powder_bags",
       "image_url": "https://m.media-amazon.com/images/I/61rdoC70L+L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "formula_dosing"
-      ],
-      "observed_price": null,
+      "model": "酸素系漂白剤 750g",
+      "observed_price": 461,
       "product_id": "AMZ-B07HFMH2F3",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p6",
-      "search_key": "花王(Kao) ワイドハイター EXパワー 粉末タイプ 3.5k",
-      "selection_score": 0.31,
-      "selected_variant": "750g1袋"
+      "review_count": 4384,
+      "search_key": "シャボン玉石けん 酸素系漂白剤 750g",
+      "selection_reason": "750g入りで、メーカーは水洗いできない衣類や、水や洗濯用石けんで色が出る衣類には使えないと案内しています。つけ置きに使うなら、衣類と容器の両方が対象かを確認します。",
+      "sources": [
+        {
+          "brand": "シャボン玉石けん",
+          "excerpt": "シャボン玉 酸素系漂白剤 750g 漂白 消臭 除菌 染み抜き ナチュラルクリーニング\nこの商品について\nこれ１つで漂白・除菌・消臭ができます。塩素系特有のツーンとしたニオイがなく、色柄モノにもお使いいただけます。\n原産国：日本\n全成分：過炭酸ナトリウム（酸素系）\n内容量:750g\n商品サイズ (幅×奥行×高さ) :幅155mm×奥行80mm×高さ260mm\n› もっと見る\nブランド\tシャボン玉\n香り\t無香\n商品特長\tカラープロテクション, クレンジング, ホワイトニング, 殺菌, 消臭\n商品の形状\t粉末\n推奨使用場所\tガラス, ステンレス, セラミック, プラスチック, 布地, 木材, 竹材\n商品の重量\t750 グラム\nユニット数\t750.0 グラム\n商品の個数\t1\nメーカー\tシャボン玉石けん\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "シャボン玉 酸素系漂白剤 750g 漂白 消臭 除菌 染み抜き ナチュラルクリーニング",
+          "url": "https://www.amazon.co.jp/dp/B07HFMH2F3?language=ja_JP&th=1",
+          "verified": true
+        },
+        {
+          "brand": "シャボン玉石けん",
+          "excerpt": "酸素系漂白剤が使えないものは、水洗いの出来ない衣類、水や洗濯用石けんで色が出るもの",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "酸素系漂白剤 750g｜シャボン玉石けん",
+          "url": "https://shabon.com/shop/item/2223",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "formula_dosing"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0C9465YD2",
+            "reason": "液体の衣料用酸素系漂白剤です。日頃の洗濯で使うなら、衣類の取り扱い表示と洗濯機の投入口の案内を照らし合わせます。本体と詰め替えは商品名を確認して買い分けます。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0CBMWJGF5",
+            "reason": "ワイドハイター PROの液体タイプです。同じシリーズには粉末もあるため、商品名に「リキッド」とあるかを確かめます。衣類に使えるかは、洗濯表示とこの製品の注意書きを確認します。"
+          }
+        ]
+      },
+      {
+        "axis_id": "powder_container",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B099MTRBD4",
+            "reason": "1500gの粉末で、販売ページは衣類の洗濯やつけ置きでの使用を案内しています。扱える素材かを表示で確認し、使用量は容器に記載された用途別の案内を優先します。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0F634XSCC",
+            "reason": "500gの粉末タイプです。メーカーは、ウールや絹など使えない衣類も案内しています。液体の容器につめかえず、洗濯表示と商品の注意書きで対象の衣類を確かめます。"
+          }
+        ]
+      },
+      {
+        "axis_id": "powder_bags",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B096TSC324",
+            "reason": "750g入りの粉末です。メーカーは衣類への使用を案内しています。毎回の洗濯に使う場合も、使いたい衣類に酸素系漂白剤を使用できるかを洗濯表示で先に確かめます。"
+          },
+          {
+            "anchor": null,
+            "asin": "B07HFMH2F3",
+            "reason": "750g入りで、メーカーは水洗いできない衣類や、水や洗濯用石けんで色が出る衣類には使えないと案内しています。つけ置きに使うなら、衣類と容器の両方が対象かを確認します。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 4,
+    "candidate_count": 10,
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "oxygen-based-laundry-bleaches"
 }
