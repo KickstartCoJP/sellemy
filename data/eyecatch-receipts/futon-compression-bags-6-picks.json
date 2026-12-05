@@ -1,9 +1,55 @@
 {
-  "generation_method": "chatgpt_chat",
-  "provider": "chatgpt_chat",
-  "image_sha256": "503f6e7e467b7d3e4ebac8ad931b9e73566583055fc33e0a80599b233c99c780",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:22:37.630822+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "registered_at": "2026-10-06T11:26:13.333180+00:00",
-  "chat_ref": "REQUEST-BU002-EYECATCH-FUTON-COMPRESSION-BAGS-6-PICKS-67E66F198A"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "38e1272355fee086b4faabad9e2b94ebb87ddf2b0f5135d3a1d6e269bfd01530",
+  "member_binding_revision": 71,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-18-05-01a2446c-6b58-79d1-a080-fd5b1c9ee3ab.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 61,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:22:37.632829+00:00",
+  "summary": "押し入れの前で布団を圧縮袋に入れ、手で押して収納を準備する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2446c-6b58-79d1-a080-fd5b1c9ee3ab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 150016,
+    "input_tokens": 155907,
+    "output_tokens": 705,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 156612,
+    "uncached_input_tokens": 5891
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "38e1272355fee086b4faabad9e2b94ebb87ddf2b0f5135d3a1d6e269bfd01530",
+    "model": "gpt-6-sol",
+    "reason": "布団圧縮袋を手で押している場面で記事内容に合い、手足や袋に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
