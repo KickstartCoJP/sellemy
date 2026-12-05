@@ -4,164 +4,424 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "carrying_capacity",
+      "id": "popular",
       "keywords": [
-        "容量",
-        "最大積載量",
-        "開口部",
-        "バッグ着脱"
+        "帰宅したらバッグだけ運びたい"
       ],
-      "label": "バッグ容量と最大積載量"
+      "label": "帰宅したらバッグだけ運びたい"
     },
     {
-      "id": "wheels_handle",
+      "id": "folded",
       "keywords": [
-        "車輪径",
-        "車輪数",
-        "ハンドル高さ",
-        "引く・押す"
+        "玄関にしまうときの寸法で選ぶ"
       ],
-      "label": "車輪とハンドルの構成"
+      "label": "玄関にしまうときの寸法で選ぶ"
     },
     {
-      "id": "storage_portability",
+      "id": "load_layout",
       "keywords": [
-        "折りたたみ寸法",
-        "本体重量",
-        "持ち手",
-        "自立"
+        "荷物を載せる場所と車輪まわりを見る"
       ],
-      "label": "折りたたみ寸法と持ち上げやすさ"
+      "label": "荷物を載せる場所と車輪まわりを見る"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/shopping-carry-carts/shopping-carry-carts.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "22255cc6b4bd0677176185cb887fd61aaf8637b4abf19fef79efea837f660d3c",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24238,
+      "member_binding_revision": 4,
+      "output_tokens": 922,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 128,
+      "session_id": "01a2443e-da3f-7a13-9aee-f483c9fa6bb4",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "バッグのみで使用可能"
+            }
+          ],
+          "reason": "レップの550731は買い物用のトートカート。メーカー資料にバッグ単体で使える旨があり、帰宅後にバッグだけ運ぶ切り口に合う。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "バッグは脱着式。フレームは折りたためるので、コンパクトに収納可能。適正容量（約）25L。"
+            }
+          ],
+          "reason": "キャプテンスタッグのUW-6003は買い物用カート。メーカー資料がバッグの着脱と約25Lの容量を示しており、帰宅後にバッグを外して運ぶ切り口に合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "folded",
+              "quote": "＜収納時＞約H52.0×W38.0×D14.0cm。"
+            }
+          ],
+          "reason": "シフレの4042はショッピングカート。メーカー資料に収納時の寸法があり、玄関での収納寸法を考える切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "folded",
+              "quote": "折りたたみ寸法（cm）全幅33、全高63、全長15。"
+            }
+          ],
+          "reason": "幸和製作所のFC01Nは買い物用カート。販売店資料に折りたたみ寸法があり、玄関での収納寸法を考える切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "load_layout",
+              "quote": "上段だけでなく、下段にもカゴを載せられる設計に進化。"
+            }
+          ],
+          "reason": "EcoCa エクセラ ECE020Sは買い物用カート。商品掲載情報に下段にもカゴを載せられる設計とあり、荷物を載せる場所を考える切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "load_layout",
+              "quote": "スーパーなどの店内カゴが載せられます。"
+            }
+          ],
+          "reason": "ユーバ産業のA-0245Mは買い物用ワイヤーカート。メーカー資料に店内カゴを載せられる旨があり、荷物を載せる場所を考える切り口に合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はブランド・型番または商品名で識別でき、買い物用カートというテーマと各紹介切り口に適合する。各商品の紹介理由は提示された出典の記述で支えられている。記事本文がないため、本文に関する項目は判定対象外。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
-    {
-      "amazon_title": "【大容量35L・折りたたみ】ショッピングカート 買い物カート 35L 2WAY リュック キャリーカート 保冷保温 (ブラック)",
-      "asin": "B0GRGY8KRL",
-      "brand": "R・BOOM",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61YxVVuzjrL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "carrying_capacity"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0GRGY8KRL",
-      "ref": "p1",
-      "search_key": "ショッピングカート 買い物カート 35L 2WAY リュック キ",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "color": "ブラック",
-        "capacity_l": 35
-      }
-    },
-    {
-      "amazon_title": "EcoCa エコカエクセラ 【保冷バッグ2個セット】 ハンドル高さ調節 下段にカゴ設置可能 ショッピング 買い物 カート キャリー ＜ECE020S＞",
-      "asin": "B0FQ55V7BN",
-      "brand": "EcoCa",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61WIrFIqmML._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "wheels_handle"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0FQ55V7BN",
-      "ref": "p2",
-      "search_key": "EcoCa エコカエクセラ ハンドル高さ調節 下段にカゴ設置可能",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "color": "ブラックフレーム/チャコールバッグ",
-        "bags": 2,
-        "max_load_kg": 35
-      }
-    },
     {
       "amazon_title": "レップ(Rep) Cocoro(コ・コロ) ショッピングカート トート カートセット ブラック 22L 荷物フック付き 折り畳み式 保冷 保温 エコバッグ 買い物 おしゃれ 可愛い シンプル 便利 コンパクト 軽量 キャンプ 運動会 花見 運動会 550731",
       "asin": "B0CRKQQCL7",
       "brand": "レップ",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
       "image_url": "https://m.media-amazon.com/images/I/71f95tX7UzL._SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "model": "550731",
       "observed_price": null,
       "product_id": "AMZ-B0CRKQQCL7",
+      "provisional": false,
+      "rating": null,
+      "ref": "p1",
+      "review_count": null,
+      "search_key": "レップ 550731 買い物カート",
+      "selection_reason": "22L、バッグ単体にできるトート",
+      "sources": [
+        {
+          "brand": "レップ",
+          "excerpt": "レップ(Rep) Cocoro(コ・コロ) ショッピングカート トート カートセット ブラック 22L 荷物フック付き 折り畳み式 保冷 保温 エコバッグ 買い物 おしゃれ 可愛い シンプル 便利 コンパクト 軽量 キャンプ 運動会 花見 運動会 550731\nこの商品について サイズ：バッグ/W30.0×D18.5×H40.5cm、カート/高さ86.0cm 素材：フレーム/スチール、バッグ表地/ポリエステル100%、バッグ裏地/アルミ蒸着フィルム 本体容量：22L(レジカゴ約1杯分) 耐荷重22kgまで 保温・保冷機能付き › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "レップ(Rep) Cocoro(コ・コロ) ショッピングカート トート カートセット ブラック 22L 荷物フック付き 折り畳み式 保冷 保温 エコバッグ 買い物 おしゃれ 可愛い シンプル 便利 コンパクト 軽量 キャンプ 運動会 花見 運動会 550731",
+          "url": "https://www.amazon.co.jp/dp/B0CRKQQCL7?psc=1",
+          "verified": true
+        },
+        {
+          "brand": "レップ",
+          "excerpt": "ココロ トートカート。■容量：22L。■仕様：保冷保温機能、フレーム折りたたみ可能、フック付き、バッグのみで使用可能、サイドポケット付き。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "レップ ココロ トートカート 550731",
+          "url": "https://www.rep.co.jp/products/cocoro_tote",
+          "verified": true
+        },
+        {
+          "brand": "レップ",
+          "excerpt": "メーカー：レップ ／型番：550731 ／JANコード：4534863550731。仕様：フレーム折りたたみ可能、バッグのみで使用可能。",
+          "http_status": 200,
+          "source_type": "retailer",
+          "title": "レップ トートカート 550731",
+          "url": "https://www.askul.co.jp/p/RE49268/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "キャプテンスタッグ ライフ カートウイズキャリー(ネイビー) UW-6003",
+      "asin": "B00DCM2W68",
+      "brand": "キャプテンスタッグ",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51ro4Hec1PL._AC_SL1200_.jpg",
+      "model": "UW-6003",
+      "observed_price": null,
+      "product_id": "AMZ-B00DCM2W68",
+      "provisional": false,
+      "rating": null,
+      "ref": "p2",
+      "review_count": null,
+      "search_key": "キャプテンスタッグ UW-6003 買い物カート",
+      "selection_reason": "約25L、着脱式バッグ、背面ファスナーポケット",
+      "sources": [
+        {
+          "brand": "キャプテンスタッグ",
+          "excerpt": "キャプテンスタッグ ライフ カートウイズキャリー(ネイビー) UW-6003\nこの商品について 原産国:中国 製品サイズ:(約)収納サイズ/幅560×奥行370×厚さ160mm、使用サイズ/幅370×奥行310×高さ925mm 製品重量:(約)1.92kg 材質:フレーム/鉄(エポキシ樹脂塗装)、ハンドル、フック/ポリプロピレン、車輪/ポリプロピレン、EVA樹脂、バッグ表地/ポリエステル、バッグ裏地/アルミ蒸着シート 耐荷重:(約)10kg 適正容量:(約)25L › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "キャプテンスタッグ ライフ カートウイズキャリー(ネイビー) UW-6003",
+          "url": "https://www.amazon.co.jp/dp/B00DCM2W68?th=1",
+          "verified": true
+        },
+        {
+          "brand": "キャプテンスタッグ",
+          "excerpt": "UW-6003 ライフカートウイズキャリー(ネイビー)。バッグは脱着式。フレームは折りたためるので、コンパクトに収納可能。適正容量（約）25L。背面ファスナーポケット。JANコード 4560464230994。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "キャプテンスタッグ ライフカートウイズキャリー UW-6003",
+          "url": "https://www.captainstag.net/products/UW-6003.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ショッピングカート リサ・ラーソン 保冷保温 折りたたみ カート用フック カサ入れポケット 4042",
+      "asin": "B0BLP23X2D",
+      "brand": "シフレ",
+      "discovery_axis_id": "folded",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61WXOJXao4L._AC_SL1500_.jpg",
+      "model": "TRC4042",
+      "observed_price": null,
+      "product_id": "AMZ-B0BLP23X2D",
+      "provisional": false,
+      "rating": null,
       "ref": "p3",
-      "search_key": "ショッピングキャリー キャリーカート 折りたたみ ショッピングカ",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "ブラック",
-        "capacity_l": 22,
-        "bag_cm": [
-          30,
-          18.5,
-          40.5
-        ]
-      }
+      "review_count": null,
+      "search_key": "シフレ TRC4042 買い物カート",
+      "selection_reason": "収納約H52×W38×D14cm、約35L、傘ポケット",
+      "sources": [
+        {
+          "brand": "シフレ",
+          "excerpt": "ショッピングカート リサ・ラーソン 保冷保温 折りたたみ カート用フック カサ入れポケット 4042\n",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ショッピングカート リサ・ラーソン 保冷保温 折りたたみ カート用フック カサ入れポケット 4042",
+          "url": "https://www.amazon.co.jp/dp/B0BLP23X2D",
+          "verified": true
+        },
+        {
+          "brand": "シフレ",
+          "excerpt": "リサ・ラーソンのショッピングカート 4042。カサ入れポケット付き。＜収納時＞約H52.0×W38.0×D14.0cm。●容量：約35L。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "シフレ リサ・ラーソン ショッピングカート TRC4042",
+          "url": "https://www.siffler-store.com/c/zakka/TRC4042-LL",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "［神戸リベラル］ 【日本製YKKファスナー】 【大型ダブルキャスター】保温保冷 ショッピングキャリー 折り畳み可能 横押し 軽量 ショッピングカート 組み立て済み 605 (ブラックヘアライン)",
-      "asin": "B0GNMBQ8VX",
-      "brand": "BAGING",
+      "amazon_title": "幸和製作所 テイコブ(TacaoF) テイコブ買い物キャリー ブラック FC01N-BK",
+      "asin": "B07F7TP9RB",
+      "brand": "幸和製作所",
+      "discovery_axis_id": "folded",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71q5vPx5YDL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51ELVhpdHfL._AC_SL1000_.jpg",
+      "model": "FC01N-BK",
       "observed_price": null,
-      "product_id": "AMZ-B0GNMBQ8VX",
+      "product_id": "AMZ-B07F7TP9RB",
+      "provisional": false,
+      "rating": null,
       "ref": "p4",
-      "search_key": "［神戸リベラル］ 保温保冷 ショッピングキャリー 折り畳み可能",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "ブラックヘアライン",
-        "capacity_l": 30,
-        "weight_kg": 1.9
-      }
+      "review_count": null,
+      "search_key": "幸和製作所 FC01N-BK 買い物カート",
+      "selection_reason": "折りたたみ時幅33×奥行15×高さ63cm、保冷バッグ",
+      "sources": [
+        {
+          "brand": "幸和製作所",
+          "excerpt": "幸和製作所 テイコブ(TacaoF) テイコブ買い物キャリー ブラック FC01N-BK\n",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "幸和製作所 テイコブ(TacaoF) テイコブ買い物キャリー ブラック FC01N-BK",
+          "url": "https://www.amazon.co.jp/dp/B07F7TP9RB?psc=1",
+          "verified": true
+        },
+        {
+          "brand": "幸和製作所",
+          "excerpt": "品番（メーカー） FC01N。お買い物に便利な保冷バッグ付きのショッピングカート。折りたたみ寸法（cm）全幅33、全高63、全長15。",
+          "http_status": 200,
+          "source_type": "retailer",
+          "title": "幸和製作所 テイコブ買い物キャリー FC01N-BK",
+          "url": "https://www.yua-shop.jp/fs/norimono/sc_price/silver-car-s14-040",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ナイスウェイ 軽量 2段ショッピングカート 折りたたみ 耐荷重25kg",
-      "asin": "B0GJD3TW8W",
-      "brand": "ナイスウェイ",
+      "amazon_title": "EcoCa エコカエクセラ 【保冷バッグ2個セット】 ハンドル高さ調節 下段にカゴ設置可能 ショッピング 買い物 カート キャリー ＜ECE020S＞",
+      "asin": "B0FQ55V7BN",
+      "brand": "プライムダイレクト",
+      "discovery_axis_id": "load_layout",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61nNdKDsQ8L._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61WIrFIqmML._AC_SL1500_.jpg",
+      "model": "ECE020S",
       "observed_price": null,
-      "product_id": "AMZ-B0GJD3TW8W",
+      "product_id": "AMZ-B0FQ55V7BN",
+      "provisional": false,
+      "rating": null,
       "ref": "p5",
-      "search_key": "ナイスウェイ 軽量 2段ショッピングカート 折りたたみ 耐荷重2",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "ブラック",
-        "max_load_kg": 25,
-        "weight_kg": 4.2
-      }
+      "review_count": null,
+      "search_key": "プライムダイレクト ECE020S 買い物カート",
+      "selection_reason": "上段・下段のカゴ置き、保冷バッグ2個、高さ調整3段階",
+      "sources": [
+        {
+          "brand": "プライムダイレクト",
+          "excerpt": "EcoCa エコカエクセラ 【保冷バッグ2個セット】 ハンドル高さ調節 下段にカゴ設置可能 ショッピング 買い物 カート キャリー ＜ECE020S＞\nこの商品について 機能も、見た目も、妥協しない。エコカシリーズの最上位モデル、エコカ（EcoCa）エクセラ登場。 上段だけでなく、下段にもカゴを載せられる設計に進化。 下段の積載量が従来モデルの5kgから10kg(下段)へアップし、まとめ買いもより快適になりました！ ハンドル部分にはレザー調カバーを採用。 手に馴染みやすく、見た目にも上質感をプラスしました。 車輪には反射加工を施し、夕方や夜間の移動時にも存在感をアピール。 さらに、保冷バッグ付き。冷蔵・冷凍食品の買い物にも対応し、一年を通して便利にお使いいただけます。 本体カラーはブラック。落ち着きがあり、性別を問わず使いやすいスタイリッシュなデザインです。 3段階にハンドルの高さが調節できるので、無理のない姿勢で快適にお使いいただけます。 ☆☆累計販売数11万台突破！☆☆ 多くの方に選ばれているエコカシリーズ。その中でも、機能・積載量・デザインにこだわったエクセラモデルです ♪ =====『EcoCaエクセラ』の7つのポイント=====①気分が上がるおしゃれな外観②下段にもカゴがセットできる③保冷マイバッグを標準装備④視認性に配慮した車輪⑤ワンタッチで立上げ＆折りたたみ⑥ハンドルの高さが3段階に調節可能⑦いつでも止められるブレーキ付き ※エコカ専用ペットキャリーバッグ設置可能 【セット内容】本体、保冷バッグ×2（チャコールグレー）、取扱説明書一式 どの世代の方でもおしゃれにお買いものを楽しめるよう、上品な織り感がおしゃれなチャコールグレーのシャンブレー素材、またハンドルカバーもレザー調に一新しました！おしゃれなEcoCaでお買い物をお楽しみください！※商品画像はご覧になるモニターや照明の環境により、実際の色と異なって見える場合がございます。あらかじめご了承ください。 【サイズ（約）】 【使用時】幅460×奥行き735×高さ1,000mm 【折りたたみ時】幅460×奥行き250×高さ615mm 【バッグサイズ】幅331×奥行き516×高さ260mm 【重量】本体：約4.7kg、保冷バッグ：約0.8kg 【素材】 【本体】フレーム部：鉄、アルミニウム、持ち手部：PUレザー、タイヤ：合成樹脂（EVA） 【保冷バッグ】生地：ポリエステル（内布：アルミニウム加工）【本体耐荷重】35㎏(上段25kg 下段10kg)【バッグ耐荷重】25kg 【お買い物時に大活躍】家からスーパーまで、スーパーから駐車場まで、道中の坂道やエレベーターもあなたはエコカを押すだけ！ほとんどのスーパーのかごがセット可能！ 【こんな方におすすめです】 ・まとめ買いが多い方 ・積載量を重視して選びたい方 ・機能性だけでなく見た目にもこだわりたい方 ・ワンランク上のショッピングカートをお探しの方 ・身長に合ったハンドル高さで使いたい方 ・通常モデルの使いやすさはそのままに、快適さを求める方 ・毎日の買い物を少しでもラクにしたい方 ・重い荷物の持ち運びが負担に感じる方 ・ご家族へのプレゼントをお探しの方 › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "EcoCa エコカエクセラ 【保冷バッグ2個セット】 ハンドル高さ調節 下段にカゴ設置可能 ショッピング 買い物 カート キャリー ＜ECE020S＞",
+          "url": "https://www.amazon.co.jp/dp/B0FQ55V7BN",
+          "verified": true
+        },
+        {
+          "brand": "プライムダイレクト",
+          "excerpt": "Ecoca Excella エコカ エクセラ（本体＋保冷バッグ２個）。折りたたみ時 幅460×奥行き615×高さ240mm。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "EcoCa エクセラ 保冷バッグ2個セット ECE020S",
+          "url": "https://www.primedirect.jp/products/ECE020S-normal/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Vtuesxn【5輪+大容量33L】ショッピングカート 折りたたみ カートセットショッピングキャリー 横押し 5輪 保冷機能付き ハンドル長さ調節3段階軽量 2WAY 買い物かご 取り外し可能 簡単組立 荷物運び便利グッズ、ピクニック、キャンプ、運動会、花見、防災グッズ",
-      "asin": "B0DZTWJHPZ",
-      "brand": "Vtuesxn",
+      "amazon_title": "ユーバ産業 アルミワイヤーカート メッシュ紺 A-0245M",
+      "asin": "B075XF8K95",
+      "brand": "ユーバ産業",
+      "discovery_axis_id": "load_layout",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61Fl1nf6bCL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "carrying_capacity"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/812+HWqPO7L._AC_SL1500_.jpg",
+      "model": "A-0245M",
       "observed_price": null,
-      "product_id": "AMZ-B0DZTWJHPZ",
+      "product_id": "AMZ-B075XF8K95",
+      "provisional": false,
+      "rating": null,
       "ref": "p6",
-      "search_key": "ショッピングカート 折りたたみ カートセットショッピングキャリー",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "color": "ブラック",
-        "capacity_l": 33,
-        "max_load_kg": 20
-      }
+      "review_count": null,
+      "search_key": "ユーバ産業 A-0245M 買い物カート",
+      "selection_reason": "30Lバッグ、車輪径は前輪140mm・後輪170mm",
+      "sources": [
+        {
+          "brand": "ユーバ産業",
+          "excerpt": "ユーバ産業 アルミワイヤーカート メッシュ紺 A-0245M\nこの商品について 商品の仕様、用途:外出用 商品サイズ (幅×奥行×高さ) :幅48.5×奥行49.5×高さ88~98(3段階/5cm)cm 原産国:日本 内容量:1台 › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ユーバ産業 アルミワイヤーカート メッシュ紺 A-0245M",
+          "url": "https://www.amazon.co.jp/dp/B075XF8K95?th=1",
+          "verified": true
+        },
+        {
+          "brand": "ユーバ産業",
+          "excerpt": "ワイヤーカート A-0245M（メッシュ紺）。バッグ容量：30L。スーパーなどの店内カゴが載せられます。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ユーバ産業 ワイヤーカート A-0245M",
+          "url": "https://www.uber.co.jp/ncp/shopping_cart01.html",
+          "verified": true
+        },
+        {
+          "brand": "ユーバ産業",
+          "excerpt": "品番 A-0245M。容量(L) (バッグ)30。車輪径(Φmm)前輪/後輪 140/170。",
+          "http_status": 200,
+          "source_type": "retailer",
+          "title": "ユーバ産業 ワイヤーカート A-0245M メッシュ紺",
+          "url": "https://www.monotaro.com/p/2566/7566/",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "carrying_capacity",
-      "wheels_handle"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B0CRKQQCL7",
+            "reason": "22L、バッグ単体にできるトート"
+          },
+          {
+            "asin": "B00DCM2W68",
+            "reason": "約25L、着脱式バッグ、背面ファスナーポケット"
+          }
+        ]
+      },
+      {
+        "axis_id": "folded",
+        "products": [
+          {
+            "asin": "B0BLP23X2D",
+            "reason": "収納約H52×W38×D14cm、約35L、傘ポケット"
+          },
+          {
+            "asin": "B07F7TP9RB",
+            "reason": "折りたたみ時幅33×奥行15×高さ63cm、保冷バッグ"
+          }
+        ]
+      },
+      {
+        "axis_id": "load_layout",
+        "products": [
+          {
+            "asin": "B0FQ55V7BN",
+            "reason": "上段・下段のカゴ置き、保冷バッグ2個、高さ調整3段階"
+          },
+          {
+            "asin": "B075XF8K95",
+            "reason": "30Lバッグ、車輪径は前輪140mm・後輪170mm"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 15,
+    "grouping_mode": "legacy_verified_use_case",
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "shopping-carry-carts"
 }
