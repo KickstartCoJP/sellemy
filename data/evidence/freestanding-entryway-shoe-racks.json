@@ -4,146 +4,359 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "shoe_clearance",
+      "id": "popular",
       "keywords": [
-        "有効幅",
-        "有効奥行き",
-        "棚間隔",
-        "ブーツ",
-        "靴の実寸"
+        "人気・定番"
       ],
-      "label": "棚の有効寸法と収納する靴の高さ"
+      "label": "置く幅から見直したいとき"
     },
     {
-      "id": "shelf_structure",
+      "id": "adjustable_shelves",
       "keywords": [
-        "棚板",
-        "バー",
-        "棚の取り外し",
-        "高さ調節",
-        "棚別耐荷重"
+        "取り外し",
+        "棚を組み替える",
+        "ブーツ収納"
       ],
-      "label": "棚の構造と配置変更"
+      "label": "丈の異なる靴を置く棚を組み替えたいとき"
     },
     {
-      "id": "footprint_and_installation",
+      "id": "slim_vertical",
       "keywords": [
-        "幅",
-        "奥行き",
-        "高さ",
-        "組み立て",
-        "転倒対策"
+        "スリム",
+        "縦長",
+        "幅を抑える"
       ],
-      "label": "外寸と組み立て・設置条件"
+      "label": "靴を縦方向にまとめたいとき"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/freestanding-entryway-shoe-racks/freestanding-entryway-shoe-racks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "ac93f94ee4b521030a38fc85ed3df8c1dc842142544d1e26ae8f7fd096fdf653",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24591,
+      "member_binding_revision": 4,
+      "output_tokens": 1287,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 321,
+      "session_id": "01a243f3-4d5b-7430-b60f-39bb45d2ce41",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Approx. W 16.1 - 27.6 x D 9.8 x H 18.1 inches (41 - 70 x 25 x 46 cm)"
+            }
+          ],
+          "reason": "山崎実業の3段伸縮式シューズラックとして識別できる。掲載資料の「41 - 70 x 25 x 46 cm」「Expandable」は、置く幅に合わせる紹介切り口を支える。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Product Dimensions 30.5D x 29.7W x 76.7H cm"
+            }
+          ],
+          "reason": "平和工業のクリスタル5段ラックとして識別できる。掲載資料に幅約29.7cmの寸法があり、設置幅から選ぶ切り口に合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "adjustable_shelves",
+              "quote": "棚は取り外せるデザインでブーツなども収納可能です。"
+            }
+          ],
+          "reason": "APICIZONの8段ラックとして識別できる。掲載資料は棚の取り外しとブーツ収納を明記しており、丈の異なる靴に合わせる切り口を支える。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "adjustable_shelves",
+              "quote": "By removing the middle steel pipe, you can use it as a boot or high-cut shoes"
+            }
+          ],
+          "reason": "ZENTOUの10段ラックとして識別できる。掲載資料は中段のパイプを外してブーツなどを置けると明記している。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "slim_vertical",
+              "quote": "レギュラー：幅36×奥行31×高さ85cm。固定ができる構造の傘立てリングです。簡単に取り外しができる傘受けトレイです。"
+            }
+          ],
+          "reason": "天馬のPROfix「くつ置けるん棚」レギュラーとして識別できる。公式資料の幅36cmと傘立てリング・傘受けトレイの記載から、縦方向の靴収納と傘の置き場をまとめる紹介ができる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "slim_vertical",
+              "quote": "With a width of 13 inches (33 cm), this slim design effectively utilizes the limited space in your entryway By adopting a vertical placement type"
+            }
+          ],
+          "reason": "SONGMICSのLSR110B02、10段ラックとして識別できる。掲載資料の幅33cmと縦置き構造は担当グループに合う。使用時は付属部材で壁に固定する指示があり、安全上の事実として保持が必要。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品はいずれも玄関用の据え置きシューズラックで、各掲載情報から商品と担当グループへの適合を確認できる。明白な同一商品、色・包装だけの重複、対象外の商品は見当たらない。棚の伸縮、段数、設置幅、棚の組み替え、傘置き場など、各商品を具体的に紹介できる事実がある。p6の使用時の壁固定指示は記事にも保持する必要がある。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ライクイット (like-it) 靴収納 シューズラック スリム 5段 約幅23.8x奥28.5x高93cm ショコラブラウン 日本製 CUBE ショートブーツ収納 省スペース 組み立て簡単 玄関収納",
-      "asin": "B00GQON3JO",
-      "brand": "like-it",
+      "amazon_title": "山崎実業(Yamazaki) 伸縮 シューズラック 3段 ホワイト 約W41~70×D25×H46cm フレーム Frame 玄関 靴 収納 7555",
+      "asin": "B00AZFYXQW",
+      "brand": "",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61PDTaR9zpL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "footprint_and_installation",
-        "shoe_clearance"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/6117ZD5WJ2L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B00GQON3JO",
+      "product_id": "AMZ-B00AZFYXQW",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p1",
-      "search_key": "ライクイット (like-it) 靴収納 シューズラック スリム",
-      "selection_score": 0.67,
-      "selected_variant": "ショコラブラウン、5段、1台"
+      "review_count": 3116,
+      "search_key": "山崎実業(Yamazaki) 伸縮 シューズラック 3段 ホワイ",
+      "selection_reason": "3段・横幅約41〜70cmの伸縮。置ける幅が決まっている玄関で、棚の横幅を合わせやすい。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "Yamazaki 755 Telescopic Shoe Rack, 3 Tiers, White, Approx. W 16.1 - 27.6 x D 9.8 x H 18.1 inches (41 - 70 x 25 x 46 cm), Frame, Entryway Shoe Storage\nAbout this item\nSize: Width 16.1-27.6 x Depth 9.8 x Height 18.1 inches\nMaterial: Main unit: Steel (powder coated)\nWeight:2kg\nCountry of Origin: Made in China\nNote: Accessories: Connecting parts, assembly, load capacity 6.6 lbs (3 kg) (per tier) › See more product details\nMaterial Alloy Steel\nColor white\nSpecial Feature Expandable\nProduct Dimensions 25D x 70W x 46H cm\nShelf Type Tiered Shelf\nVisit the Yamazaki(山崎実業) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Yamazaki 755 Telescopic Shoe Rack, 3 Tiers, White, Approx. W 16.1 - 27.6 x D 9.8 x H 18.1 inches (41 - 70 x 25 x 46 cm), Frame, Entryway Shoe Storage",
+          "url": "https://www.amazon.co.jp/dp/B00AZFYXQW?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "山崎実業(Yamazaki) 天板付き シューズラック 6段 ホワイト 約W66×D25×H87cm タワー tower 下駄箱 靴 収納 フック付き 3369",
-      "asin": "B06W57WD7P",
-      "brand": "山崎実業",
+      "amazon_title": "平和工業(Heiwa Kougyou) シューズラック クリスタル 5段 グレイ グレー",
+      "asin": "B0027WRSYA",
+      "brand": "平和工業(Heiwa Kougyou)",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61LgxePTHRL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "shelf_structure"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51f5Ryhc0IL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B06W57WD7P",
+      "product_id": "AMZ-B0027WRSYA",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p2",
-      "search_key": "SONGMICS シューズラック 伸縮式 靴収納ラック シューズ",
-      "selection_score": 0.49,
-      "selected_variant": "ホワイト、6段、1台"
+      "review_count": 2697,
+      "search_key": "平和工業(Heiwa Kougyou) シューズラック クリスタル 5段 グレイ グレー",
+      "selection_reason": "5段を縦方向に重ねる固定幅のラック。30cm前後の幅で使えるものを探す際の候補。",
+      "sources": [
+        {
+          "brand": "平和工業(Heiwa Kougyou)",
+          "excerpt": "Heiwa Kougyou Shoe Rack, Crystal, 5 Tiers, Gray\nAbout this item\nSize: 12 x 11.7 x 30.2 inches (30.5 x 29.7 x 76.7 cm)\nMain body weight: 1.4 kg (3.1 lbs)\nMaterials: Main unit: Polypropylene, Columns: PS\nMade in Japan\nColor(s): Gray › See more product details\nMaterial Tray: Polypropylene; Posts: Polystyrene\nMounting Type Floor Mount\nRoom Type Bedroom, Entryway\nShelf Type Tiered Shelf\nNumber of Shelves 5\nSpecial Feature Space-saving and large capacity\nProduct Dimensions 30.5D x 29.7W x 76.7H cm\nShape Trapezoid\nStyle Single Item\nFinish Type Grey See more\nBrand: 平和工業(Heiwa Kougyou)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Heiwa Kougyou Shoe Rack, Crystal, 5 Tiers, Gray",
+          "url": "https://www.amazon.co.jp/dp/B0027WRSYA?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "山崎実業(Yamazaki) 伸縮 シューズラック 3段 ブラック 約W41~70×D25×H46cm フレーム Frame 玄関 靴 収納 7556",
-      "asin": "B00AZFYXAS",
-      "brand": "山崎実業",
+      "amazon_title": "APICIZON シューズラック 8段 靴箱 下駄箱 スリム 靴 収納 省スペース 靴棚 玄関 組み立て簡単 ブラック",
+      "asin": "B08GLZRGFY",
+      "brand": "APICIZON",
+      "discovery_axis_id": "adjustable_shelves",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61wKLbr2c1L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61t89ej3LAL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B00AZFYXAS",
+      "product_id": "AMZ-B08GLZRGFY",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p3",
-      "search_key": "シューズラック 5段 下駄箱 大容量 靴棚 スリム 靴箱 シュー",
-      "selection_score": 0.31,
-      "selected_variant": "ブラック、3段、1台"
+      "review_count": 1629,
+      "search_key": "APICIZON シューズラック 8段 靴箱 下駄箱 スリム 靴 収納 省スペース",
+      "selection_reason": "8段・奥行28cm。棚を外して、丈のある靴を置く場所を作る構造。",
+      "sources": [
+        {
+          "brand": "APICIZON",
+          "excerpt": "APICIZON シューズラック 8段 靴箱 下駄箱 スリム 靴 収納 省スペース 靴棚 玄関 組み立て簡単 ブラック\nこの商品について\n【丈夫でしっかりとしたシューズラック】1.太い鉄パイプ- 直径13mmのプラスチックコーティングされた鉄パイプを採用。防錆加工が施されており、優れた耐荷重性を持ち、長期間の使用でも変形しにくい靴箱です。2.防水層付き不織布- 高級コーティングが施された丈夫な不織布は防水性があり、水滴や埃も簡単に布巾で拭き取ることができ、シューズラックの清潔を保ちます。3.耐摩耗ジョイント-高強度の環境配慮型PPプラスチック材料を使用したジョイントが、パイプをしっかりと支え、靴ラクを安心して使用できます。\n【分割可能＆組み立て簡単なシューズラック】このシューズラックは2段ずつに分割でき、4段のラックとして使用可能。工具不要で、パイプをジョイントに差し込むだけで簡単に組み立てが完了。操作が簡単で、男女問わず使いやすいデザインです。分解後は折りたたんで省スペースで、引っ越しや家庭収納に便利です。\n【スリムなのに大容量のシューズラック】奥行き28cmとスリムなので、限られたスペースの玄関でも、空間を圧迫せずにたくさんの靴を収納できます。棚は取り外せるデザインでブーツなども収納可能です。「サイズ：45cm*28cm*140cm」大人の靴は14～16足も収納できます。\n【多用途に使えるシューズラック】シューズラックとしての使用はもちろん、本や雑誌、子供の玩具、衣類などを整理する収納ラックとしても活躍。玄関、寝室、キッチン、バスルームなど様々な場所で使用でき、部屋をすっきりと整えます。\n【ブランド品質管理&下から上まで置いて】APICIZONのシューズラックはユニークな技術で高い実用性を誇ります。24時間対応のアフターサービスも提供。おすすめ：シューズラックには重い靴を下から上へ順に置くと、さらに安定性が向上します。 › もっと見る\n材質 鉄\n取り付けタイプ フロアマウント\n部屋タイプ キッチン, 寝室, 廊下\nシェルタイプ 階層型シェルフ\n棚数 8\n特徴 調整可能\n商品の寸法 28奥行き x 45幅 x 140高さ cm\n形状 長方形\nスタイル 組み立て\n仕上げタイプ 防水コーティング 表示を増やす\nAPICIZONのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "APICIZON シューズラック 8段 靴箱 下駄箱 スリム 靴 収納 省スペース 靴棚 玄関 組み立て簡単 ブラック",
+          "url": "https://www.amazon.co.jp/dp/B08GLZRGFY",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "不二貿易(Fujiboeki) シューズラック 2段 高さ29cm ブラウン 玄関収納 79101",
-      "asin": "B001T7M6RS",
-      "brand": "不二貿易",
+      "amazon_title": "ZENTOU 10段 ブラック 【新型壁＆靴保護機能】 シューズラック スリム 玄関収納 大容量20~24足 靴箱 下駄箱 狭い玄関対応 省スペース 半透明PPシート付き 壁面保護 防汚 防水 組立簡単 手袋付き 幅45×奥行28×高さ174cm",
+      "asin": "B0DZBCC5DJ",
+      "brand": "",
+      "discovery_axis_id": "adjustable_shelves",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/8174yv9IAsL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "footprint_and_installation"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/711Jt0COfHL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B001T7M6RS",
+      "product_id": "AMZ-B0DZBCC5DJ",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p4",
-      "search_key": "シューズラック スリム 竹製 折りたたみ 完成品 奥行17cm",
-      "selection_score": 0.31,
-      "selected_variant": "ブラウン、天然木2段、1台"
+      "review_count": 422,
+      "search_key": "ZENTOU 10段 ブラック シューズラック スリム 玄関収納",
+      "selection_reason": "10段・奥行28cm。中段のスチールパイプを外して靴を入れる空間を取れる。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "ZENTOU 10-Tier Black Shoe Rack, Slim, Entryway Storage, Large Capacity, 20 to 24 Pairs, Shoe Box, Shoe Box, For Narrow Entrances, Space Saving, Translucent Polypropylene Sheet, Wall Protection, Stain Resistant, Easy Assembly, Gloves, Width 17.7 x Depth 11.0 x Height 68.9 inches (45 x 28 x 174 cm)\nAbout this item\n1. Freely divided and adjustable height shoe rack. This shoe rack has a 10-tier construction that can be freely divided up and down, and can be used according to your preference. By removing the middle steel pipe, you can use it as a boot or high-cut shoes, sneakers, boot storage, slim shoe rack, entrance shoe box, or shoe storage. Perfect for entrance storage or shoe storage in limited spaces, as well as children's shoe racks, shoe cabinets, shoe racks, shoe boxes, shoe racks, and large capacity shoes\n2. This shoe storage rack uses durable and hygienic PP sheet. It uses translucent polypropylene sheet. Compared to non-woven fabric types, it is more durable and tear resistant. A versatile design that can be used by children as a shoe box or sneaker storage, shoe rack shelf, shoe box, slim fit, shoe rack, side rack, shoe box, and also provides excellent wall protection. Can be used in a variety of settings, including entrances, bedrooms, studios, apartments, student dorms, shoe racks, shoe storage shelves, and shoe storage racks\n3. Easy to assemble, no tools required, shoe rack uses steel pipes, polypropylene joints, and polypropylene sheets. Easy to assemble without tools. Even a woman can complete it in about 10 to 20 minutes with the included gloves. It can be disassembled and reassembled many times, making it convenient for redecorating and moving. Can be used for shoe storage in your entryway, shoe shelf, shoe box, top storage, small tobacco storage, large capacity, space saving, shoe box, shoe rack\n4. Shoe rack with high load-bearing capacity and excellent wall protection with steel pipes and polypropylene sheets, providing a high load capacity. This multi-shoe rack can be used not only for shoe storage, but also for bookshelves and miscellaneous items. The parts of the wall contact are made of PP sheet, protecting the wall from scratches and dirt. Also recommended as a stylish shoe box or shoe rack. Also great as a kid's shoe box or shoe rack It can also be used as a slim shoe rack or shoe compartment\n5. Slim design & versatile shoe rack with a slim design of 17.7 inches (45 cm) wide x 11.0 inches (28 cm) deep, so it can be installed in a space confined Holds 20-24 pairs of shoes and can be used in your entryway, bedroom, apartment or college dorm. Not only can it be used as a shoe rack, but it can also be used as a shoe box or bookcase, storage rack for miscellaneous goods and daily necessities, slim shoe cabinets and sneakers, shoe cabinets, top storage, wall hanging, shoe rack, or as a slim shoe rack › See more product details\nMaterial Alloy Steel\nMounting Type Floor Mount\nRoom Type Apartment, Bedroom, Entrance, Hallway, Kitchen\nShelf Type Tiered Shelf\nNumber of Shelves 10\nSpecial Feature No Tools Required Assembly, Simple Shoe Box, Entryway, Shoe Rest, Slim, Shoe Rack, Shoe Box, Shoe Box, Shoe Rack, Slim, Space Saving, Large Capacity, For Entryways, Compact, Narrow Entrance, Shoe Storage, Entryway Storage, Shoe Storage, Shoe Storage, Stylish, 5 Tiers, 6 Tiers, 8 Tiers, 10 Tiers, Simple, Modern, Easy Assembly, Shoe Rack, Slim Shoe Rack, Shoe Rack, 5 Tiers, Shoe Rack, Large Capacity, Steel Sturdy Durable Stable Sturdy Foldable Entryway Shoe Storage Sneaker Storage Shoe Storage Large Capacity Shoe Rack for RoomNo Tools Required Assembly, Simple Shoe Box, Entryway, Shoe Rest, Slim, Shoe Rack, Shoe Box, Shoe Box, Shoe Rack, Slim, Space Savin… See more\nProduct Dimensions 28D x 45W x 174H cm\nShape Rectangular\nStyle Assembly\nFinish Type Waterproof coating See more\nVisit the ZENTOU Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ZENTOU 10-Tier Black Shoe Rack, Slim, Entryway Storage, Large Capacity, 20 to 24 Pairs, Shoe Box, Shoe Box, For Narrow Entrances, Space Saving, Translucent Polypropylene Sheet, Wall Protection, Stain Resistant, Easy Assembly, Gloves, Width 17.7 x Depth 11.0 x Height 68.9 inches (45 x 28 x 174 cm)",
+          "url": "https://www.amazon.co.jp/dp/B0DZBCC5DJ?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "エア・リゾーム シューズラック スリム 省スペース おしゃれ 玄関 収納 靴収納 伸縮シューズラック Scope(スコープ) ブラック",
-      "asin": "B0BPLKKXRX",
-      "brand": "エア・リゾーム",
+      "amazon_title": "天馬 PROfix くつ置けるん棚 5段 レギュラー ブラック",
+      "asin": "B077TQXW3L",
+      "brand": "天馬",
+      "discovery_axis_id": "slim_vertical",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61ltvrArW4L._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "footprint_and_installation"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/41dk+dZYr7L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0BPLKKXRX",
+      "product_id": "AMZ-B077TQXW3L",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p5",
-      "search_key": "シューズラック 玄関、家庭用 靴収納ラック スリム 省スペース",
-      "selection_score": 0.31,
-      "selected_variant": "ブラック、1段、1台"
+      "review_count": 668,
+      "search_key": "天馬 PROfix くつ置けるん棚 5段 レギュラー ブラック",
+      "selection_reason": "幅約36cmの5段で、靴と傘の置き場をまとめたい場合の候補。",
+      "sources": [
+        {
+          "brand": "天馬",
+          "excerpt": "カラー ブラック。レギュラー：幅36×奥行31×高さ85cm。固定ができる構造の傘立てリングです。簡単に取り外しができる傘受けトレイです。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "天馬公式 プロフィックス くつ置けるん棚",
+          "url": "https://tenmafitsworld.com/SHOP/shoesrack.html",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "山崎実業 伸縮シューズラック ライン 1段 ホワイト 3188",
-      "asin": "B01KXGSFFC",
-      "brand": "山崎実業",
+      "amazon_title": "SONGMICS シューズラック 10段 靴棚 下駄箱 省スペース 分割可玄関すっきり 奥行スリム33cm 玄関に靴を効率収納 LSR110B02",
+      "asin": "B09H2DD235",
+      "brand": "SONGMICS",
+      "discovery_axis_id": "slim_vertical",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51OR8+OB5mL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "footprint_and_installation"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61KXo4G1WQL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B01KXGSFFC",
+      "product_id": "AMZ-B09H2DD235",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "シューズラック 下駄箱 5段 幅76cm×奥行き26.6×高さ1",
-      "selection_score": 0.31,
-      "selected_variant": "ホワイト、1段、1台"
+      "review_count": 17546,
+      "search_key": "SONGMICS シューズラック 10段 靴棚 下駄箱 省スペース 分割可玄関すっ",
+      "selection_reason": "幅・奥行33cm、高さ173cmの10段。組み立てを二つに分けられる設計。使用時は付属部材での壁固定が販売元から指示されている。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "SONGMICS Shoe Rack, 10-Tier Shoe Shelf, Shoe Box, Space Saving, Splittable, Slim Depth 13 Inches, Efficient Shoe Storage for Entryway, LSR110B02\nAbout this item\n【Simple + Slim】A slim shoe rack that effectively utilizes the narrow space in your entryway Easy-to-use simplicity allows you to neatly store scattered shoes A basic design that blends in with your space, and keeps your entrance tidy\n【Space-saving + secure storage】With a width of 13 inches (33 cm), this slim design effectively utilizes the limited space in your entryway By adopting a vertical placement type, we have achieved a space-saving and highly capacious storage solution You can neatly store and display the shoes you want to keep in the entryway\n【Can be used even when divided】The rack can be used by dividing it into 2 columns You can change the number of shelves to match the number of items you need to store, and adjust the height to make it easy for children and the elderly to handle shoes\n【Easy assembly without tools】Just insert the parts, so even women can easily assemble it Easy to assemble without tools required, and assembly and disassembly are also simple\n【Multi-purpose use】 It can be used as a regular storage rack Suitable for living rooms, bedrooms, kitchens, etc Suitable for storing magazines, bags, stuffed animals, clothes, snacks, potted plants, and more It is also lightweight and easy to carry For your safety, be sure to secure the product to the wall with the included anti-tipping tie-downs › See more product details\nMaterial Paulownia\nMounting Type Floor Mount\nRoom Type Bedroom, Kitchen\nShelf Type Tiered Shelf\nNumber of Shelves 10\nSpecial Feature Telescopic\nProduct Dimensions 33D x 33W x 173H cm\nShape Rectangular\nStyle Modern\nFinish Type Painted See more\nVisit the SONGMICS Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SONGMICS Shoe Rack, 10-Tier Shoe Shelf, Shoe Box, Space Saving, Splittable, Slim Depth 13 Inches, Efficient Shoe Storage for Entryway, LSR110B02",
+          "url": "https://www.amazon.co.jp/dp/B09H2DD235?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "footprint_and_installation",
-      "shelf_structure",
-      "shoe_clearance"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B00AZFYXQW",
+            "reason": "3段・横幅約41〜70cmの伸縮。置ける幅が決まっている玄関で、棚の横幅を合わせやすい。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0027WRSYA",
+            "reason": "5段を縦方向に重ねる固定幅のラック。30cm前後の幅で使えるものを探す際の候補。"
+          }
+        ]
+      },
+      {
+        "axis_id": "adjustable_shelves",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B08GLZRGFY",
+            "reason": "8段・奥行28cm。棚を外して、丈のある靴を置く場所を作る構造。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DZBCC5DJ",
+            "reason": "10段・奥行28cm。中段のスチールパイプを外して靴を入れる空間を取れる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "slim_vertical",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B077TQXW3L",
+            "reason": "幅約36cmの5段で、靴と傘の置き場をまとめたい場合の候補。"
+          },
+          {
+            "anchor": null,
+            "asin": "B09H2DD235",
+            "reason": "幅・奥行33cm、高さ173cmの10段。組み立てを二つに分けられる設計。使用時は付属部材での壁固定が販売元から指示されている。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 21,
+    "comparison_axes_covered": [
+      "slim_vertical",
+      "adjustable_shelves"
+    ],
+    "method": "coo_direct_six_from_candidate_pool"
   },
   "slug": "freestanding-entryway-shoe-racks"
 }
