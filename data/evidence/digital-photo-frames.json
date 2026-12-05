@@ -4,169 +4,418 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "photo_transfer",
+      "id": "popular",
       "keywords": [
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "remote_photo_delivery",
+      "keywords": [
+        "遠隔共有",
+        "家族からの写真追加",
         "Wi-Fi",
-        "専用アプリ",
+        "専用アプリ"
+      ],
+      "label": "離れた場所から家族が写真を追加できる"
+    },
+    {
+      "id": "offline_photo_gift",
+      "keywords": [
+        "Wi-Fi不要",
         "SDカード",
-        "アカウント・料金"
+        "USBメモリー",
+        "写真を入れて贈る"
       ],
-      "label": "写真の取り込み方法とサービス条件"
-    },
-    {
-      "id": "display_and_formats",
-      "keywords": [
-        "画面サイズ",
-        "解像度",
-        "縦横表示",
-        "対応画像形式"
-      ],
-      "label": "画面仕様と対応ファイル"
-    },
-    {
-      "id": "installation_and_operation",
-      "keywords": [
-        "卓上",
-        "壁掛け",
-        "自動オンオフ",
-        "電源ケーブル"
-      ],
-      "label": "設置方法と表示・電源操作"
+      "label": "写真を入れて贈り、ネット接続なしで飾れる"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/digital-photo-frames/digital-photo-frames.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "7892aed6814768172cae1b510dd24d98afdd6220de3415c3c4a849a4643bfb07",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24259,
+      "member_binding_revision": 4,
+      "output_tokens": 1078,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 284,
+      "session_id": "01a24412-bf0b-7921-bd51-6c3f67ba378f",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "moonkaの10.1インチ卓上型。メーカー資料の「人感センサー」「タッチパネル」が、操作方法を含む個別紹介の根拠になる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "moonkaの15.6インチ型。小売店資料に「15.6インチ 1920×1080解像度」とあり、大きな画面を望む読者に紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "remote_photo_delivery",
+              "quote": "WiFi-connected with photos and videos easily added from Aura’s photo sharing app."
+            },
+            {
+              "axis_id": "remote_photo_delivery",
+              "quote": "Preload photos or write a message before giving Aura as a gift."
+            }
+          ],
+          "reason": "Aura Carverの10.1インチ型。メーカー資料がアプリからの写真追加を示し、贈答前の写真設定もアプリの案内に記載されている。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "remote_photo_delivery",
+              "quote": "your special username becomes the unique email address (username@mynixplay.com) that you and your loved ones can use to send photos directly to your frame."
+            }
+          ],
+          "reason": "Nixplayの10.1インチ型。商品掲載情報はアプリとメールによる送信を記載し、メーカーの設定案内もフレーム専用アドレスへの送信を説明している。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "offline_photo_gift",
+              "quote": "Compatible with SD cards and USB flash drives. Remote Control: Provides convenient operation from a distance."
+            }
+          ],
+          "reason": "KECAGの10.1インチ型。掲載タイトルはWi-Fiやアプリ不要の本体を示し、取得した説明書にはSDカード、USBメモリー、リモコンへの対応が記載されている。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "offline_photo_gift",
+              "quote": "ADPF08SF. Photo slideshow mode will begin automatically. Built-in Memory: None. Connectivity: USB 2.0, SD/SDHC/SDXC Card."
+            }
+          ],
+          "reason": "Aluratek ADPF08SFの8インチ型。メーカー資料はSDカード・USB接続、自動スライドショー、内蔵メモリーなしを明記している。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6件はいずれもデジタルフォトフレーム本体で、各紹介切り口に沿った紹介が可能。p1とp2は同じブランドだが、資料上の画面サイズが10.1インチと15.6インチで異なり、色や販売形態だけの違いを示す証拠はない。記事本文は未提出のため、本文に関する判定は行っていない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Green House GH-WDF10A-WN",
-      "asin": "B0CM3FSSLH",
-      "brand": "Green House",
+      "amazon_title": "moonka Digital Photo Frame, 10.1 Inch, Wifi, Motion Sensor, 1280 x 800, Built-in 32 GB Storage, Touch Panel, Photo and Video Music Playback, Slideshow, IPS Touch Panel, Wide Angle View, Free App, For Presents, Japanese Instruction Manual, Brown",
+      "asin": "B0853387KQ",
+      "brand": "moonka",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/610P0e9lV4L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "installation_and_operation",
-        "photo_transfer"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0CM3FSSLH",
+      "image_url": "https://m.media-amazon.com/images/I/71llWUrzi7L._AC_UL320_.jpg",
+      "observed_price": 8999,
+      "product_id": "AMZ-B0853387KQ",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p1",
-      "search_key": "デジタルフォトフレーム Wi-Fi 遠隔送信 10.1インチ I",
-      "selection_score": 0.685,
-      "selected_variant": {
-        "selected_text": "Brief content visible, double tap to read full content. Full content visible, double tap to read brief content. 色: ウォールナット 色の選択ができます おすすめ出品がない0オプションを見る ← 1 →",
-        "overview": "ブランド グリーンハウス(Green House) 色 ウォールナット 解像度 1024x600 対応デバイス スマートフォン 画面サイズ 10.1 インチ"
-      }
+      "review_count": 522,
+      "search_key": "moonka Digital Photo Frame, 10.1 Inch",
+      "selection_reason": "10.1型で本体操作と人感センサーを備える卓上型。",
+      "sources": [
+        {
+          "brand": "moonka",
+          "excerpt": "10.1インチ wifi 人感センサー 1280*800 32GBストレージ内蔵 タッチパネル",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "moonka 10.1インチ WiFi 人感センサー 1280×800 32GB ブラウン",
+          "url": "https://moonka-jp.com/collections/vendors?q=moonka",
+          "verified": true
+        },
+        {
+          "brand": "moonka",
+          "excerpt": "moonka Digital Photo Frame, 10.1 Inch, Wifi, Motion Sensor, 1280 x 800, Built-in 32 GB Storage, Touch Panel, Photo and Video Music Playback, Slideshow, IPS Touch Panel, Wide Angle View, Free App, For Presents, Japanese Instruction Manual, Brown\nAbout this item\n【10.1 inch large screen & high-quality IPS panel】Features a 10.1 inch (1280*800) high-resolution IPS LCD. With a 16:9 widescreen, it displays photos and videos clearly and beautifully. It offers a wide 178° viewing angle, allowing you to enjoy vibrant images from any angle. It is equipped with a touch panel for operation and includes a Japanese menu. Comes with a movable stand that can be positioned vertically or horizontally. The yellow wood finish blends naturally with your room's interior design\n【Easy sharing with a dedicated free App & 32GB large capacity】Using our dedicated free smartphone app, you can easily send photos and videos to the digital photo frame. You can upload photos up to 20 people at the same time, so you can share memories in real time with family living apart or friends overseas. The unit is equipped with 32GB of internal memory, allowing you to store a lot of photos and videos\n【Convenient Motion Sensor Included】Energy-saving and convenient with a built-in motion sensor function. When someone enters the room, the screen automatically turns ON and starts the slideshow. When no one is present, the screen automatically turns off, so there's no need to worry about forgetting to turn it off, and it also helps save on electricity costs. Remote control operation is not required, allowing you to use it comfortably without having to hold anything\n【Automatic Playback & Versatile Life Functions】Equipped with an automatic slideshow function that plays photos and videos. You can play your favorite photos with background music, and it also comes with useful functions such as a calendar, clock, alarm, and weather forecast. It can be used not only in your living room and bedroom at home, but also as a digital signage (display of product and sign information) in stores and offices\n【Ideal Gift & Annual Warranty】This item makes a great gift for friends and family, or as a housewarming present. Comes with a 1-year quality guarantee from the date of purchase. If you have any questions, please contact us by email. We will respond within 24 hours › See more product details\nBrand moonka\nColor Yellow wood grain\nResolution 1080p\nCompatible Devices Wi-Fi\nScreen Size 10.1 Inches\nVisit the moonka Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "moonka Digital Photo Frame, 10.1 Inch, Wifi, Motion Sensor, 1280 x 800, Built-in 32 GB Storage, Touch Panel, Photo and Video Music Playback, Slideshow, IPS Touch Panel, Wide Angle View, Free App, For Presents, Japanese Instruction Manual, Brown",
+          "url": "https://www.amazon.co.jp/dp/B0853387KQ?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Nixplay W10F 10.1-inch Black",
+      "amazon_title": "15.6 in Frameo Digital Photo Frame, 32GB, 1920x1080 FHD IPS LCD Touch Screen, Share Photos and Videos with Frameo App, Support USB Drive/SD Card Storage Expansion, Motion Sensor, Auto Rotate Function",
+      "asin": "B0DXZS5RV5",
+      "brand": "moonka",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71daloS58oL._AC_UL320_.jpg",
+      "observed_price": 13289,
+      "product_id": "AMZ-B0DXZS5RV5",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 322,
+      "search_key": "moonka 15.6 in Frameo Digital Photo Fra",
+      "selection_reason": "15.6型1920×1080の画面。離れた位置から写真を眺めたい場合に。",
+      "sources": [
+        {
+          "brand": "moonka",
+          "excerpt": "Wi-Fiデジタルフォトフレーム 15.6インチ 1920×1080解像度 タッチスクリーン 写真&動画 遠隔転送 32GB内蔵ストレージ 大型 アルバム 写真立て Frameo MOONKA ブラック mnk029-F-32",
+          "http_status": 200,
+          "source_type": "retailer",
+          "title": "MOONKA 15.6インチ 32GB Frameo mnk029-F-32",
+          "url": "https://www.biccamera.com/bc/item/15061628/",
+          "verified": true
+        },
+        {
+          "brand": "moonka",
+          "excerpt": "15.6 in Frameo Digital Photo Frame, 32GB, 1920x1080 FHD IPS LCD Touch Screen, Share Photos and Videos with Frameo App, Support USB Drive/SD Card Storage Expansion, Motion Sensor, Auto Rotate Function\nAbout this item\n【Privately and Securely Share Photos and Video】The Frameo app allows you to send photos and short videos (up to 15 seconds) from anywhere in the world via Wi-Fi (only supports 2.4GHz band). Friends and family can enjoy your wonderful moments within seconds with the Moonka WIFI Photo Frame. In addition to the built-in 32GB memory, you can expand your storage using a USB drive or SD card. You can also import pictures and videos from USB drive or SD card\n【15.6 inch FHD IPS Touch Screen】This 15.6 inch digital photo frame features IPS touch screen with 1920 x 1080 resolution, providing a beautiful visual effect from any angle. You can see the picture clearly even at a glance. This photo frame supports images in JPG/JPEG/BMP/PNG format and MP4 videos\n【Attractive Function】Moonka wifi digital photo frame can adjust the direction of the picture automatically. Energy saving motion sensor detects movement and automatically turns the frame on/off Caption, weather, clock, and can be set on/off (latest software updated) Other features include multifunctional custom settings such as playback sequence, image zoom, hidden/publish images, caption display, brightness adjustment and sleep mode\n【Easy Setup and Easy to Use】The user-friendly interface design makes it easy for people of all ages. Setup takes only a few steps and the intuitive touch screen makes it easier to use than ever\n【THOUGHTFUL GIFT FOR YOUR LOVED ONES】Perfect for a variety of scenarios such as birthdays, weddings, graduations, family gatherings, etc. Instead of keeping your precious and memorable moments inside your smartphone, you can display them on the digital photo frame › See more product details\nBrand moonka\nColor Black\nResolution 1080p\nCompatible Devices Smartphone\nScreen Size 15.6 Inches\nVisit the moonka Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "15.6 in Frameo Digital Photo Frame, 32GB, 1920x1080 FHD IPS LCD Touch Screen, Share Photos and Videos with Frameo App, Support USB Drive/SD Card Storage Expansion, Motion Sensor, Auto Rotate Function",
+          "url": "https://www.amazon.co.jp/dp/B0DXZS5RV5?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "オーラデジタルHD写真フレーム、ギフトに最適なフレーム(10インチ - カーバーブラック)",
+      "asin": "B0GR6YMKHX",
+      "brand": "Aura",
+      "discovery_axis_id": "remote_photo_delivery",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81xccqjBJKL._AC_UL320_.jpg",
+      "observed_price": 34516,
+      "product_id": "AMZ-B0GR6YMKHX",
+      "provisional": false,
+      "rating": 4.7,
+      "ref": "p3",
+      "review_count": 336,
+      "search_key": "Aura オーラデジタルHD写真フレーム、ギフトに最適なフレーム(10イン",
+      "selection_reason": "横長10.1型。アプリで送信、贈答前の写真設定。",
+      "sources": [
+        {
+          "brand": "Aura",
+          "excerpt": "WiFi-connected with photos and videos easily added from Aura’s photo sharing app. The all-new Carver features a landscape 10.1” HD 1280 x 800 display.",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Aura Carver Official: Meet the New Aura Carver",
+          "url": "https://auraframes.com/news/meet-the-new-aura-carver",
+          "verified": true
+        },
+        {
+          "brand": "AURA",
+          "excerpt": "オーラデジタルHD写真フレーム、ギフトに最適なフレーム(10インチ - カーバーブラック)\nAbout this item\nAura Miracast BLK。 › See more product details\nBrand AURA\nColor カーバーブラック。\nResolution WXGA\nCompatible Devices スマートフォン\nScreen Size 10.1 Inches\nBrand: AURA",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "オーラデジタルHD写真フレーム、ギフトに最適なフレーム(10インチ - カーバーブラック)",
+          "url": "https://www.amazon.co.jp/dp/B0GR6YMKHX",
+          "verified": true
+        },
+        {
+          "brand": "Aura",
+          "excerpt": "Preload photos or write a message before giving Aura as a gift. Connect your frame to WiFi.",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Aura Frames (Aura Home Inc.)",
+          "url": "https://apps.apple.com/jp/app/aura-frames/id990062908",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Nixplay Smart Digital Photo Frame 10.1 Inch - Share Moments Instantly via E-Mail or App",
       "asin": "B07V42JLFH",
       "brand": "Nixplay",
+      "discovery_axis_id": "remote_photo_delivery",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71cAHjnw4mL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "display_and_formats",
-        "photo_transfer"
-      ],
-      "observed_price": null,
+      "image_url": "https://m.media-amazon.com/images/I/71cAHjnw4mL._AC_UL320_.jpg",
+      "observed_price": 42509,
       "product_id": "AMZ-B07V42JLFH",
-      "ref": "p2",
-      "search_key": "WiFiデジタルフォトフレーム 10.1インチ 1280×800",
-      "selection_score": 0.505,
-      "selected_variant": {
-        "model_number": "W10F",
-        "color": "ブラック",
-        "size": "10.1インチ",
-        "pack_count": 1,
-        "connection": "Wi-Fi"
-      }
-    },
-    {
-      "amazon_title": "Green House GH-DF7T-BK",
-      "asin": "B098N93MFB",
-      "brand": "Green House",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71l2kcbRcTS._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "installation_and_operation",
-        "photo_transfer"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B098N93MFB",
-      "ref": "p3",
-      "search_key": "デジタルフォトフレーム Wi-Fi 遠隔送信 10.1インチ I",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "model_number": "GH-DF7T-BK",
-        "color": "ブラック",
-        "size": "7型",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "KEIAN KDP10.1-N01-BK",
-      "asin": "B0D9N526C5",
-      "brand": "KEIAN",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/512yrp4cD0L._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "installation_and_operation",
-        "photo_transfer"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0D9N526C5",
+      "provisional": false,
+      "rating": 4.6,
       "ref": "p4",
-      "search_key": "デジタルフォトフレーム Wi-Fi 遠隔送信 10.1インチ I",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "selected_text": "Brief content visible, double tap to read full content. Full content visible, double tap to read brief content. 色: ブラック 色の選択ができます おすすめ出品がない0オプションを見る ← 1 →",
-        "overview": "ブランド 恵安株式会社 色 ブラック 解像度 1280p 対応デバイス なし 画面サイズ 10.1 インチ"
-      }
+      "review_count": 17613,
+      "search_key": "Nixplay Smart Digital Photo Frame 10.1 I",
+      "selection_reason": "10.1型Wi-Fi。専用アドレスからメール添付で写真を追加。",
+      "sources": [
+        {
+          "brand": "Nixplay",
+          "excerpt": "How can I email photos to a Nixplay frame?",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Nixplay公式サポート：フレームにメールで写真を送る",
+          "url": "https://www.nixplay.com/blogs/help/how-can-i-email-photos-to-a-nixplay-frame",
+          "verified": true
+        },
+        {
+          "brand": "Nixplay",
+          "excerpt": "Nixplay Smart Digital Photo Frame 10.1 Inch - Share Moments Instantly via E-Mail or App\nAbout this item\nENJOY UNLIMITED CLOUD PHOTO STORAGE: America's best selling digital frame trusted by over 3.2 million Nixplay customers. Easy for Grandma. Nixplay allows you to send photos and video clips directly to your family living room anywhere via Nixplay iOS or Android mobile app, desktop web app or email. Import photos from Google Photos, Facebook, Instagram\nWhether you prefer the frame to display it vertically or horizontally, you can easily place it anywhere you want. niX-SenseMe is a smart sensor that wakes up the frame when you're in a room and puts the frame to sleep when not in use. When you wake up, the frame will show you recently received photos and videos even when the frame is disconnected from WiFi\nCREATE FUN PLAYLISTS: With niX-FamilyCircles, you can create fun playlists that everyone can contribute to celebrating and remembering weddings, graduations, birthdays, and family holidays. niX-SmartFace Framing uses proprietary software and artificial intelligence to automatically position people close to the center of the frame to provide the best viewing experience. You can print photos on various accessories and send them to yourself, friends and family at Nixplay Print Gift Store\nREVIVE MEMORIES AND CELEBRATES: We know that even if the image is slightly blurred at the wide viewing angle, Grandma is not happy. Nixplay's niX-Spectre HD IPS displays are designed to provide the widest viewing angle possible, but still maintain the crisp, vibrant color reproduction of your photos (up to 15 seconds). Video Works with Amazon Alexa - Just ask the playlist you want in the Nixplay frame\nGIFT FRIENDLY FUNCTIONS: Preload photos, videos, and gift messages to the app before opening the Nixplay Smart Frame. Nixplay cloud storage is located on secure encrypted servers. Nixplay Photo Stream is safe, private, and GDPR compliant. If you have any questions regarding Nixplay Smart Frame, our customer service team is here to serve you. Millions of happy users. Nixplay frame and app interface available in English, German, French, and Japanese › See more product details\nBrand Nixplay\nColor Black\nResolution 1280 x 800\nCompatible Devices Personal Computer, Smartphone, Tablet\nScreen Size 10.1 Inches\nVisit the Nixplay Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Nixplay Smart Digital Photo Frame 10.1 Inch - Share Moments Instantly via E-Mail or App",
+          "url": "https://www.amazon.co.jp/dp/B07V42JLFH?th=1",
+          "verified": true
+        },
+        {
+          "brand": "Nixplay",
+          "excerpt": "Nixplay W10F. Share photos via the Nixplay app, email, or cloud services.",
+          "http_status": 200,
+          "source_type": "manufacturer_manual_mirror",
+          "title": "Nixplay W10F Smart Digital Picture Frame User Manual",
+          "url": "https://manuals.plus/asin/B07V42JLFH?from=print",
+          "verified": true
+        },
+        {
+          "brand": "Nixplay",
+          "excerpt": "your special username becomes the unique email address (username@mynixplay.com) that you and your loved ones can use to send photos directly to your frame.",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "How do I set up my Nixplay frame?",
+          "url": "https://www.nixplay.com/blogs/help/how-do-i-set-up-my-nixplay-frame",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Aura Carver Mat 10.1",
-      "asin": "B09X2CL5HG",
-      "brand": "Aura",
+      "amazon_title": "10.1インチ 1080P IPS デジタルフォトフレーム WiFiやアプリ不要",
+      "asin": "B09XWNMVV1",
+      "brand": "KECAG",
+      "discovery_axis_id": "offline_photo_gift",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71WSCdw8rJL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "photo_transfer"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B09X2CL5HG",
+      "image_url": "https://m.media-amazon.com/images/I/71-WgTu9bsL._AC_UL320_.jpg",
+      "observed_price": 17147,
+      "product_id": "AMZ-B09XWNMVV1",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p5",
-      "search_key": "10.1インチ デジタルフォトフレーム 木製 Wi-Fi搭載 1",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "selected_text": "Brief content visible, double tap to read full content. Full content visible, double tap to read brief content. 色: 砂利マット 色の選択ができます おすすめ出品がない0オプションを見る ← 1 →",
-        "overview": "ブランド AURA 色 砂利マット 解像度 1280 x 800 対応デバイス Apple(iOS 13+)およびAndroid(5.0以降)のデバイスで動作します。 画面サイズ 10 インチ"
-      }
+      "review_count": 848,
+      "search_key": "KECAG 10.1インチ 1080P IPS デジタルフォトフレーム Wi",
+      "selection_reason": "SDカード・USBメモリーを差して閲覧。リモコンで選択。",
+      "sources": [
+        {
+          "brand": "KECAG",
+          "excerpt": "Model: KECAG-CA-001. Compatible with SD cards and USB flash drives. Remote Control: Provides convenient operation from a distance.",
+          "http_status": 200,
+          "source_type": "manufacturer_manual_mirror",
+          "title": "KECAG 10.1 Inch Digital Picture Frame User Manual Model KECAG-CA-001",
+          "url": "https://manuals.plus/asin/B09XWNMVV1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Pix-Star LUX 10.4",
-      "asin": "B0FWD4SH55",
-      "brand": "Pix-Star",
+      "amazon_title": "Aluratek 8インチ デジタルフォトフレーム/ブラック ADPF08SF 並行輸入品",
+      "asin": "B00442VXCO",
+      "brand": "Aluratek",
+      "discovery_axis_id": "offline_photo_gift",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81exg0B54rL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0FWD4SH55",
+      "image_url": "https://m.media-amazon.com/images/I/61RIfxXptqL._AC_UL320_.jpg",
+      "observed_price": 10497,
+      "product_id": "AMZ-B00442VXCO",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p6",
-      "search_key": "KODAK Wifi 電池式デジタルフォトフレーム 64GB内蔵",
-      "selection_score": 0.325,
-      "selected_variant": {
-        "selected_text": "Brief content visible, double tap to read full content. Full content visible, double tap to read brief content. サイズ: 10.4 inch",
-        "overview": "ブランド Pix Star 色 ブラック 解像度 1280x960 対応デバイス Android。, Mac。, iPhone。, パソコン 画面サイズ 10 インチ"
-      }
+      "review_count": 4602,
+      "search_key": "Aluratek 8インチ デジタルフォトフレーム/ブラック ADPF08SF 並",
+      "selection_reason": "SD/USBからスライドショー。内蔵メモリーなし。",
+      "sources": [
+        {
+          "brand": "Aluratek",
+          "excerpt": "ADPF08SF. Photo slideshow mode will begin automatically. Built-in Memory: None. Connectivity: USB 2.0, SD/SDHC/SDXC Card.",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Aluratek ADPF08SF 8-Inch Digital Photo Frame",
+          "url": "https://aluratek.com/products/digital-photo-frame-with-automatic-slideshow-8-inch",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "display_and_formats",
-      "installation_and_operation",
-      "photo_transfer"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0853387KQ",
+            "reason": "10.1型で本体操作と人感センサーを備える卓上型。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DXZS5RV5",
+            "reason": "15.6型1920×1080の画面。離れた位置から写真を眺めたい場合に。"
+          }
+        ]
+      },
+      {
+        "axis_id": "remote_photo_delivery",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0GR6YMKHX",
+            "reason": "横長10.1型。アプリで送信、贈答前の写真設定。"
+          },
+          {
+            "anchor": null,
+            "asin": "B07V42JLFH",
+            "reason": "10.1型Wi-Fi。専用アドレスからメール添付で写真を追加。"
+          }
+        ]
+      },
+      {
+        "axis_id": "offline_photo_gift",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09XWNMVV1",
+            "reason": "SDカード・USBメモリーを差して閲覧。リモコンで選択。"
+          },
+          {
+            "anchor": null,
+            "asin": "B00442VXCO",
+            "reason": "SD/USBからスライドショー。内蔵メモリーなし。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 14,
+    "comparison_axes_covered": [
+      "remote_photo_delivery",
+      "offline_photo_gift"
+    ],
+    "method": "coo_direct_six_from_candidate_pool"
   },
   "slug": "digital-photo-frames"
 }
