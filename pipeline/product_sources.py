@@ -108,7 +108,7 @@ def _fetch_item_via_browser(url):
             return None
 
 
-def fetch_amazon_item_source(asin, listing_title):
+def fetch_amazon_item_source(asin, listing_title, *, review_status=False):
     """Return only text fetched from the matching HTTPS item page."""
     if not re.fullmatch(r'[A-Z0-9]{10}', asin or ''):
         return None
@@ -174,12 +174,31 @@ def fetch_amazon_item_source(asin, listing_title):
         if match:
             brand = match.group(1).strip()
             break
-    return {'url': direct['url'], 'title': title, 'excerpt': excerpt,
-            'source_type': 'marketplace_item', 'http_status': direct['status_code'],
-            'verified': True, 'brand': brand}
+    result = {'url': direct['url'], 'title': title, 'excerpt': excerpt,
+              'source_type': 'marketplace_item', 'http_status': direct['status_code'],
+              'verified': True, 'brand': brand}
+    if review_status:
+        # Absence of a search-card count is not proof of zero ratings.
+        review_nodes = soup.select('#averageCustomerReviews, #acrCustomerReviewText, #customerReviews, #reviewsMedley')
+        review_text = ' '.join(x.get_text(' ', strip=True) for x in review_nodes)
+        count_node = soup.select_one('#acrCustomerReviewText')
+        count_text = count_node.get_text(' ', strip=True) if count_node else ''
+        count_match = re.search(r'([0-9][0-9,]*)\s*(?:個の(?:グローバル)?評価|件の(?:グローバル)?評価|件のレーティング|ratings?)', count_text, re.I)
+        if count_match:
+            result['observed_review_count'] = int(count_match.group(1).replace(',', ''))
+        elif re.search(r'評価はまだありません|評価がまだありません|まだ評価されていません|no (?:customer )?ratings|0\s*個の(?:グローバル)?評価',review_text,re.I):
+            result['observed_review_count'] = 0
+        # A positive star score contradicts a zero-rating observation.
+        if re.search(r'5つ星のうち\s*[1-5]|[1-5](?:\.\d+)?\s*out of 5',review_text,re.I):
+            result['has_observed_rating'] = True
+        elif ('observed_review_count' not in result and not soup.select_one('#averageCustomerReviews')
+              and re.search(r'まだカスタマーレビューはありません|カスタマーレビューはまだありません|no customer reviews',review_text,re.I)):
+            # The item explicitly has no reviews and no aggregate rating widget.
+            result['observed_review_count'] = 0
+    return result
 
 
-def fetch_manufacturer_source(url, product):
+def fetch_manufacturer_source(url, product, *, exact_identity=False):
     """Accept a search candidate only when the actual HTTPS page proves product identity."""
     from urllib.parse import urlsplit
     from bs4 import BeautifulSoup
@@ -272,5 +291,50 @@ def fetch_manufacturer_source(url, product):
     excerpt = _manufacturer_excerpt(excerpt_soup, brand, identity)
     if not excerpt:
         return None
-    return {'url': response.url, 'title': title, 'excerpt': excerpt,
-            'source_type': 'manufacturer_official', 'http_status': 200, 'verified': True}
+    result = {'url': response.url, 'title': title, 'excerpt': excerpt,
+              'source_type': 'manufacturer_official', 'http_status': 200, 'verified': True}
+    if exact_identity:
+        # Match exact product, not just brand/category. Keep the older optional
+        # manufacturer-evidence behavior unchanged for all existing jobs.
+        heading = excerpt_soup.select_one('main h1, article h1, h1')
+        if heading is None or not _exact_official_identity(product, heading.get_text(' ', strip=True), excerpt):
+            return None
+        result['exact_product_match'] = True
+    return result
+
+def _exact_official_identity(product, heading, excerpt):
+    """Conservative exact-name/code confirmation with annual/variant guards."""
+    listing = unicodedata.normalize('NFKC', str(product.get('amazon_title') or ''))
+    heading = unicodedata.normalize('NFKC', heading)
+    detail = unicodedata.normalize('NFKC', excerpt)
+    brand = _normalized(product.get('brand') or '')
+    def name(text):
+        norm = _normalized(text)
+        return norm[len(brand):] if brand and norm.startswith(brand) else norm
+    left, right = name(listing), name(heading)
+    # The actual product heading must contain the exact code or full name;
+    # related-product mentions elsewhere on the page cannot identify it.
+    code_pattern = r'(?<![A-Za-z0-9])(?:[A-Za-z]{1,12}[- ]?[0-9][A-Za-z0-9-]{2,}|(?:No\.?|品番|型番)\s*[:：]?\s*[0-9A-Za-z-]{2,}|[0-9]{13})(?![A-Za-z0-9])'
+    codes = {_normalized(x) for x in re.findall(code_pattern, listing, re.I)
+             if len(_normalized(x)) >= 3}
+    code_fields = ' '.join(line for line in detail.splitlines()
+                           if re.match(r'^\s*(?:品番|型番|商品番号|JAN(?:コード)?|Model|Product code)\s*[:：]',line,re.I))
+    official_codes = {_normalized(x) for x in re.findall(code_pattern, heading+' '+code_fields, re.I)}
+    # Explicit labelled fields can have numeric-only codes. Match the entire value.
+    official_codes.update(_normalized(x) for x in re.findall(
+        r'(?:品番|型番|商品番号|JAN(?:コード)?|Model|Product code)\s*[:：]\s*([0-9A-Za-z-]+)',code_fields,re.I))
+    exact_code = bool(codes & official_codes)
+    exact_name = len(left) >= 8 and left == right
+    if not (exact_code or exact_name):
+        return False
+    # Year/size/capacity/pack values in the Amazon title must be present on
+    # the official product itself. A prior-year item is not the same SKU.
+    variants = r'(?<![0-9])(?:20[0-9]{2}(?:年|年度)?|[AB][0-9](?![A-Za-z0-9])|[0-9]+(?:\.[0-9]+)?\s*(?:ml|kg|g|cm|mm|L|冊|個|枚|本|点|セット))(?![A-Za-z0-9])'
+    for value in re.findall(variants, listing, re.I):
+        token = _normalized(value).removesuffix('年度').removesuffix('年')
+        if token not in {_normalized(x).removesuffix('年度').removesuffix('年')
+                         for x in re.findall(variants, heading+' '+detail, re.I)}:
+            return False
+    years = set(re.findall(r'(?<![0-9])20[0-9]{2}(?![0-9])',listing))
+    head_years = set(re.findall(r'(?<![0-9])20[0-9]{2}(?![0-9])',heading))
+    return not (years and head_years and years != head_years)

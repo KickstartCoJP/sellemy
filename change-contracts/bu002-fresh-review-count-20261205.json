@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-FRESH-REVIEW-COUNT-20261205",
+  "instruction_ref": "CEO 2026-12-05 sellemy-ops: implement count relaxation with exact manufacturer confirmation for unrated products, excluding existing recovery jobs",
+  "instruction": "Fresh article selection only: 100/50/20/5/0 review-count tiers on six-product shortage. Maintain rating >=4.0 for rated products. For zero ratings require confirmed same manufacturer product; distinguish unknown rating count from zero. Existing recovery unchanged.",
+  "implementer": "sellemy-ops direct staging (no Codex or CTO)",
+  "canonical_refs": [
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "pipeline/fresh_review_count.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/manufacturer_research.py",
+    "pipeline/product_sources.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_fresh_review_count_20261205.py",
+    "change-contracts/bu002-fresh-review-count-20261205.json"
+  ],
+  "preserved_rules": [
+    "No changes to existing recovery or published article data, selection threshold for existing jobs, safety and independent QA, sponsorship exclusion, duplicate screening, six-product requirement, retry limits or CEO publication approval. No new queue, gate service or Job reset."
+  ],
+  "acceptance_tests": [
+    "tests/test_fresh_review_count_20261205.py"
+  ]
+}

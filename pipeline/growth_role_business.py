@@ -106,8 +106,13 @@ def discover_products(topic: dict, *, cache_only: bool) -> list[dict]:
         if row.get('sponsored'):
             continue
         rating, count = row.get('rating'), row.get('review_count')
-        if not cache_only and (rating is None or count is None or rating < 4.0 or count < 100):
-            continue
+        if not cache_only:
+            if topic.get('_fresh_review_candidates') is True:
+                from fresh_review_count import eligible_rating, possible_unrated
+                if not (eligible_rating(row,0) or possible_unrated(row)):
+                    continue
+            elif rating is None or count is None or rating < 4.0 or count < 100:
+                continue
         seen.add(asin)
         candidates.append({
             'asin': asin, 'amazon_title': title, 'brand': (row.get('brand') or '').strip(),
@@ -128,6 +133,9 @@ def discover_products(topic: dict, *, cache_only: bool) -> list[dict]:
             candidates = [dict(candidate, brand=(source or {}).get('brand') or candidate['brand'],
                                sources=[source] if source else [], provisional=not bool(source))
                           for candidate, source in zip(candidates, sources)]
+    if not cache_only and topic.get('_fresh_review_candidates') is True:
+        from candidate_first import _rank
+        candidates.sort(key=_rank)
     distinct, _removed = dedupe_content_products(candidates)
     return distinct
 
@@ -173,6 +181,24 @@ def _verified_product(candidate: dict, *, cache_only: bool) -> dict | None:
     # No manufacturer-wide lookup for ordinary product identification. Claim
     # QA must still reject unsubstantiated material performance assertions.
     return {**candidate,'sources':list(candidate.get('sources') or []),'provisional':True}
+
+
+def _verified_unrated_product(candidate):
+    from fresh_review_count import official_confirmed
+    try:
+        source = fetch_amazon_item_source(candidate['asin'],candidate['amazon_title'],review_status=True)
+    except Exception:
+        return None
+    if not source or source.get('verified') is not True or source.get('has_observed_rating'):
+        return None
+    observed = source.get('observed_review_count')
+    if observed != 0 and not (observed is None and candidate.get('review_count') == 0):
+        return None
+    row = {**candidate, 'review_count':0, 'rating':None,
+           'amazon_title':source.get('title') or candidate['amazon_title'],
+           'brand':source.get('brand') or candidate.get('brand',''), 'sources':[source]}
+    result = research_selected([row],exact_identity=True)[0]
+    return result if official_confirmed(result) else None
 
 
 def collect_unique_products(topic: dict, *, cache_only: bool, existing: list[dict] | None = None,
@@ -320,7 +346,7 @@ def _researchable_candidates(products: list[dict], *, cache_only: bool) -> bool:
 
 def select_viable_topic(
     planning_candidates: list[dict] | None, feedback: dict, *, cache_only: bool,
-    max_rounds: int | None = None, regenerate_after_supplied: bool = False
+    max_rounds: int | None = None, regenerate_after_supplied: bool = False, fresh_review_policy: bool = False
 ) -> tuple[dict, list[dict], list[dict]]:
     # Consider each novel candidate; request new batches only while they add novel slugs.
     probes = []
@@ -341,7 +367,8 @@ def select_viable_topic(
             tried_slugs.add(topic['slug'])
             if topic.get('candidate_first') is True:
                 return _select_candidate_first_topic(topic, feedback, cache_only=cache_only,
-                                                     provider=getattr(source,'provider_metadata',None))
+                                                     provider=getattr(source,'provider_metadata',None),
+                                                     fresh_review_policy=fresh_review_policy)
             try:
                 products, discovery_trace = collect_unique_products(topic, cache_only=cache_only)
                 if not discovery_trace['complete']:
@@ -443,14 +470,23 @@ def select_viable_topic(
     raise error
 
 
-def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prior=None,excluded=()):
+def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prior=None,excluded=(),fresh_review_policy=False):
     from candidate_first import collect, materialize
     from safety_recall import unsafe_products
-    pool,trace=collect(topic,search=discover_products,verify=_verified_product,
-                       dedupe=dedupe_content_products,cache_only=cache_only,exclude=excluded,prior=prior)
+    fresh = None
+    if fresh_review_policy and not cache_only:
+        from fresh_review_count import FreshReviewPool, POLICY
+        fresh = FreshReviewPool(topic,search=discover_products,verify=_verified_product,
+                               verify_unrated=_verified_unrated_product,dedupe=dedupe_content_products,
+                               exclude=excluded,prior=prior)
+        pool,trace=fresh.fill(),fresh.trace
+        topic={**topic,'review_count_policy':POLICY}
+    else:
+        pool,trace=collect(topic,search=discover_products,verify=_verified_product,
+                           dedupe=dedupe_content_products,cache_only=cache_only,exclude=excluded,prior=prior)
     probes=[{'slug':topic['slug'],'candidate_count':len(pool),'discovery':trace}]
     remaining=pool
-    for _ in range(3):
+    for attempt in range(3):
         try:
             final,six,selection=materialize(topic,remaining)
         except ValueError as exc:
@@ -463,7 +499,9 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
             rejected={f['asin'] for f in flags}
             if not rejected & {p['asin'] for p in remaining}:
                 raise ProductSelectionError('product safety check did not supply exact candidates')
-            remaining=[p for p in remaining if p['asin'] not in rejected]
+            if fresh is not None and attempt == 2:
+                break
+            remaining=fresh.reject(rejected) if fresh is not None else [p for p in remaining if p['asin'] not in rejected]
             continue
         evidence=build_evidence(final,six,selection)
         acceptance=independent_review(evidence)
@@ -473,6 +511,8 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                          _accepted_selection_metadata=selection,
                          selection_reason='six products passed independent evidence acceptance')
             if provider: final['_planning_provider_metadata']=provider
+            if fresh is not None:
+                probes[0]['candidate_count']=len(remaining)
             probes[0]['grouping_mode']=selection['grouping_mode']
             final['_verified_candidate_pool']=remaining
             return final,six,probes
@@ -481,7 +521,9 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                   if c.get('topic_fit') is False and c.get('ref') in by_ref}
         if not rejected:
             raise ProductSelectionError('; '.join(issues))
-        remaining=[p for p in remaining if p['asin'] not in rejected]
+        if fresh is not None and attempt == 2:
+            break
+        remaining=fresh.reject(rejected) if fresh is not None else [p for p in remaining if p['asin'] not in rejected]
     raise ProductSelectionError('candidate-first safety or product QA replacement exhausted')
 
 
@@ -780,7 +822,12 @@ def _reselect_candidate_first(slug, topic, progress, *, cache_only):
         request_product_reselection(slug,[message])
         raise GrowthRuntimeError(message)
     try:
-        final, six, _ = _select_candidate_first_topic(topic,{},cache_only=cache_only,prior=prior,excluded=excluded)
+        from fresh_review_count import POLICY
+        state = load_job(slug)
+        fresh_policy = (state.get('source') == 'runtime' and not state.get('published_commit')
+                        and topic.get('review_count_policy') == POLICY)
+        final, six, _ = _select_candidate_first_topic(topic,{},cache_only=cache_only,prior=prior,excluded=excluded,
+                                                       fresh_review_policy=fresh_policy)
         pool=final.pop('_verified_candidate_pool')
         selection=final.pop('_accepted_selection_metadata')
         final.pop('_accepted_selection_asins',None)
