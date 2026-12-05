@@ -1,6 +1,6 @@
 """One shared Designer environment for Core and Purpose, preserving the bound thread.
 
-The common-source cutover is a required deployment prerequisite. This module
+The shared Designer is retained across independent runtime launchers. This module
 does not mutate desktop configuration, existing account tokens, Member binding,
 source session/history, generated images, or any business Job. The first use
 copies only the current, quiescent Designer thread to a private Role home.
@@ -32,8 +32,9 @@ def designer_home() -> Path:
 
 
 def require_shared_source():
-    """Prevent migrating only Core while legacy Purpose can still resume Desktop."""
+    """The only Designer executor is approved Core code; both callers use it."""
     production = Path('/Users/kickstart/sellemy-prod-growth-20261016')
+    independent = Path('/Users/kickstart/sellemy-purpose-runtime')
     purpose = Path.home()/'Library/LaunchAgents/com.kickstart.sellemy-purpose-discovery.plist'
     if Path(__file__).resolve().parents[1] != production:
         raise DesignerEnvironmentError('Designer isolation requires approved shared production source')
@@ -41,10 +42,24 @@ def require_shared_source():
         cfg = plistlib.loads(purpose.read_bytes())
     except (OSError, ValueError) as exc:
         raise DesignerEnvironmentError('Purpose launch configuration unavailable') from exc
-    if (cfg.get('WorkingDirectory') != str(production) or
-            cfg.get('ProgramArguments', [])[:2] != [str(production/'.venv/bin/python'),
-                    str(production/'pipeline/purpose_regular_ops_tick.py')]):
-        raise DesignerEnvironmentError('Designer isolation requires coordinated Core/Purpose source cutover')
+    shared = (cfg.get('WorkingDirectory') == str(production) and
+        cfg.get('ProgramArguments', [])[:2] == [str(production/'.venv/bin/python'),
+                    str(production/'pipeline/purpose_regular_ops_tick.py')])
+    legacy = (cfg.get('WorkingDirectory') == str(independent) and
+        cfg.get('ProgramArguments', [])[:2] == ['/Users/kickstart/sellemy-growth-runtime/.venv/bin/python',
+                    str(independent/'pipeline/purpose_regular_ops_tick.py')])
+    if shared:
+        return
+    if legacy:
+        import hashlib, json
+        try:
+            spec=json.loads((production/'ops/purpose-independent-designer-rollback.json').read_text())
+            actual=hashlib.sha256((independent/'pipeline/purpose_auto_production.py').read_bytes()).hexdigest()
+            if spec['target'] == 'pipeline/purpose_auto_production.py' and actual == spec['after_sha256']:
+                return
+        except (OSError,ValueError,KeyError,TypeError):
+            pass
+    raise DesignerEnvironmentError('Independent Purpose Designer bridge not installed at approved hash')
 
 
 @contextmanager
