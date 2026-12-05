@@ -1,0 +1,32 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-OS-CODEX-ENV-ISOLATION-20261205",
+  "instruction_ref": "CTO-CODEX-ENV-ISOLATION-20261205-sellemy-short-ops / CEO directive 2026-12-05",
+  "instruction": "Isolate BU-002 Short Creative and independent QA Codex execution into separate Role-specific CODEX_HOME environments that never inherit desktop or other-business configuration. Preserve the existing ChatGPT account, exact canonical thread bindings, model/effort, context and usage accounting, and Short workflow. Enable only the capabilities required by these Short roles. Stage and validate first; production cutover requires the existing CEO staging review.",
+  "implementer": "sellemy-short-ops direct isolated Staging implementation; Codex modification prohibited and not used",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/42c67ec6a10081f5893ddb68979211fc",
+    "https://app.notion.com/p/3dc67ec6a100816f86daf33e6c7b4bf2",
+    "https://app.notion.com/p/3e567ec6a100813f8203e348c240a442",
+    "https://app.notion.com/p/3e567ec6a100813cb87ad837cc7cb813"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-short-codex-env-isolation-20261205.json",
+    "config/codex-env/bu-codex-sellemy-short-creative.toml",
+    "config/codex-env/bu-codex-sellemy-short-qa.toml",
+    "pipeline/codex_provider.py",
+    "tests/test_short_codex_env_isolation.py"
+  ],
+  "preserved_rules": [
+    "Keep execution_account=chatgpt-pro and do not issue or modify account credentials or API keys",
+    "Keep canonical Short Creative and Short QA Role bindings and exact existing thread IDs",
+    "Keep current model and reasoning effort and do not alter Core, Purpose or any other business route",
+    "Keep context rotation, usage recording, creative authoring, exact-asset independent QA and CEO/publish gates",
+    "Do not invoke or duplicate any production Short job during staging verification",
+    "No production merge or deployment before authenticated CEO staging approval"
+  ],
+  "acceptance_tests": [
+    "tests/test_short_codex_env_isolation.py"
+  ]
+}

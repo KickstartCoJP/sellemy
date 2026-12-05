@@ -19,11 +19,66 @@ from pathlib import Path
 # Scope is active only for BU-002 Purpose inference; Core/Short continue their
 # existing invocation until their respective independently approved cutovers.
 _PURPOSE_ISOLATION_HOME: ContextVar[Path | None] = ContextVar('purpose_codex_home', default=None)
+_SHORT_ISOLATION_HOME: ContextVar[Path | None] = ContextVar('short_codex_home', default=None)
 _PURPOSE_SURFACES = frozenset({
     'bu-codex-sellemy-purpose-semantic',
     'bu-codex-sellemy-purpose-qa',
 })
 _PURPOSE_CONFIG = "[mcp_servers]\n"  # Explicit empty MCP set: never inherit desktop config.
+
+
+_SHORT_SURFACES = frozenset({
+    'bu-codex-sellemy-short-creative',
+    'bu-codex-sellemy-short-qa',
+})
+
+
+def _short_codex_home(root: Path, surface_key: str, thread_id: str, *,
+                      account_home: Path | None = None) -> Path:
+    if surface_key not in _SHORT_SURFACES:
+        raise CodexProviderError('Short Codex surface is not allowlisted')
+    account_home = Path(account_home or (Path.home() / '.codex')).resolve()
+    auth = account_home / 'auth.json'
+    if not auth.is_file():
+        raise CodexProviderError('existing Codex account authentication is unavailable')
+    profile = Path(__file__).resolve().parents[1] / 'config' / 'codex-env' / f'{surface_key}.toml'
+    if not profile.is_file():
+        raise CodexProviderError(f'Short Codex role profile missing: {surface_key}')
+    home = root / '.runtime' / 'short-codex-homes' / surface_key
+    home.mkdir(mode=0o700, parents=True, exist_ok=True)
+    config = home / 'config.toml'
+    expected = profile.read_text(encoding='utf-8')
+    if config.exists() and config.read_text(encoding='utf-8') != expected:
+        raise CodexProviderError(f'Short Codex isolated config drift: {surface_key}')
+    if not config.exists():
+        config.write_text(expected, encoding='utf-8')
+        config.chmod(0o600)
+    link = home / 'auth.json'
+    if link.is_symlink():
+        if link.resolve() != auth:
+            raise CodexProviderError('Short Codex account binding differs from existing account')
+    elif link.exists():
+        raise CodexProviderError('unexpected local Short Codex credential file')
+    else:
+        link.symlink_to(auth)
+    state_path, _ = _runtime_paths(root, surface_key)
+    previous = _read_state(state_path).get('session_id')
+    sessions_to_keep = {thread_id}
+    if isinstance(previous, str) and previous:
+        sessions_to_keep.add(previous)
+    for session_id in sessions_to_keep:
+        existing = list((home / 'sessions').glob('**/*' + session_id + '*.jsonl*'))
+        if existing:
+            continue
+        legacy = list((account_home / 'sessions').glob('**/*' + session_id + '*.jsonl*'))
+        if not legacy and session_id == thread_id:
+            raise CodexProviderError(f'Short Codex canonical rollout unavailable: {surface_key}')
+        for file in legacy:
+            rel = file.relative_to(account_home / 'sessions')
+            target = home / 'sessions' / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(file, target)
+    return home
 
 
 def _purpose_codex_home(root: Path, surface_key: str, thread_id: str, *,
@@ -70,9 +125,13 @@ def _purpose_codex_home(root: Path, surface_key: str, thread_id: str, *,
     return home
 
 
+def _active_codex_home() -> Path | None:
+    return _SHORT_ISOLATION_HOME.get() or _PURPOSE_ISOLATION_HOME.get()
+
+
 def _codex_env() -> dict[str, str]:
     env = dict(os.environ)
-    home = _PURPOSE_ISOLATION_HOME.get()
+    home = _active_codex_home()
     if home is not None:
         env['CODEX_HOME'] = str(home)
     return env
@@ -468,7 +527,9 @@ def _archive_context(root: Path, surface_key: str, session_id: str, binding: dic
         shutil.copy2(state_path, archive / state_path.name)
     if brief_path.exists():
         shutil.copy2(brief_path, archive / brief_path.name)
-    sessions = sorted(((_PURPOSE_ISOLATION_HOME.get() or (Path.home() / '.codex')) / 'sessions').glob(f'**/*{session_id}.jsonl'))
+    active_home = _active_codex_home()
+    pattern = f'**/*{session_id}.jsonl*' if _SHORT_ISOLATION_HOME.get() is not None else f'**/*{session_id}.jsonl'
+    sessions = sorted(((active_home or (Path.home() / '.codex')) / 'sessions').glob(pattern))
     copied = []
     for index, path in enumerate(sessions, 1):
         target = archive / f'session-{index:02d}-{path.name}'
@@ -726,7 +787,7 @@ def _run(command: list[str], *, prompt: str, timeout: int, cwd: Path, surface_ke
 
 
 def _session_file(thread_id: str) -> Path | None:
-    root = (_PURPOSE_ISOLATION_HOME.get() or (Path.home() / '.codex')) / 'sessions'
+    root = (_active_codex_home() or (Path.home() / '.codex')) / 'sessions'
     files = list(root.glob(f'**/*{thread_id}*.jsonl'))
     return max(files, key=lambda path: path.stat().st_mtime) if files else None
 
@@ -1085,21 +1146,30 @@ def _generate_persistent_inner(command: tuple[str, ...], model: str, schema: dic
 def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
                         timeout: int, root: Path, surface_key: str = 'bu-codex-sellemy',
                         max_turns: int | None = None, stage: str = '', usage_key: str = '') -> tuple[dict, dict]:
-    """Bind every Purpose subprocess and rollout lookup to one isolated Role home."""
-    if surface_key not in _PURPOSE_SURFACES:
+    """Bind approved Purpose/Short subprocesses and rollout lookup to isolated Role homes."""
+    if surface_key not in _SHORT_SURFACES and surface_key not in _PURPOSE_SURFACES:
         return _generate_persistent_inner(command, model, schema, prompt, timeout=timeout,
                                           root=root, surface_key=surface_key,
                                           max_turns=max_turns, stage=stage, usage_key=usage_key)
     binding = _member_binding(surface_key)
-    home = _purpose_codex_home(Path(root).resolve(), surface_key, binding['current_url'])
-    token = _PURPOSE_ISOLATION_HOME.set(home)
-    try:
-        return _generate_persistent_inner(command, model, schema, prompt, timeout=timeout,
-                                          root=root, surface_key=surface_key,
-                                          max_turns=max_turns, stage=stage, usage_key=usage_key)
-    finally:
-        _PURPOSE_ISOLATION_HOME.reset(token)
-
+    if surface_key in _SHORT_SURFACES:
+        home = _short_codex_home(Path(root).resolve(), surface_key, binding['current_url'])
+        token = _SHORT_ISOLATION_HOME.set(home)
+        try:
+            return _generate_persistent_inner(command, model, schema, prompt, timeout=timeout,
+                                              root=root, surface_key=surface_key,
+                                              max_turns=max_turns, stage=stage, usage_key=usage_key)
+        finally:
+            _SHORT_ISOLATION_HOME.reset(token)
+    if surface_key in _PURPOSE_SURFACES:
+        home = _purpose_codex_home(Path(root).resolve(), surface_key, binding['current_url'])
+        token = _PURPOSE_ISOLATION_HOME.set(home)
+        try:
+            return _generate_persistent_inner(command, model, schema, prompt, timeout=timeout,
+                                              root=root, surface_key=surface_key,
+                                              max_turns=max_turns, stage=stage, usage_key=usage_key)
+        finally:
+            _PURPOSE_ISOLATION_HOME.reset(token)
 def generate(command: tuple[str, ...], model: str, schema: dict, prompt: str, *, timeout: int) -> dict:
     """Legacy stateless helper retained for tests/other callers."""
     if not command or not model:
