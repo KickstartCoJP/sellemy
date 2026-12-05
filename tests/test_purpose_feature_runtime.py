@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pipeline"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import purpose_feature_runtime as pfr
+import article_feature_relations as relations_store
 from renderer import render_article
 from fixtures import valid_evidence, valid_payload
 
@@ -20,7 +21,7 @@ def test_related_feature_block_renders_after_article_content():
 def test_schema_and_relation_readback(tmp_path):
     db = tmp_path / 'test.db'
     conn = sqlite3.connect(db)
-    pfr.ensure_schema(conn)
+    relations_store.ensure_schema(conn)
     tables = {row[0] for row in conn.execute("select name from sqlite_master where type='table'")}
     assert {'articles','features','article_feature_relations'} <= tables
     conn.close()
@@ -40,7 +41,7 @@ def test_discovery_prefers_db_for_migrated_feature(monkeypatch, tmp_path):
     import purpose_relation_discovery as prd
     db = tmp_path / 'reviewed.db'
     conn = sqlite3.connect(db)
-    pfr.ensure_schema(conn)
+    relations_store.ensure_schema(conn)
     conn.execute("insert into articles(article_id,slug,title,category,summary,status,semantic_metadata_json) values('new','new-slug','New','gadget','','published','{}')")
     conn.execute("insert into features(feature_id,slug,title,purpose_statement,scope_include,scope_exclude,intro,lifecycle_status,navigation_visibility,seo_state,seo_title,meta_description,hero_image,editorial_priority,created_at,updated_at) values('PH-DESK','desk-environment','デスク環境が整う','','','','','published','listed','index','','','',1,'now','now')")
     conn.execute("insert into article_feature_relations(article_id,feature_id,relation_type,relevance_score,confidence,display_order,rationale,source,first_linked_at,last_revalidated_at,review_candidate,review_reason,active) values('new','PH-DESK','core',1,.9,1,'db','manual','now','now',0,'',1)")

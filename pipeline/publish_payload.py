@@ -18,7 +18,7 @@ from comparison_acceptance import load_receipt
 from publish_gate import require_publishing_enabled
 from renderer import render_article
 from listing_static import sync as sync_static_catalogs
-from purpose_feature_runtime import article_related_features, reconcile_published_feature_seeds
+from article_feature_relations import article_related_features, reconcile_published_feature_seeds
 from review_gate import run_review_gate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -169,7 +169,7 @@ def _upsert_products(payload: dict, evidence: dict) -> list[str]:
     canonical_ids = []
     with sqlite3.connect(DB) as connection:
         _ensure_product_schema(connection)
-        reconcile_published_feature_seeds(connection)
+        reconcile_published_feature_seeds(connection, root=ROOT)
         for product in evidence['products']:
             asin = product['asin'].upper()
             old = connection.execute('SELECT product_id FROM products WHERE asin=?', (asin,)).fetchone()
@@ -387,7 +387,7 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
     if not apply:
         # Explicit offline diagnostic only; not on the publication path.
         acceptance = load_receipt(ROOT, slug)
-        rendered = render_article(payload, evidence, related_features=article_related_features(slug))
+        rendered = render_article(payload, evidence, related_features=article_related_features(slug, db_path=DB))
         findings = run_review_gate(payload, evidence)
         qa = run_qa(rendered, payload, evidence, acceptance=acceptance)
         return {'slug': slug, 'review_findings': [repr(f) for f in findings], 'qa': qa, 'applied': False}
@@ -399,7 +399,7 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
     publication_review(slug, payload=payload, evidence=evidence)
     eyecatch_path = ROOT / 'img' / slug / f'{slug}.png'
     _require_article_eyecatch(eyecatch_path)
-    rendered = render_article(payload, evidence, related_features=article_related_features(slug), validate=False)
+    rendered = render_article(payload, evidence, related_features=article_related_features(slug, db_path=DB), validate=False)
     result = {'slug': slug, 'applied': False}
     now = _jst_now()
     article_metadata = _update_articles(payload, evidence, allow_existing=allow_existing, now=now)
