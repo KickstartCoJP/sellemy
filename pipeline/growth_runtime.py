@@ -12,7 +12,7 @@ from pathlib import Path
 
 from growth_recovery import load_job, discard
 from publish_gate import require_publishing_enabled, PublishGateError
-from role_stage_client import execute_role, RoleStageFailure
+from role_stage_client import execute_role, execute_product_batch, RoleStageFailure
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / 'data' / 'growth_last_run.json'
@@ -22,7 +22,8 @@ class GrowthRuntimeError(RuntimeError):
     pass
 
 
-def _execute_job(slug: str, result: dict, *, cache_only: bool = False, lane: str | None = None) -> str | None:
+def _execute_job(slug: str, result: dict, *, cache_only: bool = False, lane: str | None = None,
+                 parallel_product_recovery=()) -> str | None:
     # Do not inspect, read, or write business artifacts here; each Role does it.
     while True:
         state = load_job(slug)
@@ -36,7 +37,18 @@ def _execute_job(slug: str, result: dict, *, cache_only: bool = False, lane: str
             if action == 'continue':
                 continue
             if action == 'product':
-                execute_role('product', slug, cache_only=cache_only)
+                peers = [(p['slug'], p['updated_at']) for p in parallel_product_recovery if p['slug'] != slug]
+                parallel_product_recovery = ()
+                if peers:
+                    batch = execute_product_batch(slug, peers, cache_only=cache_only)
+                    result['parallel_product_recovery'] = [
+                        {'slug': candidate, **({'error': str(outcome)} if isinstance(outcome, Exception)
+                                              else {'receipt': outcome})}
+                        for candidate, outcome in batch.items() if candidate != slug]
+                    if isinstance(batch[slug], Exception):
+                        raise RoleStageFailure(str(batch[slug]))
+                else:
+                    execute_role('product', slug, cache_only=cache_only)
                 continue
             if action == 'replan':
                 receipt = execute_role('legacy_replan' if state.get('source') == 'legacy_repair' else 'ceo_replan', slug)
@@ -252,6 +264,8 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
             except RoleStageFailure as exc:
                 result['product_hold_recheck_error'] = str(exc)
         queue_request = {'lane':lane} if lane else None
+        if lane == 'production' and recovery_only and not cache_only:
+            queue_request['include_legacy_product_batch'] = True
         queue = execute_role('state_queue', request=queue_request) if lane else execute_role('state_queue')
         recovery = queue.get('eligible')
         # Admit at most one waiting legacy input per recovery-only cycle,
@@ -297,7 +311,11 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
             result['status'] = 'recovery_staged' if result['recovery_mode'] else 'staged'
             return result
         try:
-            commit = _execute_job(slug, result, cache_only=cache_only, lane=lane)
+            extra = {}
+            batch = queue.get('legacy_product_batch') or []
+            if lane == 'production' and recovery_only and any(p['slug'] == slug for p in batch):
+                extra['parallel_product_recovery'] = batch
+            commit = _execute_job(slug, result, cache_only=cache_only, lane=lane, **extra)
         except GrowthRuntimeError as exc:
             if result.get('recovery_mode') and load_job(slug).get('provider_retry'):
                 result['status'] = 'provider_deferred'

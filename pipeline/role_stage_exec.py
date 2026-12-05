@@ -12,6 +12,21 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'pipeline'))
 
 
+def _parallel_product_ready(row, now):
+    from datetime import datetime
+    from growth_recovery import _retry_role, read_artifact
+    if ((row.get('source'), row.get('status'), row.get('current_stage'))
+            != ('legacy_repair', 'ACTIVE', 'WRITER_PENDING') or not row.get('published_commit')
+            or not row.get('updated_at') or _retry_role(row) != 'product'):
+        return False
+    try:
+        if row.get('next_retry_at') and datetime.fromisoformat(row['next_retry_at']) > now:
+            return False
+    except (TypeError, ValueError):
+        return False
+    return (read_artifact(row['slug'], 'legacy-repair.json', {}) or {}).get('phase') == 'regular_repair'
+
+
 def _inspect(slug: str, *, cache_only: bool) -> dict:
     from growth_role_business import GrowthRuntimeError, _reselect_products
     from comparison_acceptance import VERSION, product_issues
@@ -353,6 +368,17 @@ def main() -> None:
                      'legacy_replan':'planning','ceo_replan':'planning'}.get(args.role)
     retry_before = None
     try:
+        pinned = request.get('parallel_recovery_revision') if args.role == 'product' else None
+        if pinned is not None:
+            from growth_recovery import load_job, utcnow
+            from legacy_article_recovery import SLUG
+            if not isinstance(pinned, str) or not SLUG.fullmatch(args.slug):
+                raise ValueError('invalid pinned Product request')
+            state = load_job(args.slug)
+            if state.get('updated_at') != pinned or not _parallel_product_ready(state, utcnow()):
+                print(json.dumps({'ok': True, 'result': {'slug': args.slug, 'action': 'skipped',
+                    'stage': state['current_stage'], 'updated_at': state['updated_at']}}))
+                return
         if provider_role and args.slug:
             from growth_recovery import load_job, defer_if_provider_waiting
             retry_before = load_job(args.slug).get('provider_retry')
@@ -390,7 +416,13 @@ def main() -> None:
             from role_execution_writer import reviewer
             result = reviewer(args.slug, request.get('metadata') or {})
         elif args.role == 'product':
-            _reselect_products(args.slug, cache_only=args.cache_only)
+            run = pinned is None or _inspect(args.slug, cache_only=args.cache_only)['action'] == 'product'
+            if run:
+                _reselect_products(args.slug, cache_only=args.cache_only)
+            if pinned is not None:
+                current = load_job(args.slug)
+                result = {'slug': args.slug, 'action': 'attempted' if run else 'skipped',
+                          'stage': current['current_stage'], 'updated_at': current['updated_at']}
         elif args.role == 'inspect':
             result = _inspect(args.slug, cache_only=args.cache_only)
         elif args.role == 'designer':
@@ -484,7 +516,21 @@ def main() -> None:
             unfinished = [job for job in all_jobs() if job.get('status') == 'ACTIVE'
                           and job.get('current_stage') not in {
                               'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
-            result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles':sorted(provider_wait_roles(unfinished))}
+            waiting = provider_wait_roles(unfinished)
+            result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles': sorted(waiting)}
+            if request.get('lane') == 'production' and request.get('include_legacy_product_batch'):
+                from growth_recovery import utcnow
+                from role_stage_client import PRODUCT_BATCH_LIMIT
+                now = utcnow()
+                batch = []
+                if due and 'product' not in waiting and _parallel_product_ready(due, now):
+                    batch = [due]
+                    for row in sorted(unfinished, key=lambda item: (item.get('updated_at') or '', item['slug'])):
+                        if len(batch) >= PRODUCT_BATCH_LIMIT:
+                            break
+                        if row['slug'] != due['slug'] and _parallel_product_ready(row, now):
+                            batch.append(row)
+                result['legacy_product_batch'] = [{k: row[k] for k in ('slug', 'updated_at')} for row in batch]
         elif args.role == 'already_published':
             result = {'slugs': _reconcile_already_published_jobs()}
         elif args.role == 'recovery':
