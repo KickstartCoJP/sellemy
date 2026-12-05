@@ -1,220 +1,373 @@
 {
-  "slug": "tablets-6-picks",
-  "category": "gadget",
-  "canonical_url": "https://www.sellemy.jp/article/gadget/tablets-6-picks.html",
-  "eyecatch_image": "https://www.sellemy.jp/img/tablets-6-picks/tablets-6-picks.png",
   "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/tablets-6-picks.html",
+  "category": "gadget",
   "comparison_axes": [
     {
-      "id": "screen",
-      "label": "画面サイズ・解像度",
+      "id": "popular",
       "keywords": [
-        "インチ",
-        "解像度",
-        "有機EL"
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "price_lower",
+      "keywords": [
+        "候補の中で価格を抑えたいとき"
+      ],
+      "label": "候補の中で価格を抑えたいとき"
+    },
+    {
+      "id": "price_higher",
+      "keywords": [
+        "候補の中で予算に余裕があるとき"
+      ],
+      "label": "候補の中で予算に余裕があるとき"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/tablets-6-picks/tablets-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "8976d39868dd7b2082c47ab9ce379dd4e6aa7d0d1ace4ba4e9be711836a1c8aa",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 26939,
+      "member_binding_revision": 4,
+      "output_tokens": 1168,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 310,
+      "session_id": "01a243e0-dbcd-7d61-99df-771c5f956122",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "確認済み掲載情報に「Brand HiGrace」「Model Name KB1004S」「Screen Size 10.1 Inches」とあり、タブレット本体として識別できる。人気・定番枠ではレビュー件数2133件という提供データがある。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "確認済み掲載情報に「Brand Bmax」「Model Name I10 Plus」「Screen Size 10.1 Inches」とあり、p1とは異なるタブレットとして識別できる。人気・定番枠ではレビュー件数1509件という提供データがある。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_lower",
+              "quote": "observed_price: 9499（amazon_jp_listing、2026-12-05観測）"
+            }
+          ],
+          "reason": "確認済み掲載情報に「Brand Zuleisy」「Model Name E10A」とあり、タブレット本体として識別できる。観測価格9499円は価格を抑えたいときの紹介切り口に適合する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_lower",
+              "quote": "observed_price: 10691（amazon_jp_listing、2026-12-05観測）"
+            }
+          ],
+          "reason": "確認済み掲載情報に「Brand SVITOO」「Model Name P10_D」とあり、p3とは異なるタブレットとして識別できる。観測価格10691円は価格を抑えたいときの紹介切り口に適合する。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_higher",
+              "quote": "observed_price: 23759（amazon_jp_listing、2026-12-05観測）"
+            }
+          ],
+          "reason": "確認済み掲載情報に「Brand ALLDOCUBE」「Model Name iPlay 80E」「Screen Size 11 Inches」とあり、タブレット本体として識別できる。観測価格23759円は予算に余裕があるときの紹介切り口に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_higher",
+              "quote": "observed_price: 26580（amazon_jp_listing、2026-12-05観測）"
+            }
+          ],
+          "reason": "確認済み掲載タイトルに「Xiaomi Tablet Redmi Pad 2 4GB+128GB Graphite Gray Wi-Fi Model」とあり、p5とは異なるタブレットとして識別できる。観測価格26580円は予算に余裕があるときの紹介切り口に適合する。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "Evidence-only review. 6件はいずれもタブレット本体として識別でき、異なるブランド・モデルまたは商品系列に属する。各2件の紹介切り口にも適合し、確認済みの掲載情報と観測価格から個別に紹介できる。商品同一性の重複やカテゴリ不適合を示す根拠はない。記事が未提出のため記事固有の判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "タブレット - HiGrace 10インチ Android16 Wi-Fiモデル 1280*800 IPS画面 RGBライト搭載 24GB+32GB+1TB拡張 6000mAhバッテリー Bluetooth5.4 アンドロイド タブレット Type-C OTG 無線投影 顔認識 Widevine L1対応 GMS認証 日本語説明書",
+      "asin": "B0FPLLDL76",
+      "brand": "HiGrace",
+      "candidate_price_observed_at": "2026-12-05T01:43:59.955738+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61GGBtaUILL._AC_UL320_.jpg",
+      "observed_price": 9404,
+      "product_id": "AMZ-B0FPLLDL76",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 2133,
+      "search_key": "HiGrace タブレット - HiGrace 10インチ Android16",
+      "selection_reason": "タブレット - HiGrace 10インチ Android16 Wi-Fiモデル 1280*800 IPS画面 RGBライト搭載 24GB+32GB+1TB拡張 6000mAhバッテリー Bluetooth5.4 アンドロイド タブレット Type-C OTG 無線投影 顔認識 Widevine L1対応 GMS認証 日本語説明書",
+      "sources": [
+        {
+          "brand": "HiGrace",
+          "excerpt": "Tablet: HiGrace 10 inch, Android 16, Wi-Fi Model, 1280 x 800, IPS Screen, Built-in RGB Light, 24GB + 32GB + 1TB Expansion, 6,000 mAh Battery, Bluetooth 5.4, Android Tablet, Type-C OTG, Wireless Projection, Face Recognition, Widevine L1 Compatible, GMS Certified, Japanese Instruction Manual\nAbout this item\n【Android 16 tablet 10.1 inch Wi-Fi model・face recognition・RGB light】The HiGrace tablet is equipped with the latest Android 16, enhancing overall system performance and efficiency. It achieves approximately 15% faster speed compared to Android 15, providing a more comfortable operating experience. Privacy management and security features are further strengthened, ensuring your data and personal information are securely protected. It supports theme changes and AI-generated wallpapers, and through Health Connect, health data can be safely synchronized and shared. Additionally, the high-performance face recognition feature allows for speedy and secure unlocking. The back of the tablet features an AI-RGB light that changes color with notifications and music, making daily use more enjoyable\nTablet 10.1 in, 1280 x 800 resolution, Widevine L1 compatible, T-Colour: Wider than 10 in and lighter than 11 in. Exquisite size allows you to enjoy video and reading comfortably. 1280x800 high-resolution display provides vivid photos and videos. T-Colour video technology optimizes colors for a natural and immersive video experience. 10-point multi-touch support, smooth operation makes it comfortable to use for gaming, learning, and business use. In addition, it is compatible with Widevine L1, so you can enjoy compatible high-quality video streaming services with beautiful picture quality\n【High Performance CPU ・ Maximum 1TB TF Card Expansion Support ・ GMS Certification】Equipped with a powerful high-speed processing chip, incorporating the latest 22nm process with Core Pilot technology, it maintains a high performance and high frequency of 1.8GHz, achieving low power consumption and low heat generation, providing a consistently high performance and reliable user experience. The tablet offers 24GB of RAM (3+21 expansion), 32GB of internal storage, and expandable storage up to 1TB with microSD card\n【WIFI 5・BT 5.4・6000mAh・5MP/8MP Camera・Wireless Projection】Equipped with 2.4Ghz/5Ghz WiFi and Bluetooth 5.4, maintaining connection wherever you go. With a 6000mAh large-capacity battery, you can safely use it for long periods of watching movies, dramas, music, and more. It has a USB Type-C + Type-C headphone jack, so charging and listening to music won't interfere with each other, meeting various needs. With a front camera (5 million pixels) and a rear camera (8 million pixels), you can easily enjoy taking pictures at any time. It helps control the amount of time your child uses the tablet, providing a convenient way for parents to ensure their child learns and has fun appropriately\n【Quality Assurance・KB1004S Model】Not compatible with SIM cards and GPS function. HiGrace Android 16 tablet computer comes with a one-year quality guarantee. For those setting to Japanese: go to settings → system → languages & input → languages → add a language → click 'Japanese' and then drag 'Japanese' to the top › See more product details\nBrand HiGrace\nModel Name KB1004S\nMemory Storage Capacity 32 GB\nScreen Size 10.1 Inches\nDisplay Resolution Maximum 1280*800 MP\nVisit the HiGrace Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Tablet: HiGrace 10 inch, Android 16, Wi-Fi Model, 1280 x 800, IPS Screen, Built-in RGB Light, 24GB + 32GB + 1TB Expansion, 6,000 mAh Battery, Bluetooth 5.4, Android Tablet, Type-C OTG, Wireless Projection, Face Recognition, Widevine L1 Compatible, GMS Certified, Japanese Instruction Manual",
+          "url": "https://www.amazon.co.jp/dp/B0FPLLDL76?th=1",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "os_apps",
-      "label": "OS・対応アプリ",
-      "keywords": [
-        "Android",
-        "iPadOS",
-        "対応アプリ"
+      "amazon_title": "【android 15 タブレット初登場】Bmax 10インチ Android 15、16GB+128GB+1TB拡張可能、8コア CPU T7250タブレット、WidevineL1 Netflix対応、6000mAh+Type-C充電、Wi-Fi 5、BT5.0、1280*800 IPS 大画面、FMラジオ、OTG、顔認識、画面分割サポート、 ゲーミングタブレット",
+      "asin": "B0DJSZKC2D",
+      "brand": "Bmax",
+      "candidate_price_observed_at": "2026-12-05T01:45:15.431231+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71no1Z+PTML._AC_UL320_.jpg",
+      "observed_price": 13166,
+      "product_id": "AMZ-B0DJSZKC2D",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 1509,
+      "search_key": "Bmax 10インチ Android 15、16GB+128GB+1TB拡",
+      "selection_reason": "【android 15 タブレット初登場】Bmax 10インチ Android 15、16GB+128GB+1TB拡張可能、8コア CPU T7250タブレット、WidevineL1 Netflix対応、6000mAh+Type-C充電、Wi-Fi 5、BT5.0、1280*800 IPS 大画面、FMラジオ、OTG、顔認識、画面分割サポート、 ゲーミングタブレット",
+      "sources": [
+        {
+          "brand": "Bmax",
+          "excerpt": "[Android 15 Tablet] Bmax 10 inch Android 15, 16GB + 128GB + 1TB extendable, 8 core CPU T7250 tablet, WidevineL1 Netflix compatible, 6,000 mAh + Type-C charging, Wi-Fi 5, BT5.0, 1280 x 800 IPS big\nAbout this item\n【First appearance of Android 15 tablet】Bmax 10 Inch Android 15, 16GB+128GB+1TB Expandable, 8-core CPU T7250 Tablet, Widevine L1 Netflix Compatible, 6000mAh + Type-C Charging, Wi-Fi 5, BT 5.0, 1280*800 IPS Large Screen, FM Radio, OTG, Facial Recognition, Screen Split Support, Gaming Tablet › See more product details\nBrand Bmax\nModel Name I10 Plus\nMemory Storage Capacity 128 GB\nScreen Size 10.1 Inches\nDisplay Resolution Maximum 1280x800 pixels\nVisit the Bmax Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[Android 15 Tablet] Bmax 10 inch Android 15, 16GB + 128GB + 1TB extendable, 8 core CPU T7250 tablet, WidevineL1 Netflix compatible, 6,000 mAh + Type-C charging, Wi-Fi 5, BT5.0, 1280 x 800 IPS big",
+          "url": "https://www.amazon.co.jp/dp/B0DJSZKC2D",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "battery",
-      "label": "バッテリー持続時間",
-      "keywords": [
-        "連続再生時間",
-        "急速充電"
+      "amazon_title": "E10A\nタブレット\n10.1インチ\nAndroid\n15\n4GB+8GB仮想+64GB",
+      "asin": "B0HKN6MJXN",
+      "brand": "Zuleisy",
+      "candidate_price_observed_at": "2026-12-05T01:45:15.431231+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61HDaNWwaLL._AC_UL320_.jpg",
+      "observed_price": 9499,
+      "product_id": "AMZ-B0HKN6MJXN",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 241,
+      "search_key": "Zuleisy E10A タブレット 10.1インチ Android 15 4G",
+      "selection_reason": "E10A\nタブレット\n10.1インチ\nAndroid\n15\n4GB+8GB仮想+64GB",
+      "sources": [
+        {
+          "brand": "Zuleisy",
+          "excerpt": "Android 15 Tablet, 10 in, Wi-fi Model, Unisoc T310, 12GB + 64GB + 1TB TF Expansion, 10.2.5 in HD IPS 1280x800, Widevine L1 Compatible, 5G Wifi + BT 5.0 + GPS + FM\nAbout this item\n【Unisoc T310 Quad-core | Smooth Daily Experience】With the 12nm process and core optimization, app startup speed is approximately 1.6 times faster*. Web pages display and video playback are smooth, and multitasking with LINE, YouTube, and email is stable. Lightweight apps operate smoothly (※Use of heavy 3D apps is not recommended). The power-efficient design allows for long and comfortable use. *Note: Data is based on test conditions, and actual user experience may vary depending on circumstances\n【12GB+64GB Storage | Unlimited Freedom】Effective 12GB Memory (Physical 4GB + Virtual 8GB): Smooth operation even with multiple apps running simultaneously. 64GB built-in storage: Can store approximately 15 large apps or about 200 HD videos. Expandable up to 1TB: TF card can manage approximately 40,000 photos and about 500 hours of video, with easy data transfer. Memory expansion technology ensures smooth operation, and dual storage eliminates capacity limitations\n[10.1 inch HD IPS Display]: With a resolution of 1,280 x 800 and an IPS wide viewing angle, it delivers vivid colors. Even when viewed from an angle, color degradation is minimal, and it includes triple eye protection with blue light reduction, color temperature adjustment, and automatic brightness adjustment. With a large screen for immersive viewing and eye-friendly design, you can enjoy long viewing sessions with confidence\n【Triple High-Speed Connection | Stable Experience】5G Wi-Fi dual-band support: Smooth streaming of high-quality videos with less loading time. Stable communication even in multiple rooms (quality varies by environment). Bluetooth 5.0: Connect up to 2 devices (e.g., earphones and smartwatch) simultaneously. Reliable stability even with obstacles. Supports three major positioning systems (BeiDou + GPS + Glonass): Fast positioning outdoors, high accuracy even in mountainous areas (accuracy varies with terrain and weather conditions)\n【Analog Features | Simple Music Experience】Equipped with a 0.1 in earphone jack: play immediately with wired earphones, with less delay during games or lessons. You can continue listening to music even if the Bluetooth connection is lost. Built-in FM radio: receive local broadcasts via radio waves and catch traffic information and weather forecasts. It can also serve as a source of information during disasters (reception only). With the analog features necessary in the digital age, it reliably supports your daily life\n【Android 15 | Smart Life Assistance】Enhanced facial recognition security: Quickly unlock and prevent impersonation. Biometric protection also supports payment authentication. Split-screen function: Simultaneously operate two apps (YouTube + Notes, Maps + Browser, etc.). Also supports floating windows with one-touch switching. Wireless projection: Mirroring is possible immediately without ads, allowing you to enjoy meetings and videos on a large screen. You can also directly send files between devices. Features like Dark Mode 3.0, privacy protection, and extended battery life have also been added\nPractical Dual Camera | Perfect for Daily Recording: Front 5MP Camera: Provides clear video for online meetings and classes. Can also be used as an aid in facial recognition. Rear 5MP Autofocus: Perfect for scanning documents, keeping text crisp. Easy to shoot and never miss a memory. Simple dual-lens design fully meets basic shooting needs (does not support high-definition shooting)\n【5000mAh Large Capacity Battery | All-Round Connectivity】Equipped with a 5000mAh large capacity battery, it is sufficient for long-term use. You can use it without worrying about charging even when you are out. Type-C interface completes charging and data transmission in one. With high-speed support, you can restore power in a short time. Fully supports OTG function, and you can directly connect USB memory, mouse, and keyboard. Data transfer and peripheral expansion can be achieved with one touch › See more product details\nBrand Zuleisy\nModel Name E10A\nMemory Storage Capacity 12 GB\nScreen Size 10 Inches\nDisplay Resolution Maximum 1280x800 Pixels\nBrand: Zuleisy",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Android 15 Tablet, 10 in, Wi-fi Model, Unisoc T310, 12GB + 64GB + 1TB TF Expansion, 10.2.5 in HD IPS 1280x800, Widevine L1 Compatible, 5G Wifi + BT 5.0 + GPS + FM",
+          "url": "https://www.amazon.co.jp/dp/B0HKN6MJXN?th=1",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "pen_input",
-      "label": "ペン入力対応",
-      "keywords": [
-        "スタイラスペン",
-        "手書き",
-        "筆圧感知"
+      "amazon_title": "SVITOO 10インチ タブレット Android16 Wi-Fiモデル 20GB+32GB 8コア Gemini AI GPS搭載 オフィス対応",
+      "asin": "B0HH8RTX7S",
+      "brand": "SVITOO",
+      "candidate_price_observed_at": "2026-12-05T01:43:59.955738+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/712sOSXF8+L._AC_UL320_.jpg",
+      "observed_price": 10691,
+      "product_id": "AMZ-B0HH8RTX7S",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 710,
+      "search_key": "SVITOO 10インチ タブレット Android16 Wi-Fiモデル 2",
+      "selection_reason": "SVITOO 10インチ タブレット Android16 Wi-Fiモデル 20GB+32GB 8コア Gemini AI GPS搭載 オフィス対応",
+      "sources": [
+        {
+          "brand": "SVITOO",
+          "excerpt": "SVITOO 10 in Tablet, Android 16, Wi-Fi Model, 20 GB + 32 GB, 8 Cores\nAbout this item\nPoint 1. Super high cost-performance 10,000 yen per unit | UNISOC T606 8-core high-performance tablet with warranty! The 10-inch tablet equipped with the latest Android 16 OS in 2026 features enhanced privacy protection functions for safe long-term use, a 1.6GHz processor for smooth gaming and multitasking, and significantly improved processing speed compared to similar CPUs. Built-in IEEE 802.11ac compliant Wi-Fi for stable internet connection at home or at free spots on the way to work. Suitable for all daily scenes such as learning, video watching, and web conferences, comes with a 1-year manufacturer warranty with return and exchange possible for initial defects and unopened unused items, recommended for those purchasing a tablet for the first time\nPoint 2. Equipped with Android 16 x Gemini AI | Perfect for elderly gift-giving, reading, music, and long battery life! Standard-equipped with Gemini AI that connects with Android 16, it significantly reduces daily inconveniences with AI translation, writing assistance, learning support, and information organization. With user assistance features like voice reading, automatic subtitles, and screen size adjustment, it is ideal as a gift for those with weak vision or the elderly. With a long-lasting 6000mAh battery, you can enjoy reading e-books, manga, listening to FM radio, and enjoying music all day long, and it also serves as a handy device for business trips or travel. With video calls, online learning, and office tasks all handled in one device, it is a recommended all-purpose tablet\nPoint 3. 20GB memory + up to 1TB expandable | 10-inch IPS large-screen LCD terminal! Equipped with up to 20GB (4GB + 16GB virtual expansion) RAM and 32GB internal storage, multiple apps, videos, manga, and Kindle e-books can be launched simultaneously without lag. With a separately sold microSD card, the capacity can be expanded up to 1TB, allowing for ample storage of photos and game data. The 1280*800 high-resolution 16:10 aspect ratio, 6mm ultra-narrow bezel IPS in-cell LCD offers a wide viewing angle with vivid colors from any angle, making it perfect not only for watching videos indoors (excluding bathrooms) but also for video viewing, reading, and Pokemon games\nPoint 4. Widevine L1+GPS+GMS certified | Multifunctional tablet for web meetings, travel, and car navigation! Compatible with Widevine L1, you can watch 1080P videos on Netflix, YouTube, Amazon Prime Video, Disney+, Hulu. Built-in GPS and electronic compass make it perfect for commuting, traveling, and using as a car navigation system with map apps. The 2MP front camera provides clear video for zoom and web conferencing or family video calls, while the 8MP rear autofocus AI camera is convenient for remote work document photography and student online classes. With GMS certification, you can freely install Excel, Office, educational apps, and various games from Google Play\nPoint 5. Face recognition + Parental control | Convenient features for children, students, and families! Equipped with Android 16's unique multi-window function, allowing screen splitting and floating windows to check message notifications while working or reading. Wireless mirroring to project the screen to a TV to enjoy anime and videos on a larger screen. Face recognition unlock feature eliminates the need for PIN code or password input for instant startup. The parental control function allows for time limits on children and students' usage, payment locks, and control of viewing apps, making it a popular learning tablet that parents can trust to give to their children › See more product details\nBrand SVITOO\nModel Name P10_D\nMemory Storage Capacity 32 GB\nScreen Size 10.1 Inches\nDisplay Resolution Maximum 1280*800 Pixels\nVisit the SVITOO Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SVITOO 10 in Tablet, Android 16, Wi-Fi Model, 20 GB + 32 GB, 8 Cores",
+          "url": "https://www.amazon.co.jp/dp/B0HH8RTX7S",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ALLDOCUBE iPlay 80E Android 17搭載 タブレット 11インチ 2.5K 90Hz 8コアT7300 4G LTE GPS",
+      "asin": "B0HGRDPH5C",
+      "brand": "ALLDOCUBE",
+      "candidate_price_observed_at": "2026-12-05T01:43:59.955738+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71I+kpPwGKL._AC_UL320_.jpg",
+      "observed_price": 23759,
+      "product_id": "AMZ-B0HGRDPH5C",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p5",
+      "review_count": 247,
+      "search_key": "ALLDOCUBE iPlay 80E Android 17搭載 タブレット 11イ",
+      "selection_reason": "ALLDOCUBE iPlay 80E Android 17搭載 タブレット 11インチ 2.5K 90Hz 8コアT7300 4G LTE GPS",
+      "sources": [
+        {
+          "brand": "ALLDOCUBE",
+          "excerpt": "ALLDOCUBE iPlay 80E Android 17 Tablet, 11 in, 2.5K, 90Hz, 8-Core T7300, 4G\nAbout this item\n【Android 17 Newly Installed|Smooth App Switching】The ALLDOCUBE iPlay 80E is an Android tablet equipped with Android 17. With the bubble function that displays apps in small windows, you can easily perform multiple tasks, such as replying to messages while searching. You can also manage access permissions for each app. Equipped with an UNISOC T7300 8-core processor and 8GB of physical memory (RAM), it supports web browsing, video watching, learning, casual games, and more. It also supports up to 8GB of virtual memory expansion. In addition to 128GB of internal storage, capacity can be expanded up to 1TB with a microSD card. It can also be used for organizing questions and ideas, and writing with Gemini AI\n【11 Inch 2.5K | Clear Videos and Text】With an 11-inch large screen, it displays movie details, comics, and e-book text clearly. The in-cell IPS display features a resolution of 2560×1600, a 90Hz refresh rate, and a maximum brightness of 470 nits, providing smooth scrolling on web pages. Automatic brightness adjustment with a light sensor adjusts the screen brightness according to the surrounding environment. Supports Widevine L1 and Netflix HD playback quality, and features four speakers. Enjoy clear images and immersive sound for movies, dramas, and online classes\n【4G LTE|Connects Anywhere】This SIM free tablet allows you to communicate without searching for Wi-Fi or relying on smartphone tethering. Within 4G LTE coverage areas, you can browse the web, search for travel information, and send and receive messages, and it also supports voice calls. As a tablet with GPS, you can use it for checking your current location or navigation in map apps. With an 11-inch large screen, it is easy to check the entire route, intersections, and road names, making it also useful for in-car use. It also comes with an electronic compass to support checking directions on the map\n【8800mAh・Slim Design|Easy to Carry】Equipped with a large 8800mAh capacity battery, supporting PD18W fast charging. It can be used for reading, watching videos during your commute, or studying on the go. With a slim body of about 7.6mm, it is easy to fit in bags and convenient to carry. By using the compatible stylus pen and app, you can record key points from lectures or spontaneous ideas with notes and sketches. Supports Bluetooth 5.4, allowing connection to compatible devices such as wireless earphones and keyboards. *The stylus pen is sold separately\n【One device for the whole family】Adjust the size of text and displays, making it easy to read even for those who have difficulty with small text. When children use it, you can set usage time and available apps using the corresponding parental control features. It also supports face recognition for unlocking. Connect to your home network with Wi-Fi 5, and make video calls with the 5-megapixel front camera, and take photos of documents, whiteboards, and everyday scenes with the 13-megapixel rear camera. It supports automatic screen rotation with a gravity sensor, and with a hall sensor, it can unlock and transition sleep based on the opening and closing of a compatible cover\n【18-Month Warranty | Secure After Purchase】Comes with an 18-month warranty. For setup, operation, or malfunctions, customer support provides usage guidance and warranty services. Compatible with Google Mobile Services (GMS), allowing the use of Google Play and various Google apps › See more product details\nBrand ALLDOCUBE\nModel Name iPlay 80E\nMemory Storage Capacity 8 GB\nScreen Size 11 Inches\nDisplay Resolution Maximum 2560×1600 Pixels Per Inch\nVisit the ALLDOCUBE Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ALLDOCUBE iPlay 80E Android 17 Tablet, 11 in, 2.5K, 90Hz, 8-Core T7300, 4G",
+          "url": "https://www.amazon.co.jp/dp/B0HGRDPH5C",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "シャオミ(Xiaomi) タブレット Redmi Pad 2 4GB+128GB グラファイトグレー wi-fiモデル 2.5K 大型11インチディスプレ Dolby Atmos対応 9000mAh 大容量 バッテリー 高性能チップHelio G100-Ultra 2TBまでmicroSDカード拡張 Xiaomi相互接続機能対応 軽量 エンターテインメント 子供用にも 日本語版",
+      "asin": "B0F9P4719Q",
+      "brand": "Xiaomi",
+      "candidate_price_observed_at": "2026-12-05T01:43:59.955738+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51IL2XTOzIL._AC_UL320_.jpg",
+      "observed_price": 26580,
+      "product_id": "AMZ-B0F9P4719Q",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p6",
+      "review_count": 840,
+      "search_key": "Xiaomi シャオミ(Xiaomi) タブレット Redmi Pad 2 4",
+      "selection_reason": "シャオミ(Xiaomi) タブレット Redmi Pad 2 4GB+128GB グラファイトグレー wi-fiモデル 2.5K 大型11インチディスプレ Dolby Atmos対応 9000mAh 大容量 バッテリー 高性能チップHelio G100-Ultra 2TBまでmicroSDカード拡張 Xiaomi相互接続機能対応 軽量 エンターテインメント 子供用にも 日本語版",
+      "sources": [
+        {
+          "brand": "Xiaomi",
+          "excerpt": "Xiaomi Tablet Redmi Pad 2 4GB+128GB Graphite Gray Wi-Fi Model, 11-inch Large Display, 2.5K, Dolby Atmos, 9000mAh High-Capacity Battery, High-Performance Chip Helio G100-Ultra, microSD Card Expansion\nAbout this item\n【11-inch 2.5K High-Definition Display】The Redmi Pad 2 features an 11-inch 2.5K high-definition display for stunning visuals. Supporting 1.07 billion colors, it delivers vivid hues and exquisite detail, making it perfect for everything from immersive entertainment to everyday tasks.\n【90Hz AdaptiveSync Refresh Rate】The Redmi Pad 2 supports a 90Hz AdaptiveSync refresh rate for an exceptionally smooth and fluid visual experience. Whether you are scrolling through content, gaming, or watching videos, the refresh rate adjusts automatically to reduce motion blur and ensure seamless movement, making every interaction more comfortable.\n【Large 9,000mAh Battery】The Redmi Pad 2 is equipped with a massive 9,000mAh (typical) battery, offering outstanding endurance. Easily handle long sessions of reading, gaming, or binge-watching your favorite shows.\n【Immersive Quad Speakers】With Dolby Atmos support, the Redmi Pad 2 delivers a powerful and immersive audio experience across movies, games, music, and more.\n【New Helio G100-Ultra Processor】Supports storage expansion up to 2TB, allowing you to easily store nearly 100 high-definition movies. Enjoy your favorite entertainment to the fullest. › See more product details\nBrand Xiaomi\nModel Name redmi_pad\nMemory Storage Capacity 128 GB\nScreen Size 11 Inches\nDisplay Resolution Maximum 2048x1536 pixels",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Xiaomi Tablet Redmi Pad 2 4GB+128GB Graphite Gray Wi-Fi Model, 11-inch Large Display, 2.5K, Dolby Atmos, 9000mAh High-Capacity Battery, High-Performance Chip Helio G100-Ultra, microSD Card Expansion",
+          "url": "https://www.amazon.co.jp/dp/B0F9P4719Q?th=1",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "comparison_axes_covered": [
-      "battery",
-      "os_apps",
-      "pen_input",
-      "screen"
-    ],
-    "brand_count": 0,
-    "price_used_as_constraint_only": true
-  },
-  "products": [
-    {
-      "ref": "p1",
-      "product_id": "AMZ-B0DTK68461",
-      "asin": "B0DTK68461",
-      "amazon_title": "Lenovo Idea Tab Pro ZAE40096JP タブレット 12.7インチ | MediaTek Dimensity 8300 8GB 256GB ルナグレー バッテリー駆動11時間 Android 14 タブレットpc",
-      "brand": "Lenovo",
-      "image_url": "https://m.media-amazon.com/images/I/71YUTSQW21L._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.865,
-      "matched_comparison_axes": [
-        "os_apps",
-        "pen_input",
-        "screen"
-      ],
-      "search_key": "【2026新登場 Android16 タブレット 13インチFH",
-      "model": "ZAE40096JP",
-      "selected_variant": {
-        "model": "ZAE40096JP",
-        "physical_ram_gb": 8,
-        "storage_gb": 256,
-        "screen_inches": 12.7,
-        "resolution": [
-          2944,
-          1840
-        ],
-        "color": "ルナグレー",
-        "bundle": [
-          "Lenovo Tab Pen Plus",
-          "ACアダプター",
-          "USBケーブル"
-        ],
-        "connectivity": "Wi-Fi; SIMスロットなし"
-      }
-    },
-    {
-      "ref": "p2",
-      "product_id": "AMZ-B0GW8J3ZTB",
-      "asin": "B0GW8J3ZTB",
-      "amazon_title": "LZF ZPad2 Z2-SET",
-      "brand": "LZF",
-      "image_url": "https://m.media-amazon.com/images/I/71TfplG8KzL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.505,
-      "matched_comparison_axes": [
-        "battery",
-        "os_apps",
-        "screen"
-      ],
-      "search_key": "ZPad2 タブレット 13インチ SIMフリー Unisoc",
-      "selected_variant": {
-        "physical_ram_gb": 8,
-        "storage_gb": 256,
-        "screen_inches": 13.4,
-        "resolution": [
-          1920,
-          1200
-        ],
-        "bundle": "keyboard/mouse/case/film etc exactoffer"
-      }
-    },
-    {
-      "ref": "p3",
-      "product_id": "AMZ-B0HH8V4X57",
-      "asin": "B0HH8V4X57",
-      "amazon_title": "Udoric H11",
-      "brand": "Udoric",
-      "image_url": "https://m.media-amazon.com/images/I/71BGQriBJjL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.325,
-      "matched_comparison_axes": [
-        "os_apps",
-        "screen"
-      ],
-      "search_key": "Udoric タブレット PC 10インチ アンドロイド16 1",
-      "selected_variant": {
-        "physical_ram_gb": 4,
-        "storage_gb": 128,
-        "screen_inches": 10,
-        "resolution": [
-          1280,
-          800
-        ],
-        "bundle": "keyboard/mouse/case/stylus/film"
-      }
-    },
-    {
-      "ref": "p4",
-      "product_id": "AMZ-B0GXF5Z8TB",
-      "asin": "B0GXF5Z8TB",
-      "amazon_title": "PHILIPS T8015",
-      "brand": "PHILIPS",
-      "image_url": "https://m.media-amazon.com/images/I/71iWHbBO8DL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.325,
-      "matched_comparison_axes": [
-        "os_apps"
-      ],
-      "search_key": "2026/9/18 android タブレット",
-      "selected_variant": {
-        "physical_ram_gb": 6,
-        "storage_gb": 128,
-        "screen_inches": 11,
-        "resolution": [
-          1920,
-          1200
-        ],
-        "color": "シルバー"
-      }
-    },
-    {
-      "ref": "p5",
-      "product_id": "AMZ-B0HGFL9DQ6",
-      "asin": "B0HGFL9DQ6",
-      "amazon_title": "RebotAi D101PRO",
-      "brand": "RebotAi",
-      "image_url": "https://m.media-amazon.com/images/I/61mvZgwNCoL._AC_SL1324_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.325,
-      "matched_comparison_axes": [
-        "os_apps",
-        "screen"
-      ],
-      "search_key": "RebotAI D101PRO アンドロイド タブレット端末 G",
-      "selected_variant": {
-        "physical_ram_gb": 4,
-        "storage_gb": 64,
-        "screen_inches": 10,
-        "resolution": [
-          1280,
-          800
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0FPLLDL76",
+            "reason": "タブレット - HiGrace 10インチ Android16 Wi-Fiモデル 1280*800 IPS画面 RGBライト搭載 24GB+32GB+1TB拡張 6000mAhバッテリー Bluetooth5.4 アンドロイド タブレット Type-C OTG 無線投影 顔認識 Widevine L1対応 GMS認証 日本語説明書"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DJSZKC2D",
+            "reason": "【android 15 タブレット初登場】Bmax 10インチ Android 15、16GB+128GB+1TB拡張可能、8コア CPU T7250タブレット、WidevineL1 Netflix対応、6000mAh+Type-C充電、Wi-Fi 5、BT5.0、1280*800 IPS 大画面、FMラジオ、OTG、顔認識、画面分割サポート、 ゲーミングタブレット"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_lower",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T01:45:15.431231+00:00",
+              "observed_price": 9499,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0HKN6MJXN",
+            "reason": "E10A\nタブレット\n10.1インチ\nAndroid\n15\n4GB+8GB仮想+64GB"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T01:43:59.955738+00:00",
+              "observed_price": 10691,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0HH8RTX7S",
+            "reason": "SVITOO 10インチ タブレット Android16 Wi-Fiモデル 20GB+32GB 8コア Gemini AI GPS搭載 オフィス対応"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_higher",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T01:43:59.955738+00:00",
+              "observed_price": 23759,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0HGRDPH5C",
+            "reason": "ALLDOCUBE iPlay 80E Android 17搭載 タブレット 11インチ 2.5K 90Hz 8コアT7300 4G LTE GPS"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T01:43:59.955738+00:00",
+              "observed_price": 26580,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0F9P4719Q",
+            "reason": "シャオミ(Xiaomi) タブレット Redmi Pad 2 4GB+128GB グラファイトグレー wi-fiモデル 2.5K 大型11インチディスプレ Dolby Atmos対応 9000mAh 大容量 バッテリー 高性能チップHelio G100-Ultra 2TBまでmicroSDカード拡張 Xiaomi相互接続機能対応 軽量 エンターテインメント 子供用にも 日本語版"
+          }
         ]
       }
-    },
-    {
-      "ref": "p6",
-      "product_id": "AMZ-B0G5645C4B",
-      "asin": "B0G5645C4B",
-      "amazon_title": "PHILIPS T7335",
-      "brand": "PHILIPS",
-      "image_url": "https://m.media-amazon.com/images/I/71-8v2p5J3L._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.325,
-      "matched_comparison_axes": [
-        "os_apps",
-        "screen"
-      ],
-      "search_key": "T60 Android16 タブレット 12インチ 48GB+2",
-      "selected_variant": {
-        "physical_ram_gb": 4,
-        "storage_gb": 128,
-        "screen_inches": 8.7,
-        "resolution": [
-          1340,
-          800
-        ],
-        "color": "グレー"
-      }
-    }
-  ]
+    ],
+    "candidate_count": 21,
+    "grouping_mode": "price",
+    "method": "candidate_first_v1"
+  },
+  "slug": "tablets-6-picks"
 }

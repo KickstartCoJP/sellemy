@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8976d39868dd7b2082c47ab9ce379dd4e6aa7d0d1ace4ba4e9be711836a1c8aa",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 26939,
+    "member_binding_revision": 4,
+    "output_tokens": 1168,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 310,
+    "reused_product_qa": true,
+    "session_id": "01a243e0-dbcd-7d61-99df-771c5f956122",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "bfef6e12e90a6c2d02f61e5f1dc2fef699fce1e863529dd1a77ec02d5ace8292",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載情報に「Brand HiGrace」「Model Name KB1004S」「Screen Size 10.1 Inches」とあり、タブレット本体として識別できる。人気・定番枠ではレビュー件数2133件という提供データがある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載情報に「Brand Bmax」「Model Name I10 Plus」「Screen Size 10.1 Inches」とあり、p1とは異なるタブレットとして識別できる。人気・定番枠ではレビュー件数1509件という提供データがある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 9499（amazon_jp_listing、2026-12-05観測）"
+          }
+        ],
+        "reason": "確認済み掲載情報に「Brand Zuleisy」「Model Name E10A」とあり、タブレット本体として識別できる。観測価格9499円は価格を抑えたいときの紹介切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 10691（amazon_jp_listing、2026-12-05観測）"
+          }
+        ],
+        "reason": "確認済み掲載情報に「Brand SVITOO」「Model Name P10_D」とあり、p3とは異なるタブレットとして識別できる。観測価格10691円は価格を抑えたいときの紹介切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 23759（amazon_jp_listing、2026-12-05観測）"
+          }
+        ],
+        "reason": "確認済み掲載情報に「Brand ALLDOCUBE」「Model Name iPlay 80E」「Screen Size 11 Inches」とあり、タブレット本体として識別できる。観測価格23759円は予算に余裕があるときの紹介切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 26580（amazon_jp_listing、2026-12-05観測）"
+          }
+        ],
+        "reason": "確認済み掲載タイトルに「Xiaomi Tablet Redmi Pad 2 4GB+128GB Graphite Gray Wi-Fi Model」とあり、p5とは異なるタブレットとして識別できる。観測価格26580円は予算に余裕があるときの紹介切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. 6件はいずれもタブレット本体として識別でき、異なるブランド・モデルまたは商品系列に属する。各2件の紹介切り口にも適合し、確認済みの掲載情報と観測価格から個別に紹介できる。商品同一性の重複やカテゴリ不適合を示す根拠はない。記事が未提出のため記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
