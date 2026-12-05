@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-usb-condenser-microphones-6-picks-b0f66ed588cbc40a",
-  "request_sha256": "b0f66ed588cbc40aeab9a52e3d1eed8f7502086dd05de9fcc053c3d5e00789db",
-  "image_sha256": "5e1ed0c80a41bd950751125d2bf03fd216915b998abf84799f8c9937d0494a03",
-  "width": 1536,
+  "generated_at": "2026-12-05T02:03:11.298629+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-02T06:51:58.418400+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "397a6291a549c67e3ee9d5cecfcac122df99f7e6abfeb80e5009f6a63f0008ff",
+  "member_binding_revision": 52,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 87.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T11-00-25-01a243ee-61c8-74b3-9b38-e54364d1f660.jsonl",
+      "used_percent": 13.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 87.0,
+    "roll": 62,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T02:03:11.299933+00:00",
+  "summary": "動画講座のナレーションを録音する卓上シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a243f0-1cd4-7f23-bf53-57979afb8b91",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115968,
+    "input_tokens": 124466,
+    "output_tokens": 766,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 125232,
+    "uncached_input_tokens": 8498
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "397a6291a549c67e3ee9d5cecfcac122df99f7e6abfeb80e5009f6a63f0008ff",
+    "model": "gpt-6-sol",
+    "reason": "人物がUSBマイクに向かって話し、ノートパソコンに音声波形が表示されている。明らかな人体や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
