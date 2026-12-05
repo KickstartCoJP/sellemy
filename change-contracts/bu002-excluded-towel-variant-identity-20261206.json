@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_8fd798a3b83081918a320f35d5265cba",
+  "instruction": "復旧対象外の記事本文を検査し、在庫切れ以外の確認済み表示誤りだけを修正する。追加指示: Sentinel_561393c792808191b91ea98cd90593e8、Sentinel_6bc293e2fde48191b1ba9b53ccba677c。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "全Role共通｜Chat実行品質・回答規範 正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/cool-towels-for-summer-6-picks.html",
+    "article/gadget/enjoy-summer-portable-fans-6-picks.html",
+    "change-contracts/bu002-excluded-towel-variant-identity-20261206.json",
+    "json/products.json",
+    "products.html",
+    "tests/test_excluded_towel_variant_identity_20261206.py"
+  ],
+  "preserved_rules": [
+    "別商品と別色を紹介していた各1枠だけ、確認できた商品と本文・画像・購入先・商品一覧を一致させる。残り10商品のID・画像・リンクと記事URL、在庫は維持。",
+    "通常広報、制作、承認、公開機構、Runtime、cron、Codex、価格には変更を加えない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_excluded_towel_variant_identity_20261206.py"
+  ]
+}
