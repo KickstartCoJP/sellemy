@@ -4,142 +4,414 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "styling_purpose",
+      "id": "popular",
       "keywords": [
-        "ウェーブ",
-        "パーマ",
-        "ボリューム",
-        "セット"
+        "人気・定番"
       ],
-      "label": "作りたい髪型と製品の用途"
+      "label": "人気・定番"
     },
     {
-      "id": "application_conditions",
+      "id": "price_lower",
       "keywords": [
-        "濡れた髪",
-        "乾いた髪",
-        "使用量",
-        "乾かし方"
+        "候補の中で価格を抑えたいとき"
       ],
-      "label": "塗布する髪の状態と使用手順"
+      "label": "候補の中で価格を抑えたいとき"
     },
     {
-      "id": "declared_finish",
+      "id": "price_higher",
       "keywords": [
-        "セット力",
-        "ツヤ",
-        "柔らかい仕上がり",
-        "固める仕上がり"
+        "候補の中で予算に余裕があるとき"
       ],
-      "label": "メーカーが示す仕上がりとセット性"
+      "label": "候補の中で予算に余裕があるとき"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/hair-styling-mousses/hair-styling-mousses.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "74b5a49ca9f97a58c08fee0ab236d792a59fb42788c79983b48707186679023f",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 28729,
+      "member_binding_revision": 4,
+      "output_tokens": 1175,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 266,
+      "session_id": "01a24430-9a9d-7dc0-b128-b0fc0a516d9b",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ウェーボ スプリングパフ 200g　￥1,529（税込） 適度なセット力で、弾むようなウェーブスタイルを再現できるフォーム。"
+            }
+          ],
+          "reason": "メーカー資料は「ウェーボ スプリングパフ 200g」を「適度なセット力で、弾むようなウェーブスタイルを再現できるフォーム」と説明する。レビュー件数1792件の観測値もあり、人気・定番の組で紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "うまく出せないパーマに 気分かろやかフルーティフローラルの香り 水なしでもみこむだけ パサつきがちな毛先まで、やわらかウェーブに なじませやすい泡タイプ"
+            }
+          ],
+          "reason": "販売ページは「リーゼ うるおいパーマもどしフォーム 本体 200ml」を「水なしでもみこむだけ」「なじませやすい泡タイプ」と説明する。レビュー件数1124件の観測値もあり、人気・定番の組に適合する。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "メーカー資料は「ギャツビー スタイリングフォーム ウェット＆ハード」185gを「濡れたようなツヤ＆ハードセット」と説明する。観測価格679円で、価格を抑えたい組に適合する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "メーカー資料は「ギャツビー スタイリングフォーム ソフト」185gを「自然にまとめた軽い手触りのふんわりセット」と説明する。p3とは別の製品名・JANで、観測価格699円は価格を抑えたい組に適合する。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "メーカー資料は「ロレッタ パウダームゥ」180gを、柔らかいセット力とドライな質感で巻き髪やヘアアレンジにも使えるフォームと説明する。観測価格1800円で、予算に余裕がある組に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "メーカー資料は「シルエット ソフトムース」200gを「ナチュラルなまとまり感を出すムース」と説明し、無香料とも記載する。観測価格1782円で、予算に余裕がある組に適合する。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれもヘアスタイリング用フォーム・ムースで、商品名と掲載資料から個別に識別できる。p3とp4は同一シリーズだが、メーカー資料にそれぞれ「ウェット＆ハード」（JAN 4902806583380）と「ソフト」（JAN 4902806583212）として掲載され、仕上がりの説明も異なる。人気・定番の組にはレビュー件数、価格別の組には同時期の観測価格があり、各商品には用途や仕上がりを紹介できる根拠がある。記事本文は未提出。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
-    {
-      "amazon_title": "リーゼ うるおいパーマもどしフォーム 本体 200ml",
-      "asin": "B008XT4OES",
-      "brand": "リーゼ",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61OFKNOHLAL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "declared_finish",
-        "styling_purpose"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B008XT4OES",
-      "ref": "p1",
-      "search_key": "Karseell カールクリーム 500g カール キープ やわ",
-      "selection_score": 0.685,
-      "selected_variant": "本体ポンプ200mL・1本"
-    },
-    {
-      "amazon_title": "GATSBY(ギャツビー) メタラバー バブル パーマスタイルクリエイター [ ヘアフォーム メンズ ] 180グラム (x 2)",
-      "asin": "B0G5GMXYQ4",
-      "brand": "GATSBY",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71Zs4T-hyyL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "styling_purpose"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0G5GMXYQ4",
-      "ref": "p2",
-      "search_key": "GATSBY(ギャツビー) メタラバー バブル パーマスタイルク",
-      "selection_score": 0.325,
-      "selected_variant": "180g×2本"
-    },
-    {
-      "amazon_title": "LUX(ラックス) 美容液スタイリング アクティブウェーブフォーム ヘアムース 整髪料(スタイリング剤) 本体 130g",
-      "asin": "B0DYRTBD96",
-      "brand": "LUX",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51gvLrpchBL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "styling_purpose"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0DYRTBD96",
-      "ref": "p3",
-      "search_key": "LUX(ラックス) 美容液スタイリング アクティブウェーブフォー",
-      "selection_score": 0.325,
-      "selected_variant": "130g・1本"
-    },
-    {
-      "amazon_title": "tirie(トリエ) フォーム 6 200g",
-      "asin": "B004IZ46M6",
-      "brand": "LebeL",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51mqk2L9fGL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "styling_purpose"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B004IZ46M6",
-      "ref": "p4",
-      "search_key": "レタッチ RETOUCH ヘアジェル パーマ パーマ用 ホールド",
-      "selection_score": 0.325,
-      "selected_variant": "200g・1本"
-    },
-    {
-      "amazon_title": "サロンスタイル ナノチャージムース くっきりW 150g ×2セット",
-      "asin": "B00HJE5UOQ",
-      "brand": "サロンスタイル",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41QsPEsjI+L._AC_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B00HJE5UOQ",
-      "ref": "p5",
-      "search_key": "リノン ロックオイル アイロン専用 カールキープ スタイリングオ",
-      "selection_score": 0.325,
-      "selected_variant": "くっきりウェービー・150g×2本セット"
-    },
     {
       "amazon_title": "デミコスメティクス UEVO(ウェーボ) スプリングパフ 200g",
       "asin": "B001AGOFFY",
-      "brand": "DEMI",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-05T03:08:00.091859+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
       "image_url": "https://m.media-amazon.com/images/I/41dFli-CgbL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "styling_purpose"
-      ],
-      "observed_price": null,
+      "observed_price": 909,
       "product_id": "AMZ-B001AGOFFY",
+      "provisional": true,
+      "rating": 4.1,
+      "ref": "p1",
+      "review_count": 1792,
+      "search_key": "デミコスメティクス UEVO(ウェーボ) スプリングパフ 200",
+      "selection_reason": "200gのスタイリングフォームです。デミは、カールの弾みを残したウェーブをつくるための、ほどよくセットするタイプとして案内しています。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "デミコスメティクス UEVO(ウェーボ) スプリングパフ 200g\nこの商品について ベタつかないから細い髪の方にもおすすめです。 内容量 : 200g パッケージ重量: 0.25 kg 色: ピンク 原材料: 水、LPG、PEG-12、ミリスチン酸、コハク酸ジオクチル、セタノール、TEA、ジメチコン、加水分解卵殻膜、スクワラン(オリーブ)、ミツロウ、BG、PEG-100水添ヒマシ油、PEG-20ソルビタンココエート、ラウレス-23、ラウレス-21、ラウレス-4、ラウレス-2、PEG-11メチルエーテルジメチコン、メチルパラベン、プロピルパラベン、香料 › もっと見る\n商品特長 エッジコントロール 髪質 ノーマル 素材タイプフリー 無着色 香り アロエ 液体容量 200 ミリリットル 商品の形状 エアゾール ブランド デミコスメティクス 商品の個数 1 ユニット数 200.0 グラム 商品体積 200 ミリリットル 表示を増やす\n在庫あり。 在庫状況 について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "デミコスメティクス UEVO(ウェーボ) スプリングパフ 200g",
+          "url": "https://www.amazon.co.jp/dp/B001AGOFFY",
+          "verified": true
+        },
+        {
+          "brand": "",
+          "excerpt": "ウェーボ　スプリングパフ：商品情報（美容室専売品）｜デミ コスメティクス TOP ブランド ウェーボ スタイリングシリーズ ウェーボ　スプリングパフ uevo SPRING PUFF ウェーボ スプリングパフ 200g　￥1,529（税込） 適度なセット力で、弾むようなウェーブスタイルを再現できるフォーム。 加水分解卵殻膜（保湿成分）配合 スタイリング 成分情報 一覧に戻る ※商品は美容室で購入いただけます。※掲載されている価格はメーカー希望小売価格です。 TOP ブランド ウェーボ スタイリングシリーズ ウェーボ　スプリングパフ\nリングパフ：商品情報（美容室専売品）｜デミ コスメティクス TOP ブランド ウェーボ スタイリングシリーズ ウェーボ　スプリングパフ uevo SPRING PUFF ウェーボ スプリングパフ 200g　￥1,529（税込） 適度なセット力で、弾むようなウェーブスタイルを再現できるフォーム。 加水分解卵殻膜（保湿成分）配合 スタイリング 成分情報 一覧に戻る ※商品は美容室で購入いただけます。※掲載されている価格はメーカー希望小売価格です。 TOP ブランド ウェーボ スタイリングシリーズ ウェーボ　スプリングパフ\nTOP ブランド ウェーボ スタイリングシリーズ ウェーボ　スプリングパフ uevo SPRING PUFF ウェーボ スプリングパフ 200g　￥1,529（税込） 適度なセット力で、弾むようなウェーブスタイルを再現できるフォーム。 加水分解卵殻膜（保湿成分）配合 スタイリング 成分情報 一覧に戻る ※商品は美容室で購入いただけます。※掲載されている価格はメーカー希望小売価格です。 TOP ブランド ウェーボ スタイリングシリーズ ウェーボ　スプリングパフ\nだけます。※掲載されている価格はメーカー希望小売価格です。 TOP ブランド ウェーボ スタイリングシリーズ ウェーボ　スプリングパフ",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ウェーボ　スプリングパフ：商品情報（美容室専売品）｜デミ コスメティクス",
+          "url": "https://www.demi.nicca.co.jp/products/uevostyles/05.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "リーゼ うるおいパーマもどしフォーム 本体 200ml",
+      "asin": "B008XT4OES",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-05T03:07:59.872018+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61OFKNOHLAL._AC_SL1500_.jpg",
+      "observed_price": 705,
+      "product_id": "AMZ-B008XT4OES",
+      "provisional": true,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 1124,
+      "search_key": "リーゼ うるおいパーマもどしフォーム 本体 200ml",
+      "selection_reason": "パーマのウェーブを整えたいときに使う泡タイプです。髪を水で濡らさずにもみ込む使い方が、販売ページに案内されています。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "リーゼ うるおいパーマもどしフォーム 本体 200ml\nこの商品について うまく出せないパーマに 気分かろやかフルーティフローラルの香り 水なしでもみこむだけ パサつきがちな毛先まで、やわらかウェーブに なじませやすい泡タイプ › もっと見る\nブランド リーゼ 香り フローラル 商品パッケージ数 1 特徴 ダメージケア カラーリングケア 商品の形状 ムース 商品の個数 1 ユニット数 200.0 ミリリットル 内容物の正味体積 200 ミリリットル モデル名 リーゼ うるおいパーマもどしフォーム 本体 200ml 表示を増やす\n在庫あり。 在庫状況 について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リーゼ うるおいパーマもどしフォーム 本体 200ml",
+          "url": "https://www.amazon.co.jp/dp/B008XT4OES",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ギャツビー スタイリングフォーム ウェット＆ハード",
+      "asin": "B000FP3RJG",
+      "brand": "GATSBY",
+      "candidate_price_observed_at": "2026-12-05T03:07:59.935300+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51UUUAHLZrL._AC_SL1500_.jpg",
+      "observed_price": 679,
+      "product_id": "AMZ-B000FP3RJG",
+      "provisional": true,
+      "rating": 4.2,
+      "ref": "p3",
+      "review_count": 970,
+      "search_key": "ギャツビー スタイリングフォーム ウェット＆ハード",
+      "selection_reason": "濡れたようなツヤと、しっかりしたセット力を両方求めるときのフォームです。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "ギャツビー スタイリングフォーム ウェット＆ハード\nこの商品について ベタつきにくく濡れたような　ツヤ＆ハードセット超持続。 › もっと見る\n商品特長 ベタつきにくく濡れたようなツヤ＆ハードセット超持続。 髪質 すべて 香り シトラス 商品の形状 ムース ブランド GATSBY(ギャツビー) 商品の個数 1 ユニット数 185.0 グラム 対象ユーザー 男性用 メーカー マンダム ヘアタイプ ボリュームを出す 表示を増やす\n在庫あり。 在庫状況 について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ギャツビー スタイリングフォーム ウェット＆ハード",
+          "url": "https://www.amazon.co.jp/dp/B000FP3RJG",
+          "verified": true
+        },
+        {
+          "brand": "",
+          "excerpt": "ギャツビー スタイリングフォーム ウェット＆ハード   ｜商品情報｜商品・ブランド｜株式会社マンダム mandom - 株式会社マンダム お客さまサポート ニュースリリース オンラインショップ JP EN マンダムについて マンダムについて トップメッセージ 企業理念／コーポレートスローガン ビジョン／中期経営計画 マンダムにおけるDX推進について コーポレート・ガバナンス 価値創造モデル 会社基本情報 アクセスマップ 国内グループ会社 海外グループ会社 事業概要（主要取扱いブランド） 取締役・執行役員一覧 社史 1927-1979 1980-1989 1990-1999 2000-2009 2010-2019 2020-現在 特定活動方針 Mandom Story Book 商品・ブランド 商品・ブランド ブランド・シリーズ情報 カテゴリー一覧 新着情報一覧 よくあるお問い合わせ 製造終了商品 化粧品の使用上の注意事項について 研究開発\n ニュースリリース オンラインショップ JP EN TOP 商品・ブランド 商品情報 ギャツビー スタイリングフォーム ウェット＆ハード 商品情報 Products Information ギャツビー ギャツビー                            (GATSBY)\n                         スタイリングフォーム ウェット＆ハード ベタつきにくく濡れたようなツヤ＆ハードセット超持続。 内容量 185g JANコード 4902806583380 販売元 株式会社マンダム お取り扱い店舗を検索する ギャツビーへ お取り扱い店舗検索 ギャツビースタイリングフォーム ウェット＆ハード ※ 在庫状況は変動するため、店舗までお問い合わせください。 ※ 現在、お取り扱い店が⾒当たらない市区町村は表⽰されません。 検索画面に戻る 都道府県で探す 北海道・東北 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 関東 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 中部 新潟県 富山県\n               (GATSBY)\n                         スタイリングフォーム ウェット＆ハード ベタつきにくく濡れたようなツヤ＆ハードセット超持続。 内容量 185g JANコード 4902806583380 販売元 株式会社マンダム お取り扱い店舗を検索する ギャツビーへ お取り扱い店舗検索 ギャツビースタイリングフォーム ウェット＆ハード ※ 在庫状況は変動するため、店舗までお問い合わせください。 ※ 現在、お取り扱い店が⾒当たらない市区町村は表⽰されません。 検索画面に戻る 都道府県で探す 北海道・東北 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 関東 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 中部 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 関西 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 中国 鳥取県 島根県 岡山県 広島県 山口県 四国 徳島県 香川県 愛媛県 高知県 九州・沖縄 福岡県 佐賀県 長崎\n 販売元 株式会社マンダム お取り扱い店舗を検索する ギャツビーへ お取り扱い店舗検索 ギャツビースタイリングフォーム ウェット＆ハード ※ 在庫状況は変動するため、店舗までお問い合わせください。 ※ 現在、お取り扱い店が⾒当たらない市区町村は表⽰されません。 検索画面に戻る 都道府県で探す 北海道・東北 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 関東 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 中部 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 関西 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 中国 鳥取県 島根県 岡山県 広島県 山口県 四国 徳島県 香川県 愛媛県 高知県 九州・沖縄 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県 配合成分 販売名 ギャツビー　スタイリングフォーム　ウェット&ハードO 成分 水、エタノール、LPG、グリセリン、マルチトール、ミネラルオイル、(VP/VA)コポリマー、ポリクオタニウム-11、ジステアリ",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ギャツビー スタイリングフォーム ウェット＆ハード   ｜商品情報｜商品・ブランド｜株式会社マンダム",
+          "url": "https://www.mandom.co.jp/products/detail.html?id=058338",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ギャツビー スタイリングフォーム ソフト",
+      "asin": "B000FP3RJ6",
+      "brand": "GATSBY",
+      "candidate_price_observed_at": "2026-12-05T03:07:59.756073+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51Eju745iiL._AC_SL1500_.jpg",
+      "observed_price": 699,
+      "product_id": "AMZ-B000FP3RJ6",
+      "provisional": true,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 238,
+      "search_key": "ギャツビー スタイリングフォーム ソフト",
+      "selection_reason": "セット力を控えめにしたフォームです。固める仕上げより、髪を自然にまとめるときに向きます。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "ギャツビー スタイリングフォーム ソフト\nこの商品について 自然にまとめた軽い　手触りのふんわりセット。 › もっと見る\n商品特長 シェイプ＆ホールド 髪質 すべて 素材タイプフリー べたつかない 香り シトラス 商品の形状 ムース ブランド GATSBY(ギャツビー) 商品の個数 1 ユニット数 185.0 グラム 商品体積 185 ミリリットル 対象ユーザー 男性用 表示を増やす\n在庫あり。 在庫状況 について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ギャツビー スタイリングフォーム ソフト",
+          "url": "https://www.amazon.co.jp/dp/B000FP3RJ6",
+          "verified": true
+        },
+        {
+          "brand": "",
+          "excerpt": "ギャツビー スタイリングフォーム ソフト   ｜商品情報｜商品・ブランド｜株式会社マンダム mandom - 株式会社マンダム お客さまサポート ニュースリリース オンラインショップ JP EN マンダムについて マンダムについて トップメッセージ 企業理念／コーポレートスローガン ビジョン／中期経営計画 マンダムにおけるDX推進について コーポレート・ガバナンス 価値創造モデル 会社基本情報 アクセスマップ 国内グループ会社 海外グループ会社 事業概要（主要取扱いブランド） 取締役・執行役員一覧 社史 1927-1979 1980-1989 1990-1999 2000-2009 2010-2019 2020-現在 特定活動方針 Mandom Story Book 商品・ブランド 商品・ブランド ブランド・シリーズ情報 カテゴリー一覧 新着情報一覧 よくあるお問い合わせ 製造終了商品 化粧品の使用上の注意事項について 研究開発\nck お客さまサポート ニュースリリース オンラインショップ JP EN TOP 商品・ブランド 商品情報 ギャツビー スタイリングフォーム ソフト 商品情報 Products Information ギャツビー ギャツビー                            (GATSBY)\n                         スタイリングフォーム ソフト 自然にまとめた軽い手触りのふんわりセット。 内容量 185g JANコード 4902806583212 販売元 株式会社マンダム お取り扱い店舗を検索する ギャツビーへ お取り扱い店舗検索 ギャツビースタイリングフォーム ソフト ※ 在庫状況は変動するため、店舗までお問い合わせください。 ※ 現在、お取り扱い店が⾒当たらない市区町村は表⽰されません。 検索画面に戻る 都道府県で探す 北海道・東北 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 関東 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 中部 新潟県 富山県 石川県 福井県 山梨県 長野\n                          (GATSBY)\n                         スタイリングフォーム ソフト 自然にまとめた軽い手触りのふんわりセット。 内容量 185g JANコード 4902806583212 販売元 株式会社マンダム お取り扱い店舗を検索する ギャツビーへ お取り扱い店舗検索 ギャツビースタイリングフォーム ソフト ※ 在庫状況は変動するため、店舗までお問い合わせください。 ※ 現在、お取り扱い店が⾒当たらない市区町村は表⽰されません。 検索画面に戻る 都道府県で探す 北海道・東北 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 関東 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 中部 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 関西 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 中国 鳥取県 島根県 岡山県 広島県 山口県 四国 徳島県 香川県 愛媛県 高知県 九州・沖縄 福岡県 佐賀県 長崎県 熊本県 大分県 \n02806583212 販売元 株式会社マンダム お取り扱い店舗を検索する ギャツビーへ お取り扱い店舗検索 ギャツビースタイリングフォーム ソフト ※ 在庫状況は変動するため、店舗までお問い合わせください。 ※ 現在、お取り扱い店が⾒当たらない市区町村は表⽰されません。 検索画面に戻る 都道府県で探す 北海道・東北 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 関東 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 中部 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 関西 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 中国 鳥取県 島根県 岡山県 広島県 山口県 四国 徳島県 香川県 愛媛県 高知県 九州・沖縄 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県 配合成分 販売名 ギャツビー　スタイリングフォーム　ソフトO 成分 水、LPG、エタノール、ミネラルオイル、ジステアリン酸PEG-250、(メタクリル酸エチルベタイン/アクリレーツ)コポリマー、セテス-1",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ギャツビー スタイリングフォーム ソフト   ｜商品情報｜商品・ブランド｜株式会社マンダム",
+          "url": "https://www.mandom.co.jp/products/detail.html?id=058321",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Loretta (ロレッタ) パウダームゥ 180g スタイリング ヘアフォーム ムース ウェーブ パーマ 巻き髪 カール UVダメージケア",
+      "asin": "B01D4CPW4O",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-05T03:08:00.095524+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/417QckxvGZL._AC_SL1000_.jpg",
+      "observed_price": 1800,
+      "product_id": "AMZ-B01D4CPW4O",
+      "provisional": true,
+      "rating": 4.1,
+      "ref": "p5",
+      "review_count": 597,
+      "search_key": "Loretta (ロレッタ) パウダームゥ 180g スタイリン",
+      "selection_reason": "180gのフォームです。メーカーは、柔らかなセット力とドライな質感を特徴として案内しています。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "Loretta (ロレッタ) パウダームゥ 180g スタイリング ヘアフォーム ムース ウェーブ パーマ 巻き髪 カール UVダメージケア\nこの商品について 【ロレッタ パウダームゥ】ルーズな巻き髪をくずした、いまどきのドライなスタイルを創りやすいフォーム。柔らかいセット力とドライな質感でこなれ感のある無造作ヘアーに仕上げ、巻き髪やヘアアレンジにも使えます。髪にやさしいUVダメージケア成分配合※　※グリセリルグルコシド（植物由来保護成分） 【Loretta (ロレッタ)】自分らしさにこだわり持つ方と、プロの視点から生まれたヘアケアブランド。ぬくもりのあるパッケージデザイン・香り・天然素材にこだわり、ケア効果とベタつきの少なさで素髪を活かした自然な仕上がりを表現。 【ポイント1 天然素材】ケア効果や天然素材で素髪を活かした自然な仕上がりを実現。 【ポイント2 香り】ローズ、ラベンダー、ゼラニウムといった天然素材の香りを調合し、より天然感のあるやさしい香りに仕上げました。この香りの元となっているのが、バラの中でも最も香りのよい最高品質のローズオイルとされている天然精油のダマスクローズオイルです。 【ポイント3 パッケージデザイン】パッケージでは、各々のシーンで楽しむロレッタちゃんの姿があり、そこではおさまりきらないほどの世界観を表現し、見るものに、先に広がる世界観を想像させ、さらに楽しむことのできるイラスト。 【ご使用方法】適量を手のひらにとり、髪になじませてください。 › もっと見る\n商品特長 巻き髪やヘアアレンジに！泡スタイリングフォーム 髪質 すべて 素材タイプフリー BPAフリー 香り ローズ 液体容量 1 ミリリットル 商品の形状 ムース ブランド Loretta(ロレッタ) 商品の個数 1 ユニット数 180.0 グラム 商品体積 0.18 キログラム 表示を増やす\n在庫あり。 在庫状況 について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Loretta (ロレッタ) パウダームゥ 180g スタイリング ヘアフォーム ムース ウェーブ パーマ 巻き髪 カール UVダメージケア",
+          "url": "https://www.amazon.co.jp/dp/B01D4CPW4O",
+          "verified": true
+        },
+        {
+          "brand": "",
+          "excerpt": "ロレッタ　パウダームゥ｜ヘアフォーム｜ロレッタの製品｜Loretta(ロレッタ) Concept ロレッタのこだわり Products ロレッタの製品 Products TOP ロレッタ製品トップ ヘアワックス ヘアオイル ヘアジェル ヘアグリース ヘアスプレー ヘアミルク シャンプー・トリートメント ヘアクリーム ヘアフォーム ヘアバター Hair Style おすすめヘアスタイル Loretta World ロレッタの世界観 Shop 取扱い店 DEVIL ロレッタデビル mm ミリ Products TOP ロレッタ製品トップ ヘアワックス ヘアオイル ヘアジェル ヘアグリース ヘアスプレー ヘアミルク シャンプー・トリートメント ヘアクリーム ヘアフォーム ヘアバター HOME ロレッタの製品 ヘアフォーム ロレッタ　パウダームゥ ヘアフォーム ヘアフォーム ヘアワックス ヘアオイル ヘアジェル ヘアグ\n シャンプー・トリートメント ヘアクリーム ヘアフォーム ヘアバター HOME ロレッタの製品 ヘアフォーム ロレッタ　パウダームゥ ヘアフォーム ヘアフォーム ヘアワックス ヘアオイル ヘアジェル ヘアグリース ヘアスプレー ヘアミルク シャンプー・トリートメント ヘアクリーム ヘアフォーム ヘアバター ロレッタ　パウダームゥ 巻き髪やヘアアレンジにも使える泡スタイリングフォーム。 ルーズな巻き髪をくずした、いまどきのドライなスタイルを創りやすいフォーム。 柔らかいセット力とドライな質感でこなれ感のある無造作ヘアーに仕上げ、巻き髪やヘアアレンジにも使えます。 髪にやさしいUVダメージケア成分配合※ ※グリセリルグルコシド（植物由来保護成分） Item Spec 内容量 180g 価格 2,420円(税込) 特長成分 グリセリルグルコシド(植物由来保護成分) Point ココをチェック セット力 ★☆☆☆☆ 束感 ★☆☆☆☆ 重さ・しっとり ★★☆☆☆ ツヤ感 ★★☆☆☆ 潤い感 ★★☆☆☆ 香り ローズ系 こんな人に\n ヘアグリース ヘアスプレー ヘアミルク シャンプー・トリートメント ヘアクリーム ヘアフォーム ヘアバター ロレッタ　パウダームゥ 巻き髪やヘアアレンジにも使える泡スタイリングフォーム。 ルーズな巻き髪をくずした、いまどきのドライなスタイルを創りやすいフォーム。 柔らかいセット力とドライな質感でこなれ感のある無造作ヘアーに仕上げ、巻き髪やヘアアレンジにも使えます。 髪にやさしいUVダメージケア成分配合※ ※グリセリルグルコシド（植物由来保護成分） Item Spec 内容量 180g 価格 2,420円(税込) 特長成分 グリセリルグルコシド(植物由来保護成分) Point ココをチェック セット力 ★☆☆☆☆ 束感 ★☆☆☆☆ 重さ・しっとり ★★☆☆☆ ツヤ感 ★★☆☆☆ 潤い感 ★★☆☆☆ 香り ローズ系 こんな人におすすめ ミディアム～ロング 軟毛～硬毛 巻き髪 アレンジ Other Products 関連製品 ロレッタ　ツヤツヤムゥ カテゴリー一覧へ Style この製品を使ったスタイル ナチュラルウルフパ\nップミルク（ナチュラル） ・ロレッタ　メイクアップミルク（グラマラス） ヘアフォーム ヘアフォーム TOP ・ロレッタ　パウダームゥ ・ロレッタ　ツヤツヤムゥ In Bath Line インバスライン シャンプー・トリートメント シャンプー・トリートメント TOP ・ロレッタ　まいにちのすっきりシャンプー ・ロレッタ　うるうるしたい日のトリートメント ・ロレッタ　とくべつな日のトリートメント ・ロレッタ　うるうるしたい日のトライアルセット ・ロレッタ　すっきりしたい日のトリートメント ・ロレッタ　すっきりしたい日のトライアルセット Loretta BRAND OTHER BRAND SHOP LIST ロレッタのこだわり おすすめ ヘアスタイル mm(ミリ)と ロレッタ ロレッタの世界観 ロレッタの製品 お問い合わせ 個人情報保護方針 Sitemaps © b-ex Inc.　イラスト：ひであつ",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ロレッタ　パウダームゥ｜ヘアフォーム｜ロレッタの製品｜Loretta(ロレッタ)",
+          "url": "https://www.loretta-jp.com/products/foam/powder/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "シュワルツコフ シルエット ソフトムース ヘアムース ナチュラルキープ 無香料 200g",
+      "asin": "B001295OQ8",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-05T03:07:59.777109+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31QvzzVbwyL._AC_SX342_SY445_QL70_ML2_.jpg",
+      "observed_price": 1782,
+      "product_id": "AMZ-B001295OQ8",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p6",
-      "search_key": "レタッチ RETOUCH パーマ用 ウェーブワックス WAVE",
-      "selection_score": 0.325,
-      "selected_variant": "200g・1本"
+      "review_count": 103,
+      "search_key": "Schwarzkopf Silhouette Soft Moos",
+      "selection_reason": "スタイルを自然に保つ、ソフトなセット力のムースです。無香料と案内されています。",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "Schwarzkopf Silhouette Soft Moose Hair Moose Natural Keep, Unscented, 7.1\nAbout this item\nProduct Size (W x D x H): 1.8 x 1.8 x 9.6 inches (45 x 45 x\nMade in Japan\nVolume: 7.1 oz (200 g) Show More",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Schwarzkopf Silhouette Soft Moose Hair Moose Natural Keep, Unscented, 7.1",
+          "url": "https://www.amazon.co.jp/dp/B001295OQ8",
+          "verified": true
+        },
+        {
+          "brand": "",
+          "excerpt": "シュワルツコフ シルエット ソフトムース ヘアムース ナチュラルキープ 無香料 200g\nこの商品について 商品サイズ (幅×奥行×高さ) :45×45×243 原産国:日本 内容量:200g 表示件数を増やす\n\n残り8点 ご注文はお早めに 在庫状況 について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "シュワルツコフ シルエット ソフトムース ヘアムース ナチュラルキープ 無香料 200g",
+          "url": "https://www.amazon.co.jp/dp/B001295OQ8",
+          "verified": true
+        },
+        {
+          "brand": "",
+          "excerpt": "から30cmほど離して、手ぐしで髪をかきあげたりつまんだりしながら適量をスプレーします。 120g SOFT HOLD ソフトムース セット力：3 / ツヤ：2 / 指どおり：3 / 重さ：2 / 無香料 ナチュラルなまとまり感を出すムース。 ソフトなセット力で、軽く自然にスタイルをまとめます。 < HOW TO USE > ・タオルドライ〜ハーフドライ後使用。 ・ゴルフボール1〜2個分程度を手にとり、両手でもみこむように塗布します。 200g / 350g SILHOUETTE CONTROL＆SHINE CONTROL＆SHINE グロススプレー セット力：0 / ツヤ：5 / 指どおり：5 / 重さ：2 / 無香料 ひとふりでスタイルしっかりツヤツヤ。 髪1本1本をコートし、つくったスタイルに輝くようなツヤをキープします。 < 使用方法 > ・スタイリング後使用。 ・髪から30cmほど離して、髪の長さに応じて適量を全体に均一に行きわたるようにスプレーします。 295mL CONTROL＆SHINE ストレートムー",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SILHOUETTE | Schwarzkopf Professional",
+          "url": "https://www.schwarzkopf-professional.com/jp/ja/styling/silhouette.html",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "declared_finish",
-      "styling_purpose"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B001AGOFFY",
+            "reason": "200gのスタイリングフォームです。デミは、カールの弾みを残したウェーブをつくるための、ほどよくセットするタイプとして案内しています。"
+          },
+          {
+            "anchor": null,
+            "asin": "B008XT4OES",
+            "reason": "パーマでつくったウェーブを整える泡タイプのスタイリング剤です。内容量は200mLです。"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_lower",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T03:07:59.935300+00:00",
+              "observed_price": 679,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B000FP3RJG",
+            "reason": "濡れたようなツヤと、しっかりしたセット力を両方求めるときのフォームです。"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T03:07:59.756073+00:00",
+              "observed_price": 699,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B000FP3RJ6",
+            "reason": "セット力を控えめにしたフォームです。固める仕上げより、髪を自然にまとめるときに向きます。"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_higher",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T03:08:00.095524+00:00",
+              "observed_price": 1800,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B01D4CPW4O",
+            "reason": "180gのフォームです。メーカーは、柔らかなセット力とドライな質感を特徴として案内しています。"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T03:07:59.777109+00:00",
+              "observed_price": 1782,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B001295OQ8",
+            "reason": "スタイルを自然に保つ、ソフトなセット力のムースです。無香料と案内されています。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 23,
+    "grouping_mode": "price",
+    "method": "candidate_first_v1"
   },
   "slug": "hair-styling-mousses"
 }
