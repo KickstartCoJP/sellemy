@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-personal-blenders-6-picks-0272da8f77753c3e",
-  "request_sha256": "0272da8f77753c3e3e72345770c61d65f8b4d1252571925e4521fac3913c7b74",
-  "image_sha256": "35ed78911b402a58d8da7ce97ed86d2eb786bca91020f923d1478a2942033cc3",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:10:43.627421+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-26T19:14:31.087167+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9d7ac1362866a571836b9e2622d93b5ec8692b70cc4a1cf3f8babefdc7c67d92",
+  "member_binding_revision": 58,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-07-43-01a2442b-fe71-7011-b335-85b1c2f4c621.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 16,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:10:43.628732+00:00",
+  "summary": "ボトルをブレンダー本体から外す台所の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2442b-fe71-7011-b335-85b1c2f4c621",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 159360,
+    "input_tokens": 165245,
+    "output_tokens": 737,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 165982,
+    "uncached_input_tokens": 5885
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "9d7ac1362866a571836b9e2622d93b5ec8692b70cc4a1cf3f8babefdc7c67d92",
+    "model": "gpt-6-sol",
+    "reason": "ボトルブレンダーを手に持つ場面で、手指や製品に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
