@@ -356,7 +356,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument('--role', choices=(
         'writer', 'reviewer', 'review_reset', 'product', 'inspect', 'designer', 'publish', 'postpublish', 'ceo_reconcile',
-        'planning', 'planning_commit', 'fresh_create', 'product_hold_recheck', 'quality_control_recovery', 'product_qa_disposition', 'already_published', 'slot_compensation', 'recovery', 'report', 'state_queue', 'scheduler', 'legacy_admit', 'legacy_replan', 'ceo_replan', 'legacy_precheck', 'legacy_review_finish', 'legacy_writer_resume', 'legacy_product_resume', 'legacy_writer_product_resume'), required=True)
+        'planning', 'planning_commit', 'fresh_create', 'product_hold_recheck', 'quality_control_recovery', 'product_qa_disposition', 'already_published', 'slot_compensation', 'recovery', 'report', 'state_queue', 'scheduler', 'legacy_admit', 'legacy_replan', 'ceo_replan', 'legacy_precheck', 'legacy_review_finish', 'legacy_writer_resume', 'legacy_product_resume', 'legacy_writer_product_resume', 'coo_recovery_stage'), required=True)
     parser.add_argument('--slug', default='')
     parser.add_argument('--cache-only', action='store_true')
     args = parser.parse_args()
@@ -394,6 +394,9 @@ def main() -> None:
         if args.role == 'writer':
             from role_execution_writer import writer
             result = writer(args.slug)
+        elif args.role == 'coo_recovery_stage':
+            from coo_direct_recovery import stage
+            result = stage(args.slug, request)
         elif args.role == 'legacy_writer_resume':
             from growth_recovery import resume_legacy_writer_draft
             saved = resume_legacy_writer_draft(args.slug, request=request)
@@ -512,12 +515,19 @@ def main() -> None:
                 raise ValueError(f'invalid scheduler operation: {operation}')
         elif args.role == 'state_queue':
             from growth_recovery import eligible_job, all_jobs, provider_wait_roles
-            due = eligible_job(lane=request.get('lane'))
-            unfinished = [job for job in all_jobs() if job.get('status') == 'ACTIVE'
+            transfers, excluded = [], set()
+            if request.get('lane') == 'production':
+                from coo_direct_recovery import consume_pending
+                transfers, excluded = consume_pending()
+            due = (eligible_job(lane=request.get('lane'), excluded_slugs=excluded) if excluded
+                   else eligible_job(lane=request.get('lane')))
+            unfinished = [job for job in all_jobs() if job.get('status') == 'ACTIVE' and job['slug'] not in excluded
                           and job.get('current_stage') not in {
                               'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
             waiting = provider_wait_roles(unfinished)
             result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles': sorted(waiting)}
+            if transfers:
+                result['coo_direct_recovery'] = transfers
             if request.get('lane') == 'production' and request.get('include_legacy_product_batch'):
                 from growth_recovery import utcnow
                 from role_stage_client import PRODUCT_BATCH_LIMIT
