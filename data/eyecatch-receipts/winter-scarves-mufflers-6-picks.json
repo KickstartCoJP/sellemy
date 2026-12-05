@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-winter-scarves-mufflers-6-picks-45daa1b92d32504d",
-  "request_sha256": "45daa1b92d32504d1477f0cd4ac64c6c4929eedcfc92e50fe85e9bed5be1e948",
-  "image_sha256": "045660397f74d8cb958eea03a9718296df0b9e3f9a27b5632a60050709a7482b",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:36:43.097530+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T05:02:05.091562+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c4fa17cea33fac5bb60b40027ef424b538c01c411e376e085e15cb999c8d17f9",
+  "member_binding_revision": 75,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-33-36-01a2447a-9e9f-7bf3-ba6b-ee60bd783d77.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 41,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:36:43.098820+00:00",
+  "summary": "冬の通勤前、マフラーをバッグにしまう生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2447c-8243-7ba1-b90e-f40ab17a03dd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 141312,
+    "input_tokens": 155062,
+    "output_tokens": 887,
+    "reasoning_output_tokens": 80,
+    "total_tokens": 155949,
+    "uncached_input_tokens": 13750
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "c4fa17cea33fac5bb60b40027ef424b538c01c411e376e085e15cb999c8d17f9",
+    "model": "gpt-6-sol",
+    "reason": "冬用のストールを通勤バッグに入れる場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
