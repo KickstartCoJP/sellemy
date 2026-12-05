@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "53b71e867db60d3aa7d5a53391b7932aa9a8c433fb4eb12a3460c1d506fd6aba",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22781,
+    "member_binding_revision": 4,
+    "output_tokens": 1216,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 126,
+    "reused_product_qa": true,
+    "session_id": "01a2443e-6310-75e2-b4ce-c3d291c48a4a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "216aa1ce613406ce715d155c5bd8322f9bc9894914efc8e0c0742ce98e6e588b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Echo Dot（第5世代）はAlexaを搭載。新たに温度センサーを搭載。Alexaに話しかけるだけで、音楽を再生したり、タイマーやアラームをセットしたりできます。"
+          }
+        ],
+        "reason": "Echo Dot 第5世代として識別できる。メーカー資料に「Alexaに話しかけるだけで、音楽を再生したり、タイマーやアラームをセットしたりできます」とあり、定番の音声操作を紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Alexa搭載スマートアラームクロック Echo Spot（2024年発売）。時計のデザインや色のテーマをカスタマイズ。アラームを設定できます。"
+          }
+        ],
+        "reason": "Echo Spot（2024年発売）として識別でき、Echo Dotとは時計表示を備えた別の商品である。メーカー資料に時計の表示設定とアラーム設定の記載があり、表示付きの選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "home_music",
+            "quote": "左右に向かって緻密に計算された角度で2つのツイーターを搭載。背面にあるスイッチをオフにすると、マイクを使用する機能がすべてオフ。Sonos Voice ControlとAmazon Alexaに対応。"
+          }
+        ],
+        "reason": "Sonos Era 100として識別できる。メーカー資料に2つのツイーターとAlexa対応の記載があり、据え置きで音楽を聴くグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "home_music",
+            "quote": "Echo Studio（2025年発売）。没入感ある空間オーディオ、Dolby Atmos、スマートホームハブ内蔵。Alexa搭載。"
+          }
+        ],
+        "reason": "Echo Studio（2025年発売）として識別できる。商品資料に空間オーディオ、Dolby Atmos、Alexa搭載の記載があり、据え置きで音楽を聴くグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_portable",
+            "quote": "重量 0.43kg。リチウムイオン5000mAhバッテリー。WiFiまたはBluetoothで接続。遠距離対応マイクロホンアレイ。Sonos Voice ControlとAmazon Alexaに対応。"
+          }
+        ],
+        "reason": "Sonos Roam 2として識別でき、Era 100とは別の製品系列である。メーカー資料に0.43kg、内蔵バッテリー、Wi-FiまたはBluetooth接続の記載があり、部屋を移して使う切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_portable",
+            "quote": "JBL Authentics 300。メタルハンドル、内蔵充電式バッテリー。GoogleアシスタントとAmazon Alexaを同時に利用できる。内蔵Wi-Fi。"
+          }
+        ],
+        "reason": "JBL Authentics 300として識別できる。メーカー資料にハンドルと内蔵充電式バッテリーの記載があり、部屋を移して使う切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は商品名・型番または発売年で識別でき、各紹介グループに適合する。Echo Dotはメーカー資料に音楽再生・タイマー設定、Echo Spotはアラームと時計表示、Era 100はAlexa対応、Echo Studioは空間オーディオとDolby Atmos対応、Roam 2は重量と内蔵バッテリー、Authentics 300はハンドルと内蔵充電式バッテリーの記載がある。記事は未提出のため記事固有の項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

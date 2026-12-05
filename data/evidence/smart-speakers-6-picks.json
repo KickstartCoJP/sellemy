@@ -1,159 +1,380 @@
 {
-  "slug": "smart-speakers-6-picks",
-  "category": "gadget",
-  "canonical_url": "https://www.sellemy.jp/article/gadget/smart-speakers-6-picks.html",
-  "eyecatch_image": "https://www.sellemy.jp/img/smart-speakers-6-picks/smart-speakers-6-picks.png",
   "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/smart-speakers-6-picks.html",
+  "category": "gadget",
   "comparison_axes": [
     {
-      "id": "voice-assistant",
-      "label": "対応音声アシスタント",
+      "id": "popular",
       "keywords": [
-        "Alexa",
-        "Googleアシスタント",
-        "Siri"
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "home_music",
+      "keywords": [
+        "据え置き",
+        "音楽"
+      ],
+      "label": "据え置きで音楽を聴く"
+    },
+    {
+      "id": "battery_portable",
+      "keywords": [
+        "充電",
+        "バッテリー",
+        "持ち運び"
+      ],
+      "label": "バッテリー内蔵で部屋を移せる"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/smart-speakers-6-picks/smart-speakers-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "53b71e867db60d3aa7d5a53391b7932aa9a8c433fb4eb12a3460c1d506fd6aba",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 22781,
+      "member_binding_revision": 4,
+      "output_tokens": 1216,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 126,
+      "session_id": "01a2443e-6310-75e2-b4ce-c3d291c48a4a",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Echo Dot（第5世代）はAlexaを搭載。新たに温度センサーを搭載。Alexaに話しかけるだけで、音楽を再生したり、タイマーやアラームをセットしたりできます。"
+            }
+          ],
+          "reason": "Echo Dot 第5世代として識別できる。メーカー資料に「Alexaに話しかけるだけで、音楽を再生したり、タイマーやアラームをセットしたりできます」とあり、定番の音声操作を紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Alexa搭載スマートアラームクロック Echo Spot（2024年発売）。時計のデザインや色のテーマをカスタマイズ。アラームを設定できます。"
+            }
+          ],
+          "reason": "Echo Spot（2024年発売）として識別でき、Echo Dotとは時計表示を備えた別の商品である。メーカー資料に時計の表示設定とアラーム設定の記載があり、表示付きの選択肢として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "home_music",
+              "quote": "左右に向かって緻密に計算された角度で2つのツイーターを搭載。背面にあるスイッチをオフにすると、マイクを使用する機能がすべてオフ。Sonos Voice ControlとAmazon Alexaに対応。"
+            }
+          ],
+          "reason": "Sonos Era 100として識別できる。メーカー資料に2つのツイーターとAlexa対応の記載があり、据え置きで音楽を聴くグループに適合する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "home_music",
+              "quote": "Echo Studio（2025年発売）。没入感ある空間オーディオ、Dolby Atmos、スマートホームハブ内蔵。Alexa搭載。"
+            }
+          ],
+          "reason": "Echo Studio（2025年発売）として識別できる。商品資料に空間オーディオ、Dolby Atmos、Alexa搭載の記載があり、据え置きで音楽を聴くグループに適合する。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "battery_portable",
+              "quote": "重量 0.43kg。リチウムイオン5000mAhバッテリー。WiFiまたはBluetoothで接続。遠距離対応マイクロホンアレイ。Sonos Voice ControlとAmazon Alexaに対応。"
+            }
+          ],
+          "reason": "Sonos Roam 2として識別でき、Era 100とは別の製品系列である。メーカー資料に0.43kg、内蔵バッテリー、Wi-FiまたはBluetooth接続の記載があり、部屋を移して使う切り口に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "battery_portable",
+              "quote": "JBL Authentics 300。メタルハンドル、内蔵充電式バッテリー。GoogleアシスタントとAmazon Alexaを同時に利用できる。内蔵Wi-Fi。"
+            }
+          ],
+          "reason": "JBL Authentics 300として識別できる。メーカー資料にハンドルと内蔵充電式バッテリーの記載があり、部屋を移して使う切り口に適合する。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品は商品名・型番または発売年で識別でき、各紹介グループに適合する。Echo Dotはメーカー資料に音楽再生・タイマー設定、Echo Spotはアラームと時計表示、Era 100はAlexa対応、Echo Studioは空間オーディオとDolby Atmos対応、Roam 2は重量と内蔵バッテリー、Authentics 300はハンドルと内蔵充電式バッテリーの記載がある。記事は未提出のため記事固有の項目は判定対象外とした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "Amazon Echo Dot (エコードット) 第5世代 - センサー搭載、鮮やかなサウンド、Alexa+ 早期アクセス対象 | グレーシャーホワイト",
+      "asin": "B09B8P3RK1",
+      "brand": "Amazon",
+      "candidate_price_observed_at": "2026-12-05T03:27:48.549971+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71GkkKRIVlL._AC_UL320_.jpg",
+      "model": "Echo Dot 第5世代",
+      "observed_price": 5480,
+      "product_id": "AMZ-B09B8P3RK1",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 10517,
+      "search_key": "Amazon Echo Dot (エコードット) 第5世代 - センサー搭載",
+      "selection_reason": "時計画面不要で、話しかけてタイマーを設定する定番。",
+      "sources": [
+        {
+          "brand": "Amazon",
+          "excerpt": "Echo Dot（第5世代）はAlexaを搭載。新たに温度センサーを搭載。Alexaに話しかけるだけで、音楽を再生したり、タイマーやアラームをセットしたりできます。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Amazon Echo Dot 第5世代 製品情報",
+          "url": "https://press.aboutamazon.com/jp/news/%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9/2023/2/amazon-%E6%96%B0%E4%B8%96%E4%BB%A3echo-dot%E3%81%A8echo-dot-with-clock%E3%82%92%E6%97%A5%E6%9C%AC%E3%81%A7%E8%B2%A9%E5%A3%B2%E9%96%8B%E5%A7%8B",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "sound-quality",
-      "label": "音質・スピーカー性能",
-      "keywords": [
-        "音質",
-        "重低音",
-        "ステレオ"
+      "amazon_title": "Amazon Echo Spot（2024年発売） - スマートアラームクロック、鮮やかなサウンド、Alexa+ 早期アクセス対象 | ブラック",
+      "asin": "B0C2S4K41G",
+      "brand": "Amazon",
+      "candidate_price_observed_at": "2026-12-05T03:27:48.550117+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61IQE2IujPL._AC_UL320_.jpg",
+      "model": "Echo Spot（2024年発売）",
+      "observed_price": 7480,
+      "product_id": "AMZ-B0C2S4K41G",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p2",
+      "review_count": 4539,
+      "search_key": "Amazon Echo Spot（2024年発売） - スマートアラームクロッ",
+      "selection_reason": "Alexaに直接話せ、表示付きのアラーム時計としても選べる。",
+      "sources": [
+        {
+          "brand": "Amazon",
+          "excerpt": "Alexa搭載スマートアラームクロック Echo Spot（2024年発売）。時計のデザインや色のテーマをカスタマイズ。アラームを設定できます。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Amazon Echo Spot（2024年発売） 製品情報",
+          "url": "https://www.aboutamazon.jp/news/devices/alexa-echo-spot-2024",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "smart-home-integration",
-      "label": "スマート家電連携",
-      "keywords": [
-        "IoT連携",
-        "スマートホーム",
-        "対応家電数"
+      "amazon_title": "Sonos Era 100 | スマートスピーカー 音声操作 Wi-Fi 6 Bluetooth Alexa搭載 ステレオペア対応 ブラック",
+      "asin": "B0BXPFD196",
+      "brand": "Sonos",
+      "candidate_price_observed_at": "2026-12-05T03:27:48.550120+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "home_music",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81irnUdoKtL._AC_UL320_.jpg",
+      "model": "Era 100",
+      "observed_price": 26800,
+      "product_id": "AMZ-B0BXPFD196",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p3",
+      "review_count": 148,
+      "search_key": "Sonos Era 100 | スマートスピーカー 音声操作 Wi-Fi 6",
+      "selection_reason": "据え置きの音楽向けスピーカー。Alexaと物理マイクスイッチ。",
+      "sources": [
+        {
+          "brand": "Sonos",
+          "excerpt": "左右に向かって緻密に計算された角度で2つのツイーターを搭載。背面にあるスイッチをオフにすると、マイクを使用する機能がすべてオフ。Sonos Voice ControlとAmazon Alexaに対応。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Sonos Era 100 製品情報",
+          "url": "https://www.sonos.com/ja-jp/shop/era-100",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Amazon Echo Studio (エコースタジオ) 最新モデル (2025年発売) - 没入感ある空間オーディオ、Dolby Atmos、スマートホームハブ内蔵、Alexa+のための設計 | グラファイト",
+      "asin": "B0DXMYB4XN",
+      "brand": "Amazon",
+      "candidate_price_observed_at": "2026-12-05T03:27:48.550123+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "home_music",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71+HYZ+IK0L._AC_UL320_.jpg",
+      "model": "Echo Studio（2025年発売）",
+      "observed_price": 29980,
+      "product_id": "AMZ-B0DXMYB4XN",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p4",
+      "review_count": 217,
+      "search_key": "Amazon Echo Studio (エコースタジオ) 最新モデル (202",
+      "selection_reason": "空間オーディオとDolby Atmosに対応する据え置きのAlexa搭載機。",
+      "sources": [
+        {
+          "brand": "Amazon",
+          "excerpt": "Echo Studio（2025年発売）。没入感ある空間オーディオ、Dolby Atmos、スマートホームハブ内蔵。Alexa搭載。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Amazon Echo Studio（2025年発売） 製品情報",
+          "url": "https://www.amazon.co.jp/dp/B0DXMYB4XN",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Sonos Roam 2 | ポータブルスマートスピーカー Wi-Fi Bluetooth IP67防水防塵 ポータブル ブラック",
+      "asin": "B0D32XZ4KP",
+      "brand": "Sonos",
+      "candidate_price_observed_at": "2026-12-05T03:27:48.550126+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "battery_portable",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61VnNvzHRxL._AC_UL320_.jpg",
+      "model": "Roam 2",
+      "observed_price": 19800,
+      "product_id": "AMZ-B0D32XZ4KP",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 72,
+      "search_key": "Sonos Roam 2 | ポータブルスマートスピーカー Wi-Fi Bl",
+      "selection_reason": "0.43kgでバッテリー内蔵、室内でよく移動させたい場合に。",
+      "sources": [
+        {
+          "brand": "Sonos",
+          "excerpt": "重量 0.43kg。リチウムイオン5000mAhバッテリー。WiFiまたはBluetoothで接続。遠距離対応マイクロホンアレイ。Sonos Voice ControlとAmazon Alexaに対応。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Sonos Roam 2 製品情報",
+          "url": "https://www.sonos.com/ja-jp/shop/roam-2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "JBL AUTHENTICS 300 オーセンティックス 300 Wi-Fi Bluetoothスピーカー 自動音質補正機能搭載/3.5mm入力付き/バッテリー内蔵/プロサウンド ブラック JBLAUTH300BLKJN",
+      "asin": "B0CL4GY3KB",
+      "brand": "JBL",
+      "candidate_price_observed_at": "2026-12-05T03:27:48.550132+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "battery_portable",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71RZB-0N1WL._AC_UL320_.jpg",
+      "model": "Authentics 300",
+      "observed_price": 44701,
+      "product_id": "AMZ-B0CL4GY3KB",
+      "provisional": false,
+      "rating": 4.7,
+      "ref": "p6",
+      "review_count": 56,
+      "search_key": "JBL AUTHENTICS 300 オーセンティックス 300 Wi-",
+      "selection_reason": "キャリングハンドルと充電式バッテリー。Alexaを本体で利用できる。",
+      "sources": [
+        {
+          "brand": "JBL",
+          "excerpt": "JBL Authentics 300。メタルハンドル、内蔵充電式バッテリー。GoogleアシスタントとAmazon Alexaを同時に利用できる。内蔵Wi-Fi。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "JBL Authentics 300 製品情報",
+          "url": "https://jp.jbl.com/AUTHENTICS-300.html",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "comparison_axes_covered": [
-      "smart-home-integration",
-      "sound-quality",
-      "voice-assistant"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09B8P3RK1",
+            "reason": "時計画面不要で、話しかけてタイマーを設定する定番。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0C2S4K41G",
+            "reason": "Alexaに直接話せ、表示付きのアラーム時計としても選べる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "home_music",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0BXPFD196",
+            "reason": "据え置きの音楽向けスピーカー。Alexaと物理マイクスイッチ。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DXMYB4XN",
+            "reason": "空間オーディオとDolby Atmosに対応する据え置きのAlexa搭載機。"
+          }
+        ]
+      },
+      {
+        "axis_id": "battery_portable",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0D32XZ4KP",
+            "reason": "0.43kgでバッテリー内蔵、室内でよく移動させたい場合に。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0CL4GY3KB",
+            "reason": "キャリングハンドルと充電式バッテリー。Alexaを本体で利用できる。"
+          }
+        ]
+      }
     ],
-    "brand_count": 0,
-    "price_used_as_constraint_only": true
+    "candidate_count": 99,
+    "comparison_axes_covered": [
+      "home_music",
+      "battery_portable"
+    ],
+    "grouping_mode": "feature",
+    "method": "coo_direct_six_from_candidate_pool"
   },
-  "products": [
-    {
-      "ref": "p1",
-      "product_id": "AMZ-B0DM1BLVZ6",
-      "asin": "B0DM1BLVZ6",
-      "amazon_title": "Sonos Arc Ultra",
-      "brand": "Sonos",
-      "image_url": "https://m.media-amazon.com/images/I/61WbdzYBy8L._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.71,
-      "matched_comparison_axes": [
-        "sound-quality",
-        "voice-assistant"
-      ],
-      "search_key": "Sonos Arc Ultra | プレミアムスマートサウンドバ",
-      "selected_variant": {
-        "color": "ブラック",
-        "type": "Alexa soundbar"
-      }
-    },
-    {
-      "ref": "p2",
-      "product_id": "AMZ-B0DKLWZY2Z",
-      "asin": "B0DKLWZY2Z",
-      "amazon_title": "Echo Dot Max 2025",
-      "brand": "Amazon",
-      "image_url": "https://m.media-amazon.com/images/I/61TeWv6FXaL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.53,
-      "matched_comparison_axes": [
-        "smart-home-integration",
-        "voice-assistant"
-      ],
-      "search_key": "Amazon Echo Dot Max (エコードットマックス)",
-      "selected_variant": {
-        "color": "グラファイト",
-        "voice": "Alexa"
-      }
-    },
-    {
-      "ref": "p3",
-      "product_id": "AMZ-B0BXPJFFMX",
-      "asin": "B0BXPJFFMX",
-      "amazon_title": "Sonos Era100",
-      "brand": "Sonos",
-      "image_url": "https://m.media-amazon.com/images/I/814U6uU0WVL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [
-        "sound-quality"
-      ],
-      "search_key": "Sonos Era 100 SL | スマートスピーカー マイク",
-      "selected_variant": {
-        "color": "ホワイト",
-        "voice": "Alexa",
-        "microphone": true
-      }
-    },
-    {
-      "ref": "p4",
-      "product_id": "AMZ-B0GPXY14ML",
-      "asin": "B0GPXY14ML",
-      "amazon_title": "Bose Lifestyle Ultra Speaker",
-      "brand": "Bose",
-      "image_url": "https://m.media-amazon.com/images/I/81XxChLXxCL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [],
-      "search_key": "Bose Lifestyle Ultra Speaker - T",
-      "selected_variant": {
-        "color": "ドリフトウッドサンド",
-        "connectivity": "WiFi/Bluetooth/AirPlay/GoogleCast",
-        "voice": "Alexa controls perlisting"
-      }
-    },
-    {
-      "ref": "p5",
-      "product_id": "AMZ-B0DXMYB4XN",
-      "asin": "B0DXMYB4XN",
-      "amazon_title": "Echo Studio 2025",
-      "brand": "Amazon",
-      "image_url": "https://m.media-amazon.com/images/I/71omOZ8WvzL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [],
-      "search_key": "Global Recycled Standard",
-      "selected_variant": {
-        "color": "グラファイト",
-        "voice": "Alexa"
-      }
-    },
-    {
-      "ref": "p6",
-      "product_id": "AMZ-B09B8SZLLG",
-      "asin": "B09B8SZLLG",
-      "amazon_title": "Echo Dot 第5世代",
-      "brand": "Amazon",
-      "image_url": "https://m.media-amazon.com/images/I/7192zNrJLDL._AC_SL1500_.jpg",
-      "observed_price": null,
-      "discovery_score": 1,
-      "selection_score": 0.35,
-      "matched_comparison_axes": [],
-      "search_key": "テレビ スピーカー ワイヤレス 手元スピーカー テレビ用 最大3",
-      "selected_variant": {
-        "color": "チャコール",
-        "voice": "Alexa"
-      }
-    }
-  ]
+  "slug": "smart-speakers-6-picks"
 }
