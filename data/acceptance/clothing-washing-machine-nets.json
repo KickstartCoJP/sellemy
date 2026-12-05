@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "124c112c56de3c9d4fd8f31fd50c3748c15667a0cf2b6585a21161e44b285dbc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24693,
+    "member_binding_revision": 4,
+    "output_tokens": 1206,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 417,
+    "reused_product_qa": true,
+    "session_id": "01a24404-8b0a-7cf3-b626-db7908849562",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ba75c030abeb59ee871b1f99a8f06767628e65473ab7719d7deb023e0b675d3a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ダイヤ057005。掲載情報に40×50cmの角型、粗めの網とあり、日常用の洗濯ネットとして紹介できる。p6とは型番、寸法、網目が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ダイヤ058136。掲載情報に平たい角型とL字ファスナーが明記され、畳んだ衣類を入れる用途を説明できる。p5のボックス型とは構造が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bra_shape",
+            "quote": "Domed Bra Net, Diameter 7.1 x Height 4.7 inches (18 x 12 cm)"
+          }
+        ],
+        "reason": "ダイヤ057223。ブラ用のドーム型ネットで、カップを収める立体型の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bra_shape",
+            "quote": "Kimmama Bra Wash Bags, Branette Anti-deformation Sandwich Mesh, 17x17x17cm"
+          }
+        ],
+        "reason": "Kimmamaのブラ用洗濯ネット。掲載情報に17×17×17cm、3枚組とあり、立体型のブラ用ネットとして紹介できる。3枚組という数量だけを独立商品の根拠にはしていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "knit_folded",
+            "quote": "Box-shaped design that keeps clothing fitted and prevents movement; Comes with a separate sheet to prevent tangling between clothes"
+          }
+        ],
+        "reason": "ダイヤ057943。35×20×10cmのボックス型で、衣類を分けるシート付きと記載され、ニットを畳んで入れる切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "knit_folded",
+            "quote": "AL Square Guard Net, Large Size, Width 19.7 x Height 21.7 inches (50 x 55 cm), Drum Type, Dryer Compatible, YKK Zipper, Fine Mesh Fabric, Sweater Dress Shirt"
+          }
+        ],
+        "reason": "ダイヤ057010。掲載タイトルに50×55cmの角型、細かい網、セーター向けとあり、ニットを畳んで入れる切り口に合う。p1とは型番、寸法、網目が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6商品はいずれも洗濯ネットで、指定された3つの紹介切り口に各2商品が適合する。型番、形状、網目や構造の記載から個別に紹介できる。記事は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
