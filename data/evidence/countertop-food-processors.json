@@ -4,134 +4,369 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "ingredients_and_tasks",
+      "id": "popular",
       "keywords": [
-        "みじん切り",
-        "肉のミンチ",
-        "禁止食材",
-        "付属刃"
+        "人気・定番"
       ],
-      "label": "対応食材と刃ごとの調理作業"
+      "label": "人気・定番"
     },
     {
-      "id": "batch_and_operation",
+      "id": "price_lower",
       "keywords": [
-        "最大調理量",
-        "最小量",
-        "連続運転時間",
-        "休止時間"
+        "候補の中で価格を抑えたいとき"
       ],
-      "label": "食材ごとの一回量と運転条件"
+      "label": "候補の中で価格を抑えたいとき"
     },
     {
-      "id": "parts_and_cleaning",
+      "id": "price_higher",
       "keywords": [
-        "容器材質",
-        "刃の取り外し",
-        "食洗機対応部品",
-        "本体の清掃"
+        "候補の中で予算に余裕があるとき"
       ],
-      "label": "容器・刃の取り外しと洗浄条件"
+      "label": "候補の中で予算に余裕があるとき"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/countertop-food-processors/countertop-food-processors.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "9b7d77327b35a27276bfff8d5f6d68d028ebcd8e2336f2ef04aa23659698a82f",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 22803,
+      "member_binding_revision": 4,
+      "output_tokens": 999,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 172,
+      "session_id": "01a2441f-9ed6-7cf2-b4c5-14e8b9b9147b",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "レコルト RCP-3(W)として識別できる。メーカー資料の「おろしプレート、泡立てプレート」「容量 500ml」を基に、調理の用途を具体的に紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "パナソニック MK-K62-Wとして識別できる。メーカー資料に「ナイフカッター、おろし・とろろカッター、鬼おろしカッター」とあり、機能に基づく紹介ができる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "ブラウン CH3011WHとして識別できる。メーカー資料の「容量は500ml。ステンレス製4枚刃」を基に、コンパクトな電動型として紹介できる。観測価格3480円は選定6商品の低価格側に当たる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "山善 MFD-G500(W)として識別できる。メーカー資料に「刻む・混ぜる・おろす」「容器総容量：約1.2L。最大調理容量：500g(ハンバーグの場合)」とあり、用途と容量を区別して紹介できる。観測価格4989円は選定6商品の低価格側に当たる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "クイジナート DLC-191Jとして識別できる。メーカー資料の「容量 1.9リットル」「切る・刻む、こねる、薄切り、細切り、おろし」を基に紹介できる。観測価格21780円は選定6商品の高価格側に当たる。「専用の生地こね刃」は提示資料の抜粋からは未確認。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "山本電気 MB-MM56Wとして識別できる。メーカー資料に「ステンレス製ワークボウル」「食材に合わせて速度を無段階調節」とあり、本体の特徴を紹介できる。観測価格20980円は選定6商品の高価格側に当たる。別資料のスライサーキットは本体とは区別されている。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はそれぞれ異なるブランド・型番の据え置き型フードプロセッサーとして識別でき、3つの紹介切り口に各2商品が割り当てられている。メーカー資料には各商品の機能や容器について紹介に使える事実があり、価格別の配置には同日時・同一販売先の観測価格がある。p5の「専用の生地こね刃」は提示された資料の抜粋だけでは確認できないため、その具体表現は裏付け済みの事実として扱わない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Panasonic MK-K82-W",
-      "asin": "B09W5GRH7Q",
-      "brand": "Panasonic",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71A3yZNmGlL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "ingredients_and_tasks"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B09W5GRH7Q",
-      "ref": "p1",
-      "search_key": "フードプロセッサー 600Wハイパワー 1台5役 みじん切り器",
-      "selection_score": 0.505
-    },
-    {
-      "amazon_title": "TESCOM TFP25A-K",
-      "asin": "B0FJL436WV",
-      "brand": "TESCOM",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51IkcMMFfiL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "ingredients_and_tasks"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0FJL436WV",
-      "ref": "p2",
-      "search_key": "happilaff フードプロセッサー 1台8役 電動みじん切り",
-      "selection_score": 0.325
-    },
-    {
-      "amazon_title": "Cuisinart DLC-102J",
-      "asin": "B07Q2Z3X4H",
-      "brand": "Cuisinart",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41PNyUzyaWL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "ingredients_and_tasks"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B07Q2Z3X4H",
-      "ref": "p3",
-      "search_key": "フードプロセッサー 550W フードチョッパー ハイパワー 肉挽",
-      "selection_score": 0.325
-    },
-    {
-      "amazon_title": "山本電気 MB-MM56SL",
-      "asin": "B06ZZYH1V3",
-      "brand": "山本電気",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61sbfnrVnbL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "ingredients_and_tasks"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B06ZZYH1V3",
-      "ref": "p4",
-      "search_key": "フードプロセッサー LINKChef 1.5L容量 250Wハイ",
-      "selection_score": 0.325
-    },
-    {
-      "amazon_title": "Russell Hobbs 7820JP シルバー",
-      "asin": "B0948N7JRP",
-      "brand": "Russell Hobbs",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61wu-JibRyS._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0948N7JRP",
-      "ref": "p5",
-      "search_key": "コードレス フードプロセッサー 小型 時短調理 チョッパー 1台",
-      "selection_score": 0.325
-    },
-    {
-      "amazon_title": "recolte カプセルカッター ボンヌ RCP-3(W) クリームホワイト",
+      "amazon_title": "recolte レコルト カプセルカッターボンヌ フードプロセッサー 1台7役 氷も砕ける みじん切り器 電動 コンパクト 1台7役 クリームホワイト RCP-3(W)",
       "asin": "B07TBDC1KT",
-      "brand": "recolte",
+      "brand": "レコルト",
+      "candidate_price_observed_at": "2026-12-05T02:53:38.991816+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51XN7FumqSL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "ingredients_and_tasks"
-      ],
-      "observed_price": null,
+      "image_url": "https://m.media-amazon.com/images/I/51XN7FumqSL._AC_UL320_.jpg",
+      "model": "RCP-3(W)",
+      "observed_price": 7150,
       "product_id": "AMZ-B07TBDC1KT",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p1",
+      "review_count": 2585,
+      "search_key": "レコルト recolte レコルト カプセルカッターボンヌ フードプロセッ",
+      "selection_reason": "おろしと泡立ての専用プレート付きのおなじみの電動モデル。",
+      "sources": [
+        {
+          "brand": "レコルト",
+          "excerpt": "クリームホワイト RCP-3（W）。おろしプレート、泡立てプレート。容量 500ml（カップのMAXラインまで）。電源 AC 100V 50/60Hz。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "レコルト カプセルカッター ボンヌ RCP-3(W)",
+          "url": "https://recolte-jp.com/products/capsule-cutter-bonne/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "パナソニック フードプロセッサー 1台5役(きざむ・すりつぶす・混ぜる・おろす・粗おろし) 食洗機対応 離乳食 MK-K62-W ホワイト",
+      "asin": "B09W5FXD8L",
+      "brand": "パナソニック",
+      "candidate_price_observed_at": "2026-12-05T02:53:38.991816+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/719r0YmK5CL._AC_UL320_.jpg",
+      "model": "MK-K62-W",
+      "observed_price": 10464,
+      "product_id": "AMZ-B09W5FXD8L",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p2",
+      "review_count": 175,
+      "search_key": "パナソニック フードプロセッサー 1台5役(きざむ・すりつぶす・混ぜる・おろす",
+      "selection_reason": "おろし刃付きで容器やカッターが食洗機対応の定番。",
+      "sources": [
+        {
+          "brand": "パナソニック",
+          "excerpt": "MK-K62。食洗機対応（本体、へら付きブラシ除く）。ナイフカッター、おろし・とろろカッター、鬼おろしカッター。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "パナソニック フードプロセッサー MK-K62-W",
+          "url": "https://panasonic.jp/food/products/MK-K62/spec.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ブラウン フードプロセッサー マルチプラクティック3 500ml 4枚刃 みじん切り クラッシュアイス ホワイト CH3011WH",
+      "asin": "B0BF9B3KXW",
+      "brand": "ブラウン",
+      "candidate_price_observed_at": "2026-12-05T02:53:38.991816+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51GcD1JLIqL._AC_UL320_.jpg",
+      "model": "CH3011WH",
+      "observed_price": 3480,
+      "product_id": "AMZ-B0BF9B3KXW",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p3",
+      "review_count": 297,
+      "search_key": "ブラウン フードプロセッサー マルチプラクティック3 500ml 4枚刃",
+      "selection_reason": "選定6機種のうち当日同一販売先観測で低価格の500mL据え置き電動型。",
+      "sources": [
+        {
+          "brand": "ブラウン",
+          "excerpt": "CH3011WH（ホワイト）。容量は500ml。ステンレス製4枚刃。モーターを備えたフードプロセッサー。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ブラウン マルチプラクティック3 CH3011WH",
+          "url": "https://www.braunhousehold.com/ja-jp/p/multipractic-3-choppers-buraun-maruchipurakuteitsuku-3-fudopurosetsusa---ch3011wh-howaito/CH3011WH.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "[山善] フードプロセッサー 1台3役 (刻む/混ぜる/おろす) 1.2L スピード調整2段階 コンパクト Votre ホワイト MFD-G500(W)",
+      "asin": "B099DX4FPW",
+      "brand": "山善",
+      "candidate_price_observed_at": "2026-12-05T02:53:38.991816+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71YUQHeRCqL._AC_UL320_.jpg",
+      "model": "MFD-G500(W)",
+      "observed_price": 4989,
+      "product_id": "AMZ-B099DX4FPW",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p4",
+      "review_count": 470,
+      "search_key": "山善 フードプロセッサー 1台3役 (刻む/混ぜる/おろす) 1.2L",
+      "selection_reason": "選定6機種のうち当日同一販売先観測で低価格。1.2L容器と調理上限500gを区別できる。",
+      "sources": [
+        {
+          "brand": "山善",
+          "excerpt": "MFD-G500(W)。刻む・混ぜる・おろす。容器総容量：約1.2L。最大調理容量：500g(ハンバーグの場合)。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "山善 Votre フードプロセッサー MFD-G500(W)",
+          "url": "https://yamazenbizcom.jp/item/95519.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "クイジナート フードプロセッサー 1.9L 大容量 3~4人分向け 1台5役(切る・刻む/こねる/薄切り/細切り/おろし) インダクションモーター搭載 パワフル 静音 パン生地 時短調理 ホワイト DLC-191J",
+      "asin": "B018HPZML6",
+      "brand": "クイジナート",
+      "candidate_price_observed_at": "2026-12-05T02:53:38.991816+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51mXMEKFepS._AC_UL320_.jpg",
+      "model": "DLC-191J",
+      "observed_price": 21780,
+      "product_id": "AMZ-B018HPZML6",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p5",
+      "review_count": 692,
+      "search_key": "クイジナート フードプロセッサー 1.9L 大容量 3~4人分向け 1台5役(",
+      "selection_reason": "当日同一販売先観測で上位価格帯。1.9L容器と専用の生地こね刃。",
+      "sources": [
+        {
+          "brand": "クイジナート",
+          "excerpt": "DLC-191J。肉のミンチ 400ｇ。生地こね 300ｇ。容量 1.9リットル。切る・刻む、こねる、薄切り、細切り、おろし。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "クイジナート フードプロセッサー DLC-191J",
+          "url": "https://www.cuisinart.jp/products/DLC-191J.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "山本電気 MICHIBA KITCHEN PRODUCT マスターカット MB-MM56W ホワイト",
+      "asin": "B01NAV6PTC",
+      "brand": "山本電気",
+      "candidate_price_observed_at": "2026-12-05T02:53:38.991816+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61JmELnew3L._AC_UL320_.jpg",
+      "model": "MB-MM56W",
+      "observed_price": 20980,
+      "product_id": "AMZ-B01NAV6PTC",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "フードプロセッサー 2L大容量 Tullras フードチョッパー",
-      "selection_score": 0.325
+      "review_count": 527,
+      "search_key": "山本電気 MICHIBA KITCHEN PRODUCT マスターカット",
+      "selection_reason": "当日同一販売先観測で上位価格帯。ステンレス容器と回転速度調整。",
+      "sources": [
+        {
+          "brand": "山本電気",
+          "excerpt": "MICHIBA MASTERCUT MM56。MB-MM56W。ステンレス製ワークボウル。食材に合わせて速度を無段階調節。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "山本電気 MICHIBA マスターカット MB-MM56W",
+          "url": "https://www.ydk.jp/upload_files/item/1706694761-1sQOE.pdf",
+          "verified": true
+        },
+        {
+          "brand": "山本電気",
+          "excerpt": "マスターカット(型式：MB-MM56,YE-MM41,YE-MM24A)をさらに便利にするスライサーキット。2種類のブレードで面倒なスライス、千切りがあっという間にできます。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "山本電気 スライサーキット",
+          "url": "https://www.ydk.jp/item-detail.php?pro_id=28",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "ingredients_and_tasks"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07TBDC1KT",
+            "reason": "おろしと泡立ての専用プレート付きのおなじみの電動モデル。"
+          },
+          {
+            "anchor": null,
+            "asin": "B09W5FXD8L",
+            "reason": "おろし刃付きで容器やカッターが食洗機対応の定番。"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_lower",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T02:53:38.991816+00:00",
+              "observed_price": 3480,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0BF9B3KXW",
+            "reason": "選定6機種のうち当日同一販売先観測で低価格の500mL据え置き電動型。"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T02:53:38.991816+00:00",
+              "observed_price": 4989,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B099DX4FPW",
+            "reason": "選定6機種のうち当日同一販売先観測で低価格。1.2L容器と調理上限500gを区別できる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_higher",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T02:53:38.991816+00:00",
+              "observed_price": 21780,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B018HPZML6",
+            "reason": "当日同一販売先観測で上位価格帯。1.9L容器と専用の生地こね刃。"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T02:53:38.991816+00:00",
+              "observed_price": 20980,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B01NAV6PTC",
+            "reason": "当日同一販売先観測で上位価格帯。ステンレス容器と回転速度調整。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 109,
+    "comparison_axes_covered": [
+      "price_lower",
+      "price_higher"
+    ],
+    "grouping_mode": "price",
+    "method": "coo_direct_six_from_candidate_pool"
   },
   "slug": "countertop-food-processors"
 }
