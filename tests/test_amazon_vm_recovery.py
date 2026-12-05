@@ -16,3 +16,9 @@ class AmazonRecovery(unittest.TestCase):
  def test_route(self):
   with patch('pipeline.amazon_vm_collector.collect',return_value=[Path('test.csv')]) as collect:
    self.assertEqual(fc.collect_amazon('2026-12-01','2026-12-04'),[Path('test.csv')]);collect.assert_called_once()
+
+ def test_direct_script_entry_import(self):
+  import subprocess,sys
+  root=Path(__file__).resolve().parents[1]
+  code="import sys;sys.path.insert(0, 'pipeline');import firefox_collectors as fc;from unittest.mock import patch;from pathlib import Path;with_patch=patch('amazon_vm_collector.collect',return_value=[Path('ok.csv')]);with_patch.start();assert fc.collect_amazon('2026-12-01','2026-12-04')==[Path('ok.csv')]"
+  subprocess.run([sys.executable,'-c',code],cwd=root,check=True)

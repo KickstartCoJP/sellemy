@@ -122,7 +122,10 @@ def _first(browser: webdriver.Firefox, selectors: list[str]):
     return None
 def collect_amazon(start: str, end: str, raw_dir: Path = RAW_DIR) -> list[Path]:
     from datetime import timedelta
-    from pipeline.amazon_vm_collector import collect as collect_vm, AmazonVMAuthRequired, AmazonVMCollectorError
+    if __package__:
+        from .amazon_vm_collector import collect as collect_vm, AmazonVMAuthRequired, AmazonVMCollectorError
+    else:
+        from amazon_vm_collector import collect as collect_vm, AmazonVMAuthRequired, AmazonVMCollectorError
     end = min(end, (date.today()-timedelta(days=1)).isoformat())
     if start > end:
         raise CollectorError("No completed Amazon reporting day")

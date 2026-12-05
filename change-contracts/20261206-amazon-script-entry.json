@@ -1,0 +1,21 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-OS-BI-INCIDENT-34E23AA96B1E",
+  "instruction_ref": "BI-INCIDENT-DATA-ARCHITECT-34E23AA96B1E",
+  "instruction": "Restore scheduled direct-script Amazon collector import after approved PR489.",
+  "implementer": "data-architect direct staging",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3"
+  ],
+  "allowed_paths": [
+    "pipeline/firefox_collectors.py",
+    "tests/test_amazon_vm_recovery.py",
+    "change-contracts/20261206-amazon-script-entry.json"
+  ],
+  "preserved_rules": [
+    "Preserve VM authentication and scoped data attribution; no other provider changes."
+  ],
+  "acceptance_tests": [
+    "tests/test_amazon_vm_recovery.py"
+  ]
+}
