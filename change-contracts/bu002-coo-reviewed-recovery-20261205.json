@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "CEO Sentinel_d06a44d46d1881918db32b8a9014b3d6 (10:51 JST), authorizing the bounded handoff proposed in Sentinel_fe8438910e288191ba97d2463f37e59c",
+  "instruction": "独立審査済みのCOO原稿だけを元の公開済み復旧Jobに版固定で取り込み、共通CEOレビューへ渡す。通常運転・既存承認・公開経路は変えない。",
+  "implementer": "COO; direct staging implementation, no Codex development",
+  "canonical_refs": [
+    "正本設計・更新マスター正本 0.1",
+    "Sellemy 20 Operating Model",
+    "Sellemy 30 Content Production Pipeline / 55 Growth通常運用｜品質設計・改修受入契約"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-coo-reviewed-recovery-20261205.json",
+    "pipeline/coo_direct_recovery.py",
+    "pipeline/growth_recovery.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_coo_direct_recovery.py"
+  ],
+  "preserved_rules": [
+    "Only previously published BU-002 legacy recovery with exact immutable current revision, same URL, accepted Product, Planning, Article, Editorial, Claim and Safety. Continue using existing certification, common approval and publication stages.",
+    "No new runtime, queue, approval route or direct production content edit. Each transfer is an artifact of the same existing job; normal scheduler owns state mutation and includes only existing due jobs in other work.",
+    "No automatic Writer generation for incoming reviewed version and no bypass of independent QA or final approval. Resuming an interrupted import cannot supersede a newer revision or duplicate an assigned review."
+  ],
+  "acceptance_tests": [
+    "tests/test_coo_direct_recovery.py"
+  ]
+}

@@ -396,7 +396,7 @@ def defer_if_provider_waiting(slug: str, role: str) -> bool:
 
 
 
-def eligible_job(*, now: datetime | None = None, lane: str | None = None) -> dict | None:
+def eligible_job(*, now: datetime | None = None, lane: str | None = None, excluded_slugs=()) -> dict | None:
     eligible = []
     rows = all_jobs()
     if any(row.get('status') == 'ACTIVE' and row.get('current_stage') in
@@ -414,7 +414,7 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None) -> dic
     current = now or utcnow()
     waiting = provider_wait_roles(rows, now=current)
     for row in rows:
-        if row.get('status') in TERMINAL_STATUSES:
+        if row.get('status') in TERMINAL_STATUSES or row['slug'] in excluded_slugs:
             continue
         if lane == 'publication' and row.get('current_stage') != 'PUBLISH_PENDING':
             continue
@@ -488,9 +488,13 @@ def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: d
 
 
 def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str], feedback: dict,
-                       metadata: dict, passed: bool, persist_payload: bool = True) -> dict:
+                       metadata: dict, passed: bool, persist_payload: bool = True,
+                       reactivate_legacy: bool = False) -> dict:
     from qa_certification import certify
     state = load_job(slug)
+    if reactivate_legacy and (not passed or state.get('source') != 'legacy_repair'
+                              or not state.get('published_commit')):
+        raise ValueError('only QA-passed previously published legacy recovery can reactivate')
     from unified_article_review import WRITER_REVIEW_PREFIX
     if (state.get('current_stage')=='COO_REVIEW_PENDING'
             and str(state.get('review_id') or '').startswith(WRITER_REVIEW_PREFIX)):
@@ -523,6 +527,8 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
             raise ValueError('stored writer payload differs from the QA-approved version')
         approval = certify(payload, read_artifact(slug, 'evidence.json'), qa, read_artifact(slug, 'acceptance.json'))
         write_artifact(slug, 'qa-certification.json', approval)
+        if reactivate_legacy:
+            state['status'] = 'ACTIVE'
         state['current_stage'] = 'COO_REVIEW_PENDING'
         state['review_id'] = WRITER_REVIEW_PREFIX + uuid4().hex
         state['next_retry_at'] = None
