@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-panel-heaters-6-picks-f65281f54c7eb56b",
-  "request_sha256": "f65281f54c7eb56b359b5054d6ca82ee12046723349513b26d1f7ffdbbf6aa53",
-  "image_sha256": "0729f52453a895bdfb2974556ff835c0b7f6da483f83f6683b6a1298c4402592",
-  "width": 1536,
+  "generated_at": "2026-12-05T10:10:37.310635+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-24T09:38:23.762236+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "32f4f0f9018ca163c1d7ec7d01b2c14eb6c6b358b9e1371e38bb982ad060b885",
+  "member_binding_revision": 93,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/05/rollout-2026-12-05T19-02-00-01a245a7-4653-7a92-b263-033c89437b9c.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 53,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T10:10:37.313014+00:00",
+  "summary": "A seated person reaches for a single panel heater beside a desk, showing foot space and access to the controls. Verified 1536x1024 PNG.",
+  "thread_id": "01a245a7-4653-7a92-b263-033c89437b9c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 66176,
+    "input_tokens": 72085,
+    "output_tokens": 807,
+    "reasoning_output_tokens": 33,
+    "total_tokens": 72892,
+    "uncached_input_tokens": 5909
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Modern home workspace",
+  "visual_qa": {
+    "image_sha256": "32f4f0f9018ca163c1d7ec7d01b2c14eb6c6b358b9e1371e38bb982ad060b885",
+    "model": "gpt-6-sol",
+    "reason": "デスク下のパネルヒーターと座る人が自然に描かれており、明らかな手足や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

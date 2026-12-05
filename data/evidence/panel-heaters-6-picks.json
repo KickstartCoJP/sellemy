@@ -1,144 +1,416 @@
 {
-  "slug": "panel-heaters-6-picks",
-  "category": "gadget",
-  "canonical_url": "https://www.sellemy.jp/article/gadget/panel-heaters-6-picks.html",
-  "eyecatch_image": "https://www.sellemy.jp/img/panel-heaters-6-picks/panel-heaters-6-picks.png",
   "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/panel-heaters-6-picks.html",
+  "category": "gadget",
   "comparison_axes": [
     {
-      "id": "heating_method",
-      "label": "発熱方式",
+      "id": "popular",
       "keywords": [
         "パネルヒーター",
-        "オイルヒーター",
-        "遠赤外線"
+        "発熱面",
+        "天面"
+      ],
+      "label": "足裏も暖めたいなら、底面と天面の構造を見る"
+    },
+    {
+      "id": "round_foot",
+      "keywords": [
+        "ラウンド型",
+        "筒",
+        "足元"
+      ],
+      "label": "筒型は足の出し入れと操作方法を見比べる"
+    },
+    {
+      "id": "open_heating",
+      "keywords": [
+        "デスクヒーター",
+        "床置き",
+        "ひざ下"
+      ],
+      "label": "囲いに足を入れず、座る場所を暖める"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/panel-heaters-6-picks/panel-heaters-6-picks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "fa9b6dcdbf007dd1191eef208e5cf6b146ffe0b874cc1489ddfd06f9a38797fc",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6400,
+      "input_tokens": 18567,
+      "member_binding_revision": 4,
+      "output_tokens": 1179,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 197,
+      "session_id": "01a245a1-9c77-7710-894f-a0f04a3d6cc1",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "前・左右・底面の4面発熱、天面は保温用。"
+            }
+          ],
+          "reason": "メーカー資料は「前・左右・底面の4面発熱、天面は保温用」と記載する。底面と天面の構造を見る切り口で紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "前面・左右面・天面からなる周囲4面と、足裏を暖める底面を2つのゾーンに分け、それぞれの温度を調節できる新システムを搭載しました。"
+            }
+          ],
+          "reason": "メーカー発表は型番MT-PH-010と当該ASINを結び付け、周囲と底面を分けた温度調節を記載する。底面と天面の構造を見る切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "round_foot",
+              "quote": "脚の周りをぐるっと囲み、デスク下やくつろぎの時間に足元を温めるパネルヒーターです。取り外して洗える天面毛布。"
+            }
+          ],
+          "reason": "メーカー資料は脚の周りを囲むラウンド型と、取り外して洗える天面毛布を記載する。筒型の使い方を考える切り口に合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "round_foot",
+              "quote": "Y0731 ラウンドパネルヒーター。コントローラーが正面下部にあり、天面パネルが上側になる向き。"
+            }
+          ],
+          "reason": "掲載タイトルは足元用パネルヒーターを示し、atRiseの取扱説明書は「Y0731 ラウンドパネルヒーター」と正面下部のコントローラーを記載する。筒型の操作方法を扱う切り口で紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "open_heating",
+              "quote": "勉強や仕事中にひざ下を暖める。2段階の温度調整。"
+            }
+          ],
+          "reason": "掲載タイトルのDC-PKD4-Hとメーカー製品案内のDC-PKD4が対応し、メーカーは仕事・勉強中にひざ下を暖める用途と2段階調整を記載する。囲いに足を入れない紹介切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "open_heating",
+              "quote": "高さ38×直径31cm。3点キャスター付き。全面運転・片面運転。"
+            }
+          ],
+          "reason": "掲載タイトルとメーカー製品案内はいずれも暖話室1000型を示す。メーカー資料はキャスター付きの円筒型で、全面・片面運転ができると記載する。足を囲いに入れず周辺に置く暖房として紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品は各紹介切り口に適合し、個別に紹介できる。北国のこたつのp1とp2は、メーカー資料でそれぞれ4面発熱・天面保温用の機種とラウンド型の機種として示されており、同一商品の色やセット違いを示す根拠はない。記事本文がないため、本文に関する項目は未評価としてfalseにした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "パネルヒーター 北国のこたつ 足元ヒーター デスク下【36℃から無段階温度調節】ひとりこたつ デスクヒーター 足温器 省エネ 折りたたみ収納 日本仕様",
+      "asin": "B0BFPTQQG9",
+      "brand": "北国のこたつ",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71vGWQ5LMUL._AC_SL1500_.jpg",
+      "observed_price": 7127,
+      "product_id": "AMZ-B0BFPTQQG9",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 2199,
+      "search_key": "北国のこたつ 5面式 2026年",
+      "selection_reason": "側面と底面など4面発熱、天板は保温用",
+      "sources": [
+        {
+          "brand": "北国のこたつ",
+          "excerpt": "パネルヒーター 北国のこたつ 足元ヒーター デスク下【36℃から無段階温度調節】ひとりこたつ デスクヒーター 足温器 省エネ 折りたたみ収納 日本仕様\n同梱商品 | 本体、取扱説明書 | 商品種別 | パネルヒーター",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "パネルヒーター 北国のこたつ 足元ヒーター デスク下【36℃から無段階温度調節】ひとりこたつ デスクヒーター 足温器 省エネ 折りたたみ収納 日本仕様",
+          "url": "https://www.amazon.co.jp/dp/B0BFPTQQG9?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "北国のこたつ",
+          "excerpt": "前・左右・底面の4面発熱、天面は保温用。組み立て後寸法 約52×40×56cm。底面にクッションなどを置かないでください。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "北国のこたつ 5面式パネルヒーター 2026年モデル",
+          "url": "https://www.genkilabo.com/products/gl-ph01",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "safety",
-      "label": "安全機能",
-      "keywords": [
-        "転倒オフ",
-        "低温やけど防止",
-        "チャイルドロック"
+      "amazon_title": "【5面発熱・足元独立温調】 YUSIDO パネルヒーター 足元 足元ヒーター デスク下 3段階温度調節 3段階タイマー 省エネ 日本仕様",
+      "asin": "B0H6PL951W",
+      "brand": "YUSIDO",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81MTI-A2neL._AC_SL1500_.jpg",
+      "observed_price": 5920,
+      "product_id": "AMZ-B0H6PL951W",
+      "provisional": false,
+      "rating": 4.6,
+      "ref": "p3",
+      "review_count": 166,
+      "search_key": "YUSIDO MT-PH-010 2026",
+      "selection_reason": "人の足元用。上側を含む周囲4面と底面を分けて温度調節する機種。メーカーが同一ASINを案内。",
+      "sources": [
+        {
+          "brand": "YUSIDO",
+          "excerpt": "【5面発熱・足元独立温調】 YUSIDO パネルヒーター 足元 足元ヒーター デスク下 3段階温度調節 3段階タイマー 省エネ 日本仕様。前・左右・天面・底面の5面から全方位に発熱し、さらに周囲4面ヒーターと底面ヒーターを独立制御できる2ゾーン温度制御を搭載。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【5面発熱・足元独立温調】 YUSIDO パネルヒーター 足元 足元ヒーター デスク下 3段階温度調節 3段階タイマー 省エネ 日本仕様",
+          "url": "https://www.amazon.co.jp/dp/B0H6PL951W",
+          "verified": true
+        },
+        {
+          "brand": "YUSIDO",
+          "excerpt": "2026年モデルでは、前面・左右面・天面からなる周囲4面と、足裏を暖める底面を2つのゾーンに分け、それぞれの温度を調節できる新システムを搭載しました。各ゾーンは弱・中・強の3段階から設定可能。上部カバーにファスナーを採用しました。製品型番 MT-PH-010。Amazon B0H6PL951W。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "メーカーHAGOOGI発表YUSIDO MT-PH-010",
+          "url": "https://prtimes.jp/main/html/rd/p/000000060.000115864.html",
+          "verified": true
+        }
       ]
     },
     {
-      "id": "size_placement",
-      "label": "サイズ・設置場所",
-      "keywords": [
-        "卓上",
-        "縦型",
-        "省スペース"
+      "amazon_title": "パネルヒーター 北国のこたつ【36℃から無段階温度調節】足元ヒーター デスクヒーター ラウンド型 360°全包囲 洗える毛布付き 足温器 日本仕様",
+      "asin": "B0CDCMGDPZ",
+      "brand": "北国のこたつ",
+      "discovery_axis_id": "round_foot",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/817pE26grZL._AC_SL1500_.jpg",
+      "observed_price": 7199,
+      "product_id": "AMZ-B0CDCMGDPZ",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 2199,
+      "search_key": "北国のこたつ ph-002 ラウンド 2026年",
+      "selection_reason": "筒状で取り外せる洗える天面毛布",
+      "sources": [
+        {
+          "brand": "北国のこたつ",
+          "excerpt": "パネルヒーター 北国のこたつ【36℃から無段階温度調節】足元ヒーター デスクヒーター ラウンド型 360°全包囲 洗える毛布付き 足温器 日本仕様\n消費電力195W, 無段階で好みの温度に, 底面も発熱, ふくらはぎの後ろまで発熱, 1〜9時間で自動OFF, 前回の設定を記憶, くるっと丸めて収納, 天面毛布は丸洗い, PSE取得, 日本企業, 2年保証, フットウォーマー・足温器・足元暖房に | 北国のこたつのストアを表示 | 4.2 | 5つ星のうち4.2",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "パネルヒーター 北国のこたつ【36℃から無段階温度調節】足元ヒーター デスクヒーター ラウンド型 360°全包囲 洗える毛布付き 足温器 日本仕様",
+          "url": "https://www.amazon.co.jp/dp/B0CDCMGDPZ?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "北国のこたつ",
+          "excerpt": "脚の周りをぐるっと囲み、デスク下やくつろぎの時間に足元を温めるパネルヒーターです。取り外して洗える天面毛布。折り目をつけずにやさしく丸めて収納。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "北国のこたつ ラウンド型パネルヒーター（2026年モデル）",
+          "url": "https://www.genkilabo.com/products/ph-002",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【2026年改良モデル】アットライズ パネルヒーター  [転倒自動時オフ/加熱保護機能付き/タイマー機能/付属品5点] 一人用こたつ 足元暖房",
+      "asin": "B0HJ79Z9NG",
+      "brand": "atRise",
+      "discovery_axis_id": "round_foot",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71OLeXIFjdL._AC_SL1254_.jpg",
+      "observed_price": 5130,
+      "product_id": "AMZ-B0HJ79Z9NG",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 297,
+      "search_key": "atRise Y0731 2026改良型",
+      "selection_reason": "ラウンドパネルヒーター・切タイマー",
+      "sources": [
+        {
+          "brand": "atRise",
+          "excerpt": "【2026年改良モデル】アットライズ パネルヒーター  [転倒自動時オフ/加熱保護機能付き/タイマー機能/付属品5点] 一人用こたつ 足元暖房",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【2026年改良モデル】アットライズ パネルヒーター  [転倒自動時オフ/加熱保護機能付き/タイマー機能/付属品5点] 一人用こたつ 足元暖房",
+          "url": "https://www.amazon.co.jp/dp/B0HJ79Z9NG?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "atRise",
+          "excerpt": "Y0731 ラウンドパネルヒーター。コントローラーが正面下部にあり、天面パネルが上側になる向き。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Y0731 ラウンドパネルヒーター 取扱説明書",
+          "url": "https://risecreation.jp/information/y0731_manual02.pdf#page=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "パナソニック デスクヒーター 2段階温度調整 グレー DC-PKD4-H",
+      "asin": "B07VXT77G3",
+      "brand": "パナソニック",
+      "discovery_axis_id": "open_heating",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/91vA7bui0GL._AC_SL1500_.jpg",
+      "observed_price": 12199,
+      "product_id": "AMZ-B07VXT77G3",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 371,
+      "search_key": "パナソニック DC-PKD4-H",
+      "selection_reason": "家庭用のひざ下向け・強弱2段階",
+      "sources": [
+        {
+          "brand": "パナソニック",
+          "excerpt": "パナソニック デスクヒーター 2段階温度調整 グレー DC-PKD4-H\nサインインして続ける | 本体サイズ:48×45×30cm | 本体重量:2.2kg | コードの標準長:180cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "パナソニック デスクヒーター 2段階温度調整 グレー DC-PKD4-H",
+          "url": "https://www.amazon.co.jp/dp/B07VXT77G3?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "パナソニック",
+          "excerpt": "勉強や仕事中にひざ下を暖める。2段階の温度調整。比較的低い温度でも同じ部位を暖めていると低温やけどのおそれがあります。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "デスクヒーター DC-PKD4 パナソニック",
+          "url": "https://panasonic.jp/danbo/products/DC-PKD4.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "暖話室 1000型 (ベージュ) 累計販売台数27万台突破 日本製 遠赤外線 パネルヒーター 暖房器具 (メーカー正規直売品)",
+      "asin": "B012VU5UM4",
+      "brand": "アールシーエス",
+      "discovery_axis_id": "open_heating",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61t8UcH81rL._AC_SL1000_.jpg",
+      "observed_price": 59400,
+      "product_id": "AMZ-B012VU5UM4",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p6",
+      "review_count": 288,
+      "search_key": "アールシーエス 暖話室1000型 ベージュ",
+      "selection_reason": "床置き円筒・片面と全方向の切替",
+      "sources": [
+        {
+          "brand": "アールシーエス",
+          "excerpt": "暖話室 1000型 (ベージュ) 累計販売台数27万台突破 日本製 遠赤外線 パネルヒーター 暖房器具 (メーカー正規直売品)\n【商品仕様】サイズ:高さ38×直径31cmの円筒型／重量:約8kg、全方向だけでなく片面だけの利用も可能、3点式キャスター付きで女性でも移動が簡単。 | 【暖房能力目安】6～9畳 ※暖房能力は住宅構造に大きく影響を受けます（コンクリート住宅を目安）。消費電力:250/500/750/1000W(4段階切替)／1時間当たりの電気代目安:8～31円(税込)、片面250Wから経済的にご利用頂けます。 | 【こんな人におすすめ】赤ちゃん、小さな子ども、高齢者、ペット （ねこや犬など）と一緒に住まれている方、アレルギー 花粉症 冷え性でお悩みの方。 | ›\n同梱商品 | 3年間品質保証付き取扱説明書、収納用ダストカバー | メーカー名 | アールシーエス",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "暖話室 1000型 (ベージュ) 累計販売台数27万台突破 日本製 遠赤外線 パネルヒーター 暖房器具 (メーカー正規直売品)",
+          "url": "https://www.amazon.co.jp/dp/B012VU5UM4?th=1&psc=1",
+          "verified": true
+        },
+        {
+          "brand": "アールシーエス",
+          "excerpt": "高さ38×直径31cm。3点キャスター付き。全面運転・片面運転。付属品：取扱説明書、収納用ダストカバー。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "暖話室1000型 アールシーエス製品案内",
+          "url": "https://www.yumedan.com/products/danwa1000h/",
+          "verified": true
+        }
       ]
     }
   ],
   "selection": {
-    "comparison_axes_covered": [
-      "heating_method",
-      "safety"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0BFPTQQG9",
+            "reason": "側面と底面など4面発熱、天板は保温用"
+          },
+          {
+            "anchor": null,
+            "asin": "B0H6PL951W",
+            "reason": "人の足元用。上側を含む周囲4面と底面を分けて温度調節する機種。メーカーが同一ASINを案内。"
+          }
+        ]
+      },
+      {
+        "axis_id": "round_foot",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0CDCMGDPZ",
+            "reason": "筒状で取り外せる洗える天面毛布"
+          },
+          {
+            "anchor": null,
+            "asin": "B0HJ79Z9NG",
+            "reason": "ラウンドパネルヒーター・切タイマー"
+          }
+        ]
+      },
+      {
+        "axis_id": "open_heating",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07VXT77G3",
+            "reason": "家庭用のひざ下向け・強弱2段階"
+          },
+          {
+            "anchor": null,
+            "asin": "B012VU5UM4",
+            "reason": "床置き円筒・片面と全方向の切替"
+          }
+        ]
+      }
     ],
-    "brand_count": 6,
-    "price_used_as_constraint_only": true
+    "brand_count": 5,
+    "candidate_count": 9,
+    "grouping_mode": "axes",
+    "method": "coo_direct_candidate_first"
   },
-  "products": [
-    {
-      "ref": "p1",
-      "product_id": "AMZ-B0FP4PJ8XB",
-      "asin": "B0FP4PJ8XB",
-      "amazon_title": "TOKAIZ パネルヒーター3面 TPH-002S",
-      "brand": "TOKAIZ",
-      "image_url": "https://m.media-amazon.com/images/I/71Kc0uTvu5L._AC_SL1200_.jpg",
-      "observed_price": 5980,
-      "discovery_score": 1,
-      "selection_score": 0.83,
-      "matched_comparison_axes": [
-        "heating_method",
-        "safety"
-      ],
-      "search_key": "TOKAIZ パネルヒーター 足元 デスク 省エネ 冷え対策 3面 タイマー付",
-      "model": "TPH-002S / JAN4573606160875",
-      "selected_variant": "スモーキーグレー・本体1台"
-    },
-    {
-      "ref": "p2",
-      "product_id": "AMZ-B0CGT6JYFR",
-      "asin": "B0CGT6JYFR",
-      "amazon_title": "アイリスオーヤマ(IRIS OHYAMA) パネルヒーター 足元ヒーター デスク 5段階温度調節 折り畳み 省エネ オフィス 冷え対策 自動切りタイマー 高温センサー付き デスクパネルヒーター デスク下 机下 幅45x奥行30x高さ48cm APH-16B-P ピンク",
-      "brand": "IRIS OHYAMA",
-      "image_url": "https://m.media-amazon.com/images/I/61rVu--w-TL._AC_SL1000_.jpg",
-      "observed_price": 4200,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [],
-      "search_key": "SOARHOPE 安全スニーカー 安全靴 作業靴 JSAA A種対応 セーフティー",
-      "model": "APH-16B-P",
-      "selected_variant": "アプリコットピンク、本体1台"
-    },
-    {
-      "ref": "p3",
-      "product_id": "AMZ-B0FHVSL13J",
-      "asin": "B0FHVSL13J",
-      "amazon_title": "[山善] パネルヒーター 足元 デスク下 折り畳み式 5段階温度調節 切り忘れ防止タイマー 転倒時自動OFFセンサー 足温器 冷え対策 YPHS-160",
-      "brand": "山善",
-      "image_url": "https://m.media-amazon.com/images/I/61Mh0VsEp9L._AC_SL1500_.jpg",
-      "observed_price": 6580,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [
-        "heating_method"
-      ],
-      "search_key": "INSGEER パネルヒーター・足元ヒーター 電気足温器 足入れ型 速暖 転倒防",
-      "model": "YPHS-160",
-      "selected_variant": "Amazon色欄ピンク、本体1台"
-    },
-    {
-      "ref": "p4",
-      "product_id": "AMZ-B07VXT77G3",
-      "asin": "B07VXT77G3",
-      "amazon_title": "パナソニック デスクヒーター 2段階温度調整 グレー DC-PKD4-H",
-      "brand": "Panasonic",
-      "image_url": "https://m.media-amazon.com/images/I/91vA7bui0GL._AC_SL1500_.jpg",
-      "observed_price": 6278,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [
-        "heating_method"
-      ],
-      "search_key": "HEATFAR 高温版85℃ 足元ヒーター 遠赤外線 デスクヒーター 省エネ 5",
-      "model": "DC-PKD4-H",
-      "selected_variant": "グレー、本体1台"
-    },
-    {
-      "ref": "p5",
-      "product_id": "AMZ-B0CGZQJQJH",
-      "asin": "B0CGZQJQJH",
-      "amazon_title": "TOPLAND パネルヒーター 200W 足元ヒーター 小型 2WAY マグネット スタンド 省電力 温度調節3段階 ホワイト SP-PH23WT",
-      "brand": "TOPLAND",
-      "image_url": "https://m.media-amazon.com/images/I/61QSpa3jWCL._AC_SL1170_.jpg",
-      "observed_price": 6780,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [
-        "heating_method"
-      ],
-      "search_key": "créer アットライズ パネルヒーター 足元ヒーター デスクヒーター ラウ",
-      "model": "SP-PH23WT",
-      "selected_variant": "ホワイト、本体1台"
-    },
-    {
-      "ref": "p6",
-      "product_id": "AMZ-B0BJKD2MBZ",
-      "asin": "B0BJKD2MBZ",
-      "amazon_title": "アピックス デスクパネルヒーター ADH-182 GY",
-      "brand": "ブランド: メトロ",
-      "image_url": "https://m.media-amazon.com/images/I/61LtUZHoSBL._AC_SL1148_.jpg",
-      "observed_price": 13680,
-      "discovery_score": 1,
-      "selection_score": 0.52,
-      "matched_comparison_axes": [],
-      "search_key": "メトロ 木枠フットヒーター 幅83cm×奥行22cm×高さ11cm 2灯",
-      "selected_variant": "GY グレー、本体・固定金具・専用カバー"
-    }
-  ]
+  "slug": "panel-heaters-6-picks"
 }
