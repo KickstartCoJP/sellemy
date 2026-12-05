@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-down-jackets-6-picks-0288b21d16bc4097",
-  "request_sha256": "0288b21d16bc40974ba2365009db36316b4314a60b125a08ea86d94e54987d4b",
-  "image_sha256": "84927e2b51bc2aa9e527f334b88afe9b377de7e3f98dcce4177b90f901b0897a",
-  "width": 1536,
+  "generated_at": "2026-12-05T05:09:47.851035+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T06:06:05.569171+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6b3d9f7ac5bdc55e86f849c8052c3400d48934f2f19f66c76f54514e61922049",
+  "member_binding_revision": 80,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T14-07-05-01a24499-4483-7652-9b1e-a2a469bce140.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 13,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T05:09:47.853038+00:00",
+  "summary": "冬の旅行準備でダウンジャケットを畳み、荷物へのしまい方を考える生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24499-4483-7652-9b1e-a2a469bce140",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 116736,
+    "input_tokens": 121359,
+    "output_tokens": 650,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 122009,
+    "uncached_input_tokens": 4623
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "6b3d9f7ac5bdc55e86f849c8052c3400d48934f2f19f66c76f54514e61922049",
+    "model": "gpt-6-sol",
+    "reason": "女性がダウンジャケットをたたみ、旅行用のスーツケースにしまう場面。手足や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

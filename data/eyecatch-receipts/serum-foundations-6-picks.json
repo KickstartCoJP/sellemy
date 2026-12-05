@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-serum-foundations-6-picks-bc57b606ef0e6f76",
-  "request_sha256": "bc57b606ef0e6f76149edad08bace54e8d3c0a2d20acbb121b045051d790b639",
-  "image_sha256": "0eda5de3465ec0de40fb199f7ac0aee1960f05c93462a3789bdedc05b783f213",
-  "width": 1536,
+  "generated_at": "2026-12-05T05:03:58.925653+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-29T23:06:55.520396+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e593fcad5868889b529e00ee1b3440b53e38b1aedab95980e5b23274089b49f5",
+  "member_binding_revision": 79,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T14-01-04-01a24493-c5c1-7651-9737-7396bcd5cf0b.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 2,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T05:03:58.927446+00:00",
+  "summary": "鏡を見ながら頬にファンデーションをなじませ、ツヤと首元への色のつながりを確かめる場面。PNG形式・1536x1024を確認済み。",
+  "thread_id": "01a24493-c5c1-7651-9737-7396bcd5cf0b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 159104,
+    "input_tokens": 165027,
+    "output_tokens": 740,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 165767,
+    "uncached_input_tokens": 5923
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined_vanity_lifestyle",
+  "visual_qa": {
+    "image_sha256": "e593fcad5868889b529e00ee1b3440b53e38b1aedab95980e5b23274089b49f5",
+    "model": "gpt-6-sol",
+    "reason": "頬にファンデーションを塗る手と腕の形は自然で、明らかな指の過不足や物体の破綻は見られない。記事のテーマにも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

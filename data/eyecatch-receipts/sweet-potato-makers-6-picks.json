@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-sweet-potato-makers-6-picks-06351a47542e5a7b",
-  "request_sha256": "06351a47542e5a7b838b927fe0184b0efd87aecb0595a10370be1d9c132550a6",
-  "image_sha256": "54f073c63e8b13deee5a85eb3a613e649599fdcc8fb50fb761a5def90ab2f5f1",
-  "width": 1536,
+  "generated_at": "2026-12-05T05:01:59.458494+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-24T13:47:26.446847+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "adae5b5bc6a8f148c0b1aee7bcdd78b45f34560fc8c60b89ab04db27caf4d868",
+  "member_binding_revision": 79,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-55-30-01a2448e-a9cd-7de1-bf04-d2605af0678b.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 46,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T05:01:59.459887+00:00",
+  "summary": "IH調理台の鍋にさつまいもを入れ、寸法と設置場所を確かめる生活場面。PNG形式・1536x1024を確認済み。",
+  "thread_id": "01a24493-c5c1-7651-9737-7396bcd5cf0b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 143872,
+    "input_tokens": 155118,
+    "output_tokens": 895,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 156013,
+    "uncached_input_tokens": 11246
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "adae5b5bc6a8f148c0b1aee7bcdd78b45f34560fc8c60b89ab04db27caf4d868",
+    "model": "gpt-6-sol",
+    "reason": "焼き芋鍋にさつまいもを入れる場面で、手指や鍋に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2d2cf9bca8b38ad786c3d5aee73eba50bad196dc1e3dc5cab88a6828a70a83e0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 25916,
+    "member_binding_revision": 4,
+    "output_tokens": 1211,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 328,
+    "reused_product_qa": true,
+    "session_id": "01a24449-6bdd-7493-92f9-f7a4a7b9a9a6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e407bfa9a9bf7dafbee5d287129ee6afb4d8361227b0526d1a278fb196b0db27",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メーカー資料の「OpenMove 骨伝導イヤホン」で製品を識別できる。掲載データには評価4.2、レビュー2,395件があり、定番を探す切り口で紹介できる。USB-C充電ポートとIP55防水もメーカー資料に記載されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メーカー資料の「OpenRun 骨伝導スポーツイヤホン USB-C」でOpenMoveとは別の製品を識別できる。掲載データには評価4.3、レビュー713件があり、定番を探す切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "work_calls",
+            "quote": "簡単に調整できるブームマイク\nBluetooth接続"
+          }
+        ],
+        "reason": "メーカー資料の「OpenComm2 2025 Upgrade ビジネス骨伝導ヘッドセット」で製品を識別できる。ブームマイクとBluetooth接続が仕事の通話という切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "work_calls",
+            "quote": "デュアルマイクシステム\nマルチポイントペアリング"
+          }
+        ],
+        "reason": "メーカー資料の「Shokz OpenRun Air 2 骨伝導イヤホン」で製品を識別できる。デュアルマイクとマルチポイントペアリングが仕事の通話という切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "exercise_use",
+            "quote": "IP68防塵防水と内蔵MP3再生機能\n水中ではBluetooth信号が遮断されるため、MP3モードのみを使用できます。"
+          }
+        ],
+        "reason": "メーカー資料の「OpenSwim Pro 水泳用骨伝導イヤホン」で製品を識別できる。IP68と内蔵MP3再生機能が運動時の利用という切り口に合う。水中ではBluetoothではなくMP3モードを使う制限も明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "exercise_use",
+            "quote": "骨伝導と空気伝導を組み合わせたDualPitchテクノロジー\nIP55防水設計"
+          }
+        ],
+        "reason": "メーカー資料の「OpenRun Pro 2 スポーツ骨伝導イヤホン」で製品を識別できる。骨伝導と空気伝導を組み合わせた方式とIP55防水設計は、運動向け製品として紹介する根拠になる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はそれぞれ異なる製品名で識別でき、骨伝導イヤホンという企画に適合する。各2件の紹介切り口にも、掲載された評価・レビュー数、通話向け機能、運動向け機能から無理なく割り当てられる。重複を示す積極的な根拠はない。記事本文がないため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
