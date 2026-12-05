@@ -1,48 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 411,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 411
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1783
-  },
-  "generated_at": "2026-10-09T16:39:58.160373+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-05T02:46:02.172113+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "328daa55211458bca12f8fd87f3fc9d71a2c4ee8072960b53567dfb698d714b9",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-freestanding-entryway-shoe-racks-71926a08edf30940",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "71926a08edf30940bf7bfb1a5937189e42da74e9044a02da716bce412c45d300",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0cbfd97a3c58003689871e860c11983b7890445b737c016750d5970276950a3c",
+  "member_binding_revision": 53,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 18.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/09/28/rollout-2026-09-28T18-23-07-01a0e753-400f-7742-addc-09e42523b98c.jsonl",
-      "used_percent": 82.0,
+      "remaining_percent": 85.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T11-37-29-01a24410-4fe2-7760-9e0d-9f8622c198ef.jsonl",
+      "used_percent": 15.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
-    "reason": "codex_reserve_threshold",
-    "remaining_percent": 18.0,
-    "roll": null,
-    "selected_route": "openai_api"
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 46,
+    "selected_route": "codex",
+    "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T16:39:58.161066+00:00",
+  "routing_recorded_at": "2026-12-05T02:46:02.174239+00:00",
+  "summary": "狭い玄関で靴をラックに収め、横に置いたブーツとの高さを見比べる一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24413-df15-7d51-be59-d1384cf4187f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 148480,
+    "input_tokens": 154461,
+    "output_tokens": 629,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 155090,
+    "uncached_input_tokens": 5981
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "0cbfd97a3c58003689871e860c11983b7890445b737c016750d5970276950a3c",
+    "model": "gpt-6-sol",
+    "reason": "玄関のシューズラックと靴が明確に写っており、手足やラックに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
