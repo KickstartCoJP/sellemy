@@ -4,169 +4,362 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "shoulder_dimensions",
+      "id": "shoulder_width",
       "keywords": [
-        "ハンガー幅",
-        "肩先厚",
-        "サイズ展開"
+        "肩幅の寸法を基準に選ぶ"
       ],
-      "label": "服に合わせる肩幅と厚み"
+      "label": "肩幅の寸法を基準に選ぶ"
     },
     {
-      "id": "support_structure",
+      "id": "thick_shoulders",
       "keywords": [
-        "湾曲",
-        "肩の傾斜",
-        "襟元形状"
+        "肩先に厚みのあるものを選ぶ"
       ],
-      "label": "肩から襟を支える形状"
+      "label": "肩先に厚みのあるものを選ぶ"
     },
     {
-      "id": "hanging_features",
+      "id": "suit_set",
       "keywords": [
-        "バー",
-        "クリップ",
-        "フック",
-        "本体厚み"
+        "上着とパンツを一緒に掛ける"
       ],
-      "label": "掛ける衣類と収納条件"
+      "label": "上着とパンツを一緒に掛ける"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/structured-jacket-coat-hangers/structured-jacket-coat-hangers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "d2b803562bee57d39a74aae19b516ecd670557495266ba1958b80512269933ef",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23471,
+      "member_binding_revision": 4,
+      "output_tokens": 956,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 103,
+      "session_id": "01a24430-9622-74f3-bc7f-66486f24efe7",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "shoulder_width",
+              "quote": "サイズ:幅38.0×肩先厚3.0cm(1本)"
+            }
+          ],
+          "reason": "MAWAの38Lボディフォーム。幅38cmと肩先厚3cmが明記され、肩幅を基準に選ぶ切り口で紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "shoulder_width",
+              "quote": "【Product Size】Width 41.5 cm × Height 24.0 cm × Thickness 6.5 cm"
+            }
+          ],
+          "reason": "東京ハンガーのNo.880 M。ジャケット用で幅41.5cmと明記され、肩幅を基準に選ぶ切り口に合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "thick_shoulders",
+              "quote": "Size: Approx. 17.7 x 2.6 x 11.8 inches (45 x 6.5 x 30 cm)"
+            }
+          ],
+          "reason": "サワフジのNNC-44。コート・革ジャン用のハンガーで、厚さ約6.5cmという寸法があり、肩先の厚みを重視する切り口で紹介できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "thick_shoulders",
+              "quote": "【Ideal for suits and jackets】With sufficient thickness at the shoulder tips"
+            },
+            {
+              "axis_id": "thick_shoulders",
+              "quote": "[Size] Approx. Width 17.5 x Height 9.1 x Thickness 2.2 inches (44.5 x 23 x 5.5 cm)"
+            }
+          ],
+          "reason": "TITIROBAの木製スーツ・コート用ハンガー。肩先の厚みと約5.5cmの寸法が掲載され、指定の切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "suit_set",
+              "quote": "Rotating Slacks Bar"
+            }
+          ],
+          "reason": "シンコハンガーのS&Fジャケット回転式40。スラックス用の回転バーが明記され、上着とパンツを一緒に掛ける切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "suit_set",
+              "quote": "A bar is attached to the bottom of the hanger, making it suitable for pants, towels, and more"
+            }
+          ],
+          "reason": "Amber Homeの木製スーツ用ハンガー。ジャケットとパンツを対象とし、下部のバーにパンツを掛けられると明記されている。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも上着用ハンガーとして識別でき、各紹介切り口に2商品ずつ適合する。提示された商品名と掲載情報から、同一商品の色・数量・包装違いと判断できる組み合わせはない。各商品の用途や構造を根拠に紹介できる。記事本文は未提出のため、記事固有の項目は判定対象外としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "HAIPAIONE 木製スーツハンガー6本 幅45cm・肩厚5.5cm",
-      "asin": "B0H8D8KWG7",
-      "brand": "HAIPAIONE",
+      "amazon_title": "MAWA No-Slip Hangers, 10.2 gal (38 L), Body Foam, Width 15.0 inches (38 cm)",
+      "asin": "B01B1OA4CW",
+      "brand": "MAWA",
+      "discovery_axis_id": "shoulder_width",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71j73X2gZ5L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "hanging_features"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51wGvHKyf-L._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H8D8KWG7",
+      "product_id": "AMZ-B01B1OA4CW",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p1",
-      "search_key": "木製ハンガー スーツ 6本組 肩幅広め 型崩れ防止 高級天然木",
-      "selection_score": 0.48,
-      "model": "HAIPAIONE 木製スーツハンガー",
-      "selected_variant": {
-        "colour": "天然木色ブラウン",
-        "pack": "6本",
-        "size": "幅45cm、肩厚5.5cm",
-        "material": "天然木、具体樹種未確認"
-      }
+      "review_count": 188,
+      "search_key": "MAWA No-Slip Hangers, 10.2 gal (38 L)",
+      "selection_reason": "幅38cm、肩先厚約3cmのボディフォーム、10本組",
+      "sources": [
+        {
+          "brand": "MAWA",
+          "excerpt": "MAWA No-Slip Hangers, 10.2 gal (38 L), Body Foam, Width 15.0 inches (38 cm)\nAbout this item Size: Width 15.0 x Shoulder 1.2 inches (38.0 x 3.0 cm) (1 piece) Weight: Approx. 3.7 oz (105 g) (1 piece) Material: Body: Steel (special PVC coating), Steel (nickel plated) Country of Origin: Germany Set Contents: Set of 10 › See more product details\nColor white Brand MAWA Material Body: Steel (special vinyl chloride coating), Steel (nickel plated) Product Dimensions 38W x 20.5H cm Special Feature Anti-Slip, Ergonomic, Lightweight, Space Saving",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "MAWA No-Slip Hangers, 10.2 gal (38 L), Body Foam, Width 15.0 inches (38 cm)",
+          "url": "https://www.amazon.co.jp/dp/B01B1OA4CW?th=1",
+          "verified": true
+        },
+        {
+          "brand": "MAWA",
+          "excerpt": "MAWA すべり落ちない ハンガー 38L ボディフォーム 幅38cm レディース ホワイト 10本組 ドイツ製 10年保証\nこの商品について\nサイズ:幅38.0×肩先厚3.0cm(1本)\n重量:約105g(1本)\n材質:本体/スチール(特殊塩化ビニールコーティング加工)、スチール(ニッケルメッキ)\n原産国:ドイツ\nセット内容:10本組 › もっと見る\n色 ホワイト\nブランド MAWA\n材質 本体/スチール(特殊塩化ビニールコーティング加工)、スチール(ニッケルメッキ)\n商品の寸法 38幅 x 20.5高さ cm\n特徴 エルゴノミク, 省スペース, 軽量, 防滑\nMAWAのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "MAWA すべり落ちない ハンガー 38L ボディフォーム 幅38cm レディース ホワイト 10本組 ドイツ製 10年保証",
+          "url": "https://www.amazon.co.jp/dp/B01B1OA4CW",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "HaLotus 木製ハンガー6本 幅45×高さ25cmのブラウン",
-      "asin": "B0H97XB5B3",
-      "brand": "HaLotus",
+      "amazon_title": "TOKYOHANGER Suit Hangers, Jacket Hangers, Reliable Made in Japan, Convenient, Anti-slip, Prevents Deformation, Premium Tailoring, Durable Construction, No. 880 M (Width 16.3 inches (41.5 cm), Set of 5",
+      "asin": "B07JJLY8RN",
+      "brand": "東京ハンガー",
+      "discovery_axis_id": "shoulder_width",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61XI6sJlbLL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61aARHaz5rL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H97XB5B3",
+      "product_id": "AMZ-B07JJLY8RN",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p2",
-      "search_key": "高級木製ハンガー スーツ・コート用 肩厚立体構造 型崩れ防止 3",
-      "selection_score": 0.3,
-      "model": "HaLotus 木製ハンガー",
-      "selected_variant": {
-        "colour": "ブラウン",
-        "pack": "6本",
-        "size": "幅45×高さ25cm、最薄部約2.5cmという記載",
-        "material": "天然木、樹種未確認"
-      }
+      "review_count": 675,
+      "search_key": "東京ハンガー TOKYOHANGER Suit Hangers, Jacket",
+      "selection_reason": "幅41.5cmのジャケット用No.880 M、5本組",
+      "sources": [
+        {
+          "brand": "東京ハンガー",
+          "excerpt": "TOKYOHANGER Suit Hangers, Jacket Hangers, Reliable Made in Japan, Convenient, Anti-slip, Prevents Deformation, Premium Tailoring, Durable Construction, No. 880 M (Width 16.3 inches (41.5 cm), Set of 5\nAbout this item 【Product Features】This is a standard hanger made from polypropylene material Designed to fit neatly in suits and jackets without losing their shape There are many items with a slacks stop, but it keeps the slacks in place without pressing them tightly and without falling off, just the right amount of snapping It has just the right amount of thickness, is sturdy, and does not lose its shape Product Description: This is a long-selling plastic hanger for shops Designed through multiple meetings with a renowned apparel manufacturer, this hanger is a professional-grade solution that prevents clothes from losing their shape 【Product Size】Width 41.5 cm × Height 24.0 cm × Thickness 6.5 cm 【Size Target Guide】Men's M size and women's L size clothing are best suited for our M size hanger For men's L size and women's LL size clothing, the L size hanger of this product is optimal 【用途】Suits, jackets, trousers, skirts, knit products, dresses, uniforms, etc Material: Polypropylene, Hook: Chrome-plated › See more product details\nColor 5 Black Brand Tokyo hanger Material Polypropylene (PP) Product Dimensions 41.5W x 24H cm Special Feature Anti-Slip, Space Saving",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TOKYOHANGER Suit Hangers, Jacket Hangers, Reliable Made in Japan, Convenient, Anti-slip, Prevents Deformation, Premium Tailoring, Durable Construction, No. 880 M (Width 16.3 inches (41.5 cm), Set of 5",
+          "url": "https://www.amazon.co.jp/dp/B07JJLY8RN?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "サワフジ NNC-44 ブラックの樹脂製コートハンガー2本",
-      "asin": "B0GYRHF71H",
+      "amazon_title": "Sawafuji NNC-44 Coat Hanger for Coat Leather Jackets, Black, Shoulder",
+      "asin": "B00PGGMYQ6",
       "brand": "サワフジ",
+      "discovery_axis_id": "thick_shoulders",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/513B+kgWzsL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51h8PYih0vL._AC_SL1441_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GYRHF71H",
+      "product_id": "AMZ-B00PGGMYQ6",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p3",
-      "search_key": "サワフジ コートハンガー コート革ジャン専用ハンガー ブラック",
-      "selection_score": 0.3,
-      "model": "サワフジ NNC-44",
-      "selected_variant": {
-        "colour": "ブラック",
-        "pack": "2本",
-        "material": "本体PP、フックスチール",
-        "size": "詳細44×24×厚6.5cm、タイトル肩厚68mmと不一致",
-        "weight": "1本約210g"
-      }
+      "review_count": 483,
+      "search_key": "サワフジ Sawafuji NNC-44 Coat Hanger for",
+      "selection_reason": "コート・革ジャン用の厚みがあるポリプロピレン製ハンガー",
+      "sources": [
+        {
+          "brand": "サワフジ",
+          "excerpt": "Sawafuji NNC-44 Coat Hanger for Coat Leather Jackets, Black, Shoulder\nAbout this item Size: Approx. 17.7 x 2.6 x 11.8 inches (45 x 6.5 x 30 cm) Product Weight: Approx. 0.4 lbs (0.21 kg) Material: Polypropylene Made in Japan › See more product details\nColor Black Brand サワフジ Material Polypropylene (PP) Product Dimensions 45W x 30H cm Special Feature Extra Thick Hangers",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Sawafuji NNC-44 Coat Hanger for Coat Leather Jackets, Black, Shoulder",
+          "url": "https://www.amazon.co.jp/dp/B00PGGMYQ6?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Kumori 天然木スーツハンガー6本 イジュ材・ナチュラル",
-      "asin": "B0GY51WBN2",
-      "brand": "Kumori",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/617jwlTeu3L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0GY51WBN2",
-      "ref": "p4",
-      "search_key": "クモリ(Kumori) スーツハンガー 天然木×肩幅ワイド かた",
-      "selection_score": 0.3,
-      "model": "Kumori 天然木スーツハンガー",
-      "selected_variant": {
-        "colour": "ナチュラル",
-        "pack": "6本",
-        "material": "イジュ材",
-        "size": "幅44.5×高さ23×肩厚5.5cm"
-      }
-    },
-    {
-      "amazon_title": "シンコハンガー ザ・ビギー46 肩幅46cm・厚さ9cmの1本",
-      "asin": "B005R2CQYY",
-      "brand": "シンコハンガー",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51buSziuAGL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B005R2CQYY",
-      "ref": "p5",
-      "search_key": "クモリ(Kumori) スーツハンガー 天然木×肩幅ワイド かた",
-      "selection_score": 0.3,
-      "model": "シンコハンガー ザ・ビギー46",
-      "selected_variant": {
-        "colour": "ブラック",
-        "pack": "1本",
-        "material": "本体PP、ストップバーHIPS/ラバー加工",
-        "size": "肩幅46×厚9×高さ29cm",
-        "weight": "約322g"
-      }
-    },
-    {
-      "amazon_title": "TITIROBA 木製ハンガー4本 スモークブラウン・幅44.5cm",
-      "asin": "B09Q34Y5J1",
+      "amazon_title": "TITIROBA Wooden Hanger, Suit Coat with Over 5 Million Annual Sales, 5.5 Million Units Per Year, Prevents Sliding",
+      "asin": "B09Q35L1D8",
       "brand": "TITIROBA",
+      "discovery_axis_id": "thick_shoulders",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71wJgAIL3KL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71S+OJIYakL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B09Q34Y5J1",
+      "product_id": "AMZ-B09Q35L1D8",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 386,
+      "search_key": "TITIROBA Wooden Hanger, Suit Coat with Ov",
+      "selection_reason": "肩先の厚み約5.5cmの木製ハンガー",
+      "sources": [
+        {
+          "brand": "TITIROBA",
+          "excerpt": "TITIROBA Wooden Hanger, Suit Coat with Over 5 Million Annual Sales, 5.5 Million Units Per Year, Prevents Sliding\nAbout this item 【Wooden Hanger】With the natural wood grain characteristic of natural wood, this wooden hanger blends seamlessly with your interior It has a luxurious and heavy feel, so you can enjoy storing your suits and other items in style 【Ideal for suits and jackets】With sufficient thickness at the shoulder tips, it supports clothing firmly without digging into the shoulder parts of suits and jackets 【Shape retention】The three-dimensional structure designed to match the lines of your body also fits the lines of your clothing 【Anti-slip Bar・Rotating Hook】The bar has anti-slip treatment, so pants won't slip off even when hung on it The hook swivels so you can hang it without worrying about the orientation 【Hanger】[Number of Pieces] 4 pieces [Size] Approx. Width 17.5 x Height 9.1 x Thickness 2.2 inches (44.5 x 23 x 5.5 cm) [Weight] Approx. 7.8 oz (220 g)【Note】Due to natural wood, there may be slight individual differences in wood grain, color, size, weight, and small scratches Please note › See more product details\nColor mars brown Brand TITIROBA Material Alloy Steel, Wood Product Dimensions 44.5W x 23H cm Special Feature Ergonomic, Heavy Duty, Rotatable",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TITIROBA Wooden Hanger, Suit Coat with Over 5 Million Annual Sales, 5.5 Million Units Per Year, Prevents Sliding",
+          "url": "https://www.amazon.co.jp/dp/B09Q35L1D8?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Shinkohanger (Shinkohanger) Suit Hanger S&F Jacket Rotating Type 40 Black Made in Japan Jacket Coat School Uniform Uniform 360 Degree Rotating Hook International Patent Rotating Slacks Bar Ladies",
+      "asin": "B001JLRIH2",
+      "brand": "シンコハンガー",
+      "discovery_axis_id": "suit_set",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/713Rzkw2a5L._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B001JLRIH2",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 161,
+      "search_key": "シンコハンガー Shinkohanger (Shinkohanger) Suit",
+      "selection_reason": "幅40cm、スラックス用の回転バー付き",
+      "sources": [
+        {
+          "brand": "シンコハンガー",
+          "excerpt": "Shinkohanger (Shinkohanger) Suit Hanger S&F Jacket Rotating Type 40 Black Made in Japan Jacket Coat School Uniform Uniform 360 Degree Rotating Hook International Patent Rotating Slacks Bar Ladies\nAbout this item Size: Approx. 15.7 inches (40 cm) shoulder width x 2 inches (5 cm) thickness x 10.2 inches (26 cm) height Product Weight: Approx. 5.5 oz (155 g) Materials: Main Body, Rotating Link: Polypropylene, Bar Receiver: ABS resin, Hook: Iron, Chrome plating, Rotating Stop Bar: Recycled Styrofoam resin, Rubber processing, Anti-Slip: Modified Synthetic Rubber Made in Japan › See more product details\nColor Black Brand シンコハンガー株式会社 Material Polypropylene (PP) Product Dimensions 40W x 26H cm Special Feature Book",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Shinkohanger (Shinkohanger) Suit Hanger S&F Jacket Rotating Type 40 Black Made in Japan Jacket Coat School Uniform Uniform 360 Degree Rotating Hook International Patent Rotating Slacks Bar Ladies",
+          "url": "https://www.amazon.co.jp/dp/B001JLRIH2?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Amber Home 6 Pcs Wooden Suit Hangers for Men with Swivel Hook for Jackets, Shirts, Trousers, Pants, Anti-slip, Anti-deformation, Wrinkle, Rustproof, 17.7 inches (45 cm) Wide, Dark Brown, Walnut",
+      "asin": "B0CXXN5PWS",
+      "brand": "Amber Home",
+      "discovery_axis_id": "suit_set",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61fwBSV4UWL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0CXXN5PWS",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "クモリ(Kumori) スーツハンガー 天然木×肩幅ワイド かた",
-      "selection_score": 0.3,
-      "model": "TITIROBA 木製ハンガー",
-      "selected_variant": {
-        "colour": "スモークブラウン",
-        "pack": "4本",
-        "material": "天然木、金属フック",
-        "size": "幅44.5×高さ23×厚5.5cm",
-        "weight": "1本約220g"
-      }
+      "review_count": 126,
+      "search_key": "Amber Home 6 Pcs Wooden Suit Hangers for Me",
+      "selection_reason": "木製ジャケット用、パンツを掛けるバー付き",
+      "sources": [
+        {
+          "brand": "Amber Home",
+          "excerpt": "Amber Home 6 Pcs Wooden Suit Hangers for Men with Swivel Hook for Jackets, Shirts, Trousers, Pants, Anti-slip, Anti-deformation, Wrinkle, Rustproof, 17.7 inches (45 cm) Wide, Dark Brown, Walnut\nAbout this item 【Product Description】: Material: High-quality natural wood + steel. Size: Approx. 17.7 x 9.4 inches (45 x 24 cm). Thickness: 2.3 inches (5.8 cm). Weight: 1 piece/approx. 8.2 oz (232 g). Quantity: Set of 6 pieces 【Natural and Artificial】: A hanger made from high-quality natural wood and sturdy steel. By adding modern technology to the beauty of nature, the two kinds of beauty are perfectly harmonized, further enhancing the beauty of your clothes 【Exceptionally Practical】: Rotating Hook: Can rotate 360 degrees, allowing you to freely adjust the angle. A bar is attached to the bottom of the hanger, making it suitable for pants, towels, and more 【Based on Ergonomics】: The design, which matches the width of your shoulders, ensures that the clothes hanger leaves no marks on the clothing, is less prone to deforming, and neatly stores your clothes without distortion 【注意】: This product should be kept out of high temperature and humidity environments as much as possible. Please note this in advance › See more product details\nColor dark brown Brand Amber Home Material Wood Product Dimensions 45W x 24H cm Special Feature Anti-Slip, Rotatable",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Amber Home 6 Pcs Wooden Suit Hangers for Men with Swivel Hook for Jackets, Shirts, Trousers, Pants, Anti-slip, Anti-deformation, Wrinkle, Rustproof, 17.7 inches (45 cm) Wide, Dark Brown, Walnut",
+          "url": "https://www.amazon.co.jp/dp/B0CXXN5PWS?th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "hanging_features"
-    ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "shoulder_width",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B01B1OA4CW",
+            "reason": "幅38cm、肩先厚約3cmのボディフォーム、10本組"
+          },
+          {
+            "anchor": null,
+            "asin": "B07JJLY8RN",
+            "reason": "幅41.5cmのジャケット用No.880 M、5本組"
+          }
+        ]
+      },
+      {
+        "axis_id": "thick_shoulders",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B00PGGMYQ6",
+            "reason": "コート・革ジャン用の厚みがあるポリプロピレン製ハンガー"
+          },
+          {
+            "anchor": null,
+            "asin": "B09Q35L1D8",
+            "reason": "肩先の厚み約5.5cmの木製ハンガー"
+          }
+        ]
+      },
+      {
+        "axis_id": "suit_set",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B001JLRIH2",
+            "reason": "幅40cm、スラックス用の回転バー付き"
+          },
+          {
+            "anchor": null,
+            "asin": "B0CXXN5PWS",
+            "reason": "木製ジャケット用、パンツを掛けるバー付き"
+          }
+        ]
+      }
+    ]
   },
   "slug": "structured-jacket-coat-hangers"
 }
