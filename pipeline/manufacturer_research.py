@@ -58,12 +58,13 @@ def _search_urls(products):
     return found
 
 
-def research_selected(products, *, cache_only=False, prefer_official=False):
+def research_selected(products, *, cache_only=False, prefer_official=False, exact_identity=False):
     if cache_only or not products:
         return products
     needs = [p for p in products[:30] if not any(
         isinstance(s,dict) and s.get('verified') is True and str(s.get('excerpt') or '').strip()
         and s.get('source_type') == 'manufacturer_official'
+        and (not exact_identity or s.get('exact_product_match') is True)
         for s in p.get('sources',[]))]
     if not needs:
         return products
@@ -71,7 +72,7 @@ def research_selected(products, *, cache_only=False, prefer_official=False):
     def fetch(product):
         for url in candidates.get(product.get('asin'),[]):
             try:
-                source = fetch_manufacturer_source(url,product)
+                source = fetch_manufacturer_source(url,product,exact_identity=True) if exact_identity else fetch_manufacturer_source(url,product)
             except Exception:
                 source = None
             if source and source.get('verified') is True:

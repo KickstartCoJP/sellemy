@@ -179,7 +179,7 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
     try:
         topic, products, probes = select_viable_topic(
             [candidate], feedback, cache_only=cache_only,
-            regenerate_after_supplied=False)
+            regenerate_after_supplied=False,fresh_review_policy=True)
     except Exception as exc:
         _append_jsonl(STATE_ROOT / 'fresh-topic-attempts.jsonl', {
             'at': utcnow().isoformat(), 'slug': candidate['slug'],

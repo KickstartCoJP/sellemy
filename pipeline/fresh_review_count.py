@@ -1,0 +1,111 @@
+"""Fresh Growth only: relax review counts without relaxing rated-product quality."""
+from __future__ import annotations
+
+from candidate_first import POOL_LIMIT, _rank
+from urllib.parse import urlsplit
+from datetime import datetime, timezone
+
+POLICY = 'fresh_review_count_v1'
+TIERS = (100, 50, 20, 5, 0)
+
+
+def eligible_rating(row, minimum):
+    count, rating = row.get('review_count'), row.get('rating')
+    return (type(count) is int and count > 0 and count >= minimum
+            and type(rating) in (int, float) and 4.0 <= rating <= 5.0)
+
+
+def possible_unrated(row):
+    count = row.get('review_count')
+    return (count is None or type(count) is int and count == 0) and row.get('rating') is None
+
+
+def official_confirmed(product):
+    return any(s.get('verified') is True and s.get('source_type') == 'manufacturer_official'
+               and s.get('exact_product_match') is True
+               and urlsplit(str(s.get('url') or '')).scheme == 'https'
+               and str(s.get('excerpt') or '').strip()
+               for s in product.get('sources', []) if isinstance(s, dict))
+
+
+def eligible_prior(product):
+    return eligible_rating(product, 0) or (
+        type(product.get('review_count')) is int and product['review_count'] == 0
+        and possible_unrated(product) and official_confirmed(product))
+
+
+class FreshReviewPool:
+    """Reuse one query snapshot and verified candidates; relax only on shortage."""
+    def __init__(self, topic, *, search, verify, verify_unrated, dedupe, exclude=(), prior=None):
+        self.topic = topic
+        self.verify = verify
+        self.verify_unrated = verify_unrated
+        self.dedupe = dedupe
+        self.excluded = set(exclude)
+        self.pool = [p for p in prior or [] if p['asin'] not in self.excluded and eligible_prior(p)]
+        self.pool = self.dedupe(self.pool)[0][:POOL_LIMIT]
+        self.examined = {p['asin'] for p in self.pool} | self.excluded
+        self.raw = {}
+        self.trace = {'method':'candidate_first_v1','review_count_policy':POLICY,
+                      'attempts':[], 'review_count_tiers':[]}
+        qs = list(dict.fromkeys([topic['product_theme'].strip(), *topic.get('discovery_queries', [])]))[:3]
+        self.search = search
+        self.queries = qs
+        self.searched = False
+
+    def _search(self):
+        if self.searched:
+            return
+        for q in self.queries:
+            rows = self.search({**self.topic,'query':q,'_raw_only':True,
+                                '_fresh_review_candidates':True,
+                                '_exclude_asins':sorted(self.examined),'_max_products':POOL_LIMIT},
+                               cache_only=False)
+            observed_at = datetime.now(timezone.utc).isoformat()
+            for p in rows:
+                if type(p.get('observed_price')) is int and p['observed_price']>0:
+                    p={**p,'candidate_price_observed_at':observed_at,'candidate_price_source':'amazon_jp_listing'}
+                # Preserve the best actual rated observation, not a missing one.
+                if p['asin'] not in self.raw or _rank(p) < _rank(self.raw[p['asin']]):
+                    self.raw[p['asin']] = p
+            self.trace['attempts'].append({'query':q,'raw_candidate_count':len(rows)})
+        self.searched = True
+
+    def fill(self):
+        if len(self.pool) >= 6:
+            self.trace['complete'] = True
+            return self.pool
+        self._search()
+        for minimum in TIERS:
+            before = len(self.pool)
+            for candidate in sorted(self.raw.values(), key=_rank):
+                if len(self.pool) >= (POOL_LIMIT if minimum == 100 else 6):
+                    break
+                asin = candidate['asin']
+                if asin in self.examined:
+                    continue
+                rated = eligible_rating(candidate, minimum)
+                unrated = minimum == 0 and possible_unrated(candidate)
+                if not (rated or unrated):
+                    continue
+                self.examined.add(asin)
+                # Skip known content duplicates before expensive external work.
+                if len(self.dedupe([*self.pool,candidate])[0]) != len(self.pool)+1:
+                    continue
+                product = self.verify(candidate,cache_only=False) if rated else self.verify_unrated(candidate)
+                if not product or not eligible_prior(product):
+                    continue
+                if len(self.dedupe([*self.pool,product])[0]) != len(self.pool)+1:
+                    continue
+                self.pool.append(product)
+            self.trace['review_count_tiers'].append({'minimum':minimum,'added':len(self.pool)-before,
+                                                    'candidate_count':len(self.pool)})
+            if len(self.pool) >= 6:
+                break
+        self.trace['complete'] = len(self.pool) >= 6
+        return self.pool
+
+    def reject(self, asins):
+        self.examined.update(asins)
+        self.pool = [p for p in self.pool if p['asin'] not in asins]
+        return self.fill()
