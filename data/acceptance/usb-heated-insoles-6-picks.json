@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c2456e81068a8bad744c4424c1233ab756457caf7015c9c7ca1bf00429afefcd",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21262,
+    "member_binding_revision": 4,
+    "output_tokens": 1401,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 372,
+    "reused_product_qa": true,
+    "session_id": "01a245b9-19ce-7a52-8e38-9daf372c00a9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7b85ac51feddb2f2958b0b5f198c52b62df5b4b06dbc447c79fd24e9687fa792",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": true,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate_power",
+            "quote": "立体形状の中敷き。LはEU42～43。別売C-Pack対応。"
+          }
+        ],
+        "reason": "Therm-ic Heat 3DのLサイズの電熱中敷き。メーカー資料の「LはEU42～43。別売C-Pack対応」により、靴の中敷きを使い、電池を別に用意する選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate_power",
+            "quote": "型番1065、トゥキャップ型のつま先の上下の発熱。同商品は電池別売。"
+          }
+        ],
+        "reason": "LENZ Heat Sock 4.1 Toe Cap、型番1065の電熱ソックス。メーカー資料に「同商品は電池別売」とあり、p1とは商品形態も異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sock_controls",
+            "quote": "側面のヒートスイッチで強・中・弱を切り替える。付属品は専用バッテリー2個・充電アダプター。"
+          }
+        ],
+        "reason": "クマガイ電工SHS-04-SMの電熱ソックス。メーカー資料が側面スイッチによる強・中・弱の切り替えと電池の付属を明示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sock_controls",
+            "quote": "MHSKF01は足裏に発熱部。温度は弱・中・強の3段階。"
+          }
+        ],
+        "reason": "めちゃヒートMHSKF01GYの電熱ソックス単品。メーカー資料で3段階の温度設定、掲載情報で専用電池の別売を確認できる。操作部の位置は提示された資料からは断定できない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "app_controls",
+            "quote": "B0FPFPYR7G 販売ページ掲載の説明：各6000mAhの充電池2個。使わないときはバッテリーからケーブルを抜く。 同ページの操作画像はアプリでの温度調整を案内。"
+          }
+        ],
+        "reason": "KLIFEの対象ASINの電熱ソックス。対象販売ページの説明にアプリでの温度調整、足長23～27cm、電池収納ポケットが示され、スマホ操作の選択肢として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "app_controls",
+            "quote": "B0CJJMKVPM 販売ページ掲載の説明：左右一つずつの6000mAh専用電池。使わないときはバッテリーからケーブルを抜く。 同ページの操作画像はアプリからの温度調整を案内。"
+          }
+        ],
+        "reason": "AGGOZ RP2の電熱ソックス。対象販売ページの説明にアプリでの温度調整と左右の専用電池が示される。p5とは掲載画像上の靴下の意匠と電池の外形も異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6商品は電熱インソール1点と電熱ソックス5点として識別でき、各2商品を割り当てた紹介切り口に沿って紹介できる。p5とp6は電池容量やアプリ操作が共通するが、掲載画像には靴下と電池の形状の違いが示されており、同一本体と判断する根拠はない。p4の操作部の位置など、明示されていない仕様は記事で断定しないこと。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
