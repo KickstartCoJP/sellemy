@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ab9e3247ea2c934be6d067eff49e857844c885b72f1255d7fa832bc4190e98a9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 33319,
+    "member_binding_revision": 4,
+    "output_tokens": 1231,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 281,
+    "reused_product_qa": true,
+    "session_id": "01a2441c-6e72-76b1-a411-0dc6025fa2a4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4d0082176be1f04b990f12a68b6a199b4103968912cb28c777322efe49219f4f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "エレコム モバイルバッテリー 大容量 10000mAh 15W 2台同時充電 出力2ポート (Type-C/USB-A) 入力(Type-C)"
+          }
+        ],
+        "reason": "掲載名でEC-C05BKと識別できる10000mAhのモバイルバッテリー。USB-CとUSB-Aの出力を備え、定番の10000mAhという切り口に沿って紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "USB-Cポート×2、USB-Aポート×1の合計3つの充電口を搭載。"
+          }
+        ],
+        "reason": "SMARTCOBY Pro SLIMと識別できる10000mAhのモバイルバッテリー。メーカー資料にも端子構成が示され、定番の10000mAhという切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a",
+            "quote": "エレコム モバイルバッテリー 10000mAh 大容量 急速充電 軽量 小型 残量表示 LEDパネル 22.5W PD対応 PPS対応 USB-C USB-A 2ポート パススルー充電 PSE認証 iPhone iPad しろちゃん EC-C65LWF"
+          }
+        ],
+        "reason": "掲載名でEC-C65LWFと識別できるモバイルバッテリー。USB-A出力とLED残量表示を紹介でき、p1とは型番が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a",
+            "quote": "USB-C×2ポート・USB-A×1ポートの3ポートを搭載。"
+          }
+        ],
+        "reason": "UGREENの20000mAh・100Wモデルとして識別できるモバイルバッテリー。メーカー資料がUSB-A出力を明示しており、この切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c",
+            "quote": "USB-C端子一体型のため、ケーブルレスで充電可能。"
+          }
+        ],
+        "reason": "メーカー資料でグリーンの型番A1653061を識別できる5000mAhモデル。本体一体型のUSB-C端子でつなぐ切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c",
+            "quote": "Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) ブラック"
+          }
+        ],
+        "reason": "Anker Power Bankの20000mAh・87W・USB-Cケーブル内蔵モデルとして識別できる。本体一体型プラグのp5とは接続方式と容量が異なり、USB-Cを本体からつなぐ切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもモバイルバッテリーで、掲載名と取得済み資料から個別に識別できる。各紹介切り口に2件ずつ適合し、容量、端子構成、USB-C端子・ケーブルの内蔵方式など、読者に伝えられる事実がある。p1とp3は型番が異なり、p5とp6は容量と接続方式が異なる。記事は未提出のため、本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
