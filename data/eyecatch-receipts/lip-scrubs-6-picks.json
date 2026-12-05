@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-lip-scrubs-6-picks-02ff7f18a167074d",
-  "request_sha256": "02ff7f18a167074d527581e422e6fad20f956fb2b6c384a6fb785e77cfd9420d",
-  "image_sha256": "fc03b10f68cc8f1ac2c5a679d338330903a3932ae43c54df3d46b6d585a3ea78",
-  "width": 1536,
+  "generated_at": "2026-12-05T02:38:10.341106+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T11:27:36.072592+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8be87f72b7ae9549e71f127931b7dfdac5f12846b963f66edd673261974dde1a",
+  "member_binding_revision": 52,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T11-36-44-01a2440f-a0d5-7290-8015-5767bfb02866.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 72,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T02:38:10.343547+00:00",
+  "summary": "口紅を塗る前にリップスクラブを使う、落ち着いた洗面台の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a243f0-1cd4-7f23-bf53-57979afb8b91",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 118912,
+    "input_tokens": 149888,
+    "output_tokens": 715,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 150603,
+    "uncached_input_tokens": 30976
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity skincare",
+  "visual_qa": {
+    "image_sha256": "8be87f72b7ae9549e71f127931b7dfdac5f12846b963f66edd673261974dde1a",
+    "model": "gpt-6-sol",
+    "reason": "唇にスクラブを塗る場面で、見えている手指や鏡・容器に明らかな形状の破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
