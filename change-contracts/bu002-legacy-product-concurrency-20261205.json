@@ -18,7 +18,8 @@
   ],
   "preserved_rules": [
     "Only due ACTIVE legacy_repair same-URL jobs already in Product run in parallel. Preserve the existing independent Product, Writer, review, image, and publish gates, provider routing, priorities and failure/cooldown. No added queue, actor or runtime.",
-    "Only existing per-job files are written, global NG registry updates are serialized, and child processes are killed when coordinator stops."
+    "Only existing per-job files are written, global NG registry updates are serialized, and child processes are killed when coordinator stops.",
+    "On timeout, kill the isolated role process group even if its leader has already exited; children may still hold pipes."
   ],
   "acceptance_tests": [
     "tests/test_legacy_product_concurrency.py"

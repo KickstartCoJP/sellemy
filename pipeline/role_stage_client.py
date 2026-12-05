@@ -29,8 +29,8 @@ def _start(role, slug, cache_only):
                             start_new_session=True)
 
 
-def _stop(process):
-    if process.poll() is None:
+def _stop(process, *, force=False):
+    if force or process.poll() is None:
         try:
             os.killpg(process.pid, signal.SIGKILL)
         except ProcessLookupError:
@@ -42,7 +42,9 @@ def _collect(process, role, request):
         stdout, _stderr = process.communicate(
             input=json.dumps(request or {}, ensure_ascii=False), timeout=900)
     except subprocess.TimeoutExpired as exc:
-        _stop(process)
+        # The role leader may already have exited while its children still own
+        # the pipes. Kill the entire isolated group on timeout, as before.
+        _stop(process, force=True)
         process.communicate()
         raise RoleStageFailure(f'{role} exceeded its 15-minute limit') from exc
     except BaseException:
@@ -99,8 +101,10 @@ def execute_product_batch(primary, secondary, *, cache_only=False):
             except (RoleStageFailure, OSError) as exc:
                 results[slug] = exc
     except BaseException:
-        for process in processes.values():
-            _stop(process)
+        for slug, process in processes.items():
+            future = futures.get(slug)
+            if future is None or not future.done():
+                _stop(process, force=True)
         raise
     finally:
         workers.shutdown(wait=True)

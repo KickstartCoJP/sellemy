@@ -139,3 +139,17 @@ def test_real_scheduler_pins_three_distinct_eligible_legacy_jobs_only(tmp_path):
     assert all(p['updated_at'] for p in production['legacy_product_batch'])
     assert 'legacy_product_batch' not in queue('publication',True)
     assert 'legacy_product_batch' not in queue('production',False)
+
+
+def test_timeout_kills_descendants_even_when_leader_has_exited():
+    from unittest.mock import MagicMock
+    import signal
+    import pytest
+    process=MagicMock()
+    process.pid=123456
+    process.poll.return_value=1
+    process.communicate.side_effect=[subprocess.TimeoutExpired('product',900), ('','')]
+    with patch.object(client.os,'killpg') as kill:
+        with pytest.raises(client.RoleStageFailure,match='15-minute limit'):
+            client._collect(process,'product',{})
+    kill.assert_called_once_with(123456,signal.SIGKILL)
