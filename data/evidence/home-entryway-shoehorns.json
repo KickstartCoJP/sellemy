@@ -4,141 +4,365 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "length_and_posture",
+      "id": "popular",
       "keywords": [
-        "全長",
-        "持ち手位置",
-        "立って使う",
-        "座って使う"
+        "人気"
       ],
-      "label": "靴を履く姿勢に合わせる長さ"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "blade_and_grip",
+      "id": "standing_reach",
       "keywords": [
-        "先端幅",
-        "湾曲",
-        "素材",
-        "持ち手形状"
+        "ロング靴べら",
+        "全長",
+        "持ち手",
+        "立ったまま"
       ],
-      "label": "かかとに差し込む部分と握り"
+      "label": "立ったまま使いやすい長さ"
     },
     {
       "id": "entryway_storage",
       "keywords": [
-        "スタンド",
-        "吊り下げ穴",
-        "ストラップ",
-        "収納寸法"
+        "自立",
+        "スタンド付き",
+        "壁掛け",
+        "収納時の寸法"
       ],
-      "label": "玄関での置き方と取り出し方"
+      "label": "狭い玄関に置きやすい形"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/home-entryway-shoehorns/home-entryway-shoehorns.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "f3759277b59fdd75051e418ac3a25b4fee80bf0daa9851d38d6cbae27078b253",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 22722,
+      "member_binding_revision": 4,
+      "output_tokens": 1112,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 304,
+      "session_id": "01a2442d-f013-77a2-a176-4029652bb005",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "藤代工芸のスタンド付き木製靴べら。掲載情報にへら約75cm、台約10×10×14cmとあり、玄関に置く定番候補として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "muso woodの木製靴べら。掲載タイトルに「Wood, 15.0 inches (38 cm)」とあり、短めの木製品を探す読者への候補として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "standing_reach",
+              "quote": "Size: Approx. 23.6 x 1.6 inches (60 x 4 cm)"
+            }
+          ],
+          "reason": "近藤のロング靴べら。掲載情報に全長約60cmと革ひも付きであることが示され、長さを基準に紹介できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "standing_reach",
+              "quote": "Size: Width 1.6 x Depth 27.4 x Height 0.8 inches (4 x 69.5 x 2 cm)"
+            }
+          ],
+          "reason": "不二貿易のHelena 77458。掲載情報に長さ69.5cmの木製靴べらとあり、長さを基準に紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "entryway_storage",
+              "quote": "台座：W80xD80xH80\nクツベラ：アルミ\n持ち手部分はフック型で引っ掛け収納も可能です。"
+            }
+          ],
+          "reason": "アールエフヤマカワのRFSH-IP。メーカー情報に80×80mmの台座と、掛けて収納できるフック型の持ち手が示され、玄関での置き方を紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "entryway_storage",
+              "quote": "玄関ドアに磁石で貼り付けられる\n磁石がつかない玄関ドアには貼り付けできません"
+            }
+          ],
+          "reason": "アズマ工業のsm@rt988。メーカー情報に全長約60cm、販売店情報に磁石で玄関ドアへ貼り付けられることが示される。磁石がつかないドアには使用できない制限を伴う収納候補として紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "証拠のみの審査。6点はいずれも靴べらとして識別でき、明白な重複はない。各商品は割り当てられた紹介切り口に沿って、確認済みの特徴から個別に紹介できる。記事は未提出のため、本文に関する項目は未評価としてfalseにした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "アズマ工業(Azuma Industrial) スマート 靴ベラ マグネット収納 磁石でくっつく 玄関収納 立ったまま使いやすい 全長約60cm sm@rt988",
-      "asin": "B0BLXZLGVH",
-      "brand": "アズマ工業",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51H4oTSe0zL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "entryway_storage"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0BLXZLGVH",
-      "ref": "p1",
-      "search_key": "山崎実業(Yamazaki) 壁付け 靴ベラスタンド ブラック",
-      "selection_score": 0.49,
-      "selected_variant": "ホワイト・60cm"
-    },
-    {
-      "amazon_title": "ideaco(イデアコ) 靴べら スタンド付き ロング stand noppo (スタンドノッポ アッシュグレー) マグネットなし 197AGY",
-      "asin": "B0D1G795Q4",
-      "brand": "ideaco",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/31WV-M6G-rL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "length_and_posture"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0D1G795Q4",
-      "ref": "p2",
-      "search_key": "スマート 靴ベラ マグネット収納 磁石でくっつく 玄関収納 立っ",
-      "selection_score": 0.49,
-      "selected_variant": "アッシュグレー・スタンド付・マグネットなし"
-    },
-    {
-      "amazon_title": "藤代工芸 選べる靴べら ロング スタンド セット 75cm 木製 うるし塗タイプ ナチュラル塗タイプ (うるし塗) クッション材入り",
-      "asin": "B01MSIOB54",
+      "amazon_title": "靴べら ロング スタンド付き 75cm ナチュラル クッション材入り 天然木 木製 おしゃれ 高級 かがまない 玄関 インテリア ギフト プレゼント",
+      "asin": "B075CGHQS9",
       "brand": "藤代工芸",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41mUr7z0g7L._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/41ITpaoujhL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B01MSIOB54",
+      "product_id": "AMZ-B075CGHQS9",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 735,
+      "search_key": "藤代工芸 靴べら ロング スタンド付き 75cm ナチュラル クッション材",
+      "selection_reason": "約75cmの木製へらと10×10cmの台",
+      "sources": [
+        {
+          "brand": "藤代工芸",
+          "excerpt": "靴べら ロング スタンド付き 75cm ナチュラル クッション材入り 天然木 木製 おしゃれ 高級 かがまない 玄関 インテリア ギフト プレゼント\n【サイズ】(へら)約 75cm、(台)約 10×10×14cm【材質】天然木、ウレタン塗り\n【屈まず使える75cmロングサイズ】 膝や腰に負担をかけず、立ったままスムーズに靴が履ける長尺設計。\n【天然木のぬくもりと高級感】 1本1本丁寧に仕上げた美しい木目。玄関のインテリアを引き立てます。\n【専用スタンド付きで省スペース】 倒れにくく、玄関脇にスッキリ収まるデザイン。\n【贈り物・お祝いに人気】 新築祝い、父の日、敬老の日など、実用的で喜ばれるギフトとしても選ばれています。\n「祭りのええもん(株)藤代工芸」の取り扱い説明書付き。 › もっと見る\n藤代工芸のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "靴べら ロング スタンド付き 75cm ナチュラル クッション材入り 天然木 木製 おしゃれ 高級 かがまない 玄関 インテリア ギフト プレゼント",
+          "url": "https://www.amazon.co.jp/dp/B075CGHQS9",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "muso wood",
+      "asin": "B07F8RC972",
+      "brand": "muso wood",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51-eHwYrQjL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B07F8RC972",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p2",
+      "review_count": 219,
+      "search_key": "muso wood",
+      "selection_reason": "天然木製の全長38cm。段差や椅子に腰を掛けて履く場合の候補",
+      "sources": [
+        {
+          "brand": "",
+          "excerpt": "Musowood Natural Wood Shoe Horn, Wood, 15.0 inches (38 cm)\nVisit the muso wood Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Musowood Natural Wood Shoe Horn, Wood, 15.0 inches (38 cm)",
+          "url": "https://www.amazon.co.jp/dp/B07F8RC972?th=1&psc=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Made in Italy, Stylish, Long, Shoehorn, Long, Black, 23.6 inches (60 cm)",
+      "asin": "B002WAL514",
+      "brand": "近藤(Kondo)",
+      "discovery_axis_id": "standing_reach",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71sU-0JawjL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B002WAL514",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p3",
-      "search_key": "山崎実業(Yamazaki) マグネット 靴ベラ 65cm ブラ",
-      "selection_score": 0.31,
-      "selected_variant": "うるし塗・75cm・スタンド付"
+      "review_count": 725,
+      "search_key": "近藤(Kondo) Made in Italy, Stylish, Long, Sh",
+      "selection_reason": "全長約60cmで革ひも付き",
+      "sources": [
+        {
+          "brand": "近藤(Kondo)",
+          "excerpt": "Kondo, Made in Italy, Stylish, Long, Shoehorn, Long, Black, 23.6 inches (60 cm)\nAbout this item\nSize: Approx. 23.6 x 1.6 inches (60 x 4 cm)\nCountry of Origin: Italy\nIncludes: Leather strap\nNotice: As this is an imported product, there may be slight scratches on the product that occurred during transportation. Also, due to the manufacturing process, there is one small hole on the side (side) and a mark where the machine rubbed. Please note this in advance › See more product details\nBrand 近藤(Kondo)\nUnit Count 1 Count\nNumber of Items 1\nItem Weight 0.09 Pounds\nItem Package Quantity 1\nColor Black\nStyle black\nNumber of Pieces 1\nPackage Weight 0.06 Kilograms\nManufacturer 近藤(Kondo) See more\nBrand: 近藤(Kondo)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Kondo, Made in Italy, Stylish, Long, Shoehorn, Long, Black, 23.6 inches (60 cm)",
+          "url": "https://www.amazon.co.jp/dp/B002WAL514?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "コサイン(cosine)　木の靴べら　S　メープル SH-02NM-D",
-      "asin": "B003GAGF6O",
-      "brand": "コサイン",
+      "amazon_title": "不二貿易(Fujiboeki)",
+      "asin": "B07ZJC3M5X",
+      "brand": "不二貿易(Fujiboeki)",
+      "discovery_axis_id": "standing_reach",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/21IHtg+rRcL._AC_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "entryway_storage"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51jSRVYJUML._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B003GAGF6O",
+      "product_id": "AMZ-B07ZJC3M5X",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p4",
-      "search_key": "コレダ 靴べら 幸運と長寿の木けやき使用 3サイズ品揃え 靴べら",
-      "selection_score": 0.31,
-      "selected_variant": "S・メープル・靴べら単体（スタンドなし）"
+      "review_count": 181,
+      "search_key": "不二貿易(Fujiboeki)",
+      "selection_reason": "全長69.5cmの天然木製",
+      "sources": [
+        {
+          "brand": "不二貿易(Fujiboeki)",
+          "excerpt": "Fujiboeki 77458 Long Shoehorn, Helena, Length 70 cm, Dark Brown, Natural Wood\nAbout this item\nThis one bottle will help you eliminate frustration before going out Long Shoe Horn!\nSize: Width 1.6 x Depth 27.4 x Height 0.8 inches (4 x 69.5 x 2 cm)\nBody weight: 0.1 kg (0.22 lbs)\nMaterial and Quality: Camphor wood\nCountry of Origin: China › See more product details\nColor dark brown\nBrand 不二貿易(Fujiboeki)\nInstrument Key D\nMaterial Wood\nStyle shoe horn\nVisit the 不二貿易(Fujiboeki) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Fujiboeki 77458 Long Shoehorn, Helena, Length 70 cm, Dark Brown, Natural Wood",
+          "url": "https://www.amazon.co.jp/dp/B07ZJC3M5X?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "無印良品 木製くつべら 小 MAD22A3A",
-      "asin": "B0D62KJSDY",
-      "brand": "無印良品",
+      "amazon_title": "Paolo Design Shoe Horn RFSH-IP",
+      "asin": "B016UBY0NU",
+      "brand": "アールエフヤマカワ(R.F.Yamakawa)",
+      "discovery_axis_id": "entryway_storage",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41W8vRhh2IL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "entryway_storage"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/619fl8TpbcL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0D62KJSDY",
+      "product_id": "AMZ-B016UBY0NU",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p5",
-      "search_key": "国産ヒノキ 靴ベラスタンド 木製 玄関収納 日本製 9x9cm",
-      "selection_score": 0.31,
-      "selected_variant": "ナチュラル・小"
+      "review_count": 315,
+      "search_key": "アールエフヤマカワ(R.F.Yamakawa) Paolo Design Shoe Horn R",
+      "selection_reason": "全長65cmで8×8cm台座とフック",
+      "sources": [
+        {
+          "brand": "アールエフヤマカワ(R.F.Yamakawa)",
+          "excerpt": "Paolo Design Shoe Horn RFSH-IP\nSize: 3.1 x 26.0 x 3.1 inches\nAluminum, ABS, Steel › See more product details\nASIN B016UBY0NU\nCustomer Reviews\n4.4 4.4 out of 5 stars\n(315)\n4.4 out of 5 stars\nAmazon Bestseller\n#16,384 in Clothing, Shoes & Jewelry (See Top 100 in Clothing, Shoes & Jewelry)\n#24 in Shoe Horns\nDate First Available September 10, 2009\nColor\n‎Silver\nSize\n‎66*8*8\nManufacturer\n‎アールエフヤマカワ(R.F.Yamakawa)\nIncluded Components\n‎Paolo Design Shoe Horn\nMaterial\n‎Aluminum, ABS, Steel\nItem Weight\n‎0.4 Kilograms\nIs Dishwasher Safe\n‎No\nAssembly Required\n‎No\nPackage Dimensions\n‎67.5 x 24.2 x 8.9 cm; 400 g\nPackage Weight\n‎0.62 Kilograms\nBatteries Required\n‎No\nBatteries Included\n‎No\nBrand: アールエフヤマカワ(R.F.Yamakawa)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Paolo Design Shoe Horn RFSH-IP",
+          "url": "https://www.amazon.co.jp/dp/B016UBY0NU",
+          "verified": true
+        },
+        {
+          "brand": "アールエフヤマカワ",
+          "excerpt": "靴べら：W35xD40xH650\n台座：W80xD80xH80\nクツベラ：アルミ\n持ち手部分はフック型で引っ掛け収納も可能です。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "SHIFT シフト靴べら RFSH-IP",
+          "url": "https://www.rf-y-shop.com/c/entrance/rfsh-ip",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "レザリアン ミドルシューホーン オレンジ",
-      "asin": "B004Q8PHGY",
-      "brand": "コロンブス",
+      "amazon_title": "アズマ工業 sm@rt 靴ベラ BK-IN ブラック sm@rt988 約60cm マグネット収納",
+      "asin": "B0D78QKLHZ",
+      "brand": "アズマ工業",
+      "discovery_axis_id": "entryway_storage",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/619TuDxNZ9L._AC_SY395_SX395_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "entryway_storage"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/31grAWkcPHL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B004Q8PHGY",
+      "product_id": "AMZ-B0D78QKLHZ",
+      "provisional": true,
+      "rating": 4.4,
       "ref": "p6",
-      "search_key": "スタンド ロング 靴べら 自立式 シンプルデザイン",
-      "selection_score": 0.31,
-      "selected_variant": "オレンジ・約25cm"
+      "review_count": 822,
+      "search_key": "アズマ工業(Azuma Industrial)",
+      "selection_reason": "全長約60cmで磁石式のドア収納",
+      "sources": [
+        {
+          "brand": "アズマ工業",
+          "excerpt": "立ったままでも使いやすい全長約60cmです。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "sm@rt 靴ベラ BK-IN ブラック",
+          "url": "https://azuma-kaitekihyakka.com/view/item/000000001536",
+          "verified": true
+        },
+        {
+          "brand": "アズマ工業",
+          "excerpt": "商品番号： B0D78QKLHZ\n玄関ドアに磁石で貼り付けられる\n磁石がつかない玄関ドアには貼り付けできません",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "アズマ 靴ベラ BK-IN sm@rt988 B0D78QKLHZ",
+          "url": "https://item.rakuten.co.jp/yuukatsukan/251025/",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "entryway_storage",
-      "length_and_posture"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B075CGHQS9",
+            "reason": "約75cmの木製へらと10×10cmの台"
+          },
+          {
+            "anchor": null,
+            "asin": "B07F8RC972",
+            "reason": "天然木製の全長38cm。段差や椅子に腰を掛けて履く場合の候補"
+          }
+        ]
+      },
+      {
+        "axis_id": "standing_reach",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B002WAL514",
+            "reason": "全長約60cmで革ひも付き"
+          },
+          {
+            "anchor": null,
+            "asin": "B07ZJC3M5X",
+            "reason": "全長69.5cmの天然木製"
+          }
+        ]
+      },
+      {
+        "axis_id": "entryway_storage",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B016UBY0NU",
+            "reason": "全長65cmで8×8cm台座とフック"
+          },
+          {
+            "anchor": null,
+            "asin": "B0D78QKLHZ",
+            "reason": "全長約60cmで磁石式のドア収納"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 11,
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "home-entryway-shoehorns"
 }
