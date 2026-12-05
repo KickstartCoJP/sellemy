@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-portable-photo-printers-6-picks-d157c0fab94b8854",
-  "request_sha256": "d157c0fab94b88546b762337cc59120ab33ab900ecc0a2f6e7d8bedf6ecd7e7e",
-  "image_sha256": "118430c9549d2071a338d6053265d197e41f79d9c837deb9feced114e0d753ba",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:08:45.915801+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-27T22:05:03.562188+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "713de01769a4e09cd8ac734192958e10024c4f512b5d46787cdc99cb536c5fb5",
+  "member_binding_revision": 58,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-07-20-01a2442b-a278-7b53-a387-7cad3e513d13.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 8,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:08:45.918127+00:00",
+  "summary": "小型フォトプリンターから出た写真を手帳に添える、落ち着いた生活シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2442b-fe71-7011-b335-85b1c2f4c621",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 143360,
+    "input_tokens": 154708,
+    "output_tokens": 826,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 155534,
+    "uncached_input_tokens": 11348
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "713de01769a4e09cd8ac734192958e10024c4f512b5d46787cdc99cb536c5fb5",
+    "model": "gpt-6-sol",
+    "reason": "手帳に貼る写真と小型フォトプリンターが写っており、手や物体に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
