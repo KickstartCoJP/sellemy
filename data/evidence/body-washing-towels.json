@@ -4,162 +4,394 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "material_structure",
+      "id": "measure_current",
       "keywords": [
-        "素材構成",
-        "表面素材",
-        "編み方",
-        "硬さの表示"
+        "手持ちのタオルの幅と長さを基準に選ぶ"
       ],
-      "label": "肌に触れる素材と生地の構造"
+      "label": "手持ちのタオルの幅と長さを基準に選ぶ"
     },
     {
-      "id": "dimensions",
+      "id": "back_reach",
       "keywords": [
-        "長さ",
-        "幅",
-        "伸縮性",
-        "使用時寸法"
+        "背中に回すなら長めのものを探す"
       ],
-      "label": "背中を洗う際の長さと持ち方"
+      "label": "背中に回すなら長めのものを探す"
     },
     {
-      "id": "care",
+      "id": "cotton_weave",
       "keywords": [
-        "すすぎ",
-        "水切り",
-        "陰干し",
-        "洗濯可否"
+        "綿の生地や幅で選ぶ"
       ],
-      "label": "洗浄後のすすぎと乾燥方法"
+      "label": "綿の生地や幅で選ぶ"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/body-washing-towels/body-washing-towels.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "8a45abfd24af88e06c21ee602c591d3f4eb18a7a9d1c2e6b7bc4a22a60de1fa8",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 23041,
+      "member_binding_revision": 4,
+      "output_tokens": 990,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 113,
+      "session_id": "01a24433-3d0b-7733-8f0f-65cfb9c81aee",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "measure_current",
+              "quote": "Size: Width 28cm x Length 100cm"
+            }
+          ],
+          "reason": "キクロンのアワスター ふつう ブルーとして識別できる浴用タオル。掲載情報に「Size: Width 28cm x Length 100cm」とあり、手持ちのタオルとの寸法比較に使える。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "measure_current",
+              "quote": "■サイズ：約20×90cm"
+            }
+          ],
+          "reason": "ヒオリエのawamon あわもんとして識別できるボディタオル。メーカー掲載情報に「■サイズ：約20×90cm」とあり、手持ちのタオルとの寸法比較に使える。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "back_reach",
+              "quote": "商品サイズ 28×120cm"
+            }
+          ],
+          "reason": "東和産業のすご泡Ⅳ メンズ超ロングやわらかめとして識別できるボディタオル。メーカー掲載情報の「商品サイズ 28×120cm」が長めのタオルを探す切り口を支える。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "back_reach",
+              "quote": "Size: Width 28cm x Length 110cm"
+            }
+          ],
+          "reason": "オーエのクア２ ナイロンタオル １１０ かため ブルーとして識別できる。掲載情報に「Size: Width 28cm x Length 110cm」とあり、長めのタオルを探す切り口に適合する。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "cotton_weave",
+              "quote": "Top Factory Imabari Body Towel, 100% Cotton Gauze, Normal Blue, Approx. 7.9 x 39.4 inches (20 x 100 cm)"
+            }
+          ],
+          "reason": "トップファクトリー今治の綿ガーゼのボディタオルとして掲載されている。商品名に「100% Cotton Gauze」、掲載情報に「Product Dimensions 100L x 20W cm」とあり、綿の生地と幅で選ぶ切り口に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "cotton_weave",
+              "quote": "オーガニックコットン100％\nサイズ：約18×95cm"
+            }
+          ],
+          "reason": "マーナのオーガニックコットンタオル B012として識別できる。メーカー掲載情報に「オーガニックコットン100％」「サイズ：約18×95cm」とあり、綿の生地と幅で選ぶ切り口に適合する。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品はそれぞれ異なるブランド・商品名で識別でき、いずれもボディタオルとして企画に適合する。各2商品が指定された3つの紹介切り口に収まり、掲載されたサイズや素材を根拠に個別の商品紹介が成立する。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "オーエ ボディタオル やわらかめ ピンク 約幅28×長さ100cm あわゆき 体洗い タオル 豊かな 泡立ち 日本製",
-      "asin": "B00KL6DG18",
-      "brand": "オーエ",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/81wzTWOYh4L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "dimensions"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B00KL6DG18",
-      "ref": "p1",
-      "search_key": "オーエ ボディタオル やわらかめ ピンク 約幅28×長さ100c",
-      "selection_score": 0.505,
-      "model": "オーエ あわゆき ナイロンタオルやわらか",
-      "selected_variant": {
-        "colour": "ピンク",
-        "type": "やわらか",
-        "size": "28x100cm",
-        "count": 1
-      }
-    },
-    {
-      "amazon_title": "キクロン アワスター ピンク 幅28×長さ100ｃｍ 1個 (× 2)",
-      "asin": "B0H99VRLXV",
+      "amazon_title": "Kikuron Body Towel, Regular, Blue, 11.0 x 39.4 inches (28 x 100 cm), Pack of 1, Amazing Lather, Body Wash, Made in Japan, Awa Star",
+      "asin": "B001V7WJ0U",
       "brand": "キクロン",
+      "discovery_axis_id": "measure_current",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71Wuq4eGfeL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/618perPEnvL._AC_SL1066_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0H99VRLXV",
+      "product_id": "AMZ-B001V7WJ0U",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 2474,
+      "search_key": "キクロン Kikuron Body Towel, Regular, Blu",
+      "selection_reason": "幅約28cm、長さ約100cmの浴用タオル",
+      "sources": [
+        {
+          "brand": "キクロン",
+          "excerpt": "Kikuron Body Towel, Regular, Blue, 11.0 x 39.4 inches (28 x 100 cm), Pack of 1, Amazing Lather, Body Wash, Made in Japan, Awa Star\nAbout this item A body towel with surprisingly abundant foam for both soap and body soap Size: Width 28cm x Length 100cm Material: 100% Nylon Country of Manufacture: Japan › See more product details\nColor blue Brand Kikuron Towel form type Bath Towel Material Nylon Product Dimensions 100L x 28W cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Kikuron Body Towel, Regular, Blue, 11.0 x 39.4 inches (28 x 100 cm), Pack of 1, Amazing Lather, Body Wash, Made in Japan, Awa Star",
+          "url": "https://www.amazon.co.jp/dp/B001V7WJ0U?th=1",
+          "verified": true
+        },
+        {
+          "brand": "キクロン",
+          "excerpt": "アワスター ふつう ブルー",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "アワスター ふつう ブルー",
+          "url": "https://www.kikulon.com/products/awastar.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Hiorie Awamon Body Towel, 1 Piece, Made in Japan, Soft, Fluffy Foam in 5",
+      "asin": "B0CLLCMQ1V",
+      "brand": "ヒオリエ",
+      "discovery_axis_id": "measure_current",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81sDCQ8GugL._AC_SL1500_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0CLLCMQ1V",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p2",
-      "search_key": "ボディブラシ シリコンバスブラシ 両面使える極厚シリコンボディタ",
-      "selection_score": 0.325,
-      "model": "キクロン アワスター ピンク",
-      "selected_variant": {
-        "colour": "ピンク",
-        "size": "28x100cm",
-        "count": 2
-      }
+      "review_count": 982,
+      "search_key": "ヒオリエ Hiorie Awamon Body Towel, 1 Piec",
+      "selection_reason": "約20×90cmのボディタオル",
+      "sources": [
+        {
+          "brand": "ヒオリエ",
+          "excerpt": "Hiorie Awamon Body Towel, 1 Piece, Made in Japan, Soft, Fluffy Foam in 5\nAbout this item Awamon Body Towel, 1 piece: Country of Origin: Japan, Material: 100% polyester; Size: Approx. 7.9 x 35.4 inches (20 x 90 cm); Colors: Light gray, lavender, off-white, beige; Set Contents: 1 x body towel No more rubbing! Rich Foaming Washable Body Towel: This is an original body towel designed by hiorie with a fluffy voluminous foam (Ultra Long Pile for Amazing Foaming Foam) The pile is approximately 3 times as long as a regular body towel, and it takes in plenty of air like a whisk, creating a fluffy monster bubble in no time Puffy Touch Wash Feels Gentle on the Skin: The voluminous foam puff caresses your skin for an unprecedented gentle wash experience. Friction-free and gentle on the skin, you can wash your entire body thoroughly with a small amount of body soap Sturdy, Sturdy, Streamlined Construction: The pile stands firmly for durability and long lasting foam. It has good foaming and draining water, so it dries quickly for hygienic use › See more product details\nColor gray (light gray) Brand hiorie(ヒオリエ) Towel form type Washcloth Material Polyester Product Dimensions 90L x 20W cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Hiorie Awamon Body Towel, 1 Piece, Made in Japan, Soft, Fluffy Foam in 5",
+          "url": "https://www.amazon.co.jp/dp/B0CLLCMQ1V?th=1",
+          "verified": true
+        },
+        {
+          "brand": "ヒオリエ",
+          "excerpt": "日本製 ボディタオル awamon あわもん\nライトグレー\n■サイズ：約20×90cm",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "日本製 ボディタオル awamon あわもん",
+          "url": "https://www.hiorie.com/c/media/AWMbw",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "無印良品 泡立てボディタオル ふつう／約25×95cm 76416951",
-      "asin": "B0GZZJBMWP",
-      "brand": "無印良品",
+      "amazon_title": "Towa Sangyo Super-Bubble(Sugo-Awa) IV Nylon Towel, Extra Long, Approx. 11.0 x 47.2 inches (28 x 120 cm), Soft, Black",
+      "asin": "B084W3XWCH",
+      "brand": "東和産業",
+      "discovery_axis_id": "back_reach",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71cBnACVq2L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/816q0tQTpgL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GZZJBMWP",
+      "product_id": "AMZ-B084W3XWCH",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p3",
-      "search_key": "ごリラックス (バッグ サウナハット サウナマット ボディタオル",
-      "selection_score": 0.325,
-      "model": "無印良品 泡立てボディタオル 76416951",
-      "selected_variant": {
-        "type": "ふつう",
-        "size": "25x95cm",
-        "count": 1
-      }
+      "review_count": 325,
+      "search_key": "東和産業 Towa Sangyo Super-Bubble(Sugo-Aw",
+      "selection_reason": "幅約28cm、長さ約120cmのボディタオル",
+      "sources": [
+        {
+          "brand": "東和産業",
+          "excerpt": "Towa Sangyo Super-Bubble(Sugo-Awa) IV Nylon Towel, Extra Long, Approx. 11.0 x 47.2 inches (28 x 120 cm), Soft, Black\nAbout this item This body towel creates dense, smooth and voluminous foam By creating a textured fabric, we have made it easier to hold air, achieving quick foam formation Fine 66 nylon is used, so it's easy to create fine bubbles The towel is over 47.2 in in length, making it extra long and perfect for men with larger bodies to easily reach their back. The soft skin texture gently cleans the skin Soap and body soap, both lather well. It is a towel that is easy to rinse, has good water drainage, and dries quickly › See more product details\nColor Black Brand Towa Towel form type Cleaning Cloth Material Nylon Product Dimensions 120L x 28W cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Towa Sangyo Super-Bubble(Sugo-Awa) IV Nylon Towel, Extra Long, Approx. 11.0 x 47.2 inches (28 x 120 cm), Soft, Black",
+          "url": "https://www.amazon.co.jp/dp/B084W3XWCH?th=1",
+          "verified": true
+        },
+        {
+          "brand": "東和産業",
+          "excerpt": "すご泡Ⅳ メンズ超ロングやわらかめ\n商品サイズ 28×120cm",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "すご泡Ⅳ メンズ超ロングやわらかめ",
+          "url": "https://www.towasan.co.jp/product/detail.php?id=1129",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "サラックス 浴用ボディタオル ふつう ブルー×2個セット",
-      "asin": "B01J9UDUJY",
-      "brand": "サラックス",
+      "amazon_title": "OE Koa2 Body Towel, Blue, Approx. Width 11.0 x Length 43.3 inches (28 x 110 cm), Hard, Made in Japan",
+      "asin": "B009FV4NCQ",
+      "brand": "オーエ",
+      "discovery_axis_id": "back_reach",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51E8j33irjL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71-Nw5lU4aL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B01J9UDUJY",
+      "product_id": "AMZ-B009FV4NCQ",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "無印良品 泡立てボディタオル ふつう／約25×95cm 7641",
-      "selection_score": 0.325,
-      "model": "サラックス 浴用ボディタオル ふつう ブルー",
-      "selected_variant": {
-        "colour": "パステルブルー",
-        "type": "ふつう",
-        "size": "28x95cm",
-        "count": 2
-      }
+      "review_count": 1801,
+      "search_key": "オーエ OE Koa2 Body Towel, Blue, Approx",
+      "selection_reason": "約28×110cmのボディタオル",
+      "sources": [
+        {
+          "brand": "オーエ",
+          "excerpt": "OE Koa2 Body Towel, Blue, Approx. Width 11.0 x Length 43.3 inches (28 x 110 cm), Hard, Made in Japan\nAbout this item Size: Width 28cm x Length 110cm Weight: 0.034kg Material: 100% nylon Made in Japan › See more product details\nColor Stiff Blue 110cm Brand OHE Towel form type Bath Towel Material Nylon Product Dimensions 110L x 110W cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "OE Koa2 Body Towel, Blue, Approx. Width 11.0 x Length 43.3 inches (28 x 110 cm), Hard, Made in Japan",
+          "url": "https://www.amazon.co.jp/dp/B009FV4NCQ?th=1",
+          "verified": true
+        },
+        {
+          "brand": "オーエ",
+          "excerpt": "クア２ ナイロンタオル １１０ かため ブルー",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "クア２ ナイロンタオル １１０ かため ブルー",
+          "url": "https://www.ohe-co.co.jp/products/61865/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "たまご肌ボディタオル",
-      "asin": "B001TM6WRS",
-      "brand": "マーナ",
+      "amazon_title": "Top Factory Imabari Body Towel, 100% Cotton Gauze, Normal Blue, Approx. 7.9 x 39.4 inches (20 x 100 cm)",
+      "asin": "B0888QPSN4",
+      "brand": "トップファクトリー今治",
+      "discovery_axis_id": "cotton_weave",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/21YIdPmHEiL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61-Z9HsLczL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B001TM6WRS",
+      "product_id": "AMZ-B0888QPSN4",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p5",
-      "search_key": "ごリラックス (カゴ サウナハット サウナマット ボディタオル)",
-      "selection_score": 0.325,
-      "model": "たまご肌ボディタオル A943",
-      "selected_variant": {
-        "count": 1,
-        "size": "約25x90cm"
-      }
+      "review_count": 333,
+      "search_key": "トップファクトリー今治 Top Factory Imabari Body Towel",
+      "selection_reason": "幅約20cm、長さ約100cmで綿100％ガーゼ",
+      "sources": [
+        {
+          "brand": "トップファクトリー今治",
+          "excerpt": "Top Factory Imabari Body Towel, 100% Cotton Gauze, Normal Blue, Approx. 7.9 x 39.4 inches (20 x 100 cm)\nAbout this item Material: Cotton › See more product details\nColor blue Brand トップファクトリー(Top Factory) Material Cotton Product Dimensions 100L x 20W cm Number of Items 1",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Top Factory Imabari Body Towel, 100% Cotton Gauze, Normal Blue, Approx. 7.9 x 39.4 inches (20 x 100 cm)",
+          "url": "https://www.amazon.co.jp/dp/B0888QPSN4?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "アイセン(AISEN) 天然素材 贅沢ソフトなふわっと新疆綿 やわ肌 綿ボディタオル ホワイト BN217",
-      "asin": "B089NMN932",
-      "brand": "アイセン",
+      "amazon_title": "Marna B012 Organic Cotton Towel (Skin Friendly, 100% Organic Cotton), Body Towel, Bath Towel",
+      "asin": "B004S5F95O",
+      "brand": "マーナ",
+      "discovery_axis_id": "cotton_weave",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/71mKtQJZmYL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/819JDxcXMIL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B089NMN932",
+      "product_id": "AMZ-B004S5F95O",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p6",
-      "search_key": "こんにゃく生タオル 1枚入 ボディウォッシュ用 日本製 敏感肌対",
-      "selection_score": 0.325,
-      "model": "アイセン 綿ボディタオル BN217",
-      "selected_variant": {
-        "colour": "ホワイト",
-        "count": 1
-      }
+      "review_count": 159,
+      "search_key": "マーナ Marna B012 Organic Cotton Towel",
+      "selection_reason": "幅約18cm、長さ約95cmでオーガニックコットン100％",
+      "sources": [
+        {
+          "brand": "マーナ",
+          "excerpt": "Marna B012 Organic Cotton Towel (Skin Friendly, 100% Organic Cotton), Body Towel, Bath Towel\nAbout this item Size: About 18x95 cm / 7.1x37.4 inches Product weight: 1.4 oz (40 g) Material: 100% cotton Made in Japan › See more product details\nColor white Brand MARNA Towel form type Washcloth Material Cotton Product Dimensions 95L x 18W cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Marna B012 Organic Cotton Towel (Skin Friendly, 100% Organic Cotton), Body Towel, Bath Towel",
+          "url": "https://www.amazon.co.jp/dp/B004S5F95O?th=1",
+          "verified": true
+        },
+        {
+          "brand": "マーナ",
+          "excerpt": "オーガニックコットンタオル B012\nオーガニックコットン100％\nサイズ：約18×95cm",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "オーガニックコットンタオル B012",
+          "url": "https://marna.jp/shop/g/gB012/",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "dimensions"
-    ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "measure_current",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B001V7WJ0U",
+            "reason": "幅約28cm、長さ約100cmの浴用タオル"
+          },
+          {
+            "anchor": null,
+            "asin": "B0CLLCMQ1V",
+            "reason": "約20×90cmのボディタオル"
+          }
+        ]
+      },
+      {
+        "axis_id": "back_reach",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B084W3XWCH",
+            "reason": "幅約28cm、長さ約120cmのボディタオル"
+          },
+          {
+            "anchor": null,
+            "asin": "B009FV4NCQ",
+            "reason": "約28×110cmのボディタオル"
+          }
+        ]
+      },
+      {
+        "axis_id": "cotton_weave",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0888QPSN4",
+            "reason": "幅約20cm、長さ約100cmで綿100％ガーゼ"
+          },
+          {
+            "anchor": null,
+            "asin": "B004S5F95O",
+            "reason": "幅約18cm、長さ約95cmでオーガニックコットン100％"
+          }
+        ]
+      }
+    ]
   },
   "slug": "body-washing-towels"
 }
