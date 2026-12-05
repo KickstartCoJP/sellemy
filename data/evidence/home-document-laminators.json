@@ -4,129 +4,364 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "media_conditions",
+      "id": "popular",
       "keywords": [
+        "人気"
+      ],
+      "label": "人気・定番の基準"
+    },
+    {
+      "id": "compact_storage",
+      "keywords": [
+        "本体寸法",
+        "収納場所",
+        "A4対応"
+      ],
+      "label": "使うときだけ出せる省スペース型"
+    },
+    {
+      "id": "large_format",
+      "keywords": [
+        "A3対応",
         "最大加工幅",
-        "フィルム厚",
-        "最大加工厚"
+        "設置寸法"
       ],
-      "label": "加工できるサイズと厚さ"
-    },
-    {
-      "id": "workflow",
-      "keywords": [
-        "ウォームアップ時間",
-        "加工速度",
-        "連続使用時間"
-      ],
-      "label": "予熱と連続使用の条件"
-    },
-    {
-      "id": "jam_placement",
-      "keywords": [
-        "逆転機構",
-        "解除レバー",
-        "排出側の空間"
-      ],
-      "label": "詰まりへの対処と設置寸法"
+      "label": "大きな教材や掲示物も作れるA3対応型"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/home-document-laminators/home-document-laminators.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "1e7bf27033549a25c4294e495eccb2186f51d9416fc5fa236e71fa25e7a9ad66",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 22503,
+      "member_binding_revision": 4,
+      "output_tokens": 1055,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 229,
+      "session_id": "01a24435-02d3-76a2-a94d-139763cc8e02",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "4本ローラーラミネーター LFA34AR-W"
+            }
+          ],
+          "reason": "メーカー資料が「4本ローラーラミネーター LFA34AR-W」「対応フィルム 150μまで」と明記する。A3対応機として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "A4対応\n100μmフィルム対応\n名刺/カードサイズ対応"
+            }
+          ],
+          "reason": "bonsaii日本公式の商品情報に「A4対応」「100μmフィルム対応」とあり、書類やカード向けの選択肢として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "compact_storage",
+              "quote": "A4対応 75-100μm\n詰まり防止レバー搭載"
+            }
+          ],
+          "reason": "掲載タイトルにA4対応と省スペースの記載があり、販売ページの抜粋も「A4対応 75-100μm」を裏付ける。設置寸法は未確認だが、紹介切り口への適合を否定する根拠はない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "compact_storage",
+              "quote": "a4 50枚フィルム付き 薄紙＆厚紙モード付き\nホワイト L418-C"
+            }
+          ],
+          "reason": "掲載タイトルに「コンパクト」とあり、bonsaii日本公式の商品情報がL418-CのA4対応と薄紙・厚紙モードを示す。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "large_format",
+              "quote": "最大ラミネート幅:340mm"
+            }
+          ],
+          "reason": "商品掲載情報がA3対応のZ2761を識別し、販売ページの抜粋に「最大ラミネート幅:340mm」とある。大きな掲示物を扱う切り口に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "large_format",
+              "quote": "ラミネーター a3 裁断機&角取り&フィルム10枚付属\nA3まで 100μmフィルム対応\nL318-A 5in1"
+            }
+          ],
+          "reason": "bonsaii日本公式の商品情報がL318-AのA3対応と裁断機・角取りの付属を示す。本体を含むセットとして、大きな教材や掲示物を作る切り口に適合する。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも家庭用書類ラミネーターとして識別でき、各紹介切り口に2商品ずつ適合する。bonsaiiの3商品はL409-A、L418-C、L318-Aという異なる型番で、重複を示す積極的な根拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "アイリスオーヤマ LM32D-W",
-      "asin": "B0FDKHDR93",
+      "amazon_title": "アイリスオーヤマ ラミネーター A3/A4対応 ウォームアップ時間2分 波打ち防止 温度調節機能付き 気泡なし LFA34AR ホワイト/シルバー",
+      "asin": "B01K4A57VC",
       "brand": "アイリスオーヤマ",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61xvfjqi4hL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "workflow"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/519BVStjGKL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0FDKHDR93",
+      "product_id": "AMZ-B01K4A57VC",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p1",
-      "search_key": "アイリスオーヤマ ラミネーター A3/A4対応 ~100μm対応",
-      "selection_score": 0.48,
-      "selected_variant": "ホワイト・本体1台"
+      "review_count": 1124,
+      "search_key": "アイリスオーヤマ ラミネーター A3/A4対応 ウォームアップ時",
+      "selection_reason": "4本ローラーのA3対応・150μmまで",
+      "sources": [
+        {
+          "brand": "アイリスオーヤマ",
+          "excerpt": "4本ローラーラミネーター LFA34AR-W\n対応フィルム 150μまで",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アイリスオーヤマ 4本ローラーラミネーター LFA34AR-W",
+          "url": "https://www.irisohyama.co.jp/products/electrical-appliances/office-appliances/laminator/a3type-laminator/laminator-a3-4/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "アスミックス L217A4",
-      "asin": "B0CKYPVY3R",
-      "brand": "Asmix",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51HRZaOuorL._AC_SL1378_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0CKYPVY3R",
-      "ref": "p2",
-      "search_key": "ラミネーター A3/A4対応 ラミネート 器 80~150μmフ",
-      "selection_score": 0.3,
-      "selected_variant": "ホワイト・本体1台"
-    },
-    {
-      "amazon_title": "アスミックス L413A3",
-      "asin": "B085SVD736",
-      "brand": "Asmix",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61uxaZGEvML._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B085SVD736",
-      "ref": "p3",
-      "search_key": "ラミネーター A3/A4対応 フィルム30枚付 75~150μm",
-      "selection_score": 0.3,
-      "selected_variant": "ホワイト・本体1台・リアトレー付"
-    },
-    {
-      "amazon_title": "bonsaii L421-A 国内仕様",
-      "asin": "B0GVMNV8F4",
+      "amazon_title": "bonsaii L409-A ラミネーター A4対応 100μmフィルム対応 ホワイト",
+      "asin": "B07PHSX45C",
       "brand": "bonsaii",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/711akbK6j5L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71RDk9JdoKL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GVMNV8F4",
+      "product_id": "AMZ-B07PHSX45C",
+      "provisional": true,
+      "rating": 4.3,
+      "ref": "p2",
+      "review_count": 3651,
+      "search_key": "bonsaii ラミネーター A4 フィルム50枚付 薄紙・厚紙",
+      "selection_reason": "A4対応で100μmフィルム",
+      "sources": [
+        {
+          "brand": "bonsaii",
+          "excerpt": "A4対応\n100μmフィルム対応\n名刺/カードサイズ対応\n外形寸法：約幅360×奥行147×高さ58mm",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "bonsaii 日本公式 A4 ラミネーター L409-A",
+          "url": "https://item.rakuten.co.jp/bonsaii-japan/4x-xgwx-0w1v/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "SINCHI 高性能ラミネーター A4対応 75-100μm（薄紙・厚紙対応）名刺・写真・はがき対応｜初心者でも簡単操作｜詰まり防止レバー搭載・ヒーターオートオフ機能・省スペース｜家庭・オフィス・学校用｜100μmラミネートフィルム10枚＆クリーニングシート1枚付き",
+      "asin": "B09MVVFTNQ",
+      "brand": "SINCHI",
+      "discovery_axis_id": "compact_storage",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71Yz4gFU7WL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B09MVVFTNQ",
+      "provisional": true,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 2058,
+      "search_key": "SINCHI 高性能ラミネーター A4対応 75-100μm（薄",
+      "selection_reason": "A4対応・75〜100μm・詰まり対処用レバー",
+      "sources": [
+        {
+          "brand": "SINCHI",
+          "excerpt": "商品番号： b09mvvftnq\nA4対応 75-100μm\n詰まり防止レバー搭載",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "SINCHI A4対応 75-100μm B09MVVFTNQ",
+          "url": "https://item.rakuten.co.jp/plays23/b09mvvftnq/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "bonsaii ラミネーター A4 フィルム50枚付 薄紙・厚紙対応 紙詰まり防止 名刺対応 コンパクト ホワイト L418-C",
+      "asin": "B0DFBQQGTL",
+      "brand": "bonsaii",
+      "discovery_axis_id": "compact_storage",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61cnLWjJy7L._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0DFBQQGTL",
+      "provisional": true,
+      "rating": 4.3,
       "ref": "p4",
-      "search_key": "bonsaii ラミネーター A4対応 フィルム5枚付 3モード",
-      "selection_score": 0.3,
-      "selected_variant": "グレー・本体1台・A4フィルム5枚"
+      "review_count": 392,
+      "search_key": "bonsaii ラミネーター A4 フィルム50枚付 薄紙・厚紙",
+      "selection_reason": "A4対応・薄紙と厚紙のモード・付属フィルム",
+      "sources": [
+        {
+          "brand": "bonsaii",
+          "excerpt": "a4 50枚フィルム付き 薄紙＆厚紙モード付き\nホワイト L418-C",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "bonsaii 日本公式 A4 50枚フィルム付き L418-C",
+          "url": "https://item.rakuten.co.jp/bonsaii-japan/rs-jp-l418-c/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Fellowes Amaris A3 FE-8058401",
-      "asin": "B0B3HS9S61",
-      "brand": "Fellowes",
+      "amazon_title": "ナカバヤシ ハイスペック ラミネーター 4本ローラー A3 ブラック Z2761",
+      "asin": "B07T82VV1V",
+      "brand": "ナカバヤシ",
+      "discovery_axis_id": "large_format",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/7195safKR4L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61q6kEP6oLL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0B3HS9S61",
+      "product_id": "AMZ-B07T82VV1V",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p5",
-      "search_key": "ClimatePartner Verified",
-      "selection_score": 0.3,
-      "selected_variant": "ホワイト・本体1台"
+      "review_count": 366,
+      "search_key": "ナカバヤシ(Nakabayashi) ナカバヤシ ハイスペック ラミネーター 4本ローラー A3",
+      "selection_reason": "4本ローラーA3・最大340mm・温度区分",
+      "sources": [
+        {
+          "brand": "ナカバヤシ(Nakabayashi)",
+          "excerpt": "ナカバヤシ ハイスペック ラミネーター 4本ローラー A3 ブラック Z2761\nこの商品について\nウォームアップ約40秒、ラミネートスピード約44秒(A4 サイズ00μm+薄紙の場合)\nフィルム厚100μm・150μm対応(150μmは厚紙のラミネートには対応していません)\n便利なローラー逆転機能付き\n安心の30分自動休止機能付き\nワイヤータイプのトレー付き › もっと見る\nブランド ナカバヤシ(Nakabayashi)\n色 ブラック\n商品の寸法 45.4長さ x 15幅 x 7.8高さ cm\n商品の重量 2.9 キログラム\nメーカー ナカバヤシ(Nakabayashi)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ナカバヤシ ハイスペック ラミネーター 4本ローラー A3 ブラック Z2761",
+          "url": "https://www.amazon.co.jp/dp/B07T82VV1V",
+          "verified": true
+        },
+        {
+          "brand": "ナカバヤシ",
+          "excerpt": "最大ラミネート幅:340mm\n温度設定:100μmと150μmの2段階切替え",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "ナカバヤシ ハイスペック ラミネーター 4本ローラー A3 ブラック Z2761",
+          "url": "https://item.rakuten.co.jp/chack0605/20240816181518_96/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "HP LB0305",
-      "asin": "B0DXT1TJBK",
-      "brand": "HP",
+      "amazon_title": "bonsaii ラミネーター A3対応 裁断機・角取り付 フィルム10枚付 100μm対応 紙詰まり防止 コンパクト 業務用 L318-A",
+      "asin": "B0DFBSXLDC",
+      "brand": "bonsaii",
+      "discovery_axis_id": "large_format",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51yTsx1SN+L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71V0NpRJX6L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0DXT1TJBK",
+      "product_id": "AMZ-B0DFBSXLDC",
+      "provisional": true,
+      "rating": 4.2,
       "ref": "p6",
-      "search_key": "HP ラミネーター LB0305/6本ローラー/高品質加工 ウォ",
-      "selection_score": 0.3,
-      "selected_variant": "本体1台・日本向け取扱説明書"
+      "review_count": 151,
+      "search_key": "bonsaii ラミネーター A3対応 裁断機・角取り付 フィル",
+      "selection_reason": "A3対応・裁断機と角取り付属のセット",
+      "sources": [
+        {
+          "brand": "bonsaii",
+          "excerpt": "ラミネーター a3 裁断機&角取り&フィルム10枚付属\nA3まで 100μmフィルム対応\nL318-A 5in1",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "bonsaii 日本公式 A3 多機能セット L318-A 5in1",
+          "url": "https://item.rakuten.co.jp/bonsaii-japan/bsrs-jp-l318a-set-gry/",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "workflow"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B01K4A57VC",
+            "reason": "4本ローラーのA3対応・150μmまで"
+          },
+          {
+            "anchor": null,
+            "asin": "B07PHSX45C",
+            "reason": "A4対応で100μmフィルム"
+          }
+        ]
+      },
+      {
+        "axis_id": "compact_storage",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09MVVFTNQ",
+            "reason": "A4対応・75〜100μm・詰まり対処用レバー"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DFBQQGTL",
+            "reason": "A4対応・薄紙と厚紙のモード・付属フィルム"
+          }
+        ]
+      },
+      {
+        "axis_id": "large_format",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07T82VV1V",
+            "reason": "4本ローラーA3・最大340mm・温度区分"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DFBSXLDC",
+            "reason": "A3対応・裁断機と角取り付属のセット"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 9,
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "home-document-laminators"
 }
