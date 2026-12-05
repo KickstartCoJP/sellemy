@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-aroma-diffusers-6-picks-18af67037d548188",
-  "request_sha256": "18af67037d548188147ca3ca6c9c0f46e8603b68b16b0be0229892c7f77cbe0e",
-  "image_sha256": "753a2ca07d486851e554784c75ccaf274609c660c2068352d5abf4340628dc07",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:41:48.709643+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-25T17:31:36.588798+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ca4e564713711bf8afa764011db1de649b0e40ab37e33825ab5df41821781518",
+  "member_binding_revision": 64,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 83.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-36-29-01a24446-538c-7b33-bfa4-81a7da13c500.jsonl",
+      "used_percent": 17.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 44,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:41:48.711881+00:00",
+  "summary": "アロマディフューザーを置く場所と使う時間を表現した、1536x1024のPNGアイキャッチ。",
+  "thread_id": "01a24448-722a-7063-90bc-85444e2e74bf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 170240,
+    "input_tokens": 180602,
+    "output_tokens": 849,
+    "reasoning_output_tokens": 16,
+    "total_tokens": 181451,
+    "uncached_input_tokens": 10362
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "ca4e564713711bf8afa764011db1de649b0e40ab37e33825ab5df41821781518",
+    "model": "gpt-6-sol",
+    "reason": "読書中の人物が自宅でアロマディフューザーを操作しており、明らかな解剖学的異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
