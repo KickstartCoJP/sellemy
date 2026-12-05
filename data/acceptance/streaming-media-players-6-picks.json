@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "bb1f9310c72f10c787c3545610a352301a70f3dbb22bd2181713a2d73292b1a9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22963,
+    "member_binding_revision": 4,
+    "output_tokens": 1255,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 393,
+    "reused_product_qa": true,
+    "session_id": "01a24445-92c0-7f80-998d-4e723e2c8ac1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5f4e158add56e1ab33f7b337b8d4125a7f0855784a5ed65e9a3dcb67b972c377",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazonの製品情報は「Fire TV Stick HD（第2世代）」を特定し、テレビのHDMI接続と最大1080pの出力を明記している。導入向けの端末として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ETOEの製品情報は「Model: D2861」、Google TV搭載、フルHD対応、およびTVer・Abemaを明記している。p1とはブランドと端末系列が異なり、同じ導入グループで紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick_4k",
+            "quote": "Fire TV Stick 4K Select。サポートされている解像度：最大4K Ultra HD。"
+          }
+        ],
+        "reason": "Amazonの製品情報は「Fire TV Stick 4K Select」と最大4K Ultra HD対応を明記している。4K対応スティック型のグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick_4k",
+            "quote": "Fire TV Stick 4K Max。4K Ultra HD。16GBストレージ。Wi-Fi 6E トライバンド（2.4GHz、5GHz、6GHz）。"
+          }
+        ],
+        "reason": "Amazonの製品情報は「Fire TV Stick 4K Max」、4K Ultra HD、16GBストレージ、Wi-Fi 6Eを明記している。p3とは別モデルとして識別でき、4K対応スティック型のグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_lan",
+            "quote": "Google TV Streamer（4K）。HDR、最大4K、60 FPS。イーサネット（10 / 100 / 1,000 Mbps）。"
+          }
+        ],
+        "reason": "Googleの仕様情報は「Google TV Streamer（4K）」とイーサネット端子を明記している。有線LANでつなぐグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_lan",
+            "quote": "Fire TV Cube（第3世代）は4Kストリーミングメディアプレーヤー。HDMI入力ポート。10/100イーサネット。"
+          }
+        ],
+        "reason": "Amazonの製品情報は「Fire TV Cube（第3世代）」を4Kストリーミングメディアプレーヤーと特定し、10/100イーサネットとHDMI入力ポートを明記している。p5とは別の端末で、有線LANでつなぐグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもストリーミングメディアプレーヤーとして識別でき、割り当てられた紹介グループに適合する。明白な重複や不適合は示されていない。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
