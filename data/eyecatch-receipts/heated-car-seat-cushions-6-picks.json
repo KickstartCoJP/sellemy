@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-heated-car-seat-cushions-6-picks-145f6aa6f311b906",
-  "request_sha256": "145f6aa6f311b9064fb8939a8da0988b19d830eacd88ff3318f65d79dbd9a3c6",
-  "image_sha256": "cd970d0f949fbb23470abd67cbebf4fd6becb0101a7432286b515192f006c069",
-  "width": 1536,
+  "generated_at": "2026-12-05T10:18:36.252162+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T20:53:08.572632+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b558c4c6d69c8fdc0c9d73fcf011816fa34b909d31efe37dd27aab6487337c45",
+  "member_binding_revision": 93,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/05/rollout-2026-12-05T19-02-00-01a245a7-4653-7a92-b263-033c89437b9c.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T10:18:36.253603+00:00",
+  "summary": "A person positions one USB cushion across the seat and backrest of a parked car. Verified 1536x1024 PNG.",
+  "thread_id": "01a245a7-4653-7a92-b263-033c89437b9c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 104192,
+    "input_tokens": 110102,
+    "output_tokens": 801,
+    "reasoning_output_tokens": 37,
+    "total_tokens": 110903,
+    "uncached_input_tokens": 5910
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Parked-car lifestyle",
+  "visual_qa": {
+    "image_sha256": "b558c4c6d69c8fdc0c9d73fcf011816fa34b909d31efe37dd27aab6487337c45",
+    "model": "gpt-6-sol",
+    "reason": "車の後部座席にUSBケーブル付きのクッションを置いており、手や物の形に明らかな異常は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
