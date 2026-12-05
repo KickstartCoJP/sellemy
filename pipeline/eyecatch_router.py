@@ -221,3 +221,36 @@ def ensure_routed_feature_eyecatch(*, feature_slug: str, title: str, summary: st
         slug=asset_key, title=title, category='feature', evidence=evidence, payload=payload,
         output=output, receipt_path=receipt_path,
     )
+
+
+def _independent_feature_cli():
+    """Only image generation is reused; the independent Purpose worker owns the feature."""
+    import argparse, re, subprocess
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--artifact-root',type=Path,required=True)
+    parser.add_argument('--feature-id',required=True)
+    args=parser.parse_args()
+    target=args.artifact_root.resolve(strict=True)
+    if not re.fullmatch(r'PH-[A-Z0-9-]+',args.feature_id):
+        raise ValueError('invalid feature identity')
+    if target==ROOT or not target.name.startswith('sellemy-purpose-auto-'+args.feature_id.lower()+'-'):
+        raise ValueError('invalid feature artifact worktree')
+    def git(root,*argv):
+        return subprocess.check_output(['git',*argv],cwd=root,text=True).strip()
+    if (Path(git(target,'rev-parse','--show-toplevel')).resolve()!=target or
+        Path(git(target,'rev-parse','--path-format=absolute','--git-common-dir')).resolve()!=
+        Path(git(ROOT,'rev-parse','--path-format=absolute','--git-common-dir')).resolve()):
+        raise ValueError('artifact worktree does not belong to existing production repository')
+    rows=json.loads((target/'config/purpose_features_seed.json').read_text())['features']
+    matches=[x for x in rows if x.get('feature_id')==args.feature_id]
+    if len(matches)!=1 or not re.fullmatch(r'[a-z0-9-]+',matches[0]['slug']):
+        raise ValueError('ambiguous or invalid feature seed')
+    f=matches[0]
+    receipt=ensure_routed_feature_eyecatch(feature_slug=f['slug'],title=f['title'],
+        summary=f['purpose_statement'],cues=[str(f.get('intro') or ''),str(f.get('scope_include') or '')],
+        artifact_root=target)
+    print(json.dumps(receipt,ensure_ascii=False))
+
+
+if __name__=='__main__':
+    _independent_feature_cli()

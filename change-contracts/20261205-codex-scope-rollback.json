@@ -1,0 +1,30 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-CODEX-ENV-ISOLATION-20261205",
+  "instruction_ref": "CTO-SELLEMY-CODEX-SCOPE-ROLLBACK-20261205-001 / CEO",
+  "instruction": "Rollback only PR459 common-source migration. Restore independent Purpose launcher and source; preserve shared isolated Designer and existing history; exact minimal patch of existing independent Purpose stage only, to reuse Designer and avoid stale staging contract code. No Short integration.",
+  "implementer": "sellemy-ops direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dc67ec6a100813fb69de3398acf690b",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "ops/com.kickstart.sellemy-purpose-discovery.plist",
+    "ops/purpose-independent-designer-rollback.json",
+    "pipeline/designer_codex_environment.py",
+    "pipeline/eyecatch_router.py",
+    "pipeline/purpose_auto_production.py",
+    "pipeline/purpose_feature_runtime.py",
+    "pipeline/purpose_regular_ops_tick.py",
+    "tests/test_purpose_shared_source_cutover_20261205.py",
+    "change-contracts/20261205-codex-scope-rollback.json",
+    "tests/test_shared_designer_codex_isolation.py"
+  ],
+  "preserved_rules": [
+    "PR434/437/438 Role separation; existing Designer home, binding, locks, image receipts, usage, independent Purpose state, schedules and approvals; subsequent article publications untouched; no branch merge, no new runtime or queue; exact before/after legacy stage patch applied only by CEO-approved promotion; no live changes before approval."
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_shared_source_cutover_20261205.py",
+    "tests/test_shared_designer_codex_isolation.py"
+  ]
+}

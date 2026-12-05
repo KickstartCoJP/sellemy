@@ -6,19 +6,16 @@ import html
 import json
 import shutil
 import sqlite3
-import subprocess
 from datetime import datetime
 from pathlib import Path
 
 import article_feature_relations as relations_store
 from eyecatch_router import ensure_routed_feature_eyecatch
-import purpose_ui
 from purpose_ui import ensure_theme_nav, nav_for_path, render_related_features as render_related_features_ui
 from typing import Any
 import xml.etree.ElementTree as ET
 
-SOURCE_ROOT = Path(__file__).resolve().parents[1]
-ROOT = SOURCE_ROOT
+ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / 'data' / 'sellemy.db'
 ARTICLES = ROOT / 'json' / 'articles.json'
 RELATION_SEED = ROOT / 'config' / 'purpose_relation_seed.json'
@@ -29,30 +26,6 @@ THEMES = ROOT / 'themes'
 BASE = 'https://www.sellemy.jp'
 START = '<!-- PURPOSE_RELATED_FEATURES_START -->'
 END = '<!-- PURPOSE_RELATED_FEATURES_END -->'
-
-def configure_artifact_root(path: Path) -> None:
-    """Select an existing registered feature worktree without importing its code."""
-    global ROOT, DB, ARTICLES, RELATION_SEED, FEATURE_SEED, SITEMAP, TOP, THEMES
-    target = path.resolve(strict=True)
-    if target == SOURCE_ROOT or not target.is_dir():
-        raise ValueError('feature artifact root must be a separate Git worktree')
-    def common(root):
-        result=subprocess.check_output(['git','rev-parse','--path-format=absolute','--git-common-dir'],
-                                       cwd=root,text=True).strip()
-        return Path(result).resolve()
-    def top(root):
-        return Path(subprocess.check_output(['git','rev-parse','--show-toplevel'],cwd=root,text=True).strip()).resolve()
-    if top(target)!=target or common(target)!=common(SOURCE_ROOT):
-        raise ValueError('feature artifact root is not a registered shared-source worktree')
-    ROOT=target
-    DB=ROOT/'data/sellemy.db'
-    ARTICLES=ROOT/'json/articles.json'
-    RELATION_SEED=ROOT/'config/purpose_relation_seed.json'
-    FEATURE_SEED=ROOT/'config/purpose_features_seed.json'
-    SITEMAP=ROOT/'sitemap.xml'
-    TOP=ROOT/'index.html'
-    THEMES=ROOT/'themes'
-    purpose_ui.FEATURES=FEATURE_SEED
 
 
 def _sha256(path: Path) -> str:
@@ -250,7 +223,6 @@ def apply_feature_slice(feature_id: str) -> dict[str, Any]:
         title=feature['title'],
         summary=feature['purpose_statement'],
         cues=[str(feature.get('intro') or ''), str(feature.get('scope_include') or '')],
-        artifact_root=ROOT,
     )
     backup_dir = Path.home() / 'Library/Application Support/Sellemy/purpose-feature-backups'
     backup_dir.mkdir(parents=True, exist_ok=True)
@@ -307,12 +279,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description='Apply one controlled Purpose Feature production-ready slice without pushing it.')
     parser.add_argument('--feature-id', required=True)
     parser.add_argument('--apply', action='store_true')
-    parser.add_argument('--artifact-root',type=Path)
     args = parser.parse_args()
-    if args.artifact_root is not None:
-        configure_artifact_root(args.artifact_root)
-    elif args.apply and SOURCE_ROOT == Path('/Users/kickstart/sellemy-prod-growth-20261016'):
-        raise ValueError('production source requires explicit separate feature artifact root')
     if not args.apply:
         feature = _load_feature(args.feature_id)
         relations = _load_relations(args.feature_id)

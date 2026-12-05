@@ -3,14 +3,13 @@ import argparse, fcntl, hashlib, json, os, tempfile
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-STATE_ROOT=Path(os.environ.get('SELLEMY_PURPOSE_STATE_ROOT',str(ROOT))).resolve()
 DISCOVERY=Path.home()/ 'Library/Application Support/Sellemy/purpose-discovery/latest.json'
 ARTICLE_SOURCE=Path('/Users/kickstart/sellemy-prod-growth-20261016/json/articles.json')
 GA4=Path.home()/ 'Library/Application Support/Sellemy/analytics/ga4_latest.json'
-STATE=STATE_ROOT/'data/purpose-regular-ops/state.json'
-LOCK=STATE_ROOT/'data/purpose-regular-ops/tick.lock'
-NEGATIVE=STATE_ROOT/'data/purpose-regular-ops/rejected-relations.json'
-PENDING=STATE_ROOT/'data/purpose-regular-ops/pending-revisions.json'
+STATE=ROOT/'data/purpose-regular-ops/state.json'
+LOCK=ROOT/'data/purpose-regular-ops/tick.lock'
+NEGATIVE=ROOT/'data/purpose-regular-ops/rejected-relations.json'
+PENDING=ROOT/'data/purpose-regular-ops/pending-revisions.json'
 BACKLOG=['PH-GROOMING','PH-OUTING','PH-SLEEP','PH-MAKEUP','PH-SUMMER-COMFORT','PH-DRYNESS','PH-SKINCARE']
 HIGH_RISK={'PH-DRYNESS','PH-SKINCARE'}
 
@@ -30,7 +29,7 @@ def refresh_actuals():
     rows=[r for r in x.get('pages',[]) if str(r.get('page_path','')).startswith('/themes/') and r.get('page_path')!='/themes/']
     out={'schema':'sellemy-purpose-actuals/v1','source':'GA4','source_generated_at':x.get('generated_at'),'range_days':x.get('range_days'),'features':rows,
          'totals':{'feature_pages':len(rows),'page_views':sum(int(r.get('page_views') or 0) for r in rows),'sessions':sum(int(r.get('sessions') or 0) for r in rows),'affiliate_clicks':sum(int(r.get('affiliate_clicks') or 0) for r in rows)}}
-    p=STATE_ROOT/'data/purpose-actuals/latest.json'; atomic(p,out)
+    p=ROOT/'data/purpose-actuals/latest.json'; atomic(p,out)
     return {'state':'updated','path':str(p),'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),**out['totals']}
 
 def published_features():
