@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-home-bakery-bread-makers-6-picks-c8d1fdb356e7b93d",
-  "request_sha256": "c8d1fdb356e7b93db84dad56059304957c40e0d04c0be3a844078ecb9ac12354",
-  "image_sha256": "f193faf26d109eaf6dc302b2b98572fa83de9ff80e1619de6f9766ecee7f66e9",
-  "width": 1536,
+  "generated_at": "2026-12-05T01:03:44.495474+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-24T18:11:52.003212+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b7aaeb8aed60744810c738f251eb2d77662741fbb4851efeeae5c94f54315634",
+  "member_binding_revision": 51,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T10-00-40-01a243b7-aa99-7341-94c8-fcadd7786a2e.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 58,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T01:03:44.496928+00:00",
+  "summary": "ホームベーカリーから焼きたてのパンを取り出すキッチンの一場面。設置スペースと生地作りの文脈も伝える構図。PNG・1536×1024を確認済み。",
+  "thread_id": "01a243a8-d6a7-7c43-844f-ed3cdcb04d35",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 159488,
+    "input_tokens": 165391,
+    "output_tokens": 771,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 166162,
+    "uncached_input_tokens": 5903
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "b7aaeb8aed60744810c738f251eb2d77662741fbb4851efeeae5c94f54315634",
+    "model": "gpt-6-sol",
+    "reason": "ホームベーカリーから焼き上がったパンを取り出す場面で、手や機器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
