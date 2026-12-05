@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-smart-rings-6-picks-1d9a0782f3c0001f",
-  "request_sha256": "1d9a0782f3c0001f811a6bef6a11c4e024294fab7bcfe45897a0ec120e5c3b1a",
-  "image_sha256": "dbdba28d0e83e6aa4b03c87a7459ee4340b8df0a60365b936ef3f13446a5ec4e",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:34:14.565415+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-24T12:11:32.510102+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a5ccac59af152089d1e2f5d731e5246bb166b8aeaa11db42935c082836cc8b87",
+  "member_binding_revision": 87,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-21-36-01a244dd-7dcb-76b1-bc62-d745ce1c4b33.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 87,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:34:14.567113+00:00",
+  "summary": "指輪のサイズを確かめる手元と充電器、旅行用ポーチを描いた。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a244e8-264d-7271-b53a-dbadf27a31bb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 143360,
+    "input_tokens": 154381,
+    "output_tokens": 909,
+    "reasoning_output_tokens": 64,
+    "total_tokens": 155290,
+    "uncached_input_tokens": 11021
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "a5ccac59af152089d1e2f5d731e5246bb166b8aeaa11db42935c082836cc8b87",
+    "model": "gpt-6-sol",
+    "reason": "指輪を指にはめる手元が自然に見え、スマートリングの記事内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

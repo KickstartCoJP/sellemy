@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-digital-thermometers-6-picks-85cfb51df0e7525e",
-  "request_sha256": "85cfb51df0e7525e611c1cffa38ee79b9f123fcdbe5122ac39cadb5eefe7e9b6",
-  "image_sha256": "8538ccfe8746c97fd72397a3c61873a25cd52ee32a0a3beab684e8867ec66abe",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:46:28.149081+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-25T10:27:00.778619+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e692274738873e496d3a2258353e6fc3af7865497d4684691c3b93e68694a122",
+  "member_binding_revision": 88,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-39-13-01a244ed-a141-72a3-a230-3b964fc67339.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 15,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:46:28.150421+00:00",
+  "summary": "わき下で測る動作を中心に、体温計の画面、ケース、交換用電池を一場面に収めた。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a244ed-a141-72a3-a230-3b964fc67339",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 173696,
+    "input_tokens": 179566,
+    "output_tokens": 674,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 180240,
+    "uncached_input_tokens": 5870
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "e692274738873e496d3a2258353e6fc3af7865497d4684691c3b93e68694a122",
+    "model": "gpt-6-sol",
+    "reason": "わき下に電子体温計を当てる様子が明確で、手や腕、体温計に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f1985d7af603ee94261fd2cf429f0047a3019de703d8a35201cfd61b3bbb37d8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24699,
+    "member_binding_revision": 4,
+    "output_tokens": 914,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 77,
+    "reused_product_qa": true,
+    "session_id": "01a2445c-00b7-7a81-9b33-676bfd6c9cfc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8bc7b34522a80aabf5f5b0509f56fd907f743a9706def48dae86769e356c10f3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "timing",
+            "quote": "わき下専用／予測方式 約10秒／実測方式"
+          }
+        ],
+        "reason": "DT-701として識別でき、わき下用の予測・実測式体温計として紹介できる。取扱説明書に「わき下専用／予測方式 約10秒／実測方式」とある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "timing",
+            "quote": "約15秒で予測／わき専用／予測・実測式"
+          }
+        ],
+        "reason": "CTE707として識別でき、わき用の予測・実測式体温計として紹介できる。メーカー資料に「約15秒で予測／わき専用／予測・実測式」とある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "display",
+            "quote": "コード番号 ET-C231P／ワキ下用／検温終了時にバックライトが点灯"
+          }
+        ],
+        "reason": "C231として識別でき、画面の照明を切り口に紹介できる。メーカー資料に「コード番号 ET-C231P／ワキ下用／検温終了時にバックライトが点灯」とある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "display",
+            "quote": "型式：CTEB532／わき下専用／バックライト"
+          }
+        ],
+        "reason": "CTEB532として識別でき、画面の照明を切り口に紹介できる。取扱説明書に「型式：CTEB532／わき下専用／バックライト」とある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery",
+            "quote": "わき専用／電源：リチウム電池 CR2016 × 1個"
+          }
+        ],
+        "reason": "MC-681として識別でき、交換用電池の種類を切り口に紹介できる。添付文書に「わき専用／電源：リチウム電池 CR2016 × 1個」とある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery",
+            "quote": "リチウム電池 CR2032×１個／予測はわき下"
+          }
+        ],
+        "reason": "掲載タイトルのTO-204AWTDIと添付文書のTO-204系列で識別でき、電池の種類を切り口に紹介できる。添付文書に「リチウム電池 CR2032×１個／予測はわき下」とある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は型番で識別できるわき用電子体温計で、各紹介切り口に2商品ずつ適合する。p2のCTE707とp4のCTEB532は異なる型番で、同一商品と示す積極的な根拠はない。記事が未提出のため、記事本文に関する項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

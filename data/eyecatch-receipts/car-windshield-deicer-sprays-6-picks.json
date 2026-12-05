@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-car-windshield-deicer-sprays-6-picks-8fc960e2d0b6010c",
-  "request_sha256": "8fc960e2d0b6010cb8b4f321156834c3ca00f65af8991b06ad1fea5f8ed1c841",
-  "image_sha256": "caf3193325b327e3b0a1526e7b6b61ba7896c8c16904dba7c4a3375d2182cdc6",
-  "width": 1536,
+  "generated_at": "2026-12-05T06:38:05.743412+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-10-01T20:21:18.221598+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6fa20147aa5d1517b7d76c1e07cf7b0ff037bc4a2f0bf6e5ea3a83e649a8e2d7",
+  "member_binding_revision": 87,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T15-33-14-01a244e8-264d-7271-b53a-dbadf27a31bb.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 8,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T06:38:05.745143+00:00",
+  "summary": "冬の朝、霜が付いた車のフロントガラスを見ながらスプレーを手に取る場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a244e8-264d-7271-b53a-dbadf27a31bb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 189568,
+    "input_tokens": 195863,
+    "output_tokens": 737,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 196600,
+    "uncached_input_tokens": 6295
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "6fa20147aa5d1517b7d76c1e07cf7b0ff037bc4a2f0bf6e5ea3a83e649a8e2d7",
+    "model": "gpt-6-sol",
+    "reason": "霜の付いた車のフロントガラスとスプレーボトルを持つ人物が写っており、明らかな形状や手足の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }

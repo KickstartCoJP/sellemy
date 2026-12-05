@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "aca5382aad5578f847fde08fb7d8816a7c9390fb1811d65e823538415dc65086",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22275,
+    "member_binding_revision": 4,
+    "output_tokens": 1352,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 422,
+    "reused_product_qa": true,
+    "session_id": "01a2445a-1fb8-76f0-abdb-6dee1d85b60c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "327760b091f0d75443aa73f05aed1f7375f31c9bf32fccca5f6211bd9f528936",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Oura Ringのメンバーシップ。iOSとAndroidに対応。"
+          }
+        ],
+        "reason": "掲載名はOura Ring 5を示す。公式資料の「iOSとAndroidに対応」「日本在住のメンバーは月額999円（税込）、または年額11,800円（税込）」を基に、継続費用を含めた選び方を紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SOXAI RING 2。本体のほかに月額費用はかかりません。アプリも無料でご利用いただけます。"
+          }
+        ],
+        "reason": "掲載名はSOXAI RING 2を示す。公式資料の「本体のほかに月額費用はかかりません。アプリも無料でご利用いただけます」を基に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "charging",
+            "quote": "RingConn Gen 3。充電ケース。Gen 3充電ケースは全サイズ対応。"
+          }
+        ],
+        "reason": "掲載名と公式資料はRingConn Gen 3を示す。公式資料の「充電ケース」「Gen 3充電ケースは全サイズ対応」が充電器を軸にした紹介を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "charging",
+            "quote": "To charge your Circular Ring 2, use the Circular Portable Wireless Charger included in your packaging, along with the provided USB-C charging cable."
+          }
+        ],
+        "reason": "掲載名と公式ガイドはCircular Ring 2を示す。付属の携帯用ワイヤレス充電器とUSB-Cケーブルについて、公式ガイドに記載がある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fit_first",
+            "quote": "Amazfit Helio Ring。日本向けサイズ：8、10、12。"
+          }
+        ],
+        "reason": "掲載名と公式資料はAmazfit Helio Ringを示す。公式資料の日本向けサイズ「8、10、12」が、サイズを先に確かめる切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fit_first",
+            "quote": "対象リング：SOXAI RING 1.1。サイズ展開：12、14、16、18、20、22、24、26号の8種類。"
+          }
+        ],
+        "reason": "掲載名はSOXAIのリングを示し、提供されたモデル情報はSOXAI RING 1.1。公式資料には「対象リング：SOXAI RING 1.1」と8種類のサイズが記載され、サイズを先に確かめる切り口で紹介できる。掲載名だけでは世代を特定できないため、本文で世代固有の事実を述べる際は資料との対応を保つ必要がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれもスマートリングとして企画に適合し、各紹介切り口で紹介できる。p2は「SOXAI RING 2」、p6の資料は「SOXAI RING 1.1」を示し、同一商品を示す肯定的な根拠はない。記事がないため、本文に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
