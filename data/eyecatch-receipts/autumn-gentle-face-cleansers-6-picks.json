@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-autumn-gentle-face-cleansers-6-picks-b253a32f6059eb16",
-  "request_sha256": "b253a32f6059eb16a63279c08e209ccf5e3ccce2d8557b6d2c7ec09addb81300",
-  "image_sha256": "c4efc0c2827c3774770b8a89ad9e849a4f969cb2fb8cfe0d7cae6680ca9e8c9f",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:35:19.739662+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-25T10:48:53.604354+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a73f482b4ad0ed6bcfb23cb0c16301a240c40a7a2d3f7b699f5f446bcca8b662",
+  "member_binding_revision": 62,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 83.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-30-27-01a24440-cf2f-7f51-b37c-35c8fd8f1e5b.jsonl",
+      "used_percent": 17.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 30,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:35:19.741965+00:00",
+  "summary": "秋の洗面台で洗顔料の泡を手に取る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24440-cf2f-7f51-b37c-35c8fd8f1e5b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 194560,
+    "input_tokens": 200885,
+    "output_tokens": 710,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 201595,
+    "uncached_input_tokens": 6325
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "a73f482b4ad0ed6bcfb23cb0c16301a240c40a7a2d3f7b699f5f446bcca8b662",
+    "model": "gpt-6-sol",
+    "reason": "洗面台で泡立てた洗顔料を手に持つ場面で、記事のテーマに合っている。明らかな指や腕の異常、物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
