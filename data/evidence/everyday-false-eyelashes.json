@@ -4,191 +4,444 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "lash_design",
+      "id": "popular",
       "keywords": [
-        "長さ",
-        "密度",
-        "束感",
-        "目尻"
+        "人気"
       ],
-      "label": "仕上がりに合わせる毛束の配置"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "coverage",
+      "id": "outer_corner",
       "keywords": [
-        "フルタイプ",
+        "目尻用",
         "部分用",
-        "横幅",
-        "カット調整"
+        "ポイントタイプ"
       ],
-      "label": "装着する範囲とサイズ"
+      "label": "目尻だけに足して印象を調整できる部分用"
     },
     {
-      "id": "band_attachment",
+      "id": "short_lash_length",
       "keywords": [
-        "透明軸",
-        "黒軸",
-        "軸の素材",
-        "接着剤付属",
-        "取り外し方"
+        "つけまつげ ショート ナチュラル"
       ],
-      "label": "軸の仕様と接着剤の用意"
+      "label": "毛丈が短めのつけまつげ"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/everyday-false-eyelashes/everyday-false-eyelashes.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "40b565e6429844de6b69140535918043b51a5156af023b480ad5a2d2f668b83b",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24902,
+      "member_binding_revision": 4,
+      "output_tokens": 1024,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 161,
+      "session_id": "01a243f1-dd97-7060-8c36-e41b958f18f8",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "評価 4.2、レビュー411件。"
+            }
+          ],
+          "reason": "メーカー資料は「自然な長さと濃さ」「太めのベース糸」と説明する。Amazon掲載では#01、評価4.2、411件のレビューが確認でき、定番を探す読者に紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "評価 4.1、レビュー438件。"
+            }
+          ],
+          "reason": "Amazon掲載は「03星降るまなざし」を一束ずつの粘着付き部分用つけまつげと示す。評価4.1、438件のレビューがあり、グルー不要の選択肢として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "outer_corner",
+              "quote": "04 LONG。目尻のボリューム感が、さりげない華やかさをプラス。目尻タイプ。2ペア。"
+            }
+          ],
+          "reason": "メーカー資料は04 LONGを「目尻タイプ」と明記し、目尻のボリューム感を説明する。目尻に足す用途に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "outer_corner",
+              "quote": "つけまつげ ナチュラル目尻 短め 5ペア (M9)。"
+            }
+          ],
+          "reason": "Amazon掲載のM9の商品名に「ナチュラル目尻 短め」とあり、商品説明は薄く柔軟なバンドと、余分な透明部分を切る必要があることを示す。目尻用として紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "short_lash_length",
+              "quote": "のりが付いている。毛量が少なく短めのタイプ。"
+            }
+          ],
+          "reason": "Amazon掲載はKLS26を毛量が少なく短めの粘着付き部分用つけまつげと示す。短めの毛丈を選ぶ用途に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "short_lash_length",
+              "quote": "8mm×Cカールの短め設計。根元が自粘のノーグルータイプ。"
+            }
+          ],
+          "reason": "Amazon掲載は01 エアナチュラルを8mm×Cカールの短め設計、自粘タイプと示す。毛丈を具体的に示せる短めの選択肢として紹介できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はブランド・商品名・型番または商品形態で識別でき、同一本体や色・数量だけの違いを示す根拠はない。各商品はつけまつげとして企画に適合し、指定された3つの紹介切り口に2商品ずつ配置できる。根拠は各商品の簡潔な紹介に足りる。記事は未提出のため、記事本文に関する項目は評価対象外としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "ディーアップ エアリーカールラッシュ 01 (2ペア)",
-      "asin": "B0B1Q8BTNY",
-      "brand": "D-UP",
+      "amazon_title": "スプリングハート アイラッシュ ナチュラル",
+      "asin": "B000FP4A10",
+      "brand": "Koji",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/618j9tql4UL._AC_SL1450_.jpg",
-      "matched_comparison_axes": [
-        "band_attachment",
-        "coverage",
-        "lash_design"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51cKwfQo-xL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0B1Q8BTNY",
+      "product_id": "AMZ-B000FP4A10",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p1",
-      "search_key": "LASHCHARM つけまつげ のり不要 部分用 透明軸 束感ま",
-      "selection_score": 0.85,
-      "selected_variant": {
-        "model": "エアリーカールラッシュ",
-        "variant": "01 NATURAL",
-        "pairs": 2,
-        "pack_count": 1,
-        "JAN": "4946324040901"
-      }
+      "review_count": 411,
+      "search_key": "Koji Spring Heart Eyelash Natural",
+      "selection_reason": "メーカーが自然な長さと濃さ、太めのベース糸と説明する定番の#1。",
+      "sources": [
+        {
+          "brand": "Koji",
+          "excerpt": "Spring Heart Eyelash Natural\nAbout this item\nCountry of Origin: Eyelashes: Vietnam, Adhesive: Japan\nIngredients: As registered as miscellaneous goods, there is no ingredient label\nContents: 1 piece\nProduct Size (Width x Depth x Height): 4.1 x 0.8 x 4.1 in. (105mm x 20mm x 103mm)\nWeight: 14 (unit not specified in source) › See more product details\nColor #01\nBrand Koji\nMaterial Synthetic Hair\nItem dimensions L x W x H 23 x 23 x 23 mm\nMaterial Feature Natural, Reusable\nItem Form Pair\nMounting Type Adhesive\nUnit Count 1 Count\nNumber of Items 1\nPackage Size Name Individually See more\nBrand: Koji",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Spring Heart Eyelash Natural",
+          "url": "https://www.amazon.co.jp/dp/B000FP4A10?th=1",
+          "verified": true
+        },
+        {
+          "brand": "Koji",
+          "excerpt": "スプリングハート アイラッシュ ナチュラル。カラー #01。内容量 1個。 日本Amazonの商品ページ（2026年12月5日 JST）在庫あり。新品購入枠 ￥318。評価 4.2、レビュー411件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "スプリングハート アイラッシュ ナチュラル",
+          "url": "https://www.amazon.co.jp/dp/B000FP4A10?language=ja_JP&th=1",
+          "verified": true
+        },
+        {
+          "brand": "コージー本舗",
+          "excerpt": "自然な長さと濃さで、まつげとなじみやすく、目元をさりげなく強調。太めのベース糸でアイラインを強調するタイプ。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "アイラッシュ#1 スプリングハート",
+          "url": "https://www.koji-honpo.co.jp/products/detail/1351",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ドーリーウインク イージーラッシュ No.04 すっぴんカジュアル 1ペア",
-      "asin": "B083YVKZ5B",
-      "brand": "ドーリーウインク",
+      "amazon_title": "Lumieyes グルー不要 部分つけまつげ 03星降るまなざし",
+      "asin": "B0F6CYRY9R",
+      "brand": "Ｓｉｌｋ　Ｃｅｌｅｂ",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61gs-P4CgEL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "band_attachment",
-        "coverage"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/616ycL9KZxL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B083YVKZ5B",
+      "product_id": "AMZ-B0F6CYRY9R",
+      "provisional": false,
+      "rating": 4.1,
       "ref": "p2",
-      "search_key": "LASHIDOL 部分つけまつげ のり不要 上まつげ 接着剤不要",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "イージーラッシュ",
-        "variant": "No.04 すっぴんカジュアル",
-        "colour": "ブラック",
-        "pairs": 1,
-        "pack_count": 1,
-        "JAN": "4972915045048"
-      }
+      "review_count": 438,
+      "search_key": "Ｓｉｌｋ　Ｃｅｌｅｂ Lumieyes False Eyelashes, No Glu",
+      "selection_reason": "同じ03の購入先で、透明軸・粘着付き・一束ごとの部分用を確認。",
+      "sources": [
+        {
+          "brand": "Ｓｉｌｋ　Ｃｅｌｅｂ",
+          "excerpt": "Lumieyes False Eyelashes, No Glue, No Glue, No False Eyelashes, No Glue, No Glue, Black, 1 Second, Partial False Eyelashes, Easy to Wear, 3D False Eyelashes, For Beginners, 3D Feel, Cute, Natural\nAbout this item\n【Imitation Revolution! No glue required false eyelashes | Easy to use for beginners: These false eyelashes can be applied without glue. It is easy to use even for those who are not used to it, and will significantly reduce their makeup time in the morning\n(This product has been inspected by a JIS certification agency in Japan. No glue required, gentle on the skin: Comes with adhesive tape, just stick it directly on the eyelids. Self-adhesive tape is pre-attached at the base of the eyelashes, so no glue or glue is required. It can be easily worn by anyone while reducing skin irritation\n(Natural mote design for Japanese). Transparent Shaft & Premium Synthetic Hair for a Natural Look: Lumieyes false eyelashes are made with a transparent band that fits naturally around your eyes, giving it a finished look that looks like your own eyelashes\n(Excellent Cost Performance & Freely Arrangement) Each box contains 36 - 48 bundles, so you can use only the amount you need, making it very economical. In addition to daily makeup, you can also arrange it according to the occasion\n(Comes with tweezers ready to use & includes limited quantity samples) Even first-time users. Comes with dedicated tweezers and a friendly design that can be used immediately upon arrival. Grips lashes securely for easy & clean application\nPrecautions for Use: Do not use this product if it is not suitable for your skin or if there is any abnormalities such as wounds, swelling, or eczema. If abnormalities such as redness, swelling, itching, or irritation occur during or after use, please stop using and consult a physician. Take care not to let the adhesive part and included tweezers touch the eyes or mucous membranes. When removing, do not pull forcefully, so as not to put any strain on your eyelashes or eyes › See more product details\nColor 03 Starry Nozzles - idol Soft Natural\nBrand Ｓｉｌｋ　Ｃｅｌｅｂ\nItem Form クラスター\nMounting Type Self-adhesive\nUnit Count 1 Count\nNumber of Items 1\nPackage Size Name Individually\nManufacturer silkmuse\nUPC 797457819629 See more\nVisit the Ｓｉｌｋ　Ｃｅｌｅｂ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Lumieyes False Eyelashes, No Glue, No Glue, No False Eyelashes, No Glue, No Glue, Black, 1 Second, Partial False Eyelashes, Easy to Wear, 3D False Eyelashes, For Beginners, 3D Feel, Cute, Natural",
+          "url": "https://www.amazon.co.jp/dp/B0F6CYRY9R?th=1",
+          "verified": true
+        },
+        {
+          "brand": "Ｓｉｌｋ　Ｃｅｌｅｂ",
+          "excerpt": "Lumieyes グルー不要 部分つけまつげ 03星降るまなざし。1束ずつの部分用つけまつげ。まつげの根元にあらかじめ粘着テープ。透明バンド。専用ピンセット付き。 日本Amazonの商品ページ（2026年12月5日 JST）在庫あり。新品購入枠 ￥1,382。評価 4.1、レビュー438件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Lumieyes グルー不要 部分つけまつげ 03星降るまなざし",
+          "url": "https://www.amazon.co.jp/dp/B0F6CYRY9R?language=ja_JP&th=1",
+          "verified": true
+        },
+        {
+          "brand": "Silk Celeb Lumieyes",
+          "excerpt": "色：03星降るまなざしーidolのすっぴんナチュラル。商品番号 b0f6cyry9r。まつげの根元にあらかじめ粘着テープがついている。",
+          "http_status": 200,
+          "source_type": "retailer_product_instructions",
+          "title": "03星降るまなざし idolのすっぴんナチュラル",
+          "url": "https://item.rakuten.co.jp/okmono/b0f6cyry9r/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "コージー ドーリーウインク サロンアイラッシュ NO7 まんまる黒目なイヌ 1ペア (x 1)",
-      "asin": "B098JHSGVH",
-      "brand": "ドーリーウインク",
+      "amazon_title": "ディーアップ エアリーカールラッシュ 04 (2ペア)",
+      "asin": "B0B1Q8S1Z6",
+      "brand": "D-UP",
+      "discovery_axis_id": "outer_corner",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/31un2Uwr90S._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "coverage",
-        "lash_design"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/61w8wBFcx7L._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B098JHSGVH",
+      "product_id": "AMZ-B0B1Q8S1Z6",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p3",
-      "search_key": "つけまつげ のり不要 240束 大容量 部分つけまつげ ナチュラ",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "サロンアイラッシュ",
-        "variant": "No.07 まんまる黒目なイヌ",
-        "colour": "ブラック",
-        "pairs": 2,
-        "pack_count": 1,
-        "JAN": "4972915045475",
-        "glue_included": true
-      }
+      "review_count": 326,
+      "search_key": "D-UP Airy Curl Lash 04 (2 Pairs)",
+      "selection_reason": "メーカー同型04 LONGは目尻タイプで、上向きのカールと目尻ボリューム。",
+      "sources": [
+        {
+          "brand": "D-UP",
+          "excerpt": "D-UP Airy Curl Lash 04 (2 Pairs)\nAbout this item\nIdeal curls that last all day!\nAiry and light curls like \"eyelash perm\" can be enjoyed with false eyelashes\n04 LONG / Adds a subtle touch of elegance with volume at the outer corner of the eye\nEye Butt Type\nContents: 2 pairs › See more product details\nColor Black\nBrand D-UP\nMaterial Synthetic Hair\nMaterial Feature Natural\nItem Form Pair\nMounting Type Adhesive\nUnit Count 1 Count\nNumber of Items 1\nPackage Size Name 2 Pair\nNet Content Count 2 Pair See more\nVisit the D-UP(ディーアップ) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "D-UP Airy Curl Lash 04 (2 Pairs)",
+          "url": "https://www.amazon.co.jp/dp/B0B1Q8S1Z6?th=1",
+          "verified": true
+        },
+        {
+          "brand": "D-UP",
+          "excerpt": "ディーアップ エアリーカールラッシュ 04 (2ペア)。04 LONG / 目尻のボリューム感。目尻タイプ。内容量 / 2ペア。 日本Amazonの商品ページ（2026年12月5日 JST）在庫あり。新品購入枠 ￥1,200。評価 4.0、レビュー326件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ディーアップ エアリーカールラッシュ 04 (2ペア)",
+          "url": "https://www.amazon.co.jp/dp/B0B1Q8S1Z6?language=ja_JP&th=1",
+          "verified": true
+        },
+        {
+          "brand": "D-UP",
+          "excerpt": "根元から立ち上がったくるんと上向きのカール。04 LONG。目尻のボリューム感が、さりげない華やかさをプラス。目尻タイプ。2ペア。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Airy Curl LASH 04 LONG",
+          "url": "https://d-up.co.jp/eyelashes/airycurllash/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ダイヤモンドラッシュ Darling EyeLash ダーリンアイラッシュ 03 魅力的ロング",
-      "asin": "B0DMRN5CTL",
-      "brand": "ダイヤモンドラッシュ",
+      "amazon_title": "つけまつげ ナチュラル目尻 短め 5ペア (M9)",
+      "asin": "B0BK3MJ32N",
+      "brand": "emotao",
+      "discovery_axis_id": "outer_corner",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51ow72Pt-NL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "lash_design"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/51oFc8FIhJL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0DMRN5CTL",
+      "product_id": "AMZ-B0BK3MJ32N",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "つけまつげ のり不要 部分つけまつげ 3D ナチュラル束感 韓国",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "ダーリンアイラッシュ",
-        "variant": "03 魅力的ロング",
-        "pairs": 2,
-        "pack_count": 1
-      }
+      "review_count": 110,
+      "search_key": "emotao False Eyelashes, Natural Outer C",
+      "selection_reason": "同型M9は目尻向けで、薄く柔軟な透明バンド。",
+      "sources": [
+        {
+          "brand": "emotao",
+          "excerpt": "False Eyelashes, Natural Outer Corner, Short, Upper Eyelashes, Lower Eyelashes, Popular, Handmade False Eyelashes, Actress Eyelashes, Light Makeup, Daily Makeup, 5 Pairs (M9)\nAbout this item\n(All Handmade) Uses emotao's special technology, so the hair is thin and there is no feeling of foreign objects even when worn, it is soft, comfortable, lightweight, and does not hurt your eyes, and has a natural finish and is highly flexible\nEasy to Wear: These false eyelash bands are thin and flexible, so they are easy to wear and maintain well\nUsage: The transparent part at the root is horizontally long up to the unattached part of the eyelashes, and needs to be cut with scissors\n【Reusable】Adjust and correct the style to fit your eyes, if used correctly, one pair can be used approximately 10 times\n【Quality Assurance】 If you are not satisfied with the product within 30 days after receiving it, please contact us No Questions Asked Return Policy › See more product details\nColor Black\nBrand emotao\nMaterial Feature Reusable\nItem Form Pair\nMounting Type Adhesive\nUnit Count 5.00 Piece\nNumber of Items 5\nPackage Size Name 5 pairs\nNet Content Count 5 Pair\nManufacturer emotao See more\nBrand: emotao",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "False Eyelashes, Natural Outer Corner, Short, Upper Eyelashes, Lower Eyelashes, Popular, Handmade False Eyelashes, Actress Eyelashes, Light Makeup, Daily Makeup, 5 Pairs (M9)",
+          "url": "https://www.amazon.co.jp/dp/B0BK3MJ32N?th=1",
+          "verified": true
+        },
+        {
+          "brand": "emotao",
+          "excerpt": "つけまつげ ナチュラル目尻 短め 5ペア (M9)。バンドは薄く柔軟。根本の透明な部分はまつげがついていないところまで横に長く、はさみで切る必要があります。 日本Amazonの商品ページ（2026年12月5日 JST）在庫あり。新品購入枠 ￥999。評価 4.2、レビュー110件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "つけまつげ ナチュラル目尻 短め 5ペア (M9)",
+          "url": "https://www.amazon.co.jp/dp/B0BK3MJ32N?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ミッシュブルーミン No.202 ナチュラルドール 単品 グルー付 簡単 束感 つけまつげ",
-      "asin": "B0FPC9JZWT",
-      "brand": "ミッシュブルーミン",
+      "amazon_title": "LZM 部分つけまつげ 自己粘着 部分用 透明軸 グルー不要 短め KLS26",
+      "asin": "B0FCXVXFTV",
+      "brand": "LZM",
+      "discovery_axis_id": "short_lash_length",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51UBbSQ8ACL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "band_attachment",
-        "lash_design"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/714X4qfcUJL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0FPC9JZWT",
+      "product_id": "AMZ-B0FCXVXFTV",
+      "provisional": true,
+      "rating": 4.1,
       "ref": "p5",
-      "search_key": "のり不要つけまつげ 部分 ナチュラル 透明軸 粘着力強い 初心者",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "インフィニティライン",
-        "variant": "No.202BK NATURAL DOLL",
-        "color": "ニュアンスブラック",
-        "pairs": 1,
-        "pack_count": 1,
-        "mini_glue_included": true
-      }
+      "review_count": 573,
+      "search_key": "LZM 部分つけまつげ 自己粘着 部分用 つけまつげ ナチュラル",
+      "selection_reason": "同一ASIN KLS26の商品説明に毛量少なめ・毛丈短め・粘着済み、商品名に透明軸。",
+      "sources": [
+        {
+          "brand": "LZM",
+          "excerpt": "LZM 部分つけまつげ 自己粘着 部分用 透明軸 グルー不要 短め KLS26。のりが付いている。毛量が少なく短めのタイプ。 日本Amazonの商品ページ（2026年12月5日 JST）在庫あり。新品購入枠 ￥834。評価 4.1、レビュー573件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "LZM 部分つけまつげ 自己粘着 部分用 透明軸 グルー不要 短め KLS26",
+          "url": "https://www.amazon.co.jp/dp/B0FCXVXFTV?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "SHISEIDO(資生堂) アイラッシェズ N3 まつ毛2セット、接着剤 3.3g",
-      "asin": "B00DEIJ9PC",
-      "brand": "資生堂",
+      "amazon_title": "EMEDA 部分つけまつげ 自粘 のり不要 8mm Cカール 黒 120束 01 エアナチュラル",
+      "asin": "B0H7XH13MC",
+      "brand": "EMEDA",
+      "discovery_axis_id": "short_lash_length",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/419KfU0qq3L._AC_SY300_SX300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [
-        "band_attachment",
-        "lash_design"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/713-sGhD3oL._AC_UL320_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B00DEIJ9PC",
+      "product_id": "AMZ-B0H7XH13MC",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "つけまつげ のり不要 部分つけまつげ 1秒マツエク 接着剤不要",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "model": "資生堂 アイラッシェズ",
-        "variant": "N3",
-        "pairs": 2,
-        "pack_count": 1,
-        "adhesive": "3.3g",
-        "JAN": "4901872667420"
-      }
+      "review_count": 663,
+      "selection_reason": "同一ASINのAmazon正規販売者掲載で01 エアナチュラル、8mm×Cカールの短め設計、120束、自粘・在庫ありを確認済み。",
+      "sources": [
+        {
+          "brand": "EMEDA",
+          "excerpt": "EMEDA Partial False Eyelashes, Self-Adhesive, No Glue, 0.3 inches (8 mm), C\nAbout this item\n【Hardly noticeable, natural volume】 With a shorter design of 8mm x C curl, this false eyelash creates an easy-to-achieve natural look as if your own eyelashes have increased. The perfect volume for everyday makeup for commuting, school, and office use\nNo glue required and time saving: Glue-free type with self-adhesive roots. Just pinch one bundle and stick it on to easily complete the look. Easy to use even for self eyelash extension beginners. Can also be used partially, such as just the outer corners of the eyes\n【All-day Adhesion from Morning to Night】After applying, lightly blend with your fingers for easier fit. Designed to stay in place even on days when you're concerned about movement, sebum, or humidity (Individual experiences may vary)\n【Low irritation design for peace of mind】Using polyester fiber for a low irritation design, emphasizing reduced burden on the eyes, it offers a light feel for easy daily use with a natural cluster eyelash effect\nLarge Capacity of 120 Bundles & Case Included: 120 bundles per box, convenient for everyday use. Disposable type, no maintenance required — simply peel gently from the base when removing. Comes with a storage case for clean storage and smart portability › See more product details\nColor Black\nBrand EMEDA\nItem Form Individual\nMounting Type adhissive\nUnit Count 1.0 本\nNumber of Items 1\nPackage Size Name Large Capacity\nNet Content Count 120 Count\nItem Highlight Self-adhesive tiers for commuting to work or school, and office makeup. Lightweight PBT fibers for a natural holdSelf-adhesive tiers for commuting to work or school, and office makeup. Lightweight PBT fibers for a natural h… See more\nItem Length 8 Millimeters See more\nVisit the EMEDA Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "EMEDA Partial False Eyelashes, Self-Adhesive, No Glue, 0.3 inches (8 mm), C",
+          "url": "https://www.amazon.co.jp/dp/B0H7XH13MC?th=1",
+          "verified": true
+        },
+        {
+          "brand": "EMEDA",
+          "excerpt": "EMEDA 部分つけまつげ 自粘 のり不要 8mm Cカール 黒 120束 01 エアナチュラル。8mm×Cカールの短め設計。根元が自粘のノーグルータイプ。1箱120束入り、使い切りタイプ。 日本Amazonの商品ページ（2026年12月5日 JST）在庫あり。新品購入枠 ￥713。評価 4.3、レビュー663件。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "EMEDA 部分つけまつげ 自粘 のり不要 8mm Cカール 黒 120束 01 エアナチュラル",
+          "url": "https://www.amazon.co.jp/dp/B0H7XH13MC?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "band_attachment",
-      "coverage",
-      "lash_design"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "asin": "B000FP4A10",
+            "reason": "メーカーが自然な長さと濃さ、太めのベース糸と説明する定番の#1。"
+          },
+          {
+            "asin": "B0F6CYRY9R",
+            "reason": "同じ03の購入先で、透明軸・粘着付き・一束ごとの部分用を確認。"
+          }
+        ]
+      },
+      {
+        "axis_id": "outer_corner",
+        "products": [
+          {
+            "asin": "B0B1Q8S1Z6",
+            "reason": "メーカー同型04 LONGは目尻タイプで、上向きのカールと目尻ボリューム。"
+          },
+          {
+            "asin": "B0BK3MJ32N",
+            "reason": "同型M9は目尻向けで、薄く柔軟な透明バンド。"
+          }
+        ]
+      },
+      {
+        "axis_id": "short_lash_length",
+        "products": [
+          {
+            "asin": "B0FCXVXFTV",
+            "reason": "同一ASIN KLS26の商品説明に毛量少なめ・毛丈短め・粘着済み、商品名に透明軸。"
+          },
+          {
+            "asin": "B0H7XH13MC",
+            "reason": "同一ASINのAmazon正規販売者掲載で01 エアナチュラル、8mm×Cカールの短め設計、120束、自粘・在庫ありを確認済み。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "brand_count": 4,
+    "candidate_count": 21,
+    "comparison_axes_covered": [],
+    "content_duplicates_removed": [
+      {
+        "asin": "B0B1Q8S1Z6",
+        "check_items": {
+          "color_design_only": "UNKNOWN",
+          "function_structure_difference": "UNKNOWN",
+          "independent_comparison_value": "UNKNOWN",
+          "manufacturer_brand_relation": "UNKNOWN",
+          "sales_packaging_only": "UNKNOWN",
+          "same_product_body": "FAIL",
+          "series_generation_difference": "UNKNOWN",
+          "size_capacity_difference": "UNKNOWN"
+        },
+        "duplicate_of_asin": "B0B1Q8S1Z6",
+        "reason": "same_asin"
+      }
+    ],
+    "method": "ai_selection_three_axes_two_each",
+    "retained_qa_passed_asins": [
+      "B000FP4A10",
+      "B0F6CYRY9R",
+      "B0B1Q8S1Z6",
+      "B0BK3MJ32N"
+    ],
+    "targeted_replacement": true
   },
   "slug": "everyday-false-eyelashes"
 }
