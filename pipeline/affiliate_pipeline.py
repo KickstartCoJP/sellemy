@@ -113,6 +113,8 @@ def normalize_date(value: str) -> str:
     raw = value.strip().replace("/", "-").replace(".", "-")
     if len(raw) == 8 and raw.isdigit():
         raw = f"{raw[:4]}-{raw[4:6]}-{raw[6:]}"
+    if re.fullmatch(r"\d{2}-\d{2}-\d{4}",raw):
+        return datetime.strptime(raw,"%m-%d-%Y").date().isoformat()
     return date.fromisoformat(raw[:10]).isoformat()
 
 
@@ -122,7 +124,7 @@ def dict_rows(path: Path) -> Iterable[tuple[int, dict[str, str]]]:
     for i, line in enumerate(raw):
         cols = next(csv.reader([line]))
         joined = "|".join(cols)
-        if any(x in joined for x in ("発生日", "注文日", "トラッキングID", "注文番号", "注文ID", "成果発生")):
+        if any(x in joined for x in ("発生日", "注文日", "トラッキングID", "注文番号", "注文ID", "成果発生", "紹介料合計")):
             header_at = i
             break
     if header_at is None:
@@ -150,9 +152,12 @@ def record_raw(db: sqlite3.Connection, provider: str, path: Path, source_kind: s
 
 def amazon_rows(path: Path, digest: str) -> list[tuple]:
     out = []
+    proof_path = path.with_suffix(".proof.json")
+    proof = json.loads(proof_path.read_text()) if proof_path.is_file() else {}
+    verified_tag = proof.get("tracking_id") if proof.get("sha256") == digest and (proof.get("period_start"),proof.get("period_end")) == file_period(path) else None
     for n, row in dict_rows(path):
-        tracking = text(row, "トラッキングID", "Tracking ID", "tracking_id")
-        day = text(row, "発送日", "注文日", "発生日", "Date", "date")
+        tracking = text(row, "トラッキングID", "Tracking ID", "tracking_id") or verified_tag or ""
+        day = text(row, "発送日", "注文日", "発生日", "日付", "Date", "date")
         if not day:
             continue
         try:
@@ -236,6 +241,9 @@ def file_period(path: Path) -> tuple[str | None, str | None]:
                 return normalize_date(str(start)), normalize_date(str(end))
         except (ValueError, json.JSONDecodeError):
             pass
+    exact = re.fullmatch(r"amazon-official-(\d{4}-\d{2}-\d{2})-(\d{4}-\d{2}-\d{2})\.csv",path.name)
+    if exact:
+        return tuple(normalize_date(x) for x in exact.groups())
     match = re.search(r'(20\d{2})-(0[1-9]|1[0-2])', path.name)
     if match:
         year, month = map(int, match.groups())
