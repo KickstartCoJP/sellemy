@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-portable-ssd-6-picks-970c5ea57b89391c",
-  "request_sha256": "970c5ea57b89391c8a951acc7e25e41025a43706e784e8c3009acd0c00dc57e2",
-  "image_sha256": "2b437131a99dc6a5ecc234406319fa1cbbdb837224b7e31d6e43ed917e0639ab",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:06:34.297158+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-24T16:10:10.972891+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c798b66867401e3f347c75fadab988c0f8a8faad0d3b69ee5a6bbbb91c87dbb2",
+  "member_binding_revision": 57,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T11-59-51-01a24424-c92a-7742-afc0-a678a8a30e14.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 94,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:06:34.298525+00:00",
+  "summary": "ノートPCにケーブル式ポータブルSSDを接続する生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24424-c92a-7742-afc0-a678a8a30e14",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 172544,
+    "input_tokens": 178342,
+    "output_tokens": 596,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 178938,
+    "uncached_input_tokens": 5798
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern_home_workspace",
+  "visual_qa": {
+    "image_sha256": "c798b66867401e3f347c75fadab988c0f8a8faad0d3b69ee5a6bbbb91c87dbb2",
+    "model": "gpt-6-sol",
+    "reason": "ポータブルSSDがケーブルでノートPCに接続されており、手や物体に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
