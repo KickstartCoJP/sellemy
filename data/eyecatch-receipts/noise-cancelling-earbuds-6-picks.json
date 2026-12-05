@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-noise-cancelling-earbuds-6-picks-6098a478ba5aaf5f",
-  "request_sha256": "6098a478ba5aaf5f7d204998a11f9de914de8345b18255f62fdc9d3b65e2cd52",
-  "image_sha256": "924ebd5824c7a4b24cbf8208cfa9c7f3057600a9659584cbfeaf2ba89ce9313e",
-  "width": 1536,
+  "generated_at": "2026-12-05T02:58:41.107753+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-24T12:29:08.719778+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d6821ae6f84dde312f4ad5b10fe28bc8d2d4283b2e6f2e68abe9a9a2fa74e3ad",
+  "member_binding_revision": 56,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T11-55-33-01a24420-d9b7-7023-8372-d31675b9d97d.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 70,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T02:58:41.109670+00:00",
+  "summary": "通勤前にイヤホンを装着し、奥のPCが会議への切り替えを示す生活シーン。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a24422-c8f0-75d0-b4a5-c343d634d575",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 192000,
+    "input_tokens": 203482,
+    "output_tokens": 923,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 204405,
+    "uncached_input_tokens": 11482
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "d6821ae6f84dde312f4ad5b10fe28bc8d2d4283b2e6f2e68abe9a9a2fa74e3ad",
+    "model": "gpt-6-sol",
+    "reason": "イヤホンを着けた人物が会議用のノートパソコンの前におり、手や物の形に明らかな異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
