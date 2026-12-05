@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import fcntl
+from contextvars import ContextVar
 import json
 import os
 import re
@@ -13,6 +14,72 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
+
+_SHORT_ISOLATION_HOME: ContextVar[Path | None] = ContextVar('short_codex_home', default=None)
+
+_SHORT_SURFACES = frozenset({
+    'bu-codex-sellemy-short-creative',
+    'bu-codex-sellemy-short-qa',
+})
+
+
+def _short_codex_home(root: Path, surface_key: str, thread_id: str, *,
+                      account_home: Path | None = None) -> Path:
+    if surface_key not in _SHORT_SURFACES:
+        raise CodexProviderError('Short Codex surface is not allowlisted')
+    account_home = Path(account_home or (Path.home() / '.codex')).resolve()
+    auth = account_home / 'auth.json'
+    if not auth.is_file():
+        raise CodexProviderError('existing Codex account authentication is unavailable')
+    profile = Path(__file__).resolve().parents[1] / 'config' / 'codex-env' / f'{surface_key}.toml'
+    if not profile.is_file():
+        raise CodexProviderError(f'Short Codex role profile missing: {surface_key}')
+    home = root / '.runtime' / 'short-codex-homes' / surface_key
+    home.mkdir(mode=0o700, parents=True, exist_ok=True)
+    config = home / 'config.toml'
+    expected = profile.read_text(encoding='utf-8')
+    if config.exists() and config.read_text(encoding='utf-8') != expected:
+        raise CodexProviderError(f'Short Codex isolated config drift: {surface_key}')
+    if not config.exists():
+        config.write_text(expected, encoding='utf-8')
+        config.chmod(0o600)
+    link = home / 'auth.json'
+    if link.is_symlink():
+        if link.resolve() != auth:
+            raise CodexProviderError('Short Codex account binding differs from existing account')
+    elif link.exists():
+        raise CodexProviderError('unexpected local Short Codex credential file')
+    else:
+        link.symlink_to(auth)
+    state_path, _ = _runtime_paths(root, surface_key)
+    previous = _read_state(state_path).get('session_id')
+    sessions_to_keep = {thread_id}
+    if isinstance(previous, str) and previous:
+        sessions_to_keep.add(previous)
+    for session_id in sessions_to_keep:
+        existing = list((home / 'sessions').glob('**/*' + session_id + '*.jsonl*'))
+        if existing:
+            continue
+        legacy = list((account_home / 'sessions').glob('**/*' + session_id + '*.jsonl*'))
+        if not legacy and session_id == thread_id:
+            raise CodexProviderError(f'Short Codex canonical rollout unavailable: {surface_key}')
+        for file in legacy:
+            rel = file.relative_to(account_home / 'sessions')
+            target = home / 'sessions' / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(file, target)
+    return home
+
+
+def _active_codex_home():
+    return _SHORT_ISOLATION_HOME.get()
+
+def _codex_env():
+    env = dict(os.environ)
+    home = _active_codex_home()
+    if home is not None:
+        env['CODEX_HOME'] = str(home)
+    return env
 
 class CodexProviderError(RuntimeError):
     pass
@@ -399,7 +466,7 @@ def _archive_context(root: Path, surface_key: str, session_id: str, binding: dic
         shutil.copy2(state_path, archive / state_path.name)
     if brief_path.exists():
         shutil.copy2(brief_path, archive / brief_path.name)
-    sessions = sorted((Path.home() / '.codex' / 'sessions').glob(f'**/*{session_id}.jsonl'))
+    sessions = sorted(((_active_codex_home() or (Path.home() / '.codex')) / 'sessions').glob(f'**/*{session_id}.jsonl*' if _active_codex_home() else f'**/*{session_id}.jsonl'))
     copied = []
     for index, path in enumerate(sessions, 1):
         target = archive / f'session-{index:02d}-{path.name}'
@@ -433,7 +500,7 @@ def _start_compacted_thread(command: tuple[str, ...], model: str, root: Path,
     try:
         completed = subprocess.run(
             args, input=prompt, text=True, capture_output=True, timeout=timeout,
-            check=False, cwd=str(root),
+            check=False, cwd=str(root), env=_codex_env(),
         )
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise CodexProviderError(f'Codex compact thread creation failed: {type(exc).__name__}') from exc
@@ -612,13 +679,13 @@ def _write_state(path: Path, value: dict) -> None:
 def _run(command: list[str], *, prompt: str, timeout: int, cwd: Path) -> subprocess.CompletedProcess:
     try:
         return subprocess.run(command, input=prompt, text=True, capture_output=True,
-                              timeout=timeout, check=False, cwd=str(cwd))
+                              timeout=timeout, check=False, cwd=str(cwd), env=_codex_env())
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise CodexProviderError(f'Codex invocation failed: {type(exc).__name__}') from exc
 
 
 def _session_file(thread_id: str) -> Path | None:
-    root = Path.home() / '.codex' / 'sessions'
+    root = (_active_codex_home() or (Path.home() / '.codex')) / 'sessions'
     files = list(root.glob(f'**/*{thread_id}*.jsonl'))
     return max(files, key=lambda path: path.stat().st_mtime) if files else None
 
@@ -728,19 +795,19 @@ def _queue_turn(command: tuple[str, ...], model: str, thread_id: str, root: Path
             '--model', model, '--config', f'model_reasoning_effort={effort}', thread_id, '-']
     try:
         completed = subprocess.run(args, input=prompt, text=True, capture_output=True,
-                                   timeout=timeout, check=False, cwd=str(root))
+                                   timeout=timeout, check=False, cwd=str(root), env=_codex_env())
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise CodexProviderError(f'Codex resume invocation failed: {type(exc).__name__}') from exc
     if completed.returncode:
         diagnostic = (completed.stderr or completed.stdout or '').strip()[-1000:]
-        if 'already has an active writer' in diagnostic:
+        if 'already has an active writer' in diagnostic and _active_codex_home() is None:
             marker = f'[SELLEMY-RUNTIME-{uuid.uuid4()}]'
             message = marker + '\n' + prompt
             queue_args = [*command, 'queue', '--remote', 'unix://', '--thread', thread_id, '--message', message,
                           '--model', model, '--config', f'model_reasoning_effort={effort}', '--cd', str(root)]
             try:
                 queued = subprocess.run(queue_args, text=True, capture_output=True, timeout=30,
-                                        check=False, cwd=str(root))
+                                        check=False, cwd=str(root), env=_codex_env())
             except (OSError, subprocess.TimeoutExpired) as exc:
                 raise CodexProviderError(f'Codex queue invocation failed: {type(exc).__name__}') from exc
             if queued.returncode:
@@ -862,7 +929,7 @@ def _refresh_brief(command: tuple[str, ...], model: str, session_id: str, root: 
         return usage
 
 
-def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
+def _generate_persistent_inner(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
                         timeout: int, root: Path, surface_key: str = 'bu-codex-sellemy',
                         max_turns: int | None = None, stage: str = '', usage_key: str = '') -> tuple[dict, dict]:
     """Generate on the Codex thread currently bound to a canonical BU-002 Member.
@@ -958,6 +1025,19 @@ def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prom
         'context_rotation': context_rotation, 'context_rollback': context_rollback,
         'context_state': context_state, **usage,
     }
+
+
+def generate_persistent(command, model, schema, prompt, *, timeout, root, surface_key='bu-codex-sellemy', max_turns=None, stage='', usage_key=''):
+    kwargs = dict(timeout=timeout, root=root, surface_key=surface_key, max_turns=max_turns, stage=stage, usage_key=usage_key)
+    if surface_key not in _SHORT_SURFACES:
+        return _generate_persistent_inner(command, model, schema, prompt, **kwargs)
+    binding = _member_binding(surface_key)
+    home = _short_codex_home(Path(root).resolve(), surface_key, binding['current_url'])
+    token = _SHORT_ISOLATION_HOME.set(home)
+    try:
+        return _generate_persistent_inner(command, model, schema, prompt, **kwargs)
+    finally:
+        _SHORT_ISOLATION_HOME.reset(token)
 
 
 def generate(command: tuple[str, ...], model: str, schema: dict, prompt: str, *, timeout: int) -> dict:
