@@ -3,6 +3,7 @@ from __future__ import annotations
 import fcntl
 from contextvars import ContextVar
 from core_codex_environment import (CodexEnvironmentError, ROLES as CORE_STATELESS_ROLES, WRITER, prepare as prepare_core, command_with_policy)
+from designer_codex_environment import (designer_home, designer_lock, prepare_designer, designer_env, designer_command)
 import json
 import os
 import re
@@ -20,6 +21,7 @@ from pathlib import Path
 # existing invocation until their respective independently approved cutovers.
 _PURPOSE_ISOLATION_HOME: ContextVar[Path | None] = ContextVar('purpose_codex_home', default=None)
 _SHORT_ISOLATION_HOME: ContextVar[Path | None] = ContextVar('short_codex_home', default=None)
+_DESIGNER_ISOLATION_HOME: ContextVar[Path | None] = ContextVar('designer_codex_home', default=None)
 _PURPOSE_SURFACES = frozenset({
     'bu-codex-sellemy-purpose-semantic',
     'bu-codex-sellemy-purpose-qa',
@@ -126,10 +128,12 @@ def _purpose_codex_home(root: Path, surface_key: str, thread_id: str, *,
 
 
 def _active_codex_home() -> Path | None:
-    return _SHORT_ISOLATION_HOME.get() or _PURPOSE_ISOLATION_HOME.get()
+    return _DESIGNER_ISOLATION_HOME.get() or _SHORT_ISOLATION_HOME.get() or _PURPOSE_ISOLATION_HOME.get()
 
 
 def _codex_env() -> dict[str, str]:
+    if _DESIGNER_ISOLATION_HOME.get() is not None:
+        return designer_env(_DESIGNER_ISOLATION_HOME.get())
     env = dict(os.environ)
     home = _active_codex_home()
     if home is not None:
@@ -560,6 +564,11 @@ def _start_compacted_thread(command: tuple[str, ...], model: str, root: Path,
     )
     args = [*command, 'exec', '--json', '--skip-git-repo-check', '--model', model,
             '--config', f'model_reasoning_effort={effort}', '--cd', str(root), '-']
+    if _DESIGNER_ISOLATION_HOME.get() is not None:
+        args = designer_command(args)
+        prompt = ('Initialize the existing Designer role compact context from the supplied guidance. '
+                  'Do not edit files or inspect unrelated data. Reply exactly READY.\nCANON_BRIDGE:\n' +
+                  canon_bridge.read_text(encoding='utf-8') + '\nBRIEF:\n' + brief_path.read_text(encoding='utf-8'))
     try:
         completed = subprocess.run(
             args, input=prompt, text=True, capture_output=True, timeout=timeout,
@@ -895,6 +904,8 @@ def _collect_queued_turn(thread_id: str, marker: str, *, timeout: int) -> tuple[
 def _queue_turn(command: tuple[str, ...], model: str, thread_id: str, root: Path, prompt: str, *, timeout: int, effort: str) -> tuple[str, dict]:
     args = [*command, 'exec', 'resume', '--json', '--skip-git-repo-check',
             '--model', model, '--config', f'model_reasoning_effort={effort}', thread_id, '-']
+    if _DESIGNER_ISOLATION_HOME.get() is not None:
+        args = designer_command(args)
     try:
         completed = subprocess.run(args, input=prompt, text=True, capture_output=True,
                                    timeout=timeout, check=False, cwd=str(root), env=_codex_env())
@@ -902,6 +913,9 @@ def _queue_turn(command: tuple[str, ...], model: str, thread_id: str, root: Path
         raise CodexProviderError(f'Codex resume invocation failed: {type(exc).__name__}') from exc
     if completed.returncode:
         diagnostic = (completed.stderr or completed.stdout or '').strip()[-1000:]
+        if _DESIGNER_ISOLATION_HOME.get() is not None:
+            # A desktop daemon queue is not an isolated Designer route.
+            raise CodexProviderError('Isolated Designer resume failed: ' + (diagnostic or str(completed.returncode)))
         if 'already has an active writer' in diagnostic:
             marker = f'[SELLEMY-RUNTIME-{uuid.uuid4()}]'
             message = marker + '\n' + prompt
@@ -1111,6 +1125,12 @@ def _generate_persistent_inner(command: tuple[str, ...], model: str, schema: dic
         '\n\nYour final response MUST be one raw JSON object only, with no Markdown or commentary. OUTPUT_SCHEMA:\n' +
         json.dumps(strict_schema, ensure_ascii=False)
     )
+    if _DESIGNER_ISOLATION_HOME.get() is not None:
+        task_prompt = ('Execute the canonical BU-002 Designer role with the supplied Visual canon and Brief. '
+                       'Do not edit files or inspect unrelated data. Use built-in image_gen.\nCANON_BRIDGE:\n' +
+                       canon_bridge.read_text(encoding='utf-8') + '\nBRIEF:\n' +
+                       brief_path.read_text(encoding='utf-8') + '\nTASK:\n' + prompt +
+                       '\nReturn only the JSON object. OUTPUT_SCHEMA:\n' + json.dumps(strict_schema,ensure_ascii=False))
     effort = os.environ.get('SELLEMY_CODEX_REASONING_EFFORT', 'low').strip() or 'low'
     final, usage = _queue_turn(command, model, session_id, root, task_prompt, timeout=timeout, effort=effort)
     value = _json_object(final)
@@ -1146,7 +1166,20 @@ def _generate_persistent_inner(command: tuple[str, ...], model: str, schema: dic
 def generate_persistent(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
                         timeout: int, root: Path, surface_key: str = 'bu-codex-sellemy',
                         max_turns: int | None = None, stage: str = '', usage_key: str = '') -> tuple[dict, dict]:
-    """Bind approved Purpose/Short subprocesses and rollout lookup to isolated Role homes."""
+    """Bind approved persistent Role invocations to isolated Role homes."""
+    if surface_key == DESIGNER_SURFACE:
+        try:
+            with designer_lock():
+                binding = _member_binding(surface_key)
+                home = prepare_designer(binding['current_url'])
+                token = _DESIGNER_ISOLATION_HOME.set(home)
+                try:
+                    return _generate_persistent_inner(command, model, schema, prompt, timeout=timeout,
+                        root=root, surface_key=surface_key,max_turns=max_turns,stage=stage,usage_key=usage_key)
+                finally:
+                    _DESIGNER_ISOLATION_HOME.reset(token)
+        except CodexEnvironmentError as exc:
+            raise CodexProviderError(str(exc)) from exc
     if surface_key not in _SHORT_SURFACES and surface_key not in _PURPOSE_SURFACES:
         return _generate_persistent_inner(command, model, schema, prompt, timeout=timeout,
                                           root=root, surface_key=surface_key,

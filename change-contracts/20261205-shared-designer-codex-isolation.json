@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-CODEX-ENV-ISOLATION-20261205",
+  "instruction_ref": "CTO-SELLEMY-CODEX-ENV-ISOLATION-POSTRELEASE-20261205-001 / parent CEO 2026-12-05",
+  "instruction": "Isolate the shared Core/Purpose Designer Member with one private home, exact bound paginated-thread transfer, shared lock and explicit image-tool profile. Common-source deployment is a prerequisite. Preserve account, model, effort, binding, existing history, image receipt and usage.",
+  "implementer": "sellemy-ops direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dc67ec6a100813fb69de3398acf690b",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "pipeline/designer_codex_environment.py",
+    "pipeline/codex_provider.py",
+    "pipeline/codex_eyecatch.py",
+    "pipeline/eyecatch_router.py",
+    "tests/test_shared_designer_codex_isolation.py",
+    "change-contracts/20261205-shared-designer-codex-isolation.json"
+  ],
+  "preserved_rules": [
+    "No production changes, Job replay, Member rotation at cutover, desktop config or auth mutation. Preserve existing source snapshots and text role routes. No desktop daemon fallback. Shared-source cutover and normal Job image generation verification required."
+  ],
+  "acceptance_tests": [
+    "tests/test_shared_designer_codex_isolation.py"
+  ]
+}
