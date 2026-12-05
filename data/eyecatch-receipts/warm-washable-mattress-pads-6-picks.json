@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-warm-washable-mattress-pads-6-picks-210224fcdf49cf74",
-  "request_sha256": "210224fcdf49cf7485515afa090ced9a058cc3356f02c90b8a405a16e9579d83",
-  "image_sha256": "ded9c64b98c778c422c0567f1697ce69df32d787d690d0db2fad7bd0af255779",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:23:01.690402+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T03:02:40.639915+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "340ca8c8a616d0284d9110b73ac75ad50559ba9cc72957576fc1d4da11498f34",
+  "member_binding_revision": 60,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-21-47-01a24438-e03c-7923-8d33-67ad6a2d4cb3.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 98,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:23:01.692744+00:00",
+  "summary": "冬用敷きパッドの四隅を留める場面を描いた生活写真。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a24436-ec34-7780-b741-d5c617ec1a63",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 118144,
+    "input_tokens": 122364,
+    "output_tokens": 624,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 122988,
+    "uncached_input_tokens": 4220
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "340ca8c8a616d0284d9110b73ac75ad50559ba9cc72957576fc1d4da11498f34",
+    "model": "gpt-6-sol",
+    "reason": "ベッドの敷きパッドを手で持ち上げ、固定用ゴムを付けている様子が自然に見え、明らかな手指や物体の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
