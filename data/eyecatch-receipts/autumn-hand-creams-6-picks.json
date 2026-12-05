@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-autumn-hand-creams-6-picks-333a8d92b2ed42d9",
-  "request_sha256": "333a8d92b2ed42d91cec3005180054ffc9081dedace1fea34bdf1ffcb4cb8b23",
-  "image_sha256": "8f587990a126921134d3f2a5f8aca5c85e82fefdf1e208f922155b777f14f2c1",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:18:31.456956+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-16T19:16:45.867412+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6c439c48924f13a5d2e5131ea2058442d5bbdb81e9aa27f3b8de9c5e6da457bd",
+  "member_binding_revision": 59,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-14-56-01a24432-9840-7551-be66-773cff61bc7c.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 24,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:18:31.458527+00:00",
+  "summary": "秋の室内でハンドクリームを手に塗る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24431-978b-7401-8659-7a3177bb78cc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 190976,
+    "input_tokens": 197424,
+    "output_tokens": 728,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 198152,
+    "uncached_input_tokens": 6448
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "6c439c48924f13a5d2e5131ea2058442d5bbdb81e9aa27f3b8de9c5e6da457bd",
+    "model": "gpt-6-sol",
+    "reason": "手にハンドクリームを塗る場面で、明らかな指や腕の異常、物の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
