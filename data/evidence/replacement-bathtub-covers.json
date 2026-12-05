@@ -4,181 +4,405 @@
   "category": "dailygoods",
   "comparison_axes": [
     {
-      "id": "bathtub_fit",
+      "id": "popular",
       "keywords": [
-        "浴槽形状",
-        "製品寸法",
-        "ふちへの掛かり",
-        "切り欠き"
+        "人気・定番"
       ],
-      "label": "浴槽の形とふたの実寸"
+      "label": "人気・定番"
     },
     {
-      "id": "opening_storage",
+      "id": "price_lower",
       "keywords": [
-        "シャッター式",
-        "折りたたみ式",
-        "組み合わせ式",
-        "一枚の重量",
-        "収納寸法"
+        "候補の中で価格を抑えたいとき"
       ],
-      "label": "開閉方式と収納時の大きさ"
+      "label": "候補の中で価格を抑えたいとき"
     },
     {
-      "id": "construction_care",
+      "id": "price_higher",
       "keywords": [
-        "素材",
-        "断熱材",
-        "溝",
-        "縁の構造",
-        "使用可能な洗剤"
+        "候補の中で予算に余裕があるとき"
       ],
-      "label": "素材・断熱構造と清掃条件"
+      "label": "候補の中で予算に余裕があるとき"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/replacement-bathtub-covers/replacement-bathtub-covers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "95300619fb12eb23c30e13a01c9952ae16184e3068737c7f90f6dd49640c0385",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 24157,
+      "member_binding_revision": 4,
+      "output_tokens": 1033,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 118,
+      "session_id": "01a243f3-50f7-73e2-b92f-939250b703fb",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Amazon Bestseller #1 in Bathtub Lids"
+            }
+          ],
+          "reason": "東プレの折りたたみ式風呂ふたL14。メーカー資料に「L14 | 75×140cm用 | 750×1392×11」とあり、サイズを示して紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Amazon Bestseller #4 in Bathtub Lids"
+            }
+          ],
+          "reason": "Belcaの折りたたみ式風呂ふたMS-OM11-MO。掲載情報に「70 x 111.4 x 1.1 cm」とあり、p1とは寸法と型番が異なる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_lower",
+              "quote": "observed_price: 2499"
+            }
+          ],
+          "reason": "ミエ産業のシャッター式風呂ふたM10_WH。掲載情報に約70×101.5cmの寸法があり、価格を抑えたい候補として提示できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_lower",
+              "quote": "observed_price: 2355"
+            }
+          ],
+          "reason": "オーエのシャッター式風呂ふたM-11 77032。掲載情報に「70 x 110 cm」とあり、p3とは型番と寸法が異なる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_higher",
+              "quote": "observed_price: 12798"
+            }
+          ],
+          "reason": "パナソニックのGTD74KN91は、メーカー資料で「断熱組フタ：１６００用」と識別できる。交換用の風呂ふたというテーマに合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "price_higher",
+              "quote": "observed_price: 13900"
+            }
+          ],
+          "reason": "LIXIL・INAXのBL-SC74154-Kは、メーカー資料でルキナ適合の巻フタと確認できる。p5とは構造と対象が異なる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも交換用の風呂ふたとして識別でき、型番、寸法、構造などから相互の明白な重複はない。各商品は指定された紹介グループに適合し、掲載情報に基づく簡潔な紹介が可能。記事本文は未提出のため、本文に関する項目は判定しない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Belca(ベルカ) 日本製 お掃除しやすい 風呂ふた 波型シャッター式 風呂ふた 幅75×長さ152cm ホワイト 軽量 Ag+銀イオン 抗菌 防カビ加工 MS-NL15-W",
-      "asin": "B0FVLZ1BX1",
-      "brand": "Belca",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41DK4AFNQTL._AC_SL1050_.jpg",
-      "matched_comparison_axes": [
-        "opening_storage"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0FVLZ1BX1",
-      "ref": "p1",
-      "search_key": "Belca(ベルカ) 日本製 お掃除しやすい 風呂ふた 波型シャ",
-      "selection_score": 0.49,
-      "selected_variant": {
-        "color": "ホワイト",
-        "size_cm": [
-          75,
-          152
-        ],
-        "type": "波型シャッター",
-        "weight_kg": 2.25
-      }
-    },
-    {
-      "amazon_title": "[VGVG] 風呂ふた 折りたたみ お風呂 蓋大型 ワイドサイズ 【幅85/90cm】 抗菌 防カビ 保温 浴槽の蓋 戸建て 広い浴槽 オーダーメイド感覚 防汚 撥水 お手入れ簡単 ホワイト (幅90cm,長さ150cm)",
-      "asin": "B0GFWF6ZJR",
-      "brand": "VGVG",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61piERT3xtL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0GFWF6ZJR",
-      "ref": "p2",
-      "search_key": "風呂ふた 折りたたみ お風呂 蓋大型 ワイドサイズ 抗菌 防カビ",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "ホワイト",
-        "size_cm": [
-          90,
-          150
-        ]
-      }
-    },
-    {
-      "amazon_title": "【オンライン限定】ミエ産業 ABS樹脂製 組み合わせ風呂ふた 防カビ 製品サイズ 68×108cm 2枚組 ホワイト M11_WH",
-      "asin": "B0DM4MBK9C",
-      "brand": "ミエ産業",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51fLvK8y6nL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0DM4MBK9C",
-      "ref": "p3",
-      "search_key": "風呂ふた 折りたたみ 風呂の蓋 小型 ミニサイズ 抗菌 防カビ",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "ホワイト",
-        "size_cm": [
-          68,
-          108
-        ],
-        "pieces": 2,
-        "weight_kg": 2.28
-      }
-    },
-    {
-      "amazon_title": "【オンライン限定】 ミエ産業 コンパクト 折りたたみ式風呂ふた Ag+銀イオン抗菌加工 防カビ加工 防汚加工 製品サイズ 65×121.5cm モカ S12_MO",
-      "asin": "B0FGNDRPSP",
-      "brand": "ミエ産業",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/9117dbQfPcL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "opening_storage"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0FGNDRPSP",
-      "ref": "p4",
-      "search_key": "ミエ産業 コンパクト 折りたたみ式風呂ふた Ag+銀イオン抗菌加",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "モカ",
-        "size_cm": [
-          65,
-          121.5
-        ],
-        "type": "折りたたみ"
-      }
-    },
-    {
-      "amazon_title": "抗菌＆防カビ 折りたたみ風呂ふた 日本製 (65cm, 119cm) S12 サイズ",
-      "asin": "B0DWMT3LXP",
+      "amazon_title": "東プレ 折りたたみ 風呂ふた 抗菌 Ag+ メタリックグレー 75×139cm 日本製 L14",
+      "asin": "B001GTS65A",
       "brand": "東プレ",
+      "candidate_price_observed_at": "2026-12-05T02:04:35.032138+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41PAHqBgclL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0DWMT3LXP",
-      "ref": "p5",
-      "search_key": "抗菌＆防カビ 折りたたみ風呂ふた 日本製 (65cm, 119c",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "size_cm": [
-          65,
-          119
-        ],
-        "material": "PP/エラストマー",
-        "weight_kg": 2.2
-      }
+      "image_url": "https://m.media-amazon.com/images/I/51mKsKxgo5L._AC_UL320_.jpg",
+      "observed_price": 4776,
+      "product_id": "AMZ-B001GTS65A",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 11504,
+      "search_key": "東プレ 折りたたみ 風呂ふた 抗菌 Ag+ メタリックグレー 7",
+      "selection_reason": "折りたたみ式。75×140cm用、実寸75×139.2cm。",
+      "sources": [
+        {
+          "brand": "東プレ",
+          "excerpt": "Topre L14 Folding Bath Lid, Antibacterial, Ag+, Metallic Gray, 29.5 x 55.4 inches (75 x 139 cm), Made in Japan\nOverall Size: 750 x 1,392 x 11 mm (Approx. 29.5 x 54.8 x 0.4 inches) Product Weight: Approx. 6.2 lbs (2.8 kg) Suitable Bathroom Size: For 750 x 1,400 mm Mufan powder is added to the soft parts. It may come off at the beginning of use, but it has no effect on the human body There may be some folding creases remaining, but they will gradually disappear Please note that discoloration may occur when using bath products containing sulfur content or hot spring water When washing, please use a neutral detergent When wet, mold is likely to occur, so please air dry indoors Cannot be used for chlorine disinfection, bathtub water purification and heating devices (24-hour baths) › See more product details\nASIN B001GTS65A Customer Reviews 4.2 4.2 out of 5 stars (11,511) 4.2 out of 5 stars Amazon Bestseller #382 in Home & Kitchen ( See Top 100 in Home & Kitchen ) #1 in Bathtub Lids Date First Available September 28, 2008\nColor ‎metallic grey Size ‎75×139cm Manufacturer ‎東プレ(Topre Corporation) Included Components ‎No Material ‎Body: Poropropylene, Soft, Anti-slip: Olefin elastomer. Body: Polopropylene, Soft, Anti-slip: Olefin elastomer Item Weight ‎2 Kilograms Is Dishwasher Safe ‎No Product Dimensions ‎75 x 139.2 x 1.1 cm; 2 kg Package Weight ‎2.56 Kilograms Batteries Required ‎No Batteries Included ‎No\n",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Topre L14 Folding Bath Lid, Antibacterial, Ag+, Metallic Gray, 29.5 x 55.4 inches (75 x 139 cm), Made in Japan",
+          "url": "https://www.amazon.co.jp/dp/B001GTS65A?th=1",
+          "verified": true
+        },
+        {
+          "brand": "東プレ",
+          "excerpt": "L14 | 75×140cm用 | 750×1392×11 | 2900 | メタリックグレー：4904892402897",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "東プレ Ag折りたたみ風呂ふた L14",
+          "url": "https://www.topre1.co.jp/itembathtubcover/folding/521/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "Belca(ベルカ) 風呂ふた Ag+銀イオン パタパタたためる 折りたたみ式 コンパクト 風呂ふた 幅75×長さ151.8cm モカ 軽量 抗菌 防カビ 防汚加工 MS-OL15-MO",
-      "asin": "B0DRCYH6PK",
+      "amazon_title": "Belca(ベルカ) 風呂ふた Ag+銀イオン パタパタたためる 折りたたみ式 コンパクト 風呂ふた 幅70×長さ111.4cm モカ 軽量 抗菌 防カビ 防汚加工 MS-OM11-MO",
+      "asin": "B0DRCWFCDP",
       "brand": "Belca",
+      "candidate_price_observed_at": "2026-12-05T02:04:34.937739+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51ePc6YMNVL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "opening_storage"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0DRCYH6PK",
+      "image_url": "https://m.media-amazon.com/images/I/51ePc6YMNVL._AC_UL320_.jpg",
+      "observed_price": 2890,
+      "product_id": "AMZ-B0DRCWFCDP",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 388,
+      "selection_reason": "折りたたみ式。約70×111.4cm、モカ。",
+      "sources": [
+        {
+          "brand": "Belca",
+          "excerpt": "Belca(ベルカ) Ag+ Silver Ion Foldable and Collapsible Bathtub Lid, Mocha, (W x L) 27.6 x 43.9 inches (70 x 111.4 cm), Lightweight, Antibacterial, Mildew Resistant, Stain Resistant, MS-OM11-MO\nProduct Size / (Approx.) Width 27.6 x Length 43.9 x Thickness 0.4 inches (70 x 111.4 x 1.1 cm) Heat Resistance / 100 degrees Materials: Main body (hard), soft (joints), cap: polystyrene resin Country of Origin: China Ideal for damp bathrooms, it features Ag+ silver ion antibacterial treatment to suppress bacterial growth, keeping not only the bath lid but the entire bathroom space clean › See more product details\nASIN B0DRCWFCDP Customer Reviews 4.2 4.2 out of 5 stars (390) 4.2 out of 5 stars Amazon Bestseller #1,702 in Home & Kitchen ( See Top 100 in Home & Kitchen ) #4 in Bathtub Lids Date First Available December 23, 2024\nBrand ‎ベルカ(Belca) Model Number ‎MS-OM11-MO Product Dimensions ‎111.4 x 70 x 1.1 cm; 1.92 kg Color ‎brown (mocha) Name List for Name Plates ‎Folding Bath Lid Material ‎Polystyrene Resin Included Components ‎No Item Weight ‎1.92 Kilograms\n",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Belca(ベルカ) Ag+ Silver Ion Foldable and Collapsible Bathtub Lid, Mocha, (W x L) 27.6 x 43.9 inches (70 x 111.4 cm), Lightweight, Antibacterial, Mildew Resistant, Stain Resistant, MS-OM11-MO",
+          "url": "https://www.amazon.co.jp/dp/B0DRCWFCDP?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【オンライン限定】 ミエ産業 日本製 軽量シャッター式風呂ふた 70×101.5cm Ag+抗菌加工 防カビ加工 ホワイト M10_WH",
+      "asin": "B0DP93HCX5",
+      "brand": "ミエ産業",
+      "candidate_price_observed_at": "2026-12-05T02:04:39.515872+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51xlgil3LUL._AC_UL320_.jpg",
+      "observed_price": 2499,
+      "product_id": "AMZ-B0DP93HCX5",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p3",
+      "review_count": 1650,
+      "selection_reason": "シャッター式。約70×101.5cm、ホワイト。",
+      "sources": [
+        {
+          "brand": "ミエ産業",
+          "excerpt": "[Online Limited] M10_WH Lightweight Shutter Bath Lid, Made in Japan, 27.6 x 40.9 inches (70 x 101.5 cm), Ag+ Antibacterial Treatment, Mildew Resistant, White\n■Product Size: (Approx.) Width: 27.6 inches (70 cm) x Length: 40.1 inches (101.5 cm) x Thickness: 0.3 inches (8 mm); Product Weight: Approx. 25.6 oz (1,130 g); Heat resistant ■ Material: Main body (hard), soft (joints), cap: polystyrene resin ■Characteristics: Soft (joints) Material/ Ag+ silver ion antibacterial treatment/ mold prevention, body color: white, country of origin: Japan ■ Due to the nature of the product, there may be errors in the direction of the width and length direction. ■ When selecting the product, please choose a size that will fit sufficiently around the edge of the bathtub ■ Please avoid using it in a 24 hour bath. Depending on the bathroom cleaning agent (chlorine sterilization, etc.) or bathroom cleaning agent may change color or damage the bath lid › See more product details\nASIN B0DP93HCX5 Customer Reviews 4.2 4.2 out of 5 stars (1,653) 4.2 out of 5 stars Amazon Bestseller #1,861 in Home & Kitchen ( See Top 100 in Home & Kitchen ) #6 in Bathtub Lids Date First Available November 29, 2024\nBrand ‎ミエ産業(Mie-sun) Model Number ‎M10 Package Dimensions ‎71.3 x 23.4 x 5.3 cm; 1.16 kg Color ‎white Material ‎Polystyrene Resin Included Components ‎No Item Weight ‎1.16 Kilograms\n",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[Online Limited] M10_WH Lightweight Shutter Bath Lid, Made in Japan, 27.6 x 40.9 inches (70 x 101.5 cm), Ag+ Antibacterial Treatment, Mildew Resistant, White",
+          "url": "https://www.amazon.co.jp/dp/B0DP93HCX5?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "オーエ 風呂ふた ホワイト 約縦70×横110cm バスリッド M-11 シャッター式 薄型 軽量 防カビ 加工 77032",
+      "asin": "B0041O4BMY",
+      "brand": "オーエ",
+      "candidate_price_observed_at": "2026-12-05T02:04:39.665012+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_lower",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61I0k7S9CqL._AC_UL320_.jpg",
+      "observed_price": 2355,
+      "product_id": "AMZ-B0041O4BMY",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p4",
+      "review_count": 3364,
+      "search_key": "オーエ 風呂ふた ホワイト 約縦70×横110cm バスリッド",
+      "selection_reason": "薄型シャッター式。約70×110cm。",
+      "sources": [
+        {
+          "brand": "オーエ",
+          "excerpt": "OHE M-11 77032 Bathtub Cover, White, Approx. H 27.6 x W 43.3 in (27.6 x 43.3 in), Bath Lid, Shutter Type, Thin, Lightweight, Mildew Resistant\nAbout this item Size: Width 27.6 x Length 43.3 inches (70 x 110 cm) Weight: 1.405 kg (3.097 lbs) Material: Main body and side cap/Polypropylene, soft parts and joints/Thermoplastic elastomer Country of Origin: China/Thailand ※Because it switches from country of origin, it may be either made in Thailand or made in China Country of origin cannot be specified Mold Resistant Color: Ivory › See more product details\n\n\nMaterial Body / Side Cap: Polypropylene, Soft / Coupling: Thermoplastic Elastomer Color white Brand OHE Style Shutter type Product Dimensions 110L x 70W cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "OHE M-11 77032 Bathtub Cover, White, Approx. H 27.6 x W 43.3 in (27.6 x 43.3 in), Bath Lid, Shutter Type, Thin, Lightweight, Mildew Resistant",
+          "url": "https://www.amazon.co.jp/dp/B0041O4BMY?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "パナソニック Panasonic【GTD74KN91】断熱組フタ:1600用 パーツショップ",
+      "asin": "B085PWN51Q",
+      "brand": "パナソニック",
+      "candidate_price_observed_at": "2026-12-05T02:04:43.692255+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/21X9GZHLEdL._AC_UL320_.jpg",
+      "observed_price": 12798,
+      "product_id": "AMZ-B085PWN51Q",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 233,
+      "search_key": "Panasonic パナソニック Panasonic 断熱組フタ:1600用 パーツ",
+      "selection_reason": "1600用のメーカー指定断熱組フタ。",
+      "sources": [
+        {
+          "brand": "パナソニック",
+          "excerpt": "Panasonic Panasonic【GTD74KN91】Insulated Assembly Lid: For 1600 Parts Shop\nInsulated assembled lid: For 1600 › See more product details\nASIN B085PWN51Q Customer Reviews 4.4 4.4 out of 5 stars (233) 4.4 out of 5 stars Amazon Bestseller #12,399 in Home & Kitchen ( See Top 100 in Home & Kitchen ) #19 in Bathtub Lids Date First Available December 13, 2018\nBrand ‎Panasonic Package Dimensions ‎79 x 75 x 6 cm; 6 kg Item Weight ‎6 Kilograms\n",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Panasonic Panasonic【GTD74KN91】Insulated Assembly Lid: For 1600 Parts Shop",
+          "url": "https://www.amazon.co.jp/dp/B085PWN51Q",
+          "verified": true
+        },
+        {
+          "brand": "パナソニック",
+          "excerpt": "GTD74KN91 | 断熱組フタ：１６００用",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "パナソニック GTD74KN91 品番詳細",
+          "url": "https://www2.panasonic.biz/jp/ai/products/search/detail?b_cd=201&bh_cd=2&c=search&item_cd=GTD74KN91&item_no=GTD74KN91",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "INAX　水まわり部品　巻きフタ[BL-SC74154-K]　(奥行A)740MM　(幅B)1536MM",
+      "asin": "B01LX6D65E",
+      "brand": "LIXIL",
+      "candidate_price_observed_at": "2026-12-05T02:04:43.725571+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "price_higher",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31rwsivjwoL._AC_UL320_.jpg",
+      "observed_price": 13900,
+      "product_id": "AMZ-B01LX6D65E",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p6",
-      "search_key": "Belca(ベルカ) 風呂ふた Ag+銀イオン パタパタたためる",
-      "selection_score": 0.31,
-      "selected_variant": {
-        "color": "モカ",
-        "size_cm": [
-          75,
-          151.8
-        ],
-        "type": "折りたたみ"
-      }
+      "review_count": 407,
+      "search_key": "INAX 水まわり部品 巻きフタ (奥行A)740MM (幅B)",
+      "selection_reason": "ルキナ適合案内の巻きふた。740×1536mm。",
+      "sources": [
+        {
+          "brand": "LIXIL",
+          "excerpt": "INAX Water Surrounding Parts Roll Lid [BL-SC74154-K] (Depth A) 740 mm (Width B) 1536 mm\nBL-SC74154-K INAX/LIXIL Water Around Parts Roll Lid (Depth A) 29.1 inches (740 mm) (WidthB) 60.1 inches (1536 mm) Bathroom › See more product details\nASIN B01LX6D65E Customer Reviews 4.5 4.5 out of 5 stars (407) 4.5 out of 5 stars Amazon Bestseller #28,688 in Home & Kitchen ( See Top 100 in Home & Kitchen ) #37 in Bathtub Lids Date First Available September 14, 2016\nBrand ‎LIXIL Package Dimensions ‎78 x 29 x 18 cm; 3.14 kg Color ‎white Material ‎Polystyrene Quantity ‎1 Are Batteries Included ‎No Item Weight ‎3.14 Kilograms\n",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "INAX Water Surrounding Parts Roll Lid [BL-SC74154-K] (Depth A) 740 mm (Width B) 1536 mm",
+          "url": "https://www.amazon.co.jp/dp/B01LX6D65E",
+          "verified": true
+        },
+        {
+          "brand": "LIXIL",
+          "excerpt": "（奥行A)740mm (幅B）1536mm 適合商品品番 ルキナ",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "LIXIL・INAX 巻フタ 浴室部品 BL-SC74154-K",
+          "url": "https://store.lixil.co.jp/bl-sc74154-k.html",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "opening_storage"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B001GTS65A",
+            "reason": "折りたたみ式。75×140cm用、実寸75×139.2cm。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DRCWFCDP",
+            "reason": "折りたたみ式。約70×111.4cm、モカ。"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_lower",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T02:04:39.515872+00:00",
+              "observed_price": 2499,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0DP93HCX5",
+            "reason": "シャッター式。約70×101.5cm、ホワイト。"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T02:04:39.665012+00:00",
+              "observed_price": 2355,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B0041O4BMY",
+            "reason": "薄型シャッター式。約70×110cm。"
+          }
+        ]
+      },
+      {
+        "axis_id": "price_higher",
+        "products": [
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T02:04:43.692255+00:00",
+              "observed_price": 12798,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B085PWN51Q",
+            "reason": "1600用のメーカー指定断熱組フタ。"
+          },
+          {
+            "anchor": {
+              "observed_at": "2026-12-05T02:04:43.725571+00:00",
+              "observed_price": 13900,
+              "source": "amazon_jp_listing"
+            },
+            "asin": "B01LX6D65E",
+            "reason": "ルキナ適合案内の巻きふた。740×1536mm。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 29,
+    "grouping_mode": "price",
+    "method": "candidate_first_v1"
   },
   "slug": "replacement-bathtub-covers"
 }
