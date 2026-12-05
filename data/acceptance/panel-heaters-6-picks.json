@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fa9b6dcdbf007dd1191eef208e5cf6b146ffe0b874cc1489ddfd06f9a38797fc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18567,
+    "member_binding_revision": 4,
+    "output_tokens": 1179,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 197,
+    "reused_product_qa": true,
+    "session_id": "01a245a1-9c77-7710-894f-a0f04a3d6cc1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5445ef12bcca06b53b8cddaccf66c21dd96483dc968a04e14af3f2287c111ddf",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "前・左右・底面の4面発熱、天面は保温用。"
+          }
+        ],
+        "reason": "メーカー資料は「前・左右・底面の4面発熱、天面は保温用」と記載する。底面と天面の構造を見る切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "前面・左右面・天面からなる周囲4面と、足裏を暖める底面を2つのゾーンに分け、それぞれの温度を調節できる新システムを搭載しました。"
+          }
+        ],
+        "reason": "メーカー発表は型番MT-PH-010と当該ASINを結び付け、周囲と底面を分けた温度調節を記載する。底面と天面の構造を見る切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "round_foot",
+            "quote": "脚の周りをぐるっと囲み、デスク下やくつろぎの時間に足元を温めるパネルヒーターです。取り外して洗える天面毛布。"
+          }
+        ],
+        "reason": "メーカー資料は脚の周りを囲むラウンド型と、取り外して洗える天面毛布を記載する。筒型の使い方を考える切り口に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "round_foot",
+            "quote": "Y0731 ラウンドパネルヒーター。コントローラーが正面下部にあり、天面パネルが上側になる向き。"
+          }
+        ],
+        "reason": "掲載タイトルは足元用パネルヒーターを示し、atRiseの取扱説明書は「Y0731 ラウンドパネルヒーター」と正面下部のコントローラーを記載する。筒型の操作方法を扱う切り口で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "open_heating",
+            "quote": "勉強や仕事中にひざ下を暖める。2段階の温度調整。"
+          }
+        ],
+        "reason": "掲載タイトルのDC-PKD4-Hとメーカー製品案内のDC-PKD4が対応し、メーカーは仕事・勉強中にひざ下を暖める用途と2段階調整を記載する。囲いに足を入れない紹介切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "open_heating",
+            "quote": "高さ38×直径31cm。3点キャスター付き。全面運転・片面運転。"
+          }
+        ],
+        "reason": "掲載タイトルとメーカー製品案内はいずれも暖話室1000型を示す。メーカー資料はキャスター付きの円筒型で、全面・片面運転ができると記載する。足を囲いに入れず周辺に置く暖房として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は各紹介切り口に適合し、個別に紹介できる。北国のこたつのp1とp2は、メーカー資料でそれぞれ4面発熱・天面保温用の機種とラウンド型の機種として示されており、同一商品の色やセット違いを示す根拠はない。記事本文がないため、本文に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
