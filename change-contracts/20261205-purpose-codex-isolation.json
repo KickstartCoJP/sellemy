@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-OS-CODEX-ENV-ISOLATION-20261205",
+  "instruction_ref": "CTO-CODEX-ENV-ISOLATION-20261205-sellemy-purpose-ops",
+  "instruction": "Isolate BU-002 Purpose Semantic and independent QA Codex execution by role-scoped CODEX_HOME, without inheriting desktop or other BU config. Preserve existing account, models, binding, sessions, usage and image path.",
+  "implementer": "sellemy-purpose-ops",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "AI運用ルール",
+    "CTO delivery 2026-12-05"
+  ],
+  "allowed_paths": [
+    "pipeline/codex_provider.py",
+    "config/purpose_codex_isolation.json",
+    "tests/test_purpose_codex_env_isolation.py",
+    "change-contracts/20261205-purpose-codex-isolation.json"
+  ],
+  "preserved_rules": [
+    "Other BU-002 Core/Short routes unchanged",
+    "No Codex use for development",
+    "No credentials copied into Git or new account created",
+    "No active runtime changes before CEO approval"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_codex_env_isolation.py"
+  ]
+}
