@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-EDITORIAL-139-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_8fd798a3b83081918a320f35d5265cba",
+  "instruction": "別機種に転送される1商品枠について、掲載予定の同じ型番Captain 800で現に確認できたスノーホワイトに表示・画像・購入先を同時に揃える。黒の別機種リンクは残さない。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "全Role共通｜Chat実行品質・回答規範 正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/gadget/gaming-headsets-6-picks.html",
+    "change-contracts/bu002-excluded-article-headset-identity-20261206.json",
+    "json/products.json",
+    "products.html",
+    "tests/test_excluded_article_headset_identity_20261206.py"
+  ],
+  "preserved_rules": [
+    "公開URL、canonical、他の掲載商品ID・画像・購入先は変更しない。対象1商品だけを正商品へ揃え、白への変更を明示し、同型色が確認できない販売先はそのカードのみ表示しない。",
+    "通常広報、制作、承認、公開機構、Runtime、cron、Codex、価格には変更を加えない。商品一覧は対象1商品行と静的な見出し・画像だけを同期する。"
+  ],
+  "acceptance_tests": [
+    "tests/test_excluded_article_headset_identity_20261206.py"
+  ]
+}
