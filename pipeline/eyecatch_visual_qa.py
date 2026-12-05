@@ -6,6 +6,7 @@ import os
 import subprocess
 import tempfile
 from pathlib import Path
+from core_codex_environment import prepare, command_with_policy, CodexEnvironmentError, REVIEWER, WRITER
 
 
 class EyecatchVisualError(RuntimeError):
@@ -31,12 +32,13 @@ def review_image(image: Path, *, title: str) -> dict:
     with tempfile.TemporaryDirectory(prefix='sellemy-image-review-') as work:
         output = Path(work)/'verdict.json'
         command = [os.environ.get('SELLEMY_EDITORIAL_CLAIM_CODEX','/opt/homebrew/bin/codex'), 'exec',
-                   '--ignore-user-config','--disable','plugins','--ephemeral','--skip-git-repo-check',
+                   '--ephemeral','--skip-git-repo-check',
                    '--sandbox','read-only','--model',model,'--config',f'model_reasoning_effort={effort}',
                    '--image',str(image.resolve()),'--output-last-message',str(output),'-']
         try:
-            result = subprocess.run(command,input=prompt,text=True,capture_output=True,timeout=210)
-        except (OSError,subprocess.TimeoutExpired) as exc:
+            _, env, policy = prepare(REVIEWER)
+            result = subprocess.run(command_with_policy(command,policy),input=prompt,text=True,capture_output=True,timeout=210,env=env)
+        except (OSError,subprocess.TimeoutExpired,CodexEnvironmentError) as exc:
             raise EyecatchVisualError('image reviewer runtime unavailable: '+str(exc)) from exc
         if result.returncode:
             raise EyecatchVisualError('image reviewer runtime failed: '+result.stderr[-350:])

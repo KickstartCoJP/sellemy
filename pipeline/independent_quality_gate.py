@@ -2,6 +2,7 @@
 from __future__ import annotations
 import json,subprocess,os,tempfile
 from pathlib import Path
+from core_codex_environment import prepare, command_with_policy, CodexEnvironmentError, REVIEWER, WRITER
 from editorial_qa import make_input as editorial_input,review_prompt as editorial_prompt,make_receipt as editorial_receipt,validate_verdict
 from claim_qa import make_input as claim_input,review_prompt as claim_prompt,make_receipt as claim_receipt,validate_receipt,reusable_findings
 from comparison_acceptance import product_issues,require_acceptance
@@ -22,8 +23,9 @@ def _judge(prompt):
         model, effort = require_codex_settings('bu-codex-sellemy-reviewer', 'independent_review')
         command=[os.environ.get('SELLEMY_EDITORIAL_CLAIM_CODEX','/opt/homebrew/bin/codex'),'exec','--ephemeral','--skip-git-repo-check','--sandbox','read-only','--model',model,'--config',f'model_reasoning_effort={effort}','--output-last-message',str(output),'-']
         try:
-            run=subprocess.run(command,input=prompt,text=True,capture_output=True,timeout=210)
-        except (subprocess.TimeoutExpired,OSError) as exc:
+            _, env, policy = prepare(REVIEWER)
+            run=subprocess.run(command_with_policy(command,policy),input=prompt,text=True,capture_output=True,timeout=210,env=env)
+        except (subprocess.TimeoutExpired,OSError,CodexEnvironmentError) as exc:
             raise QualityGateError('reviewer_runtime',str(exc)) from exc
         if run.returncode:
             raise QualityGateError('reviewer_runtime',run.stderr[-500:] or 'review invocation failed')

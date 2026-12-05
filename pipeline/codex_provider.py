@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import fcntl
 from contextvars import ContextVar
+from core_codex_environment import (CodexEnvironmentError, ROLES as CORE_STATELESS_ROLES, WRITER, prepare as prepare_core, command_with_policy)
 import json
 import os
 import re
@@ -712,11 +713,15 @@ def _write_state(path: Path, value: dict) -> None:
     tmp.replace(path)
 
 
-def _run(command: list[str], *, prompt: str, timeout: int, cwd: Path) -> subprocess.CompletedProcess:
+def _run(command: list[str], *, prompt: str, timeout: int, cwd: Path, surface_key: str | None = None) -> subprocess.CompletedProcess:
     try:
+        env = _codex_env()
+        if surface_key in CORE_STATELESS_ROLES:
+            _, env, policy = prepare_core(surface_key)
+            command = command_with_policy(command, policy)
         return subprocess.run(command, input=prompt, text=True, capture_output=True,
-                              timeout=timeout, check=False, cwd=str(cwd), env=_codex_env())
-    except (OSError, subprocess.TimeoutExpired) as exc:
+                              timeout=timeout, check=False, cwd=str(cwd), env=env)
+    except (OSError, subprocess.TimeoutExpired, CodexEnvironmentError) as exc:
         raise CodexProviderError(f'Codex invocation failed: {type(exc).__name__}') from exc
 
 
@@ -958,10 +963,12 @@ def generate_isolated(command: tuple[str, ...], model: str, schema: dict, prompt
     # Preserve Designer's image_gen availability by leaving its tool route alone.
     args = [*command, 'exec']
     if not keep_rollout:
-        args += ['--ignore-user-config', '--disable', 'plugins', '--ephemeral']
+        args += ['--ephemeral']
+        if surface_key not in CORE_STATELESS_ROLES:
+            args += ['--ignore-user-config', '--disable', 'plugins']
     args += ['--json', '--skip-git-repo-check', '--sandbox', 'read-only',
              '--model', model, '--config', f'model_reasoning_effort={effort}', '-']
-    completed = _run(args, prompt=task, timeout=timeout, cwd=root)
+    completed = _run(args, prompt=task, timeout=timeout, cwd=root, surface_key=surface_key)
     if completed.returncode:
         raise CodexProviderError('Isolated Codex execution failed: ' + (completed.stderr or completed.stdout)[-700:])
     final = ''
@@ -1105,7 +1112,7 @@ def generate(command: tuple[str, ...], model: str, schema: dict, prompt: str, *,
                 '--sandbox', 'read-only', '--skip-git-repo-check', '--cd', directory,
                 '--model', model, '--output-schema', str(schema_path),
                 '--output-last-message', str(output_path), '-']
-        completed = _run(args, prompt=prompt, timeout=timeout, cwd=Path(directory))
+        completed = _run(args, prompt=prompt, timeout=timeout, cwd=Path(directory), surface_key=WRITER)
         if completed.returncode:
             raise CodexProviderError(f'Codex exited {completed.returncode}')
         return _parse_output(output_path)
