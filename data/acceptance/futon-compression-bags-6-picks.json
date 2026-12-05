@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fe0fabb4c3141d6b7da87949aa5877ffdcee67e18922df1b0112139baf97d4c6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 24043,
+    "member_binding_revision": 4,
+    "output_tokens": 1125,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 117,
+    "reused_product_qa": true,
+    "session_id": "01a2443a-52c2-71e0-b2dc-4b5c921175fa",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "820d82eac520f52acd6ffde82f59ab9f16c34dc42382fd1981c4537408753630",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "上から押すだけで簡単に圧縮できる、掃除機のいらないタイプの圧縮パックです。"
+          }
+        ],
+        "reason": "メーカー資料で掃除機不要の手押し式ふとん用圧縮パックと確認できる。Lサイズと底マチも紹介に使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "掃除機不要、手で押すだけで圧縮できます。AM-001 防カビ掃除機いらず圧縮袋 シングルふとん用 シングル掛けふとん1枚 90×110cm"
+          }
+        ],
+        "reason": "メーカー資料で手押し式のシングルふとん用と確認できる。収納目安と寸法も明示されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hand_pump",
+            "quote": "ふとん圧縮袋3枚組グレージュポンプ付き。サイズ:約100×110cm。収納目安(1枚あたり):シングルサイズの掛け・敷き布団各1枚。付属の手動ポンプまたは掃除機で圧縮してください。"
+          }
+        ],
+        "reason": "メーカー資料で手動ポンプ付きのふとん圧縮袋と確認できる。袋1枚あたりの収納目安もある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hand_pump",
+            "quote": "付属のハンドポンプで掃除機なしで使用可能。一般的な掃除機に接続することで高速に圧縮することも可能"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報に、掛け布団を収納対象に含む圧縮袋4枚セットと付属ハンドポンプが明記されている。掲載文中の圧縮率や防カビ効果は、この判定の根拠にしていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "setup",
+            "quote": "掃除機を使用せず、手軽に巻いて空気を押し出して圧縮できる手巻きタイプのふとん圧縮袋です。"
+          }
+        ],
+        "reason": "メーカー資料で掃除機を使わず巻いて空気を抜くふとん圧縮袋と確認できる。掛けふとん用で、敷ふとんは対象外と明示されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "setup",
+            "quote": "Q-PON!圧縮袋2Pセット。商品コード：3466。電源コード(長さ)約1.5m。シングルサイズ掛けふとん(4つ折り)…1枚。Wサイズ掛けふとん(6つ折り)…1枚。"
+          }
+        ],
+        "reason": "メーカー資料と確認済みの商品掲載情報で、電動吸引ポンプとふとん圧縮袋2枚のセットと確認できる。電源コードの長さも示され、作業場所という切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもふとんの圧縮収納に適し、3つの紹介切り口に各2商品が収まる。p5とp6は同一ブランドだが、手巻き式と電動ポンプ付きセットという構成・空気の抜き方の違いが資料で確認でき、重複を示す根拠はない。各商品を個別に紹介できる事実がある。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
