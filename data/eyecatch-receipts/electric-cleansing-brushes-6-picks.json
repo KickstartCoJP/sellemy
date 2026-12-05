@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-electric-cleansing-brushes-6-picks-dff7badda32369d7",
-  "request_sha256": "dff7badda32369d7197bd5b5e292e4f8581dc3e6ffde874af29754607fa9f8a9",
-  "image_sha256": "26f7aceed194c975d285d9e9f4dd9a752be1b44be52435b3e4625a2f8d5d15c2",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:40:28.783426+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T09:21:56.016323+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c2689367f1ec1f9337d8488102d4ca9ff3cf852bd7266be18caf9fd5d6d59012",
+  "member_binding_revision": 75,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-35-40-01a2447c-8243-7ba1-b90e-f40ab17a03dd.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 21,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:40:28.784626+00:00",
+  "summary": "洗顔後にブラシ面を洗い、乾かす場所を考える洗面台の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2447c-8243-7ba1-b90e-f40ab17a03dd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 190592,
+    "input_tokens": 196814,
+    "output_tokens": 702,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 197516,
+    "uncached_input_tokens": 6222
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial skincare vanity",
+  "visual_qa": {
+    "image_sha256": "c2689367f1ec1f9337d8488102d4ca9ff3cf852bd7266be18caf9fd5d6d59012",
+    "model": "gpt-6-sol",
+    "reason": "洗面台で顔用の電動洗顔ブラシをすすぐ場面が記事の題材に合い、手指や物の形に明らかな異常は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
