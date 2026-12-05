@@ -4,138 +4,394 @@
   "category": "beauty",
   "comparison_axes": [
     {
-      "id": "fiber_structure",
+      "id": "daily_hold",
       "keywords": [
-        "繊維組成",
-        "表面構造",
-        "端部加工",
-        "層構造"
+        "普段の持ち方に合う寸法から選ぶ"
       ],
-      "label": "素材と表面・端部の構造"
+      "label": "普段の持ち方に合う寸法から選ぶ"
     },
     {
-      "id": "sheet_dimensions",
+      "id": "large_surface",
       "keywords": [
-        "縦横寸法",
-        "形状",
-        "厚さの表示",
-        "分割可否"
+        "広げて持ちたいときは大判から選ぶ"
       ],
-      "label": "持ち方に関わる寸法と形状"
+      "label": "広げて持ちたいときは大判から選ぶ"
     },
     {
-      "id": "intended_use",
+      "id": "separable",
       "keywords": [
-        "化粧水をなじませる",
-        "拭き取り",
-        "コットンパック",
-        "使用上の注意"
+        "部分用に分けて使える形を選ぶ"
       ],
-      "label": "メーカーが案内する使用方法"
+      "label": "部分用に分けて使える形を選ぶ"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/skincare-cotton-pads/skincare-cotton-pads.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "a867f632d6422ad3916d2d3b743dce93432b9caaf85e4e670734d53576ed4110",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 22639,
+      "member_binding_revision": 4,
+      "output_tokens": 1054,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 204,
+      "session_id": "01a2443a-2e0f-7220-b8a4-ebfebbfaae95",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "daily_hold",
+              "quote": "コットンサイズ 55㎜×70㎜"
+            }
+          ],
+          "reason": "資生堂公式資料が「ビューティーアップコットン Ｇ」「108枚入」「コットンサイズ 55㎜×70㎜」と示す。寸法から選ぶ切り口で紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "daily_hold",
+              "quote": "１８０枚入　約６５ｘ５０ｍｍ"
+            }
+          ],
+          "reason": "無印良品公式資料が「カットコットン」「１８０枚入　約６５ｘ５０ｍｍ」と示す。寸法から選ぶ切り口で紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "large_surface",
+              "quote": "大きめコットン 72枚入り\n本体サイズ（W×D×H（mm）） W80 × H60"
+            }
+          ],
+          "reason": "メーカー公式資料が「大きめコットン 72枚入り」「W80 × H60」と示す。大判の切り口に適合する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "large_surface",
+              "quote": "Aoyama Labo Large Size, Unbleached, Cotton"
+            }
+          ],
+          "reason": "確認済みの商品掲載名に「Large Size, Unbleached, Cotton」とあり、大判コットンとして紹介できる。ただし掲載名の「240 Sheets」と抜粋内の「300枚入」が矛盾するため、枚数は未確認とする。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "separable",
+              "quote": "独自の技術で5枚重ねにしたコットンは、化粧水をつけると毛羽立たず5枚にめくれ"
+            }
+          ],
+          "reason": "メーカー公式資料が「めくるコットン大きめサイズ」と特定し、「5枚重ね」「5枚にめくれ」と示す。部分用に分けて使う切り口に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "separable",
+              "quote": "ミシン目で2つに分け、気になるところに貼りつけます。"
+            }
+          ],
+          "reason": "確認済みの販売店資料が「シルコット うるうるスポンジ仕立て 40枚」と特定し、「ミシン目で2つに分け」と示す。部分用に分けて使う切り口に適合する。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれもスキンケア用コットンとして識別でき、各紹介切り口に2商品ずつ適合する。商品本体の重複を示す根拠はない。p4の枚数は掲載情報内で「240枚」と「300枚入」が食い違うため、確定した事実として扱わない。記事は未提出のため、記事本文に関する判定は行っていない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "Winner コットンパフ 薄手 520枚",
-      "asin": "B0995Y5TD1",
-      "brand": "Winner",
+      "amazon_title": "Shiseido Beauty Up Cotton G Cotton Tissues, Pack of 108",
+      "asin": "B0BTHX39VZ",
+      "brand": "資生堂",
+      "discovery_axis_id": "daily_hold",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61-ObeVwLmL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "intended_use"
-      ],
+      "image_url": "https://m.media-amazon.com/images/I/419no+gUrqL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0995Y5TD1",
+      "product_id": "AMZ-B0BTHX39VZ",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p1",
-      "search_key": "Winner コットンパフ 大判 100％天然コットン 化粧水用",
-      "selection_score": 0.505,
-      "model": "408007",
-      "selected_variant": "6×7cm・520枚・1箱"
+      "review_count": 736,
+      "search_key": "資生堂 Shiseido Beauty Up Cotton G Cott",
+      "selection_reason": "化粧水や乳液に使う55×70mm、108枚",
+      "sources": [
+        {
+          "brand": "資生堂",
+          "excerpt": "Shiseido Beauty Up Cotton G Cotton Tissues, Pack of 108\nAbout this item Main unit Tools/Miscellaneous Goods › See more product details\nSize 108シート (x 1) Brand Shiseido Material Cotton Product Benefits Makeup Removal Material Feature Natural",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Shiseido Beauty Up Cotton G Cotton Tissues, Pack of 108",
+          "url": "https://www.amazon.co.jp/dp/B0BTHX39VZ",
+          "verified": true
+        },
+        {
+          "brand": "資生堂",
+          "excerpt": "ビューティーアップコットン Ｇ\n108枚入\nコットンサイズ 55㎜×70㎜",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "ビューティーアップコットン Ｇ",
+          "url": "https://www.shiseido.co.jp/sw/onlinestore/products/G61801.html",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "QUANTALY フェイシャルコットン 7×7cm 約500枚",
-      "asin": "B0HDBJVFH6",
-      "brand": "QUANTALY",
+      "amazon_title": "Mujin Ryohin Cut Cotton - 180 pieces, approximately 2.6 x 2 inches (65 x 50 mm) 84923579",
+      "asin": "B0F4VL5SY5",
+      "brand": "無印良品",
+      "discovery_axis_id": "daily_hold",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51JywKfEaNL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61YkB6v1HuL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0HDBJVFH6",
+      "product_id": "AMZ-B0F4VL5SY5",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p2",
-      "search_key": "フェイシャル コットン 500枚入 化粧用 7ｘ７ｃｍ ふきとり",
-      "selection_score": 0.325,
-      "model": "hzm2687",
-      "selected_variant": "7×7cm・約500枚・1袋"
+      "review_count": 248,
+      "search_key": "無印良品 Mujin Ryohin Cut Cotton - 180 pi",
+      "selection_reason": "約65×50mm、180枚のカットコットン",
+      "sources": [
+        {
+          "brand": "無印良品",
+          "excerpt": "Mujin Ryohin Cut Cotton - 180 pieces, approximately 2.6 x 2 inches (65 x 50 mm) 84923579\nAbout this item Weight (including packaging): Approx. 4.2 oz (120 g) Country of Origin: Japan Specifications/Blend Ratio: Material: 100% cotton › See more product details\nSize 約65x50mm Brand MUJI Product Benefits Softening Shape Rectangular Unit Count 180 Piece",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Mujin Ryohin Cut Cotton - 180 pieces, approximately 2.6 x 2 inches (65 x 50 mm) 84923579",
+          "url": "https://www.amazon.co.jp/dp/B0F4VL5SY5?th=1",
+          "verified": true
+        },
+        {
+          "brand": "無印良品",
+          "excerpt": "カットコットン\n１８０枚入　約６５ｘ５０ｍｍ",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "カットコットン",
+          "url": "https://www.muji.com/jp/ja/store/cmdty/detail/4550584923579",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "ITO スーパー弾力コットン 200枚×3個セット",
-      "asin": "B09KCKKNYT",
-      "brand": "ITO",
+      "amazon_title": "Rosy Rosa Large Cotton 72 pieces",
+      "asin": "B01MD1KQLK",
+      "brand": "ロージーローザ",
+      "discovery_axis_id": "large_surface",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61tZTvSN1IL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/51oqxU0SFjL._AC_SL1066_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B09KCKKNYT",
+      "product_id": "AMZ-B01MD1KQLK",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p3",
-      "search_key": "OEKO-TEX STANDARD 100",
-      "selection_score": 0.325,
-      "model": "ITO スーパー弾力コットン",
-      "selected_variant": "200枚×3袋、計600枚"
+      "review_count": 696,
+      "search_key": "ロージーローザ Rosy Rosa Large Cotton 72 pieces",
+      "selection_reason": "約80×60mmの大判、72枚",
+      "sources": [
+        {
+          "brand": "ロージーローザ",
+          "excerpt": "Rosy Rosa Large Cotton 72 pieces\nAbout this item Product Size (W x D x H): 6.3 x 2.6 x 4.7 inches (160 x 65 x 1 Made in Japan Contents: 72 sheets › See more product details\nSize 72シート(x 1) Brand ロージーローザ Material Cotton Product Benefits Softening Shape Rectangular",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Rosy Rosa Large Cotton 72 pieces",
+          "url": "https://www.amazon.co.jp/dp/B01MD1KQLK?th=1",
+          "verified": true
+        },
+        {
+          "brand": "ロージーローザ",
+          "excerpt": "大きめコットン 72枚入り\n本体サイズ（W×D×H（mm）） W80 × H60",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "大きめコットン 72枚入り",
+          "url": "https://www.chantilly.co.jp/brand/rosyrosa/products/4901604454762/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "シルコット うるのびコットン 80枚×3個",
-      "asin": "B0GQYM93TC",
-      "brand": "ユニ・チャーム",
+      "amazon_title": "Aoyama Labo Large Size, Unbleached, Cotton, Large Capacity, 240 Sheets, 100% Natural Cotton, Putting, Anti-Pilling, Cleansing, Wiping Lotion (Facial Cotton)",
+      "asin": "B09248BKRM",
+      "brand": "Aoyama Labo",
+      "discovery_axis_id": "large_surface",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61H7Rdd2yQL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61q5OsvmUuL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0GQYM93TC",
+      "product_id": "AMZ-B09248BKRM",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "シルコット うるのびコットン 240枚 (80枚×3個) コット",
-      "selection_score": 0.325,
-      "model": "4903111022212",
-      "selected_variant": "Amazon限定80枚×3個、計240枚"
+      "review_count": 606,
+      "search_key": "Aoyama Labo Large Size, Unbleached, Cotton",
+      "selection_reason": "無漂白の天然綿100％、大判240枚",
+      "sources": [
+        {
+          "brand": "Aoyama Labo",
+          "excerpt": "Aoyama Labo Large Size, Unbleached, Cotton, Large Capacity, 240 Sheets, 100% Natural Cotton, Putting, Anti-Pilling, Cleansing, Wiping Lotion (Facial Cotton)\nAbout this item Fibers are less likely to remain on the skin Anti-pilling 100% natural cotton Skin-friendly, unbleached cotton puff Contents: 240 sheets › See more product details\nSize 300枚入 Brand Aoyama・Labo(アオヤマラボ) Material Cotton Product Benefits High capacity and easy to use cleansing and wiping support Material Feature Natural",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Aoyama Labo Large Size, Unbleached, Cotton, Large Capacity, 240 Sheets, 100% Natural Cotton, Putting, Anti-Pilling, Cleansing, Wiping Lotion (Facial Cotton)",
+          "url": "https://www.amazon.co.jp/dp/B09248BKRM?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "by Amazon ナチュラルコットンパフ レギュラー 500枚",
-      "asin": "B0F787VKD7",
-      "brand": "by Amazon",
+      "amazon_title": "Mekuri Cotton Large Size x4 [Bulk Purchase]",
+      "asin": "B0CVRVQTX2",
+      "brand": "コットン・ラボ",
+      "discovery_axis_id": "separable",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/716niDlJGEL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/71mJUL0QSwL._AC_SL1500_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B0F787VKD7",
+      "product_id": "AMZ-B0CVRVQTX2",
+      "provisional": false,
+      "rating": 4.4,
       "ref": "p5",
-      "search_key": "by Amazon ナチュラルコットンパフ レギュラーサイズ 5",
-      "selection_score": 0.325,
-      "model": "4560314969319",
-      "selected_variant": "レギュラー・500枚・1袋"
+      "review_count": 944,
+      "search_key": "コットン・ラボ Mekuri Cotton Large Size x4",
+      "selection_reason": "パッティング後に層を分けて使える5枚重ね",
+      "sources": [
+        {
+          "brand": "コットン・ラボ",
+          "excerpt": "Mekuri Cotton Large Size x4 [Bulk Purchase]\nAbout this item A 5-layer laminated puff that allows you to use your toner without waste › See more product details\nSize 70シート (x 4) Brand cotton labo Material Cotton Product Benefits Efficient use of lotion and makeup removal Shape Square",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Mekuri Cotton Large Size x4 [Bulk Purchase]",
+          "url": "https://www.amazon.co.jp/dp/B0CVRVQTX2?th=1",
+          "verified": true
+        },
+        {
+          "brand": "コットン・ラボ",
+          "excerpt": "めくるコットン大きめサイズ\n70枚\n独自の技術で5枚重ねにしたコットンは、化粧水をつけると毛羽立たず5枚にめくれ、そのままコットンパックをするのにとても便利！",
+          "http_status": 200,
+          "source_type": "manufacturer_official",
+          "title": "めくるコットン大きめサイズ",
+          "url": "https://www.cotton-labo.co.jp/product/cotton/mekuru-large/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "セブンエステ コットン 5×6cm 700枚",
-      "asin": "B079TL7ZX5",
-      "brand": "セブンエステ",
+      "amazon_title": "Silcott Cotton Moist Cotton Squishy Sponge Structure, 40 Sheets x 6 Uni-Charm",
+      "asin": "B074GXB378",
+      "brand": "ユニ・チャーム",
+      "discovery_axis_id": "separable",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61YPPbLPSeL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
+      "image_url": "https://m.media-amazon.com/images/I/61Z8wY7+AnL._AC_SL1000_.jpg",
       "observed_price": null,
-      "product_id": "AMZ-B079TL7ZX5",
+      "product_id": "AMZ-B074GXB378",
+      "provisional": false,
+      "rating": 4.5,
       "ref": "p6",
-      "search_key": "Winner コットンパフ 大判 天然コットン100% 化粧水用",
-      "selection_score": 0.325,
-      "model": "10444",
-      "selected_variant": "5×6cm・700枚・1袋"
+      "review_count": 728,
+      "search_key": "ユニ・チャーム Silcott Cotton Moist Cotton Squi",
+      "selection_reason": "ミシン目で2つに分けるスポンジ仕立て、40枚×6箱",
+      "sources": [
+        {
+          "brand": "ユニ・チャーム",
+          "excerpt": "Silcott Cotton Moist Cotton Squishy Sponge Structure, 40 Sheets x 6 Uni-Charm\nAbout this item Contents: 240 sheets › See more product details\nSize 40枚入×6個 Brand Silcot Material Cotton Product Benefits Makeup Removal Material Feature Natural",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Silcott Cotton Moist Cotton Squishy Sponge Structure, 40 Sheets x 6 Uni-Charm",
+          "url": "https://www.amazon.co.jp/dp/B074GXB378?th=1",
+          "verified": true
+        },
+        {
+          "brand": "ユニ・チャーム",
+          "excerpt": "シルコット うるうるスポンジ仕立て 40枚\nPatting:お肌に垂直にやさしくリズミカルにパッティング・なじませ　Pack:パッティング後、化粧水がたりないところを中心に化粧水をたして、ミシン目で2つに分け、気になるところに貼りつけます。",
+          "http_status": 200,
+          "source_type": "retailer_item",
+          "title": "シルコット うるうるスポンジ仕立て 40枚",
+          "url": "https://www.e-welcia.com/product/92017",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "intended_use"
-    ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "daily_hold",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0BTHX39VZ",
+            "reason": "化粧水や乳液に使う55×70mm、108枚"
+          },
+          {
+            "anchor": null,
+            "asin": "B0F4VL5SY5",
+            "reason": "約65×50mm、180枚のカットコットン"
+          }
+        ]
+      },
+      {
+        "axis_id": "large_surface",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B01MD1KQLK",
+            "reason": "約80×60mmの大判、72枚"
+          },
+          {
+            "anchor": null,
+            "asin": "B09248BKRM",
+            "reason": "無漂白の天然綿100％、大判240枚"
+          }
+        ]
+      },
+      {
+        "axis_id": "separable",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0CVRVQTX2",
+            "reason": "パッティング後に層を分けて使える5枚重ね"
+          },
+          {
+            "anchor": null,
+            "asin": "B074GXB378",
+            "reason": "ミシン目で2つに分けるスポンジ仕立て、40枚×6箱"
+          }
+        ]
+      }
+    ]
   },
   "slug": "skincare-cotton-pads"
 }

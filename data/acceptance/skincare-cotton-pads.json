@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a867f632d6422ad3916d2d3b743dce93432b9caaf85e4e670734d53576ed4110",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 22639,
+    "member_binding_revision": 4,
+    "output_tokens": 1054,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 204,
+    "reused_product_qa": true,
+    "session_id": "01a2443a-2e0f-7220-b8a4-ebfebbfaae95",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "cb66efe6e2a3f05ec1403d2544078dc7799a680f2eaff5191db975082e1d6dee",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "daily_hold",
+            "quote": "コットンサイズ 55㎜×70㎜"
+          }
+        ],
+        "reason": "資生堂公式資料が「ビューティーアップコットン Ｇ」「108枚入」「コットンサイズ 55㎜×70㎜」と示す。寸法から選ぶ切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "daily_hold",
+            "quote": "１８０枚入　約６５ｘ５０ｍｍ"
+          }
+        ],
+        "reason": "無印良品公式資料が「カットコットン」「１８０枚入　約６５ｘ５０ｍｍ」と示す。寸法から選ぶ切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_surface",
+            "quote": "大きめコットン 72枚入り\n本体サイズ（W×D×H（mm）） W80 × H60"
+          }
+        ],
+        "reason": "メーカー公式資料が「大きめコットン 72枚入り」「W80 × H60」と示す。大判の切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_surface",
+            "quote": "Aoyama Labo Large Size, Unbleached, Cotton"
+          }
+        ],
+        "reason": "確認済みの商品掲載名に「Large Size, Unbleached, Cotton」とあり、大判コットンとして紹介できる。ただし掲載名の「240 Sheets」と抜粋内の「300枚入」が矛盾するため、枚数は未確認とする。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separable",
+            "quote": "独自の技術で5枚重ねにしたコットンは、化粧水をつけると毛羽立たず5枚にめくれ"
+          }
+        ],
+        "reason": "メーカー公式資料が「めくるコットン大きめサイズ」と特定し、「5枚重ね」「5枚にめくれ」と示す。部分用に分けて使う切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separable",
+            "quote": "ミシン目で2つに分け、気になるところに貼りつけます。"
+          }
+        ],
+        "reason": "確認済みの販売店資料が「シルコット うるうるスポンジ仕立て 40枚」と特定し、「ミシン目で2つに分け」と示す。部分用に分けて使う切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもスキンケア用コットンとして識別でき、各紹介切り口に2商品ずつ適合する。商品本体の重複を示す根拠はない。p4の枚数は掲載情報内で「240枚」と「300枚入」が食い違うため、確定した事実として扱わない。記事は未提出のため、記事本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
