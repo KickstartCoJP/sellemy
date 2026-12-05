@@ -1,0 +1,35 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR",
+  "instruction": "Produce an independently QA-approved Purpose feature and submit exactly to the unified CEO staging review; no unapproved publication.",
+  "implementer": "sellemy-purpose-runtime",
+  "canonical_refs": [
+    "60 特集構造",
+    "CEO 2026-12-01 Purpose completion instruction"
+  ],
+  "allowed_paths": [
+    "article/gadget/body-composition-scales-6-picks.html",
+    "article/gadget/digital-thermometers-6-picks.html",
+    "article/gadget/fitness-smartwatches-6-picks.html",
+    "article/gadget/health-management-blood-pressure-monitors.html",
+    "article/gadget/home-exercise-bikes-6-picks.html",
+    "article/gadget/smart-rings-6-picks.html",
+    "change-contracts/20261205-purpose-auto-ph-health.json",
+    "config/purpose_features_seed.json",
+    "config/purpose_relation_seed.json",
+    "img/themes/health-routine.png",
+    "sitemap.xml",
+    "tests/test_purpose_auto_feature_health.py",
+    "themes/health-routine.html",
+    "themes/index.html"
+  ],
+  "preserved_rules": [
+    "Existing published features and SEO pages unchanged except adding approved links",
+    "No unrelated BU or general runtime modifications",
+    "CEO staging approval required before publication"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_auto_feature_health.py"
+  ]
+}
