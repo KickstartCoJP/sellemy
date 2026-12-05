@@ -4,167 +4,416 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "router_compatibility",
+      "id": "popular",
       "keywords": [
-        "無線規格",
-        "周波数帯",
-        "暗号化方式",
-        "メッシュ対応条件",
-        "対応親機"
+        "人気"
       ],
-      "label": "親機との接続条件"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "placement_and_interfaces",
+      "id": "wired_device_connection",
       "keywords": [
-        "コンセント直挿し",
-        "据え置き",
-        "外寸",
         "LANポート",
-        "給電"
+        "有線接続",
+        "テレビ",
+        "ゲーム機"
       ],
-      "label": "設置形状と有線端子"
+      "label": "離れた部屋の据え置き機器をLANケーブルでつなぐ"
     },
     {
-      "id": "setup_and_operation",
+      "id": "flexible_placement",
       "keywords": [
-        "WPS",
-        "設定アプリ",
-        "ブラウザー設定",
-        "電波表示",
-        "SSID"
+        "据え置き型",
+        "電源ケーブル",
+        "設置場所",
+        "コンセント位置"
       ],
-      "label": "初期設定と接続状態の確認"
+      "label": "電波を受けやすい場所へ置き場所を調整する"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/home-wifi-range-extenders/home-wifi-range-extenders.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "503fe3f58887647e808ed8d2a237528a956b50dc6e27701960840e58fa7b1b97",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 25066,
+      "member_binding_revision": 4,
+      "output_tokens": 1083,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 124,
+      "session_id": "01a2443b-96d9-7c41-a671-f94d0d16f354",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "シグナルインジケーター：Wi-Fiの信号強度を示してくれる。"
+            }
+          ],
+          "reason": "TP-Link RE330として識別できるWi-Fi中継機。メーカー情報に信号強度表示と通信規格があり、定番の選択肢として具体的に紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "シグナルインジケーター：信号の強弱をランプで表示する。ギガビットイーサネットポート。"
+            }
+          ],
+          "reason": "TP-Link RE450/Aとして識別できるWi-Fi中継機。メーカー情報に信号表示と有線端子があり、p1とは異なる型番・仕様の選択肢として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wired_device_connection",
+              "quote": "本商品は有線LANポートを5ポート搭載。伝送速度：1000/100/10Mbps×5（自動認識）。"
+            }
+          ],
+          "reason": "バッファロー WEX-5400AX6/Nとして識別できるWi-Fi中継機。メーカー情報が5つの有線LANポートを明示しており、複数の据え置き機器をつなぐ切り口に合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wired_device_connection",
+              "quote": "ギガビットイーサネットポート×1。"
+            }
+          ],
+          "reason": "TP-Link RE600X/Aとして識別できるWi-Fi中継機。メーカー情報が有線LANポート1つを明示しており、中継先で有線機器をつなぐ切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "flexible_placement",
+              "quote": "取り外し可能な据え置き用スタンドと、AC延長コード（2m）が付属。コンセント直挿し設置か、据え置き設置。"
+            }
+          ],
+          "reason": "バッファロー WEX-3000AX4EA/Nとして識別できるWi-Fi中継機。メーカー情報がスタンド、延長コード、2通りの設置方法を明示しており、置き場所を調整する切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "flexible_placement",
+              "quote": "コンセント直挿し・据え置きの2Way設置。主な付属品：スタンド、AC延長コード（2m）、取扱説明書。IEEE802.11ax:1201Mbps (80MHz 2x2)。"
+            }
+          ],
+          "reason": "バッファロー WEX-1800AX4EAとして識別できるWi-Fi中継機。メーカー情報が2通りの設置方法と付属品を明示しており、置き場所を調整する切り口に合う。p5とは異なる型番・通信仕様が示されている。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品は型番で識別できるWi-Fi中継機で、各商品に割り当てられた紹介切り口を支える情報がある。重複を示す積極的な証拠はない。記事は未提出のため、記事本文に関する項目は評価対象外としてfalseにした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
   "products": [
     {
-      "amazon_title": "エレコム 無線LAN中継器/11ax.ac.n.a.g.b/1201+574Mbps/ホワイト",
-      "asin": "B09HBHJGV1",
-      "brand": "エレコム",
+      "amazon_title": "TP-Link WiFi 無線LAN 中継機 Wi-Fi 5 11ac AC1200 866+300Mbps コンセント直指し RE330 OneMesh MU-MIMO アクセスポイント 有線LANポート かんたん設定 メーカー保証3年 【Amazon.co.jp限定】",
+      "asin": "B08Z3BR6KX",
+      "brand": "TP-Link",
+      "candidate_price_observed_at": "2026-12-05T03:24:44.690321+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51WaObHkIoL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "placement_and_interfaces"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B09HBHJGV1",
+      "image_url": "https://m.media-amazon.com/images/I/51JlkjnM1ML._AC_UL320_.jpg",
+      "model": "RE330",
+      "observed_price": 2087,
+      "product_id": "AMZ-B08Z3BR6KX",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p1",
-      "search_key": "エレコム WiFi 無線LAN 中継器 Wi-Fi6 11ax",
-      "selection_score": 0.48,
-      "selected_variant": {
-        "model_number": "WTC-X1800GC-W",
-        "color": "ホワイト",
-        "pack_count": 1
-      }
+      "review_count": 12029,
+      "search_key": "TP-Link WiFi 無線LAN 中継機 Wi-Fi 5 11ac AC12",
+      "selection_reason": "Wi-Fi 5の定番。ランプから親機の電波を確認でき、5GHzの規格上の最大値は867Mbps。",
+      "sources": [
+        {
+          "brand": "TP-Link",
+          "excerpt": "867Mbps（5GHz）、300Mbps（2.4GHz）。シグナルインジケーター：Wi-Fiの信号強度を示してくれる。10/100Mbps LANポート（RJ45）×1。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "TP-Link RE330 製品情報",
+          "url": "https://www.tp-link.com/jp/home-networking/range-extender/re330/",
+          "verified": true
+        },
+        {
+          "brand": "TP-Link",
+          "excerpt": "【Amazon.co.jp限定】 TP-Link Wi-Fi Wireless LAN Repeater Wi-Fi 5 11ac AC1200 866+300Mbps Wi-Fi Repeater Compact Direct Plug-in【 iPhone16, iPad, Nintendo Switch 】OneMesh MU-MIMO Access Point Wired LAN Port\nAbout this item\n[Features] Easy to use, wide range Wi-Fi relay with 867 + 300 Mbps\nExtends Wi-Fi Range: Can be easily expanded with a WiFi router\nAccess Point: Easily convert the wired LAN parent console by connecting it to a wired LAN router and Ethernet\n[Mesh WiFi Support] Easily build a mesh Wi-Fi environment by connecting it to OneMesh compatible TP-Link router\n(Connect with Smartphone) Easily connect with the Tether smartphone app › See more product details\nBrand TP-Link\nWireless Communication Standard 802.11ac, 802.11n\nData Transfer Rate 1200 Megabits Per Second\nFrequency Band Class Dual-Band\nSpecial Feature MU-MIMO\nVisit the TP-Link Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【Amazon.co.jp限定】 TP-Link Wi-Fi Wireless LAN Repeater Wi-Fi 5 11ac AC1200 866+300Mbps Wi-Fi Repeater Compact Direct Plug-in【 iPhone16, iPad, Nintendo Switch 】OneMesh MU-MIMO Access Point Wired LAN Port",
+          "url": "https://www.amazon.co.jp/dp/B08Z3BR6KX?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "TP-Link WiFi 無線LAN 中継器 RE450/A 11ac 1300+450Mbps ハイパワー コンセント直挿し ブリッジ APモード付き メーカー保証3年",
+      "asin": "B01M04UQT1",
+      "brand": "TP-Link",
+      "candidate_price_observed_at": "2026-12-05T03:24:44.690601+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61+uT3y7x8L._AC_UL320_.jpg",
+      "model": "RE450/A",
+      "observed_price": 5736,
+      "product_id": "AMZ-B01M04UQT1",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p2",
+      "review_count": 3516,
+      "search_key": "TP-Link WiFi 無線LAN 中継器 RE450/A 11ac 1300",
+      "selection_reason": "信号強度ランプを備えた直挿しの定番。ギガビット対応の有線端子。",
+      "sources": [
+        {
+          "brand": "TP-Link",
+          "excerpt": "シグナルインジケーター：信号の強弱をランプで表示する。ギガビットイーサネットポート。5GHz: 最大1300Mbps。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "TP-Link RE450/A 製品情報",
+          "url": "https://www.tp-link.com/jp/home-networking/range-extender/re450/",
+          "verified": true
+        },
+        {
+          "brand": "TP-Link",
+          "excerpt": "TP-Link WiFi Wireless LAN Repeater RE450/A, 11ac, 1,300 + 450 Mbps, High-Power, Plug Directly into Outlet, Bridge, AP Mode Functionality, 3-Year Manufacturer Warranty\nAbout this item\nFeatures: 1300Mbps + 450Mbps, Dual Band WLAN Relay Equipped with a Giga LAN port Turn your Wi-Fi space into an iron wall\nWireless LAN Standards/11ac, 11n, 11a, 11g, 11b/Transfer Speed: 1300Mbps (11ac), 450Mbps (11n), 54Mbps (11a, 11g), 11Mbps (11b)\n1x Wired LAN Port: 1000BASE-T, 100BASE-TX, 10BASE-T, Signal Rate 5GHz: Up to 1300Mbps 2.4GHz: Up to 450Mbps\nSupported OS: iOS, Android, Microsoft Windows 98SE, NT, 2000, XP, Vista / Windows 7, 8, 10, Mac OS, NetWare, UNIX / Linux.\nDimensions (WxDxH): 163 x 76.4 x 66.5mm *Body only (excluding protrusions)\nProduct Weight: 1 lb (458 g)\nAccessories: RE450/A Unit, Quick Installation Guide\nPower supply: 100-240V 50/60Hz ● Maximum power consumption: 9W\nWPS compatible; Certifications: JPA, JRF, VCCI\nOperating Environment: Operating Temperature: 0°C~30°C (32°F~86°F); Storage Temperature: -40°C~70°C (-40°F~158°F); Operating Humidity: 10%~90% Avoid Condensation; Storage Humidity: 5%~90% Avoid Condensation Show More › See more product details\nBrand TP-Link\nWireless Communication Standard 802.11ac\nData Transfer Rate 450 Megabits Per Second\nFrequency Band Class Dual-Band\nColor white\nVisit the TP-Link Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "TP-Link WiFi Wireless LAN Repeater RE450/A, 11ac, 1,300 + 450 Mbps, High-Power, Plug Directly into Outlet, Bridge, AP Mode Functionality, 3-Year Manufacturer Warranty",
+          "url": "https://www.amazon.co.jp/dp/B01M04UQT1",
+          "verified": true
+        }
+      ]
     },
     {
       "amazon_title": "【Amazon.co.jp限定】 バッファロー WiFi 無線LAN 中継機 Wi-Fi 6 11ax / 11ac 4803 + 573Mbps Easy Mesh 対応 【iPhone 15 / 14 / 13 / iPhone SE(第三世代) メーカー動作確認済み 】 エコパッケージ WEX-5400AX6/N",
       "asin": "B0BJTSFN8Z",
       "brand": "バッファロー",
+      "candidate_price_observed_at": "2026-12-05T03:24:44.690606+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "wired_device_connection",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/41J3z24XTrL._AC_SL1000_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
+      "image_url": "https://m.media-amazon.com/images/I/41J3z24XTrL._AC_UL320_.jpg",
+      "model": "WEX-5400AX6/N",
+      "observed_price": 17782,
       "product_id": "AMZ-B0BJTSFN8Z",
-      "ref": "p2",
-      "search_key": "】バッファロー WiFi 無線LAN 中継機 Wi-Fi 6 1",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model_number": "WEX-5400AX6/N",
-        "package": "エコパッケージ単品",
-        "pack_count": 1
-      }
-    },
-    {
-      "amazon_title": "バッファロー Wi-Fi 6 中継機 2401+573Mbps EasyMesh コンセント直挿し 内蔵アンテナ WEX-3000AX4/N",
-      "asin": "B0DJVBC15T",
-      "brand": "バッファロー",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51zZkUsVouL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "placement_and_interfaces"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0DJVBC15T",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p3",
-      "search_key": "バッファロー Wi-Fi 6 中継機 2401+573Mbps",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model": "WEX-3000AX4/N",
-        "style": "内蔵アンテナ",
-        "pack_count": 1
-      }
+      "review_count": 286,
+      "search_key": "バッファロー WiFi 無線LAN 中継機 Wi-Fi 6 11ax / 11",
+      "selection_reason": "中継先で有線機器を複数つなげる、5口を備える据え置き中継機。",
+      "sources": [
+        {
+          "brand": "バッファロー",
+          "excerpt": "本商品は有線LANポートを5ポート搭載。伝送速度：1000/100/10Mbps×5（自動認識）。主な付属品：スタンド、ACアダプター、取扱説明書。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "バッファロー WEX-5400AX6/N 製品情報",
+          "url": "https://www.buffalo.jp/product/detail/wex-5400ax6_n.html",
+          "verified": true
+        },
+        {
+          "brand": "BUFFALO",
+          "excerpt": "【Amazon.co.jp Exclusive】 Buffalo WEX-5400AX6/N Wi-Fi Wireless LAN Repeater, Wi-Fi 6 11ax / 11ac 4,803 + 573 Mbps, Easy Mesh Compatible, Eco Package, iPhone 15 / 14 / 13 / iPhone SE (3rd Generation\nAbout this item\nCompliance standards (maximum transfer speed): 5GHz: 11ax: 4803Mbps (160MHz 4x4), 11ac: 3466Mbps (160MHz 4x4), 11n: 600Mbps (40MHz 4x4), 11a: 54Mbps, 2.4GHz: 11ax: 573Mbps (40MHz 2x2), 11n: 300Mbps (40MHz 2x2), 11g: 54Mbps, 11b: 11Mbps\nWired LAN Interface: IEEE802.3ab(1000BASE-T), IEEE802.3u(100BASE-TX), IEEE802.3(10BASE-T), Number of Terminals: 5(AUTO-MDIX supported), Data Transfer Rate: 1000/100/10Mbps x 5 (Auto Recognition), Terminal Shape: RJ-45\nPower Supply: AC 100 V 50/60 Hz, Maximum Power Consumption: 14.6 W\nDimensions (Width x Height x Depth): 59 x 177 x 175 mm*Main unit only (excluding protrusions), Weight: Approx. 650 g*Main unit only\nOperating environment guarantee: no condensation; temperature 0~40℃, humidity 10~85%, warranty period: 1 year, VCCI compliance: VCCI Class B, main accessories: stand, AC adapter, instruction manual * Warranty card is included in the instruction manual\n【Amazon Exclusive】Delivered with environmentally friendly simplified packaging › See more product details\nBrand BUFFALO\nColor Black\nIncluded Components Stand, AC adapter, instruction manual (English language not guaranteed)\nItem Weight 600 Grams\nProduct Dimensions 17.5D x 8W x 18.6H cm",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【Amazon.co.jp Exclusive】 Buffalo WEX-5400AX6/N Wi-Fi Wireless LAN Repeater, Wi-Fi 6 11ax / 11ac 4,803 + 573 Mbps, Easy Mesh Compatible, Eco Package, iPhone 15 / 14 / 13 / iPhone SE (3rd Generation",
+          "url": "https://www.amazon.co.jp/dp/B0BJTSFN8Z",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "TP-Link Wi-Fi 無線LAN 中継器 Wi-Fi6 対応 2402 + 574Mbps 11ax/ac APモード HE160 ブリッジモードギガ有線LANポート RE705X/A",
-      "asin": "B0BH7Y3SDB",
+      "amazon_title": "TP-Link Wi-Fi 無線LAN 中継器 wifi中継機 メッシュWiFi 対応 Wi-Fi6 対応 1201 + 574Mbps 11ax/ac APモード ギガ有線LANポート RE600X/A",
+      "asin": "B09GRW7C2M",
       "brand": "TP-Link",
+      "candidate_price_observed_at": "2026-12-05T03:24:44.690609+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "wired_device_connection",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/31v4p9pX+5L._AC_SL1000_.jpg",
-      "matched_comparison_axes": [
-        "placement_and_interfaces"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0BH7Y3SDB",
+      "image_url": "https://m.media-amazon.com/images/I/41NPi-bmsJL._AC_UL320_.jpg",
+      "model": "RE600X/A",
+      "observed_price": 5880,
+      "product_id": "AMZ-B09GRW7C2M",
+      "provisional": false,
+      "rating": 4.2,
       "ref": "p4",
-      "search_key": "バッファロー Wi-Fi 6 中継機 2401+573Mbps",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model_number": "RE705X/A",
-        "standard": "Wi-Fi6 AX3000",
-        "pack_count": 1
-      }
+      "review_count": 1609,
+      "search_key": "TP-Link Wi-Fi 無線LAN 中継器 wifi中継機 メッシュWiFi",
+      "selection_reason": "家庭用中継器。ギガビットLAN端子1口で中継先の有線端末をつなげる。",
+      "sources": [
+        {
+          "brand": "TP-Link",
+          "excerpt": "AX1800 Wi-Fi 6中継器 RE600X。ギガビットイーサネットポートを搭載しているので、有線接続をして快適な4K/HDストリーミングやオンラインゲーム等を楽しめます。ギガビットイーサネットポート×1。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "TP-Link RE600X/A 製品情報",
+          "url": "https://www.tp-link.com/jp/home-networking/range-extender/re600x/",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "バッファロー Wi-Fi 5 中継機 866+300Mbps コンセント直挿し WEX-1166DHPL/N",
-      "asin": "B0D2NXKK3X",
+      "amazon_title": "バッファロー Wi-Fi 6 中継機 2401+573Mbps EasyMesh コンセント直挿し 外付けアンテナ WEX-3000AX4EA/N",
+      "asin": "B0DJV98JTL",
       "brand": "バッファロー",
+      "candidate_price_observed_at": "2026-12-05T03:24:44.690612+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "flexible_placement",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61+hqTatFML._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "placement_and_interfaces"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0D2NXKK3X",
+      "image_url": "https://m.media-amazon.com/images/I/51OzTAVVrxL._AC_UL320_.jpg",
+      "model": "WEX-3000AX4EA/N",
+      "observed_price": 12980,
+      "product_id": "AMZ-B0DJV98JTL",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p5",
-      "search_key": "バッファロー Wi-Fi 5 中継機 866+300Mbps コ",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model": "WEX-1166DHPL/N",
-        "year": 2024,
-        "pack_count": 1
-      }
+      "review_count": 551,
+      "search_key": "バッファロー Wi-Fi 6 中継機 2401+573Mbps EasyMes",
+      "selection_reason": "付属スタンドと2m延長コードで、コンセント直挿しと棚置きを選べる。",
+      "sources": [
+        {
+          "brand": "バッファロー",
+          "excerpt": "取り外し可能な据え置き用スタンドと、AC延長コード（2m）が付属。コンセント直挿し設置か、据え置き設置。WEX-3000AX4EA（5GHz 160MHz 対応）。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "バッファロー WEX-3000AX4EA/N 製品情報",
+          "url": "https://www.buffalo.jp/product/detail/wex-3000ax4ea_n.html",
+          "verified": true
+        },
+        {
+          "brand": "BUFFALO",
+          "excerpt": "Buffalo WEX-3000AX4EA/N Wi-Fi 6 Repeater 2401+573Mbps EasyMesh Direct\nAbout this item\n【Expand Wi-Fi area】This is a Wi-Fi 6 compatible repeater equipped with an external movable high-power antenna You can expand the Wi-Fi area even to rooms where Wi-Fi was previously unreachable ?\n(More Comfortable Even in Distant Rooms) 3 5GHz antennas provide faster and more stable communication even in distant rooms\nEasy Connection: Simply press the buttons on your Wi-Fi router and this product to complete the connection Ready to use immediately ※The router side must also support WPS\nDesigned to support both direct outlet plug-in and stationary installation: It can be neatly installed without blocking the upper outlet port Can be placed on a stand with the included stand & extension cable\n【Compatible with Mesh Wi-Fi】By combining with an EasyMesh-compatible router, you can upgrade to a mesh environment ?\n【Amazon Exclusive】Delivered in environmentally friendly packaging › See more product details\nBrand BUFFALO\nWireless Communication Standard 802.11a/b/g/n/ac, 802.11ax\nData Transfer Rate 2401 Megabits Per Second\nFrequency Band Class Dual-Band\nSpecial Feature LED Indicator, WiFi Mesh",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Buffalo WEX-3000AX4EA/N Wi-Fi 6 Repeater 2401+573Mbps EasyMesh Direct",
+          "url": "https://www.amazon.co.jp/dp/B0DJV98JTL?th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "TP-Link Wi-Fi 無線LAN 中継器 wifi中継機 Wi-Fi6 対応 1201 + 300Mbps 11ax APモード メッシュWiFi ：EasyMesh対応 ギガ有線LANポート RE500X/A",
-      "asin": "B0CRHFHHMM",
-      "brand": "TP-Link",
+      "amazon_title": "バッファロー WEX-1800AX4EA Wi-Fi 6 11ax 対応中継機",
+      "asin": "B09YTLWYTB",
+      "brand": "バッファロー",
+      "candidate_price_observed_at": "2026-12-05T03:24:44.690615+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "flexible_placement",
       "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51BjohqGI8L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [
-        "placement_and_interfaces"
-      ],
-      "observed_price": null,
-      "product_id": "AMZ-B0CRHFHHMM",
+      "image_url": "https://m.media-amazon.com/images/I/31DiSHSP5QL._AC_UL320_.jpg",
+      "model": "WEX-1800AX4EA",
+      "observed_price": 16800,
+      "product_id": "AMZ-B09YTLWYTB",
+      "provisional": false,
+      "rating": 4.0,
       "ref": "p6",
-      "search_key": "TP-Link Wi-Fi 無線LAN 中継器 wifi中継機",
-      "selection_score": 0.3,
-      "selected_variant": {
-        "model": "RE500X/A",
-        "standard": "AX1500 Wi-Fi6",
-        "pack_count": 1
-      }
+      "review_count": 150,
+      "search_key": "バッファロー WEX-1800AX4EA Wi-Fi 6 11ax 対応中継機",
+      "selection_reason": "付属スタンドと2m延長コードで置き場所を調整でき、5GHzの80MHzに対応。",
+      "sources": [
+        {
+          "brand": "バッファロー",
+          "excerpt": "コンセント直挿し・据え置きの2Way設置。主な付属品：スタンド、AC延長コード（2m）、取扱説明書。IEEE802.11ax:1201Mbps (80MHz 2x2)。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "バッファロー WEX-1800AX4EA 製品情報",
+          "url": "https://www.buffalo.jp/product/detail/wex-1800ax4ea.html",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [
-      "placement_and_interfaces"
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B08Z3BR6KX",
+            "reason": "Wi-Fi 5の定番。ランプから親機の電波を確認でき、5GHzの規格上の最大値は867Mbps。"
+          },
+          {
+            "anchor": null,
+            "asin": "B01M04UQT1",
+            "reason": "信号強度ランプを備えた直挿しの定番。ギガビット対応の有線端子。"
+          }
+        ]
+      },
+      {
+        "axis_id": "wired_device_connection",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0BJTSFN8Z",
+            "reason": "中継先で有線機器を複数つなげる、5口を備える据え置き中継機。"
+          },
+          {
+            "anchor": null,
+            "asin": "B09GRW7C2M",
+            "reason": "家庭用中継器。ギガビットLAN端子1口で中継先の有線端末をつなげる。"
+          }
+        ]
+      },
+      {
+        "axis_id": "flexible_placement",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0DJV98JTL",
+            "reason": "付属スタンドと2m延長コードで、コンセント直挿しと棚置きを選べる。"
+          },
+          {
+            "anchor": null,
+            "asin": "B09YTLWYTB",
+            "reason": "付属スタンドと2m延長コードで置き場所を調整でき、5GHzの80MHzに対応。"
+          }
+        ]
+      }
     ],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "candidate_count": 39,
+    "comparison_axes_covered": [
+      "wired_device_connection",
+      "flexible_placement"
+    ],
+    "grouping_mode": "feature",
+    "method": "coo_direct_six_from_candidate_pool"
   },
   "slug": "home-wifi-range-extenders"
 }

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "503fe3f58887647e808ed8d2a237528a956b50dc6e27701960840e58fa7b1b97",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 25066,
+    "member_binding_revision": 4,
+    "output_tokens": 1083,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 124,
+    "reused_product_qa": true,
+    "session_id": "01a2443b-96d9-7c41-a671-f94d0d16f354",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "38f77fc62cb31c2369f88967400774b174de1c418d66ab6c3a792bcc3dfc645c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "シグナルインジケーター：Wi-Fiの信号強度を示してくれる。"
+          }
+        ],
+        "reason": "TP-Link RE330として識別できるWi-Fi中継機。メーカー情報に信号強度表示と通信規格があり、定番の選択肢として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "シグナルインジケーター：信号の強弱をランプで表示する。ギガビットイーサネットポート。"
+          }
+        ],
+        "reason": "TP-Link RE450/Aとして識別できるWi-Fi中継機。メーカー情報に信号表示と有線端子があり、p1とは異なる型番・仕様の選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_device_connection",
+            "quote": "本商品は有線LANポートを5ポート搭載。伝送速度：1000/100/10Mbps×5（自動認識）。"
+          }
+        ],
+        "reason": "バッファロー WEX-5400AX6/Nとして識別できるWi-Fi中継機。メーカー情報が5つの有線LANポートを明示しており、複数の据え置き機器をつなぐ切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_device_connection",
+            "quote": "ギガビットイーサネットポート×1。"
+          }
+        ],
+        "reason": "TP-Link RE600X/Aとして識別できるWi-Fi中継機。メーカー情報が有線LANポート1つを明示しており、中継先で有線機器をつなぐ切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flexible_placement",
+            "quote": "取り外し可能な据え置き用スタンドと、AC延長コード（2m）が付属。コンセント直挿し設置か、据え置き設置。"
+          }
+        ],
+        "reason": "バッファロー WEX-3000AX4EA/Nとして識別できるWi-Fi中継機。メーカー情報がスタンド、延長コード、2通りの設置方法を明示しており、置き場所を調整する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flexible_placement",
+            "quote": "コンセント直挿し・据え置きの2Way設置。主な付属品：スタンド、AC延長コード（2m）、取扱説明書。IEEE802.11ax:1201Mbps (80MHz 2x2)。"
+          }
+        ],
+        "reason": "バッファロー WEX-1800AX4EAとして識別できるWi-Fi中継機。メーカー情報が2通りの設置方法と付属品を明示しており、置き場所を調整する切り口に合う。p5とは異なる型番・通信仕様が示されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は型番で識別できるWi-Fi中継機で、各商品に割り当てられた紹介切り口を支える情報がある。重複を示す積極的な証拠はない。記事は未提出のため、記事本文に関する項目は評価対象外としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
