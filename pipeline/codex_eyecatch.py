@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from codex_provider import CodexProviderError, generate_persistent
+from designer_codex_environment import designer_home
 
 ROOT = Path(__file__).resolve().parents[1]
 DESIGNER_ROLE = 'bu-codex-sellemy-designer'
@@ -59,14 +60,14 @@ def _command() -> tuple[str, ...]:
 
 
 def _generated_root() -> Path:
-    return (Path.home() / '.codex' / 'generated_images').resolve()
+    return (designer_home() / 'generated_images').resolve()
 
 
 
 def _rollout_has_imagegen(session_id: str | None, slug: str) -> bool:
     if not session_id:
         return False
-    files = sorted((Path.home() / '.codex' / 'sessions').glob(f'**/*{session_id}.jsonl'))
+    files = sorted((designer_home() / 'sessions').glob(f'**/*{session_id}.jsonl'))
     active = False
     generated = False
     marker = f'Slug: {slug}'
