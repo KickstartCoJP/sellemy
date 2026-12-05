@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0527ae1b9ce7edb51f93b58dd4c1fec2b1ce42e6479603b6818f9636d3b09d55",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 23698,
+    "member_binding_revision": 4,
+    "output_tokens": 1131,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 145,
+    "reused_product_qa": true,
+    "session_id": "01a24438-92d0-7142-925a-7b9685741015",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2bad08c40f8dc5f906d1359997f6369ba03a511886767c076e023005d6c7cfc4",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "心なごむ和漢茶の香り、琥珀色のお湯（透明）です。内容量 600ｇ"
+          }
+        ],
+        "reason": "メーカー資料に「温素 琥珀の湯」、和漢茶の香り、透明な琥珀色の湯、600gとある。掲載名の2個セットは販売単位として扱い、別商品とは数えない。ボトル入りの切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "いい湯旅立ちボトル にごり湯 柚子の香り６００ｇ"
+          }
+        ],
+        "reason": "メーカー資料が「いい湯旅立ちボトル にごり湯 柚子の香り６００ｇ」と識別し、柚子の香りと乳黄色の湯色を示す。p1とは商品系列も湯色も異なり、ボトル入りの切り口に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tablets",
+            "quote": "４５ｇ×１２錠（４種類×３錠）"
+          }
+        ],
+        "reason": "メーカー資料に「HERSバスラボ W保湿ほっとなTEATIME １２錠入」と45g×12錠、4種類×3錠の記載がある。計量を省きたい人向けの錠剤として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tablets",
+            "quote": "38 g × 20錠\n無香料\n乳白色（にごり湯）"
+          }
+        ],
+        "reason": "メーカー資料が「バブ ミルキータイプ ２０錠入」、38g×20錠、無香料、乳白色のにごり湯と示す。p3とは別の商品系列で、錠剤の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "assortments",
+            "quote": "52 packets, individual packets, large capacity, assorted, 20 types"
+          },
+          {
+            "axis_id": "assortments",
+            "quote": "powdered cloudy bath, powdered clear bath, carbonated clear bath"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報に「日本の名湯」52包、20種類のアソートとあり、粉末のにごり湯・透明湯と炭酸の透明湯を含むと明記される。その日の湯の種類を選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "assortments",
+            "quote": "62 Packets, 8 Types in Total Bath Supplies Set, Transparent Hot Water, Nigoriyu"
+          }
+        ],
+        "reason": "確認済みの商品掲載名に「旅の宿」62包、全8種、透明湯、にごり湯とある。p5とはブランド・商品系列・構成が異なり、その日の湯の種類を選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はそれぞれ識別でき、入浴剤という企画に適合する。ボトル、錠剤、透明湯とにごり湯のアソートという各紹介切り口に2商品ずつ割り当てられ、個別に紹介できる事実がある。重複を示す積極的な根拠はない。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
