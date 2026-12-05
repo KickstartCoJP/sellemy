@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-smart-locks-6-picks-03e8044214c2209d",
-  "request_sha256": "03e8044214c2209da4baa397cfc758fc692b46d4d30a7e8c97cb21d3bdaada9e",
-  "image_sha256": "d52861c6c26258d0fad0119e758f96ff940761cc94e06963440e1bc211a527e4",
-  "width": 1536,
+  "generated_at": "2026-12-05T04:56:21.766642+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-27T22:31:51.286323+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "deeefb0d0525d27ca7772c0a02380d3c93a3aa5f9570779326a45ec2a808e118",
+  "member_binding_revision": 78,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T13-49-23-01a24489-13cf-7fd2-8d05-d08bfbaa86c6.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 92,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T04:56:21.768430+00:00",
+  "summary": "玄関のつまみとドア枠・取っ手の余白を見ながら、後付けスマートロックの設置を検討する生活場面。PNG形式と1536×1024を確認済み。",
+  "thread_id": "01a2448e-a9cd-7de1-bf04-d2605af0678b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 116352,
+    "input_tokens": 125140,
+    "output_tokens": 730,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 125870,
+    "uncached_input_tokens": 8788
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "deeefb0d0525d27ca7772c0a02380d3c93a3aa5f9570779326a45ec2a808e118",
+    "model": "gpt-6-sol",
+    "reason": "玄関ドアのつまみ付近にスマートロックを取り付ける場面で、手やドア金具に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
