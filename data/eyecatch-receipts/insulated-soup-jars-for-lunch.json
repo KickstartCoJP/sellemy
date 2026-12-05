@@ -1,12 +1,55 @@
 {
-  "generation_method": "generative_ai",
-  "provider": "openai",
-  "model": "gpt-image-2.5-sunburst",
-  "quality": "high",
-  "operation_id": "sellemy-eyecatch-insulated-soup-jars-for-lunch-77ae5f12e2ddfdba",
-  "request_sha256": "77ae5f12e2ddfdba2b74acecb54adf502dc5ff6b6852ef0a7e8e12b4ed8cc640",
-  "image_sha256": "70f62e2604f94e149f5cba92358aff5886049f7559a316325f25b3551cdd841e",
-  "width": 1536,
+  "generated_at": "2026-12-05T03:55:19.024800+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "generated_at": "2026-09-30T02:20:27.275396+00:00"
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b518db21a7a7f16cf8a1d0168aa97109aed35a386604d2323751805b6ac742e9",
+  "member_binding_revision": 66,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-48-43-01a24451-88e1-77f1-b271-d0e594feb65a.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 75,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-05T03:55:19.026047+00:00",
+  "summary": "昼食用のスープジャーに具だくさんのスープを詰める場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a24451-88e1-77f1-b271-d0e594feb65a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 174592,
+    "input_tokens": 180457,
+    "output_tokens": 652,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 181109,
+    "uncached_input_tokens": 5865
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home lifestyle",
+  "visual_qa": {
+    "image_sha256": "b518db21a7a7f16cf8a1d0168aa97109aed35a386604d2323751805b6ac742e9",
+    "model": "gpt-6-sol",
+    "reason": "手が自然にふたを持っており、スープジャーとお弁当が記事の内容に合っている。明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
 }
