@@ -1,49 +1,55 @@
 {
-  "api_usage": {
-    "input_tokens": 363,
-    "input_tokens_details": {
-      "image_tokens": 0,
-      "text_tokens": 363
-    },
-    "output_tokens": 1372,
-    "output_tokens_details": {
-      "image_tokens": 1372,
-      "text_tokens": 0
-    },
-    "total_tokens": 1735
-  },
-  "generated_at": "2026-10-09T01:12:37.537459+00:00",
-  "generation_method": "openai_images_api",
-  "generation_route": "openai_images_api",
+  "generated_at": "2026-12-05T03:29:17.560906+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
   "height": 1024,
-  "image_sha256": "505c2e131f03352811e132ed0b599dc0d28bd6f7c459aa9464dfc2c92fe7691b",
-  "model": "gpt-image-2.5-sunburst",
-  "openai_project_id": "",
-  "operation_id": "sellemy-eyecatch-digital-photo-frames-f994d87147751c1b",
-  "provider": "openai",
-  "quality": "high",
-  "request_sha256": "f994d87147751c1b410b7c8c5092094b98ed6dee84bd9521f3ff0d696eac9e64",
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cd5839d83b81f9d72c9ee8381fe6d3451e63010badb0046377cbbd70e663ec53",
+  "member_binding_revision": 61,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
   "routing": {
-    "api_share": 100,
+    "api_share": 0,
     "codex_reserve_percent": 20.0,
-    "codex_share": 0,
+    "codex_share": 100,
     "codex_usage": {
-      "remaining_percent": 28.0,
-      "resets_at": 1791949050,
-      "source": "/Users/kickstart/.codex/sessions/2026/10/09/rollout-2026-10-09T08-06-01-01a11dc4-37f3-70d2-a2e1-f7c0eb094216.jsonl",
-      "used_percent": 72.0,
+      "remaining_percent": 83.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.codex/sessions/2026/12/05/rollout-2026-12-05T12-07-20-01a2442b-a278-7b53-a387-7cad3e513d13.jsonl",
+      "used_percent": 17.0,
       "window_minutes": 10080
     },
     "errors_before_success": [],
-    "executed_route": "openai_api",
+    "executed_route": "codex",
     "fallback_from": null,
     "mode": "weighted_random",
     "reason": "weighted_random",
-    "remaining_percent": 28.0,
-    "roll": 46,
-    "selected_route": "openai_api",
+    "remaining_percent": 83.0,
+    "roll": 48,
+    "selected_route": "codex",
     "total_weight": 100
   },
-  "routing_recorded_at": "2026-10-09T01:12:37.538075+00:00",
+  "routing_recorded_at": "2026-12-05T03:29:17.563502+00:00",
+  "summary": "祖母が食卓からデジタルフォトフレームの家族写真を眺め、贈り手がUSBメモリーを手にする場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2443c-c6e9-7ff3-a836-c99cb15028b7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 173824,
+    "input_tokens": 184327,
+    "output_tokens": 770,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 185097,
+    "uncached_input_tokens": 10503
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "cd5839d83b81f9d72c9ee8381fe6d3451e63010badb0046377cbbd70e663ec53",
+    "model": "gpt-6-sol",
+    "reason": "デジタルフォトフレームに家族写真が表示されており、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
   "width": 1536
 }
