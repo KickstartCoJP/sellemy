@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3db44e550f7a4fb3e46640f87af5d8efe28ca87c423c109ae341522e7920da36",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 11520,
+    "input_tokens": 27685,
+    "member_binding_revision": 4,
+    "output_tokens": 1265,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 311,
+    "reused_product_qa": true,
+    "session_id": "01a24434-c92c-7df0-b604-2673351c73fb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0a2d1cb410782b34b6fc18d44941ec12e0cdc0beff89fe21ce9bf19b36ba164d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "内蔵の三脚[5]を備えた一体型の折りたたみデザイン"
+          }
+        ],
+        "reason": "掲載名の「DJI Osmo Mobile 7 ジンバルスタビライザー」で本体を識別できる。掲載文の「内蔵の三脚を備えた一体型の折りたたみデザイン」は、持ち運びと据え置き撮影を紹介する根拠になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "折りたたみ式AIスマホジンバル、AI&複数人トラッキング、三脚/自撮り棒内蔵"
+          }
+        ],
+        "reason": "掲載名の「Insta360 Flow 2 スマートフォン用ジンバル 通常版」で本体を識別できる。掲載名の「三脚/自撮り棒内蔵」は、手持ちと据え置きの撮影場面を紹介する根拠になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pan_360",
+            "quote": "シームレスな360°パン軸回転 – 360°の水平回転"
+          }
+        ],
+        "reason": "掲載名の「DJI Osmo Mobile 8 スマートフォン用ジンバルスタビライザー」で、p1とは異なるモデルを識別できる。掲載文は横方向の回転に対応すると明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pan_360",
+            "quote": "Insta360 Flow 2 Pro グレー - 業界初のAI搭載スマホジンバル（Apple DockKit対応）、画期的な360度パン追跡"
+          }
+        ],
+        "reason": "掲載名の「Insta360 Flow 2 Pro」で、p2とは異なるモデルを識別できる。掲載名に「360度パン追跡」とあり、担当する紹介切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detachable_remote",
+            "quote": "リモートは取り外して単独で使用することも、ハンドルに取り付けて操作パネルとして使用することもできます。"
+          }
+        ],
+        "reason": "掲載名の「hohem V3 スマホジンバル」で本体を識別できる。掲載文はリモコンを取り外して使えることを明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detachable_remote",
+            "quote": "取り外し可能なタッチスクリーンリモコン: ダブルクリック追跡、簡単なターゲット選択"
+          }
+        ],
+        "reason": "掲載名の「hohem M7 スマホ ジンバル」で、p5とは異なるモデルを識別できる。掲載文の着脱式タッチスクリーンリモコンは、離れた位置で画面を見ながら操作する紹介理由を支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもスマートフォン用ジンバル本体として掲載され、商品名で異なるモデルを識別できる。各2点の紹介切り口にも掲載文言で裏付けがある。Flow 2とFlow 2 Proなど同一ブランドの組にも、色やセット内容だけの違いを示す積極的な証拠はない。記事本文がないため、本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

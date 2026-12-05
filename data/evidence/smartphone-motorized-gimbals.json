@@ -4,131 +4,355 @@
   "category": "gadget",
   "comparison_axes": [
     {
-      "id": "phone_compatibility",
+      "id": "popular",
       "keywords": [
-        "対応重量",
-        "端末幅",
-        "端末厚さ",
-        "ケース装着",
-        "対応機種"
+        "人気"
       ],
-      "label": "装着できる端末と動作条件"
+      "label": "人気・定番の基準"
     },
     {
-      "id": "shooting_controls",
+      "id": "pan_360",
       "keywords": [
-        "縦横切り替え",
-        "本体操作",
-        "追尾の条件",
-        "対応OS",
-        "専用アプリ"
+        "360°",
+        "パン軸",
+        "360度パン追跡"
       ],
-      "label": "撮影操作とアプリの条件"
+      "label": "360°の横方向の回転・追跡"
     },
     {
-      "id": "carry_and_power",
+      "id": "detachable_remote",
       "keywords": [
-        "本体重量",
-        "折りたたみ寸法",
-        "バッテリー持続条件",
-        "充電端子",
-        "使用前の調整"
+        "着脱式リモコン",
+        "取り外し可能なリモートコントロール"
       ],
-      "label": "持ち運びと電源"
+      "label": "着脱式リモコン"
     }
   ],
   "eyecatch_image": "https://www.sellemy.jp/img/smartphone-motorized-gimbals/smartphone-motorized-gimbals.png",
-  "products": [
-    {
-      "amazon_title": "Insta360 Flow 2 Pro ジンバル スタビライザー（iPhone／Android対応）、AIトラッキング対応スマホジンバル。フィルライト、内蔵自撮り棒＆三脚を搭載。Vlog、旅行、家族、スポーツ撮影に最適 - アルティメット AIトラッカー キット（グレー）",
-      "asin": "B0G64QDV8J",
-      "brand": "Insta360",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61dGNe-hU0L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0G64QDV8J",
-      "ref": "p1",
-      "search_key": "Insta360 Flow 2 Pro ジンバル スタビライザー",
-      "selection_score": 0.31,
-      "selected_variant": "グレー／AIトラッカー全能キット"
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "3db44e550f7a4fb3e46640f87af5d8efe28ca87c423c109ae341522e7920da36",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11520,
+      "input_tokens": 27685,
+      "member_binding_revision": 4,
+      "output_tokens": 1265,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 311,
+      "session_id": "01a24434-c92c-7df0-b604-2673351c73fb",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
     },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "内蔵の三脚[5]を備えた一体型の折りたたみデザイン"
+            }
+          ],
+          "reason": "掲載名の「DJI Osmo Mobile 7 ジンバルスタビライザー」で本体を識別できる。掲載文の「内蔵の三脚を備えた一体型の折りたたみデザイン」は、持ち運びと据え置き撮影を紹介する根拠になる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "折りたたみ式AIスマホジンバル、AI&複数人トラッキング、三脚/自撮り棒内蔵"
+            }
+          ],
+          "reason": "掲載名の「Insta360 Flow 2 スマートフォン用ジンバル 通常版」で本体を識別できる。掲載名の「三脚/自撮り棒内蔵」は、手持ちと据え置きの撮影場面を紹介する根拠になる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "pan_360",
+              "quote": "シームレスな360°パン軸回転 – 360°の水平回転"
+            }
+          ],
+          "reason": "掲載名の「DJI Osmo Mobile 8 スマートフォン用ジンバルスタビライザー」で、p1とは異なるモデルを識別できる。掲載文は横方向の回転に対応すると明記している。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "pan_360",
+              "quote": "Insta360 Flow 2 Pro グレー - 業界初のAI搭載スマホジンバル（Apple DockKit対応）、画期的な360度パン追跡"
+            }
+          ],
+          "reason": "掲載名の「Insta360 Flow 2 Pro」で、p2とは異なるモデルを識別できる。掲載名に「360度パン追跡」とあり、担当する紹介切り口に合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "detachable_remote",
+              "quote": "リモートは取り外して単独で使用することも、ハンドルに取り付けて操作パネルとして使用することもできます。"
+            }
+          ],
+          "reason": "掲載名の「hohem V3 スマホジンバル」で本体を識別できる。掲載文はリモコンを取り外して使えることを明記している。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "detachable_remote",
+              "quote": "取り外し可能なタッチスクリーンリモコン: ダブルクリック追跡、簡単なターゲット選択"
+            }
+          ],
+          "reason": "掲載名の「hohem M7 スマホ ジンバル」で、p5とは異なるモデルを識別できる。掲載文の着脱式タッチスクリーンリモコンは、離れた位置で画面を見ながら操作する紹介理由を支える。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6点はいずれもスマートフォン用ジンバル本体として掲載され、商品名で異なるモデルを識別できる。各2点の紹介切り口にも掲載文言で裏付けがある。Flow 2とFlow 2 Proなど同一ブランドの組にも、色やセット内容だけの違いを示す積極的な証拠はない。記事本文がないため、本文に関する判定は行っていない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
     {
       "amazon_title": "DJI Osmo Mobile 7 ジンバルスタビライザー（iPhone/Android用） 3軸ジンバル",
       "asin": "B07FSS4R16",
       "brand": "DJI",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61BjEJ+zB0L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
+      "discovery_axis_id": "popular",
+      "image_url": "https://m.media-amazon.com/images/I/61jemDY3Y7L._AC_SL1500_.jpg",
+      "model": "Osmo Mobile 7",
+      "observed_price": 10340,
       "product_id": "AMZ-B07FSS4R16",
-      "ref": "p2",
-      "search_key": "WEYLLAN PH7S プロ用 ジンバル雲台 クイックロックレ",
-      "selection_score": 0.31,
-      "selected_variant": "Osmo Mobile 7 標準構成"
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 5403,
+      "search_key": "DJI Osmo Mobile 7",
+      "selection_reason": "使わないときは折りたため、三脚を内蔵しています。移動中は手に持ち、宿や休憩先では机に置いて撮りたいときに、別の三脚を持たずに済む構成です。",
+      "sources": [
+        {
+          "brand": "DJI",
+          "excerpt": "DJI Osmo Mobile 7 ジンバルスタビライザー（iPhone/Android用） 3軸ジンバル\nこの商品について\n【シームレスな安定性を体験】 - Osmo Mobile 7の堅牢な3軸ジンバル手ぶれ補正機能は、損失のない安定性を保証します。創造的な瞬間を捉え、驚くべきシネマ品質の傑作を簡単に作り上げましょう。\n【創造性を効率化】 - Osmo Mobile 7のスマホ用ジンバルは、内蔵の三脚[5]を備えた一体型の折りたたみデザインで、ソロでのクリエーションを容易にし、収納も簡単です。\n【フォーカスを維持】 - DJI MimoのActiveTrack 7.0を使用して、ジンバルでより多様なシナリオで被写体を追跡します。どんなに大胆な動きでも、スムーズなトラッキングを楽しむことができます。\n【初日からプロ並みの撮影を】 - Osmo Mobile 7をDJI Mimoとペアリングして、ShotGuidesとワンタップ編集を利用しましょう。プロのように撮影して編集し、時間を節約しながら創造的な作品を瞬時に洗練させます。\n【超軽量&快適なグリップ感】 - わずか300グラム[4]のOsmo Mobile 7は、人間工学に基づいたデザインと滑り止めハンドルを備え、長時間の使用に最適なスマホ用ジンバルです。\n› もっと見る\n色\tOsmo Mobile 7\nブランド\tDJI\n対応デバイス\t携帯電話\n商品の寸法\t27.8奥行き x 10.7幅 x 9.3高さ cm\n商品の重量\t300 グラム\n折りたたみ時のサイズ\t179x95x39 mm\n商品のハイライト\t三脚内蔵 超軽量 快適なグリップ ActiveTrack ShotGuides ワンタップ編集 10時間駆動 スマホ充電\nユニット数\t1.0 個\n商品の個数\t1\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "DJI Osmo Mobile 7 ジンバルスタビライザー（iPhone/Android用） 3軸ジンバル",
+          "url": "https://www.amazon.co.jp/dp/B07FSS4R16?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "【日本正規品】 FeiyuTech SCORP Mini 3 Pro ジンバルスタビライザー カメラ用 オールインワンジンバル AIトラッキング&リモートハンドル付き ローアングル 自動追尾 手ブレ補正 縦撮り Sony/Canon/Nikon/Gopro/DJI Action 5 Pro/iPhone対応 最大2kg 垂直撮影対応",
-      "asin": "B0FL2C8DQ2",
-      "brand": "FeiyuTech",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/618E7PE0z+L._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0FL2C8DQ2",
-      "ref": "p3",
-      "search_key": "FeiyuTech SCORP Mini 3 Pro ジンバルス",
-      "selection_score": 0.31,
-      "selected_variant": "ブラック／SCORP Mini 3 Pro"
+      "amazon_title": "Insta360 Flow 2 スマートフォン用ジンバル 通常版 ホワイト- 折りたたみ式AIスマホジンバル、AI&複数人トラッキング、三脚/自撮り棒内蔵、リモコン、iPhone/Android対応スマホジンバル、旅行&Vlog",
+      "asin": "B0F674RQ8B",
+      "brand": "Insta360",
+      "discovery_axis_id": "popular",
+      "image_url": "https://m.media-amazon.com/images/I/5135sPZD8VL._AC_SL1500_.jpg",
+      "model": "Flow 2",
+      "observed_price": 11900,
+      "product_id": "AMZ-B0F674RQ8B",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p2",
+      "review_count": 245,
+      "search_key": "Insta360 Flow 2",
+      "selection_reason": "折りたたみ式で、三脚と自撮り棒が本体に収まるタイプです。その場で長さを変えて手持ちで撮る場合と、机などに置いて撮る場合を一台で想定できます。",
+      "sources": [
+        {
+          "brand": "Insta360",
+          "excerpt": "Insta360 Flow 2 スマートフォン用ジンバル 通常版 ホワイト- 折りたたみ式AIスマホジンバル、AI&複数人トラッキング、三脚/自撮り棒内蔵、リモコン、iPhone/Android対応スマホジンバル、旅行&Vlog\nこの商品について\n【同梱物】Insta360 Flow 2×1、磁気スマートフォンクランプ×1、USB-C - USB-A 充電ケーブル×1、保護ポーチ×1。三脚と自撮り棒に加え、ジンバルとして初めてテレプロンプターを内蔵。最大10時間駆動で、これ1台で外出先でもたっぷり撮影を楽しめます。\n【対応機種】iPhone 12〜18 Pro／Pro Maxに対応。Apple DockKitによるネイティブトラッキングには、iPhone 12以降かつiOS 17以降が必要です（iOS 18以降推奨）。望遠トラッキングは望遠レンズ搭載機種のみ対応し、iPhone 13〜17の標準モデルやGoogle Pixelの多くの機種では使用できません。詳しい対応機種は公式サイトをご確認ください。\n【人物もペットも追いかけるAIトラッキング】Apple DockKitに対応したジンバルシリーズ。AIトラッカーが人物やペットを自動で追いかけ、複数人での撮影ではグループ全員をフレームにキープ。対応機種では最大15倍ズームでのトラッキングにも対応します。スポーツイベントや舞台の撮影に活躍します。\n【3軸手ブレ補正でなめらかな映像】折りたたみ式の360°スマートフォン用ジンバルで、動きに合わせてなめらかに追従。自由に動きながら、被写体をフレームに収められます。3軸手ブレ補正が歩き撮りや動きのあるシーンの揺れを抑え、旅行中のVlogや子どもの運動会も、手持ち撮影のブレを気にせず記録できます。\n【上下のアングルに対応するフリーティルトモード】フリーティルトモードなら、スマートフォンを上下に動かしてもカメラの角度を保ちながら撮影できます。被写体の動きに合わせて、視点を変えた映像をなめらかに撮影。ダンスやアクションなど、躍動感のあるシーンもひと続きのショットで捉えられます。\n【手のジェスチャーでハンズフリー撮影】手を上げると、1人または複数人のトラッキングと録画を開始。Vサインで写真を撮影できます。ジンバルを持ち続ける必要がなく、撮影時の負担を軽減します。\n【AIにおまかせ、簡単動画編集】Insta360アプリのAI編集機能が、撮影したクリップからハイライトを活かした動画づくりをサポート。テンプレートや音楽を使って、編集に慣れていない方もSNS向けの動画を手軽に仕上げられます。\n【1年間の製品保証＆日本語サポート】初回購入日から1年間の製品保証付き。製品の品質に起因する不具合は、保証規定にもとづき対応いたします。オンラインチャット、電話、メール、公式サイトのお問い合わせフォームから、日本語でご相談いただけます。保証の内容や適用条件については、公式サイトをご確認ください。\n› もっと見る\n色\tホワイト\nブランド\tInsta360\n対応デバイス\t携帯電話\n商品の寸法\t97奥行き x 36幅 x 178高さ mm\n商品の重量\t375 グラム\n折りたたみ時のサイズ\t97.9x178.4x36.7mm\nUPC\t842126108242\nユニット数\t1.0 個\nパック数\t1\nGTIN (Global Trade Identification Number)\t00842126108242\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Insta360 Flow 2 スマートフォン用ジンバル 通常版 ホワイト- 折りたたみ式AIスマホジンバル、AI&複数人トラッキング、三脚/自撮り棒内蔵、リモコン、iPhone/Android対応スマホジンバル、旅行&Vlog",
+          "url": "https://www.amazon.co.jp/dp/B0F674RQ8B?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
       "amazon_title": "DJI Osmo Mobile 8 スマートフォン用ジンバルスタビライザー 3軸手ブレ補正",
       "asin": "B0FJ2L67HJ",
       "brand": "DJI",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/612zsTP6aOL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
+      "discovery_axis_id": "pan_360",
+      "image_url": "https://m.media-amazon.com/images/I/61gh7Lt0Z0L._AC_SL1500_.jpg",
+      "model": "Osmo Mobile 8",
+      "observed_price": 15949,
       "product_id": "AMZ-B0FJ2L67HJ",
-      "ref": "p4",
-      "search_key": "FeiyuTech SCORP-C2 ジンバル スタビライザー",
-      "selection_score": 0.31,
-      "selected_variant": "ブラック／多機能モジュール付き"
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p3",
+      "review_count": 3776,
+      "search_key": "DJI Osmo Mobile 8",
+      "selection_reason": "横方向にカメラの向きを変えるパン軸は、360°の回転に対応します。広い場所で周囲を撮りたい人は、置いて使うときの回転範囲を確認して選べます。",
+      "sources": [
+        {
+          "brand": "DJI",
+          "excerpt": "DJI Osmo Mobile 8 スマートフォン用ジンバルスタビライザー 3軸手ブレ補正\nこの商品について\nネイティブトラッキング&音声収録[4]・照明搭載[1] – トラッキング、音声受信[4]、ライティングを組み合わせたDJIジンバルで、撮影をレベルアップ。鮮明なフォーカスで、十分な明るさとクリアな映像を維持します。\nシームレスな360°パン軸回転 – 360°の水平回転で、没入感のあるショットを楽しめます。インテリジェントトラッキングで被写体を自由に追尾でき、内蔵三脚/セルフィー スティックがさらに柔軟性を加えます。\n直接スマホに接続し、トラッキングを実現[2] – 折りたたみジンバルにスマートフォンを即座に接続し、素早いセットアップとインテリジェントトラッキングを実現します。持ち運びに便利で、外出先での撮影にも簡単に使用できます。\nローアングル撮影用の超快適なグリップ – このジンバルは、子供やペットのアクションシーン、クリエイティブなスケートボードショット、または新しいヴログ角度を、手首への負担なく撮影するのに最適です。\n延長ロッド[5]&三脚内蔵 – 追加の機材は不要! このDJIジンバルでグループセルフィーや広角の旅行ショットを撮影しましょう。都市公園から家族のパーティーまで、どこでもセットアップして、手ぶらで撮影できます。\n› もっと見る\n色\tDJI Osmo Mobile 8\nブランド\tDJI\n対応デバイス\t携帯電話\n商品の寸法\t113奥行き x 42幅 x 38高さ mm\n商品の重量\t370 グラム\n折りたたみ時のサイズ\t19 cm (l) x 4.6 cm (w) x 9.5 cm (h)\n商品のハイライト\tAIネイティブトラッキング＆音声収録・照明搭載 360°パン軸回転 延長ロッド＆三脚内蔵 10時間バッテリー 延長ロッド\n商品の個数\t1\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "DJI Osmo Mobile 8 スマートフォン用ジンバルスタビライザー 3軸手ブレ補正",
+          "url": "https://www.amazon.co.jp/dp/B0FJ2L67HJ?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     },
     {
-      "amazon_title": "DJI Osmo Mobile SE 3軸スマホジンバル",
-      "asin": "B0B7XCG225",
-      "brand": "DJI",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/61Bdqx2vDIL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0B7XCG225",
-      "ref": "p5",
-      "search_key": "KOSCHEAL スマホジンバル 3軸 AIモジュール・補光灯一",
-      "selection_score": 0.31,
-      "selected_variant": "追加アクセサリーなし／保証追加なし（標準同梱品あり）"
-    },
-    {
-      "amazon_title": "Insta360 Flow 2 Plus AIトラッカーキット ホワイト- 折りたたみ式スマホジンバル、あらゆるアプリでAIトラッキング、複数人トラッキング、内蔵三脚/自撮り棒、リモコン、iPhone/Android対応スタビライザー、旅行&Vlog用",
-      "asin": "B0F6CBMRBH",
+      "amazon_title": "Insta360 Flow 2 Pro グレー - 業界初のAI搭載スマホジンバル（Apple DockKit対応）、画期的な360度パン追跡、フリーティルト、内蔵三脚/自撮り棒、Vlog/旅行用ポータブルスタビライザー",
+      "asin": "B0DPKV8LP7",
       "brand": "Insta360",
-      "discovery_score": 1,
-      "image_url": "https://m.media-amazon.com/images/I/51O39v01ktL._AC_SL1500_.jpg",
-      "matched_comparison_axes": [],
-      "observed_price": null,
-      "product_id": "AMZ-B0F6CBMRBH",
+      "discovery_axis_id": "pan_360",
+      "image_url": "https://m.media-amazon.com/images/I/51sS3Y+zTxL._AC_SL1500_.jpg",
+      "model": "Flow 2 Pro",
+      "observed_price": 17500,
+      "product_id": "AMZ-B0DPKV8LP7",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 793,
+      "search_key": "Insta360 Flow 2 Pro",
+      "selection_reason": "横方向にカメラの向きを変えながら被写体を追う、360°パン追跡に対応します。追跡を使いたい場合は、スマホとアプリの対応も確認してください。",
+      "sources": [
+        {
+          "brand": "Insta360",
+          "excerpt": "Insta360 Flow 2 Pro グレー - 業界初のAI搭載スマホジンバル（Apple DockKit対応）、画期的な360度パン追跡、フリーティルト、内蔵三脚/自撮り棒、Vlog/旅行用ポータブルスタビライザー\nこの商品について\n【同梱物】Insta360 Flow 2 Pro×1、磁気スマートフォンクランプ×1、USB-C - USB-A 充電ケーブル×1、保護ポーチ×1。三脚と自撮り棒に加え、ジンバルとして初めてテレプロンプターを内蔵。最大10時間駆動で、これ1台で外出先でもたっぷり撮影を楽しめます。\n【対応機種】iPhone 12〜18 Pro／Pro Maxに対応。Apple DockKitによるネイティブトラッキングには、iPhone 12以降かつiOS 17以降が必要です（iOS 18以降推奨）。望遠トラッキングは望遠レンズ搭載機種のみ対応し、iPhone 13〜17の標準モデルやGoogle Pixelの多くの機種では使用できません。詳しい対応機種は公式サイトをご確認ください。\n【人物もペットも追いかけるAIトラッキング】Apple DockKitに対応したジンバルシリーズ。AIトラッカーが人物やペットを自動で追いかけ、複数人での撮影ではグループ全員をフレームにキープ。対応機種では最大15倍ズームでのトラッキングにも対応します。スポーツイベントや舞台の撮影に活躍します。\n【3軸手ブレ補正でなめらかな映像】折りたたみ式の360°スマートフォン用ジンバルで、動きに合わせてなめらかに追従。自由に動きながら、被写体をフレームに収められます。3軸手ブレ補正が歩き撮りや動きのあるシーンの揺れを抑え、旅行中のVlogや子どもの運動会も、手持ち撮影のブレを気にせず記録できます。\n【上下のアングルに対応するフリーティルトモード】フリーティルトモードなら、スマートフォンを上下に動かしてもカメラの角度を保ちながら撮影できます。被写体の動きに合わせて、視点を変えた映像をなめらかに撮影。ダンスやアクションなど、躍動感のあるシーンもひと続きのショットで捉えられます。\n【手のジェスチャーでハンズフリー撮影】手を上げると、1人または複数人のトラッキングと録画を開始。Vサインで写真を撮影できます。ジンバルを持ち続ける必要がなく、撮影時の負担を軽減します。\n【AIにおまかせ、簡単動画編集】Insta360アプリのAI編集機能が、撮影したクリップからハイライトを活かした動画づくりをサポート。テンプレートや音楽を使って、編集に慣れていない方もSNS向けの動画を手軽に仕上げられます。\n【1年間の製品保証＆日本語サポート】初回購入日から1年間の製品保証付き。製品の品質に起因する不具合は、保証規定にもとづき対応いたします。オンラインチャット、電話、メール、公式サイトのお問い合わせフォームから、日本語でご相談いただけます。保証の内容や適用条件については、公式サイトをご確認ください。\n› もっと見る\n色\tグレー\nブランド\tInsta360\n対応デバイス\t携帯電話\n商品の寸法\t5.4奥行き x 12.1幅 x 28.2高さ cm\n商品の重量\t385 グラム\n折りたたみ時のサイズ\t97.9×178.4×36.7 mm\nUPC\t842126111402\nユニット数\t1.0 個\nパック数\t1\n商品の個数\t1\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Insta360 Flow 2 Pro グレー - 業界初のAI搭載スマホジンバル（Apple DockKit対応）、画期的な360度パン追跡、フリーティルト、内蔵三脚/自撮り棒、Vlog/旅行用ポータブルスタビライザー",
+          "url": "https://www.amazon.co.jp/dp/B0DPKV8LP7?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "hohem V3 スマホジンバル 3軸ポータブルスタビライザー AIトラッカー/LEDライト取り外し可能なリモートコントロール 内蔵自撮り棒 & 三脚 携帯性＆折りたたみ設計Android＆iPhone用ジンバル 日本語対応アプリ ブラック",
+      "asin": "B0D3P8V8N2",
+      "brand": "Hohem",
+      "discovery_axis_id": "detachable_remote",
+      "image_url": "https://m.media-amazon.com/images/I/61PDi+u2dwL._AC_SL1500_.jpg",
+      "model": "iSteady V3",
+      "observed_price": 19550,
+      "product_id": "AMZ-B0D3P8V8N2",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p5",
+      "review_count": 224,
+      "search_key": "Hohem iSteady V3",
+      "selection_reason": "グリップから外して使えるリモコンが付属します。ジンバルを置いて集合写真を撮るときなど、自分も列に加わったまま操作したい人に向きます。グリップ側に戻して操作することもできます。",
+      "sources": [
+        {
+          "brand": "Hohem",
+          "excerpt": "hohem V3 スマホジンバル 3軸ポータブルスタビライザー AIトラッカー/LEDライト取り外し可能なリモートコントロール 内蔵自撮り棒 & 三脚 携帯性＆折りたたみ設計Android＆iPhone用ジンバル 日本語対応アプリ ブラック\nこの商品について\nhohem V3 スタビライザーは磁気 AI トラッカー センサーを搭載しており、すべての会議、ライブ ストリーミング、撮影アプリで動作します。アプリの制限はなく、Bluetooth 接続も不要です。取り外し可能なリバーシブル デザインにより、AI トラッカーを前面カメラまたは背面カメラに取り付けることができます。最先端のトラッキング テクノロジーにより、人物の被写体が常にフレームに収められ、鮮明にフォーカスされ、トラッキングにおいて比類のない精度と適応性を誇ります。\n指先で多彩なコントロール。携帯電話のカメラを簡単かつ正確にコントロールし、あらゆる瞬間を完璧に撮影できます。手持ちまたはリモート コントロール、お好みに合わせて選択できます。リモートは取り外して単独で使用することも、ハンドルに取り付けて操作パネルとして使用することもできます。ハンドルは同時にリモートを充電します。これまでにない便利さを体験してください。\nhohem V3 携帯電話ジンバルスタビライザーは、10 年にわたる技術的改良を経て、iSteady 安定化アルゴリズムが新しくアップグレードされ、強力で安定した、揺れのないビデオ撮影機能を提供します。\nhohem V3 の新しくアップグレードされたフィルライトは、110 ルクスのピーク照度を可能にする比類のない照明効果を提供します。iSteady V3 のサイドホイールを使用して、フィルライトの明るさを 4% ～ 100% の範囲で簡単かつスムーズに制御できます。ホイールを 2 回押すと、寒色、暖色、中間色を簡単に切り替えることができ、あらゆるシーンを完璧に演出できます。\n205mm 延長ロッドが内蔵された V3 スマートフォン スタビライザーを使用すると、友達、ペット、または素晴らしい風景をすべて写真に収めることができます。高角度から素晴らしい空中ショットを撮影したり、かがむことなくローアングルのシーンを楽々と撮影したりできます。内蔵の三脚のおかげで、いつでもどこでも、追加のアクセサリを必要とせず、三脚を引き出すだけで手を自由にして、固定されたポイントで安定して撮影できます。\n› もっと見る\n色\tブラック\nブランド\thohem\n対応デバイス\t携帯電話\n商品の寸法\t6.5奥行き x 13幅 x 31高さ cm\n商品の重量\t420 グラム\n折りたたみ時のサイズ\t98 x 44 x 160.5mm\nユニット数\t1 個\nパック数\t1\n商品の個数\t1\n表示を増やす\n在庫あり。 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "hohem V3 スマホジンバル 3軸ポータブルスタビライザー AIトラッカー/LEDライト取り外し可能なリモートコントロール 内蔵自撮り棒 & 三脚 携帯性＆折りたたみ設計Android＆iPhone用ジンバル 日本語対応アプリ ブラック",
+          "url": "https://www.amazon.co.jp/dp/B0D3P8V8N2?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "hohem M7 スマホ ジンバル スタビライザー AIトラッカー 取り外し可能なタッチスクリーンリモコン 積載量 500g 3軸 ジンバル iPhone Android用 手ブレ防止 内蔵自撮り棒 日本語対応アプリ",
+      "asin": "B0DLWLSK9T",
+      "brand": "Hohem",
+      "discovery_axis_id": "detachable_remote",
+      "image_url": "https://m.media-amazon.com/images/I/61klKgMha9L._AC_SL1500_.jpg",
+      "model": "iSteady M7",
+      "observed_price": 49980,
+      "product_id": "AMZ-B0DLWLSK9T",
+      "provisional": false,
+      "rating": 4.3,
       "ref": "p6",
-      "search_key": "FeiyuTech SCORP Mini-3 KIT カメラ ジ",
-      "selection_score": 0.31,
-      "selected_variant": "ホワイト／AIトラッカーキット"
+      "review_count": 663,
+      "search_key": "Hohem iSteady M7",
+      "selection_reason": "着脱式のリモコンにタッチ画面があり、離れた位置で映像を確認できます。一人で自分を撮るとき、カメラを操作するだけでなく、画面を見て立つ位置も調整したい人向けです。",
+      "sources": [
+        {
+          "brand": "Hohem",
+          "excerpt": "hohem M7 スマホ ジンバル スタビライザー AIトラッカー 取り外し可能なタッチスクリーンリモコン 積載量 500g 3軸 ジンバル iPhone Android用 手ブレ防止 内蔵自撮り棒 日本語対応アプリ\nこの商品について\nアップグレードされたデバイス内蔵AI : ネイティブ カメラを使用してあらゆるオブジェクトを追跡します。強化された追跡機能は人物に限定されません。ペット、建物、車などを追跡できます。ネイティブの携帯電話カメラおよびすべてのライブ ストリーミングおよびビデオ アプリケーションと互換性があります。新しいセキュリティ ロック設計により、Al トラッカーをフォン クリップにしっかりと固定します\n取り外し可能なタッチスクリーンリモコン: ダブルクリック追跡、簡単なターゲット選択 - ダブルクリックまたはドラッグしてタッチ スクリーン上で追跡ターゲットを簡単に選択し、被写体をすばやくキャプチャし、中央に配置したり、必要な場所に配置したりできます。制御範囲≤10M、制御が簡単です。1.4 インチのフルカラー タッチ スクリーンにより、カメラの映像をリモートで表示できます\n積載量500gにアップグレード: 複数の拡張オプション。 3 つの拡張ポートを介して、携帯電話のレンズ、マイク、補助ライトなどのプロ仕様のアクセサリを接続でき、新たな可能性をもたらします\n内蔵延長ロッド: ハイアングルもローアングルも簡単に撮影できます。 193mm 延長ポールは、さまざまな角度からのクリエイティブな撮影を安定してサポートし、空撮やペットの視点を簡単にキャプチャできます\n360照明色: AIトラッカーは統合されたRGBとCCTフィルライトを搭載しており、前面と背面のレンズを柔軟に照らすことができ、明るさと色温度のリモートワイヤレス制御をサポートします\n360° 無限パン回転: hohem M7 ジンバルはプロフェッショナルな直交 3 軸設計により、360° 無限パン回転と 325° の広い傾斜範囲を実現し、カメラの動きを完全に自由に行うことができます\n› もっと見る\n色\tブラック\nブランド\thohem\n対応デバイス\t携帯電話\n商品の寸法\t13奥行き x 12幅 x 33高さ cm\n商品の重量\t629 グラム\n折りたたみ時のサイズ\t336*57*159mm\nEUスペアパーツの入手可能期間\t1 年\nユニット数\t1.0 個\nパック数\t1\nGTIN (Global Trade Identification Number)\t06971071553990\n表示を増やす\n残り5点 ご注文はお早めに 在庫状況について",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "hohem M7 スマホ ジンバル スタビライザー AIトラッカー 取り外し可能なタッチスクリーンリモコン 積載量 500g 3軸 ジンバル iPhone Android用 手ブレ防止 内蔵自撮り棒 日本語対応アプリ",
+          "url": "https://www.amazon.co.jp/dp/B0DLWLSK9T?language=ja_JP&th=1",
+          "verified": true
+        }
+      ]
     }
   ],
   "selection": {
-    "brand_count": 0,
-    "comparison_axes_covered": [],
-    "content_duplicates_removed": [],
-    "price_used_as_constraint_only": true
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07FSS4R16",
+            "reason": "使わないときは折りたため、三脚を内蔵しています。移動中は手に持ち、宿や休憩先では机に置いて撮りたいときに、別の三脚を持たずに済む構成です。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0F674RQ8B",
+            "reason": "折りたたみ式で、三脚と自撮り棒が本体に収まるタイプです。その場で長さを変えて手持ちで撮る場合と、机などに置いて撮る場合を一台で想定できます。"
+          }
+        ]
+      },
+      {
+        "axis_id": "pan_360",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0FJ2L67HJ",
+            "reason": "横方向にカメラの向きを変えるパン軸は、360°の回転に対応します。広い場所で周囲を撮りたい人は、置いて使うときの回転範囲を確認して選べます。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DPKV8LP7",
+            "reason": "横方向にカメラの向きを変えながら被写体を追う、360°パン追跡に対応します。追跡を使いたい場合は、スマホとアプリの対応も確認してください。"
+          }
+        ]
+      },
+      {
+        "axis_id": "detachable_remote",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0D3P8V8N2",
+            "reason": "グリップから外して使えるリモコンが付属します。ジンバルを置いて集合写真を撮るときなど、自分も列に加わったまま操作したい人に向きます。グリップ側に戻して操作することもできます。"
+          },
+          {
+            "anchor": null,
+            "asin": "B0DLWLSK9T",
+            "reason": "着脱式のリモコンにタッチ画面があり、離れた位置で映像を確認できます。一人で自分を撮るとき、カメラを操作するだけでなく、画面を見て立つ位置も調整したい人向けです。"
+          }
+        ]
+      }
+    ],
+    "brand_count": 3,
+    "candidate_count": 8,
+    "method": "ai_selection_three_axes_two_each"
   },
   "slug": "smartphone-motorized-gimbals"
 }
