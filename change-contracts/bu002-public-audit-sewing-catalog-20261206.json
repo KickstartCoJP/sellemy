@@ -1,0 +1,23 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "既存ミシン1記事の新版公開後にも残った旧6行だけを公開商品一覧から取り除き、記事本文に掲載される現行6行を保持する。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "json/products.json",
+    "change-contracts/bu002-public-audit-sewing-catalog-20261206.json",
+    "tests/test_public_audit_sewing_catalog_20261206.py"
+  ],
+  "preserved_rules": [
+    "ミシン記事本文、現行6商品、他記事の全商品、URL、公開日、通常生成・公開処理は変更しない。",
+    "この旧版6行以外を除却せず、正式CEO承認前は本番反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_sewing_catalog_20261206.py"
+  ]
+}
