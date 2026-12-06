@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-RESUME-NEW-ARTICLES-20261206",
+  "instruction_ref": "CEO direct 2026-12-06: 戻せ。元の仕様が最適だろ？ 96回も、実運用成果に応じて変動するはず。",
+  "instruction": "Revert exactly the extra recovery plan ceiling invalidation condition and extra persisted maximum_target_per_day field introduced by PR511; retain the approved 96 ceiling, original outcome-driven target and remaining-count retry logic.",
+  "implementer": "sellemy-ops direct staging, no Codex",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a100813fb69de3398acf690b"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-restore-adaptive-retry-schedule-20261206.json",
+    "pipeline/adaptive_publish.py",
+    "tests/test_adaptive_publish.py"
+  ],
+  "preserved_rules": [
+    "Existing production enabled flag 1 and 96 ceiling unchanged",
+    "Original adaptive quality feedback, recovery plan, daily remaining count, scheduling and admission deduplication unchanged",
+    "No changes to live Jobs, other BU, quality or CEO review gates"
+  ],
+  "acceptance_tests": [
+    "tests/test_adaptive_publish.py"
+  ]
+}
