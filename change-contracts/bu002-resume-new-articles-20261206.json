@@ -1,0 +1,29 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-RESUME-NEW-ARTICLES-20261206",
+  "instruction_ref": "CEO direct 2026-12-06: 記事復旧全て終わったので、新規記事運用再開して / 永続化の修正タスク動かせ / CEO direct: 制作上限96件まで上げて / 制作目標96件まで上げて",
+  "instruction": "Persist the already authorized Growth new-topic admission value 1 in the existing approved launch manifest. No other runtime configuration changes. Requires existing OS approved deploy to accept and read back the exact approved 0/1 value. Set maximum and existing adaptive target to 96/day using the existing quality-feedback history; invalidate a recovery plan only when its recorded ceiling differs from current ceiling (legacy plans were 48). Maintain quality-linked reduction and admission deduplication.",
+  "implementer": "sellemy-ops direct staging, no Codex",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a100813fb69de3398acf690b",
+    "https://app.notion.com/p/3dc67ec6a10081c6b5d0fb29cfe59b29"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-resume-new-articles-20261206.json",
+    "ops/com.kickstart.sellemy-growth.plist",
+    "tests/test_growth_runtime.py",
+    "config/adaptive_publish.json",
+    "pipeline/adaptive_publish.py",
+    "tests/test_adaptive_publish.py"
+  ],
+  "preserved_rules": [
+    "Existing explicit stop mode 0 remains supported; missing value defaults to 0",
+    "Existing scheduler, production/publication lanes, Job state, CEO approvals, Codex 100% API 0%, Purpose and Short unchanged",
+    "No new runtime, queue or bypass of approved SHA deployment"
+  ],
+  "acceptance_tests": [
+    "tests/test_growth_runtime.py",
+    "tests/test_adaptive_publish.py"
+  ]
+}

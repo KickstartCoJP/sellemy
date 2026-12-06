@@ -121,8 +121,8 @@ def load_config(path: Path) -> dict:
     minimum = int(value['minimum_target_per_day'])
     initial = int(value['initial_target_per_day'])
     maximum = int(value['maximum_target_per_day'])
-    if not 1 <= minimum <= initial <= maximum <= 48:
-        raise AdaptivePublishError('adaptive publish target bounds must stay within 1..48 per day')
+    if not 1 <= minimum <= initial <= maximum <= 96:
+        raise AdaptivePublishError('adaptive publish target bounds must stay within 1..96 per day')
     heartbeat_minute = int(value['heartbeat_minute'])
     anchor_hour = int(value['slot_anchor_hour'])
     grace = int(value['slot_grace_minutes'])
@@ -421,7 +421,7 @@ class AdaptivePublishController:
 
     def _active_slots(self, local_date, state: dict) -> list[str]:
         plan = self._recovery_plan(local_date)
-        if plan is not None and isinstance(plan.get('slots'), list):
+        if plan is not None and plan.get('maximum_target_per_day', 48) == state['maximum_target_per_day'] and isinstance(plan.get('slots'), list):
             return plan['slots']
         return publish_slots_for_target(self.config, state['target_per_day'])
 
@@ -468,6 +468,7 @@ class AdaptivePublishController:
             'date': local.date().isoformat(),
             'recalculated_at': local.astimezone(timezone.utc).isoformat(),
             'target_per_day': state['target_per_day'],
+            'maximum_target_per_day': state['maximum_target_per_day'],
             'produced_today': produced_today,
             'remaining_needed': remaining_needed,
             'failed_slot': failed_slot,
