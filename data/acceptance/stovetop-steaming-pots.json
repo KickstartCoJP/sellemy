@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2ea984f7f6fb39af712d05170bf5204030edd7f70b30e1e00b744995c1e2633b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20257,
+    "member_binding_revision": 4,
+    "output_tokens": 1183,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 205,
+    "reused_product_qa": true,
+    "session_id": "01a24a7d-63a4-71c1-84f5-7b3f41b4ddfd",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a375d8f18b663d53cab8505243eb916bab17e22b8f465866c838f81833febb6a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "和平フレイズ 二段蒸し器 ヴェンセ 26cm ガラス蓋付 IH対応 ステンレス VR-8182"
+          }
+        ],
+        "reason": "The verified listing identifies a 26 cm two-tier steaming pot in the ヴェンセ series, model VR-8182, appropriate to the 定番 group. Source: https://www.amazon.co.jp/dp/B01KL6E3UK",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "和平フレイズ 二段蒸し器 20cm 蒸し料理 シュウマイ 鍋としても使える 内面ふっ素 汚れにくい 直火・IH おおらか鍋 RB-2509"
+          }
+        ],
+        "reason": "The verified listing identifies a 20 cm two-tier steaming pot in the おおらか鍋 series, model RB-2509. Its stated series and model differ from p1. Source: https://www.amazon.co.jp/dp/B0B3HQJTDX",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "steam_plate_pots",
+            "quote": "和平フレイズ ふきこぼれにくい 両手鍋 24cm 蒸し目皿付 IH・ガス対応 にこみーな RB-1699"
+          }
+        ],
+        "reason": "The verified listing identifies a 24 cm cooking pot supplied with a steaming plate, model RB-1699, directly fitting its assigned group. Source: https://www.amazon.co.jp/dp/B08DC784LJ",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "steam_plate_pots",
+            "quote": "素材･材質:本体/ステンレス鋼(クロム14％)(底の厚さ0.4mm)、取っ手/フェノール樹脂(耐熱温度150度)、目皿/ステンレス鋼"
+          }
+        ],
+        "reason": "The verified listing identifies a 22 cm cooking and steaming pot, model AZ-7081; its excerpt explicitly lists a steaming plate. Source: https://www.amazon.co.jp/dp/B0G39541P3",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "seiro_pot_sets",
+            "quote": "富士ホーロー【正規品】 せいろ付きホーロー鍋 ホワイト 蒸し料理用鍋 直火対応 セイロと鍋の2WAY仕様"
+          }
+        ],
+        "reason": "The verified listing title identifies a Fuji Horo enamel pot supplied with a seiro, fitting the seiro-and-pot group. An optional model number is not needed to establish that fit. Source: https://www.amazon.co.jp/dp/B0DV513N9H",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "seiro_pot_sets",
+            "quote": "CAROTE カローテ 両手鍋 26cm 4点セットせいろ付き トング付き 卓上鍋"
+          }
+        ],
+        "reason": "The verified listing identifies a CAROTE 26 cm pot set supplied with a seiro, fitting its assigned group. Its promotional performance and safety language is unnecessary to establish product fit. Source: https://www.amazon.co.jp/dp/B0GC55FN1N",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. Six listing titles identify relevant steaming pots across the three supplied groups, with two products in each. The same-brand products p1 and p2 have different named series and model numbers (VR-8182 and RB-2509); the supplied evidence does not affirm a duplicate pair. Each product can be introduced using its stated form or included steaming equipment. Product-specific performance and safety claims require separate claim review. No article was supplied, so article-only fields are false.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
