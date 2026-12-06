@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a6e1d9c50e2764d1a9b82057657f09693019b637593994746ae3eecfa5597cc5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19888,
+    "member_binding_revision": 4,
+    "output_tokens": 1054,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 210,
+    "reused_product_qa": true,
+    "session_id": "01a24bd3-7ad9-7781-8a3d-ad44fe954619",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "491624384d2cb1268adcd1d97bd4d85226661133b33871032999949f18ca1e78",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「プラウドメン 練り香水 メンズ グルーミングバーム 40g (グルーミング・シトラスの香り)」とあり、商品と香りを識別できる。評価4.2、レビュー4061件の記録もあり、人気・定番の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「MAGINA マギナ 香水 練り香水 メンズ」「SENSE WEAR BERGAMOT」とあり、p1とは別の商品を識別できる。評価4.0、レビュー3569件の記録があり、人気・定番の切り口に合う。掲載本文には別の香りへの言及もあるため、香りの具体的な記述では対象商品の表記を取り違えないようにする。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick",
+            "quote": "パフュームスティック:ふんわりと香る練り香水をスティック型にしました"
+          }
+        ],
+        "reason": "掲載タイトルに「Vasilisa」「パフュームスティック メリッサ 練り香水」とあり、スティック型の練り香水として識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick",
+            "quote": "【持ち運び便利なスティック型練り香水】 コンパクトサイズなので持ち運びが便利。"
+          }
+        ],
+        "reason": "掲載タイトルに「バーキュリー 練り香水 メンズ スティック」とあり、p3とは別ブランドのスティック型商品を識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "japanese_scents",
+            "quote": "舞妓さんの練り香水「うさぎ饅頭」 金木犀の香り"
+          }
+        ],
+        "reason": "掲載タイトルに「舞妓さんの練り香水『うさぎ饅頭』 金木犀の香り」とあり、金木犀の香りを選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "japanese_scents",
+            "quote": "涼やかで上品な白檀の香りの練り香水です。"
+          }
+        ],
+        "reason": "掲載タイトルに「京都香彩堂 (極品白檀)」とあり、p5とは別の商品を識別できる。掲載情報は白檀の香りの練り香水と明記している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はそれぞれ異なるブランド・商品名で識別でき、いずれも練り香水として企画に適合する。各商品の掲載情報は、割り当てられた紹介切り口に沿う簡潔な紹介を支える。記事は未提出のため、記事本文に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
