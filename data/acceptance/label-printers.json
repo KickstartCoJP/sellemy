@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "42ebd3d0dc3a4eb4a58a5b20e1f9782d26966bf6d6f1a87370e824d270aed8f5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20802,
+    "member_binding_revision": 4,
+    "output_tokens": 1183,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 219,
+    "reused_product_qa": true,
+    "session_id": "01a24a16-e2a5-7e73-be6d-179fe15acb22",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "495768ace8e57ec4f46dd9f09bcecfe163663d4a34f0f2c4024792cc6a81bd29",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は本体を「Phomemo D30 ラベルプリンター」と識別し、スマホ対応と6mm～15mm幅テープ対応を明記する。収納や名前付け向けのラベル作成として紹介できる。出典: https://www.amazon.co.jp/dp/B08M3K411P",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は本体を「NIIMBOT B1 ラベルメーカー」と識別し、20～50mm幅のラベルへの対応を明記する。値札などのラベル作成として紹介できる。出典: https://www.amazon.co.jp/dp/B0BCW4YMR8",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "smartphone_only",
+            "quote": "ブラザー ラベルライター ピータッチキューブ ラテ PT-P300BTLT (スマホ専用/3.5mm~12mm幅/TZeテープ/サンプルテープ2本付き)"
+          }
+        ],
+        "reason": "掲載情報は本体を「PT-P300BTLT」と識別し、スマホ専用と明記する。スマホでラベルを作るグループに合う。出典: https://www.amazon.co.jp/dp/B0DHWX7B1V",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "smartphone_only",
+            "quote": "キングジム ラベルプリンター スマホ専用 「テプラ」PRO SR-R2500P (対応ラベル幅:4-18mm幅)"
+          }
+        ],
+        "reason": "掲載情報は本体を「テプラ」PRO SR-R2500Pと識別し、スマホ専用と明記する。SR370とは型番と掲載された操作方法・対応テープ幅が異なる。出典: https://www.amazon.co.jp/dp/B0BRZ1QB74",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tape_24mm",
+            "quote": "【対応テープ幅】PROテープカートリッジ4・6・9・12・18・24mm"
+          }
+        ],
+        "reason": "掲載情報は本体を「テプラ」PRO SR370と識別し、24mm幅テープへの対応を明記する。SR-R2500Pとは別の型番で、掲載された対応テープ幅も異なる。出典: https://www.amazon.co.jp/dp/B07J6SYY95",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tape_24mm",
+            "quote": "【セット内容】KL-M7本体+9mm幅テープ(XR-9X)1本つき\n【対応テープ幅】3.5/6/9/12/18/24mm"
+          }
+        ],
+        "reason": "掲載情報はセットに含まれる本体をKL-M7と識別し、24mm幅テープへの対応を明記する。他の5件とは異なる本体である。出典: https://www.amazon.co.jp/dp/B0C22MJHVR",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもラベルプリンター本体として識別でき、Phomemo D30、NIIMBOT B1、PT-P300BTLT、SR-R2500P、SR370、KL-M7は互いに異なる。各商品の掲載情報は割り当てられた紹介グループへの適合と、個別に紹介できる用途を支える。記事未提出のため記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
