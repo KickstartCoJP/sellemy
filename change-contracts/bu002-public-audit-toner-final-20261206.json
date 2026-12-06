@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-REPLAN-20261115-autumn-facial-toners-6-picks",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "秋の化粧水比較に混入したオールインワン保湿液を、同じ比較軸に合う在庫確認済みの単品化粧水に差し替える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.daiichisankyo-hc.co.jp/site_minon-aminomoist/products/mlm.html",
+    "https://www.amazon.co.jp/dp/B0FL761H75"
+  ],
+  "allowed_paths": [
+    "article/beauty/autumn-facial-toners-6-picks.html",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-toner-final-20261206.json",
+    "tests/test_public_audit_toner_final_20261206.py"
+  ],
+  "preserved_rules": [
+    "URL・他の5商品・公開日・通常仕様は変更しない。",
+    "正式レビュー承認前は本番へ反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_toner_final_20261206.py"
+  ]
+}
