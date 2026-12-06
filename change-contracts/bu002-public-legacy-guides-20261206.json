@@ -1,0 +1,30 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "一覧に出ない公開旧ガイド7本から空の価格帯比較を外し、ガイド本文を完成させる。肌への一般化や効果の断定を残さない。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/140530.pdf"
+  ],
+  "allowed_paths": [
+    "article/beauty/incorporate-plant-extracts.html",
+    "article/beauty/natural-beauty-routine.html",
+    "article/dailygoods/comfortable-slippers.html",
+    "article/dailygoods/convenient-daily-goods.html",
+    "article/dailygoods/essential-cleaning-tools.html",
+    "article/dailygoods/scent-of-life.html",
+    "article/gadget/how-to-choose-indoor-lighting.html",
+    "tests/test_public_legacy_guides_20261206.py",
+    "change-contracts/bu002-public-legacy-guides-20261206.json"
+  ],
+  "preserved_rules": [
+    "URL・ナビゲーション・公開有無・インデックス・通常仕様は維持。商品を新規掲載しない。",
+    "正式承認前は本番へ反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_legacy_guides_20261206.py"
+  ]
+}
