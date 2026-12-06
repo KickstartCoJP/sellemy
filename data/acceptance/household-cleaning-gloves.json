@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4bd3a66836e55931bf6adf642a92d41a7b682d00c06e0d9e7e69195d4322f87f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17264,
+    "member_binding_revision": 4,
+    "output_tokens": 963,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 177,
+    "reused_product_qa": true,
+    "session_id": "01a24a41-3d8a-7403-9887-5f040fe9ce94",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "eab9e406e1555745499bec46cc61206a0005fdd3a5f5100c631075bbd998a80c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名の「再利用可能 食器洗い用クリーニンググローブ」から、家庭用の掃除・炊事手袋として識別でき、「人気・定番」の枠で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名の「使い捨て手袋 プラスチックグローブ」「清掃」から、使い捨ての清掃用手袋として識別できる。p1とは使い捨てか再利用可能かという違いがある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vinyl_thickness",
+            "quote": "ファミリー [まとめ買い] ビニール手袋 中厚手 指先強化 Mサイズ ピンク×4個"
+          }
+        ],
+        "reason": "掲載名の「ビニール手袋 中厚手」から、ビニール手袋の厚みで選ぶ枠に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vinyl_thickness",
+            "quote": "ファミリー [まとめ買い] ビニール手袋 うす手 指先強化 Mサイズ ピンク×6個"
+          }
+        ],
+        "reason": "掲載名の「ビニール手袋 うす手」から、ビニール手袋の厚みで選ぶ枠に合う。p3との違いは掲載名上、セット数量に加えて厚みで示されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kitchen_gloves",
+            "quote": "マークスインターナショナル マリーゴールド キッチン用 グローブ 手袋 M イエロー"
+          }
+        ],
+        "reason": "掲載名の「マリーゴールド キッチン用 グローブ」から、炊事向けの手袋として識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kitchen_gloves",
+            "quote": "Showaglove Gloves, Made in Japan, Cooking Gloves, Hand Care, Nice Hand, Smooth Touch Semi-Long, Medium, Pearl Pink, 1 Pair"
+          }
+        ],
+        "reason": "検証済みの掲載情報に「Cooking Gloves」「Nice Hand, Smooth Touch Semi-Long」とあり、炊事向けの別商品として識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも家庭用手袋として識別でき、各紹介切り口に合う。p3の掲載名は「中厚手」、p4は「うす手」で、数量だけが異なる商品と判断する根拠はない。掲載名から分かる範囲で各商品を紹介できる。記事本文は未提出のため、記事に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
