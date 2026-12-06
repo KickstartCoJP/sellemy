@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "比較上の差が乏しい棒付き飴2点のうち1点を季節限定クッキーへ変更し、残す飴で幼児向けの推奨を撤回する。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.fujiya-peko.co.jp/sweets/item/60006.html",
+    "https://www.amazon.co.jp/dp/B0H3P2N4W7",
+    "https://www.kokusen.go.jp/news/data/n-20241220_1.html"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/halloween-candy-treat-sets-6-picks.html",
+    "json/products.json",
+    "tests/test_public_audit_halloween_treats_20261206.py",
+    "change-contracts/bu002-public-audit-halloween-treats-20261206.json"
+  ],
+  "preserved_rules": [
+    "その他5商品の選定、URL、公開日、通常運用は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_halloween_treats_20261206.py"
+  ]
+}
