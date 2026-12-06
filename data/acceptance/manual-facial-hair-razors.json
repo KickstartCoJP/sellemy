@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "21aad13bb8c1645ec6a242793f930a3c581815bfbb7141a9988dc16123f5bc85",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18927,
+    "member_binding_revision": 4,
+    "output_tokens": 1167,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 173,
+    "reused_product_qa": true,
+    "session_id": "01a24bc0-c563-72b1-bc1a-e02c60262066",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c556e1273845c09013c3f119ac1cc13200b4252c1abf649535a6ccb3b3a76742",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "商品掲載資料に「サロンプラス トーンアップ フェイススムーサー ホルダー(刃付き) 女性用 カミソリ」とあり、顔用カミソリ本体として識別できる。人気・定番の紹介枠で、形状や持ち手について記載された事実を使って紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "商品掲載資料に「プレミア 敏感肌用 Lディスポ 顔そり用 マイクロガード付 使い捨て 女性用 カミソリ」とあり、p1とは異なる製品系列の使い捨て顔用カミソリとして識別できる。肌への効果を断定せず、記載された形状と用途に沿って紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_face_areas",
+            "quote": "FEATHER(フェザー) ピアニィ L フェイス用 広い部分用 ガード付 3本入×3個セット 日本製 カミソリ レディース 顔 頬 額"
+          }
+        ],
+        "reason": "商品掲載資料に「ピアニィ L フェイス用 広い部分用」と明記され、頬・額など広い部分を整える紹介枠に適合する。p6とは用途を示す製品名が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_face_areas",
+            "quote": "ほおや額など顔全体に使いやすいサイズ"
+          }
+        ],
+        "reason": "商品掲載資料に「プリペア 顔そり用 (L)」とあり、「ほおや額など顔全体に使いやすいサイズ」と記載されている。広い部分を整える紹介枠に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_face_areas",
+            "quote": "字のカミソリよりも刃が短い分小回りが利くので、マユ毛剃り等細かなシェービングに使いやすい"
+          }
+        ],
+        "reason": "商品掲載資料に「貝印 プリティー マユソリ」とあり、眉まわりを整えるカミソリとして識別できる。短い刃による細かな部分への使いやすさも資料に記載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_face_areas",
+            "quote": "FEATHER(フェザー) ピアニィ ML まゆ用 細かい部分用 ガード付 3本入×3個セット 日本製 カミソリ レディース 眉 3個 (x 3)"
+          }
+        ],
+        "reason": "商品掲載資料に「ピアニィ ML まゆ用 細かい部分用」と明記され、眉まわりなど細かい部分を整える紹介枠に適合する。p3の広い部分用Lとは用途を示す製品名が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠資料にある商品名と用途から、6商品はいずれも顔用カミソリとして識別でき、指定された各紹介切り口に適合する。p1とp2は異なる製品系列・形態、p3とp6は広い部分用のLとまゆ用のMLとして区別できる。色やセット数だけによる重複を示す根拠はない。各商品を資料に記載された範囲で紹介できる。記事は未提出のため、記事のみを対象とする項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
