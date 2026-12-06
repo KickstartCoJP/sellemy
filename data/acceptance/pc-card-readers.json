@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "86c9ccc3c2dbd5ecc987d4b24eb7e0d2ac03f0465b8d8cc70b80e3509d44eb00",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20400,
+    "member_binding_revision": 4,
+    "output_tokens": 1037,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 122,
+    "reused_product_qa": true,
+    "session_id": "01a24a35-457a-7bb2-a52a-50a73d7cd5e2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "83fbff87a5e6552a773ed16c64ef8f167412b722b511142b7af7db708fd77f86",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.3, review_count: 45234"
+          }
+        ],
+        "reason": "掲載名がAnkerの2-in-1 USB 3.0カードリーダーと識別できる。掲載情報にSD・microSD系カードへの対応と2枚同時の読み書きが記され、人気・定番枠の候補として評価数45234件も示されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.1, review_count: 25700"
+          }
+        ],
+        "reason": "掲載名がUGREENのUSB 3.0、SD・TF用2スロットカードリーダーと識別できる。掲載情報にSD・TFスロットと同時読み書きが記され、人気・定番枠の候補として評価数25700件も示されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c",
+            "quote": "接続技術 USB Type A, USB Type C"
+          }
+        ],
+        "reason": "掲載名がAcerのSD・microSD用カードリーダーと識別できる。USB-AとUSB-Cの両接続が掲載情報に明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c",
+            "quote": "UGREEN 2-in-1 SDカードリーダーはUSB-AコネクタとUSB-Cコネクタを搭載"
+          }
+        ],
+        "reason": "掲載名がUGREENのType-C対応SDカードリーダーと識別できる。掲載情報はUSB-AとUSB-Cの両コネクタを明記しており、p2とは接続構成が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_card_formats",
+            "quote": "メディアタイプ MicroSD, MiniSD, SDカード, コンパクトフラッシュ, メモリースティック"
+          }
+        ],
+        "reason": "掲載名にバッファローの型番BSCR108U3BKがあり、マルチカードリーダーと識別できる。対応メディア欄にコンパクトフラッシュとメモリースティックが記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_card_formats",
+            "quote": "SDメモリーカードシリーズ、メモリースティックシリーズ、XDカードシリーズ、コンパクトフラッシュなどの主要なメディアに対応しています。"
+          }
+        ],
+        "reason": "掲載名にエレコムの型番MR-A012BKがあり、カードリーダーと識別できる。掲載情報にコンパクトフラッシュとメモリースティックへの対応が明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもカードリーダーで、指定された3つの紹介切り口に各2点が適合する。p2とp4は同じUGREEN製だが、掲載情報ではp2の接続技術が「USB Type A」、p4は「USB Type A, USB Type C」で、同一製品の色・包装違いを示す証拠はない。各商品の識別と紹介に足る情報があり、記事本文は未提出のため本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
