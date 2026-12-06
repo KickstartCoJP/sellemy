@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ce2724c551015e2345a4393eaab63fae26d72b3dba3ed38bc2fc804bcaf31de2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17561,
+    "member_binding_revision": 4,
+    "output_tokens": 1089,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 208,
+    "reused_product_qa": true,
+    "session_id": "01a24b92-dadb-7041-9240-b37eeb43b2d1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ee55a088f85f6b9a06f31c9ab2e01ae4dede59a78813cbb30874deeeb0b0cde1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ファンケル FANCL ディープクリア 洗顔パウダー 30個入"
+          }
+        ],
+        "reason": "掲載名「ディープクリア 洗顔パウダー 30個入」から対象商品を識別できる。評価4.5・レビュー5155件という提示データも「人気・定番」の紹介切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ファンケル FANCL ディープクリア 洗顔パウダー CICA & VC 30個入"
+          }
+        ],
+        "reason": "掲載名「ディープクリア 洗顔パウダー CICA & VC 30個入」からp1とは名称の異なる製品として識別できる。提示された評価・レビュー件数は人気の切り口に沿うが、両商品の性能差は示していない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "individual_portions",
+            "quote": "スイサイ ビューティクリア パウダーウォッシュN 酵素洗顔 洗顔パウダー 単品 0.4g×32個"
+          }
+        ],
+        "reason": "掲載名「ビューティクリア パウダーウォッシュN」「0.4g×32個」から商品と個包装の切り口を識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "individual_portions",
+            "quote": "ILUS 薬用 酵素洗顔パウダー（0.8g✕30包）"
+          }
+        ],
+        "reason": "掲載名「ILUS 薬用 酵素洗顔パウダー（0.8g✕30包）」から商品と個包装の切り口を識別できる。効能はこの掲載名だけでは裏付けられないため、推薦理由として確定しない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bottled",
+            "quote": "ファンケル FANCL 洗顔パウダー 50g×1本"
+          }
+        ],
+        "reason": "掲載名「洗顔パウダー 50g×1本」から商品とボトルで使う切り口を識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bottled",
+            "quote": "オルビス(ORBIS) POA-TULU ブラックパウダーウォッシュ ボトル入り 50g(酵素洗顔料)"
+          }
+        ],
+        "reason": "取得済みの掲載情報に「POA-TULU ブラックパウダーウォッシュ ボトル入り 50g」とあり、商品とボトルで使う切り口を識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも洗顔パウダーで、掲載名から各紹介切り口への適合を判断できる。p1とp2は同じシリーズだが、p2には「CICA & VC」という別の製品名が明記されており、色や包装だけの重複を示す根拠はない。記事は未提出のため、記事本文に関する項目は評価していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
