@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "風呂椅子の比較範囲を正し、床置きと浮かせ収納が明示された製品を区別する。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.richell.co.jp/products/house/item/?sid=110160",
+    "https://www.risu-shop.jp/c/bath/bath_01/14022-1"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/bathroom-stools.html",
+    "json/articles.json",
+    "tests/test_public_audit_bathroom_stools_20261206.py",
+    "change-contracts/bu002-public-audit-bathroom-stools-20261206.json"
+  ],
+  "preserved_rules": [
+    "既存6商品、順序、画像、リンク、公開日、通常運用は変更しない。CEO承認前は本番未変更。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_bathroom_stools_20261206.py"
+  ]
+}
