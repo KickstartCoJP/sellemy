@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "旧サイズからの差し替え履歴を公開本文から除き、掲載品の現サイズだけを案内する。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "既存公開記事の対象商品B0HHMKVDH8の掲載サイズ"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/warm-room-slippers-6-picks.html",
+    "tests/test_public_audit_warm_slippers_20261206.py",
+    "change-contracts/bu002-public-audit-warm-slippers-20261206.json",
+    "json/products.json"
+  ],
+  "preserved_rules": [
+    "既存6商品、順序、画像、リンク、公開日、通常運用は変更しない。未確定のp4/p6同一性はこの変更で判断しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_warm_slippers_20261206.py"
+  ]
+}
