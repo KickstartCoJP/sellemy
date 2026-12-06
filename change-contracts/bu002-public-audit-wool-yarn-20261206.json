@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "同じアクリル毛糸の色数違いの一方を、編みながら色が変わる段染めの中細糸に差し替える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.yuzawaya.shop/shopdetail/000000181257/",
+    "https://www.amazon.co.jp/dp/B01N7Z8PH6"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/wool-knitting-yarns.html",
+    "json/products.json",
+    "tests/test_public_audit_wool_yarn_20261206.py",
+    "change-contracts/bu002-public-audit-wool-yarn-20261206.json"
+  ],
+  "preserved_rules": [
+    "その他5商品、URL、公開日、通常運用は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_wool_yarn_20261206.py"
+  ]
+}
