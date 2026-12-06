@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "単品と同じ三徳が入るPAUDIN 2本セットの重複枠を、別設計の2本セットに差し替える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.amazon.co.jp/dp/B0D2ZPL6DP",
+    "https://www.amazon.co.jp/dp/B0D2Z6N248",
+    "https://www.zwilling.com/jp/p/30920-002-0.html"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/kitchen-knives-6-picks.html",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-kitchen-set-20261206.json",
+    "tests/test_public_audit_kitchen_set_20261206.py"
+  ],
+  "preserved_rules": [
+    "URL、他5商品の掲載、通常運用は変更しない。CEO承認前に本番に反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_kitchen_set_20261206.py"
+  ]
+}
