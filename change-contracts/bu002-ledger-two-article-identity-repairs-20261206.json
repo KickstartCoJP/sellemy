@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_6a0490216bf08191a5a20d0609f46aee / Sentinel_191c066f6158819192f73aaafa008bc9",
+  "instruction": "既存タスクのうち本番で残存を確認した旧記事2件の対象3枠だけを修正。4Kテレビの同一シリーズ重複2枠とのど飴・うがい薬記事のスプレー1枠。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "全Role共通｜Chat実行品質・回答規範 正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/gadget/4k-liquid-crystal-tvs-6-picks.html",
+    "article/dailygoods/throat-lozenges-gargle-6-picks.html",
+    "json/articles.json",
+    "json/products.json",
+    "change-contracts/bu002-ledger-two-article-identity-repairs-20261206.json",
+    "tests/test_ledger_two_article_identity_repairs_20261206.py"
+  ],
+  "preserved_rules": [
+    "既存URLとcanonical、公開日、デザイン、残り9商品のカード、通常の制作・レビュー・公開・モデル・価格・在庫を維持。",
+    "正式CEOレビュー承認前は本番反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_ledger_two_article_identity_repairs_20261206.py"
+  ]
+}
