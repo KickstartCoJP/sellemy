@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "保温表示と熱い飲料でのストロー使用を混同した公開中の比較文言を訂正し、運転中使用の推奨を削除する。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/insulated-tumblers-for-autumn-6-picks.html",
+    "json/articles.json",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-tumbler-drinking-modes-20261206.json",
+    "tests/test_public_audit_tumbler_drinking_modes_20261206.py"
+  ],
+  "preserved_rules": [
+    "商品、URL、画像、購入リンク、公開日と通常運用は変更しない。型番ごとの禁止・適合条件を推測しない。",
+    "CEO承認前は本番反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_tumbler_drinking_modes_20261206.py"
+  ]
+}
