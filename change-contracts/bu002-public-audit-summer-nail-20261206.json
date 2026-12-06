@@ -1,0 +1,29 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "ネイルカラー6本のうち同シリーズ色違い1枠と無色・ケア用品3枠を色付き別製品へ変更し、残す1色の色説明も訂正する。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.squse-me.co.jp/sq/glossycoat/",
+    "https://www.seims.co.jp/shop/g/g4951445219761/",
+    "https://maison.kose.co.jp/site/nailholic/g/gDLMI010/",
+    "https://osaji.net/products/nail",
+    "https://prtimes.jp/a/?c=76505&f=d76505-17-1db20e83e4730ece87baa1252eb41378.pdf&r=17#page=2"
+  ],
+  "allowed_paths": [
+    "article/beauty/summer-nail-polish-6-selection.html",
+    "json/articles.json",
+    "json/products.json",
+    "tests/test_public_audit_summer_nail_20261206.py",
+    "change-contracts/bu002-public-audit-summer-nail-20261206.json"
+  ],
+  "preserved_rules": [
+    "URL・公開日・元の6本比較・通常仕様を維持。CEO承認前の本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_summer_nail_20261206.py"
+  ]
+}
