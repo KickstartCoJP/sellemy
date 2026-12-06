@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "同じボタン式仕切りのサイズ違い3枠のうち2枠を、竹製仕切りと2段の伸縮トレーに差し替える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.yamajitsu.co.jp/products/241226",
+    "https://www.amazon.co.jp/dp/B06XCRGD3L",
+    "https://www.amazon.co.jp/dp/B0DRTTT1R8"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/drawer-organizer-dividers.html",
+    "json/products.json",
+    "tests/test_public_audit_drawer_dividers_20261206.py",
+    "change-contracts/bu002-public-audit-drawer-dividers-20261206.json"
+  ],
+  "preserved_rules": [
+    "その他4商品、URL、公開日、通常運用は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_drawer_dividers_20261206.py"
+  ]
+}
