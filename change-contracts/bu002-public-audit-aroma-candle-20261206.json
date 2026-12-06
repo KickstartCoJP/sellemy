@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "WoodWick同一JARSシリーズを香り・容量違いで2枠に使っていたため、別シリーズのキャンドルに差し替える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.kameyama-candle.jp/ec/shop/category_items.htm?cate_a=kind&cate_b=Yankee-Candle&cate_c=ycjars",
+    "https://www.amazon.co.jp/dp/B001MJ065C"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/easy-aroma-candles-6-picks.html",
+    "json/products.json",
+    "tests/test_public_audit_aroma_candle_20261206.py",
+    "change-contracts/bu002-public-audit-aroma-candle-20261206.json"
+  ],
+  "preserved_rules": [
+    "他5商品・URL・公開日・通常仕様は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_aroma_candle_20261206.py"
+  ]
+}
