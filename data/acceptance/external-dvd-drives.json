@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b59fbafaf83a32cf91d7993425db3d801f69e50cb42b8073b287c4588b880579",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 22964,
+    "member_binding_revision": 4,
+    "output_tokens": 1076,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 215,
+    "reused_product_qa": true,
+    "session_id": "01a24a6c-268e-71c1-8cdb-11875f59f90a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "97dc5e753f37e503102df687fe704a0caae164624f404d23fa3c9cae182f9b17",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「デル USB薄型DVDスーパーマルチドライブ DW316」で商品を識別できる。提供された評価4.3、レビュー15,600件は「人気・定番」の紹介切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「BRJR CD/DVDドライブ 外付け USB3.0/2.0・Type-C対応」で商品を識別できる。提供された評価4.2、レビュー4,963件は「人気・定番」の紹介切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c_connection",
+            "quote": "ハードウェアインターフェイス USB 3.0タイプ A, USB-C"
+          }
+        ],
+        "reason": "Unitekの外付けCD・DVDドライブとして識別でき、掲載情報がUSB-AとUSB-Cの接続を明示する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c_connection",
+            "quote": "USB-A＆Type-C両対応｜幅広いデバイスに接続可能"
+          }
+        ],
+        "reason": "掲載情報はNexmoraの外付けDVDドライブを示し、USB-AとType-Cの両対応を明示する。低騒音などの性能表現を推薦の根拠とする必要はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "writing_software_included",
+            "quote": "【付属ソフトウェア】書込みソフト、編集ソフト※再生ソフトは付属しておりません。ソフトウェアはWindows専用です。"
+          }
+        ],
+        "reason": "バッファローの型番DVSM-PLV8U2-BK/Nとして識別できる。Windows専用の書き込みソフトが付属し、再生ソフトは付属しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "writing_software_included",
+            "quote": "【付属ソフトウェア】書込みソフト、編集ソフト※再生ソフトは付属しておりません。ソフトウェアはWindows専用です。ダウンロードでのご提供となります。"
+          }
+        ],
+        "reason": "バッファローの型番DVSM-PUV8U3-BK/Nとして識別できる。Windows専用の書き込みソフトがダウンロードで提供され、再生ソフトは付属しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも外付けDVD/CDドライブとして識別でき、各紹介切り口に2点ずつ適合する。p5とp6は同じブランドだが、掲載タイトルに異なる型番（DVSM-PLV8U2-BK/N、DVSM-PUV8U3-BK/N）と接続規格（USB2.0、USB3.2 Gen1）が明記されており、同一本体の色・包装違いを示す証拠はない。記事は未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
