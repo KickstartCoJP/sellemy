@@ -1,0 +1,32 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "全公開記事点検で確定した6本の表示・仕様の誤りのみ修正。比較テーマに沿った説明とし、購入リンクや商品構成は変更しない。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "全Role共通｜Chat実行品質・回答規範 正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/throat-lozenges-gargle-6-picks.html",
+    "article/beauty/summer-sunscreen-top6.html",
+    "article/gadget/drum-washer-dryers-6-picks.html",
+    "article/gadget/home-sewing-machines-comparison.html",
+    "article/dailygoods/hot-pot-soup-bases-6-picks.html",
+    "article/gadget/gaming-keyboards-6-picks.html",
+    "json/articles.json",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-first-copy-corrections-20261206.json",
+    "tests/test_public_audit_first_copy_corrections_20261206.py"
+  ],
+  "preserved_rules": [
+    "商品ID、画像URL、購入リンク、既存URL、公開日、レイアウト、通常運用を変更しない。",
+    "正式CEOレビュー承認前に本番反映しない。",
+    "容量・同シリーズの選定問題は別途照合。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_first_copy_corrections_20261206.py"
+  ]
+}
