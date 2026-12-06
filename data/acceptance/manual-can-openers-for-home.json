@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e906c7f9e2b5882ed4bd419ef4496ee91f716db6f435b47c0f270543152447f0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 16763,
+    "member_binding_revision": 4,
+    "output_tokens": 1226,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 227,
+    "reused_product_qa": true,
+    "session_id": "01a24957-ca9e-7f52-b03f-24dcc57f7187",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5d855492f77a3fe7583a27b96aa6ce541c3b534ed7ba3f5ec1104aa5412e3382",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "OXO スムーズエッジ カン オープナー 1049953V1"
+          }
+        ],
+        "reason": "掲載名「OXO スムーズエッジ カン オープナー 1049953V1」で手動缶切りの候補を識別できる。評価4.4、レビュー14067件が人気・定番という紹介切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "新考社 (Shinkousha) 缶切り ガンジー レッド 型番6"
+          }
+        ],
+        "reason": "掲載名「新考社 (Shinkousha) 缶切り ガンジー レッド 型番6」で候補を識別できる。評価4.6、レビュー4497件が人気・定番という紹介切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 220; candidate_price_source: amazon_jp_listing"
+          }
+        ],
+        "reason": "掲載名「プリンス工業 Z 缶切り 栓抜き グリーン ひょうたん型 スチール 日本製」は缶切り本体を示す。観測価格220円で、価格を抑えたい場合の候補として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "observed_price: 332; candidate_price_source: amazon_jp_listing"
+          }
+        ],
+        "reason": "掲載名「下村工業 日本製 味わい食房 栓抜き・缶切り ABO-621 新潟 燕三条製」は缶切り本体を示し、p3とは異なるブランド・型番である。観測価格332円で低価格側の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 2133; candidate_price_source: amazon_jp_listing"
+          }
+        ],
+        "reason": "掲載名「VICTORINOX(ビクトリノックス) 缶切り … 7.6857」で缶切り本体を識別できる。観測価格2133円で、予算に余裕がある場合の候補として紹介できる。開けやすさの実証までは示されていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "observed_price: 2480; candidate_price_source: amazon_jp_listing"
+          }
+        ],
+        "reason": "掲載名「缶切り 缶カッター 缶あけ 歯車式 栓抜き付き … ハンドル 黒」は手動缶切りの候補を示す。観測価格2480円で高価格側の切り口に合う。ブランド・型番は不明だが、他の5件と同一商品である積極的な根拠はない。握りやすさや耐久性は掲載文だけで実証された性能とは扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも手動缶切りとして掲載され、明白な同一商品・色違い・セット違いの重複は示されていない。人気・定番には掲載評価とレビュー数、価格別の2組には観測価格があり、各商品を所属グループで簡潔に紹介できる。掲載文の使いやすさ・耐久性などは実証済みの性能として扱えない。記事は未提出のため記事固有の項目は判定しない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
