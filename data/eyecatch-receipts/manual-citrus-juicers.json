@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T07:12:51.993489+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "505c372f15715d290906add278a7f9991e8e155d10845e18c9921c8e80dcb9b7",
+  "member_binding_revision": 96,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 42.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T14-53-36-01a249ea-361e-7592-9970-ebcc6d3056fb.jsonl",
+      "used_percent": 58.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 42.0,
+    "roll": 52,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T07:12:51.994634+00:00",
+  "summary": "レモンを手動の絞り器に押し当て、容器に果汁を集める調理場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a249ea-361e-7592-9970-ebcc6d3056fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 141952,
+    "input_tokens": 147587,
+    "output_tokens": 932,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 148519,
+    "uncached_input_tokens": 5635
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen preparation",
+  "visual_qa": {
+    "image_sha256": "505c372f15715d290906add278a7f9991e8e155d10845e18c9921c8e80dcb9b7",
+    "model": "gpt-6-sol",
+    "reason": "手でレモンを手動の柑橘絞り器に押し当てており、手や器具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
