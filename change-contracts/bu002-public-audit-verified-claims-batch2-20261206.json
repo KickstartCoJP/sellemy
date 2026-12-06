@@ -1,0 +1,28 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "公開全記事検査で要修正となった4記事の凍結路の過大表現、医療機器認証の混同、除菌消臭効能、商品仕様値の不整合を修正。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/anti-slip-snow-boots-6-picks.html",
+    "article/dailygoods/compression-socks-6-picks.html",
+    "article/gadget/futon-dryers-6-picks.html",
+    "article/gadget/cordless-vacuum-cleaners-6-picks.html",
+    "json/articles.json",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-verified-claims-batch2-20261206.json",
+    "tests/test_public_audit_verified_claims_batch2_20261206.py"
+  ],
+  "preserved_rules": [
+    "元の商品・画像・購入リンク・URL・公開日と通常運用は維持。",
+    "正式CEO承認前は本番変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_verified_claims_batch2_20261206.py"
+  ]
+}
