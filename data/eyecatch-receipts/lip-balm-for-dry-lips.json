@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T02:53:33.191357+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a7e9dc0e932bcd0af2905547f913ec96bb28d1e2ec8d9850d0c3f1bda8b32e32",
+  "member_binding_revision": 95,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 51.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T10-09-12-01a248e5-d82e-7763-a54d-500c18931c13.jsonl",
+      "used_percent": 49.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 51.0,
+    "roll": 83,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T02:53:33.192557+00:00",
+  "summary": "唇にバームを塗る洗面台の一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a24944-2e70-7890-be2b-7415ab3369f4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 103680,
+    "input_tokens": 111468,
+    "output_tokens": 1567,
+    "reasoning_output_tokens": 231,
+    "total_tokens": 113035,
+    "uncached_input_tokens": 7788
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "a7e9dc0e932bcd0af2905547f913ec96bb28d1e2ec8d9850d0c3f1bda8b32e32",
+    "model": "gpt-6-sol",
+    "reason": "唇にリップケアを塗る場面で、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
