@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a08d87b878136f466bf05e06e0828a7f5c93452f93246aceaa2f39aeca21d135",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20694,
+    "member_binding_revision": 4,
+    "output_tokens": 1007,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 190,
+    "reused_product_qa": true,
+    "session_id": "01a24a04-b9d5-7190-b439-ef4d6079d8c7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7102bb8454a9bc3d6b6ec19ab8aa543626a4b28de3086a37412022d0d63aacec",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「umbra UDRY 水切り マット」で、お皿立て付きの食器用マットと識別できる。評価4.3、レビュー7000件という候補情報もあり、定番の紹介枠に置ける。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名と本文はSanleavesの30×45cmの食器乾燥マットを示す。評価4.4、レビュー2110件という候補情報があり、定番の紹介枠に置ける。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "machine_washable",
+            "quote": "商品のお手入れ方法 洗濯機洗い"
+          }
+        ],
+        "reason": "掲載名はテイジンの「あっちこっち水切りマット」を示し、お手入れ方法として洗濯機洗いが明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "machine_washable",
+            "quote": "キッチン 吸水マットは、毎日清潔にお使いいただけるよう、洗濯機での丸洗いが可能な仕様となっております。"
+          }
+        ],
+        "reason": "掲載名はatRiseの厚手起毛の水切りマットを示し、掲載本文にも洗濯機で丸洗い可能とある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_piece_sets",
+            "quote": "2個入りなので、お手入れの切り替えができます。"
+          }
+        ],
+        "reason": "Topskyの食器乾燥用マットで、掲載名と本文の双方が2枚入りを示す。寸法の記載には食い違いがあるため、記事で具体的な寸法を述べる際は根拠を整理する必要がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_piece_sets",
+            "quote": "2枚セット食器 水切り 速乾吸水マット 水切りマット 抗菌 洗える 食器乾燥マット，キッチン 台所 洗い物 水切り 30x40cm グレー"
+          }
+        ],
+        "reason": "掲載名はCLEKODの食器用水切りマット2枚セットを示す。お手入れ方法の記載には食い違いがあるが、2枚セットという紹介切り口と商品カテゴリの適合は確認できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも食器用水切りマットで、提示された商品名・ブランド・掲載情報から別の商品として識別できる。各商品は割り当てられた紹介切り口に合い、個別の紹介に使える事実もある。記事本文は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
