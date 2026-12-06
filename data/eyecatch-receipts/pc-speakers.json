@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T13:22:22.134413+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4db9523a7a020998914833e0112d6d555f2f4735e28026b2aa0e14ed1b3fa1f3",
+  "member_binding_revision": 99,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 28.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T21-35-18-01a24b59-fd92-70d2-bc05-caa57723bafc.jsonl",
+      "used_percent": 72.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 28.0,
+    "roll": 8,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T13:22:22.135806+00:00",
+  "summary": "モニター下に置いたPC用サウンドバーの音量を調整する一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24b59-fd92-70d2-bc05-caa57723bafc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 92032,
+    "input_tokens": 97851,
+    "output_tokens": 893,
+    "reasoning_output_tokens": 19,
+    "total_tokens": 98744,
+    "uncached_input_tokens": 5819
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern workspace lifestyle",
+  "visual_qa": {
+    "image_sha256": "4db9523a7a020998914833e0112d6d555f2f4735e28026b2aa0e14ed1b3fa1f3",
+    "model": "gpt-6-sol",
+    "reason": "パソコンの前でサウンドバーのつまみを操作する自然な場面で、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

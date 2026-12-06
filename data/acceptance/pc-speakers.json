@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1047faa8c4218827ee634cf8e6f3f0f21add3bfc2dc0d2a15a74813423afebae",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20797,
+    "member_binding_revision": 4,
+    "output_tokens": 1141,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 227,
+    "reused_product_qa": true,
+    "session_id": "01a24b7a-92d9-76f1-bbff-62f2112c2532",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fad77734295ff01d24bae9c6d6d90e3eaa9e1ef2c58e8b2beed9d3271a8277f9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazonベーシック ダイナミックサウンドスピーカー USB接続 PC コンピュータ シルバー 1セット"
+          }
+        ],
+        "reason": "PC向けの左右一組の据え置きスピーカーとして識別できる。掲載情報の「本体1セット(左右1個ずつ、計2個)」と音量コントロールの記載から、定番のPCスピーカーを探す読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "本製品は、2018年度Amazonランキング大賞（ポータブルスピーカー部門）の受賞モデルです"
+          }
+        ],
+        "reason": "SoundCore 2というBluetoothスピーカーとして識別できる。PCでBluetooth接続を使う読者向けの選択肢となり、掲載情報にはポータブルスピーカー部門の受賞記載もある。USB Type-Cは充電用として記載されており、USB音声入力として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_audio",
+            "quote": "USBオーディオ再生に対応したことで、より高音質なデジタル オーディオ再生と電源供給が1本のケーブルを接続するだけで実現"
+          }
+        ],
+        "reason": "Creative Pebble V3として識別でき、USB音声入力を使いたい読者に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_audio",
+            "quote": "Bluetooth 5.3、USBオーディオ、3.5mm AUX入力経由で簡単に接続できます"
+          }
+        ],
+        "reason": "コントロールポッド付きのAmazonベーシック製PCスピーカーとして識別できる。p1とは掲載された接続方式と構成が異なり、USB音声入力を使う選択肢として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "under_monitor_soundbar",
+            "quote": "モニター下に収まるサイズ,前面ダイヤルでかんたん操作,ヘッドホンジャックでイヤホン接続も可能"
+          }
+        ],
+        "reason": "型番400-SP099のPC用サウンドバーとして識別でき、モニター下への設置という切り口に直接合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "under_monitor_soundbar",
+            "quote": "モデル名 SK100\nスピーカータイプ サウンドバー"
+          }
+        ],
+        "reason": "モデル名SK100のPC用サウンドバーとして識別できる。サウンドバー型という切り口に合うが、モニター下に収まる寸法は提示情報から確認できないため、その具体的な設置可否は主張しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はそれぞれ識別でき、担当する紹介切り口に沿って紹介できる。p1とp4は同じブランドだが、掲載情報には接続方式と構成の違いがあり、重複を示す積極的な根拠はない。記事本文がないため記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
