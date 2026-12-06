@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "スマートバンドと四脚の自撮り棒を含む2記事の表題を、既存の掲載内容に合わせて明記する。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://store.google.com/jp/product/fitbit_inspire_3_specs?hl=ja",
+    "https://consumer.huawei.com/jp/wearables/band9/",
+    "https://www.amazon.co.jp/dp/B0CC9JRS4B"
+  ],
+  "allowed_paths": [
+    "article/gadget/fitness-smartwatches-6-picks.html",
+    "article/gadget/smartphone-photography-tripods.html",
+    "json/articles.json",
+    "tests/test_public_audit_types_20261206.py",
+    "change-contracts/bu002-public-audit-types-20261206.json"
+  ],
+  "preserved_rules": [
+    "URL・公開日時・商品・商品リンク・比較枠・通常運用・企画テーマは維持。CEO承認前に本番を変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_types_20261206.py"
+  ]
+}
