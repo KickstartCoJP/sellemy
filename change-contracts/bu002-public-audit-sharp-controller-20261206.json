@@ -1,0 +1,28 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "比較上ほぼ同仕様の加湿空気清浄機を1枠差し替え、再現したコントローラーの購入先404を修復。加湿記事の過去版一覧6行のみ除却。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://panasonic.jp/airrich/products/F-VXW55.html",
+    "https://www.8bitdo.com/ultimate-2c-bluetooth-controller/",
+    "c8856ec3 product history"
+  ],
+  "allowed_paths": [
+    "article/gadget/humidifying-air-purifiers-6-picks.html",
+    "article/gadget/wireless-game-controllers-6-picks.html",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-sharp-controller-20261206.json",
+    "tests/test_public_audit_sharp_controller_20261206.py"
+  ],
+  "preserved_rules": [
+    "公開URL、各6枠、他の現行商品、通常仕様を維持。",
+    "CEO承認前に本番へ反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_sharp_controller_20261206.py"
+  ]
+}
