@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T14:33:38.863065+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4890d636d09ea8c3a7b9e1f23b46c875e9720e4b96cde3ea374d593caf96fcc4",
+  "member_binding_revision": 100,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 27.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T21-35-18-01a24b59-fd92-70d2-bc05-caa57723bafc.jsonl",
+      "used_percent": 73.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 27.0,
+    "roll": 77,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T14:33:38.864481+00:00",
+  "summary": "衣類を圧縮袋に入れる自宅の収納場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24bc4-32ff-7ec3-bd06-84fedf25458a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 127104,
+    "input_tokens": 134468,
+    "output_tokens": 2132,
+    "reasoning_output_tokens": 421,
+    "total_tokens": 136600,
+    "uncached_input_tokens": 7364
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "4890d636d09ea8c3a7b9e1f23b46c875e9720e4b96cde3ea374d593caf96fcc4",
+    "model": "gpt-6-sol",
+    "reason": "衣類を圧縮袋に入れる場面が記事の内容に合っており、明らかな身体や物の形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
