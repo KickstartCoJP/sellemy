@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a914ab0ae7b3866f919d034cd571b468e05aa010f7927003e6d9f414e8cb9f06",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19833,
+    "member_binding_revision": 4,
+    "output_tokens": 1212,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 177,
+    "reused_product_qa": true,
+    "session_id": "01a24b4c-844a-7230-bd37-0ed2d64f5eb2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4616defc32f35a0fc69e9709d992d5e6ae1ad94bfdce2dce633070d45513f969",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "NILE 頭皮保湿ローション フケ かゆみ 乾燥"
+          }
+        ],
+        "reason": "掲載情報に「NILE 頭皮保湿ローション」とあり、頭皮用ローションとして識別できる。レビュー数8366件という提示データも「人気・定番」の切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "頭皮の乾燥やハリ・コシ不足にマルチにアプローチ"
+          }
+        ],
+        "reason": "掲載情報に「エイペ(epais) スカルプブースティングアンプル」とあり、頭皮に塗るケア用品として識別できる。乾燥への言及と塗布用ブラシの記載から、頭皮ケア用品として紹介できる。レビュー数972件という提示データも切り口に沿う。掲載文中の効能や性能の宣伝表現を実証済みの効果として扱う必要はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "direct_spray",
+            "quote": "NATURECO オーガニック 頭皮用化粧水 150ml ノズルスプレータイプ"
+          }
+        ],
+        "reason": "掲載情報が「頭皮用化粧水」「ノズルスプレータイプ」と明記しており、頭皮に使うスプレーという切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "direct_spray",
+            "quote": "頭皮に直接スプレーしやすく、ベタつきにくい軽やかな使用感"
+          }
+        ],
+        "reason": "掲載情報で頭皮用化粧水と識別でき、「頭皮に直接スプレーしやすく」と明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented_lotion",
+            "quote": "WELLP ウェルプ | スカルプケアローション 120mL ラベンダー＆ゼラニウムの香り 頭皮 保湿 ローション"
+          }
+        ],
+        "reason": "掲載情報に頭皮用ローションであることと、ラベンダー＆ゼラニウムの香りが明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented_lotion",
+            "quote": "香り フルーティーシトラスの香り"
+          }
+        ],
+        "reason": "掲載情報に頭皮保湿ローションであることと、フルーティーシトラスの香りが明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された商品掲載情報では、6商品はそれぞれ異なるブランド・商品名で識別でき、頭皮の保湿ケアというテーマに適合する。各紹介切り口に2商品ずつ配置でき、確認できた特徴に基づく簡潔な個別紹介が可能。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
