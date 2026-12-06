@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T12:12:17.293879+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fe69f7958124331f53188c73d8af972693508bbe353ac044003d269a69e4705d",
+  "member_binding_revision": 98,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 31.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T17-51-04-01a24a8c-b0c0-7051-98fe-e325d64091e9.jsonl",
+      "used_percent": 69.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 31.0,
+    "roll": 4,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T12:12:17.295266+00:00",
+  "summary": "鏡の前で生え際の白髪に小さなブラシを当てる場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a24a8c-b0c0-7051-98fe-e325d64091e9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 166656,
+    "input_tokens": 172351,
+    "output_tokens": 810,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 173161,
+    "uncached_input_tokens": 5695
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity routine",
+  "visual_qa": {
+    "image_sha256": "fe69f7958124331f53188c73d8af972693508bbe353ac044003d269a69e4705d",
+    "model": "gpt-6-sol",
+    "reason": "生え際にブラシを当てて白髪を隠す場面が記事内容に合い、手指や道具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
