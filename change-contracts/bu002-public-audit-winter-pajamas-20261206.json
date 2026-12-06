@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "秋冬特集で裏付けのない通年ニットの保温・洗濯訴求を外し、メーカー公式で秋冬向け仕様が確認できるキルトニットの別商品に替える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://store.wacoal.jp/disp/01_EP6026.html",
+    "https://www.amazon.co.jp/dp/B0H9694L4T",
+    "https://www.gunze.jp/store/g/vAUY403/",
+    "https://www.gunze.jp/store/g/vAUY903/"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/winter-loungewear-pajamas-6-picks.html",
+    "json/products.json",
+    "tests/test_public_audit_winter_pajamas_20261206.py",
+    "change-contracts/bu002-public-audit-winter-pajamas-20261206.json"
+  ],
+  "preserved_rules": [
+    "その他5商品、URL、公開日、通常運用は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_winter_pajamas_20261206.py"
+  ]
+}
