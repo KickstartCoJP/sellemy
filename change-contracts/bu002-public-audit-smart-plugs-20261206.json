@@ -1,0 +1,28 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "同型OnvisとSwitchBotセット違いの計3枠を別モデルに置換し、接続方式・使用上の注意を明示。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.tp-link.com/jp/smart-home/tapo/tapo-p110m/",
+    "https://shop.edison-led.co.jp/view/item/000000000363",
+    "https://www.switchbot.jp/pages/custom-apple-home",
+    "https://linkjapan.co.jp/support/manual/eplug2/"
+  ],
+  "allowed_paths": [
+    "article/gadget/smart-plugs-6-picks.html",
+    "json/products.json",
+    "json/articles.json",
+    "tests/test_public_audit_smart_plugs_20261206.py",
+    "change-contracts/bu002-public-audit-smart-plugs-20261206.json"
+  ],
+  "preserved_rules": [
+    "その他3商品、URL、公開日、通常運用は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_smart_plugs_20261206.py"
+  ]
+}
