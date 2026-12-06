@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "eb12ee289079205cdb0496ee90c611a24187a88224f6566967fd6fb0ec6ccea0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19694,
+    "member_binding_revision": 4,
+    "output_tokens": 1500,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 437,
+    "reused_product_qa": true,
+    "session_id": "01a2498a-d896-77e2-a426-6b11818bd7ad",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5b1e5b62bd174053b8a101fee6137f6f97c91f44e9d283118c0bd7231d09779f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【用途】脱臭剤 冷蔵室用\n【内容量】140ｇ×3個パック"
+          }
+        ],
+        "reason": "検証済み掲載文に「【用途】脱臭剤 冷蔵室用」「【内容量】140ｇ×3個パック」とあり、冷蔵室用の定番候補として紹介できる。評価4.3、レビュー3775件の記録が人気・定番の切り口にも沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "脱臭炭 [まとめ買い] 冷蔵庫用 強力タイプ 脱臭剤 大型 240g×3個"
+          }
+        ],
+        "reason": "掲載タイトルの「強力タイプ 脱臭剤 大型 240g×3個」と検証済み掲載文の「【用途】脱臭剤 冷蔵室用」から、p1とは容量・タイプの異なる冷蔵室用商品として紹介できる。評価4.3、レビュー3775件の記録がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "ライオンケミカル 冷蔵庫・野菜室用 脱臭剤 炭効果 植物系消臭剤配合 ゲルタイプ 140g"
+          }
+        ],
+        "reason": "検証済み掲載タイトルに「冷蔵庫・野菜室用 脱臭剤」「ゲルタイプ 140g」とある。観測価格206円で、価格を抑えたいときの候補に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "冷蔵庫用置き型活性炭脱臭剤"
+          }
+        ],
+        "reason": "検証済み掲載文に「冷蔵庫用置き型活性炭脱臭剤」とある。p3とはブランドと商品形態が異なり、観測価格266円で価格を抑えたいときの候補に合う。掲載タイトル中の効果・持続期間の宣伝文句を実証済みの性能として扱う必要はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "キムコ 【まとめ買い】 ジャイアント 脱臭剤 大型冷蔵室用"
+          }
+        ],
+        "reason": "検証済み掲載タイトルに「キムコ」「ジャイアント」「大型冷蔵室用」とあり、他の選定商品と識別できる。観測価格1460円で、予算に余裕があるときの候補に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "【用途】脱臭剤 冷凍室用\n【内容量】70ｇ×4個パック"
+          }
+        ],
+        "reason": "検証済み掲載文に「【用途】脱臭剤 冷凍室用」「【内容量】70ｇ×4個パック」とあり、冷蔵室用のp1・p2とは対象の庫室が異なる。観測価格1461円で、予算に余裕があるときの候補に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも冷蔵庫または冷凍室向けの脱臭剤として識別でき、各紹介切り口に2商品ずつ割り当てられている。p1とp2は同系列だが、掲載情報に「140ｇ×3個パック」と「240ｇ×3個パック」「強力タイプ 大型」という容量・タイプの違いがある。p6は「冷凍室用」で用途が異なる。価格別の切り口は記録された観測価格と整合する。記事は未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
