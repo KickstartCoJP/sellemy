@@ -4,9 +4,8 @@ import re
 
 POOL_LIMIT = 30
 FLAT_ID = 'popular'
-# Only explicit, ordinary attributes. No installation, safety, efficacy, or
-# performance inference. An unknown attribute does not make an item ineligible.
-FACETS = (
+# Historical evidence verification only. Never used to choose new axes.
+LEGACY_FACETS = (
     (('handle_detachable', '取っ手を外せるタイプ', r'取っ手(?:が|を)?(?:外せる|取れる)|着脱(?:式|できる)(?:の)?(?:取っ手|ハンドル)|(?<!non-)(?<!non )\bremovable handle|detachable handle'),
      ('fixed_handle', '取っ手が固定されたタイプ', r'固定(?:式)?(?:の)?(?:取っ手|ハンドル)|fixed handle|non.removable handle')),
     (('cordless', 'コードレスで使うタイプ', r'コードレス(?!非対応)|cordless'), ('corded', 'コードで給電するタイプ', r'コード式|AC電源専用|corded(?!less)')),
@@ -43,41 +42,68 @@ def _proof(row, pattern):
         if re.search(pattern,line,re.I) and not re.search(r'非対応|対応していません|付属しません|別売|does not|not included|sold separately|compatible with',line,re.I):
             return {'source_url':url, 'quote':line}
 
-def shortlist(pool):
-    """Exact selection and grouping from one discovery pool, no slot-filling searches."""
-    rows = sorted(pool, key=_rank)
-    if len(rows) < 6:
+def grouping_lines(row):
+    # Listing title is observed product evidence, even when a detail-page
+    # excerpt could not be acquired. Keep its identity tied to the ASIN.
+    title=str(row.get('amazon_title') or '').strip()
+    if title and re.fullmatch(r'[A-Z0-9]{10}',str(row.get('asin') or '')):
+        yield 'https://www.amazon.co.jp/dp/'+row['asin'],title
+    yield from _verified_lines(row)
+
+
+def _exact_anchor(row, anchor):
+    """A Planner quote must occur in the selected product's observed title or verified source."""
+    if not isinstance(anchor,dict):
+        return False
+    quote, url = anchor.get('quote'), anchor.get('source_url')
+    return (isinstance(quote,str) and bool(quote.strip()) and isinstance(url,str)
+            and any(url==source and quote.strip() in line for source,line in grouping_lines(row)))
+
+
+def shortlist(topic, pool):
+    """Use the existing Planner after collection; code only resolves IDs and facts."""
+    from planning_runtime import plan_candidate_groups
+    rows = sorted(pool,key=_rank)
+    if len(rows)<6:
         raise ValueError('fewer than six distinct eligible products')
-    standard = rows[:2]
-    rest = rows[2:]
-    for left, right in FACETS:
-        lm={p['asin']: proof for p in rest if (proof:=_proof(p,left[2]))}
-        rm={p['asin']: proof for p in rest if (proof:=_proof(p,right[2]))}
-        # A product that demonstrably fits both can't establish the distinction.
-        lrows=[p for p in rest if p['asin'] in lm and p['asin'] not in rm]
-        rrows=[p for p in rest if p['asin'] in rm and p['asin'] not in lm]
-        if len(lrows)>=2 and len(rrows)>=2:
-            return ('features', [(FLAT_ID,'人気・定番',standard,{}),
-                    (left[0],left[1],lrows[:2],lm),(right[0],right[1],rrows[:2],rm)])
-    # Compare only same-source same-day live observations, no cache or unit price.
-    comparable={}
-    for p in rest:
-        price=p.get('observed_price')
-        day=str(p.get('candidate_price_observed_at') or '')[:10]
-        if type(price) is int and price>0 and day and p.get('candidate_price_source')=='amazon_jp_listing':
-            comparable.setdefault(day,[]).append(p)
-    for day, pool in sorted(comparable.items(),reverse=True):
-        priced=sorted(pool,key=lambda p:(p['observed_price'],_rank(p)))
-        if len(priced)>=4 and priced[-2]['observed_price'] >= priced[1]['observed_price'] * 1.25:
-            proof={p['asin']:{'source':'amazon_jp_listing','observed_at':p['candidate_price_observed_at'],
-                             'observed_price':p['observed_price']} for p in priced}
-            return ('price',[(FLAT_ID,'人気・定番',standard,{}),
-                    ('price_lower','候補の中で価格を抑えたいとき',priced[:2],proof),
-                    ('price_higher','候補の中で予算に余裕があるとき',priced[-2:],proof)])
-    return ('standard',[(FLAT_ID,'人気・定番の6商品',rows[:6],{})])
+    plan,metadata = plan_candidate_groups(topic,rows)
+    mode, chosen = plan.get('mode'),plan.get('groups')
+    if mode=='standard' and chosen==[]:
+        return mode,[(FLAT_ID,'人気・定番の6商品',rows[:6],{})],metadata
+    if mode not in ('features','price') or not isinstance(chosen,list) or len(chosen)!=2:
+        raise ValueError('Planner must return two grounded groups or standard')
+    used={p['asin'] for p in rows[:2]}
+    ids={FLAT_ID}; labels={'人気・定番'}
+    by_asin={p['asin']:p for p in rows[2:]}
+    groups=[(FLAT_ID,'人気・定番',rows[:2],{})]
+    for group in chosen:
+        axis,label,entries=group.get('id'),group.get('label'),group.get('products')
+        if (not isinstance(axis,str) or not axis.strip() or axis in ids
+                or not isinstance(label,str) or not label.strip() or label in labels
+                or not isinstance(entries,list) or len(entries)!=2):
+            raise ValueError('Planner returned invalid or duplicate group')
+        ids.add(axis); labels.add(label)
+        selected=[]; anchors={}
+        for entry in entries:
+            asin=entry.get('asin')
+            if asin not in by_asin or asin in used:
+                raise ValueError('Planner selected a duplicate or uncollected product')
+            row=by_asin[asin]
+            if mode=='features':
+                anchor={k:entry.get(k) for k in ('source_url','quote')}
+                if not _exact_anchor(row,anchor):
+                    raise ValueError('Planner feature quote is not from the selected product')
+            else:
+                anchor={'source':row.get('candidate_price_source'),
+                        'observed_at':row.get('candidate_price_observed_at'),
+                        'observed_price':row.get('observed_price')}
+            used.add(asin); selected.append(row); anchors[asin]=anchor
+        groups.append((axis,label,selected,anchors))
+    return mode,groups,metadata
+
 
 def materialize(topic,pool):
-    mode,groups=shortlist(pool)
+    mode,groups,metadata=shortlist(topic,pool)
     axes=[]; selected=[]; assignments=[]
     for axis,label,rows,proof in groups:
         axes.append({'id':axis,'label':label,'keywords':[label]})
@@ -88,8 +114,10 @@ def materialize(topic,pool):
             entries.append({'asin':p['asin'],'reason':reason,'anchor':anchor})
             selected.append({**p,'discovery_axis_id':axis,'selection_reason':reason})
         assignments.append({'axis_id':axis,'products':entries})
-    return ({**topic,'comparison_axes':axes},selected,
-            {'method':'candidate_first_v1','grouping_mode':mode,'candidate_count':len(pool),'axes':assignments})
+    selection={'method':'candidate_first_v1','grouping_mode':mode,'candidate_count':len(pool),
+               'planner_grouping_version':1,'axes':assignments}
+    validate_group_evidence(axes,selection,selected)
+    return ({**topic,'comparison_axes':axes,'_grouping_provider_metadata':metadata},selected,selection)
 
 def collect(topic, *, search, verify, dedupe, cache_only, exclude=(), prior=None):
     theme=topic['product_theme'].strip()
@@ -138,7 +166,16 @@ def validate_group_evidence(axes,selection,products):
     by_asin={p['asin']:p for p in products}
     grouped=selection['axes'][1:]
     if mode=='features':
-        pair=next((pair for pair in FACETS if [r[0] for r in pair]==ids[1:]),None)
+        if selection.get('planner_grouping_version')==1:
+            if any(a in ('price_lower','price_higher') for a in ids[1:]):
+                raise ValueError('price groups cannot masquerade as features')
+            for group in grouped:
+                for entry in group['products']:
+                    if not _exact_anchor(by_asin[entry['asin']],entry.get('anchor')):
+                        raise ValueError('Planner feature quote is not from the selected product')
+            return
+        # Existing stored evidence remains readable under its original contract.
+        pair=next((pair for pair in LEGACY_FACETS if [r[0] for r in pair]==ids[1:]),None)
         if not pair:raise ValueError('unsupported feature comparison')
         for axis,group,facet in zip(axes[1:],grouped,pair):
             if axis['label']!=facet[1]:raise ValueError('feature label changed')
