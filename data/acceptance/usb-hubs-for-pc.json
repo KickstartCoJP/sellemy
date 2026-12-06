@@ -1,0 +1,108 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f64d6779c4a3c9c283736612839e7b57e0028287d6d800494d93f154767ffcb2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20708,
+    "member_binding_revision": 4,
+    "output_tokens": 1042,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 126,
+    "reused_product_qa": true,
+    "session_id": "01a24bb0-f4c2-7e43-af49-0e3a1431f423",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2b4ccb1b8ab75c4bfb5707a1b68e06ce272ce93b1616c23f5edc55651a83bc2f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies a UGREEN Revodok 105 USB-C hub with HDMI, USB-A ports and a PD charging port. It is a relevant hub for the general selection group.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies a UGREEN four-port USB-A hub. Its USB-A connection and four data ports distinguish it from p1 and p3 and support a concise introduction in the general selection group.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_hdmi_pd",
+            "quote": "Two 10 Gbps USB-C 3.2 Gen 2 ports, two 10 Gbps USB-A 3.2 Gen 2 ports, 4K 60Hz HDMI, and 100W power delivery"
+          }
+        ],
+        "reason": "The verified listing identifies a six-in-one UGREEN Revodok USB-C hub with HDMI and PD charging, fitting the assigned group. Its stated port layout differs from p1's five-in-one layout.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_hdmi_pd",
+            "quote": "2 USB-A ports, 1 USB-C port, a USB PD-compatible USB-C charging port, a 4K (60Hz) HDMI port, and microSD & SD card slots"
+          }
+        ],
+        "reason": "The verified listing identifies an Anker Nano seven-in-one USB-C hub with HDMI and a PD charging port, fitting the assigned group.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ac_powered_many_ports",
+            "quote": "Expands a single computer USB port into 7 USB 3.0 data transfer ports + 1 high-speed charging port."
+          },
+          {
+            "axis_id": "ac_powered_many_ports",
+            "quote": "Equipped with a 5V/4A AC adapter"
+          }
+        ],
+        "reason": "The verified listing identifies an atolla hub with seven data ports, a separate charging port and an included AC adapter, fitting the assigned group.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ac_powered_many_ports",
+            "quote": "ROSONWAY 10-Port USB Hub"
+          },
+          {
+            "axis_id": "ac_powered_many_ports",
+            "quote": "12V/3A AC Adapter Included (RSH-A10)"
+          }
+        ],
+        "reason": "The verified listing identifies a ROSONWAY RSH-A10 ten-port hub with an included AC adapter. Its stated port count and model distinguish it from p5 and fit the assigned group.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review: six USB hubs fit the topic and their assigned editorial groups. The supplied listing excerpts identify distinct port layouts or product types and provide enough facts for concise, grounded introductions. No article was supplied, so article-only criteria are false.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
