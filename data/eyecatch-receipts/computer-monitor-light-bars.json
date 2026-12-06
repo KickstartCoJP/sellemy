@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T06:02:27.597420+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7d99403dbee672d06be654a12ba4e6c34338623a26b042ee8a4d3f1b689772f3",
+  "member_binding_revision": 96,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 44.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T14-53-36-01a249ea-361e-7592-9970-ebcc6d3056fb.jsonl",
+      "used_percent": 56.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 44.0,
+    "roll": 73,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T06:02:27.598562+00:00",
+  "summary": "モニター上部のライトバーが手元を照らす、夕方のデスクシーン。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a249ea-361e-7592-9970-ebcc6d3056fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 55552,
+    "input_tokens": 59401,
+    "output_tokens": 919,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 60320,
+    "uncached_input_tokens": 3849
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home workspace",
+  "visual_qa": {
+    "image_sha256": "7d99403dbee672d06be654a12ba4e6c34338623a26b042ee8a4d3f1b689772f3",
+    "model": "gpt-6-sol",
+    "reason": "モニター上部にライトがあり、人物の手や腕、机上の物に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
