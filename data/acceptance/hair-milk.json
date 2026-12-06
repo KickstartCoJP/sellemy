@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4e633a6002e56b665d8b50042fda4a65af3a1683838330c7ce0df4e951e7b94e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18046,
+    "member_binding_revision": 4,
+    "output_tokens": 1178,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 216,
+    "reused_product_qa": true,
+    "session_id": "01a24acf-3894-7453-9b1e-1bea3dc878c0",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "50d8605eca18a391c1ce5189c288858768fc82f72528d33b469e3028535ce0c2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「オルナ オーガニック ヘアミルク」から対象商品を識別できる。評価4.3、レビュー13,771件という提示データは「人気・定番」での発見を支える。タイトル中の仕上がりや「無添加」の広い意味までは検証されていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「ミルボン ディーセス エルジューダ エマルジョン+ 120g」から商品系列と対象商品を識別できる。評価4.4、レビュー9,523件という提示データは「人気・定番」での発見を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fragrance_free",
+            "quote": "オルビス( ORBIS ) エッセンスイン ヘアミルク ( 洗い流さない / 無香料 )"
+          }
+        ],
+        "reason": "掲載タイトルに「オルビス」「エッセンスイン ヘアミルク」「無香料」とあり、ヘアミルクとしての適合と担当グループへの所属が分かる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fragrance_free",
+            "quote": "plus eau (プリュスオー) Hydro Milk Fragrance-Free Hair Milk Leave-In Conditioner Serum 150ml Pump Bottle"
+          }
+        ],
+        "reason": "検証済みの商品掲載資料に「plus eau」「Hydro Milk」「Fragrance-Free Hair Milk」とあり、商品識別と無香料グループへの所属を支える。掲載文中の補修性能は実証済みの効果として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "damage_care",
+            "quote": "パンテーン 美容液ミルク ダメージリペア [切れ毛・枝毛] 洗い流さないトリートメント 125mL"
+          }
+        ],
+        "reason": "検証済みの商品掲載資料に「パンテーン 美容液ミルク ダメージリペア [切れ毛・枝毛] 洗い流さないトリートメント 125mL」とあり、商品識別とダメージケアを意識したグループへの所属を支える。切れ毛・枝毛への効果を実証したものとは扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "damage_care",
+            "quote": "Kaminii カミニー ヘアミルク リッチモイスト ＜ホワイトティーの香り＞ 洗い流さないトリートメント アウトバス ダメージ補修 保湿 ヒートケア"
+          }
+        ],
+        "reason": "掲載タイトルに「Kaminii カミニー ヘアミルク リッチモイスト」と「ダメージ補修」があり、対象商品の識別と担当グループへの所属が分かる。補修性能の具体的な効果は未確認。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもヘアミルクまたは洗い流さない乳液状のヘアケア商品として識別でき、異なるブランド・商品系列に属する。人気・定番は掲載された評価件数、無香料とダメージケアは各掲載タイトルに示された用途から、指定の3グループに各2件を配置できる。性能や補修効果の実証までは認めず、記事内の具体的な主張は別途検証が必要。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
