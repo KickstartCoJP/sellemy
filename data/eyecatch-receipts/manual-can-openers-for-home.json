@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T03:24:03.034301+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "983de654a92f32dd04d240044e2577966fcaee2b94c2c7c791ed930d3da15c1f",
+  "member_binding_revision": 95,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 50.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T11-52-15-01a24944-2e70-7890-be2b-7415ab3369f4.jsonl",
+      "used_percent": 50.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 50.0,
+    "roll": 66,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T03:24:03.035502+00:00",
+  "summary": "缶の縁に缶切りを当てて使う家庭の調理場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a24944-2e70-7890-be2b-7415ab3369f4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 83328,
+    "input_tokens": 89166,
+    "output_tokens": 753,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 89919,
+    "uncached_input_tokens": 5838
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "close-up kitchen preparation",
+  "visual_qa": {
+    "image_sha256": "983de654a92f32dd04d240044e2577966fcaee2b94c2c7c791ed930d3da15c1f",
+    "model": "gpt-6-sol",
+    "reason": "手動缶切りで缶を開ける場面が写っており、手指や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
