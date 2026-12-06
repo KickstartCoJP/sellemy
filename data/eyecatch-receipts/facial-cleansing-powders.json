@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T00:21:58.622857+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "96d653be4772bbd58df0b548b88bf2c1b250638519f8ceec57be6cdb0adf781b",
+  "member_binding_revision": 93,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 65.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/05/rollout-2026-12-05T19-02-00-01a245a7-4653-7a92-b263-033c89437b9c.jsonl",
+      "used_percent": 35.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 65.0,
+    "roll": 25,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T00:21:58.625437+00:00",
+  "summary": "Cleansing powder is poured into a palm beside a sink. Verified 1536x1024 PNG.",
+  "thread_id": "01a245a7-4653-7a92-b263-033c89437b9c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 110592,
+    "input_tokens": 166888,
+    "output_tokens": 752,
+    "reasoning_output_tokens": 26,
+    "total_tokens": 167640,
+    "uncached_input_tokens": 56296
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Bathroom preparation",
+  "visual_qa": {
+    "image_sha256": "96d653be4772bbd58df0b548b88bf2c1b250638519f8ceec57be6cdb0adf781b",
+    "model": "gpt-6-sol",
+    "reason": "洗顔パウダーを手に出す場面で、手指や容器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
