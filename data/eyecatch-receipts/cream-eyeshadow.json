@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T05:54:25.420681+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9d98b7a978898e74ccdbef2df40f5f95d9493a1543fe3b9aaf6231a091f9a258",
+  "member_binding_revision": 96,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 46.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T11-52-15-01a24944-2e70-7890-be2b-7415ab3369f4.jsonl",
+      "used_percent": 54.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 46.0,
+    "roll": 47,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T05:54:25.422115+00:00",
+  "summary": "クリームアイシャドウを指でまぶたに塗る場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a249ea-361e-7592-9970-ebcc6d3056fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 56704,
+    "input_tokens": 61273,
+    "output_tokens": 1092,
+    "reasoning_output_tokens": 111,
+    "total_tokens": 62365,
+    "uncached_input_tokens": 4569
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial beauty vanity",
+  "visual_qa": {
+    "image_sha256": "9d98b7a978898e74ccdbef2df40f5f95d9493a1543fe3b9aaf6231a091f9a258",
+    "model": "gpt-6-sol",
+    "reason": "指でまぶたにクリームアイシャドウを塗る場面で、見える手指や製品に明らかな形状の異常はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
