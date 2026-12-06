@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "選択リンク先が30cmガーランドであり、別仕様の逆さツリーを同一品として説明する不備を、実際に販売される壁掛けツリーの掲載で解消する。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.amazon.co.jp/dp/B07YCD2BCR",
+    "https://www.amazon.co.jp/dp/B07YCD2BCR"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/christmas-trees-ornaments-6-picks.html",
+    "json/products.json",
+    "json/articles.json",
+    "tests/test_public_audit_christmas_tree_20261206.py",
+    "change-contracts/bu002-public-audit-christmas-tree-20261206.json"
+  ],
+  "preserved_rules": [
+    "他5商品・URL・公開日・通常仕様は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_christmas_tree_20261206.py"
+  ]
+}
