@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T01:11:46.397928+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7a7d58a1d4a8ffb98bf49aa773164729502510d361df53f8a70797ce18cdd2b0",
+  "member_binding_revision": 94,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 55.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T10-09-12-01a248e5-d82e-7763-a54d-500c18931c13.jsonl",
+      "used_percent": 45.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 55.0,
+    "roll": 48,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T01:11:46.400091+00:00",
+  "summary": "鏡の前で眉ブラシを使う一場面。PNG形式、1536×1024ピクセル、指定先のファイルを確認済み。",
+  "thread_id": "01a248e5-d82e-7763-a54d-500c18931c13",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119680,
+    "input_tokens": 126348,
+    "output_tokens": 1245,
+    "reasoning_output_tokens": 177,
+    "total_tokens": 127593,
+    "uncached_input_tokens": 6668
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity scene",
+  "visual_qa": {
+    "image_sha256": "7a7d58a1d4a8ffb98bf49aa773164729502510d361df53f8a70797ce18cdd2b0",
+    "model": "gpt-6-sol",
+    "reason": "眉にマスカラを塗る様子が写っており、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
