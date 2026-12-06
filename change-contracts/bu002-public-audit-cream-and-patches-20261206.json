@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "保湿クリームの比較に混在した乳液と、同製品の個数違いで重複したニキビパッチを各1点差し替える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.cetaphil.jp/products/moisturizingcream/3499320012637A.html",
+    "https://www.cosrx.com/products/acne-pimple-master-patch"
+  ],
+  "allowed_paths": [
+    "article/beauty/acne-spot-patches-6-picks.html",
+    "article/beauty/seasonal-moisturizing-creams-6.html",
+    "json/articles.json",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-cream-and-patches-20261206.json",
+    "tests/test_public_audit_cream_and_patches_20261206.py"
+  ],
+  "preserved_rules": [
+    "URL、各6枠、元の公開日時、他5商品、通常仕様を維持。CEO承認以前は公開しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_cream_and_patches_20261206.py"
+  ]
+}
