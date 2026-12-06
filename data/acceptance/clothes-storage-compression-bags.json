@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "188f3010a702bdd4308c059b6991ee497bcf5c948f9609edaf2bd50ae27191a2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19440,
+    "member_binding_revision": 4,
+    "output_tokens": 1301,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 367,
+    "reused_product_qa": true,
+    "session_id": "01a24bb7-18c1-7c43-bce1-c2491675a613",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7749582309196908549e0b95f9ad690f9698b2a6a6d8d737af3f42516e3b9b89",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "提供された商品名「アマゾンベーシック掃除機衣類圧縮バッグ、掃除機不要、ハンドポンプ付属」から、手動ポンプ付きの衣類圧縮袋として紹介できる。レビュー数164960件は提供データ上の値。詳細仕様と防カビ性能は未確認。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "検証済みの商品掲載抜粋（https://www.amazon.co.jp/dp/B0FG2CCD2N）に「コードレス充電式ポンプ×1」「3つのサイズの圧縮袋」とあり、ポンプ付きセットとして紹介できる。レビュー数3380件は提供データ上の値。吸引力や圧縮率の宣伝値は推薦根拠に用いない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mixed_sizes",
+            "quote": "Set of 2 sizes of medium and large sizes that can be used according to your clothes."
+          }
+        ],
+        "reason": "検証済みの商品掲載抜粋（https://www.amazon.co.jp/dp/B00J89GKBC）に「Set of 2 sizes of medium and large sizes that can be used according to your clothes」とあり、衣類に応じてM・Lを使い分けるセットとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mixed_sizes",
+            "quote": "迷わず旅セット （M5枚/L5枚/XL2枚）"
+          }
+        ],
+        "reason": "検証済みの商品掲載タイトル（https://www.amazon.co.jp/dp/B0DJD38BK9）に「迷わず旅セット （M5枚/L5枚/XL2枚）」とあり、複数サイズの衣類圧縮袋セットとして紹介できる。本文抜粋はXLの寸法を示していないため、寸法は主張しない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "manual_compression",
+            "quote": "TripLux くるピタ圧縮パック 圧縮袋 【巻くだけらくらく衣類圧縮】"
+          }
+        ],
+        "reason": "提供された商品名「TripLux くるピタ圧縮パック」「巻くだけらくらく衣類圧縮」から、手で巻く衣類圧縮袋として紹介できる。圧縮性能や耐久性は未確認。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "manual_compression",
+            "quote": "LIXIA 座るだけ5秒圧縮 圧縮袋 旅行"
+          }
+        ],
+        "reason": "提供された商品名「LIXIA 座るだけ5秒圧縮 圧縮袋 旅行」から、ポンプを使わず体重をかけて圧縮する衣類用の袋として紹介できる。「5秒」やシワ軽減の性能は未検証として扱う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事のないEvidence-only審査。6件はいずれも衣類圧縮袋またはそのセットとして識別でき、指定された3つの紹介切り口に各2件が合う。異なる商品であることを否定する積極的な証拠はない。掲載文中の圧縮率、耐久性、防臭性などの性能表示は、この判定によって検証済みとはならない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
