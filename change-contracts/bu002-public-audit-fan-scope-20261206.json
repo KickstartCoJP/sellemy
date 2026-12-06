@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "サーキュレーターを含む6商品を扇風機6機種と記載していた記事で、表題と導入を実態に揃える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/circulator/basic-form/compact-circulator-h-type/"
+  ],
+  "allowed_paths": [
+    "article/gadget/summer-comfort-fan-selection.html",
+    "json/articles.json",
+    "tests/test_public_audit_fan_scope_20261206.py",
+    "change-contracts/bu002-public-audit-fan-scope-20261206.json"
+  ],
+  "preserved_rules": [
+    "URL・掲載商品6点・リンク・公開日・通常仕様は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_fan_scope_20261206.py"
+  ]
+}
