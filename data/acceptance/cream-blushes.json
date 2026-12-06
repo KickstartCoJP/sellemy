@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ac477b3b60eb2b0bc3ce4e396cbb80a68f832306b32565eabf6f04d91928d8e1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19380,
+    "member_binding_revision": 4,
+    "output_tokens": 1083,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 232,
+    "reused_product_qa": true,
+    "session_id": "01a24b58-3668-73e0-99ff-f81b185c1230",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2563388cdd8790d1924da2706a8150500eed64b84c5e46acf1e1980537fd1969",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SHEGLAM (シーグラム)カラーブルーム リキッドチーク"
+          }
+        ],
+        "reason": "掲載名は「SHEGLAM (シーグラム)カラーブルーム リキッドチーク」、掲載情報には「商品の形状 クリーム」とある。クリームチークの記事で紹介できる独立した商品。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "キャンメイク クリームチーク【05スウィートアプリコット/1サイズ】"
+          }
+        ],
+        "reason": "掲載名「キャンメイク クリームチーク【05スウィートアプリコット/1サイズ】」から商品と色を識別でき、テーマに合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick",
+            "quote": "商品の形状 スティック"
+          }
+        ],
+        "reason": "掲載名は「Buttery Bliss Blush チークスティック」、掲載情報にも「商品の形状 スティック」とある。p1とは異なる商品系列として紹介できる。掲載タイトルの「Rose Ritual」と本文の「Hush Hush」が食い違うため、色名は確定できない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick",
+            "quote": "1本で頬・目もと・唇をさっと彩るマルチスティックです。"
+          }
+        ],
+        "reason": "掲載名「FASIO(ファシオ) マルチフェイス スティック 03 Ms. Pink 4g」と、頬にも使える旨の掲載情報から、スティック形状のチークとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "balm",
+            "quote": "商品の形状 バーム"
+          }
+        ],
+        "reason": "掲載名「ちふれ（CHIFURE）リップ＆チーク バーム RD10」と「商品の形状 バーム」から、頬にも使えるバームとして識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "balm",
+            "quote": "商品の形状 バーム"
+          }
+        ],
+        "reason": "掲載名「ミルフィー ジューシーグロウバーム チーク 03 アプリコットシロップ」と「商品の形状 バーム」から、チーク用バームとして識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は商品名と掲載情報からそれぞれ識別でき、チークとしてテーマに適合する。各商品を指定された3つの切り口に2商品ずつ紹介できる。p1とp3は同じブランドだが、掲載名はそれぞれ「カラーブルーム リキッドチーク」と「Buttery Bliss Blush チークスティック」であり、同一商品の色違いなどを示す証拠はない。p3の色名は掲載タイトルと本文で食い違うため、色名を使う際は別途確認が必要。記事は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
