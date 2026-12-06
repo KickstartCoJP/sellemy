@@ -1,0 +1,30 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "空気清浄機から車載専用品を除き、電動空気入れ・せいろの購入先で選ばれる正確な商品仕様を明記。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://vesync.jp/products/levoit-airpurifier-core-300",
+    "https://www.tk-kijima.co.jp/parts/s_airpump_jp02.html",
+    "https://www.tk-kijima.co.jp/manual/302/302-324.pdf",
+    "https://www.amazon.co.jp/dp/B0G65576DL"
+  ],
+  "allowed_paths": [
+    "article/gadget/air-purifiers-top-6.html",
+    "article/gadget/electric-tire-inflators-6-picks.html",
+    "article/dailygoods/bamboo-steamers-6-picks.html",
+    "json/articles.json",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-three-product-identity-20261206.json",
+    "tests/test_public_audit_three_product_identity_20261206.py"
+  ],
+  "preserved_rules": [
+    "各6枠、URL、公開日時、通常仕様を維持。CEO承認前に本番へ反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_three_product_identity_20261206.py"
+  ]
+}
