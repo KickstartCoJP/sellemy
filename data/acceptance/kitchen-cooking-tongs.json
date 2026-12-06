@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7961de3a365bda0fa0b70db18c89c0c5e0aa2f414f89b007e3de517273c54089",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18212,
+    "member_binding_revision": 4,
+    "output_tokens": 1125,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 286,
+    "reused_product_qa": true,
+    "session_id": "01a24ba6-fb7f-7d81-94a6-d8afde02c9e1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1513a6188af9c59891e080d58a604ac33a7939a11825dffee8a38997aafe2eeb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「OXO オクソー ナイロン ヘッド ロック トング 小」で調理用トングとして識別できる。人気・定番の枠には提示された評価件数も整合する。追加仕様は未確認として扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「トーダイ トング ステンレス製 日本製 焼肉トング 焼肉 パスタ 料理 083372」で調理用トングとして識別できる。人気・定番の枠には提示された評価件数も整合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "chopstick_style",
+            "quote": "Yamazaki 5196 Silicone Vegetable Chopsticks, Tongs, Black"
+          }
+        ],
+        "reason": "確認済みの掲載情報は「Yamazaki 5196 Silicone Vegetable Chopsticks, Tongs」と記載し、菜箸型の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "chopstick_style",
+            "quote": "先端部は菜ばしのように細いので小回りが利き、食材をしっかりつかめます。"
+          }
+        ],
+        "reason": "確認済みの掲載情報は「下村企販 菜箸トング 全長24cm」と記載し、細い先端についても明示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pasta_serving",
+            "quote": "Perfect for serving pasta and salad! Nylon tongs Elevated tip to prevent contact with the floor"
+          }
+        ],
+        "reason": "確認済みの掲載情報はサーモスの型番KT-T001 BKのナイロントングと識別し、パスタの取り分け用途を明示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pasta_serving",
+            "quote": "Yamazaki 1776 Silicone Cooking Tongs, Black, W3.9 x D1.9 x H11.4 inches (W10 x D4.7 x H29 cm), Tower, Dishwasher-safe, Floating Tip, Spoon Tongs, Pasta Tongs"
+          }
+        ],
+        "reason": "確認済みの掲載情報は山崎実業の型番1776を「Spoon Tongs, Pasta Tongs」と記載し、パスタの取り分けの切り口に合う。型番5196のp3とは掲載上の商品形態が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも調理用トングで、人気・定番、菜箸型、パスタの取り分けという指定の切り口に沿って紹介できる。p3とp6は同じブランドだが、掲載情報上は型番5196の菜箸トングと型番1776の調理・パスタトングであり、同一商品の色違いなどを示す根拠はない。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
