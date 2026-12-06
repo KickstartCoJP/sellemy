@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T09:32:33.777480+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1cd70fad4464f95b42362e19fa3ec6b1bb3ef4870f4dee86fb94acc0685dfeb2",
+  "member_binding_revision": 98,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 35.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T17-51-04-01a24a8c-b0c0-7051-98fe-e325d64091e9.jsonl",
+      "used_percent": 65.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 35.0,
+    "roll": 41,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T09:32:33.778500+00:00",
+  "summary": "家庭の台所でシリコンマットの上に生地をのばす場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a24a8c-b0c0-7051-98fe-e325d64091e9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82304,
+    "input_tokens": 87990,
+    "output_tokens": 814,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 88804,
+    "uncached_input_tokens": 5686
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen preparation",
+  "visual_qa": {
+    "image_sha256": "1cd70fad4464f95b42362e19fa3ec6b1bb3ef4870f4dee86fb94acc0685dfeb2",
+    "model": "gpt-6-sol",
+    "reason": "シリコン製マットの上で生地をのばしており、手や腕、道具に明らかな異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
