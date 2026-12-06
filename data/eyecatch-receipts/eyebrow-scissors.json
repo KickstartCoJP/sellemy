@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T06:46:20.248855+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "bf78cd53bb95796fb3f116b9b8c8a1ff556b4f0a14d356d917f8900bd6cec0bb",
+  "member_binding_revision": 96,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 42.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T14-53-36-01a249ea-361e-7592-9970-ebcc6d3056fb.jsonl",
+      "used_percent": 58.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 42.0,
+    "roll": 96,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T06:46:20.250077+00:00",
+  "summary": "鏡の前で眉をクシで整え、眉毛用はさみを当てる直前の場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a249ea-361e-7592-9970-ebcc6d3056fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 105088,
+    "input_tokens": 110781,
+    "output_tokens": 922,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 111703,
+    "uncached_input_tokens": 5693
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom vanity grooming",
+  "visual_qa": {
+    "image_sha256": "bf78cd53bb95796fb3f116b9b8c8a1ff556b4f0a14d356d917f8900bd6cec0bb",
+    "model": "gpt-6-sol",
+    "reason": "眉毛用のクシとはさみを鏡の前で使っており、手指や道具に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
