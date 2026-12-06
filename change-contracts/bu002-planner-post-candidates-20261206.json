@@ -1,0 +1,28 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PLANNER-POST-CANDIDATES-20261206",
+  "instruction_ref": "CEO direct 2026-12-06: 商品選定後にPlannerが切り口を考える仕様にしただろ？ 正本通りに改修しろ。",
+  "instruction": "Replace the fixed facet shortlist with the existing Planner invocation after candidate collection. Preserve popularity benchmark, feature-first/price/standard fallback, same product evidence and independent checks. Do not alter existing published/accepted artifacts.",
+  "implementer": "sellemy-ops direct staging, no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-planner-post-candidates-20261206.json",
+    "pipeline/candidate_first.py",
+    "pipeline/planning_runtime.py",
+    "tests/test_candidate_first_20261201.py",
+    "tests/test_fresh_review_count_20261205.py"
+  ],
+  "preserved_rules": [
+    "Existing collection limit, review-count policy, fixed popular benchmark, three pairs or standard six, verified price comparison, safety, independent Product/Writer/Claim/Editorial QA and CEO review/publish unchanged.",
+    "Existing accepted/published evidence remains valid; no job reset, new queue, new provider route, runtime or other BU change.",
+    "Only existing Planner determines new feature axes; legacy fixed facet definitions verify historical evidence only."
+  ],
+  "acceptance_tests": [
+    "tests/test_candidate_first_20261201.py",
+    "tests/test_fresh_review_count_20261205.py"
+  ]
+}

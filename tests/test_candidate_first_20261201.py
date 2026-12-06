@@ -28,6 +28,28 @@ def evidence(topic,selected,selection):
 def dedupe(rows):
     return (list({r['asin']: r for r in rows}.values()), [])
 
+def grouped(rows, mode='features', ids=('soft_brush','firm_brush'), labels=('柔らかいブラシ','硬いブラシ'), indexes=((2,3),(4,5))):
+    groups=[]
+    for axis,label,indices in zip(ids,labels,indexes):
+        entries=[]
+        for i in indices:
+            row=rows[i]
+            source=row['sources'][0]
+            entries.append({'asin':row['asin'],'source_url':source['url'] if mode=='features' else '',
+                            'quote':source['excerpt'] if mode=='features' else ''})
+        groups.append({'id':axis,'label':label,'products':entries})
+    return {'mode':mode,'groups':groups}
+
+def planned_materialize(rows, plan):
+    with patch('planning_runtime.plan_candidate_groups',return_value=(plan,{'source':'test'})) as planner:
+        result=materialize(TOPIC,rows)
+    planner.assert_called_once()
+    assert planner.call_args.args[1]==rows
+    return result
+
+STANDARD={'mode':'standard','groups':[]}
+
+
 class CandidateFirstTest(unittest.TestCase):
     def test_pool_is_broad_then_capped_instead_of_ten_per_axis(self):
         search=Mock(side_effect=[[product(i) for i in range(18)],
@@ -38,33 +60,93 @@ class CandidateFirstTest(unittest.TestCase):
         self.assertEqual([q['query'] for q in trace['attempts']],['フライパン','調理用パン'])
         self.assertEqual(search.call_count,2)
     def test_compare_real_features_before_price(self):
-        rows=[product(i,('Removable handle' if i in (3,4) else 'Fixed handle' if i in (5,6) else ''),100*i) for i in range(1,10)]
-        topic,selected,selection=materialize(TOPIC,rows)
+        rows=[product(i,('柔らかい毛' if i in (3,4) else '硬い毛' if i in (5,6) else ''),100*i) for i in range(1,10)]
+        plan=grouped(rows)
+        topic,selected,selection=planned_materialize(rows,plan)
         self.assertEqual(selection['grouping_mode'],'features')
-        self.assertEqual([g['id'] for g in topic['comparison_axes']],['popular','handle_detachable','fixed_handle'])
+        self.assertEqual(selection['planner_grouping_version'],1)
+        self.assertEqual([g['id'] for g in topic['comparison_axes']],['popular','soft_brush','firm_brush'])
         self.assertEqual([len(g['products']) for g in selection['axes']],[2,2,2])
         for group in selection['axes'][1:]:
             for p in group['products']:
                 self.assertEqual(p['anchor']['quote'],rows[int(p['asin'][1:])-1]['sources'][0]['excerpt'])
         self.assertEqual(len(selected),6)
+        validate_evidence(evidence(topic,selected,selection))
+
     def test_price_path_only_from_live_observations(self):
-        rows=[product(i,'小型。デスク下に便利と広告しています。',100*i) for i in range(1,11)]
-        topic,selected,selection=materialize(TOPIC,rows)
+        rows=[product(i,'小型。',100*i) for i in range(1,11)]
+        plan=grouped(rows,mode='price',ids=('price_lower','price_higher'),labels=('価格を抑える','予算に余裕がある'),indexes=((2,3),(8,9)))
+        topic,selected,selection=planned_materialize(rows,plan)
         self.assertEqual(selection['grouping_mode'],'price')
         self.assertEqual([g['id'] for g in topic['comparison_axes']],['popular','price_lower','price_higher'])
-        ev=evidence(topic,selected,selection)
-        validate_evidence(ev)
+        validate_evidence(evidence(topic,selected,selection))
         self.assertEqual([r['observed_price'] for r in selected[2:]],[300,400,900,1000])
         for r in rows: r['candidate_price_source']='cache'
-        self.assertEqual(materialize(TOPIC,rows)[2]['grouping_mode'],'standard')
-    def test_unverified_quote_or_safety_claim_does_not_become_group(self):
-        rows=[product(i,'Cordless' if i<=5 else 'Corded; 室内なら机下に安全',None,False) for i in range(1,11)]
-        topic,selected,selection=materialize(TOPIC,rows)
+        with self.assertRaises(ValueError):
+            planned_materialize(rows,plan)
+        self.assertEqual(planned_materialize(rows,STANDARD)[2]['grouping_mode'],'standard')
+
+    def test_unverified_quote_does_not_become_group(self):
+        rows=[product(i,'Cordless' if i<=5 else 'Corded',None,False) for i in range(1,11)]
+        with self.assertRaises(ValueError):
+            planned_materialize(rows,grouped(rows))
+        topic,selected,selection=planned_materialize(rows,STANDARD)
         self.assertEqual(selection['grouping_mode'],'standard')
         self.assertEqual([a['id'] for a in topic['comparison_axes']],['popular'])
         self.assertEqual(len(selected),6)
+
+    def test_planner_is_called_with_complete_pool_and_existing_route(self):
+        from planning_runtime import plan_candidate_groups
+        rows=[product(i,'soft hair' if i in (3,4) else 'firm hair') for i in range(1,11)]
+        plan=grouped(rows)
+        with patch('planning_runtime.route',return_value=({'candidates':[plan]},{'route_selected':'codex'})) as route:
+            topic,six,selection=materialize(TOPIC,rows)
+        route.assert_called_once()
+        stage,schema,prompt,local=route.call_args.args
+        self.assertEqual(stage,'planner')
+        for row in rows:
+            self.assertIn(row['asin'],prompt)
+            self.assertIn(row['sources'][0]['url'],prompt)
+        self.assertEqual(topic['_grouping_provider_metadata']['route_selected'],'codex')
+        self.assertEqual(selection['grouping_mode'],'features')
+
+    def test_observed_titles_support_groups_without_detail_page_excerpt(self):
+        rows=[product(i,price=100*i) for i in range(1,9)]
+        for row in rows:
+            row['sources']=[]
+        for idx in (2,3):
+            rows[idx]['amazon_title']+=' ダイヤル操作'
+        for idx in (4,5):
+            rows[idx]['amazon_title']+=' テンキー操作'
+        plan={'mode':'features','groups':[]}
+        for axis,label,indexes in [('dial','ダイヤル操作',(2,3)),('numeric_keys','テンキー操作',(4,5))]:
+            plan['groups'].append({'id':axis,'label':label,'products':[
+                {'asin':rows[i]['asin'],'source_url':'https://www.amazon.co.jp/dp/'+rows[i]['asin'],'quote':label}
+                for i in indexes]})
+        topic,six,selection=planned_materialize(rows,plan)
+        self.assertEqual(selection['grouping_mode'],'features')
+        validate_evidence(evidence(topic,six,selection))
+        plan['groups'][0]['products'][0]['source_url']='https://www.amazon.co.jp/dp/'+rows[3]['asin']
+        with self.assertRaises(ValueError):
+            planned_materialize(rows,plan)
+
+    def test_duplicate_or_unknown_planner_assignment_rejected(self):
+        rows=[product(i,'毛の硬さ') for i in range(1,9)]
+        for bad_asin in (rows[0]['asin'],rows[2]['asin'],'B000009999'):
+            plan=grouped(rows)
+            plan['groups'][1]['products'][0]['asin']=bad_asin
+            with self.assertRaises(ValueError):
+                planned_materialize(rows,plan)
+
+    def test_historical_feature_receipt_still_validates(self):
+        rows=[product(i,'Removable handle' if i in (3,4) else 'Fixed handle' if i in (5,6) else '') for i in range(1,9)]
+        plan=grouped(rows,ids=('handle_detachable','fixed_handle'),labels=('取っ手を外せるタイプ','取っ手が固定されたタイプ'))
+        topic,six,selection=planned_materialize(rows,plan)
+        selection.pop('planner_grouping_version')
+        validate_evidence(evidence(topic,six,selection))
+
     def test_flat_receives_six_distinct_refs_in_one_article_group(self):
-        topic,six,selection=materialize(TOPIC,[product(i) for i in range(1,9)])
+        topic,six,selection=planned_materialize([product(i) for i in range(1,9)],STANDARD)
         p=valid_payload()
         p['slug']=topic['slug']; p['category']=topic['category']
         p['comparison_groups']=[{'id':'popular','title':'定番の道具','angle':'毎日の手入れに使う道具です。',
@@ -80,7 +162,7 @@ class CandidateFirstTest(unittest.TestCase):
         with self.assertRaises(PayloadValidationError):match_refs(three,ev)
     def test_feature_anchor_tamper_rejected(self):
         rows=[product(i,'Removable handle' if i in (3,4) else 'Fixed handle' if i in (5,6) else '') for i in range(1,9)]
-        topic,six,selection=materialize(TOPIC,rows)
+        topic,six,selection=planned_materialize(rows,grouped(rows))
         ev=evidence(topic,six,selection)
         ev['selection']['axes'][1]['products'][0]['anchor']['quote']='made up'
         with self.assertRaises(PayloadValidationError):validate_evidence(ev)
@@ -106,11 +188,14 @@ class CandidateFirstTest(unittest.TestCase):
         from growth_role_business import _select_candidate_first_topic
         rows=[product(i) for i in range(1,10)]
         with patch('candidate_first.collect',return_value=(rows,{'complete':True})), \
+             patch('planning_runtime.plan_candidate_groups',return_value=(STANDARD,{'source':'test'})) as planner, \
              patch('safety_recall.unsafe_products',return_value=([], {})) as safety, \
              patch('growth_role_business.independent_review',return_value={'receipt':'checked'}) as review, \
              patch('growth_role_business.receipt_issues',return_value=[]):
             topic,six,probes=_select_candidate_first_topic(TOPIC,{},cache_only=True)
         self.assertEqual(len(six),6)
+        planner.assert_called_once()
+        self.assertEqual(planner.call_args.args[1],rows)
         self.assertEqual(len(safety.call_args.args[0]),6)
         self.assertEqual([p['asin'] for p in review.call_args.args[0]['products']],[p['asin'] for p in six])
         self.assertEqual(topic['_product_acceptance'],{'receipt':'checked'})
