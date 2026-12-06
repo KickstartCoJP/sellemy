@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "VRヘッドセット記事で、付属品だけが違う同一Quest 3Sの二重掲載を別機種へ差し替え、比較文の内部番号を取り除く。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.picoxr.com/jp/products/pico4-ultra/specs",
+    "https://www.amazon.co.jp/dp/B0D9K3KLF4"
+  ],
+  "allowed_paths": [
+    "article/gadget/vr-headsets-6-picks.html",
+    "json/products.json",
+    "tests/test_public_audit_vr_headset_20261206.py",
+    "change-contracts/bu002-public-audit-vr-headset-20261206.json"
+  ],
+  "preserved_rules": [
+    "他5商品・URL・公開日・通常仕様は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_vr_headset_20261206.py"
+  ]
+}
