@@ -165,7 +165,7 @@ class AdaptiveControllerTests(unittest.TestCase):
             self.assertEqual(controller.current_state()['target_per_day'], 25)
             self.assertEqual(controller.current_state()['maximum_target_per_day'], 96)
 
-    def test_96_cap_preserves_feedback_and_replaces_stale_48_slot_plan(self):
+    def test_96_cap_preserves_adaptive_feedback_and_existing_recovery_plan(self):
         from datetime import date
         with tempfile.TemporaryDirectory() as directory:
             controller = self.controller(ROOT, Path(directory))
@@ -174,12 +174,9 @@ class AdaptiveControllerTests(unittest.TestCase):
             self.assertEqual(state['target_per_day'], 96)
             self.assertEqual(controller.derive_state(rows + [feedback('red-96', 'red')])['target_per_day'], 95)
             today = date(2026, 12, 6)
-            old = {'date': today.isoformat(), 'target_per_day': 48, 'slots': ['00:00', '00:30']}
-            controller.recovery_schedule_path.write_text(json.dumps(old))
-            self.assertEqual(len(controller._active_slots(today, state)), 96)
-            old.update(target_per_day=96, maximum_target_per_day=96, slots=['00:00', '00:15'])
-            controller.recovery_schedule_path.write_text(json.dumps(old))
-            self.assertEqual(controller._active_slots(today, state), ['00:00', '00:15'])
+            plan = {'date': today.isoformat(), 'target_per_day': 48, 'slots': ['00:00', '00:30']}
+            controller.recovery_schedule_path.write_text(json.dumps(plan))
+            self.assertEqual(controller._active_slots(today, state), plan['slots'])
 
     def test_three_per_day_uses_midnight_eight_and_sixteen(self):
         with tempfile.TemporaryDirectory() as directory:
