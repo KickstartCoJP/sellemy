@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "唇ケアの記事タイトル・比較見出しを内容に合わせ、過去版の商品一覧残行5件のみを除く。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.canmake.com/item/category/cat04_03/",
+    "f7695746 first replacement history"
+  ],
+  "allowed_paths": [
+    "article/beauty/autumn-lip-balms-6-picks.html",
+    "json/articles.json",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-lip-20261206.json",
+    "tests/test_public_audit_lip_20261206.py"
+  ],
+  "preserved_rules": [
+    "記事の6掲載商品とURLおよびスクラブ記事側の共有商品は維持。ASINの重複登録を増やさない。",
+    "通常仕様は変更しない。CEO承認前に本番は変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_lip_20261206.py"
+  ]
+}
