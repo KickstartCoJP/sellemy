@@ -51,12 +51,12 @@ class ScheduledRouteTests(unittest.TestCase):
         self.assertEqual(plist['ProgramArguments'][-1], '/Users/kickstart/sellemy-prod-growth-20261016/ops/run-growth.sh')
         self.assertEqual(plist['StartInterval'], 60)
 
-    def test_minute_scheduler_and_algorithmic_24_per_day_cap(self):
+    def test_minute_scheduler_and_algorithmic_96_per_day_cap(self):
         plist = (ROOT / 'ops' / 'com.kickstart.sellemy-growth.plist').read_text(encoding='utf-8')
         self.assertIn('<key>StartInterval</key><integer>60</integer>', plist)
         self.assertNotIn('<key>StartCalendarInterval</key>', plist)
         config = json.loads((ROOT / 'config' / 'adaptive_publish.json').read_text(encoding='utf-8'))
-        self.assertEqual(config['maximum_target_per_day'], 48)
+        self.assertEqual(config['maximum_target_per_day'], 96)
         self.assertEqual(config['heartbeat_minute'], 0)
         self.assertEqual(config['slot_anchor_hour'], 0)
         self.assertNotIn('publish_slots_by_target', config)

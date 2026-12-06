@@ -117,15 +117,16 @@ class AdaptiveControllerTests(unittest.TestCase):
             self.assertEqual(len(controller.feedback()), 1)
 
 
-    def test_algorithmic_slots_cover_every_target_from_one_to_48(self):
+    def test_algorithmic_slots_cover_every_target_from_one_to_96(self):
         config = load_config(ROOT / 'config' / 'adaptive_publish.json')
-        for target in range(1, 49):
+        for target in range(1, 97):
             slots = publish_slots_for_target(config, target)
             self.assertEqual(len(slots), target)
             self.assertEqual(len(set(slots)), target)
         self.assertEqual(publish_slots_for_target(config, 2), ['00:00', '12:00'])
         self.assertEqual(publish_slots_for_target(config, 3), ['00:00', '08:00', '16:00'])
         self.assertEqual(len(publish_slots_for_target(config, 48)), 48)
+        self.assertEqual(publish_slots_for_target(config, 96), [f'{h:02d}:{m:02d}' for h in range(24) for m in (0, 15, 30, 45)])
 
     def test_twelve_per_day_is_two_hour_spacing_and_24_is_hourly(self):
         config = load_config(ROOT / 'config' / 'adaptive_publish.json')
@@ -141,7 +142,7 @@ class AdaptiveControllerTests(unittest.TestCase):
                 controller.record_feedback(feedback(f'green-cap-{index}', 'green'))
             state = controller.current_state()
             self.assertEqual(state['target_per_day'], 24)
-            self.assertEqual(state['maximum_target_per_day'], 48)
+            self.assertEqual(state['maximum_target_per_day'], 96)
 
 
     def test_target_seed_preserves_current_target_when_cap_is_raised(self):
@@ -162,7 +163,23 @@ class AdaptiveControllerTests(unittest.TestCase):
             for index in range(3):
                 controller.record_feedback(feedback(f'post-seed-{index}', 'green'))
             self.assertEqual(controller.current_state()['target_per_day'], 25)
-            self.assertEqual(controller.current_state()['maximum_target_per_day'], 48)
+            self.assertEqual(controller.current_state()['maximum_target_per_day'], 96)
+
+    def test_96_cap_preserves_feedback_and_replaces_stale_48_slot_plan(self):
+        from datetime import date
+        with tempfile.TemporaryDirectory() as directory:
+            controller = self.controller(ROOT, Path(directory))
+            rows = [feedback(f'green-96-{i}', 'green') for i in range(100)]
+            state = controller.derive_state(rows)
+            self.assertEqual(state['target_per_day'], 96)
+            self.assertEqual(controller.derive_state(rows + [feedback('red-96', 'red')])['target_per_day'], 95)
+            today = date(2026, 12, 6)
+            old = {'date': today.isoformat(), 'target_per_day': 48, 'slots': ['00:00', '00:30']}
+            controller.recovery_schedule_path.write_text(json.dumps(old))
+            self.assertEqual(len(controller._active_slots(today, state)), 96)
+            old.update(target_per_day=96, maximum_target_per_day=96, slots=['00:00', '00:15'])
+            controller.recovery_schedule_path.write_text(json.dumps(old))
+            self.assertEqual(controller._active_slots(today, state), ['00:00', '00:15'])
 
     def test_three_per_day_uses_midnight_eight_and_sixteen(self):
         with tempfile.TemporaryDirectory() as directory:
