@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T08:52:00.670539+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7c748b2139b60d2193b36916617017ab28ae45643f5fd800db926173e9275e43",
+  "member_binding_revision": 98,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 36.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T16-43-05-01a24a4e-6ea6-7c63-8510-ca02385ac224.jsonl",
+      "used_percent": 64.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 36.0,
+    "roll": 47,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-06T08:52:00.671956+00:00",
+  "summary": "浴室の排水口にヘアキャッチャーを合わせる生活場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a24a8c-b0c0-7051-98fe-e325d64091e9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 75776,
+    "input_tokens": 82415,
+    "output_tokens": 1141,
+    "reasoning_output_tokens": 87,
+    "total_tokens": 83556,
+    "uncached_input_tokens": 6639
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "7c748b2139b60d2193b36916617017ab28ae45643f5fd800db926173e9275e43",
+    "model": "gpt-6-sol",
+    "reason": "浴室の排水口にヘアキャッチャーを置く場面で、見えている手や排水口の形状に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
