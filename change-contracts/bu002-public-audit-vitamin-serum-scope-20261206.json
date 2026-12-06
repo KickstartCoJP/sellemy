@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "公開全記事の検査で確認したビタミンC美容液の化粧水混入、ビタミンE美容液の剤型誤記を修正。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/beauty/vitamin-c-serums.html",
+    "article/beauty/best-vitamin-e-serums-for-summer.html",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-vitamin-serum-scope-20261206.json",
+    "tests/test_public_audit_vitamin_serum_scope_20261206.py"
+  ],
+  "preserved_rules": [
+    "元URL、公開日、他の商品、通常運用は変更しない。",
+    "CEO承認まで本番を変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_vitamin_serum_scope_20261206.py"
+  ]
+}
