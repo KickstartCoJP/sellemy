@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "冷感タオル比較で同一商品の包装数違いを別商品として掲載していたため別メーカー品に差し替え、予防効果の断定を取り除く。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.hakugen-earth.co.jp/topics/docs/IS_CoolTowel10P.pdf",
+    "https://www.amazon.co.jp/dp/B0GQGQ41G4"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/cool-towels-for-summer-6-picks.html",
+    "json/products.json",
+    "tests/test_public_audit_cool_towel_20261206.py",
+    "change-contracts/bu002-public-audit-cool-towel-20261206.json"
+  ],
+  "preserved_rules": [
+    "他5商品・URL・公開日・通常仕様は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_cool_towel_20261206.py"
+  ]
+}
