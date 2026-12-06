@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "同処方・容量違いのうがい薬1点を柑橘風味の食品に変更し、指定医薬部外品の有効成分と使用目的に関する誤表現をメーカー表示に揃える。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://www.catalog-taisho.com/category/02/005/05656/",
+    "https://www.uha-mikakuto.co.jp/catalog/nodo/no64.html",
+    "https://www.amazon.co.jp/dp/B0BKFJZ2MX",
+    "https://www.kenei-pharm.com/general/products/のどスッキリうがい薬cp　ピーチ味/"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/throat-lozenges-gargle-6-picks.html",
+    "json/products.json",
+    "tests/test_public_audit_gargle_20261206.py",
+    "change-contracts/bu002-public-audit-gargle-20261206.json"
+  ],
+  "preserved_rules": [
+    "その他5商品の選定、URL、公開日、通常運用は不変。CEO承認前は本番変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_gargle_20261206.py"
+  ]
+}
