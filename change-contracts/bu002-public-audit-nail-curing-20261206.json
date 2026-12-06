@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "硬化ランプが必要なジェルシールを「貼るだけ」と説明しない。色柄違いを独立機能として扱わず、比較試験未確認の持続・安全の優位表現を除く。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://ohora.co.jp/pages/lp02",
+    "https://www.dannitoni.com/pages/how-to-use"
+  ],
+  "allowed_paths": [
+    "article/beauty/press-on-nail-stickers-6-picks.html",
+    "json/articles.json",
+    "tests/test_public_audit_nail_curing_20261206.py",
+    "change-contracts/bu002-public-audit-nail-curing-20261206.json"
+  ],
+  "preserved_rules": [
+    "掲載6点、順序、画像、リンク、公開日、通常運用は変えない。同一シリーズの差し替え候補は別途判断。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_nail_curing_20261206.py"
+  ]
+}
