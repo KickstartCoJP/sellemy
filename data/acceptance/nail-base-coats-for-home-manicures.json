@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d98931de91ed0744c5e341076c903ee9fed5945e0dccab33c1ba486187e165eb",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20230,
+    "member_binding_revision": 4,
+    "output_tokens": 1088,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 275,
+    "reused_product_qa": true,
+    "session_id": "01a248fa-f98f-7b72-ac24-1d3609e759ed",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a82e2e61101da492db8099a6305bfdc66f96e5dce9c8c4f739cca6726e7c1d36",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ナチュラルネイルベースコート NTT10"
+          }
+        ],
+        "reason": "The verified listing identifies OPI Natural Nail Base Coat NTT10 as a base coat. Its 15 mL listing and 15,822 reviews support a concise introduction in the popular group; performance claims in the listing would need separate claim review.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ベースコート、トップコート、爪保護剤の3つが一つになった"
+          }
+        ],
+        "reason": "The verified listing identifies OPI Start to Finish α NTT70 as a three-in-one product that includes a base coat. Its stated functions distinguish it from p1, and its 4,249 reviews support placement in the popular group.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies CANMAKE Colorful Nails NNH Nail Hardener and specifies its type as a base product. Its observed price of ¥396 supports the lower-price group among these candidates.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_lower",
+            "quote": "内容: ベースコート 10ml 1枚+トップコート 10ml 1枚。"
+          }
+        ],
+        "reason": "The verified listing identifies a modelones gel base-and-top-coat set; the excerpt states that it contains a 10 mL base coat and a 10 mL top coat. Its observed price of ¥679 supports the lower-price group. Gel curing requirements would need to be conveyed accurately in any article.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "一度塗りでベースコートとして、重ね塗りする事でポリッシュの様な発色に。"
+          }
+        ],
+        "reason": "The verified listing identifies uka Color Base Coat 2/0 in blood-pink. The excerpt states that one coat can serve as a base coat. Its observed price of ¥2,200 supports the higher-price group among these candidates.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "price_higher",
+            "quote": "【セット内容】プレミアム ノンサンディングベースジェル 12g / プレミアム ノンワイプトップジェル 12g"
+          }
+        ],
+        "reason": "The verified listing identifies a SEED RESIN base-gel and top-gel set, distinct from p4 by brand and named product. Its observed price of ¥2,926 supports the higher-price group. The listing states that the set is for UV/LED light use.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. The six listing titles identify distinct base-coat products or sets containing a base coat. Each fits its assigned group: p1 and p2 have substantial review counts, while the observed prices place p3 and p4 below p5 and p6 among the selected candidates. The supplied excerpts support concise, product-specific introductions. No affirmative duplicate or topic-mismatch evidence appears. No article was supplied, so article-only fields are false.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
