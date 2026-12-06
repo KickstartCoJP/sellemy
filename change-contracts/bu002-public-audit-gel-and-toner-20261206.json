@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_e0be301d989881918eba5c9f545022b2",
+  "instruction": "ジェル比較に混入したクリーム、化粧水比較に混入した化粧水・乳液2点組を正しい単一商品枠に修正。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/beauty/all-in-one-gel-6-picks.html",
+    "article/beauty/autumn-facial-toners-6-picks.html",
+    "json/articles.json",
+    "json/products.json",
+    "change-contracts/bu002-public-audit-gel-and-toner-20261206.json",
+    "tests/test_public_audit_gel_and_toner_20261206.py"
+  ],
+  "preserved_rules": [
+    "元URL、公開日、比較枠数、他5確定商品、通常運用を保持する。",
+    "正式承認前は本番を変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_audit_gel_and_toner_20261206.py"
+  ]
+}
