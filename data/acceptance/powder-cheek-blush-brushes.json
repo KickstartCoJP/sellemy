@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8dd3ef520e7786e9ab76ba4c65d9bcea221b3f1cb4d0c645886b28999ce344df",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17659,
+    "member_binding_revision": 4,
+    "output_tokens": 1338,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 388,
+    "reused_product_qa": true,
+    "session_id": "01a249fd-d67b-7531-847e-e0a3a3339d58",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d1a30b47a039f3572586018ea6e6ca2c30239909df2b9909ac45cbf9b3739691",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.2; review_count: 4304"
+          }
+        ],
+        "reason": "商品名に「DUcare メイクブラシ 9本セット」「アイシャドウブラシ フェイスブラシ」「ホルダーケース付き」とあり、複数用途のブラシをまとめて選ぶ商品として紹介できる。提示データの評価は4.2、レビュー数は4304。チーク専用ブラシの有無は未確認。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.1; review_count: 1497"
+          }
+        ],
+        "reason": "商品名に「DUcare ドゥケア」「カブキメイクブラシ」「パウダー＆チークブラシ」とあり、単品の候補として紹介できる。提示データの評価は4.1、レビュー数は1497。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "single_brush_shapes",
+            "quote": "DUcare ドゥケア チークブラシ シェーディングブラシ フェイスブラシ 斜めカット化粧筆"
+          }
+        ],
+        "reason": "商品名に「チークブラシ」「斜めカット化粧筆」とあり、形で選ぶ単品の紹介切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "single_brush_shapes",
+            "quote": "MSQ チークブラシ 1本 メイクブラシ スティプリングブラシ フレイムブラッシュブラシ"
+          }
+        ],
+        "reason": "商品名に「チークブラシ 1本」「スティプリングブラシ」「デュオファイバーフェイスブラシ」とあり、p3とは異なる形の単品として紹介できる。「薄く均一に伸ばす」という性能表現は商品名だけで実証されたものとして扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "blush_and_other_brush_sets",
+            "quote": "【セット内容】フェイスブラシを網羅するブラシセットです。ファンデーションブラシとチークブラシ、パウダーブラシのベースメイクの3つの必須アイテムを収納しています。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報に、ファンデーション、チーク、パウダー用の3本セットと明記されており、用途別セットの紹介切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "blush_and_other_brush_sets",
+            "quote": "Vela.Yue チークブラシとハイライトブラシ 2本パウダー化粧筆"
+          }
+        ],
+        "reason": "商品名に「チークブラシとハイライトブラシ 2本」とあり、チーク用と別用途を使い分けるセットとして紹介できる。p5の3本セットとは構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は、ブラシセット、単品ブラシ、用途別セットとしてそれぞれ識別でき、明白な重複や無関係な商品はない。提示された商品名と評価情報から、各紹介切り口での基本的な紹介は成立する。記事は未提出のため、記事本文に関する項目は判定対象外とした。p1のセットにチーク専用ブラシが含まれるとは確認できないため、本文でそのように断定しないこと。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
