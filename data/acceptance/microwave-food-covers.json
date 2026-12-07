@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d34ca18d17dba7391e522ecf084b98e3084a542103d0ac4ba4c2e338f9d5850d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17628,
+    "member_binding_revision": 4,
+    "output_tokens": 1042,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 302,
+    "reused_product_qa": true,
+    "session_id": "01a24de0-fd61-7851-b9f6-3f9b3e5b7b6f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "408801e5940f3d0b90973d3aaaa4985ab48023cf45471fcd3cc4a2fa2d5dee05",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Microwave Cover for 2.5 L Bowl KB325F-CL」「For iwaki Bowl 2.5L (KBC325)」とあり、対象の器が明確なレンジカバーとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ナガオ ラップいらず 深型 3枚セット 電子レンジ調理用 日本製」から、深型のレンジ用カバーとして識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_guided",
+            "quote": "コレール(Corelle) レンジカバー クリア 26cm用 コーディネイツ CP-8900"
+          }
+        ],
+        "reason": "掲載名「コレール(Corelle) レンジカバー クリア 26cm用 コーディネイツ CP-8900」から、26cm用として器の大きさを目安に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_guided",
+            "quote": "約直径23.5cm"
+          }
+        ],
+        "reason": "掲載情報に「レンジで使える シリコーン蓋 大 84376351」「約直径23.5cm」とあり、大きさを目安に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shape_guided",
+            "quote": "ナガオ ラップいらず 浅型 3枚セット 電子レンジ調理用 日本製"
+          }
+        ],
+        "reason": "掲載名「ナガオ ラップいらず 浅型 3枚セット 電子レンジ調理用 日本製」から、浅型のレンジ用カバーとして識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shape_guided",
+            "quote": "NEIGHBOR CLOWN レンジ de ドーム型 ラップ蓋"
+          }
+        ],
+        "reason": "掲載名に「レンジ de ドーム型 ラップ蓋」、掲載情報に「Shape Round」とあり、ドーム型のレンジ用蓋として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも電子レンジ用のカバー・蓋として識別でき、指定された3つの紹介切り口に各2商品が収まる。p2とp5は同じシリーズだが、掲載名がそれぞれ「深型」「浅型」であり、形状の異なる商品として扱える。記事は未提出のため、本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
