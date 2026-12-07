@@ -166,6 +166,17 @@ class AdaptiveControllerTests(unittest.TestCase):
             self.assertEqual(controller.current_state()['target_per_day'], 25)
             self.assertEqual(controller.current_state()['maximum_target_per_day'], 96)
 
+    def test_configured_target_reset_preserves_history_and_resumes_at_96(self):
+        config = load_config(ROOT / 'config' / 'adaptive_publish.json')
+        self.assertEqual(config['target_seed_per_day'], 96)
+        self.assertEqual(config['target_seed_feedback_count'], 1098)
+        with tempfile.TemporaryDirectory() as directory:
+            controller = AdaptivePublishController(ROOT, state_dir=Path(directory))
+            rows = [feedback(f'old-{i}', 'red') for i in range(config['target_seed_feedback_count'])]
+            self.assertEqual(controller.derive_state(rows)['target_per_day'], 96)
+            self.assertEqual(controller.derive_state(rows + [feedback('new-ng', 'red')])['target_per_day'], 95)
+            self.assertEqual(len(publish_slots_for_target(config, 96)), 96)
+
     def test_96_cap_preserves_adaptive_feedback_and_existing_recovery_plan(self):
         from datetime import date
         with tempfile.TemporaryDirectory() as directory:
