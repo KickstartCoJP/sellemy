@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3b2b5178cdfab54418e19fb69bba95ed6fcf4e48464b05f5f84d7f0e26af4c42",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18773,
+    "member_binding_revision": 4,
+    "output_tokens": 1130,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 261,
+    "reused_product_qa": true,
+    "session_id": "01a24e11-99af-7d02-aed6-807b02afbd4c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1bd218b729579c6e195267741dc8497d442ed1e50e11bed0cc46e7d9175a89d9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「OKIOCAM S-4K USB書画カメラ」と商品ページの「S-4K USB drawing camera」から書画カメラとして識別できる。提示されたレビュー件数は4169件で、人気・定番の紹介枠にも沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「IPEVO 書画カメラ V4K」「ベーシックモデル」から対象商品と紹介枠への適合を確認できる。DOCAMとは掲載上の製品名が異なる。タイトル以外の仕様根拠は提示されていない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "IPEVO 書画カメラ DOCAM 視野角72° 800万画素 4K（UHD） USB接続 携帯性 コンパクトサイズ"
+          }
+        ],
+        "reason": "掲載タイトル「IPEVO 書画カメラ DOCAM」「携帯性 コンパクトサイズ」から、持ち運びや収納を考えた紹介枠に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "The INS-Flip 4 can be folded to a compact size similar to a 8.6 x 2.46 x 0.69 in pen case. The built-in cable holder securely holds the USB cable, and the included storage pouch makes it easy to carry and store"
+          }
+        ],
+        "reason": "商品ページは「INS-Flip 4」を書画カメラと記し、折りたたみ、収納ポーチ、携帯性を説明している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "led_light",
+            "quote": "サンワサプライ USB書画カメラ 800万画素 CMOS オートフォーカス LEDライト搭載 ホワイト CMS-V46W"
+          }
+        ],
+        "reason": "掲載タイトル「サンワサプライ USB書画カメラ」「LEDライト搭載」「CMS-V46W」から、対象商品とLEDライト付きの紹介枠への適合を確認できる。タイトル以外の仕様根拠は提示されていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "led_light",
+            "quote": "Built-in LED lighting allows you to adjust brightness"
+          }
+        ],
+        "reason": "商品ページはGawervanの書画カメラと記し、内蔵LEDライトを説明している。型番は示されていないが、他の5件と同一商品である証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも書画カメラとして識別でき、提示された資料に同一商品の色・セット違いなどを示す積極的な証拠はない。各商品は割り当てられた紹介グループに適合し、確認できた範囲の事実で個別に紹介できる。p2・p3・p5は商品掲載タイトル以外の資料がないため、本文で追加の仕様や性能を断定してはならない。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
