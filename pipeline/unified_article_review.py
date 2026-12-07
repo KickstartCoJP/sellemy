@@ -113,12 +113,36 @@ def _product_return(handoff, evidence):
     return refs if set(refs)<=known else []
 
 
+def coo_returned_slugs(rows):
+    """Match historical automated retries to their exact returned review."""
+    candidates={r['review_id']:r['slug'] for r in rows
+                if r.get('source')=='runtime' and r.get('status')=='ACTIVE'
+                and r.get('current_stage') in {'WRITER_PENDING','QA_FAILED','PLANNING_PENDING','PLANNING_HOLD','PRODUCT_HOLD','STATE_HOLD'}
+                and str(r.get('review_id') or '').startswith('unified:')}
+    if not candidates:return set()
+    registry,root=_registry()
+    path=registry._database(root)
+    if not path.is_file():return set(candidates.values())
+    try:
+        with sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True) as db:
+            returned=db.execute("""SELECT review_id, json_extract(exact_payload,'$.slug')
+              FROM submissions WHERE archived=0 AND decision='差戻し'
+              AND reviewer_role IN ('coo','ceo')
+              AND json_extract(exact_payload,'$.scope')='BU-002'
+              AND json_extract(exact_payload,'$.producer_kind')='sellemy-prepublish'""").fetchall()
+    except sqlite3.Error:
+        return set(candidates.values())
+    return {slug for rid,slug in returned if candidates.get(rid)==slug}
+
+
 def apply_result(review_id):
     item,record=_decision(review_id);slug=item['slug'];state=load_job(slug)
     target={'承認':'EYECATCH_PENDING','差戻し':'QA_FAILED','否認':'STATE_HOLD'}[record['decision']]
     handoff=record.get('handoff') or ''
     evidence=read_artifact(slug,'evidence.json')
-    refs=_product_return(handoff,evidence or {}) if record['decision']=='差戻し' else []
+    manual=record['decision']=='差戻し' and state.get('source')=='runtime'
+    if manual:target='STATE_HOLD'
+    refs=_product_return(handoff,evidence or {}) if record['decision']=='差戻し' and not manual else []
     if refs:
         target='WRITER_PENDING'  # Existing Product intake is selected by the blocker artifact.
     if (state.get('review_id')==review_id
@@ -141,11 +165,13 @@ def apply_result(review_id):
         if digest(payload)!=data['payload_sha256']:write_artifact(slug,'payload.json',revised)
     else:
         if digest(payload)!=item['artifact_sha256']:raise ValueError('article changed after review')
-        if record['decision']=='差戻し':
+        if record['decision']=='差戻し' and not manual:
             write_artifact(slug,'gate-feedback.json',{'ceo_rework':handoff})
             if refs:
                 record_review_product_rejection(slug,evidence,refs,handoff)
-    set_stage(slug,target,event='UNIFIED_REVIEW_RESULT_APPLIED',detail={'review_id':review_id,'decided_by':record['reviewer_role']},
+    detail={'review_id':review_id,'decided_by':record['reviewer_role']}
+    if manual:detail['recovery_owner']='coo'
+    set_stage(slug,target,event='UNIFIED_REVIEW_RESULT_APPLIED',detail=detail,
               resume_review_id=review_id,expected_review_stage=state['current_stage'])
     return {'ok':True,'slug':slug,'next':target}
 

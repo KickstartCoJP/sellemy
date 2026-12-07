@@ -1,0 +1,28 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "Sentinel_867abdcaae7c81918152cbaee6445b0d",
+  "instruction": "Sellemy通常公開前レビューの差戻し案件を自動再執筆・商品再選定せず、COOが既存の復旧方式で修正と再レビューまで担当する。",
+  "implementer": "COO direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-coo-manual-rework-20261208.json",
+    "pipeline/coo_direct_recovery.py",
+    "pipeline/growth_recovery.py",
+    "pipeline/role_stage_exec.py",
+    "pipeline/unified_article_review.py",
+    "tests/test_coo_direct_recovery.py"
+  ],
+  "preserved_rules": [
+    "同じJob・URL・共通CEO/COOレビューを使用。差戻し決定は原文のまま保存し、内部指示を公開原稿の条件に変換しない。",
+    "新規通常制作、差戻し以外のQA、過去記事復旧、企画数・再試行上限・承認・安全・画像QA・公開条件は不変更。",
+    "新規キュー・権限変更・公開の迂回なし。修正版はJob更新版・差戻しID・原本Evidence・修正版と独立検査証跡に固定し、既存の復旧受渡しと新しい正式レビューへ戻す。"
+  ],
+  "acceptance_tests": [
+    "tests/test_coo_direct_recovery.py"
+  ]
+}
