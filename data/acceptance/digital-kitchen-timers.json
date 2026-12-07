@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "80f878475c128848cbd55023465738c5cb273b4ff845701e68f00a24c58e978b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18584,
+    "member_binding_revision": 4,
+    "output_tokens": 1123,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 304,
+    "reused_product_qa": true,
+    "session_id": "01a24ce1-62d4-7841-a819-5a031afa61c2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5c1c0a93ac52f94bc10f44441c801cd0babac3fa90dacaecdeca85f72ea25e14",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「タニタ」「でか見えタイマー TD-384 WH」からタイマー本体を識別できる。レビュー数8718件の候補として「人気・定番」の紹介枠に適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品ページに「TempPro キッチンタイマー デジタル 時計付き バックライト 大画面」とあり、タイマー本体として識別できる。レビュー数4846件の候補として「人気・定番」の紹介枠に適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light_notification",
+            "quote": "dretec ドリテック タイマー デジタル キュービックタイマー 音と光で時間をお知らせ 無音機能付き 時計付き"
+          }
+        ],
+        "reason": "掲載タイトルの「ドリテック」「キュービックタイマー」「音と光で時間をお知らせ 無音機能付き」から、光による通知を扱うタイマーとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light_notification",
+            "quote": "ドリテック(dretec) 3ランプタイマー キッチンタイマー 無音 光る 光"
+          }
+        ],
+        "reason": "掲載タイトルの「ドリテック」「3ランプタイマー」「無音 光る 光」から、光による通知を扱うタイマーとして紹介できる。p3とは掲載された商品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clock_function",
+            "quote": "ドリテック(dretec) 抗菌仕様 キッチンタイマー デジタル 時計機能付 ベージュ"
+          }
+        ],
+        "reason": "掲載タイトルに「抗菌仕様 キッチンタイマー デジタル 時計機能付」とあり、時計機能の紹介枠に適合する。p3・p4とは掲載された商品系列と機能の記述が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clock_function",
+            "quote": "佐藤計量器(SATO) タイマー 大型 マグネット付 時計付 TM-19LS 1709-02"
+          }
+        ],
+        "reason": "掲載タイトルの「時計付 TM-19LS 1709-02」で商品を識別でき、時計機能の紹介枠に適合する。確認済みの商品ページにも「Timer Large Magnet with Clock TM-19LS 1709-02」とある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもキッチン用デジタルタイマーとして企画に適合する。掲載タイトルで確認できる商品系列や機能から各紹介グループへの所属が分かり、同一商品の色・数量違いと断定できる組み合わせもない。記事本文は未提出のため、本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
