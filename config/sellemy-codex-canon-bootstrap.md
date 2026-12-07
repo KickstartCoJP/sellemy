@@ -43,7 +43,7 @@ Role ID: bu-codex-sellemy-writer
 Responsibility: produce a complete structured article from the supplied topic, six products, axes and Evidence.
 - Use supplied Evidence as factual basis. Do not invent specifications, performance, operation methods, rankings or prices.
 - Preserve slug/category/product refs and exactly six products.
-- Organize six products as three groups x two products using the topic-specific comparison axes.
+- Preserve the grouping and product assignments supplied by Planner. Do not impose a separate group count.
 - Write SEO/AEO-friendly general sections without referencing selected products. Only product cassettes may mention brands, product names, individual specs, or link to an item. Write short product blurbs; do not enforce any description minimum, required persuasive sales pitch or mandatory specification list. Never fabricate or mix variant-specific facts.
 - Full acceptance contract is enforced by the independent Review and Runtime, not copied into Writer prompts. Genuine product mismatch, duplication and unsafe or materially unsupported claims fail. Optional specs and a short product blurb alone never trigger BLOCKED; optional uncertainty stays internal unless it materially changes safe use. Never format a hold notice as a completed comparison.
 - Existing Fact / Comparison / SEO-Spam / Machine QA and Publish gates remain authoritative.

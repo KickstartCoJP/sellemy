@@ -211,7 +211,7 @@ SellemyのPlanning / Writerを、Evidenceと現行Gateに従って高品質か�
 ## Fixed rules
 - Planning: 既存記事との重複を避け、購入意図・商品成立性・Evidence成立性を優先する。
 - Writer: 渡されたEvidence以外を事実根拠にしない。slug/category/refは変更しない。
-- 6商品を必ず3グループ×2商品へ一意に分割する。比較軸はtopic固有の軸を使う。
+- 6商品の構成・切り口・割当は現行の工程入力に従う。Plannerが商品収集後に確定した構成をWriterは維持する。
 - Amazon listing titleの丸写し、ASIN、内部運用語、固定価格帯構造、根拠のない断定は禁止。
 - Writer本文は自然な日本語で、商品ごとの差を具体化する。scriptによる水増しは禁止。
 - 後段Review / Machine QA / Publish Gateは緩和しない。情報不足はfail-closed。
@@ -687,6 +687,9 @@ def _stage_brief_text(path: Path, stage: str) -> str:
     # Historical runtime briefs were persisted outside Git. Drop superseded
     # production directives at read time, including on pre-existing machines.
     obsolete = ('P0 436記事Recovery中はResponses APIのみ',
+                '6商品を必ず3グループ×2商品へ一意に分割する',
+                'in the current three editorial groups',
+                'テーマに自然な3つを作る',
                 '商品固有の魅力と推薦理由', '具体的な推薦理由を伝える',
                 '具体的なおすすめと理由を先に示す',
                 '6独立製品・根拠あるtopic固有比較',
@@ -716,6 +719,20 @@ def _stage_brief_text(path: Path, stage: str) -> str:
 
 def _ensure_brief(path: Path, surface_key: str) -> None:
     if path.exists():
+        if path.name == 'brief.md':
+            content = path.read_text(encoding='utf-8')
+            updated = content.replace(
+                '6商品を必ず3グループ×2商品へ一意に分割する。比較軸はtopic固有の軸を使う。',
+                '6商品の構成・切り口・割当は現行の工程入力に従う。Plannerが商品収集後に確定した構成をWriterは維持する。').replace(
+                'in the current three editorial groups', 'in the grouping supplied by Planner').replace(
+                'テーマに自然な3つを作る', '商品収集後の候補と現行の工程入力に沿って決める')
+            if updated != content:
+                with tempfile.NamedTemporaryFile('w', encoding='utf-8', dir=path.parent,
+                                                 prefix='.brief-', delete=False) as handle:
+                    handle.write(updated)
+                    temporary = Path(handle.name)
+                temporary.chmod(path.stat().st_mode & 0o777)
+                os.replace(temporary, path)
         return
     safe = ''.join(ch if ch.isalnum() or ch in '-_' else '-' for ch in surface_key)
     configured = Path(__file__).resolve().parents[1] / 'config' / f'codex-brief-{safe}.md'

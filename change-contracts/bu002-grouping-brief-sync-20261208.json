@@ -1,0 +1,38 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "CEO direct 2026-12-08: 新旧が混在している意味がわからない。ふざけんな。直せ。",
+  "instruction": "現行の候補先行・切り口可変仕様を実効プロンプトと正本連携文書へ同期し、残存の3グループ固定指示を除去する。",
+  "implementer": "sellemy-ops direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3dc67ec6a10081c6b5d0fb29cfe59b29",
+    "https://app.notion.com/p/3dc67ec6a10081eebb34ff08d650e532"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-grouping-brief-sync-20261208.json",
+    "tests/test_grouping_brief_sync_20261208.py",
+    "config/risk-based-qa-policy.md",
+    "config/sellemy-codex-canon-bootstrap.md",
+    "config/sellemy-codex-shared-brief.md",
+    "pipeline/codex_provider.py",
+    "pipeline/planning_runtime.py"
+  ],
+  "preserved_rules": [
+    "現行のfeatures優先・price次点・standard許容、6独立商品、商品適合、価格根拠、既存QA、安全、CEO/COO承認、API0、公開と復旧経路を維持。",
+    "学習済みBriefの無関係な内容を保持。旧固定指示のみ置換し、未更新Briefにも既存のprojectionで適用する。",
+    "追加Gate/Queue/モデル設定変更なし。本番反映はCEO承認SHAに限る。"
+  ],
+  "acceptance_tests": [
+    "tests/test_grouping_brief_sync_20261208.py"
+  ],
+  "regression_tests": [
+    "tests/test_affiliate_brief_projection_20261127.py",
+    "tests/test_candidate_first_20261201.py",
+    "tests/test_stage_brief_injection.py",
+    "tests/test_writer_brief_repetition_20261128.py"
+  ],
+  "scope_limit": "既存候補先行と既存COO差戻し運用の仕様維持。商品検索・再試行・公開コード・旧案件自体は変更しない。",
+  "verification_summary": "20 acceptance/regression passed. Existing legacy test_ceo_editorial_recovery.py fails collection on removed DESCRIPTION_HARD_MIN on unchanged main; not changed in this scope."
+}

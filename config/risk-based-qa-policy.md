@@ -19,7 +19,7 @@ non-quantified everyday recommendation, missing verbatim identity quotation
 where the source-backed listing title already establishes identity, unknown
 pairwise duplicate status without positive evidence.
 
-Retain: six real distinct products, three editorial groups of two, sponsored
+Retain: six real distinct products, the valid grouping supplied by Planner, sponsored
 product exclusions, ratings/review eligibility, independent Product QA,
 Editorial QA, material Claim QA, Safety QA, source-linked safety facts, immutable
 receipts, and CEO gate before publication.
