@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "36452a3d65db1d79fa80f1d9ec6f8b10ac44c6cba17f91bb4a4c95135167abc1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20359,
+    "member_binding_revision": 4,
+    "output_tokens": 1420,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 540,
+    "reused_product_qa": true,
+    "session_id": "01a24cbc-e565-7392-8426-530a14249ce4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f44807cd30e23fa9049d7310a9a46eb6a1eecded53fcbe543c6098d1c338d4bc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ビフェスタの280mlポイントメイク落としとして識別できる。提示された評価4.5、レビュー1272件は「人気・定番」の紹介材料になる。掲載資料はリップへの使用を明記していない（https://www.amazon.co.jp/dp/B0C4SF6S1C）。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ソフティモの230mL目元・口元用リムーバーとして識別できる。提示された評価4.2、レビュー1167件は「人気・定番」の紹介材料になる（https://www.amazon.co.jp/dp/B09BMB4TNV）。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_lip_eye",
+            "quote": "ETUDE [エチュード公式] リップ&アイメイク リムーバー/クレンジング/化粧落とし / 100ml / 1個"
+          }
+        ],
+        "reason": "ETUDEの100mlリップ・アイ兼用リムーバーとして識別でき、割り当てられた容量と用途に合う（https://www.amazon.co.jp/dp/B09WF7393M）。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_lip_eye",
+            "quote": "メイベリン ニューヨーク アイ + リップ メイクアップリムーバー 70ml"
+          }
+        ],
+        "reason": "メイベリンの70mlアイ・リップ兼用リムーバーとして識別でき、割り当てられた容量と用途に合う（https://www.amazon.co.jp/dp/B0CGX236JD）。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_layer",
+            "quote": "商品本体をよく振ってオイルと水層を混ぜます。"
+          }
+        ],
+        "reason": "イリユンの300mlリップ・アイ用リムーバーとして識別できる。掲載された使用方法に水層とオイルを混ぜる記載があり、二層式の切り口に合う（https://www.amazon.co.jp/dp/B08639PXNF）。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_layer",
+            "quote": "商品特長 ■2層式のミセラーテクノロジー"
+          }
+        ],
+        "reason": "ビオデルマのサンシビオ エイチツーオー アイとして識別できる。3本セットという販売形態は他の選定品との重複を示さず、掲載資料は二層式と明記する（https://www.amazon.co.jp/dp/B0FZG1KCD5）。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はブランドと商品名からそれぞれ識別でき、明白な重複や対象外の商品はない。各商品は割り当てられた紹介切り口に沿って簡潔に紹介できる。p1は資料上リップへの使用が明記されていないため、記事でリップ対応を断定しないこと。記事は未提出のため、本文に関する項目は判定対象外としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
