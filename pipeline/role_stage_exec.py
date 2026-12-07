@@ -437,6 +437,16 @@ def main() -> None:
     failure_before = None
     failure_slug = ''
     try:
+        if args.slug and args.role in {'writer','reviewer','product','inspect'}:
+            from growth_recovery import load_job
+            from unified_article_review import coo_returned_slugs
+            state = load_job(args.slug)
+            if coo_returned_slugs([state]):
+                action = 'coo_review' if args.role=='inspect' else 'skipped'
+                print(json.dumps({'ok':True,'result':{'slug':args.slug,'action':action,
+                    'reason':'coo_recovery_owner','stage':state['current_stage'],
+                    'updated_at':state['updated_at']}},ensure_ascii=False))
+                return
         from growth_recovery import role_job_identity,role_failure_snapshot,ROLE_FAILURE_ROUTES,recover_quality_transition
         if args.role in ROLE_FAILURE_ROUTES:
             failure_slug=role_job_identity(args.role,args.slug,request)
@@ -486,11 +496,6 @@ def main() -> None:
                 retry_before = state.get('provider_retry')
                 if defer_if_provider_waiting(args.slug, retry_role):
                     raise RuntimeError('provider cooldown pending')
-        if args.slug and args.role in {'writer','reviewer','product'}:
-            from growth_recovery import load_job
-            from unified_article_review import coo_returned_slugs
-            if coo_returned_slugs([load_job(args.slug)]):
-                raise ValueError('returned article belongs to COO recovery')
         if args.role == 'writer':
             from role_execution_writer import writer
             result = writer(args.slug)
