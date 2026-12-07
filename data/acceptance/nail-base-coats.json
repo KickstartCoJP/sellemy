@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "325656715ad2eaf38d21ce308efb2e7b8da99bda69ae52700e46666d3a2caeb6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17951,
+    "member_binding_revision": 4,
+    "output_tokens": 1127,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 331,
+    "reused_product_qa": true,
+    "session_id": "01a24ca4-9833-72f1-b962-2ffab6f072bc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "806bcb88aeb57e71adbcbc0c13ccdf86293609ff9184afafc8fa7fa0847176eb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「OPI」「ラピドライ RDCC」「トップコート ベースコート」とあり、対象商品を識別できる。レビュー件数9333件という提示データから、人気・定番の切り口にも適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「OPI」「3 in 1」「スタートトゥフィニッシュα NTT70」「ベースコート」とあり、p1とは異なる商品として識別できる。レビュー件数4258件という提示データから、人気・定番の切り口にも適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tinted",
+            "quote": "uka(ウカ)【ネイルサロン監修】 カラー ベースコート 2/0 (血色ピンク)10ml"
+          }
+        ],
+        "reason": "掲載名の「uka」「カラー ベースコート 2/0 (血色ピンク)」から、色付きベースコートとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tinted",
+            "quote": "Gellen ネイルベースコート 15ml ヌードピンク"
+          }
+        ],
+        "reason": "検証済みの商品掲載情報に「Gellen ネイルベースコート 15ml ヌードピンク」とあり、色付きベースコートとして識別できる。補強などの性能表現を推薦の根拠に使う必要はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clear",
+            "quote": "uka(ウカ)【ネイルサロン監修】 ベースコート ステイ (無色透明)10ml"
+          }
+        ],
+        "reason": "掲載名の「uka」「ベースコート ステイ (無色透明)」から、透明なベースコートとして識別できる。p3との同一商品性を示す肯定的な根拠は提示されていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clear",
+            "quote": "Brand MIKAGAMI\nColor clear"
+          }
+        ],
+        "reason": "検証済みの商品掲載情報に「MIKAGAMI Base Coat」と「Color clear」があり、透明なベースコートとして識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもネイル用ベースコートとして識別でき、指定された3つの紹介切り口に各2件が適合する。p3とp5は同じブランドだが、掲載名は「カラー ベースコート 2/0」と「ベースコート ステイ」であり、同一商品の色違いだけと断定できる根拠はない。記事本文がないため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
