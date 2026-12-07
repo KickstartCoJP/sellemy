@@ -1,0 +1,51 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-AMAZON-IMAGE-COMPLIANCE-20261207",
+  "instruction_ref": "Sentinel_f2173b49ec848191a08bee992ac3c50f",
+  "instruction": "旧記事の商品画像URLを現行方式のAmazon直配信URLへ差し替える。HTML構造・リンク先・表示仕様・既存ファイルには触れない。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "Sellemy 30 Content Production Pipeline",
+    "https://affiliate.amazon.co.jp/help/node/topic/GKT6X2R3NGW5V23K",
+    "https://affiliate.amazon.co.jp/help/operating/policies#Associates%20Program%20IP%20License%20and%20Usage%20Requirements"
+  ],
+  "allowed_paths": [
+    "article/beauty/after-sun-lotion-6-choices.html",
+    "article/beauty/best-face-powders-6-picks.html",
+    "article/beauty/best-hair-oils-for-moisture-6-choices.html",
+    "article/beauty/best-vitamin-e-serums-for-summer.html",
+    "article/beauty/mineral-foundation-six-selection.html",
+    "article/beauty/seasonal-moisturizing-creams-6.html",
+    "article/beauty/summer-refresh-body-scrubs-6-picks.html",
+    "article/beauty/summer-skin-protection-primers-6-choices.html",
+    "article/beauty/summer-sunscreen-top6.html",
+    "article/beauty/vitamin-c-serums.html",
+    "article/dailygoods/best-cooking-tools-6-selection.html",
+    "article/dailygoods/cool-bedding-6-selection.html",
+    "article/dailygoods/cool-towels-for-summer-6-picks.html",
+    "article/dailygoods/easy-aroma-candles-6-picks.html",
+    "article/dailygoods/eco-friendly-detergents-6picks.html",
+    "article/dailygoods/enjoy-refreshing-shower-heads-6-picks.html",
+    "article/dailygoods/foot-massagers-for-summer-relaxation-6-picks.html",
+    "article/dailygoods/home-relaxation-goods-6-selection.html",
+    "article/gadget/essential-portable-water-bottles-6-choices.html",
+    "article/gadget/health-management-blood-pressure-monitors.html",
+    "article/gadget/home-projectors-6-recommendations.html",
+    "article/gadget/sleep-aid-devices-6-selection.html",
+    "article/gadget/smart-home-appliances-top-6.html",
+    "change-contracts/bu002-legacy-amazon-image-compliance-20261207.json",
+    "json/products.json",
+    "products.html",
+    "tests/fixtures/legacy_amazon_image_compliance_20261207.json",
+    "tests/test_legacy_amazon_image_compliance_20261207.py"
+  ],
+  "preserved_rules": [
+    "商品画像srcと商品一覧imageUrlだけを変更。本文、購入先、タグ、画像タグの構造、通常制作、アイキャッチ、公開日は変更しない。",
+    "Amazonの同じ画像、またはAmazonの同一ASIN商品ページが提供する現行画像を使う。",
+    "既存画像ファイル自体の削除は行わず、対象の公開ページから参照しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_legacy_amazon_image_compliance_20261207.py"
+  ]
+}
