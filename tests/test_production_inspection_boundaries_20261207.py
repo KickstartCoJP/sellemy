@@ -307,8 +307,9 @@ def test_product_image_return_exact_identity_and_no_false_quality(isolated,fault
         proof['hard_fail_pairs']=[{'left':'p1','right':'p2','reasons':['same_image_bytes']}]
     if fault=='ambiguous':
         proof['suspect_pairs']=[{'left':'p1','right':'p2','reasons':['visual_similarity_dhash_0']}]
+        proof['visual_checks']=[{'left':'p1','right':'p2','verdict':'UNKNOWN','reason':'ambiguous image identity','invalid_refs':[]}]
     with patch('product_image_audit.audit_remote_product_images',return_value=proof) as audit,patch.object(b,'fetch_amazon_item_source',return_value=None):
-        if fault in ('ambiguous','stale_evidence'):
+        if fault=='stale_evidence':
             with pytest.raises(b.GrowthRuntimeError):b.ensure_product_images(slug)
         else:b.ensure_product_images(slug)
     state=gr.load_job(slug)
@@ -317,6 +318,10 @@ def test_product_image_return_exact_identity_and_no_false_quality(isolated,fault
         assert gr.read_artifact(slug,'product-qa-remediation.json')['needs_remediation_asins']==[e['products'][1]['asin']]
     else:assert state.get('consecutive_quality_failures',0)==0
     if fault=='stale_evidence':audit.assert_not_called()
+    if fault=='ambiguous':
+        assert state['current_stage']=='WRITER_PENDING'
+        assert gr.read_artifact(slug,'product-qa-remediation.json')['needs_remediation_asins']==[e['products'][1]['asin']]
+        assert gr.read_artifact(slug,'product-blocker.json')['needs_product_reselection']
     assert gr.read_artifact(slug,'payload.json')==p
 
 

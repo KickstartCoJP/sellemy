@@ -1,0 +1,36 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "CEO 2026-12-08: ダメだ。②はCOOにやらせる。①を改修しろ。",
+  "instruction": "商品画像QAを画像で判定可能な整合性に限定。不可視の仕様の証明要求を撤廃。真に不明な画像は同一ASINの商品ページから再取得、解消不能な候補のみ既存Product再選定へ戻す。誤判定の無期限保留を撤廃。",
+  "implementer": "sellemy-ops direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-product-imageqa-scope-20261208.json",
+    "pipeline/product_image_audit.py",
+    "pipeline/growth_role_business.py",
+    "tests/test_production_inspection_boundaries_20261207.py",
+    "tests/test_imageqa_scope_20261208.py"
+  ],
+  "preserved_rules": [
+    "6商品・ASIN・画像・URL・画像bytes/receipt hashの結合、画像取得不可・重複・明白な不一致の拒否、独立Product QA、既存品質連続10NG、CEO承認、API0を維持。",
+    "曖昧な候補不採用は品質NGとして計数しない。明確な画像不一致は既存品質NG経路。",
+    "②CEO差戻し指示解釈はCOO担当。本改修では変更しない。新規Queue・Gate追加なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_imageqa_scope_20261208.py",
+    "tests/test_production_inspection_boundaries_20261207.py"
+  ],
+  "regression_tests": [
+    "tests/test_imageqa_scope_20261208.py",
+    "tests/test_product_image_audit.py",
+    "tests/test_production_inspection_boundaries_20261207.py",
+    "tests/test_production_independent_acceptance_20261207.py",
+    "tests/test_production_routing_20261207.py"
+  ],
+  "scope_limit": "通常商品画像QAと商品再選定への接続のみ。過去5件の実商品再監査は本番承認後。"
+}

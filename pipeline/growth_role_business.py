@@ -667,13 +667,15 @@ def ensure_product_images(slug):
         for check in receipt.get('visual_checks',[]):
             if check.get('verdict')=='FAIL':
                 refs.update(check['invalid_refs'])
+            elif check.get('verdict')=='UNKNOWN':
+                refs.update((check['left'],check['right']))
         if not refs:
             refs={r for pair in receipt.get('suspect_pairs',[]) for r in (pair['left'],pair['right'])}
         refreshed=[]
         for product in products:
             item=product
             if product.get('ref') in refs:
-                source=fetch_amazon_item_source(product['asin'],product['amazon_title'],include_image=True)
+                source=fetch_amazon_item_source(product['asin'],product['amazon_title'],include_image=True,review_status=True)
                 if source and source.get('verified') is True and source.get('image_url'):
                     item={**product,'image_url':source['image_url']}
             refreshed.append(item)
@@ -743,7 +745,22 @@ def ensure_product_images(slug):
             if state.get('status')=='FAILED':
                 raise GrowthRuntimeError('product image quality limit reached for '+slug)
             return
-        # A visually ambiguous pair is not proof of duplicate identity.
+        # No confirmed mismatch: first try the exact-ASIN image refresh above.
+        # If the image remains genuinely unresolvable, replace only the
+        # unresolved candidate(s). This is evidence availability, not quality NG.
+        # For an unresolved pair one replacement is enough; keep the other.
+        unresolved={c['ref'] for c in receipt.get('identity_checks',[]) if c.get('verdict')=='UNKNOWN'}
+        unresolved.update(c['right'] for c in receipt.get('visual_checks',[]) if c.get('verdict')=='UNKNOWN'
+                          and c['left'] not in unresolved)
+        unresolved &= {p['ref'] for p in products}
+        if not unresolved:
+            raise RuntimeError('product image reviewer runtime returned unresolved receipt without affected refs')
+        if load_job(slug).get('source')=='runtime':
+            record_review_product_rejection(slug,evidence,sorted(unresolved),
+                'Image evidence remains unresolved after exact-ASIN image check; candidate replacement, not confirmed mismatch. '+reason)
+            set_stage(slug,'WRITER_PENDING',event='PRODUCT_IMAGE_RESELECTION_REQUIRED',
+                      detail={'refs':sorted(unresolved),'quality_ng':False})
+            return
         hold_product_review_conflict(slug,reasons=[reason],pinned_asins=[p['asin'] for p in products])
         raise GrowthRuntimeError('planning_restart_required for '+slug+': ambiguous product images')
     except Exception:
