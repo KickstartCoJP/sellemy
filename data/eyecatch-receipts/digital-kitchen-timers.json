@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "80f878475c128848cbd55023465738c5cb273b4ff845701e68f00a24c58e978b",
+  "generated_at": "2026-12-07T09:59:14.729600+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d6e1db97d8e89e2a29a7d8d30c40c7bb15be12bdeefb319d1be341b4df540b3f",
+  "member_binding_revision": 101,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fdea060778cbeed32d8d2a8a1b992d3fbdaf56e6c651802a0e134a4809f8129e",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 10.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/07/rollout-2026-12-07T18-22-17-01a24fcf-9fa2-7c12-8639-0993c67ae743.jsonl",
+      "used_percent": 90.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 10.0,
+    "roll": 83,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-07T09:59:14.730867+00:00",
+  "summary": "調理中にデジタルタイマーを設定する場面。大きな表示と小さな光が見える。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24fcf-9fa2-7c12-8639-0993c67ae743",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 97152,
+    "input_tokens": 102748,
+    "output_tokens": 821,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 103569,
+    "uncached_input_tokens": 5596
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "gadget editorial kitchen",
+  "visual_qa": {
+    "image_sha256": "d6e1db97d8e89e2a29a7d8d30c40c7bb15be12bdeefb319d1be341b4df540b3f",
+    "model": "gpt-6-sol",
+    "reason": "キッチンタイマーを操作する手の形は自然で、明らかな指や物体の破綻は見られません。記事のテーマにも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
