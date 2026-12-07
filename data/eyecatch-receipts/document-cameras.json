@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "3b2b5178cdfab54418e19fb69bba95ed6fcf4e48464b05f5f84d7f0e26af4c42",
+  "generated_at": "2026-12-07T09:17:37.210077+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6842a91681f5fc96f19c1fda7333f32cd5c2f8ca82b752ffcb47037e641a1830",
+  "member_binding_revision": 100,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "60ceb1231996134fc40e16f1f8aa95743accf20f6940450001589270a7e6cd87",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 11.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T23-31-19-01a24bc4-32ff-7ec3-bd06-84fedf25458a.jsonl",
+      "used_percent": 89.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 11.0,
+    "roll": 84,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-07T09:17:37.211226+00:00",
+  "summary": "書画カメラでノートを映し、接続したパソコンで確認する机上の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24bc4-32ff-7ec3-bd06-84fedf25458a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 271232,
+    "input_tokens": 279419,
+    "output_tokens": 1625,
+    "reasoning_output_tokens": 102,
+    "total_tokens": 281044,
+    "uncached_input_tokens": 8187
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_study",
+  "visual_qa": {
+    "image_sha256": "6842a91681f5fc96f19c1fda7333f32cd5c2f8ca82b752ffcb47037e641a1830",
+    "model": "gpt-6-sol",
+    "reason": "書画カメラでノートを撮影し、映像をノートパソコンに表示している場面。手や機器に明らかな形状の異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
