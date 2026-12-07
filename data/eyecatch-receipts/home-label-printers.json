@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "fb1a4a76db162ad9858c3be9b839ff07ec600cb0ffc3896244784945808fa6cc",
+  "generated_at": "2026-12-07T09:23:18.306230+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "38b843c700bb556571db20feab9355647397612f3866b38eb0fca92aa0c62ba0",
+  "member_binding_revision": 101,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1f8b1b266d96a8e758f8e446324978b9073c4f60c938495427e9c0b43d4ea4dc",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 11.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/06/rollout-2026-12-06T23-31-19-01a24bc4-32ff-7ec3-bd06-84fedf25458a.jsonl",
+      "used_percent": 89.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 11.0,
+    "roll": 28,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-07T09:23:18.307855+00:00",
+  "summary": "家庭の収納棚でラベルを貼る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24fcf-9fa2-7c12-8639-0993c67ae743",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59264,
+    "input_tokens": 64975,
+    "output_tokens": 1003,
+    "reasoning_output_tokens": 91,
+    "total_tokens": 65978,
+    "uncached_input_tokens": 5711
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "38b843c700bb556571db20feab9355647397612f3866b38eb0fca92aa0c62ba0",
+    "model": "gpt-6-sol",
+    "reason": "ラベルプリンターと収納ケースにラベルを貼る場面が写っており、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
