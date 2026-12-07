@@ -21,16 +21,16 @@ def test_editorial_and_machine_qa_failures_keep_all_actionable_issues():
     feedback = {
         'independent_quality_gate': {'gate': 'editorial', 'issues': ['p5 repeats the same benefit']},
         'qa_failures': {'summary_in_range': False, 'overall_pass': False,
-                        'distinct_openings_endings_pass': False},
-        'measurements': {'summary_len': 103, 'main_len': 2200},
+                        'distinct_openings_endings_pass': False, 'lead_in_range': False},
+        'measurements': {'summary_len': 103, 'main_len': 2200, 'lead_len': 1},
         'ceo_rework': 'Preserve six products; strengthen individual recommendations.',
         'duplicate_endings': {'したい人におすすめです。': [0, 5]},
         'semantic_review': {'status': 'ACCEPTED', 'duplicate_pair_checks': ['large'] * 1000},
     }
     result = writer_feedback(feedback)
-    assert result['measurements'] == {'summary_len': 103}
-    assert 'distinct_openings_endings_pass' in result['qa_failures']
-    assert result['duplicate_endings']['したい人におすすめです。'] == [0, 5]
+    assert result['measurements'] == {'lead_len': 1}
+    assert result['qa_failures'] == {'lead_in_range': False}
+    assert 'duplicate_endings' not in result
     assert result['independent_quality_gate']['issues'] == ['p5 repeats the same benefit']
     assert result['ceo_rework'] == feedback['ceo_rework']
     assert 'semantic_review' not in result

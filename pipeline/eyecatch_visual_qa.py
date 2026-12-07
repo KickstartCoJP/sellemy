@@ -13,6 +13,10 @@ class EyecatchVisualError(RuntimeError):
     pass
 
 
+class EyecatchVisualRejection(EyecatchVisualError):
+    """A valid independent visual verdict explicitly rejected this image."""
+
+
 def review_image(image: Path, *, title: str) -> dict:
     from api_role_binding import require_codex_settings
     from PIL import Image
@@ -51,5 +55,5 @@ def review_image(image: Path, *, title: str) -> dict:
     if hashlib.sha256(image.read_bytes()).digest()!=hashlib.sha256(raw).digest():
         raise EyecatchVisualError('image changed during independent visual QA')
     if verdict['verdict']!='PASS':
-        raise EyecatchVisualError('visual QA failed: '+verdict['reason'])
+        raise EyecatchVisualRejection('visual QA failed: '+verdict['reason'])
     return {**verdict,'image_sha256':hashlib.sha256(raw).hexdigest(),'model':model}

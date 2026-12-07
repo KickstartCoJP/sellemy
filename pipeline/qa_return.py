@@ -11,11 +11,14 @@ def writer_feedback(feedback: dict | None) -> dict:
         return {}
     out: dict = {}
     for key in ('ceo_rework', 'editorial_plan_requirements', 'evaluation_exception',
-                'semantic_acceptance_issues', 'local_split_qa_requires_revision'):
+                'semantic_acceptance_issues', 'local_split_qa_requires_revision',
+                'product_replacement_refs', 'product_replacement_reason'):
         if feedback.get(key):
             out[key] = feedback[key]
+    from qa import QA_REQUIRED_FLAGS
+    # Historical feedback can still contain diagnostic-only or Product-stage flags.
     failures = {k: v for k, v in (feedback.get('qa_failures') or {}).items()
-                if v is False and k != 'overall_pass'}
+                if v is False and k in QA_REQUIRED_FLAGS}
     if failures:
         out['qa_failures'] = failures
         measures = feedback.get('measurements') or {}
@@ -25,11 +28,6 @@ def writer_feedback(feedback: dict | None) -> dict:
             for measure in (prefix + '_len', prefix + '_lens'):
                 if measure in measures:
                     relevant[measure] = measures[measure]
-        if 'distinct_openings_endings_pass' in failures:
-            out['revision_instruction'] = 'Remove repeated opening/ending phrases across affected products.'
-            for key in ('duplicate_openings', 'duplicate_endings'):
-                if feedback.get(key):
-                    out[key] = feedback[key]
         if relevant:
             out['measurements'] = relevant
     quality = feedback.get('independent_quality_gate')
@@ -60,7 +58,7 @@ def writer_revision_evidence(evidence: dict, feedback: dict) -> dict:
     """
     import re
     compact = writer_evidence(evidence)
-    issues = []
+    issues = list(feedback.get('product_replacement_refs') or [])
     gate = feedback.get('independent_quality_gate') or {}
     issues.extend(gate.get('issues') or [])
     issues.extend(feedback.get('review_findings') or [])

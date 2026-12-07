@@ -7,6 +7,10 @@ from threading import BoundedSemaphore
 import requests
 
 
+class SourceTemporarilyUnavailable(RuntimeError):
+    pass
+
+
 class _ItemText(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -108,7 +112,7 @@ def _fetch_item_via_browser(url):
             return None
 
 
-def fetch_amazon_item_source(asin, listing_title, *, review_status=False):
+def fetch_amazon_item_source(asin, listing_title, *, review_status=False, include_image=False, include_price=False):
     """Return only text fetched from the matching HTTPS item page."""
     if not re.fullmatch(r'[A-Z0-9]{10}', asin or ''):
         return None
@@ -122,6 +126,9 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False):
         r'^https://www\.amazon\.co\.jp/(?:dp|gp/product)/' + re.escape(asin) + r'(?:[/?#]|$)',
         str(value or ''), re.I))
     if direct is not None and not valid_url(direct['url']):
+        if review_status and (direct['status_code'] in (403,408,429) or direct['status_code']>=500
+                or re.search(r'/ap/(?:signin|cvf)|captcha|validateCaptcha',str(direct['url']),re.I)):
+            raise SourceTemporarilyUnavailable('mandatory Amazon item redirected to unavailable source for '+asin)
         return None
     usable = bool(direct and direct['status_code'] == 200 and
                   re.search(r'(?<![A-Z0-9])' + re.escape(asin) + r'(?![A-Z0-9])', direct['text'], re.I) and
@@ -129,11 +136,17 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False):
     if not usable:
         try:
             direct = _fetch_item_via_browser(url)
-        except Exception:
+        except Exception as exc:
+            if review_status:
+                raise SourceTemporarilyUnavailable('mandatory Amazon item browser unavailable for '+asin) from exc
             return None
     if not direct or direct['status_code'] != 200 or not valid_url(direct['url']):
+        if review_status and (not direct or direct.get('status_code') in (403,408,429) or int(direct.get('status_code',0))>=500):
+            raise SourceTemporarilyUnavailable('mandatory Amazon review-status source unavailable for '+asin)
         return None
     body = direct['text']
+    if review_status and not re.search(r'id=["\']productTitle["\']',body,re.I):
+        raise SourceTemporarilyUnavailable('mandatory Amazon item response incomplete for '+asin)
     if not re.search(r'(?<![A-Z0-9])' + re.escape(asin) + r'(?![A-Z0-9])', body, re.I):
         return None
     # Exclude page scripts and CSS from the attribution excerpt, retaining the real item fields.
@@ -177,6 +190,28 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False):
     result = {'url': direct['url'], 'title': title, 'excerpt': excerpt,
               'source_type': 'marketplace_item', 'http_status': direct['status_code'],
               'verified': True, 'brand': brand}
+    if include_image:
+        node = soup.select_one('#landingImage, #imgBlkFront')
+        if node:
+            from urllib.parse import urlsplit
+            image = node.get('data-old-hires') or node.get('src') or ''
+            host = (urlsplit(image).hostname or '').lower()
+            if urlsplit(image).scheme == 'https' and (host == 'm.media-amazon.com' or host.endswith('.ssl-images-amazon.com')):
+                result['image_url'] = image
+    if include_price:
+        # Only current, non-struck-through one-time price in the primary buy box.
+        price_nodes=soup.select('#corePrice_feature_div .a-price:not(.a-text-price) .a-offscreen, #corePriceDisplay_desktop_feature_div .a-price:not(.a-text-price) .a-offscreen')
+        prices=set()
+        for node in price_nodes:
+            match=re.fullmatch(r'[￥¥]\s*([0-9,]+)(?:\.00)?',node.get_text(strip=True))
+            if match:
+                price=int(match.group(1).replace(',',''))
+                if price>0: prices.add(price)
+        if len(prices)==1:
+            from datetime import datetime,timezone
+            result['observed_price']=prices.pop()
+            result['candidate_price_observed_at']=datetime.now(timezone.utc).isoformat()
+            result['candidate_price_source']='amazon_jp_listing'
     if review_status:
         # Absence of a search-card count is not proof of zero ratings.
         review_nodes = soup.select('#averageCustomerReviews, #acrCustomerReviewText, #customerReviews, #reviewsMedley')
@@ -221,7 +256,10 @@ def fetch_manufacturer_source(url, product, *, exact_identity=False):
     try:
         response = requests.get(url, timeout=12, headers={'User-Agent': 'Mozilla/5.0'})
         response.raise_for_status()
-    except requests.RequestException:
+    except requests.RequestException as exc:
+        status=getattr(getattr(exc,'response',None),'status_code',None)
+        if exact_identity and (status is None or status in (403,408,429) or status>=500):
+            raise SourceTemporarilyUnavailable('mandatory official source unavailable') from exc
         return None
     if response.status_code != 200 or not allowed(response.url):
         return None

@@ -97,15 +97,15 @@ def _api_available() -> bool:
 def _choose_route(config: dict, usage: dict | None) -> tuple[str, dict]:
     remaining = usage.get('remaining_percent') if usage else None
     reserve = float(config['codex_reserve_percent'])
-    if remaining is not None and remaining <= reserve:
+    codex_share = max(0, int(config['codex_share']))
+    api_share = max(0, int(config['api_share']))
+    if api_share > 0 and remaining is not None and remaining <= reserve:
         return 'openai_api', {
             'reason': 'codex_reserve_threshold',
             'roll': None,
             'remaining_percent': remaining,
         }
 
-    codex_share = max(0, int(config['codex_share']))
-    api_share = max(0, int(config['api_share']))
     total = codex_share + api_share
     if total <= 0:
         raise EyecatchRoutingError('eyecatch routing shares sum to zero')
@@ -178,9 +178,9 @@ def ensure_routed_eyecatch(*, slug: str, title: str, category: str, evidence: di
         return _generate_api(slug=slug, payload=payload, evidence=evidence, config=config, output=output, receipt_path=receipt_path)
 
     order = [selected]
-    if selected == 'codex' and config['api_fallback_on_codex_failure']:
+    if selected == 'codex' and config['api_share'] > 0 and config['api_fallback_on_codex_failure']:
         order.append('openai_api')
-    elif selected == 'openai_api' and config['codex_fallback_on_api_failure']:
+    elif selected == 'openai_api' and config['codex_share'] > 0 and config['codex_fallback_on_api_failure']:
         order.append('codex')
 
     for index, route in enumerate(order):

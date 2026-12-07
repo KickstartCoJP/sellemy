@@ -9,23 +9,36 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'pipeline'))
 
 
-def test_writer_only_saves_writer_artifacts():
+def test_writer_only_saves_writer_artifacts(monkeypatch):
+    monkeypatch.setenv("SELLEMY_REQUIRE_PRODUCT_IMAGE_AUDIT","0")
     from role_execution_writer import writer
-    topic = {'slug': 'test-item', 'category': 'gadget', 'title': 'test'}
-    evidence = {'slug': 'test-item', 'products': []}
-    payload = {'status': 'READY', 'summary': '', 'how_to_choose': '', 'products': []}
-    def artifact(slug, name, default=None):
-        return {'topic.json': topic, 'evidence.json': evidence}.get(name, default)
-    with patch('role_execution_writer.read_artifact', side_effect=artifact), \
-         patch('role_execution_writer.write_artifact') as save, \
+    from quality_fixtures import accepted_fixture
+    payload,evidence,_=accepted_fixture()
+    topic={'slug':payload['slug'],'category':payload['category'],'title':'test'}
+    artifacts={'topic.json':topic,'evidence.json':evidence}
+    def artifact(slug,name,default=None):
+        return artifacts.get(name,default)
+    def store(slug,name,value):
+        from copy import deepcopy
+        artifacts[name]=deepcopy(value)
+    with patch('role_execution_writer.read_artifact',side_effect=artifact), \
+         patch('role_execution_writer.write_artifact',side_effect=store) as save, \
+         patch('growth_recovery.load_job',return_value={'source':'runtime'}), \
+         patch('growth_role_business.load_job',return_value={'source':'runtime'}), \
          patch('role_execution_writer.record_execution'), \
-         patch('comparison_acceptance.product_issues', return_value=[]), \
-         patch('editorial_plan.build_editorial_plan', return_value={'outline': 'a'}), \
-         patch('writer_runtime.invoke_writer', return_value=(payload, {'session_id': 's1'})):
-        receipt = writer('test-item')
+         patch('comparison_acceptance.product_issues',return_value=[]), \
+         patch('editorial_plan.build_editorial_plan',return_value={'outline':'a'}), \
+         patch('writer_runtime.invoke_writer',return_value=(payload,{'session_id':'s1'})):
+        receipt=writer('test-item')
     assert receipt['writer_ready'] is True
     names = [c.args[1] for c in save.call_args_list]
-    assert names == ['editorial-plan.json', 'payload.json']
+    assert names == ['editorial-plan.json','gate-feedback.json','payload.json','gate-feedback.json']
+    assert save.call_args_list[1].args[2]['writer_pending_commit']['payload']==payload
+    assert 'writer_pending_commit' not in artifacts['gate-feedback.json']
+    from comparison_acceptance import digest,evidence_content
+    marker=save.call_args_list[-1].args[2]['review_resume']
+    assert marker['payload_sha256']==digest(payload)
+    assert marker['evidence_sha256']==digest(evidence_content(evidence))
     assert not set(names).intersection({'qa.json', 'acceptance.json', 'qa-certification.json'})
 
 
@@ -39,6 +52,8 @@ def test_reviewer_saves_qa_not_writer_payload():
         return {'topic.json': topic, 'evidence.json': evidence,
                 'payload.json': payload, 'editorial-plan.json': plan}.get(name, default)
     with patch('role_execution_writer.read_artifact', side_effect=artifact), \
+         patch('growth_recovery.load_job', return_value={'source':'legacy_repair'}), \
+         patch('growth_role_business.load_job', return_value={'source':'legacy_repair'}), \
          patch('role_execution_writer.write_artifact') as save, \
          patch('role_execution_writer.save_writer_result') as completed, \
          patch('role_execution_writer.evaluate_candidate', return_value=('', [], {'overall_pass': True})), \
@@ -111,6 +126,8 @@ def test_reviewer_failed_quality_never_advances_to_ceo_review():
         return {'topic.json': {'slug': 'x'}, 'evidence.json': {'slug': 'x', 'products': []},
                 'payload.json': payload, 'editorial-plan.json': {'outline': 'x'}}.get(name, default)
     with patch('role_execution_writer.read_artifact', side_effect=artifact), \
+         patch('growth_recovery.load_job', return_value={'source':'legacy_repair'}), \
+         patch('growth_role_business.load_job', return_value={'source':'legacy_repair'}), \
          patch('role_execution_writer.write_artifact'), \
          patch('role_execution_writer.save_writer_result') as save_result, \
          patch('role_execution_writer.mark_failure') as failed, \
@@ -133,6 +150,8 @@ def test_reviewer_failed_quality_never_advances_to_ceo_review():
 def test_publish_never_mutates_repository_after_acceptance_rejection():
     from role_execution_publish import publish
     with patch('role_execution_publish._preflight', side_effect=ValueError('acceptance rejected')), \
+         patch('role_execution_publish.load_job', return_value={'status':'ACTIVE','current_stage':'PUBLISH_PENDING'}), \
+         patch('role_execution_publish.mark_failure') as failure, \
          patch('role_execution_publish._publish') as push, \
          patch('role_execution_publish.materialize_for_publish') as materialize:
         try:
@@ -143,3 +162,4 @@ def test_publish_never_mutates_repository_after_acceptance_rejection():
             raise AssertionError('invalid publication was accepted')
     push.assert_not_called()
     materialize.assert_not_called()
+    assert failure.call_args.kwargs["failure_class"]=="runtime_infrastructure"

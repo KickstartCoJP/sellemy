@@ -12,32 +12,49 @@ def specific_requirements(plan):
 
 
 class EditorialPlanError(ValueError):
-    def __init__(self, message, *, receipt=None):
+    def __init__(self, message, *, receipt=None, quality_failure=False):
         super().__init__(message)
         self.receipt = receipt if isinstance(receipt, dict) else {}
+        self.quality_failure=quality_failure
 
-def validate_receipt(plan, payload, receipt):
-    if not isinstance(receipt, dict):
+def _contract_errors(plan,payload,receipt):
+    if not isinstance(receipt,dict):
         return ['receipt is not an object']
-    if receipt.get('schema') != 'sellemy-editorial-plan-review/v1':
+    if receipt.get('schema')!='sellemy-editorial-plan-review/v1':
         return ['schema mismatch']
-    if receipt.get('plan_hash') != digest(plan) or receipt.get('payload_hash') != digest(payload):
+    if receipt.get('plan_hash')!=digest(plan) or receipt.get('payload_hash')!=digest(payload):
         return ['stale plan or article']
-    items = receipt.get('items')
-    if not isinstance(items, list):
-        return ['missing criteria']
-    required = [x['id'] for x in specific_requirements(plan)]
-    if [x.get('id') for x in items if isinstance(x,dict)] != required:
+    items=receipt.get('items')
+    required=[x['id'] for x in specific_requirements(plan)]
+    if not isinstance(items,list) or not all(isinstance(row,dict) for row in items):
+        return ['missing or malformed criteria']
+    if [row.get('id') for row in items]!=required:
         return ['criterion IDs do not match plan']
-    article = json.dumps(payload, ensure_ascii=False)
-    errors = []
-    for item in items:
-        if item.get('verdict') != 'PASS':
-            errors.append(str(item.get('id')) + ': not passed: ' + str(item.get('reason') or 'reviewer supplied no reason')[:450])
-        quote = item.get('article_quote')
-        if not isinstance(quote,str) or len(quote.strip()) < 3 or quote not in article:
-            errors.append(str(item.get('id')) + ': missing article quote')
+    article=json.dumps(payload,ensure_ascii=False)
+    errors=[]
+    for row in items:
+        verdict=row.get('verdict')
+        if verdict not in {'PASS','FAIL'}:
+            errors.append(str(row.get('id'))+': invalid or indeterminate verdict')
+        if not isinstance(row.get('reason'),str) or not row['reason'].strip():
+            errors.append(str(row.get('id'))+': missing rationale')
+        quote=row.get('article_quote')
+        # An omitted requirement has no matching quote. Explicit FAIL with an
+        # empty quote is allowed by the existing reviewer prompt.
+        if not isinstance(quote,str) or (not (verdict=='FAIL' and not quote.strip())
+                and (len(quote.strip())<3 or quote not in article)):
+            errors.append(str(row.get('id'))+': missing or fabricated article quote')
     return errors
+
+
+def validate_receipt(plan,payload,receipt):
+    errors=_contract_errors(plan,payload,receipt)
+    if errors:
+        return errors
+    return [str(row['id'])+': not passed: '+row['reason'][:450]
+            for row in receipt['items'] if row['verdict']=='FAIL']
+
+
 def independent_plan_review(plan, payload, judge=None, *, evidence=None):
     if judge is None:
         from independent_quality_gate import _judge
@@ -66,5 +83,7 @@ def independent_plan_review(plan, payload, judge=None, *, evidence=None):
     receipt = judge(instruction + json.dumps(data,ensure_ascii=False))
     errors = validate_receipt(plan,payload,receipt)
     if errors:
-        raise EditorialPlanError('; '.join(errors), receipt=receipt)
+        explicit=not _contract_errors(plan,payload,receipt) and any(
+            row['verdict']=='FAIL' for row in receipt['items'])
+        raise EditorialPlanError('; '.join(errors),receipt=receipt,quality_failure=explicit)
     return receipt

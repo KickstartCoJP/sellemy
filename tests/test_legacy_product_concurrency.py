@@ -31,7 +31,7 @@ def test_batch_actual_overlap_bounded_unique_and_failure_isolated(monkeypatch):
         started.append(slug)
         reply = {'ok': slug != 'b', 'result': {'slug': slug}, 'error': 'existing QA rejection'}
         return subprocess.Popen([sys.executable, '-c',
-            'import sys,json; assert json.load(sys.stdin)==json.loads(sys.argv[1]); print(sys.argv[2])',
+            'import sys,json,re; req=json.load(sys.stdin); expected=json.loads(sys.argv[1]); token=req.pop("parallel_attempt_id",None); assert req==expected; assert (token is None if not expected else bool(re.fullmatch("[0-9a-f]{32}",token or ""))); print(sys.argv[2])',
             json.dumps(expected[slug]), json.dumps(reply)],
             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
             text=True, start_new_session=True)

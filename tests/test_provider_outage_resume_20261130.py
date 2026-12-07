@@ -29,8 +29,12 @@ def test_provider_failure_preserves_checkpoint_and_quality_budget(stage,role,cur
     prior=job('a',current);prior['consecutive_quality_failures']=9;prior['quality_ng_by_gate']={stage:9};prior['review_id']='unified:exact'
     gr._atomic_json(gr.state_path('a'),prior)
     gr.write_artifact('a','payload.json',{'immutable':'draft'})
-    with patch.object(gr,'_update_quality_streak',side_effect=AssertionError('quality counter touched')):
+    streak=gr.STATE_ROOT/'quality-failure-streak.json'
+    gr._atomic_json(streak,{'count':9,'recent_slugs':['a']})
+    before_streak=streak.read_bytes()
+    with patch.object(gr,'_commit_quality_failure_locked',side_effect=AssertionError('quality counter touched')):
         after=gr.mark_failure('a',stage=stage,failure_class='role_quality',failure_code='OLD_ERROR',reason=CREDIT,role_return=True,role=role)
+    assert streak.read_bytes()==before_streak
     assert after['current_stage']==current and after['status']=='ACTIVE'
     assert after['review_id']==prior['review_id']
     for key in ('retry_count_by_stage','role_returns','quality_ng_by_gate','consecutive_quality_failures'):

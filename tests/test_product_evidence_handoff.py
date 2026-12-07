@@ -38,6 +38,7 @@ def test_topic_selection_passes_exact_six_reviewed_records_not_discovery_rows():
     from unittest.mock import patch
     with (patch.object(business, 'rank_candidates', return_value=[topic]),
           patch.object(business, 'collect_unique_products', return_value=(discovery, {'complete': True})),
+          patch('safety_recall.unsafe_products', return_value=([], [])),
           patch.object(business, 'select_six', return_value=(selected, {'axes': []})),
           patch.object(business, 'build_evidence', return_value={'products': selected}),
           patch.object(business, 'independent_review', return_value={'review': {'status': 'ACCEPTED'}}),

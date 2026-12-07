@@ -50,17 +50,11 @@ def _atomic_json(path: Path, value: dict) -> None:
 
 
 def _append_jsonl(path: Path, value: dict) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    encoded = (_canonical_json(value) + '\n').encode('utf-8')
-    descriptor = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
-    try:
-        written = 0
-        while written < len(encoded):
-            written += os.write(descriptor, encoded[written:])
-        os.fsync(descriptor)
-    finally:
-        os.close(descriptor)
-    directory_fd = os.open(path.parent, os.O_RDONLY)
+    # Same append-only durability and interrupted-tail handling used by
+    # growth job history. The controller already owns the admission lock.
+    from growth_recovery import _append_jsonl as append
+    append(path,value)
+    directory_fd=os.open(path.parent,os.O_RDONLY)
     try:
         os.fsync(directory_fd)
     finally:
@@ -70,15 +64,20 @@ def _append_jsonl(path: Path, value: dict) -> None:
 def _read_jsonl(path: Path) -> list[dict]:
     if not path.exists():
         return []
-    records = []
-    for number, line in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
-        if not line.strip():
-            continue
+    records=[]
+    raw=path.read_bytes()
+    lines=raw.splitlines()
+    for number,line in enumerate(lines,1):
+        if not line.strip():continue
         try:
-            value = json.loads(line)
-        except json.JSONDecodeError as exc:
+            value=json.loads(line)
+        except (ValueError,UnicodeError) as exc:
+            # Only the last unterminated fragment can be an interrupted append.
+            # Never discard a complete corrupt record or change prior evidence.
+            if number==len(lines) and not raw.endswith(b'\n'):
+                break
             raise AdaptivePublishError(f'corrupt append-only record {path}:{number}') from exc
-        if not isinstance(value, dict):
+        if not isinstance(value,dict):
             raise AdaptivePublishError(f'non-object append-only record {path}:{number}')
         records.append(value)
     return records
@@ -301,6 +300,23 @@ class AdaptivePublishController:
         green_streak = 0
         minimum_red_streak = 0
         technical_faults = {'post_publish_evaluation_failed', 'feedback_task_bridge_failed'}
+        zone = ZoneInfo(self.config.get('timezone', 'Asia/Tokyo'))
+        counted = set()
+        def review_day_key(row):
+            if not self._review_is_new(row):
+                return None
+            try:
+                at = datetime.fromisoformat(row['evaluated_at'])
+                if at.tzinfo is None:
+                    return None
+                return (at.astimezone(zone).date(), row['slug'])
+            except (ValueError, TypeError, KeyError):
+                return None
+        for row in records[:seed_count]:
+            if row.get('overall') == 'green' and self._review_is_new(row):
+                key = review_day_key(row)
+                if key is not None:
+                    counted.add(key)
         for row in records[seed_count:]:
             # Technical failures and their verified recovery are not CEO quality votes.
             if row.get('evaluation_basis') == 'quality_control_recovery' or technical_faults.intersection(row.get('issues') or []):
@@ -309,6 +325,12 @@ class AdaptivePublishController:
                 continue
             grade = row.get('overall')
             if grade == 'green':
+                if not self._review_is_new(row):
+                    continue
+                key = review_day_key(row)
+                if key is None or key in counted:
+                    continue
+                counted.add(key)
                 green_streak += 1
                 minimum_red_streak = 0
                 if green_streak >= int(self.config['green_streak_to_increase']) and target < maximum:
@@ -372,26 +394,51 @@ class AdaptivePublishController:
                 commits.add(commit)
         return commits
 
+    @staticmethod
+    def _review_is_new(row):
+        if row.get('evaluation_basis')!='ceo_review_arrival' or not row.get('slug'):
+            return False
+        source=row.get('source')
+        if source is None:
+            from growth_recovery import load_job, job_dir
+            try:
+                state=load_job(row['slug'])
+                source=state.get('source')
+                at=datetime.fromisoformat(row['evaluated_at'])
+                history=job_dir(row['slug'])/'history.jsonl'
+                if history.exists():
+                    events=[json.loads(line) for line in history.read_text().splitlines() if line.strip()]
+                    bindings=[]
+                    for event in events:
+                        kind=event.get('event')
+                        if kind not in ('JOB_CREATED','LEGACY_THEME_ONLY_SOURCE_BOUND'):
+                            continue
+                        t=datetime.fromisoformat(event['at'])
+                        origin=(event.get('detail') or {}).get('source') if kind=='JOB_CREATED' else 'legacy_repair'
+                        if origin:
+                            bindings.append((t,origin))
+                    if bindings:
+                        eligible=[binding for binding in bindings if binding[0]<=at]
+                        source=max(eligible)[1] if eligible else None
+            except (OSError,ValueError,TypeError,KeyError):
+                source=None
+        return source=='runtime'
+
     def _produced_articles_for_local_date(self, local_date, zone: ZoneInfo) -> set[str]:
         # Review arrival is the production completion event; legacy repairs do
         # not consume the normal new-topic target, nor does publication.
         produced = set()
         from growth_recovery import load_job
         for row in self.feedback():
-            if row.get('evaluation_basis') != 'ceo_review_arrival' or not row.get('slug'):
+            if not self._review_is_new(row):
                 continue
             try:
                 at = datetime.fromisoformat(row['evaluated_at'])
-                if at.astimezone(zone).date() != local_date:
+                if at.tzinfo is None or at.astimezone(zone).date() != local_date:
                     continue
             except (ValueError, KeyError, TypeError):
                 continue
-            source = row.get('source')
-            if source is None:
-                try: source = load_job(row['slug']).get('source')
-                except (OSError, ValueError): pass
-            if source != 'legacy_repair':
-                produced.add(row['slug'])
+            produced.add(row['slug'])
         return produced
 
     @property
@@ -425,38 +472,59 @@ class AdaptivePublishController:
             return plan['slots']
         return publish_slots_for_target(self.config, state['target_per_day'])
 
-    def _recompose_from(self, *, start_minute: int, remaining_needed: int) -> list[str]:
+    def _recompose_from(self, *, start_minute: int, remaining_needed: int, claimed=()) -> list[str]:
         if remaining_needed <= 0 or start_minute >= 24 * 60:
             return []
-        span = (24 * 60) - start_minute
-        return [
-            self._clock(start_minute + round(index * span / remaining_needed))
-            for index in range(remaining_needed)
-        ]
+        blocked = {self._minutes(slot) for slot in claimed}
+        minutes = [minute for minute in range(start_minute,24*60) if minute not in blocked]
+        count=min(remaining_needed,len(minutes))
+        return [self._clock(minutes[round(index*len(minutes)/count)]) for index in range(count)]
 
-    def reschedule_after_failure(self, *, failed_slot: str, now: datetime | None = None) -> dict:
+    def reschedule_after_failure(self, *, failed_slot: str, now: datetime | None = None, missed_slots: list[str] | None = None) -> dict:
         zone = ZoneInfo(self.config.get('timezone', 'Asia/Tokyo'))
         local = (now or datetime.now(zone)).astimezone(zone)
         state = self.current_state()
-        produced_today = len(self._produced_articles_for_local_date(local.date(), zone))
-        remaining_needed = max(0, int(state['target_per_day']) - produced_today)
+        completed = self._produced_articles_for_local_date(local.date(), zone)
+        produced_today = len(completed)
+        claims = _read_jsonl(self.admissions_path)
+        day=local.date().isoformat()
+        attached=self._claimed_jobs(day)
+        pending = self._pending_claim_slugs(day,claims,completed,attached)
+        remaining_needed = max(0, int(state['target_per_day']) - produced_today - len(pending))
         active_slots = self._active_slots(local.date(), state)
+        failed_job=attached.get(day+'::'+failed_slot)
+        if not missed_slots and failed_job and failed_job.get('slug') in pending:
+            # The admitted article is still capable of reaching review. Do not
+            # compensate it or mark its reservation as handled; a later terminal
+            # failure must remain eligible for actual compensation.
+            return {'date':day,'mode':'in_progress','failed_slot':failed_slot,
+                    'target_per_day':state['target_per_day'],'produced_today':produced_today,
+                    'pending_count':len(pending),'remaining_needed':remaining_needed,
+                    'slots':active_slots,'next_slot':None}
         failed_minute = self._minutes(failed_slot)
-        future = sorted(self._minutes(slot) for slot in active_slots if self._minutes(slot) > failed_minute)
-        boundary = future[0] if future else 24 * 60
+        minute_now = local.hour * 60 + local.minute
+        claimed={row['slot'] for row in claims if str(row.get('admission_id','')).startswith(day+'::')}
+        future = sorted(self._minutes(slot) for slot in active_slots
+                        if slot not in claimed and self._minutes(slot) > failed_minute and self._minutes(slot) >= minute_now)
+        boundary = future[0] if future else min(1439, minute_now + 1)
+        while boundary<24*60 and self._clock(boundary) in claimed:
+            boundary+=1
         midpoint = failed_minute + (boundary - failed_minute) // 2
 
         # Keep downstream slots unchanged while there is at least one hour between
         # the proposed recovery and the next scheduled slot. Otherwise rebuild the
         # remaining day from the next scheduled slot.
-        if remaining_needed > 0 and boundary - midpoint >= 60:
+        if not missed_slots and not pending and remaining_needed > 0 and midpoint >= minute_now and boundary - midpoint >= 60 and self._clock(midpoint) not in claimed:
             slots = sorted(set(active_slots + [self._clock(midpoint)]), key=self._minutes)
             mode = 'local_recovery'
             next_slot = self._clock(midpoint)
-        elif boundary < 24 * 60 and remaining_needed > 0:
-            rebuilt = self._recompose_from(start_minute=boundary, remaining_needed=remaining_needed)
-            past = [slot for slot in active_slots if self._minutes(slot) < boundary]
-            slots = past + rebuilt
+        elif minute_now < 24 * 60 and remaining_needed > 0:
+            rebuilt = self._recompose_from(start_minute=boundary, remaining_needed=remaining_needed,claimed=claimed)
+            if len(rebuilt)<remaining_needed and minute_now<boundary:
+                boundary=minute_now
+                rebuilt=self._recompose_from(start_minute=boundary,remaining_needed=remaining_needed,claimed=claimed)
+            past = [slot for slot in active_slots if self._minutes(slot) < boundary or slot in claimed]
+            slots = sorted(set(past+rebuilt),key=self._minutes)
             mode = 'full_recompose'
             next_slot = rebuilt[0] if rebuilt else None
         else:
@@ -469,15 +537,64 @@ class AdaptivePublishController:
             'recalculated_at': local.astimezone(timezone.utc).isoformat(),
             'target_per_day': state['target_per_day'],
             'produced_today': produced_today,
-            'remaining_needed': remaining_needed,
+            'remaining_needed': remaining_needed, 'pending_count':len(pending),
             'failed_slot': failed_slot,
             'boundary_slot': None if boundary == 24 * 60 else self._clock(boundary),
             'mode': mode,
             'next_slot': next_slot,
             'slots': slots,
+            'reconciled_missed_slots': sorted(set((self._recovery_plan(local.date()) or {}).get('reconciled_missed_slots', [])) | set(missed_slots or [failed_slot])),
         }
         _atomic_json(self.recovery_schedule_path, payload)
         return payload
+
+    def _claimed_jobs(self, day):
+        from growth_recovery import JOBS_ROOT
+        attached={}
+        for path in JOBS_ROOT.glob('*/scheduled-admission.json'):
+            try:
+                claim=json.loads(path.read_text())
+                if not str(claim.get('admission_id','')).startswith(day+'::'):
+                    continue
+                state=json.loads((path.parent/'state.json').read_text())
+                attached[claim['admission_id']]=state
+            except (OSError,ValueError,KeyError,TypeError):
+                continue
+        return attached
+
+    @staticmethod
+    def _claim_in_progress(state, completed):
+        return (state.get('status')=='ACTIVE'
+                and state.get('source','runtime')=='runtime'
+                and state.get('slug') not in completed
+                and state.get('current_stage') not in {
+                    'PRODUCT_HOLD','STATE_HOLD','PLANNING_HOLD','EYECATCH_PENDING','PUBLISH_PENDING'})
+
+    def _pending_claim_slugs(self, day, claims, completed, attached=None):
+        attached=self._claimed_jobs(day) if attached is None else attached
+        return {state['slug'] for claim in claims
+                if (state:=attached.get(claim.get('admission_id'))) and self._claim_in_progress(state,completed)}
+
+    def _abandoned_claims(self, day, now, claims, completed, attached=None):
+        attached=self._claimed_jobs(day) if attached is None else attached
+        abandoned=[]
+        for claim in claims:
+            ident=claim.get('admission_id','')
+            if not ident.startswith(day+'::'):
+                continue
+            try:
+                age=(now-datetime.fromisoformat(claim['admitted_at'])).total_seconds()
+            except (KeyError,ValueError,TypeError):
+                continue
+            if age<=60*int(self.config['slot_grace_minutes']):
+                continue
+            state=attached.get(ident)
+            if state and (state.get('slug') in completed or
+                          self._claim_in_progress(state,completed) or
+                          state.get('current_stage') in {'EYECATCH_PENDING','PUBLISH_PENDING','PUBLISHED'}):
+                continue
+            abandoned.append(claim['slot'])
+        return abandoned
 
     def admit_scheduled(self, now: datetime | None = None) -> dict:
         zone = ZoneInfo(self.config.get('timezone', 'Asia/Tokyo'))
@@ -485,7 +602,8 @@ class AdaptivePublishController:
         with self._lock():
             state = self.current_state()
 
-            produced_today = len(self._produced_articles_for_local_date(local.date(), zone))
+            completed = self._produced_articles_for_local_date(local.date(), zone)
+            produced_today = len(completed)
             if produced_today >= int(state['target_per_day']):
                 return {
                     'allowed': False, 'reason': 'daily_target_satisfied', 'slot': None, 'state': state,
@@ -494,6 +612,40 @@ class AdaptivePublishController:
 
             slots = self._active_slots(local.date(), state)
             minute_of_day = local.hour * 60 + local.minute
+            grace = int(self.config['slot_grace_minutes'])
+            day = local.date().isoformat()
+            prior = _read_jsonl(self.admissions_path)
+            attached=self._claimed_jobs(day)
+            pending=self._pending_claim_slugs(day,prior,completed,attached)
+            if produced_today+len(pending)>=int(state['target_per_day']):
+                return {'allowed':False,'reason':'daily_target_reserved','slot':None,'state':state,
+                        'produced_today':produced_today,'pending_count':len(pending)}
+            claimed = {row.get('slot') for row in prior if str(row.get('admission_id','')).startswith(day+'::')}
+            previous_plan = self._recovery_plan(local.date()) or {}
+            reconciled = set(previous_plan.get('reconciled_missed_slots') or [])
+            missed = [slot for slot in slots if self._minutes(slot) + grace < minute_of_day
+                      and slot not in claimed and slot not in reconciled]
+            abandoned = self._abandoned_claims(day,local,prior,completed,attached)
+            missed = sorted(set(missed) | (set(abandoned)-reconciled), key=self._minutes)
+            if missed:
+                # A completed recovery may already have filled the missed opportunity.
+                # Keep the downstream schedule in that case; do not count the same
+                # completed review again on a later tick.
+                accounted = int(previous_plan.get('missed_slots_covered_by_arrivals', 0))
+                arrivals = max(0, produced_today - int(previous_plan.get('produced_today', 0)) - accounted) if previous_plan else 0
+                future_unclaimed=sum(1 for slot in slots if self._minutes(slot)+grace>=minute_of_day and slot not in claimed)
+                needed=max(0,int(state['target_per_day'])-produced_today-len(pending))
+                # In a recomposed plan, completion of a reserved job is not
+                # compensation for an unrelated missed slot.
+                enough=(future_unclaimed>=needed if previous_plan.get('mode')=='full_recompose'
+                        else arrivals>=len(missed))
+                if enough:
+                    previous_plan['reconciled_missed_slots'] = sorted(reconciled | set(missed))
+                    previous_plan['missed_slots_covered_by_arrivals'] = accounted + len(missed)
+                    _atomic_json(self.recovery_schedule_path, previous_plan)
+                else:
+                    plan = self.reschedule_after_failure(failed_slot=missed[-1], now=local, missed_slots=missed)
+                    slots = plan['slots']
             eligible = []
             for slot in slots:
                 delay = minute_of_day - self._minutes(slot)
@@ -502,7 +654,8 @@ class AdaptivePublishController:
             if not eligible:
                 return {'allowed': False, 'reason': 'slot_not_enabled_for_target', 'slot': None, 'state': state}
 
-            slot = min(eligible)[1]
+            unclaimed=[entry for entry in eligible if entry[1] not in claimed]
+            slot = min(unclaimed or eligible)[1]
             admission_id = f'{local.date().isoformat()}::{slot}'
             prior = _read_jsonl(self.admissions_path)
             if any(row.get('admission_id') == admission_id for row in prior):
@@ -546,12 +699,32 @@ class AdaptivePublishController:
             _atomic_json(self.state_path, state)
             return feedback, state
 
-    def record_ceo_review_arrival(self, slug: str, payload_sha256: str, *, source: str | None = None) -> tuple[dict, dict]:
-        # One Green for each article version actually delivered to CEO review.
-        event_id = _sha256_bytes(f'ceo-review-arrival:{slug}:{payload_sha256}'.encode())
+    def record_ceo_review_arrival(self, slug: str, payload_sha256: str, *, source: str | None = None,
+                                  review_id: str | None = None, submitted_at: str | None = None) -> tuple[dict, dict]:
+        # Registry identity and actual submission day are authoritative for
+        # new arrivals. Legacy callers retain their existing idempotency key.
+        if review_id:
+            if not submitted_at or datetime.fromisoformat(submitted_at).tzinfo is None:
+                raise AdaptivePublishError('review arrival requires timestamp with timezone')
+            event_id = _sha256_bytes(f'ceo-review-arrival:{review_id}'.encode())
+            # Already recorded historical event on the same day is not a new
+            # production arrival. Keep historical evidence without rewriting it.
+            zone=ZoneInfo(self.config.get('timezone','Asia/Tokyo'))
+            day=datetime.fromisoformat(submitted_at).astimezone(zone).date()
+            for row in self.feedback():
+                if (row.get('evaluation_basis')=='ceo_review_arrival' and not row.get('review_id')
+                        and row.get('slug')==slug and row.get('payload_sha256')==payload_sha256):
+                    try:
+                        if datetime.fromisoformat(row['evaluated_at']).astimezone(zone).date()==day:
+                            return self.record_feedback(row)
+                    except (KeyError,ValueError,TypeError):
+                        continue
+        else:
+            event_id = _sha256_bytes(f'ceo-review-arrival:{slug}:{payload_sha256}'.encode())
         feedback = {
             'schema_version': 1, 'event_id': event_id, 'slug': slug,
-            'commit': '', 'evaluated_at': datetime.now(timezone.utc).isoformat(),
+            'commit': '', 'evaluated_at': submitted_at or datetime.now(timezone.utc).isoformat(),
+            **({'review_id':review_id} if review_id else {}),
             'overall': 'green', 'evaluation_basis': 'ceo_review_arrival',
             'payload_sha256': payload_sha256, 'source':source, 'issues': [],
             'artifacts': {'payload_sha256': payload_sha256},

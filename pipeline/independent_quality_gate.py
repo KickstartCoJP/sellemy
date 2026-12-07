@@ -6,7 +6,7 @@ from core_codex_environment import prepare, command_with_policy, CodexEnvironmen
 from editorial_qa import make_input as editorial_input,review_prompt as editorial_prompt,make_receipt as editorial_receipt,validate_verdict
 from claim_qa import make_input as claim_input,review_prompt as claim_prompt,make_receipt as claim_receipt,validate_receipt,reusable_findings
 from comparison_acceptance import product_issues,require_acceptance
-from safety_article_qa import review as safety_review, require_receipt as require_safety_receipt
+from safety_article_qa import review as safety_review, require_receipt as require_safety_receipt, SafetyReviewOutputError, UnsafeArticleRecommendation
 from safety_recall import ProductSafetyError
 
 class QualityGateError(ValueError):
@@ -47,7 +47,7 @@ def issue_receipts(payload,evidence,acceptance,judge=None,*,prior_claim_snapshot
     es=editorial_input(payload)
     try:er=editorial_receipt(judge(editorial_prompt(es)),es)
     except QualityGateError:raise
-    except Exception as exc:raise QualityGateError('editorial',str(exc)) from exc
+    except Exception as exc:raise QualityGateError('reviewer_runtime',str(exc)) from exc
     if er['verdict']!='PASS':raise QualityGateError('editorial',er.get('reason','FAIL'))
     try:cs=claim_input(payload,evidence)
     except Exception as exc:raise QualityGateError('evidence',str(exc)) from exc
@@ -76,7 +76,7 @@ def issue_receipts(payload,evidence,acceptance,judge=None,*,prior_claim_snapshot
             break
         except QualityGateError:raise
         except Exception as exc:
-            if attempt==1:raise QualityGateError('claim',str(exc)) from exc
+            if attempt==1:raise QualityGateError('reviewer_runtime',str(exc)) from exc
     if cr['verdict']=='PASS' and reused:
         cr=claim_receipt({'verdict':'PASS','reason':'Changed claims passed independent QA; unchanged source and article claims reused by exact hashes',
             'findings':[finding for row in reused.values() for finding in row] + cr['findings']},cs)
@@ -86,7 +86,7 @@ def issue_receipts(payload,evidence,acceptance,judge=None,*,prior_claim_snapshot
                 and x.get('article_quote')]
         failure = QualityGateError('claim',[cr.get('reason','FAIL'),
             '削除対象の具体文言: '+json.dumps(quotes,ensure_ascii=False),
-            '該当文言を破棄し、根拠ある内容と一般的な選び方で所定文字数まで補って再編集'])
+            '該当する無根拠な文言だけを削除・訂正し、根拠ある既存記述を保持する。削除部分を文字数合わせで補わない'])
         # A FAIL cannot authorize publication. Its separately grounded PASS
         # product findings may still reduce the next targeted correction QA.
         failure.claim_receipt = cr
@@ -97,12 +97,16 @@ def issue_receipts(payload,evidence,acceptance,judge=None,*,prior_claim_snapshot
 def _issue_safety(payload,evidence,judge):
     try:
         receipt=safety_review(payload,evidence,judge)
+    except SafetyReviewOutputError as exc:
+        raise QualityGateError('reviewer_runtime',str(exc)) from exc
     except ProductSafetyError as exc:
         raise QualityGateError('product_safety', [str(exc)]) from exc
     except QualityGateError:
         raise
+    except UnsafeArticleRecommendation as exc:
+        raise QualityGateError('safety',[str(exc)]) from exc
     except Exception as exc:
-        raise QualityGateError('safety', [str(exc)]) from exc
+        raise QualityGateError('reviewer_runtime',[str(exc)]) from exc
     if receipt['verdict']!='PASS':
         raise QualityGateError('safety', [receipt['reason']] +
             [f.get('article_quote','') for f in receipt.get('findings',[])])

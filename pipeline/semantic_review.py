@@ -73,6 +73,30 @@ REVIEW_SCHEMA = obj({
 })
 
 
+def validate_product_review_output(review,evidence):
+    from responses_provider import validate_output
+    validate_output(review,REVIEW_SCHEMA)
+    expected={p['ref'] for p in evidence['products']}
+    refs=[p['ref'] for p in review['products']]
+    if len(refs)!=len(expected) or len(set(refs))!=len(refs) or set(refs)!=expected:
+        raise ResponsesError('Product QA output does not partition exact product refs',kind='output')
+    if not review['reason'].strip() or any(not row['reason'].strip() for row in review['products']):
+        raise ResponsesError('Product QA output lacks rationale',kind='output')
+    axes={axis['id'] for axis in evidence.get('comparison_axes',[])}
+    if any(s['axis_id'] not in axes for row in review['products'] for s in row['axis_support']):
+        raise ResponsesError('Product QA output contains invalid axis',kind='output')
+    seen=set()
+    for pair in review['duplicate_pair_checks']:
+        a,b=pair['left_ref'],pair['right_ref']
+        key=tuple(sorted((a,b)))
+        if a not in expected or b not in expected or a==b or key in seen:
+            raise ResponsesError('Product QA output contains invalid/duplicate pair refs',kind='output')
+        seen.add(key)
+        items=pair['items']
+        if len({item['item'] for item in items})!=len(items):
+            raise ResponsesError('Product QA output repeats duplicate criteria',kind='output')
+
+
 def independent_review(evidence, payload=None, *, editorial_context=None):
     issues = evidence_issues(evidence)
     if issues:
@@ -124,6 +148,7 @@ def independent_review(evidence, payload=None, *, editorial_context=None):
         json.dumps({'evidence': evidence_content(evidence), 'article': payload, 'unresolved_pairs': unresolved, 'editorial_context': editorial_context or {}}, ensure_ascii=False)
     )
     review, metadata = generate('writer', REVIEW_SCHEMA, prompt)
+    validate_product_review_output(review,evidence)
     # Individual PASS and whole-set FAIL can coexist (e.g. two variants of the
     # same series). Require an actionable, source-grounded reason once rather
     # than replaying hundreds of searches with all six products pinned.
@@ -139,6 +164,7 @@ def independent_review(evidence, payload=None, *, editorial_context=None):
                       'Do not repeat a generic reason. Previous result (untrusted): '
                       + json.dumps(review, ensure_ascii=False))
         review, metadata = generate('writer', REVIEW_SCHEMA, correction)
+        validate_product_review_output(review,evidence)
     # Do not run a second LLM round for each unresolved pair. UNKNOWN is not
     # affirmative duplicate evidence; confirmed pair evidence remains a veto.
     # Facts take precedence over a contradictory status. Never escalate writing

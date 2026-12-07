@@ -63,7 +63,7 @@ def _execute_job(slug: str, result: dict, *, cache_only: bool = False, lane: str
                     raise GrowthRuntimeError('replanning adapter did not return a common pipeline stage')
                 continue
             if action == 'reviewer':
-                receipt = execute_role('reviewer', slug, request={'metadata': {}})
+                receipt = execute_role('reviewer', slug, request={'metadata': inspected.get('review_metadata') or {}})
                 if receipt.get('review_passed') is not True:
                     raise GrowthRuntimeError('reviewer omitted pass receipt')
                 continue
@@ -251,6 +251,9 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                     raise GrowthRuntimeError('unexpected product QA decision')
                 return ''
             result.update({key: value for key, value in created.items() if key != 'slug'})
+            if created.get('deferred'):
+                result['status']='provider_deferred'
+                return ''
             execute_role('planning_commit', created['slug'], request={
                 'provider': planned.get('provider'),
                 'admission': result.get('controller_decision') if scheduled else None})
@@ -279,15 +282,21 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                 queue = execute_role('state_queue', request=queue_request) if lane else execute_role('state_queue')
                 recovery = queue.get('eligible')
         unfinished = queue.get('unfinished') or []
+        fresh_wait = set(queue.get('provider_wait_roles', [])) & {'planning','product'}
+        if lane == 'production' and scheduled and not recovery_only and not fresh_wait:
+            decision = execute_role('scheduler', request={'operation':'admit_scheduled'})
+            result['controller_decision'] = decision
+            if decision['allowed']:
+                recovery = None
         if recovery:
             slug = recovery['slug']
             result.update({'recovery_mode': True, 'recovery_slug': slug})
         else:
-            if recovery_only or 'planning' in queue.get('provider_wait_roles', []):
+            if recovery_only or fresh_wait:
                 result['status'] = 'provider_deferred' if queue.get('provider_wait_roles') else 'recovery_no_eligible_job'
                 return result
             if lane == 'production' and scheduled:
-                decision = execute_role('scheduler', request={'operation':'admit_scheduled'})
+                decision = result.get('controller_decision') or execute_role('scheduler', request={'operation':'admit_scheduled'})
                 result['controller_decision'] = decision
                 if not decision['allowed']:
                     result['status'] = 'skipped_by_controller'
@@ -299,6 +308,8 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                     for row in sorted(unfinished, key=lambda x: x.get('created_at') or '')[:20]]
             result['recovery_mode'] = False
             slug = create_fresh()
+            if not slug and result.get('status') == 'provider_deferred':
+                return result
             if not slug and result.get('status') in {'qa_rejected_topic', 'product_research_hold'}:
                 # A failed single-topic launch ends here. A subsequent launch
                 # is admitted by the existing scheduler, never in this process.

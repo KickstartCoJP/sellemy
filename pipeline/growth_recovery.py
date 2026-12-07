@@ -22,6 +22,7 @@ EXECUTION_EVENTS_PATH = STATE_ROOT / 'execution-events.jsonl'
 TERMINAL_STATUSES = {'PUBLISHED', 'DISCARDED', 'FAILED', 'RETIRED'}
 RETRYABLE_STAGES = {'PLANNING_PENDING', 'WRITER_PENDING', 'QA_FAILED', 'EYECATCH_PENDING', 'PUBLISH_PENDING', 'CEO_EDIT_QA_PENDING'}
 WRITER_MAX_ATTEMPTS = int(os.environ.get('SELLEMY_WRITER_MAX_ATTEMPTS_PER_SLUG', '10'))
+_PARALLEL_PRODUCT_ATTEMPT = None
 
 
 def utcnow() -> datetime:
@@ -46,10 +47,39 @@ def _atomic_json(path: Path, value: Any) -> None:
 def _append_jsonl(path: Path, value: dict) -> None:
     import fcntl
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open('a', encoding='utf-8') as handle:
+    with path.open('a+b') as handle:
         fcntl.flock(handle.fileno(), fcntl.LOCK_EX)
         try:
-            handle.write(json.dumps(value, ensure_ascii=False, sort_keys=True) + '\n')
+            # A killed process can leave only the final JSON record partly
+            # written. Preserve all complete records; repair that tail before
+            # appending another event under the same file lock.
+            handle.seek(0,os.SEEK_END)
+            end=handle.tell()
+            if end:
+                handle.seek(end-1)
+                if handle.read(1)!=b'\n':
+                    pos=end
+                    boundary=0
+                    while pos:
+                        begin=max(0,pos-4096)
+                        handle.seek(begin)
+                        block=handle.read(pos-begin)
+                        index=block.rfind(b'\n')
+                        if index>=0:
+                            boundary=begin+index+1
+                            break
+                        pos=begin
+                    handle.seek(boundary)
+                    tail=handle.read(end-boundary)
+                    try:
+                        valid=isinstance(json.loads(tail),dict)
+                    except (ValueError,UnicodeError):
+                        valid=False
+                    if valid:
+                        handle.write(b'\n')
+                    else:
+                        handle.truncate(boundary)
+            handle.write((json.dumps(value, ensure_ascii=False, sort_keys=True)+'\n').encode('utf-8'))
             handle.flush()
             os.fsync(handle.fileno())
         finally:
@@ -73,6 +103,8 @@ def load_job(slug: str) -> dict:
 
 def _save_state(state: dict, *, event: str, detail: dict | None = None) -> dict:
     state = dict(state)
+    if state.get('parallel_product_attempt')!=_PARALLEL_PRODUCT_ATTEMPT:
+        state.pop('parallel_product_attempt',None)
     state['updated_at'] = _iso()
     slug = state['slug']
     _atomic_json(state_path(slug), state)
@@ -111,9 +143,15 @@ def read_artifact(slug: str, name: str, default: Any = None) -> Any:
     return path.read_bytes()
 
 
+def product_search_progress(slug):
+    # Distinguish a missing checkpoint from a present, damaged one.
+    value=read_artifact(slug,'product-search-progress.json',None)
+    return {} if value is None and not (job_dir(slug)/'product-search-progress.json').exists() else value
+
+
 def create_job(*, topic: dict, evidence: dict, selection: dict, planning_provider: dict | None,
                viability_probes: list[dict], source: str = 'runtime',
-               save_planning_provider: bool = True) -> dict:
+               save_planning_provider: bool = True, admission: dict | None = None) -> dict:
     slug = str(topic['slug'])
     if state_path(slug).is_file():
         return load_job(slug)
@@ -147,6 +185,8 @@ def create_job(*, topic: dict, evidence: dict, selection: dict, planning_provide
     if save_planning_provider:
         write_artifact(slug, 'planning-provider.json', planning_provider or {})
     write_artifact(slug, 'viability-probes.json', viability_probes)
+    if admission and admission.get('allowed'):
+        write_artifact(slug,'scheduled-admission.json',admission.get('receipt') or {})
     return _save_state(state, event='JOB_CREATED', detail={'source': source})
 
 
@@ -209,6 +249,14 @@ def all_jobs() -> list[dict]:
                                for name in ('created_at', 'updated_at'))
                     or not isinstance(row.get('next_retry_at'), (str, type(None)))):
                 raise ValueError('wrong type, identity, or state fields')
+            if row['status'] == 'ACTIVE':
+                due = row.get('next_retry_at')
+                if due is not None and datetime.fromisoformat(due).utcoffset() is None:
+                    raise ValueError('retry timestamp requires timezone')
+                retry = row.get('provider_retry')
+                if retry is not None and (not isinstance(retry, dict) or
+                        (retry and (not isinstance(retry.get('role'), str) or not retry['role']))):
+                    raise ValueError('invalid provider retry checkpoint')
         except (ValueError, UnicodeDecodeError, TypeError) as exc:
             row = _hold_invalid_state(directory, raw, f'{type(exc).__name__}: {exc}')
         rows.append(row)
@@ -254,6 +302,12 @@ def recover_legacy_failed_jobs() -> list[str]:
             # A live published article cannot be discarded by legacy schema migration.
             continue
         selection = read_artifact(row['slug'], 'selection.json', {}) or {}
+        if row.get('source')=='runtime' and row.get('status')=='ACTIVE' and row.get('current_stage') in {'WRITER_PENDING','QA_FAILED'}:
+            topic=read_artifact(row['slug'],'topic.json',{}) or {}
+            progress=product_search_progress(row['slug'])
+            evidence=read_artifact(row['slug'],'evidence.json',{}) or {}
+            if topic.get('candidate_first') is True and (not isinstance(progress,dict) or 'commit_pending' in progress or progress.get('fresh_in_progress') or not isinstance(evidence,dict) or not evidence.get('products')):
+                continue
         axes=selection.get('axes') or []
         flat=(selection.get('method')=='candidate_first_v1' and selection.get('grouping_mode')=='standard'
               and len(axes)==1 and axes[0].get('axis_id')=='popular' and len(axes[0].get('products') or [])==6)
@@ -284,6 +338,9 @@ def provider_unavailable(reason: object) -> bool:
         'usage limit exceeded', 'you have hit your usage limit', 'you have reached your usage limit',
         'rate limit exceeded', 'rate limit reached', 'insufficient_quota',
         'selected model is at capacity', 'transport channel closed, when authrequired(authrequirederror',
+        'openai api key unavailable', 'api key missing', 'authentication required',
+        'authentication failed', 'invalid api key', 'token expired', 'unauthorized',
+        'connection refused', 'connection reset', 'websocket closed', 'stream disconnected',
     ))
 
 
@@ -300,8 +357,169 @@ def defer_provider(slug: str, *, role: str, reason: str) -> dict:
     retries = dict(state.get('runtime_retries') or {})
     retries[role] = int(retries.get(role) or 0) + 1
     state['runtime_retries'] = retries
-    return _save_state(state, event='PROVIDER_RETRY_DEFERRED', detail={
-        'role': role, 'next_retry_at': state['next_retry_at'], 'reason': reason[:500]})
+    saved=_save_state(state,event='PROVIDER_RETRY_DEFERRED',detail={
+        'role':role,'next_retry_at':state['next_retry_at'],'reason':reason[:500]})
+    record_execution(slug=slug,role=role,event_type='runtime_retry',stage=role,
+                     failure_class='runtime_infrastructure')
+    return saved
+
+
+# Ordinary production has one failure owner. The stage declares a validated
+# domain outcome explicitly (mark_failure / Product return / hold); every
+# otherwise unhandled exception is an execution error, never an implicit NG.
+class NoFreshTheme(RuntimeError):
+    """No unattempted business theme exists in the selected candidate set."""
+
+
+ROLE_FAILURE_ROUTES = {
+    'planning':'planning', 'fresh_create':'product', 'planning_commit':'planning',
+    'ceo_replan':'planning', 'product':'product', 'writer':'writer',
+    'review_reset':'writer', 'reviewer':'reviewer', 'designer':'designer',
+    'inspect':'product',
+}
+
+
+def role_job_identity(operation, slug='', request=None):
+    if operation=='fresh_create' and not slug:
+        candidates=(request or {}).get('candidates') or []
+        if candidates and isinstance(candidates[0],dict):
+            slug=candidates[0].get('slug') or ''
+    if slug and (not isinstance(slug,str) or '/' in slug or slug.startswith('.')):
+        raise ValueError('invalid role job identity')
+    return slug
+
+
+def role_failure_snapshot(slug):
+    if not slug or not state_path(slug).is_file():
+        return None
+    state=load_job(slug)
+    history=job_dir(slug)/'history.jsonl'
+    state['_failure_boundary_history_bytes']=history.stat().st_size if history.is_file() else 0
+    return state
+
+
+def _failure_role(operation, state, error=None):
+    role=ROLE_FAILURE_ROUTES[operation]
+    if state and operation in {'product','fresh_create','inspect','designer'}:
+        # Checkpoints, not error message strings, determine the causal stage.
+        # A past retry flag must not override a newly completed stage.
+        slug=state['slug']
+        if operation=='designer':
+            return 'reviewer' if pending_eyecatch_visual(slug) else 'designer'
+        # Exact replacement planning may not use a fresh-pool checkpoint.
+        cause=error
+        while cause is not None:
+            from planning_runtime import PlanningError
+            if isinstance(cause,PlanningError):
+                return 'planning'
+            cause=cause.__cause__
+        progress=product_search_progress(slug)
+        if not isinstance(progress,dict) or 'commit_pending' in progress:
+            return 'product'
+        if progress.get('resume_stage')=='planner':
+            return 'planning'
+        if operation=='inspect':
+            return _retry_role({**state,'provider_retry':None}) or role
+    return role
+
+
+def _unbound_role_wait(role, reason):
+    # The initial Planner has no article identity yet. Use the existing
+    # execution-event stream, not a synthetic article, new queue or scheduler.
+    now=utcnow()
+    due=provider_wait_deadlines([]).get(role)
+    if due is not None and due>now:
+        return {'role':role,'next_retry_at':_iso(due),'unbound':True}
+    due=now+PROVIDER_RETRY_DELAY
+    _append_jsonl(EXECUTION_EVENTS_PATH,{
+        'at':_iso(now),'slug':'','role':role,'stage':role,'event_type':'runtime_retry',
+        'failure_class':'runtime_infrastructure','unbound_role_retry':True,
+        'next_retry_at':_iso(due),'reason':str(reason)[:2000]})
+    return {'role':role,'next_retry_at':_iso(due),'unbound':True}
+
+
+def handle_role_failure(operation, slug, error, *, before=None, process_interrupted=False):
+    """Shared failure disposition for the owning process and interrupted child.
+
+    A recorded domain result or completed transition takes precedence. An
+    exception without a committed result is not evidence of defective content.
+    """
+    if operation not in ROLE_FAILURE_ROUTES or isinstance(error,NoFreshTheme):
+        return None
+    if operation=='fresh_create':
+        from product_selection import ProductSelectionError
+        if isinstance(error,ProductSelectionError):
+            return None
+    recovered=recover_quality_transition()
+    if recovered and recovered.get('slug')==slug:
+        return {'recorded':True,'stage':recovered['current_stage']}
+    state=role_failure_snapshot(slug)
+    if state and state.get('source')!='runtime' and not (process_interrupted and operation=='product'):
+        return None  # keep historical content-recovery contracts unchanged
+    if state is None:
+        if operation in {'planning','fresh_create'}:
+            return _unbound_role_wait(ROLE_FAILURE_ROUTES[operation],str(error))
+        return None
+    if state.get('status')!='ACTIVE' or state.get('current_stage') not in RETRYABLE_STAGES-{'PUBLISH_PENDING','CEO_EDIT_QA_PENDING'}:
+        return {'recorded':True,'stage':state.get('current_stage')}
+    # Explicit quality/evidence decisions and cooldowns are already committed
+    # by their owners. Never count or extend a second time in the outer layer.
+    if before is not None:
+        for key in ('runtime_retries','quality_ng_by_gate','retry_count_by_stage','role_returns'):
+            current=state.get(key) or {}
+            prior=before.get(key) or {}
+            if any(int(value or 0)>int(prior.get(name) or 0) for name,value in current.items()):
+                return {'recorded':True,'stage':state.get('current_stage')}
+        retry=state.get('provider_retry')
+        if retry and (retry!=before.get('provider_retry') or state.get('next_retry_at')!=before.get('next_retry_at')):
+            return {'recorded':True,'stage':state.get('current_stage')}
+    retry=state.get('provider_retry') or {}
+    if retry and state.get('next_retry_at'):
+        try:
+            if datetime.fromisoformat(state['next_retry_at'])>utcnow():
+                return {'recorded':True,'stage':state.get('current_stage')}
+        except (TypeError,ValueError):
+            pass
+    # A completed explicit domain transition is not a technical failure.
+    if before is not None:
+        path=job_dir(slug)/'history.jsonl'
+        if path.is_file():
+            with path.open('rb') as handle:
+                handle.seek(before.get('_failure_boundary_history_bytes',0))
+                for line in handle:
+                    try:
+                        event=json.loads(line)
+                    except (ValueError,UnicodeError):
+                        continue
+                    if event.get('event') in {
+                        'PRODUCT_VERIFICATION_REQUESTED','PRODUCT_IMAGE_REPAIR_REQUIRED',
+                        'PRODUCT_IMAGE_AUDIT_RETURN','PRODUCT_SAFETY_RESELECTION_REQUIRED',
+                        'WRITER_PRODUCT_CHECK_REQUESTED','PRODUCT_IMAGE_RESELECTION_REQUIRED',
+                    }:
+                        return {'recorded':True,'stage':state.get('current_stage')}
+    role=_failure_role(operation,state,error)
+    updated=defer_provider(slug,role=role,reason=f'{type(error).__name__}: {error}')
+    return {'role':role,'next_retry_at':updated['next_retry_at']}
+
+
+def ordinary_role_boundary(operation):
+    """Apply the same disposition to direct role calls and subprocess dispatch."""
+    from functools import wraps
+    def decorate(fn):
+        @wraps(fn)
+        def run(slug,*args,**kwargs):
+            recovered=recover_quality_transition()
+            if recovered and recovered.get('slug')==slug:
+                raise RuntimeError('previous quality disposition recovered; inspect current stage')
+            before=role_failure_snapshot(slug)
+            try:
+                return fn(slug,*args,**kwargs)
+            except Exception as exc:
+                if before and before.get('source')=='runtime':
+                    handle_role_failure(operation,slug,exc,before=before)
+                raise
+        return run
+    return decorate
 
 
 def recover_provider_holds() -> list[str]:
@@ -339,20 +557,119 @@ def recover_provider_holds() -> list[str]:
     return recovered
 
 
+def reviewer_resume(slug):
+    from comparison_acceptance import digest,evidence_content
+    feedback=read_artifact(slug,'gate-feedback.json',{}) or {}
+    if not isinstance(feedback,dict) or 'writer_pending_commit' in feedback:
+        return None
+    marker=feedback.get('review_resume') or {}
+    if not isinstance(marker,dict):
+        return None
+    payload=read_artifact(slug,'payload.json',{}) or {}
+    evidence=read_artifact(slug,'evidence.json',{}) or {}
+    return (marker if isinstance(payload,dict) and isinstance(evidence,dict) and payload and marker.get('payload_sha256')==digest(payload)
+            and marker.get('evidence_sha256')==digest(evidence_content(evidence))
+            and read_artifact(slug,'editorial-plan.json',{}) else None)
+
+
+def pending_eyecatch_visual(slug):
+    """A completed generation awaiting its existing independent image QA."""
+    from comparison_acceptance import digest,evidence_content
+    receipt=read_artifact(slug,'eyecatch-receipt.json',{}) or {}
+    if not isinstance(receipt,dict):
+        return None
+    visual=receipt.get('visual_qa') or {}
+    if not isinstance(visual,dict):
+        return None
+    if receipt.get('pending_visual_qa') is not True and not (
+            visual.get('verdict')=='PASS' and visual.get('image_sha256')==receipt.get('image_sha256')):
+        return None
+    payload=read_artifact(slug,'payload.json',{}) or {}
+    evidence=read_artifact(slug,'evidence.json',{}) or {}
+    image=job_dir(slug)/'eyecatch.png'
+    if not isinstance(payload,dict) or not isinstance(evidence,dict) or not payload or not evidence or not image.is_file():
+        return None
+    if (receipt.get('payload_sha256')!=digest(payload)
+            or receipt.get('evidence_sha256')!=digest(evidence_content(evidence))
+            or receipt.get('image_sha256')!=hashlib.sha256(image.read_bytes()).hexdigest()
+            or (receipt.get('width'),receipt.get('height'))!=(1536,1024)):
+        return None
+    return receipt
+
+
+def checkpoint_eyecatch_visual(slug,receipt,image_path,payload,evidence):
+    from comparison_acceptance import digest,evidence_content
+    from PIL import Image
+    raw=image_path.read_bytes()
+    if receipt.get('image_sha256')!=hashlib.sha256(raw).hexdigest():
+        raise RuntimeError('generated image output receipt hash mismatch')
+    with Image.open(image_path) as image:
+        if image.size!=(1536,1024):
+            raise RuntimeError('generated image output dimensions mismatch')
+        image.verify()
+    if (receipt.get('width'),receipt.get('height'))!=(1536,1024):
+        raise RuntimeError('generated image output receipt dimensions mismatch')
+    pending={**receipt,'pending_visual_qa':True,'payload_sha256':digest(payload),
+             'evidence_sha256':digest(evidence_content(evidence))}
+    _atomic_bytes(job_dir(slug)/'eyecatch.png',raw)
+    write_artifact(slug,'eyecatch-receipt.json',pending)
+    return pending
+
+
+def _completed_writer_handoff(row):
+    return (row.get('source')=='runtime'
+            and row.get('current_stage') in {'WRITER_PENDING','QA_FAILED'}
+            and (row.get('provider_retry') or {}).get('role')=='writer'
+            and bool(reviewer_resume(row['slug'])))
+
+
+def complete_writer_handoff(slug):
+    state=load_job(slug)
+    if _completed_writer_handoff(state):
+        state.pop('provider_retry',None)
+        state['next_retry_at']=_iso()
+        for key in ('last_failure_class','last_failure_code','last_failure_reason'):
+            state[key]=None
+        return _save_state(state,event='WRITER_OUTPUT_COMMITTED')
+    return state
+
+
 def _retry_role(row: dict) -> str | None:
     retry = row.get('provider_retry') or {}
-    if retry.get('role'):
+    if retry.get('role') and not _completed_writer_handoff(row):
         return retry['role']
     stage = row.get('current_stage')
     if stage in ('PLANNING_PENDING', 'PLANNING_HOLD'):
         return 'planning'
     if stage == 'EYECATCH_PENDING':
+        if row.get('source')=='runtime' and pending_eyecatch_visual(row['slug']):
+            return 'reviewer'
         return 'designer'
     if stage == 'QA_FAILED' and row.get('legacy_writer_recovery_sha256'):
         return 'reviewer'
     if stage in ('WRITER_PENDING', 'QA_FAILED'):
+        if row.get('source')=='runtime':
+            progress=product_search_progress(row['slug'])
+            if not isinstance(progress,dict) or 'commit_pending' in progress:
+                return 'product'
+            if progress.get('fresh_in_progress') and progress.get('resume_stage')=='planner':
+                return 'planning'
         blocker = read_artifact(row['slug'], 'product-blocker.json', {}) or {}
-        return 'product' if blocker.get('needs_product_reselection') else 'writer'
+        if not isinstance(blocker,dict) or blocker.get('needs_product_reselection'):
+            return 'product'
+        if row.get('source')=='runtime' and os.environ.get('SELLEMY_REQUIRE_PRODUCT_IMAGE_AUDIT')=='1':
+            from product_image_audit import valid_image_receipt
+            evidence=read_artifact(row['slug'],'evidence.json',{}) or {}
+            if not isinstance(evidence,dict) or not valid_image_receipt(read_artifact(row['slug'],'product-image-audit.json',{}),evidence.get('products',[])):
+                return 'product'
+        if row.get('source')=='runtime':
+            if reviewer_resume(row['slug']):
+                return 'reviewer'
+            qa=read_artifact(row['slug'],'qa.json',{}) or {}
+            from qa import QA_REQUIRED_FLAGS
+            if isinstance(qa,dict) and qa.get('product_image_audit_pass') is False and not any(qa.get(k) is False for k in QA_REQUIRED_FLAGS) and read_artifact(row['slug'],'payload.json',{}) and read_artifact(row['slug'],'editorial-plan.json',{}):
+                return 'reviewer'
+        return 'writer'
     return None
 
 
@@ -360,7 +677,7 @@ def provider_wait_deadlines(rows: list[dict], *, now: datetime | None = None) ->
     current = now or utcnow()
     waiting = {}
     for row in rows:
-        if row.get('status') != 'ACTIVE' or not row.get('provider_retry'):
+        if row.get('status') != 'ACTIVE' or not row.get('provider_retry') or _completed_writer_handoff(row):
             continue
         try:
             due = datetime.fromisoformat(row['next_retry_at'])
@@ -369,6 +686,21 @@ def provider_wait_deadlines(rows: list[dict], *, now: datetime | None = None) ->
                 waiting[role] = max(waiting.get(role, due), due)
         except (ValueError, TypeError, KeyError):
             continue
+    if EXECUTION_EVENTS_PATH.is_file():
+        # Only unbound events carry this marker; ordinary job retries already
+        # have their authoritative next_retry_at in state.json.
+        with EXECUTION_EVENTS_PATH.open(encoding='utf-8') as handle:
+            for line in handle:
+                if '"unbound_role_retry": true' not in line:
+                    continue
+                try:
+                    event=json.loads(line)
+                    due=datetime.fromisoformat(event['next_retry_at'])
+                    role=event['role']
+                    if event.get('unbound_role_retry') is True and role in {'planning','product'} and due>current:
+                        waiting[role]=max(waiting.get(role,due),due)
+                except (KeyError,TypeError,ValueError):
+                    continue
     return waiting
 
 
@@ -397,10 +729,17 @@ def defer_if_provider_waiting(slug: str, role: str) -> bool:
 
 
 def eligible_job(*, now: datetime | None = None, lane: str | None = None, excluded_slugs=()) -> dict | None:
+    try:
+        recover_quality_transition()
+    except (ValueError,TypeError,KeyError,OSError,RuntimeError) as exc:
+        if lane!='publication':
+            raise
+        print(f'Quality journal unavailable; existing publication lane only: {exc}',file=sys.stderr)
     eligible = []
     rows = all_jobs()
-    if any(row.get('status') == 'ACTIVE' and row.get('current_stage') in
-           {'COO_REVIEW_PENDING', 'CEO_REVIEW_PENDING'} for row in rows):
+    if any((row.get('status') == 'ACTIVE' and row.get('current_stage') in
+           {'COO_REVIEW_PENDING', 'CEO_REVIEW_PENDING'}) or
+           str(row.get('review_id') or '').startswith('unified:BU002-writer-') for row in rows):
         from unified_article_review import reconcile_pending
         try:
             recovered = reconcile_pending(rows, register_missing=False)
@@ -412,7 +751,7 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None, exclud
             if recovered['applied']:
                 rows = all_jobs()
     current = now or utcnow()
-    waiting = provider_wait_roles(rows, now=current)
+    waiting = set() if lane=='publication' else provider_wait_roles(rows, now=current)
     for row in rows:
         if row.get('status') in TERMINAL_STATUSES or row['slug'] in excluded_slugs:
             continue
@@ -434,7 +773,7 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None, exclud
                 and decision.get('decision') == '差戻し')
         if row.get('current_stage') not in RETRYABLE_STAGES and not explicit_ceo_replan:
             continue
-        raw = row.get('next_retry_at')
+        raw = None if _completed_writer_handoff(row) else row.get('next_retry_at')
         try:
             due = datetime.fromisoformat(raw) if raw else current
         except ValueError:
@@ -489,7 +828,7 @@ def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: d
 
 def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str], feedback: dict,
                        metadata: dict, passed: bool, persist_payload: bool = True,
-                       reactivate_legacy: bool = False) -> dict:
+                       reactivate_legacy: bool = False, quality_failure: dict | None = None) -> dict:
     from qa_certification import certify
     state = load_job(slug)
     if reactivate_legacy and (not passed or state.get('source') != 'legacy_repair'
@@ -502,11 +841,15 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
                 and read_artifact(slug,'qa.json')==qa):
             return state  # the scheduler retries the already assigned version
         raise ValueError('writer cannot replace a version already awaiting common review')
+    artifacts={'qa.json':qa,'review-findings.json':findings,'gate-feedback.json':feedback}
     if persist_payload:
-        write_artifact(slug, 'payload.json', payload)
-    write_artifact(slug, 'qa.json', qa)
-    write_artifact(slug, 'review-findings.json', findings)
-    write_artifact(slug, 'gate-feedback.json', feedback)
+        artifacts['payload.json']=payload
+    # A genuine rejection commits its artifacts and counters as one result.
+    # No intermediate saved FAIL may route Writer before the NG is durable.
+    transactional=state.get('source')=='runtime' and (passed or quality_failure is not None)
+    if not transactional:
+        for name,value in artifacts.items():
+            write_artifact(slug,name,value)
     state['writer_session_id'] = metadata.get('session_id') or state.get('writer_session_id')
     turn = metadata.get('session_turn')
     if turn is not None:
@@ -518,15 +861,16 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
     state.pop('provider_retry', None)
     state.pop('legacy_writer_recovery_sha256', None)
     if passed:
-        _update_quality_streak(slug=slug, failed=False)
         state['consecutive_quality_failures'] = 0
         from uuid import uuid4
         from unified_article_review import reconcile_pending
 
-        if read_artifact(slug, 'payload.json') != payload:
+        if not persist_payload and read_artifact(slug, 'payload.json') != payload:
             raise ValueError('stored writer payload differs from the QA-approved version')
         approval = certify(payload, read_artifact(slug, 'evidence.json'), qa, read_artifact(slug, 'acceptance.json'))
-        write_artifact(slug, 'qa-certification.json', approval)
+        artifacts['qa-certification.json']=approval
+        if not transactional:
+            write_artifact(slug,'qa-certification.json',approval)
         if reactivate_legacy:
             state['status'] = 'ACTIVE'
         state['current_stage'] = 'COO_REVIEW_PENDING'
@@ -535,7 +879,7 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
         state['last_failure_class'] = None
         state['last_failure_code'] = None
         state['last_failure_reason'] = None
-        saved = _save_state(state, event='WRITER_QA_PASSED', detail={'review_id': state['review_id']})
+        saved = _commit_quality_success(state,'WRITER_QA_PASSED',{'review_id':state['review_id']},artifacts if transactional else {})
         # Persist the exact job/ID before submitting. The existing scheduler can
         # resume this submission after a registry outage or interrupted call.
         try:
@@ -545,39 +889,175 @@ def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str
         except Exception as exc:
             print(f'Shared article submission unavailable for {slug}: {exc}', file=sys.stderr)
         return saved
+    if transactional and quality_failure is not None:
+        with _quality_lock():
+            recovered=_finish_quality_transition_locked(_quality_streak())
+            if recovered and recovered['slug']==slug:
+                return recovered
+            if load_job(slug).get('updated_at')!=state.get('updated_at'):
+                raise RuntimeError('Reviewer result conflicts with newer job revision')
+            return _mark_failure_locked(slug,stage='writer',failure_class='role_quality',
+                failure_code=quality_failure['failure_code'],reason=quality_failure['reason'],
+                role_return=True,role='writer',state_override=state,artifacts=artifacts)
     return _save_state(state, event='WRITER_RESULT_SAVED', detail={'passed': False})
 
 
 def save_eyecatch(slug: str, *, receipt: dict, image_path: Path) -> dict:
     state = load_job(slug)
-    write_artifact(slug, 'eyecatch-receipt.json', receipt)
     target = job_dir(slug) / 'eyecatch.png'
-    target.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(image_path, target)
+    if state.get('source')=='runtime':
+        _atomic_bytes(target,image_path.read_bytes())
+        write_artifact(slug,'eyecatch-receipt.json',receipt)
+    else:
+        write_artifact(slug, 'eyecatch-receipt.json', receipt)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(image_path, target)
     state['designer_session_id'] = receipt.get('thread_id') or state.get('designer_session_id')
     state['current_stage'] = 'PUBLISH_PENDING'
     state['next_retry_at'] = _iso()
-    if state.pop('provider_retry', None):
+    had_retry=state.pop('provider_retry',None)
+    if state.get('source')=='runtime':
+        state['consecutive_quality_failures']=0
+    if had_retry or state.get('source')=='runtime':
         for key in ('last_failure_class','last_failure_code','last_failure_reason'):
-            state[key] = None
-    return _save_state(state, event='EYECATCH_PASSED')
+            state[key]=None
+    if state.get('source')=='runtime':
+        return _commit_quality_success(state,'EYECATCH_PASSED',{}, {})
+    return _save_state(state,event='EYECATCH_PASSED')
 
 
-def _update_quality_streak(*, slug: str, failed: bool) -> int:
-    path = STATE_ROOT / 'quality-failure-streak.json'
-    current = {}
+def _quality_lock():
+    from contextlib import contextmanager
+    import fcntl
+    @contextmanager
+    def locked():
+        STATE_ROOT.mkdir(parents=True,exist_ok=True)
+        with (STATE_ROOT/'quality-failure-streak.lock').open('a') as handle:
+            fcntl.flock(handle.fileno(),fcntl.LOCK_EX)
+            try:
+                yield
+            finally:
+                fcntl.flock(handle.fileno(),fcntl.LOCK_UN)
+    return locked()
+
+
+def _quality_streak():
+    path=STATE_ROOT/'quality-failure-streak.json'
+    value=json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
+    if not isinstance(value,dict):
+        raise ValueError('quality journal must be an object')
+    return value
+
+
+def _quality_event_once(path,event):
+    # Recovery may follow a crash after appending either of the two history
+    # streams. The transaction ID binds the same verdict to both.
+    marker=event['quality_transition_id']
     if path.is_file():
-        current = json.loads(path.read_text(encoding='utf-8'))
-    count = (int(current.get('count') or 0) + 1) if failed else 0
-    recent = ([*(current.get('recent_slugs') or []), slug][-10:]) if failed else []
-    _atomic_json(path, {'count': count, 'recent_slugs': recent, 'last_slug': slug, 'at': _iso()})
-    return count
+        with path.open('rb') as handle:
+            for line in handle:
+                if marker.encode('ascii') not in line:
+                    continue
+                try:
+                    if json.loads(line).get('quality_transition_id')==marker:
+                        return
+                except (ValueError,UnicodeError):
+                    continue
+    _append_jsonl(path,event)
+
+
+def _finish_quality_transition_locked(streak, *, replay=True):
+    pending=streak.get('pending_quality_transition')
+    if not pending:
+        return None
+    state=pending['state']
+    slug=state['slug']
+    current=load_job(slug)
+    if current.get('quality_transition_id')!=state['quality_transition_id']:
+        if current.get('updated_at')!=pending['prior_revision']:
+            raise RuntimeError('quality transition conflicts with a newer job revision: '+slug)
+        for name,value in pending.get('artifacts',{}).items():
+            write_artifact(slug,name,value)
+        _atomic_json(state_path(slug),state)
+    if pending.get('inspection') is not None:
+        write_artifact(slug,'ceo-inspection-required.json',pending['inspection'])
+    event=pending['event']
+    append=_quality_event_once if replay else _append_jsonl
+    append(job_dir(slug)/'history.jsonl',event)
+    append(EVENTS_PATH,event)
+    committed={k:v for k,v in streak.items() if k!='pending_quality_transition'}
+    _atomic_json(STATE_ROOT/'quality-failure-streak.json',committed)
+    return state
+
+
+def recover_quality_transition():
+    if not (STATE_ROOT/'quality-failure-streak.json').is_file():
+        return None
+    with _quality_lock():
+        return _finish_quality_transition_locked(_quality_streak())
+
+
+def _commit_quality_failure_locked(state,detail,prior_revision,*,artifacts=None,failed=True,event_name='STAGE_FAILED'):
+    from uuid import uuid4
+    state=dict(state)
+    state['updated_at']=_iso()
+    state['quality_transition_id']=uuid4().hex
+    slug=state['slug']
+    current=_quality_streak()
+    count=int(current.get('count') or 0)+1 if failed else 0
+    inspection=None
+    if failed and count>=10 and count%10==0:
+        inspection={'schema':'sellemy-failed-10-inspection/v1',
+            'status':'REQUIRES_CEO_INSPECTION','reason':'10 consecutive quality failures',
+            'slugs':[slug],'failure_count':count,'latest_failed_at':state['updated_at'],
+            'publication_blocked_by_this_receipt':False}
+    event={'at':state['updated_at'],'slug':slug,'event':event_name,
+           'status':state['status'],'current_stage':state['current_stage'],
+           'detail':detail,'quality_transition_id':state['quality_transition_id']}
+    streak={'count':count,'recent_slugs':[* (current.get('recent_slugs') or []),slug][-10:] if failed else [],
+            'last_slug':slug,'at':state['updated_at'],
+            'pending_quality_transition':{'state':state,'prior_revision':prior_revision,
+                                          'inspection':inspection,'event':event,'artifacts':artifacts or {}}}
+    _atomic_json(STATE_ROOT/'quality-failure-streak.json',streak)
+    return _finish_quality_transition_locked(streak,replay=False)
+
+
+def _commit_quality_success(state,event,detail,artifacts):
+    with _quality_lock():
+        recovered=_finish_quality_transition_locked(_quality_streak())
+        if recovered and recovered['slug']==state['slug']:
+            return recovered
+        if load_job(state['slug']).get('updated_at')!=state.get('updated_at'):
+            raise RuntimeError('QA success conflicts with newer job revision')
+        return _commit_quality_failure_locked(state,detail,state.get('updated_at'),
+            artifacts=artifacts,failed=False,event_name=event)
 
 
 def mark_failure(slug: str, *, stage: str, failure_class: str, failure_code: str,
-                 reason: str, role_return: bool = False, role: str | None = None) -> dict:
-    state = load_job(slug)
-    if stage != 'publish' and provider_unavailable(reason):
+                 reason: str, role_return: bool = False, role: str | None = None, artifacts=None) -> dict:
+    with _quality_lock():
+        recovered=_finish_quality_transition_locked(_quality_streak())
+        if recovered and recovered.get('slug')==slug:
+            # Replaying an interrupted result must not count it a second time.
+            return recovered
+        return _mark_failure_locked(slug,stage=stage,failure_class=failure_class,
+            failure_code=failure_code,reason=reason,role_return=role_return,role=role,artifacts=artifacts)
+
+
+def _mark_failure_locked(slug, *, stage, failure_class, failure_code, reason, role_return, role, state_override=None, artifacts=None):
+    state = state_override if state_override is not None else load_job(slug)
+    prior_revision=state.get('updated_at')
+    if state.get('status') in TERMINAL_STATUSES:
+        return state
+    if failure_class == 'runtime_infrastructure':
+        retry_role = {'writer':'writer', 'review':'reviewer', 'eyecatch':'designer'}.get(stage)
+        if stage=='eyecatch' and role=='reviewer':
+            retry_role='reviewer'
+        if state.get('source') == 'runtime' and stage in {'product','planning'}:
+            retry_role = 'planning' if stage == 'planning' or role == 'planning' else 'product'
+        if retry_role:
+            return defer_provider(slug,role=retry_role,reason=reason)
+    if stage != 'publish' and not (state.get('source')=='runtime' and failure_class=='role_quality') and failure_code not in {'PRODUCT_QA_REJECTED','PRODUCT_IMAGE_MISMATCH','EYECATCH_VISUAL_QA_FAILED'} and provider_unavailable(reason):
         return defer_provider(slug, role={'eyecatch':'designer','review':'reviewer'}.get(stage,stage), reason=reason)
     state.pop('provider_retry', None)
     retries = dict(state.get('retry_count_by_stage') or {})
@@ -586,10 +1066,11 @@ def mark_failure(slug: str, *, stage: str, failure_class: str, failure_code: str
     attempt = retries[stage]
     from operating_profile import normal_profile
     normal = normal_profile()
-    if normal and failure_class in {'role_quality','missing_evidence'}:
+    quality_failure = failure_class == 'role_quality' or (failure_class == 'missing_evidence' and state.get('source') != 'runtime')
+    if normal and quality_failure:
         ng=dict(state.get('quality_ng_by_gate') or {})
         previous=int(ng.get(stage) or 0)
-        if stage=='product' and not ng.get(stage) and retries.get(stage,0)>1:
+        if state.get('source')!='runtime' and stage=='product' and not ng.get(stage) and retries.get(stage,0)>1:
             history=job_dir(slug)/'history.jsonl'
             if history.exists():
                 for line in history.read_text().splitlines():
@@ -601,14 +1082,6 @@ def mark_failure(slug: str, *, stage: str, failure_class: str, failure_code: str
         ng[stage]=previous+1
         state['quality_ng_by_gate']=ng
         state['consecutive_quality_failures'] = int(state.get('consecutive_quality_failures') or 0) + 1
-        count = _update_quality_streak(slug=slug, failed=True)
-        if count >= 10 and count % 10 == 0:
-            write_artifact(slug, 'ceo-inspection-required.json', {
-                'schema':'sellemy-failed-10-inspection/v1',
-                'status':'REQUIRES_CEO_INSPECTION',
-                'reason':'10 consecutive quality failures', 'slugs':[slug],
-                'failure_count':count,'latest_failed_at':_iso(),
-                'publication_blocked_by_this_receipt':False})
     state['last_failure_class'] = failure_class
     state['last_failure_code'] = failure_code
     state['last_failure_reason'] = reason[:2000]
@@ -632,7 +1105,7 @@ def mark_failure(slug: str, *, stage: str, failure_class: str, failure_code: str
         state['current_stage'] = 'PUBLISH_PENDING'
     # The tenth consecutive quality failure is the terminal FAILED gate.
     # CEO inspection is requested separately; no publication gate is bypassed.
-    terminal_quality_failure = (normal and failure_class in {'role_quality', 'missing_evidence'}
+    terminal_quality_failure = (normal and quality_failure
                                 and int(state.get('consecutive_quality_failures') or 0) >= 10)
     if terminal_quality_failure:
         state['status'] = 'FAILED'
@@ -640,10 +1113,13 @@ def mark_failure(slug: str, *, stage: str, failure_class: str, failure_code: str
         state['next_retry_at'] = None
     else:
         state['next_retry_at'] = _iso(utcnow() + _backoff(stage, attempt, failure_class))
-    return _save_state(state, event='STAGE_FAILED', detail={
-        'stage': stage, 'attempt': attempt, 'failure_class': failure_class,
-        'failure_code': failure_code, 'role_return': role_return,
-    })
+    detail={'stage':stage,'attempt':attempt,'failure_class':failure_class,
+            'failure_code':failure_code,'role_return':role_return}
+    if normal and quality_failure:
+        return _commit_quality_failure_locked(state,detail,prior_revision,artifacts=artifacts)
+    for name,value in (artifacts or {}).items():
+        write_artifact(slug,name,value)
+    return _save_state(state,event='STAGE_FAILED',detail=detail)
 
 
 def mark_published(slug: str, commit: str) -> dict:
@@ -726,25 +1202,67 @@ def finalize_rechecked_product_failure(slug: str, reasons: list[str]) -> dict:
     return _save_state(state, event='PRODUCT_QA_RECHECK_FAILED', detail={'issues': reasons[:10]})
 
 
-def record_review_product_rejection(slug: str, evidence: dict, refs: list[str], reason: str) -> None:
-    """Give existing Product reselection exact rejected products, never a prose guess."""
+def record_review_product_rejection(slug: str, evidence: dict, refs: list[str], reason: str,
+                                    *, quality_failure: str | None = None):
+    """Give Product exact rejected refs; commit confirmed NG with its evidence."""
     from comparison_acceptance import blocked
-    rows = evidence.get('products') or []
-    by_ref = {row['ref']: row['asin'] for row in rows}
+    rows=evidence.get('products') or []
+    by_ref={row['ref']:row['asin'] for row in rows}
     if not refs or any(not by_ref.get(ref) for ref in refs):
         raise ValueError('product return must identify existing product refs')
-    rejected = {by_ref[ref] for ref in refs}
-    current = set(by_ref.values())
-    progress = read_artifact(slug, 'product-search-progress.json', {}) or {}
-    write_artifact(slug, 'product-search-progress.json', {
-        **progress, 'excluded_asins': sorted(set(progress.get('excluded_asins') or []) | rejected),
-    })
+    rejected={by_ref[ref] for ref in refs}
+    current=set(by_ref.values())
+    progress=read_artifact(slug,'product-search-progress.json',{}) or {}
+    artifacts={
+        'product-search-progress.json':{**progress,'excluded_asins':sorted(set(progress.get('excluded_asins') or [])|rejected)},
+        'product-qa-remediation.json':{'retained_asins':sorted(current-rejected),'needs_remediation_asins':sorted(rejected),
+            'issues':[reason],'signature':'|'.join(sorted(current)),'exact_review_return':True,
+            'prior_product_acceptance':evidence.get('product_acceptance')},
+        'product-blocker.json':blocked([reason]),
+    }
+    state=load_job(slug)
+    if state.get('source')=='runtime':
+        artifacts['evidence.json']={k:v for k,v in evidence.items() if k!='product_acceptance'}
+        artifacts.update({name:{} for name in ('qa-certification.json','independent-quality-receipts.json','chat-publish-approval.json')})
+        if quality_failure:
+            with _quality_lock():
+                recovered=_finish_quality_transition_locked(_quality_streak())
+                if recovered and recovered['slug']==slug:
+                    return recovered
+                if load_job(slug).get('updated_at')!=state.get('updated_at'):
+                    raise RuntimeError('Product rejection conflicts with newer job revision')
+                state['current_stage']='WRITER_PENDING'
+                return _mark_failure_locked(slug,stage='product',failure_class='role_quality',
+                    failure_code=quality_failure,reason=reason,role_return=True,role='product',
+                    state_override=state,artifacts=artifacts)
+    for name,value in artifacts.items():
+        write_artifact(slug,name,value)
+    return None
+
+
+def invalidate_product_dependents(slug, evidence):
+    """Keep the draft and old QA history, revoke only active dependent approvals."""
+    write_artifact(slug,'evidence.json',{k:v for k,v in evidence.items() if k!='product_acceptance'})
+    for name in ('qa-certification.json','independent-quality-receipts.json','chat-publish-approval.json'):
+        write_artifact(slug,name,{})
+
+
+def request_product_verification(slug: str, evidence: dict, refs: list[str], reason: str,
+                                 *, integrity: bool = False) -> dict:
+    """Send exact identity concerns to Product, preserving the evidence and draft."""
+    from comparison_acceptance import blocked, digest, evidence_content
+    valid = {p.get('ref') for p in evidence.get('products', []) if isinstance(p, dict)}
+    refs = sorted(set(refs) & valid)
     write_artifact(slug, 'product-qa-remediation.json', {
-        'retained_asins': sorted(current - rejected), 'needs_remediation_asins': sorted(rejected),
-        'issues': [reason], 'signature': '|'.join(sorted(current)),
-        'exact_review_return': True,
+        'writer_review_pending': True, 'writer_evidence_sha256': digest(evidence_content(evidence)),
+        'writer_refs': refs, 'issues': [reason], 'integrity_recheck': integrity,
+        'prior_product_acceptance': evidence.get('product_acceptance'),
     })
     write_artifact(slug, 'product-blocker.json', blocked([reason]))
+    if load_job(slug).get('source')=='runtime':
+        invalidate_product_dependents(slug,evidence)
+    return set_stage(slug, 'WRITER_PENDING', event='PRODUCT_VERIFICATION_REQUESTED',
+                     detail={'refs': refs, 'reason': reason})
 
 
 def request_product_reselection(slug: str, reasons: list[str]) -> dict:
@@ -793,21 +1311,46 @@ def request_product_reselection(slug: str, reasons: list[str]) -> dict:
                         failure_code='NEEDS_PRODUCT_RESELECTION', reason='; '.join(reasons), role='planning')
 
 
-def replace_product_evidence(slug: str, evidence: dict, selection: dict) -> dict:
+def replace_product_evidence(slug: str, evidence: dict, selection: dict, *, preserve_draft: bool = False, completion_artifacts=None) -> dict:
     # Write fresh inputs and invalidate ALL derived authorizations before clearing
     # blocker. A crash at any point leaves either the blocker or hash mismatch.
     from comparison_acceptance import product_issues
     issues = product_issues(evidence)
     if evidence.get('slug') != slug or issues:
         raise ValueError('replacement evidence not accepted: ' + '; '.join(issues))
-    write_artifact(slug, 'evidence.json', evidence)
-    write_artifact(slug, 'selection.json', selection)
-    for name in ('payload.json', 'acceptance.json', 'qa.json', 'qa-certification.json', 'gate-feedback.json',
-                 'eyecatch-receipt.json', 'chat-publish-approval.json'):
-        write_artifact(slug, name, {})
-    write_artifact(slug, 'product-blocker.json', {})
-    _update_quality_streak(slug=slug, failed=False)
-    return set_stage(slug, 'WRITER_PENDING', event='PRODUCT_RESELECTION_ACCEPTED')
+    old=read_artifact(slug,'evidence.json',{}) or {}
+    draft=read_artifact(slug,'payload.json',{}) or {}
+    prior_feedback=read_artifact(slug,'gate-feedback.json',{}) or {}
+    identity_fields=('asin','amazon_title','brand','search_key')
+    old_by_ref={p['ref']:p for p in old.get('products',[])}
+    changed_refs=[p['ref'] for p in evidence['products'] if any(old_by_ref.get(p['ref'],{}).get(k)!=p.get(k) for k in identity_fields)]
+    preserve_draft=bool(preserve_draft and draft and old.get('comparison_axes')==evidence.get('comparison_axes'))
+    artifacts={'evidence.json':evidence,'selection.json':selection}
+    for name in ('payload.json','acceptance.json','qa.json','qa-certification.json','gate-feedback.json',
+                 'eyecatch-receipt.json','chat-publish-approval.json','independent-quality-receipts.json'):
+        if preserve_draft and name=='payload.json':
+            continue
+        artifacts[name]={}
+    if preserve_draft:
+        artifacts['gate-feedback.json']={
+            **{k:v for k,v in prior_feedback.items() if k=='ceo_rework'},
+            'product_replacement_refs':changed_refs,
+            'product_replacement_reason':'Product QA replaced only the identified invalid slots; update those product cards only.',
+        }
+    artifacts['product-blocker.json']={}
+    if completion_artifacts:
+        allowed={'topic.json','viability-probes.json','product-search-progress.json'}
+        if not set(completion_artifacts)<=allowed:
+            raise ValueError('unexpected Product completion artifacts')
+        artifacts.update(completion_artifacts)
+    state=load_job(slug)
+    state.pop('provider_retry',None)
+    state.pop('legacy_writer_recovery_sha256',None)
+    state.update(current_stage='WRITER_PENDING',status='ACTIVE',next_retry_at=_iso(),
+                 last_failure_class=None,last_failure_code=None,last_failure_reason=None,
+                 consecutive_quality_failures=0)
+    return _commit_quality_success(state,'PRODUCT_RESELECTION_ACCEPTED',{},artifacts)
+
 
 
 def materialize_for_publish(slug: str, repo: Path = ROOT) -> None:

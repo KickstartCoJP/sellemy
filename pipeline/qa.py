@@ -116,6 +116,18 @@ def find_shared_openings_endings(descriptions: list[str], prefix_len: int = 12, 
     return dup_openings, dup_endings
 
 
+# The same criterion set drives both the verdict and actionable Writer feedback.
+QA_REQUIRED_FLAGS = (
+    'semantic_acceptance_pass', 'lead_in_range', 'general_product_free_pass', 'h3_len_pass',
+    'banned_phrase_pass', 'description_uniqueness_pass', 'no_repeated_sentences_pass',
+    'nav_footer_pass', 'category_pass', 'canonical_pass', 'asin_pass', 'affiliate_pass',
+    'image_identity_pass', 'fixed_price_pass',
+)
+QA_DIAGNOSTIC_FLAGS = frozenset((
+    'summary_in_range', 'how_to_choose_in_range', 'distinct_openings_endings_pass',
+    'lead_brand_free_pass', 'summary_brand_free_pass', 'conclusion_brand_free_pass',
+))
+
 def run_qa(html: str, payload: dict, evidence: dict, *, acceptance: dict | None = None, require_semantic_acceptance: bool = True, image_audit: dict | None = None, require_product_image_audit: bool | None = None) -> dict:
     issues = acceptance_issues(payload, evidence, acceptance) if require_semantic_acceptance else []
     results: dict = {'semantic_acceptance_pass': not issues, 'semantic_acceptance_issues': issues}
@@ -232,15 +244,8 @@ def run_qa(html: str, payload: dict, evidence: dict, *, acceptance: dict | None 
                            if require_product_image_audit is None else require_product_image_audit)
     if require_image_audit or image_audit is not None:
         results['product_image_audit_pass'] = (image_audit or {}).get('status') == 'PASS'
-    results['overall_pass'] = all([
-        results['semantic_acceptance_pass'],
-        results['lead_in_range'], results['general_product_free_pass'], results['h3_len_pass'],
-        results['banned_phrase_pass'], results['description_uniqueness_pass'],
-        # Identical short endings are a diagnostic, not an automatic failure;
-        # substantive duplicates remain caught by sentence/description checks.
-        results['no_repeated_sentences_pass'],
-        results['nav_footer_pass'], results['category_pass'], results['canonical_pass'], results['asin_pass'],
-        results['affiliate_pass'], results['image_identity_pass'], results['fixed_price_pass'],
-        (not require_image_audit or results.get('product_image_audit_pass') is True),
-    ])
+        if image_audit is not None:
+            results['product_image_audit'] = image_audit
+    criteria = QA_REQUIRED_FLAGS + (('product_image_audit_pass',) if require_image_audit else ())
+    results['overall_pass'] = all(results.get(key) is True for key in criteria)
     return results

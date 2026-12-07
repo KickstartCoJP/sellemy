@@ -33,7 +33,7 @@ def test_stage_worker_reads_existing_artifact_for_ceo_hold_only():
         (folder / 'evidence.json').write_text(json.dumps({'products': []}))
         with patch.dict(os.environ, {'SELLEMY_GROWTH_RECOVERY_ROOT': temp}):
             receipt = execute_role('inspect', 'sample-article')
-        assert receipt['action'] == 'ceo_review'
+        assert receipt['action'] == 'coo_review'
         assert receipt['candidate_count'] == 0
 
 
@@ -63,9 +63,9 @@ def test_reviewer_revocation_is_owned_by_real_subprocess_and_keeps_payload(tmp_p
     with patch.dict(os.environ, {'SELLEMY_GROWTH_RECOVERY_ROOT': str(root)}):
         receipt = execute_role('review_reset', 'sample-article')
     assert receipt == {'review_authorizations_revoked': True}
-    for name in ('qa-certification.json', 'independent-quality-receipts.json',
-                 'chat-publish-approval.json'):
+    for name in ('qa-certification.json','independent-quality-receipts.json'):
         assert (directory / name).read_text(encoding='utf-8').strip() == '{}'
+    assert not (directory / 'chat-publish-approval.json').exists()
     assert (directory / 'payload.json').read_text(encoding='utf-8') == existing_payload
 
 
@@ -104,13 +104,19 @@ def test_only_product_qa_role_may_issue_terminal_candidate_rejection(tmp_path):
         rejected = execute_role('product_qa_disposition', request={
             'viability_probes': [{'slug': 'one-topic', 'candidate_count': 4,
                                   'acceptance': {'reasons': ['six products unavailable']}}]})
+        proven = execute_role('product_qa_disposition',request={
+            'viability_probes':[{'slug':'confirmed-duplicate','candidate_count':6,
+                                'acceptance':{'reasons':['machine duplicate p1/p2']}}]})
         held = execute_role('product_qa_disposition', request={
             'viability_probes': [{'slug': 'network-topic', 'candidate_count': 0,
                                   'error': 'Amazon connection failed'}]})
-    assert rejected['role'] == 'product_qa'
-    assert rejected['decision'] == 'BLOCKED'
-    assert rejected['qa']['reasons'] == ['six products unavailable']
-    assert held['decision'] == 'HOLD'
+    assert rejected['role']=='product_qa'
+    assert rejected['decision']=='HOLD'
+    assert rejected['qa']['reasons']==['six products unavailable']
+    assert proven['decision']=='BLOCKED'
+    assert proven['qa']['reasons']==['machine duplicate p1/p2']
+    assert held['decision']=='HOLD'
+    assert held['qa']['reasons']==['Amazon connection failed']
     receipts = [json.loads(row) for row in (tmp_path / 'product-qa-dispositions.jsonl').read_text().splitlines()]
-    assert [row['decision'] for row in receipts] == ['BLOCKED', 'HOLD']
+    assert [row['decision'] for row in receipts] == ['HOLD','BLOCKED','HOLD']
     assert list((tmp_path / 'jobs').glob('*/state.json')) == [] if (tmp_path / 'jobs').exists() else True

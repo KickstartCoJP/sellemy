@@ -27,6 +27,7 @@ def feedback(event_id: str, grade: str, issues: list[str] | None = None) -> dict
         'evaluated_at': '2026-09-17T00:00:00+00:00',
         'overall': grade,
         'evaluation_basis': 'ceo_review_arrival',
+        'source': 'runtime',
         'issues': issues or [],
     }
 
@@ -364,19 +365,29 @@ class PostPublishEvaluatorTests(unittest.TestCase):
             self.assertEqual(result['topic_novelty']['nearest_slug'], 'near-duplicate-existing')
             self.assertIn('topic_novelty_near_duplicate', result['issues'])
 
-    def test_legacy_mechanically_clean_artifact_without_acceptance_is_red(self):
+    def test_legacy_mechanically_clean_artifact_without_acceptance_is_not_a_postpublish_veto(self):
         result = evaluate_published_artifact(
             root=ROOT, slug='autumn-hand-creams-6-picks', commit='abc',
             growth_run={'published': True, 'commit': 'abc'},
             config=load_config(ROOT / 'config' / 'adaptive_publish.json'),
             prior_feedback=[],
         )
-        self.assertEqual(result['overall'], 'red')
-        self.assertEqual(result['content_quality']['grade'], 'red')
+        self.assertEqual(result['overall'], 'green')
+        self.assertEqual(result['content_quality']['grade'], 'green')
         self.assertEqual(result['topic_novelty']['grade'], 'green')
-        self.assertTrue(result['canonical_feedback_required'])
-        self.assertIn('post_publish_machine_qa_failed', result['issues'])
+        self.assertFalse(result['canonical_feedback_required'])
+        self.assertNotIn('post_publish_machine_qa_failed', result['issues'])
         self.assertEqual(len(result['event_id']), 64)
+
+    def test_postpublish_actual_publication_evidence_mismatch_is_red(self):
+        result = evaluate_published_artifact(
+            root=ROOT, slug='autumn-hand-creams-6-picks', commit='abc',
+            growth_run={'published': True, 'commit': 'different'},
+            config=load_config(ROOT / 'config' / 'adaptive_publish.json'),
+            prior_feedback=[],
+        )
+        self.assertEqual(result['overall'], 'red')
+        self.assertIn('publication_evidence_mismatch', result['issues'])
 
     def test_same_publication_has_stable_id_when_report_timestamps_change(self):
         first = evaluate_published_artifact(

@@ -178,9 +178,87 @@ def _submit_certified_writer(state):
            and r.get('producer_kind')=='sellemy-prepublish' and r['id']!=rid for r in registry.items(root)):
         raise ValueError('another article version is already under review')
     submit_article(slug,payload,evidence,rid)
+
+
+def _record_registered_arrival(state,item,record):
+    # Project the immutable submission, not the retry time or edited draft.
+    rid=item.get('id')
+    if (not isinstance(rid,str) or item.get('slug')!=state['slug'] or item.get('scope')!='BU-002'
+            or item.get('producer_kind')!='sellemy-prepublish' or rid!=record.get('review_id')
+            or item.get('artifact_sha256')!=record.get('artifact_sha256')):
+        raise ValueError('review arrival identity mismatch')
+    from adaptive_publish import AdaptivePublishController
+    from growth_recovery import ROOT,job_dir
+    from datetime import datetime
+    source=state.get('source')
+    # A job may later become a legacy repair. Its earlier genuine new-topic
+    # arrival must keep the source that existed at registration.
+    if source!='runtime':
+        path=job_dir(state['slug'])/'history.jsonl'
+        if path.is_file():
+            submitted=datetime.fromisoformat(record['submitted_at'])
+            bindings=[]
+            for line in path.read_text().splitlines():
+                try:
+                    event=json.loads(line)
+                    kind=event.get('event')
+                    origin=(event.get('detail') or {}).get('source') if kind=='JOB_CREATED' else 'legacy_repair' if kind=='LEGACY_THEME_ONLY_SOURCE_BOUND' else None
+                    at=datetime.fromisoformat(event['at'])
+                    if origin and at<=submitted:bindings.append((at,origin))
+                except (ValueError,TypeError,KeyError):
+                    continue
+            if bindings:source=max(bindings)[1]
+    AdaptivePublishController(ROOT).record_ceo_review_arrival(state['slug'],item['artifact_sha256'],
+        source=source,review_id=rid,submitted_at=record['submitted_at'])
+
+
+def _recover_registered_arrivals(registry,root,rows,errors):
+    """Recover omitted registry projections without holding the decision lock.
+
+    A prior review may already have been returned and superseded. The registry
+    retains its immutable arrival, so current review_id alone is insufficient.
+    """
     from adaptive_publish import AdaptivePublishController
     from growth_recovery import ROOT
-    AdaptivePublishController(ROOT).record_ceo_review_arrival(slug,digest(payload),source=state.get('source'))
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    controller=AdaptivePublishController(ROOT)
+    existing=controller.feedback()
+    known={row.get('review_id') for row in existing if row.get('review_id')}
+    zone=ZoneInfo(controller.config.get('timezone','Asia/Tokyo'))
+    historical=set()
+    for row in existing:
+        if row.get('evaluation_basis')!='ceo_review_arrival' or row.get('review_id'):
+            continue
+        try:
+            historical.add((row['slug'],row['payload_sha256'],datetime.fromisoformat(row['evaluated_at']).astimezone(zone).date()))
+        except (ValueError,KeyError,TypeError):
+            continue
+    path=registry._database(root)
+    if not path.is_file():return known
+    states={row['slug']:row for row in rows}
+    with sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True) as db:
+        submissions=db.execute("""SELECT review_id, exact_payload, submitted_at FROM submissions
+            WHERE review_id LIKE 'unified:BU002-writer-%'
+            AND json_extract(exact_payload,'$.scope')='BU-002'
+            AND json_extract(exact_payload,'$.producer_kind')='sellemy-prepublish'
+            ORDER BY submitted_at,review_id""").fetchall()
+    for rid,raw,submitted in submissions:
+        if rid in known:continue
+        item=None
+        try:
+            item=json.loads(raw)
+            state=states.get(item['slug'])
+            if not state:continue
+            key=(item['slug'],item['artifact_sha256'],datetime.fromisoformat(submitted).astimezone(zone).date())
+            if key in historical:
+                known.add(rid)
+                continue
+            _record_registered_arrival(state,item,{'review_id':rid,'artifact_sha256':item['artifact_sha256'],'submitted_at':submitted})
+            known.add(rid)
+        except Exception as exc:
+            errors.append({'slug':item.get('slug','') if isinstance(item,dict) else '', 'error':'review arrival projection: '+str(exc)})
+    return known
 
 
 def current_result(slug):
@@ -215,15 +293,23 @@ def reconcile_pending(rows=None, *, register_missing=True):
     """Repair the business projection if the process died after a DB decision."""
     from growth_recovery import all_jobs
     result={'applied':[],'errors':[]}
-    rows=[row for row in (all_jobs() if rows is None else rows)
+    supplied=all_jobs() if rows is None else rows
+    projection_rows=[row for row in supplied if str(row.get('review_id') or '').startswith(WRITER_REVIEW_PREFIX)]
+    rows=[row for row in supplied
           if row.get('status')=='ACTIVE'
           and ((row.get('current_stage')=='CEO_REVIEW_PENDING'
                 and str(row.get('review_id') or '').startswith('unified:'))
                or (row.get('current_stage')=='COO_REVIEW_PENDING'
                    and (not row.get('review_id') or str(row['review_id']).startswith(WRITER_REVIEW_PREFIX))))]
-    if not rows:return result
+    if not rows and not projection_rows:return result
     registry,root=_registry()
     from ai_management_os.core.atomic_store import file_lock
+    projected=set()
+    if projection_rows:
+        try:
+            projected=_recover_registered_arrivals(registry,root,supplied,result['errors'])
+        except Exception as exc:
+            result['errors'].append({'slug':'','error':'review arrival projection: '+str(exc)})
     with file_lock(root/'.locks'/'ceo-review-native-decision.lock'):
         unbound=_decided_unbound_ids(registry,root) if any(not row.get('review_id') for row in rows) else {}
         for row in rows:
@@ -251,6 +337,12 @@ def reconcile_pending(rows=None, *, register_missing=True):
                         else:
                             continue
                         record=current_result(slug)
+                if rid.startswith(WRITER_REVIEW_PREFIX) and rid not in projected:
+                    try:
+                        _record_registered_arrival(state,registry.read_one(root,rid),record)
+                        projected.add(rid)
+                    except Exception as exc:
+                        result['errors'].append({'slug':slug,'error':'review arrival projection: '+str(exc)})
                 if record.get('decision') is not None and not record.get('archived'):
                     result['applied'].append(apply_result(rid))
             except Exception as exc:

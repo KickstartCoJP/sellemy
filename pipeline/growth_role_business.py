@@ -185,10 +185,7 @@ def _verified_product(candidate: dict, *, cache_only: bool) -> dict | None:
 
 def _verified_unrated_product(candidate):
     from fresh_review_count import official_confirmed
-    try:
-        source = fetch_amazon_item_source(candidate['asin'],candidate['amazon_title'],review_status=True)
-    except Exception:
-        return None
+    source = fetch_amazon_item_source(candidate['asin'],candidate['amazon_title'],review_status=True)
     if not source or source.get('verified') is not True or source.get('has_observed_rating'):
         return None
     observed = source.get('observed_review_count')
@@ -470,15 +467,38 @@ def select_viable_topic(
     raise error
 
 
-def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prior=None,excluded=(),fresh_review_policy=False):
-    from candidate_first import collect, materialize
+def _refresh_replacement_price(product):
+    source=fetch_amazon_item_source(product['asin'],product['amazon_title'],include_price=True)
+    if not source or source.get('verified') is not True or not source.get('observed_price'):
+        return None
+    return {k:source[k] for k in ('observed_price','candidate_price_observed_at','candidate_price_source')}
+
+
+def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prior=None,excluded=(),fresh_review_policy=False,replacement=None):
+    from candidate_first import collect, materialize, materialize_replacement, InvalidGroupingOutput
     from safety_recall import unsafe_products
     fresh = None
+    slug=topic['slug']
+    progress=read_artifact(slug,'product-search-progress.json',{}) or {}
+    durable=progress.get('fresh_in_progress') is True
+    def save_progress(pool,raw,done,excluded_now,trace):
+        if not durable:
+            return
+        current=read_artifact(slug,'product-search-progress.json',{}) or {}
+        write_artifact(slug,'product-search-progress.json',{
+            **current,'candidates':list(pool),'raw_candidates':list(raw.values()),
+            'done_queries':sorted(done),'excluded_asins':sorted(excluded_now),
+            'discovery_trace':trace,'resume_stage':'product','complete':False})
+    def checkpoint(**updates):
+        if durable:
+            current=read_artifact(slug,'product-search-progress.json',{}) or {}
+            write_artifact(slug,'product-search-progress.json',{**current,**updates})
     if fresh_review_policy and not cache_only:
         from fresh_review_count import FreshReviewPool, POLICY
         fresh = FreshReviewPool(topic,search=discover_products,verify=_verified_product,
                                verify_unrated=_verified_unrated_product,dedupe=dedupe_content_products,
-                               exclude=excluded,prior=prior)
+                               exclude=excluded,prior=prior,checkpoint=save_progress if durable else None,
+                               saved=progress if durable else None)
         pool,trace=fresh.fill(),fresh.trace
         topic={**topic,'review_count_policy':POLICY}
     else:
@@ -486,11 +506,44 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                            dedupe=dedupe_content_products,cache_only=cache_only,exclude=excluded,prior=prior)
     probes=[{'slug':topic['slug'],'candidate_count':len(pool),'discovery':trace}]
     remaining=pool
+    rejected_for_repair=set(excluded)
     for attempt in range(3):
+        # Retain the Planner output on technical interruption during Product QA.
+        saved=read_artifact(slug,'product-search-progress.json',{}) or {} if durable else {}
+        from comparison_acceptance import digest
+        pool_revision=digest(remaining)
+        checkpoint(candidates=remaining, resume_stage='planner', pool_revision=pool_revision)
         try:
-            final,six,selection=materialize(topic,remaining)
-        except ValueError as exc:
-            raise ProductSelectionError(str(exc)) from exc
+            grouped=saved.get('grouped') or {}
+            if (durable and saved.get('grouped_pool_revision')==pool_revision
+                    and grouped.get('topic') and grouped.get('products') and grouped.get('selection')):
+                final,six,selection=grouped['topic'],grouped['products'],grouped['selection']
+            else:
+                if durable:
+                    from growth_recovery import defer_if_provider_waiting
+                    if defer_if_provider_waiting(slug,'planning'):
+                        raise GrowthRuntimeError('Planner provider cooldown pending')
+                if replacement is not None:
+                    final,six,selection=materialize_replacement(topic,remaining,replacement,rejected_for_repair,refresh_price=None if cache_only else _refresh_replacement_price)
+                else:
+                    final,six,selection=materialize(topic,remaining)
+        except (ValueError, PlanningError) as exc:
+            probes[0].update(error=str(exc), candidate_count=len(remaining),
+                             candidate_asins=[p['asin'] for p in remaining])
+            if isinstance(exc, (PlanningError,InvalidGroupingOutput)):
+                if isinstance(exc,PlanningError):
+                    exc.viability_probes=probes
+                    raise
+                error=PlanningError('Planner output contract: '+str(exc))
+                error.viability_probes=probes
+                raise error from exc
+            err=ProductSelectionError(str(exc));err.viability_probes=probes
+            raise err from exc
+        checkpoint(resume_stage='product',grouped_pool_revision=pool_revision,grouped={'topic':final,'products':six,'selection':selection})
+        if durable:
+            from growth_recovery import defer_if_provider_waiting
+            if defer_if_provider_waiting(slug,'product'):
+                raise GrowthRuntimeError('Product provider cooldown pending')
         flags,_=unsafe_products(six)
         if any(f['status']=='NOT_CHECKED' for f in flags):
             from safety_government_feed import GovernmentFeedUnavailable
@@ -501,12 +554,16 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                 raise ProductSelectionError('product safety check did not supply exact candidates')
             if fresh is not None and attempt == 2:
                 break
+            rejected_for_repair.update(rejected)
             remaining=fresh.reject(rejected) if fresh is not None else [p for p in remaining if p['asin'] not in rejected]
             continue
         evidence=build_evidence(final,six,selection)
-        acceptance=independent_review(evidence)
+        acceptance=saved.get('accepted_product_receipt') if durable else None
+        if not acceptance or receipt_issues(acceptance,evidence):
+            acceptance=independent_review(evidence)
         issues=receipt_issues(acceptance,evidence)
         if not issues:
+            checkpoint(accepted_product_receipt=acceptance)
             final.update(_product_acceptance=acceptance,_accepted_selection_asins=[p['asin'] for p in six],
                          _accepted_selection_metadata=selection,
                          selection_reason='six products passed independent evidence acceptance')
@@ -520,11 +577,18 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
         rejected={by_ref[c['ref']] for c in (acceptance.get('review') or {}).get('products',[])
                   if c.get('topic_fit') is False and c.get('ref') in by_ref}
         if not rejected:
-            raise ProductSelectionError('; '.join(issues))
+            probes[0].update(error='; '.join(issues),candidate_asins=[p['asin'] for p in remaining],
+                             acceptance={'reasons':issues})
+            err=ProductSelectionError('; '.join(issues));err.viability_probes=probes
+            raise err
         if fresh is not None and attempt == 2:
             break
+        rejected_for_repair.update(rejected)
         remaining=fresh.reject(rejected) if fresh is not None else [p for p in remaining if p['asin'] not in rejected]
-    raise ProductSelectionError('candidate-first safety or product QA replacement exhausted')
+    probes[0].update(error='candidate-first safety or product QA replacement exhausted',
+                     candidate_asins=[p['asin'] for p in remaining])
+    err=ProductSelectionError(probes[0]['error']);err.viability_probes=probes
+    raise err
 
 
 def _compact_search_key(product: dict) -> str:
@@ -555,12 +619,142 @@ def build_evidence(topic: dict, products: list[dict], selection: dict | None = N
     return evidence
 
 
-def evaluate_candidate(payload: dict, evidence: dict, *, acceptance: dict | None = None, require_semantic_acceptance: bool = True) -> tuple[str, list[str], dict]:
+def product_image_audit_required(slug):
+    state=load_job(slug)
+    return (state.get('source')=='runtime' and
+            os.environ.get('SELLEMY_REQUIRE_PRODUCT_IMAGE_AUDIT')=='1')
+
+
+def saved_product_image_audit(slug, evidence):
+    from product_image_audit import valid_image_receipt
+    receipt=read_artifact(slug,'product-image-audit.json',{}) or {}
+    return receipt if valid_image_receipt(receipt,evidence.get('products',[])) else None
+
+
+from growth_recovery import ordinary_role_boundary
+
+@ordinary_role_boundary('product')
+def ensure_product_images(slug):
+    """Existing Product role verifies / repairs the six image dependencies before Writer."""
+    from product_image_audit import audit_remote_product_images, valid_image_receipt
+    from growth_recovery import (defer_provider, hold_product_review_conflict,
+                                 record_review_product_rejection, request_product_verification)
+    from comparison_acceptance import digest, evidence_content
+    evidence=read_artifact(slug,'evidence.json',{}) or {}
+    products=evidence.get('products',[])
+    if not product_image_audit_required(slug) or saved_product_image_audit(slug,evidence):
+        return
+    issues=product_issues(evidence)
+    # Missing/duplicate image URLs are themselves evidence-validation errors.
+    # Repair those here, before asking Product QA to judge the repaired manifest.
+    image_defect=any('image_url' in issue or 'content-duplicate image' in issue for issue in issues)
+    if issues and not image_defect:
+        request_product_verification(slug,evidence,[],'; '.join(issues),integrity=True)
+        raise GrowthRuntimeError('Product evidence integrity must be repaired before image audit')
+    try:
+        receipt=audit_remote_product_images(products,resolve_similar=True)
+        write_artifact(slug,'product-image-audit.json',receipt)
+        if valid_image_receipt(receipt,products):
+            if issues:
+                request_product_verification(slug,evidence,[],'; '.join(issues),integrity=True)
+                raise GrowthRuntimeError('Product evidence integrity must be repaired before Writer')
+            set_stage(slug,'WRITER_PENDING',event='PRODUCT_IMAGE_AUDIT_PASSED')
+            return
+        refs={str(issue).split(':',1)[0] for issue in receipt.get('issues',[])}
+        refs.update(c['ref'] for c in receipt.get('identity_checks',[]) if c.get('verdict')!='PASS')
+        for pair in receipt.get('hard_fail_pairs',[]):
+            refs.update((pair['left'],pair['right']))
+        for check in receipt.get('visual_checks',[]):
+            if check.get('verdict')=='FAIL':
+                refs.update(check['invalid_refs'])
+        if not refs:
+            refs={r for pair in receipt.get('suspect_pairs',[]) for r in (pair['left'],pair['right'])}
+        refreshed=[]
+        for product in products:
+            item=product
+            if product.get('ref') in refs:
+                source=fetch_amazon_item_source(product['asin'],product['amazon_title'],include_image=True)
+                if source and source.get('verified') is True and source.get('image_url'):
+                    item={**product,'image_url':source['image_url']}
+            refreshed.append(item)
+        if refreshed!=products:
+            candidate={**evidence,'products':refreshed}
+            candidate.pop('product_acceptance',None)
+            candidate['product_acceptance']=independent_review(candidate)
+            if not product_issues(candidate):
+                receipt=audit_remote_product_images(refreshed,resolve_similar=True)
+                write_artifact(slug,'product-image-audit.json',receipt)
+                if valid_image_receipt(receipt,refreshed):
+                    # URLs only changed, keep the complete draft and all unchanged product facts.
+                    from growth_recovery import reviewer_resume, _commit_quality_success, _iso
+                    marker=reviewer_resume(slug)
+                    draft=read_artifact(slug,'payload.json',{}) or {}
+                    old_qa=read_artifact(slug,'qa.json',{}) or {}
+                    from qa import QA_REQUIRED_FLAGS
+                    image_only_return=(isinstance(old_qa,dict) and old_qa.get('product_image_audit_pass') is False
+                        and all(old_qa.get(k) is True for k in QA_REQUIRED_FLAGS))
+                    from editorial_plan import build_editorial_plan
+                    prior=read_artifact(slug,'gate-feedback.json',{}) or {}
+                    if not isinstance(prior,dict):
+                        raise GrowthRuntimeError('invalid Writer handoff feedback')
+                    artifacts={name:{} for name in ('qa-certification.json','independent-quality-receipts.json','chat-publish-approval.json')}
+                    artifacts.update({'evidence.json':candidate,'product-image-audit.json':receipt,
+                        'editorial-plan.json':build_editorial_plan(read_artifact(slug,'topic.json'),candidate,str(prior.get('ceo_rework') or ''))})
+                    if draft and (marker or image_only_return):
+                        # Preserve the original prose AND its new evidence binding in
+                        # the existing atomic quality result, never a partial handoff.
+                        from payload_schema import validate_payload, match_refs
+                        validate_payload(draft); match_refs(draft,candidate)
+                        artifacts['gate-feedback.json']={**prior,'review_resume':{
+                            'payload_sha256':digest(draft),'evidence_sha256':digest(evidence_content(candidate)),
+                            'metadata':(marker or {}).get('metadata') or {}}}
+                    state=load_job(slug)
+                    state.pop('provider_retry',None)
+                    state.update(current_stage='WRITER_PENDING',status='ACTIVE',next_retry_at=_iso(),
+                        last_failure_class=None,last_failure_code=None,last_failure_reason=None,
+                        consecutive_quality_failures=0)
+                    _commit_quality_success(state,'PRODUCT_IMAGES_REPAIRED',{},artifacts)
+                    return
+                # Failed replacement URL is not accepted as new evidence.
+                write_artifact(slug,'product-image-audit.json',receipt)
+        # A network/HTTP availability failure is not a product quality failure.
+        issues=receipt.get('issues',[])
+        unavailable_refs={str(i).split(':',1)[0] for i in issues if any(marker in str(i) for marker in ('fetch unavailable','invalid image HTTP response (5','invalid image HTTP response (429','invalid image HTTP response (403'))}
+        if unavailable_refs and all(str(i).split(':',1)[0] in unavailable_refs for i in issues):
+            defer_provider(slug,role='product',reason='Product image fetch unavailable: '+'; '.join(issues))
+            raise GrowthRuntimeError('product images unavailable; retry Product, not Writer')
+        bad={p['right'] for p in receipt.get('hard_fail_pairs',[])}
+        bad.update(c['ref'] for c in receipt.get('identity_checks',[]) if c.get('verdict')=='FAIL')
+        bad.update(p['ref'] for p in products if not p.get('image_url'))
+        bad.update(r for c in receipt.get('visual_checks',[]) if c.get('verdict')=='FAIL' for r in c['invalid_refs'])
+        bad.update(str(i).split(':',1)[0] for i in issues
+                   if any(x in str(i) for x in ('host not trusted','invalid image size','could not be visually verified','invalid image HTTP response (404','invalid image HTTP response (410','invalid image HTTP response (200')))
+        bad &= {p['ref'] for p in products}
+        reason='Product image audit: '+json.dumps(receipt,ensure_ascii=False)
+        if bad:
+            genuine=bool(receipt.get('hard_fail_pairs') or any(c.get('verdict')=='FAIL' for c in receipt.get('identity_checks',[])+receipt.get('visual_checks',[])))
+            ordinary=load_job(slug).get('source')=='runtime'
+            if ordinary and genuine:
+                state=record_review_product_rejection(slug,evidence,sorted(bad),reason,quality_failure='PRODUCT_IMAGE_MISMATCH')
+            else:
+                record_review_product_rejection(slug,evidence,sorted(bad),reason)
+                set_stage(slug,'WRITER_PENDING',event='PRODUCT_IMAGE_RESELECTION_REQUIRED',detail={'refs':sorted(bad)})
+                state=mark_failure(slug,stage='product',failure_class='role_quality',failure_code='PRODUCT_IMAGE_MISMATCH',reason=reason,role_return=True,role='product') if genuine else load_job(slug)
+            if state.get('status')=='FAILED':
+                raise GrowthRuntimeError('product image quality limit reached for '+slug)
+            return
+        # A visually ambiguous pair is not proof of duplicate identity.
+        hold_product_review_conflict(slug,reasons=[reason],pinned_asins=[p['asin'] for p in products])
+        raise GrowthRuntimeError('planning_restart_required for '+slug+': ambiguous product images')
+    except Exception:
+        raise
+
+
+def evaluate_candidate(payload: dict, evidence: dict, *, acceptance: dict | None = None, require_semantic_acceptance: bool = True, image_audit: dict | None = None, use_saved_image_audit: bool = False) -> tuple[str, list[str], dict]:
     validate_payload(payload); match_refs(payload, evidence)
     rendered = render_article(payload, evidence)
     findings = [repr(finding) for finding in run_review_gate(payload, evidence)]
-    image_audit = None
-    if os.environ.get('SELLEMY_REQUIRE_PRODUCT_IMAGE_AUDIT') == '1':
+    if not use_saved_image_audit and os.environ.get('SELLEMY_REQUIRE_PRODUCT_IMAGE_AUDIT') == '1':
         from product_image_audit import audit_remote_product_images
         image_audit = audit_remote_product_images(evidence['products'])
     return rendered, findings, run_qa(
@@ -571,12 +765,11 @@ def evaluate_candidate(payload: dict, evidence: dict, *, acceptance: dict | None
 
 
 def _gate_feedback(findings: list[str], qa: dict) -> dict:
-    failed = {key: value for key, value in qa.items() if (key.endswith('_pass') or key.endswith('_in_range')) and value is False}
+    from qa import QA_REQUIRED_FLAGS
+    failed = {key: qa[key] for key in (*QA_REQUIRED_FLAGS, 'product_image_audit_pass')
+              if qa.get(key) is False}
     measurements = {key: qa.get(key) for key in ('lead_len', 'summary_len', 'how_to_choose_len', 'main_len', 'description_lens', 'h3_lens')}
     result = {'review_findings': findings, 'qa_failures': failed, 'measurements': measurements}
-    if failed.get('distinct_openings_endings_pass') is False:
-        result['duplicate_openings'] = qa.get('duplicate_openings') or {}
-        result['duplicate_endings'] = qa.get('duplicate_endings') or {}
     return result
 
 
@@ -807,10 +1000,48 @@ def _obsolete_identity_review(artifact: dict) -> bool:
                 issue.endswith(': identity has no source anchor') for issue in issues))
 
 
+def commit_fresh_product_selection(slug, *, topic=None, evidence=None, selection=None, probes=None, pool=None):
+    """Finalize one accepted fresh selection; interrupted writes are replayable."""
+    from growth_recovery import recover_quality_transition, product_search_progress
+    recovered=recover_quality_transition()
+    progress=product_search_progress(slug)
+    if not isinstance(progress,dict):
+        raise GrowthRuntimeError('invalid Product search progress')
+    if topic is None and recovered and recovered.get('slug')==slug and progress.get('complete') and not progress.get('commit_pending'):
+        return True
+    if topic is not None:
+        pending={'topic':topic,'evidence':evidence,'selection':selection,'probes':probes or [],'pool':pool or []}
+        progress={**progress,'fresh_in_progress':True,'complete':False,'commit_pending':pending}
+        write_artifact(slug,'product-search-progress.json',progress)
+    else:
+        pending=progress.get('commit_pending')
+    if 'commit_pending' not in progress:
+        return False
+    if not isinstance(pending,dict) or not {'topic','evidence','selection','probes','pool'}<=set(pending):
+        raise GrowthRuntimeError('invalid fresh selection commit checkpoint')
+    state=load_job(slug)
+    if state.get('source')!='runtime' or state.get('status')!='ACTIVE' or state.get('current_stage') not in {'WRITER_PENDING','QA_FAILED'}:
+        raise GrowthRuntimeError('fresh selection commit has an incompatible job state')
+    if pending['topic']['slug']!=slug or pending['evidence']['slug']!=slug or product_issues(pending['evidence']):
+        raise GrowthRuntimeError('fresh selection commit evidence failed validation')
+    # Incomplete commit is routed to Product before Writer. Replaying these writes
+    # is safe while no draft has been made; do not clear later work.
+    if read_artifact(slug,'payload.json',{}):
+        raise GrowthRuntimeError('fresh selection commit cannot overwrite an existing draft')
+    replace_product_evidence(slug,pending['evidence'],pending['selection'],completion_artifacts={
+        'topic.json':pending['topic'],'viability-probes.json':pending['probes'],
+        'product-search-progress.json':{'candidates':pending['pool'],
+            'excluded_asins':progress.get('excluded_asins') or [],'complete':True}})
+    return True
+
+
 def _reselect_candidate_first(slug, topic, progress, *, cache_only):
     from product_candidate_registry import is_ng
     from discovery_adapters import AmazonSearchUnavailable
     from growth_recovery import defer_provider, provider_unavailable
+    if 'commit_pending' in progress:
+        commit_fresh_product_selection(slug)
+        return
     prior=progress.get('candidates') or []
     excluded=set(progress.get('excluded_asins') or [])|{p['asin'] for p in prior if is_ng(p['asin'])}
     old=read_artifact(slug,'evidence.json',{}) or {}
@@ -826,37 +1057,81 @@ def _reselect_candidate_first(slug, topic, progress, *, cache_only):
         state = load_job(slug)
         fresh_policy = (state.get('source') == 'runtime' and not state.get('published_commit')
                         and topic.get('review_count_policy') == POLICY)
-        final, six, _ = _select_candidate_first_topic(topic,{},cache_only=cache_only,prior=prior,excluded=excluded,
-                                                       fresh_review_policy=fresh_policy)
+        exact_repair=(state.get('source')=='runtime' and blocker.get('exact_review_return') is True)
+        extra={}
+        if exact_repair:
+            # Existing accepted product records take precedence over stale discovery snapshots.
+            retained=[p for p in old.get('products',[]) if p['asin'] not in excluded]
+            seen={p['asin'] for p in retained}
+            prior=retained+[p for p in prior if p['asin'] not in seen]
+            extra['replacement']=old
+        final, six, probes = _select_candidate_first_topic(topic,{},cache_only=cache_only,prior=prior,excluded=excluded,
+                                                       fresh_review_policy=fresh_policy,**extra)
         pool=final.pop('_verified_candidate_pool')
         selection=final.pop('_accepted_selection_metadata')
         final.pop('_accepted_selection_asins',None)
         evidence=build_evidence(final,six,selection)
         final.pop('_product_acceptance',None)
         final.pop('_legacy_product_recovery_queries',None)
-        write_artifact(slug,'product-search-progress.json',
-                       {'candidates':pool,'excluded_asins':sorted(excluded),'complete':True})
-        write_artifact(slug,'topic.json',final)
-        replace_product_evidence(slug,evidence,selection)
+        if progress.get('fresh_in_progress'):
+            from growth_recovery import STATE_ROOT,_append_jsonl,utcnow
+            commit_fresh_product_selection(slug,topic=final,evidence=evidence,selection=selection,probes=probes,pool=pool)
+            _append_jsonl(STATE_ROOT/'fresh-topic-attempts.jsonl',{'at':utcnow().isoformat(),'slug':slug,'status':'PRODUCT_QA_ACCEPTED','resumed':True,'viability_probes':probes})
+        else:
+            replace_product_evidence(slug,evidence,selection,preserve_draft=exact_repair,completion_artifacts={
+                'topic.json':final,'product-search-progress.json':
+                {'candidates':pool,'excluded_asins':sorted(excluded),'complete':True}})
     except ProductSelectionError as exc:
-        request_product_reselection(slug,[str(exc)])
+        if progress.get('fresh_in_progress'):
+            from growth_recovery import discard
+            discard(slug,'fresh topic selection rejected: '+str(exc))
+        else:
+            request_product_reselection(slug,[str(exc)])
         raise GrowthRuntimeError(f'candidate-first replacement unavailable for {slug}: {exc}') from exc
     except Exception as exc:
-        if provider_unavailable(exc):
-            defer_provider(slug,role='product',reason=str(exc))
-        elif isinstance(exc,AmazonSearchUnavailable):
-            mark_failure(slug,stage='product',failure_class='runtime_infrastructure',
-                         failure_code='AMAZON_SEARCH_UNAVAILABLE',reason=str(exc),role='planning')
+        if load_job(slug).get('source')!='runtime' and (provider_unavailable(exc) or _runtime_failure(exc) or isinstance(exc,(AmazonSearchUnavailable,PlanningError,ResponsesError,OSError))):
+            checkpoint=read_artifact(slug,'product-search-progress.json',{}) or {}
+            role='planning' if isinstance(exc,PlanningError) or checkpoint.get('resume_stage')=='planner' else 'product'
+            defer_provider(slug,role=role,reason=str(exc))
         raise
 
 
+@ordinary_role_boundary('product')
 def _verify_writer_product_return(slug: str, request: dict) -> bool:
     from comparison_acceptance import (digest, evidence_content, machine_pair_screen, source_text)
     from growth_recovery import record_review_product_rejection, provider_unavailable, defer_provider
     evidence=read_artifact(slug,'evidence.json',{}) or {}
     by_ref={p['ref']:p for p in evidence.get('products',[])}
     refs=set(request.get('writer_refs',[]))
+    integrity = request.get('integrity_recheck') is True
+    if integrity and not refs:
+        refs = set(by_ref)
+    if integrity and load_job(slug).get('source')=='runtime':
+        from comparison_acceptance import evidence_issues
+        import re
+        problems=evidence_issues(evidence)
+        # Repair only exact, attributable source-record faults, never fabricate missing facts.
+        repair_refs={m.group(1) for issue in problems
+                     if (m:=re.match(r'(p[1-6]): (?:malformed source evidence|verified source lacks https URL|no attributable product facts)',issue))}
+        if repair_refs:
+            repaired=[]
+            for p in evidence.get('products',[]):
+                if p['ref'] not in repair_refs:
+                    repaired.append(p);continue
+                source=fetch_amazon_item_source(p['asin'],p['amazon_title'])
+                if not source or source.get('verified') is not True or not str(source.get('excerpt') or '').strip():
+                    defer_provider(slug,role='product',reason='exact source unavailable for '+p['asin'])
+                    raise GrowthRuntimeError('Product source repair unavailable for '+slug)
+                retained=[x for x in p.get('sources',[]) if isinstance(x,dict) and
+                          (x.get('verified') is not True or str(x.get('url') or '').startswith('https://'))]
+                repaired.append({**p,'sources':retained+[source]})
+            evidence={**evidence,'products':repaired}
+            by_ref={p['ref']:p for p in repaired}
+            write_artifact(slug,'evidence.json',evidence)
+            request={**request,'writer_evidence_sha256':digest(evidence_content(evidence))}
+            write_artifact(slug,'product-qa-remediation.json',request)
     rejected=set()
+    receipt = None
     if request.get('writer_evidence_sha256')==digest(evidence_content(evidence)) and refs<=set(by_ref):
         pairs=machine_pair_screen(evidence)
         for pair in pairs:
@@ -867,7 +1142,9 @@ def _verify_writer_product_return(slug: str, request: dict) -> bool:
             if request.get('writer_review_pending') is not True:
                 return False
             try:
-                receipt=independent_review(evidence)
+                receipt=(independent_review(evidence, editorial_context={
+                    "product_verification_request":{"refs":sorted(refs),"observations":request.get("issues") or []}})
+                    if load_job(slug).get("source")=="runtime" else independent_review(evidence))
             except ResponsesError as exc:
                 if provider_unavailable(exc):
                     defer_provider(slug,role='product',reason=str(exc))
@@ -898,16 +1175,33 @@ def _verify_writer_product_return(slug: str, request: dict) -> bool:
                         break
     if rejected:
         reason='Product QA independently confirmed Writer-reported product defect: '+', '.join(sorted(rejected))
-        record_review_product_rejection(slug,evidence,sorted(rejected),reason)
+        if load_job(slug).get('source')=='runtime':
+            state=record_review_product_rejection(slug,evidence,sorted(rejected),reason,quality_failure='PRODUCT_QA_REJECTED')
+            if state.get('status')=='FAILED':
+                raise GrowthRuntimeError('product quality limit reached for '+slug)
+        else:
+            record_review_product_rejection(slug,evidence,sorted(rejected),reason)
         return True
-    # Preserve the six products. Do not pay for another semantic check of the
-    # same evidence on each ordinary Writer attempt.
     write_artifact(slug,'product-qa-remediation.json',{**request,'writer_review_pending':False})
+    if load_job(slug).get('source') == 'runtime':
+        if integrity and receipt:
+            candidate = {**evidence, 'product_acceptance': receipt}
+            if not product_issues(candidate):
+                write_artifact(slug,'evidence.json',candidate)
+                write_artifact(slug,'product-blocker.json',{})
+                set_stage(slug,'WRITER_PENDING',event='PRODUCT_INTEGRITY_REVALIDATED')
+                return False
+        from growth_recovery import hold_product_review_conflict
+        hold_product_review_conflict(slug, reasons=request.get('issues') or ['Product QA could not resolve reported defect'],
+                                     pinned_asins=list(p['asin'] for p in by_ref.values()))
+        raise GrowthRuntimeError(f'planning_restart_required for {slug}: unresolved Product QA conflict')
+    # Existing legacy repair path is unchanged.
     write_artifact(slug,'product-blocker.json',{})
     set_stage(slug,'QA_FAILED',event='WRITER_PRODUCT_CHECK_NOT_CONFIRMED')
     return False
 
 
+@ordinary_role_boundary('product')
 def _reselect_products(slug: str, *, cache_only: bool) -> None:
     """Keep a durable candidate pool; only return after six products pass QA.
 
@@ -915,6 +1209,23 @@ def _reselect_products(slug: str, *, cache_only: bool) -> None:
     not the whole discovery history. Search expands on later invocations.
     """
     request=read_artifact(slug,'product-qa-remediation.json',{}) or {}
+    blocker=read_artifact(slug,'product-blocker.json',{}) or {}
+    if not request.get('exact_review_return') and any(str(r).startswith('safety:') for r in blocker.get('reasons',[])) and load_job(slug).get('source')=='runtime':
+        from safety_recall import unsafe_products
+        from growth_recovery import record_review_product_rejection,defer_provider,hold_product_review_conflict
+        evidence=read_artifact(slug,'evidence.json',{}) or {}
+        flags,_=unsafe_products(evidence.get('products',[]),live=False)
+        rejected={f['asin'] for f in flags if f.get('status') in ('RECALL','POTENTIAL_RECALL')}
+        refs=[p['ref'] for p in evidence.get('products',[]) if p['asin'] in rejected]
+        if refs:
+            record_review_product_rejection(slug,evidence,refs,'confirmed safety recall from existing blocker')
+            request=read_artifact(slug,'product-qa-remediation.json',{}) or {}
+        elif any(f.get('status')=='NOT_CHECKED' for f in flags):
+            defer_provider(slug,role='product',reason='recall register unavailable')
+            raise GrowthRuntimeError('Product safety verification unavailable')
+        else:
+            hold_product_review_conflict(slug,reasons=blocker['reasons'],pinned_asins=[p['asin'] for p in evidence.get('products',[])])
+            raise GrowthRuntimeError('planning_restart_required for '+slug+': safety blocker requires Owner resolution')
     if request.get('writer_review_pending') is True and not _verify_writer_product_return(slug,request):
         return
     topic = dict(read_artifact(slug, 'topic.json'))
