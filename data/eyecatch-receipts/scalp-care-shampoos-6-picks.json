@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "92bb3f93227f167185bf6684365a23aacc71a66fa5d0a631458509ad9af6a9e6",
+  "generated_at": "2026-12-07T09:31:40.109727+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "82d774bbd00c1d69db9abe263d6384db7eb4f39486c028f5a897402cdd013919",
+  "member_binding_revision": 101,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5ed9119d5600c5859c3847ff332b3da2d4b2d9a3fd05f93cb01af245f13d0436",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 11.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/07/rollout-2026-12-07T18-22-17-01a24fcf-9fa2-7c12-8639-0993c67ae743.jsonl",
+      "used_percent": 89.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 11.0,
+    "roll": 77,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-07T09:31:40.110978+00:00",
+  "summary": "洗面台で頭皮に触れる洗髪前の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24fcf-9fa2-7c12-8639-0993c67ae743",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 61056,
+    "input_tokens": 66700,
+    "output_tokens": 772,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 67472,
+    "uncached_input_tokens": 5644
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "82d774bbd00c1d69db9abe263d6384db7eb4f39486c028f5a897402cdd013919",
+    "model": "gpt-6-sol",
+    "reason": "洗髪後の女性が自然な手つきで頭皮に触れており、明らかな解剖学的異常や物体の破綻は見られない。頭皮ケア用シャンプーの記事内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "92bb3f93227f167185bf6684365a23aacc71a66fa5d0a631458509ad9af6a9e6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17760,
+    "member_binding_revision": 4,
+    "output_tokens": 1872,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 923,
+    "reused_product_qa": true,
+    "session_id": "01a24d37-f481-78f3-a2b7-3a5f7b26f2dc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c7dfc9703e6e95aecc60b6e633b26b4798b29607812c78979a849c82d3a79d95",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名はオルナ オーガニックのスムースタイプのシャンプー・トリートメントセットを示す。シャンプーとして紹介できるが、頭皮への個別の効能は示されていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名はオルナ オーガニックのスカルプタイプのシャンプー・トリートメントセットを示す。p1との用途の違いは掲載名から読み取れる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medicated_dandruff_itch",
+            "quote": "ミノン薬用ヘアシャンプー 本体ボトル 450mL ヘアシャンプー 敏感肌 かゆみ フケ 保湿 乾燥対策 弱酸性 低刺激性 【医薬部外品】"
+          }
+        ],
+        "reason": "掲載名に「ミノン薬用ヘアシャンプー」「かゆみ フケ」「【医薬部外品】」とあり、薬用シャンプーの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medicated_dandruff_itch",
+            "quote": "オクトセラピエ(serapie) [医薬部外品] 薬用 スキンケアシャンプー ナチュラルアロマの香り 230ml フケ かゆみ"
+          }
+        ],
+        "reason": "掲載名に「薬用 スキンケアシャンプー」「フケ かゆみ」とあり、薬用シャンプーの切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "combined_hair_care",
+            "quote": "チャップアップ リンスイン スカルプシャンプー アミノ酸シャンプー オールインワン シャンプー 300mL×1本"
+          }
+        ],
+        "reason": "掲載名に「チャップアップ リンスイン スカルプシャンプー」「オールインワン シャンプー」とあり、一本にヘアケア機能を備えた切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "combined_hair_care",
+            "quote": "This product combines shampoo, conditioner, and treatment for scalp care in one bottle"
+          }
+        ],
+        "reason": "掲載名の「HOLO BELL 3in1 メンズ スカルプ 保湿 シャンプー」で商品を識別できる。取得済みの商品掲載文はシャンプー、コンディショナー、トリートメントを一本にまとめたと明記する。頭皮への効能や費用対効果の宣伝表現は確定事実として扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもシャンプーを含む商品として識別でき、明白な同一商品や対象外品は示されていない。p1とp2は同一系列だが、掲載名にはスムースとスカルプという用途の違いがあり、色や数量だけの重複とは判断できない。各商品は割り当てられた紹介切り口で紹介可能。p1の頭皮への効能や、掲載文中の性能・安全性の宣伝表現は、この根拠だけで確定事実として扱えない。記事本文がないため文章と主張の判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
