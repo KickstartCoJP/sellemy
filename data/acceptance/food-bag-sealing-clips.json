@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e85c83d3e40def4114595c845c7d945a6ab97e1b454fbc3dd04d1414c0492168",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17491,
+    "member_binding_revision": 4,
+    "output_tokens": 1268,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 421,
+    "reused_product_qa": true,
+    "session_id": "01a24ee3-92b3-75e1-a1ae-81d3bc264123",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "bc2464f7d764b8a931e8faedbcbd23b481ffab6857a8008a07cd8428d5abb8e7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "OXO オクソー マグネット クリップ 4個セット"
+          }
+        ],
+        "reason": "掲載タイトルに「OXO オクソー マグネット クリップ 4個セット」「冷凍食品の袋留め」とあり、袋留めに使うクリップとして紹介できる。磁石付きという記載を超える性能は未確認。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "MUJI Polypropylene Bag Hold Clip, Large, 5-Piece Set"
+          }
+        ],
+        "reason": "取得済みの商品ページ抜粋に「MUJI Polypropylene Bag Hold Clip, Large, 5-Piece Set」「47548679」とあり、袋止めクリップとして識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_bag_sets",
+            "quote": "袋止めクリップ シーリングクリップ (27個セット)"
+          }
+        ],
+        "reason": "掲載タイトルに「袋止めクリップ」「27個セット」「5サイズ」とあり、複数の袋に使うセットとして紹介できる。密封や鮮度保持の性能はこの記載だけでは裏付けられない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_bag_sets",
+            "quote": "袋止めクリップ 食材保存 袋密封 防湿 鮮度保ち 120mm (12個セット)"
+          }
+        ],
+        "reason": "掲載タイトルに「袋止めクリップ」「120mm (12個セット)」とあり、本数の多いセットとして紹介できる。密封・防湿性能は未確認。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_and_labeling",
+            "quote": "Flammi 袋止めクリップ ステンレス"
+          }
+        ],
+        "reason": "掲載タイトルに「Flammi 袋止めクリップ ステンレス」「6個入」とあり、材質を切り口に紹介できる。防湿・鮮度保持などの性能は未確認。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_and_labeling",
+            "quote": "鉛筆で文字が書けて消しゴムで消せる"
+          }
+        ],
+        "reason": "掲載タイトルに「曙産業 袋止めクリップ」「鉛筆で文字が書けて消しゴムで消せる」「トージー DS-1400」とあり、書き込みを切り口に識別・紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも掲載タイトルから袋止め用クリップとして識別でき、各2件が指定された3つの紹介切り口に合う。p3とp4は本数や記載されたサイズ構成が異なり、同一商品の色・包装違いと示す根拠はない。掲載タイトルの防湿・鮮度保持などの宣伝文句は性能の証拠として扱わない。記事未提出のため、本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
