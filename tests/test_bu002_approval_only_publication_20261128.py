@@ -117,7 +117,7 @@ def test_recovery_production_does_not_consult_publish_controls_or_queue():
         calls.append(name)
         if name=='recovery':return {}
         if name=='state_queue':
-            assert kw['request']=={'lane':'production'}
+            assert kw['request']=={'lane':'production','include_legacy_product_batch':True}
             return {'eligible':{'slug':'draft'},'unfinished':[]}
         if name=='legacy_admit':return {'admitted':False}
         if name=='inspect':return {'action':'coo_review'}

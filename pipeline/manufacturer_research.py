@@ -29,7 +29,7 @@ def _public_candidate(url):
         return False
 
 
-def _search_urls(products):
+def _search_urls(products, *, required=False):
     """Bound Chrome lookups to six products per VM turn; no Codex/search tokens."""
     script = str(Path(__file__).with_name('vm_official_search.py'))
     found = {}
@@ -43,6 +43,9 @@ def _search_urls(products):
                 input=json.dumps(payload,ensure_ascii=False),text=True,
                 capture_output=True,timeout=140,check=False)
             if run.returncode:
+                if required:
+                    from product_sources import SourceTemporarilyUnavailable
+                    raise SourceTemporarilyUnavailable('mandatory manufacturer search unavailable')
                 continue
             rows = json.loads(run.stdout).get('items',[])
             allowed = {item['asin'] for item in batch}
@@ -50,11 +53,20 @@ def _search_urls(products):
                 if not isinstance(row,dict) or row.get('asin') not in allowed:
                     continue
                 urls = row.get('urls')
+                if required and row.get('search_completed') is False:
+                    from product_sources import SourceTemporarilyUnavailable
+                    raise SourceTemporarilyUnavailable('mandatory manufacturer lookup incomplete for '+row['asin'])
                 if isinstance(urls,list):
                     found[row['asin']] = [url for url in urls
                                           if isinstance(url,str) and _public_candidate(url)][:4]
-        except (OSError,subprocess.TimeoutExpired,ValueError,TypeError):
+        except (OSError,subprocess.TimeoutExpired,ValueError,TypeError) as exc:
+            if required:
+                from product_sources import SourceTemporarilyUnavailable
+                raise SourceTemporarilyUnavailable('mandatory manufacturer search interrupted') from exc
             continue
+        if required and not {p['asin'] for p in batch}<=set(found):
+            from product_sources import SourceTemporarilyUnavailable
+            raise SourceTemporarilyUnavailable('mandatory manufacturer search incomplete')
     return found
 
 
@@ -68,15 +80,19 @@ def research_selected(products, *, cache_only=False, prefer_official=False, exac
         for s in p.get('sources',[]))]
     if not needs:
         return products
-    candidates = _search_urls(needs)
+    candidates = _search_urls(needs,required=True) if exact_identity else _search_urls(needs)
     def fetch(product):
+        interruption=None
         for url in candidates.get(product.get('asin'),[]):
             try:
                 source = fetch_manufacturer_source(url,product,exact_identity=True) if exact_identity else fetch_manufacturer_source(url,product)
-            except Exception:
+            except Exception as exc:
+                if exact_identity:interruption=exc
                 source = None
             if source and source.get('verified') is True:
                 return source
+        if interruption is not None:
+            raise interruption
         return None
     with ThreadPoolExecutor(max_workers=6) as executor:
         sources = list(executor.map(fetch,needs))

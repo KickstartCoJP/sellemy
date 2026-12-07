@@ -47,6 +47,7 @@ def main():
                 query = ' '.join(filter(None,[str(item.get('brand') or ''),
                                                 str(item.get('title') or '')[:95], '公式']))
                 urls = []
+                completed=False
                 # A shorter brand/model query is attempted only when the full
                 # title found nothing; it is still ordinary Chrome search.
                 model = re.search(r'(?<![A-Za-z0-9])(?:[A-Za-z]{1,8}[- ]?)?[A-Za-z0-9-]*\d[A-Za-z0-9-]{2,}(?![A-Za-z0-9])',
@@ -57,12 +58,17 @@ def main():
                     try:
                         response = page.goto('https://www.bing.com/search?q='+quote_plus(search),
                                              wait_until='domcontentloaded', timeout=17000)
-                        urls = _candidate_urls(page) if response and response.status == 200 else []
+                        if response and response.status==200:
+                            # HTTP 200 robot/error pages are not completed searches.
+                            completed=completed or bool(page.locator('#b_results').count())
+                            urls=_candidate_urls(page)
+                        else:
+                            urls=[]
                     except Exception:
-                        urls = []
+                        urls=[]
                     if urls:
                         break
-                results.append({'asin':item['asin'],'urls':urls})
+                results.append({'asin':item['asin'],'urls':urls,'search_completed':bool(urls) or completed})
         finally:
             browser.close()
     print(json.dumps({'items':results},ensure_ascii=False))

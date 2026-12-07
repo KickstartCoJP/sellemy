@@ -85,7 +85,7 @@ def test_product_runner_excludes_rejected_asin_only_for_this_job(monkeypatch,tmp
         b._reselect_products(slug,cache_only=True)
     assert tapped['excluded']=={asin,'old-exclusion'}
     assert tapped['cache_only'] is True
-    replaced.assert_called_once_with(slug,{'slug':slug},{})
+    replaced.assert_called_once_with(slug,{'slug':slug},{},preserve_draft=False,completion_artifacts={'topic.json':{},'product-search-progress.json':{'candidates':[],'excluded_asins':sorted({asin,'old-exclusion'}),'complete':True}})
 
 @pytest.mark.parametrize('kind,refs',[
     ('topic',['p4']),('duplicate',['p3','p4']),('not_confirmed',['p4']),('prose',[])

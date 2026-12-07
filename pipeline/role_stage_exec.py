@@ -31,13 +31,13 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
     from growth_role_business import GrowthRuntimeError, _reselect_products
     from comparison_acceptance import VERSION, product_issues
     from growth_recovery import (load_job, read_artifact, write_artifact, set_stage,
-                                 request_product_reselection)
+                                 request_product_reselection, product_search_progress)
     state = load_job(slug)
     retry = (state.get('provider_retry') or {}).get('role')
     if (state.get('current_stage') == 'QA_FAILED'
             and state.get('legacy_writer_recovery_sha256')):
         return {'slug':slug,'action':'reviewer'}
-    if state.get('current_stage') in {'WRITER_PENDING','QA_FAILED'} and retry == 'reviewer':
+    if state.get('current_stage') in {'WRITER_PENDING','QA_FAILED'} and retry == 'reviewer' and state.get('source')!='runtime':
         return {'slug':slug,'action':retry}
 
     # Approved stages consume the exact human authorization in their owner
@@ -61,7 +61,24 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
                'selected_asins': [p.get('asin') for p in evidence.get('products', [])],
                'candidate_count': len(evidence.get('products', []))}
     blocker = read_artifact(slug, 'product-blocker.json', {}) or {}
+    progress=product_search_progress(slug)
+    if state.get('source')=='runtime' and (not isinstance(progress,dict) or 'commit_pending' in progress):
+        return {**details,'action':'product'}
+    if state.get('source')=='runtime' and topic.get('candidate_first') and not evidence.get('products'):
+        from comparison_acceptance import blocked
+        from fresh_review_count import POLICY
+        progress=read_artifact(slug,'product-search-progress.json',{}) or {}
+        if not progress.get('fresh_in_progress'):
+            write_artifact(slug,'product-search-progress.json',{**progress,'fresh_in_progress':True,
+                'reuse_previous_products':False,'complete':False,'candidates':progress.get('candidates') or [],
+                'resume_stage':progress.get('resume_stage') or 'product'})
+            write_artifact(slug,'topic.json',{**topic,'review_count_policy':POLICY})
+        if not blocker.get('needs_product_reselection'):
+            write_artifact(slug,'product-blocker.json',blocked(['fresh Product checkpoint incomplete']))
+        return {**details,'action':'product'}
     if blocker.get('needs_product_reselection'):
+        if state.get('source')=='runtime':
+            return {**details,'action':'product'}
         # An exact current-product reject must not be cleared by the old PASS.
         remediation=read_artifact(slug,'product-qa-remediation.json',{}) or {}
         if remediation.get('writer_review_pending') is True:
@@ -115,8 +132,23 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
         return {**details, 'action': 'product'}
     stage = state.get('current_stage')
     if stage in {'WRITER_PENDING', 'QA_FAILED'}:
-        # Product acceptance, not the availability of six detailed excerpts,
-        # is the sole product selection gate before Writer.
+        from growth_role_business import product_image_audit_required, saved_product_image_audit
+        if product_image_audit_required(slug) and not saved_product_image_audit(slug,evidence):
+            return {**details,'action':'product'}
+        # If the last draft failed exclusively on image/diagnostic conditions,
+        # re-run independent QA on the unchanged draft, not Writer.
+        if state.get('source')=='runtime':
+            from growth_recovery import reviewer_resume
+            marker=reviewer_resume(slug)
+            if retry=='reviewer' or marker:
+                return {**details,'action':'reviewer','review_metadata':(marker or {}).get('metadata') or {}}
+        if product_image_audit_required(slug):
+            from qa import QA_REQUIRED_FLAGS
+            qa=read_artifact(slug,'qa.json',{}) or {}
+            failed={k for k in QA_REQUIRED_FLAGS if qa.get(k) is False}
+            if (qa.get('product_image_audit_pass') is False and not failed
+                    and read_artifact(slug,'payload.json',{}) and read_artifact(slug,'editorial-plan.json',{})):
+                return {**details,'action':'reviewer'}
         return {**details, 'action': 'writer'}
     if stage in {'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING'}:
         return {**details, 'action': 'coo_review'}
@@ -127,6 +159,7 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
 
 def _plan(*, provided: list | None, exclude: list[str]) -> dict:
     from planning_runtime import PlanningError, discover_candidates, rank_candidates
+    from growth_recovery import NoFreshTheme
     from analytics_feedback import load_feedback
     feedback = load_feedback()
     source = provided if provided is not None else discover_candidates(candidate_first=True)
@@ -150,9 +183,10 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
                     recent.add(event['slug'])
             except (ValueError, TypeError):
                 continue
-    candidates = [c for c in candidates if c.get('slug') not in recent]
+    from growth_recovery import state_path
+    candidates = [c for c in candidates if c.get('slug') not in recent and not state_path(c['slug']).exists()]
     if not candidates:
-        raise PlanningError('planning produced no unattempted themes in the last 24 hours')
+        raise NoFreshTheme('planning produced no unattempted themes in the last 24 hours')
     return {'candidates': candidates,
             'provider': getattr(source, 'provider_metadata', None),
             'candidate_slugs': [c['slug'] for c in candidates]}
@@ -171,6 +205,21 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
     # One candidate per 15-minute role. Record the attempt before external
     # search/QA calls so a hard timeout still leaves a usable diagnostic.
     candidate = candidates[0]
+    checkpointed = candidate.get('candidate_first') is True and not cache_only
+    if checkpointed:
+        from comparison_acceptance import blocked
+        from fresh_review_count import POLICY
+        from growth_recovery import state_path,load_job
+        slug=candidate['slug']
+        if state_path(slug).exists():
+            raise ValueError('fresh topic already has a durable job; resume existing job')
+        candidate={**candidate,'review_count_policy':POLICY}
+        # Persist before any external calls. A crash is resumable via ordinary Product role.
+        job=create_job(topic=candidate,evidence={'slug':slug,'products':[]},selection={},
+                       planning_provider=provider,viability_probes=[],admission=admission)
+        write_artifact(slug,'product-search-progress.json',{'fresh_in_progress':True,'reuse_previous_products':False,
+                      'complete':False,'candidates':[],'resume_stage':'product'})
+        write_artifact(slug,'product-blocker.json',blocked(['fresh Product/Planner checkpoint incomplete']))
     _append_jsonl(STATE_ROOT / 'fresh-topic-attempts.jsonl', {
         'at': utcnow().isoformat(), 'slug': candidate['slug'],
         'status': 'STARTED', 'candidate_count': len(candidates),
@@ -184,7 +233,21 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
         _append_jsonl(STATE_ROOT / 'fresh-topic-attempts.jsonl', {
             'at': utcnow().isoformat(), 'slug': candidate['slug'],
             'status': 'FAILED', 'error_type': type(exc).__name__,
+            'error': str(exc), 'stage': 'product_or_grouping',
+            'query': candidate.get('query'), 'product_theme': candidate.get('product_theme'),
+            'resume_stage': 'product_or_planner',
             'viability_probes': getattr(exc, 'viability_probes', [])})
+        if checkpointed:
+            from growth_role_business import ProductSelectionError
+            from growth_recovery import handle_role_failure,discard
+            current=read_artifact(slug,'product-search-progress.json',{}) or {}
+            write_artifact(slug,'viability-probes.json',getattr(exc,'viability_probes',[]))
+            if not isinstance(exc,ProductSelectionError):
+                handle_role_failure('fresh_create',slug,exc,before=job)
+                # Return the resumable job to the coordinator instead of a rejection receipt.
+                return {'slug':slug,'base_head':base_head,'planning_provider':provider,'topic':candidate,
+                        'viability_probes':getattr(exc,'viability_probes',[]),'deferred':True,'admission':admission}
+            discard(slug,'fresh topic did not pass selection: '+str(exc))
         raise
     _append_jsonl(STATE_ROOT / 'fresh-topic-attempts.jsonl', {
         'at': utcnow().isoformat(), 'slug': candidate['slug'],
@@ -208,7 +271,10 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
                      planning_provider=provider, viability_probes=probes,
                      save_planning_provider=True)
     slug = job['slug']
-    if candidate_pool is not None and not read_artifact(slug,'product-search-progress.json',None):
+    if checkpointed:
+        from growth_role_business import commit_fresh_product_selection
+        commit_fresh_product_selection(slug,topic=topic,evidence=evidence,selection=selection,probes=probes,pool=candidate_pool or products)
+    elif candidate_pool is not None and not read_artifact(slug,'product-search-progress.json',None):
         write_artifact(slug,'product-search-progress.json',{'candidates':candidate_pool,'complete':True})
     return {'slug': slug, 'base_head': base_head,
             'planning_provider': provider, 'viability_probes': probes,
@@ -236,7 +302,8 @@ def _recheck_one_product_hold() -> dict:
                 continue
     rows = [x for x in all_jobs() if x.get('status') == 'ACTIVE'
             and x.get('current_stage') == 'PRODUCT_HOLD'
-            and x['slug'] not in recent]
+            and x['slug'] not in recent
+            and x.get('source')!='runtime']
     for row in sorted(rows, key=lambda x: (x.get('updated_at') or '', x['slug'])):
         slug = row['slug']
         evidence = read_artifact(slug, 'evidence.json', {}) or {}
@@ -367,7 +434,22 @@ def main() -> None:
     provider_role = {'writer':'writer','reviewer':'reviewer','product':'product','designer':'designer',
                      'legacy_replan':'planning','ceo_replan':'planning'}.get(args.role)
     retry_before = None
+    failure_before = None
+    failure_slug = ''
     try:
+        from growth_recovery import role_job_identity,role_failure_snapshot,ROLE_FAILURE_ROUTES,recover_quality_transition
+        if args.role in ROLE_FAILURE_ROUTES:
+            failure_slug=role_job_identity(args.role,args.slug,request)
+            recovered=recover_quality_transition()
+            if recovered and recovered.get('slug')==failure_slug and args.role!='inspect':
+                print(json.dumps({'ok':False,'error':'previous quality disposition recovered; inspect current stage',
+                    'result':{'failure_disposition':{'recorded':True,'stage':recovered['current_stage']}}}))
+                raise SystemExit(2)
+            failure_before=role_failure_snapshot(failure_slug)
+        if args.role=='planning':
+            from growth_recovery import provider_wait_deadlines,all_jobs
+            if 'planning' in provider_wait_deadlines(all_jobs()):
+                raise RuntimeError('provider cooldown pending')
         pinned = request.get('parallel_recovery_revision') if args.role == 'product' else None
         if pinned is not None:
             from growth_recovery import load_job, utcnow
@@ -379,17 +461,30 @@ def main() -> None:
                 print(json.dumps({'ok': True, 'result': {'slug': args.slug, 'action': 'skipped',
                     'stage': state['current_stage'], 'updated_at': state['updated_at']}}))
                 return
+            attempt=request.get('parallel_attempt_id')
+            if attempt:
+                import growth_recovery as recovery
+                recovery._PARALLEL_PRODUCT_ATTEMPT=attempt
+                recovery._save_state({**state,'parallel_product_attempt':attempt},event='PINNED_PRODUCT_STARTED',
+                    detail={'revision':pinned,'attempt_id':attempt})
         if provider_role and args.slug:
-            from growth_recovery import load_job, defer_if_provider_waiting
-            retry_before = load_job(args.slug).get('provider_retry')
+            from growth_recovery import load_job, defer_if_provider_waiting, _retry_role
+            state = load_job(args.slug)
+            retry_before = state.get('provider_retry')
+            # A resumed Product invocation can own the interrupted Planner step.
+            if args.role=='product' and _retry_role(state)=='planning':
+                provider_role='planning'
+            if args.role=='designer' and _retry_role(state)=='reviewer':
+                provider_role='reviewer'
             if defer_if_provider_waiting(args.slug, provider_role):
                 raise RuntimeError('provider cooldown pending')
         if args.role == 'inspect' and args.slug:
             from growth_recovery import load_job, _retry_role, defer_if_provider_waiting
             state = load_job(args.slug)
-            if _retry_role(state) == 'product':
+            retry_role=_retry_role(state)
+            if retry_role in {'product','planning'}:
                 retry_before = state.get('provider_retry')
-                if defer_if_provider_waiting(args.slug, 'product'):
+                if defer_if_provider_waiting(args.slug, retry_role):
                     raise RuntimeError('provider cooldown pending')
         if args.role == 'writer':
             from role_execution_writer import writer
@@ -421,7 +516,17 @@ def main() -> None:
         elif args.role == 'product':
             run = pinned is None or _inspect(args.slug, cache_only=args.cache_only)['action'] == 'product'
             if run:
-                _reselect_products(args.slug, cache_only=args.cache_only)
+                from growth_recovery import read_artifact, product_search_progress
+                from growth_role_business import product_image_audit_required, ensure_product_images
+                blocker=read_artifact(args.slug,'product-blocker.json',{}) or {}
+                progress=product_search_progress(args.slug)
+                if not isinstance(progress,dict) or 'commit_pending' in progress:
+                    from growth_role_business import commit_fresh_product_selection
+                    commit_fresh_product_selection(args.slug)
+                elif blocker.get('needs_product_reselection') or not product_image_audit_required(args.slug):
+                    _reselect_products(args.slug, cache_only=args.cache_only)
+                else:
+                    ensure_product_images(args.slug)
             if pinned is not None:
                 current = load_job(args.slug)
                 result = {'slug': args.slug, 'action': 'attempted' if run else 'skipped',
@@ -469,7 +574,7 @@ def main() -> None:
                 f"Only {probe.get('candidate_count', 0)} of 6 required products passed evidence collection"]
             receipt = {'at': utcnow().isoformat(), 'role': 'product_qa',
                        'slug': probe['slug'], 'decision': decision,
-                       'qa': blocked(reasons) if decision == 'BLOCKED' else {'status': 'HOLD', 'reasons': [probe['error']]},
+                       'qa': blocked(reasons) if decision == 'BLOCKED' else {'status': 'HOLD', 'reasons': [probe['error']] if probe.get('error') else reasons},
                        'viability_probes': probes}
             _append_jsonl(STATE_ROOT / 'product-qa-dispositions.jsonl', receipt)
             result = receipt
@@ -524,7 +629,7 @@ def main() -> None:
             unfinished = [job for job in all_jobs() if job.get('status') == 'ACTIVE' and job['slug'] not in excluded
                           and job.get('current_stage') not in {
                               'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
-            waiting = provider_wait_roles(unfinished)
+            waiting = set() if request.get('lane') == 'publication' else provider_wait_roles(unfinished)
             result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles': sorted(waiting)}
             if transfers:
                 result['coo_direct_recovery'] = transfers
@@ -545,8 +650,27 @@ def main() -> None:
             result = {'slugs': _reconcile_already_published_jobs()}
         elif args.role == 'recovery':
             from growth_recovery import recover_legacy_failed_jobs, recover_provider_holds
-            result = {'recovered_legacy_failed': recover_legacy_failed_jobs(),
-                      'recovered_provider_holds':recover_provider_holds()}
+            if request.get('interrupted_role'):
+                from growth_recovery import handle_role_failure,role_job_identity
+                operation=request['interrupted_role']
+                slug=role_job_identity(operation,args.slug,request.get('original_request'))
+                before=request.get('before')
+                pinned=(request.get('original_request') or {}).get('parallel_recovery_revision')
+                current=role_failure_snapshot(slug) if pinned else None
+                attempt=(request.get('original_request') or {}).get('parallel_attempt_id')
+                owned=bool(attempt and current and current.get('parallel_product_attempt')==attempt)
+                if pinned and (not before or before.get('updated_at')!=pinned
+                        or not current or (current.get('updated_at')!=pinned and not owned)):
+                    # A pinned peer may have advanced before the child started.
+                    # Never overwrite that newer revision with a stale failure.
+                    result={'failure_disposition':{'recorded':True,'stage':'stale_parallel_request'}}
+                else:
+                    result={'failure_disposition':handle_role_failure(operation,slug,
+                        RuntimeError(str(request.get('reason') or 'role process interrupted')),
+                        before=before,process_interrupted=True)}
+            else:
+                result = {'recovered_legacy_failed': recover_legacy_failed_jobs(),
+                          'recovered_provider_holds':recover_provider_holds()}
         elif args.role == 'report':
             from growth_role_business import _write_json
             path = Path(request['path']).resolve()
@@ -556,13 +680,25 @@ def main() -> None:
             write_artifact(args.slug, 'slot-compensation.json', request)
         print(json.dumps({'ok': True, 'result': result}, ensure_ascii=False, default=str))
     except Exception as exc:
-        # Catch direct provider exceptions that bypass the role's own handler.
-        from growth_recovery import provider_unavailable, defer_provider, load_job
-        role = {'writer':'writer','reviewer':'reviewer','product':'product','designer':'designer','inspect':'product'}.get(args.role)
-        if role and args.slug and provider_unavailable(exc):
-            state = load_job(args.slug)
-            if state.get('status') == 'ACTIVE' and state.get('provider_retry') == retry_before:
-                defer_provider(args.slug, role=role, reason=str(exc))
+        # The common boundary covers the entire owning role, including IO
+        # before/after model calls. Existing legacy policy remains unchanged.
+        from growth_recovery import (provider_unavailable,defer_provider,load_job,
+            handle_role_failure,ROLE_FAILURE_ROUTES,role_failure_snapshot)
+        try:
+            state=role_failure_snapshot(failure_slug)
+            if args.role in ROLE_FAILURE_ROUTES and (not state or state.get('source')=='runtime'):
+                if str(exc)!='provider cooldown pending':
+                    disposition=handle_role_failure(args.role,failure_slug,exc,before=failure_before)
+                    if disposition:
+                        result['failure_disposition']=disposition
+            elif state and provider_unavailable(exc):
+                role=ROLE_FAILURE_ROUTES.get(args.role)
+                if role and state.get('status')=='ACTIVE' and state.get('provider_retry')==retry_before:
+                    defer_provider(failure_slug,role=role,reason=str(exc))
+        except Exception as failure_error:
+            # If storage itself is unavailable, surface the inability to persist
+            # the disposition; never claim a retry was successfully recorded.
+            result['failure_persistence_error']=f'{type(failure_error).__name__}: {failure_error}'
         if getattr(exc, 'viability_probes', None):
             result['viability_probes'] = exc.viability_probes
         print(json.dumps({'ok': False, 'error': str(exc),

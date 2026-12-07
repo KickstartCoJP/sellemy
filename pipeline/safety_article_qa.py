@@ -84,17 +84,24 @@ def validate_receipt(receipt,item):
     return issues
 
 
+class SafetyReviewOutputError(ValueError):
+    pass
+
+class UnsafeArticleRecommendation(ValueError):
+    pass
+
+
 def review(payload,evidence,judge):
     require_product_safety(evidence['products'])
     item=subject(payload,evidence)
     obvious=obvious_unsafe_quotes(item['article'])
     if obvious:
-        raise ValueError('unsafe use-case recommendation: '+json.dumps(obvious,ensure_ascii=False))
+        raise UnsafeArticleRecommendation('unsafe use-case recommendation: '+json.dumps(obvious,ensure_ascii=False))
     verdict=judge(prompt(item))
-    if not isinstance(verdict,dict):raise ValueError('safety reviewer returned non-object')
+    if not isinstance(verdict,dict):raise SafetyReviewOutputError('safety reviewer returned non-object')
     result={**verdict,'subject_sha256':fingerprint(item),'contract_version':VERSION}
     issues=validate_receipt(result,item)
-    if issues:raise ValueError('; '.join(issues))
+    if issues:raise SafetyReviewOutputError('; '.join(issues))
     return result
 
 

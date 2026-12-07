@@ -46,20 +46,74 @@ def _collect(process, role, request):
         # the pipes. Kill the entire isolated group on timeout, as before.
         _stop(process, force=True)
         process.communicate()
-        raise RoleStageFailure(f'{role} exceeded its 15-minute limit') from exc
+        raise RoleStageFailure(f'{role} exceeded its 15-minute limit',details={'interrupted':True}) from exc
     except BaseException:
-        _stop(process)
+        _stop(process,force=True)
         process.communicate()
         raise
     try:
         message = json.loads(stdout.strip().splitlines()[-1])
     except (ValueError, IndexError) as exc:
-        raise RoleStageFailure(f'{role} did not return a process receipt ({process.returncode})') from exc
+        raise RoleStageFailure(f'{role} did not return a process receipt ({process.returncode})',details={'interrupted':True}) from exc
+    if not isinstance(message,dict) or not isinstance(message.get('ok'),bool) or (message.get('result') is not None and not isinstance(message['result'],dict)):
+        raise RoleStageFailure(f'{role} returned an invalid process receipt',details={'interrupted':True})
     if process.returncode or message.get('ok') is not True:
         raise RoleStageFailure(str(message.get('error', 'role stage failed')),
                                details={**(message.get('result') or {}),
-                                        'error_type': message.get('error_type')})
+                                        'error_type': message.get('error_type'),
+                                        **({'interrupted':True} if process.returncode and message.get('ok') is True else {})})
     return message.get('result') or {}
+
+
+def _failure_context(role,slug,request):
+    from growth_recovery import ROLE_FAILURE_ROUTES,role_job_identity,role_failure_snapshot
+    if role not in ROLE_FAILURE_ROUTES:
+        return None
+    identity=role_job_identity(role,slug,request)
+    if not identity and role!='planning':
+        return None
+    # Job state only; business artifacts remain owned by the role process.
+    return identity,role_failure_snapshot(identity)
+
+
+def _record_interruption(role,context,error,request):
+    if context is None:
+        return
+    slug,before=context
+    if before and before.get('source')!='runtime' and role!='product':
+        return
+    # Reuse the existing state-recovery entrypoint. No stage is re-executed,
+    # and no new role process type or scheduler is introduced.
+    try:
+        receipt=_collect(_start('recovery',slug,False),'recovery',{
+            'interrupted_role':role,'reason':str(error),'before':before,
+            'original_request':request or {}})
+        if isinstance(error,RoleStageFailure):
+            error.details['failure_disposition']=receipt.get('failure_disposition')
+    except Exception as failure_error:
+        if isinstance(error,RoleStageFailure):
+            error.details['failure_persistence_error']=str(failure_error)
+        else:
+            # A shutdown still propagates; retain the failure on stderr.
+            print(f'Interrupted role state persistence failed: {failure_error}',file=sys.stderr)
+
+
+def _execute_with_failure(role,context,request,operation):
+    """One process-failure boundary for both serial and parallel dispatch."""
+    try:
+        return operation()
+    except OSError as exc:
+        failure=RoleStageFailure(f'{role} process unavailable: {exc}',details={'interrupted':True})
+        _record_interruption(role,context,failure,request)
+        raise failure from exc
+    except RoleStageFailure as exc:
+        if exc.details.get('interrupted') or exc.details.get('failure_persistence_error'):
+            _record_interruption(role,context,exc,request)
+        raise
+    except (KeyboardInterrupt,SystemExit) as exc:
+        _record_interruption(role,context,exc,request)
+        raise
+
 
 
 def execute_role(role: str, slug: str = '', *, cache_only: bool = False, request: dict | None = None) -> dict:
@@ -67,34 +121,38 @@ def execute_role(role: str, slug: str = '', *, cache_only: bool = False, request
         raise RoleStageFailure('unrecognized role')
     if slug and ('/' in slug or slug.startswith('.')):
         raise RoleStageFailure('invalid job identity')
-    try:
-        return _collect(_start(role, slug, cache_only), role, request)
-    except OSError as exc:
-        raise RoleStageFailure(f'{role} process unavailable: {exc}') from exc
+    context=_failure_context(role,slug,request)
+    return _execute_with_failure(role,context,request,
+        lambda:_collect(_start(role,slug,cache_only),role,request))
 
 
 def execute_product_batch(primary, secondary, *, cache_only=False):
     """Run distinct Product-only subprocesses. Only the primary propagates failure."""
     from concurrent.futures import ThreadPoolExecutor
 
+    from uuid import uuid4
     roles = {primary: {}}
     for slug, revision in secondary:
         if len(roles) >= PRODUCT_BATCH_LIMIT:
             break
         if slug and revision and '/' not in slug and not slug.startswith('.'):
-            roles.setdefault(slug, {'parallel_recovery_revision': revision})
+            roles.setdefault(slug, {'parallel_recovery_revision': revision,'parallel_attempt_id':uuid4().hex})
     results = {}
     processes = {}
     futures = {}
     workers = ThreadPoolExecutor(max_workers=PRODUCT_BATCH_LIMIT)
     try:
         for slug, request in roles.items():
+            context=_failure_context('product',slug,request)
             try:
-                processes[slug] = _start('product', slug, cache_only)
-            except OSError as exc:
-                results[slug] = RoleStageFailure(f'product process unavailable: {exc}')
+                process=_execute_with_failure('product',context,request,
+                    lambda:_start('product',slug,cache_only))
+            except RoleStageFailure as exc:
+                results[slug]=exc
                 continue
-            futures[slug] = workers.submit(_collect, processes[slug], 'product', request)
+            processes[slug]=process
+            futures[slug]=workers.submit(_execute_with_failure,'product',context,request,
+                lambda proc=process,req=request:_collect(proc,'product',req))
         for slug, future in futures.items():
             try:
                 results[slug] = future.result()

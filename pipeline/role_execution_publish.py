@@ -4,7 +4,7 @@ import time
 from pathlib import Path
 
 from growth_recovery import (load_job, read_artifact, save_eyecatch, mark_failure,
-                             mark_published, record_execution, materialize_for_publish)
+                             mark_published, record_execution, materialize_for_publish, ordinary_role_boundary)
 from publish_gate import PublishGate, recover_unpublished_commit_after_remote_race
 from growth_role_business import (
     ROOT, GrowthRuntimeError, PublishRaceError, _git,
@@ -26,44 +26,94 @@ def _preflight(slug: str) -> tuple[dict, dict, dict, str]:
     return topic, evidence, payload, category
 
 
+@ordinary_role_boundary('designer')
 def designer(slug: str) -> dict:
     from eyecatch_router import ensure_routed_eyecatch
     topic, evidence, payload, category = _preflight(slug)
     if load_job(slug).get('current_stage') != 'EYECATCH_PENDING':
         raise GrowthRuntimeError('designer cannot execute outside EYECATCH_PENDING')
     started = time.monotonic()
+    from growth_recovery import (pending_eyecatch_visual,checkpoint_eyecatch_visual,
+        defer_if_provider_waiting,write_artifact,job_dir)
+    ordinary=load_job(slug).get('source')=='runtime'
+    qa_running=False
+    waiting=False
+    receipt={}
     try:
         import tempfile
+        import shutil
         with tempfile.TemporaryDirectory(prefix='sellemy-designer-') as work:
             image = Path(work)/'eyecatch.png'
             provenance = Path(work)/'receipt.json'
-            receipt = ensure_routed_eyecatch(slug=slug, title=payload['h1'],
-                                             category=category, evidence=evidence, payload=payload,
-                                             output=image, receipt_path=provenance)
-            from eyecatch_visual_qa import review_image
-            visual = review_image(image, title=payload['h1'])
-            save_eyecatch(slug, receipt={**receipt,'visual_qa':visual}, image_path=image)
+            pending=pending_eyecatch_visual(slug) if ordinary else None
+            if pending:
+                receipt=pending
+                shutil.copy2(job_dir(slug)/'eyecatch.png',image)
+            else:
+                receipt = ensure_routed_eyecatch(slug=slug, title=payload['h1'],
+                                                 category=category, evidence=evidence, payload=payload,
+                                                 output=image, receipt_path=provenance)
+                if ordinary:
+                    receipt=checkpoint_eyecatch_visual(slug,receipt,image,payload,evidence)
+                    # Count generation once, even when image review is later interrupted.
+                    record_execution(slug=slug,role='designer',event_type='turn',stage='eyecatch',
+                        metadata={**(receipt.get('token_usage') or {}),'session_id':receipt.get('thread_id'),
+                                  'generation_method':receipt.get('generation_method'),'provider':receipt.get('provider'),
+                                  'model':receipt.get('model'),'routing':receipt.get('routing')},
+                        duration_ms=int((time.monotonic()-started)*1000))
+            qa_running=True
+            visual=receipt.get('visual_qa') if ordinary else None
+            if not visual or visual.get('verdict')!='PASS' or visual.get('image_sha256')!=receipt.get('image_sha256'):
+                if ordinary and defer_if_provider_waiting(slug,'reviewer'):
+                    waiting=True
+                    raise GrowthRuntimeError('image reviewer provider cooldown pending')
+                from eyecatch_visual_qa import review_image
+                visual = review_image(image, title=payload['h1'])
+            if ordinary and (visual.get('verdict')!='PASS' or visual.get('image_sha256')!=receipt.get('image_sha256')):
+                raise RuntimeError('image reviewer output receipt mismatch')
+            receipt={**receipt,'visual_qa':visual}
+            if ordinary:
+                write_artifact(slug,'eyecatch-receipt.json',receipt)
+            receipt.pop('pending_visual_qa',None)
+            save_eyecatch(slug, receipt=receipt, image_path=image)
         if receipt.get('thread_id'):
             record_context_quality(ROOT, DESIGNER_SURFACE, True,
                                    session_id=receipt.get('thread_id'))
-        record_execution(slug=slug, role='designer', event_type='turn', stage='eyecatch',
-                         metadata={**(receipt.get('token_usage') or {}),
-                                   'session_id': receipt.get('thread_id'),
-                                   'generation_method': receipt.get('generation_method'),
-                                   'provider': receipt.get('provider'),
-                                   'model': receipt.get('model'),
-                                   'routing': receipt.get('routing')},
-                         duration_ms=int((time.monotonic() - started) * 1000))
+        if not ordinary:
+            record_execution(slug=slug, role='designer', event_type='turn', stage='eyecatch',
+                             metadata={**(receipt.get('token_usage') or {}),
+                                       'session_id': receipt.get('thread_id'),
+                                       'generation_method': receipt.get('generation_method'),
+                                       'provider': receipt.get('provider'),
+                                       'model': receipt.get('model'),
+                                       'routing': receipt.get('routing')},
+                             duration_ms=int((time.monotonic() - started) * 1000))
         record_execution(slug=slug, role='designer', event_type='success', stage='eyecatch')
         return {'eyecatch': receipt}
     except Exception as exc:
+        if waiting:
+            raise
         startup_failed = isinstance(exc.__cause__, CodexCompactionBootstrapError)
-        failure_class = 'runtime_infrastructure' if startup_failed or _runtime_failure(exc) else 'role_quality'
+        if ordinary:
+            from eyecatch_visual_qa import EyecatchVisualRejection
+            if not (qa_running and isinstance(exc,EyecatchVisualRejection)):
+                # Only the shared boundary classifies an uncommitted failure.
+                raise GrowthRuntimeError(f'Eyecatch execution interrupted for {slug}: {exc}') from exc
+            failure_class='role_quality'
+        else:
+            failure_class = 'runtime_infrastructure' if startup_failed or _runtime_failure(exc) or isinstance(exc,OSError) else 'role_quality'
+        # A genuine image-quality rejection requires a new image. An interrupted
+        # review keeps the verified generation and retries the Reviewer only.
         role_return = failure_class == 'role_quality'
+        failed_role='reviewer' if ordinary and qa_running and not role_return else 'designer'
+        artifacts=({'eyecatch-receipt.json':{**receipt,'pending_visual_qa':False,
+            'visual_qa':{'verdict':'FAIL','reason':str(exc)}}} if ordinary and qa_running and role_return else {})
         mark_failure(slug, stage='eyecatch', failure_class=failure_class,
-                     failure_code='EYECATCH_PROVIDER_BOOTSTRAP_FAILED' if startup_failed else 'EYECATCH_GENERATION_FAILED',
+                     failure_code=('EYECATCH_VISUAL_QA_FAILED' if ordinary and role_return else
+                         'EYECATCH_PROVIDER_BOOTSTRAP_FAILED' if startup_failed else 'EYECATCH_GENERATION_FAILED'),
                      reason=f'{type(exc).__name__}: {exc}',
-                     role_return=role_return, role='designer')
+                     role_return=role_return, role=failed_role,
+                     **({'artifacts':artifacts} if artifacts else {}))
         owner = {}
         if load_job(slug).get('current_stage') == 'OWNER_EYECATCH_PENDING':
             from eyecatch_owner_bridge import ensure_owner_request
@@ -76,7 +126,7 @@ def designer(slug: str) -> dict:
         if role_return:
             record_context_quality(ROOT, DESIGNER_SURFACE, False,
                                    session_id=context_session_id(DESIGNER_SURFACE), reason=str(exc))
-        record_execution(slug=slug, role='designer',
+        record_execution(slug=slug, role=failed_role,
                          event_type='return' if role_return else 'runtime_retry',
                          stage='eyecatch', failure_class=failure_class,
                          duration_ms=int((time.monotonic() - started) * 1000))

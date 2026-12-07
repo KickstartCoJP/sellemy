@@ -1,0 +1,280 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "CEO direct 2026-12-07: 指定範囲内について全て改修せよ。",
+  "instruction": "CEO指定10項目：商品不適合の原因工程差戻し、商品画像先行監査と詳細証跡、原因別再試行、QAの診断専用条件除外、Evidence異常遷移、既存制作枠の再計算、API0%厳守、工程単位5分provider cooldown、JST同日slug Green重複排除、探索障害記録。",
+  "implementer": "sellemy-ops direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-production-routing-20261207.json",
+    "pipeline/adaptive_publish.py",
+    "pipeline/candidate_first.py",
+    "pipeline/editorial_plan_review.py",
+    "pipeline/eyecatch_router.py",
+    "pipeline/eyecatch_visual_qa.py",
+    "pipeline/fresh_review_count.py",
+    "pipeline/growth_recovery.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/growth_runtime.py",
+    "pipeline/independent_quality_gate.py",
+    "pipeline/manufacturer_research.py",
+    "pipeline/planning_runtime.py",
+    "pipeline/product_image_audit.py",
+    "pipeline/product_sources.py",
+    "pipeline/qa.py",
+    "pipeline/qa_return.py",
+    "pipeline/role_execution_publish.py",
+    "pipeline/role_execution_writer.py",
+    "pipeline/role_stage_client.py",
+    "pipeline/role_stage_exec.py",
+    "pipeline/safety_article_qa.py",
+    "pipeline/semantic_review.py",
+    "pipeline/unified_article_review.py",
+    "pipeline/vm_official_search.py",
+    "tests/test_adaptive_publish.py",
+    "tests/test_bu002_approval_only_publication_20261128.py",
+    "tests/test_continuous_recovery_current.py",
+    "tests/test_designer_bootstrap_retry_20261130.py",
+    "tests/test_eyecatch_router.py",
+    "tests/test_legacy_product_concurrency.py",
+    "tests/test_product_evidence_handoff.py",
+    "tests/test_product_review_return_20261201.py",
+    "tests/test_production_independent_acceptance_20261207.py",
+    "tests/test_production_inspection_boundaries_20261207.py",
+    "tests/test_production_routing_20261207.py",
+    "tests/test_provider_outage_resume_20261130.py",
+    "tests/test_qa_return_scoped_20261121.py",
+    "tests/test_role_artifact_io_boundary.py",
+    "tests/test_role_artifact_io_roles.py",
+    "tests/test_same_evidence_no_redundant_review.py"
+  ],
+  "preserved_rules": [
+    "Existing six distinct products, valid axes, independent Product/Writer/Claim/Editorial/visual QA, 10 consecutive actual quality NG limit, 96/day cap, CEO/COO article review, publication gate, existing role and runtime separation. No new queue, scheduler or runtime. No credentials, billing or API share changes.",
+    "Preserve retained products, facts, axes, slug and unaffected prose; invalidate only stale dependent review certificates. Do not change legacy published or approved artifacts.",
+    "No production writes during staging; exact commit CEO approval and deployed verification required before job recovery."
+  ],
+  "acceptance_tests": [
+    "tests/test_production_routing_20261207.py",
+    "tests/test_eyecatch_router.py",
+    "tests/test_qa_return_scoped_20261121.py"
+  ],
+  "recovery_scope_after_approved_deployment": [
+    {
+      "slug": "manual-nail-files",
+      "resume": "Product image audit before Writer",
+      "state_revision": "2026-12-06T15:10:16.973384+00:00",
+      "prepared_owner_case": {
+        "schema": "sellemy-owner-quality-case/v1",
+        "case_state": "AWAITING_OWNER_ANALYSIS",
+        "slug": "manual-nail-files",
+        "job_state_revision": "2026-12-06T15:10:16.973384+00:00",
+        "ng_count": 10,
+        "owner_analysis": {
+          "failed_gate": "REVIEW_QA_FAILED",
+          "cause_stage": "product_image_audit",
+          "failed_qa_flags": [
+            "how_to_choose_in_range",
+            "overall_pass",
+            "product_image_audit_pass"
+          ],
+          "reason": "Product image audit failed before final review; Writer retry could not repair the image. Revalidate actual product image dependencies before any Writer or Reviewer call."
+        }
+      },
+      "isolated_replay": {
+        "result": "PASS",
+        "next_action": "product",
+        "original_draft_preserved": true,
+        "original_history_preserved": true,
+        "production_state_unchanged": true
+      }
+    },
+    {
+      "slug": "laptop-stands",
+      "resume": "Product image audit before Writer",
+      "state_revision": "2026-12-06T16:34:10.247859+00:00",
+      "prepared_owner_case": {
+        "schema": "sellemy-owner-quality-case/v1",
+        "case_state": "AWAITING_OWNER_ANALYSIS",
+        "slug": "laptop-stands",
+        "job_state_revision": "2026-12-06T16:34:10.247859+00:00",
+        "ng_count": 10,
+        "owner_analysis": {
+          "failed_gate": "REVIEW_QA_FAILED",
+          "cause_stage": "product_image_audit",
+          "failed_qa_flags": [
+            "how_to_choose_in_range",
+            "overall_pass",
+            "product_image_audit_pass"
+          ],
+          "reason": "Product image audit failed before final review; Writer retry could not repair the image. Revalidate actual product image dependencies before any Writer or Reviewer call."
+        }
+      },
+      "isolated_replay": {
+        "result": "PASS",
+        "next_action": "product",
+        "original_draft_preserved": true,
+        "original_history_preserved": true,
+        "production_state_unchanged": true
+      }
+    },
+    {
+      "slug": "door-mounted-hooks",
+      "resume": "Product image audit before Writer",
+      "state_revision": "2026-12-06T18:01:27.624126+00:00",
+      "prepared_owner_case": {
+        "schema": "sellemy-owner-quality-case/v1",
+        "case_state": "AWAITING_OWNER_ANALYSIS",
+        "slug": "door-mounted-hooks",
+        "job_state_revision": "2026-12-06T18:01:27.624126+00:00",
+        "ng_count": 10,
+        "owner_analysis": {
+          "failed_gate": "WRITER_BLOCKED",
+          "cause_stage": "product_image_audit",
+          "failed_qa_flags": [
+            "how_to_choose_in_range",
+            "overall_pass",
+            "product_image_audit_pass"
+          ],
+          "reason": "Product image audit failed before final review; Writer retry could not repair the image. Revalidate actual product image dependencies before any Writer or Reviewer call."
+        }
+      },
+      "isolated_replay": {
+        "result": "PASS",
+        "next_action": "product",
+        "original_draft_preserved": true,
+        "original_history_preserved": true,
+        "production_state_unchanged": true
+      }
+    },
+    {
+      "slug": "shaving-gel",
+      "resume": "Product QA verification of p2 before any Writer attempt",
+      "state_revision": "2026-12-06T21:02:39.948189+00:00",
+      "prepared_owner_case": {
+        "schema": "sellemy-owner-quality-case/v1",
+        "case_state": "AWAITING_OWNER_ANALYSIS",
+        "slug": "shaving-gel",
+        "job_state_revision": "2026-12-06T21:02:39.948189+00:00",
+        "ng_count": 10,
+        "owner_analysis": {
+          "failed_gate": "WRITER_BLOCKED",
+          "cause_stage": "product",
+          "ref": "p2",
+          "asin": "B0868KT4KD",
+          "observed_listing_title": "GATSBY(ギャツビー) プレシェーブジェル メンズ 電気シェーバー用 アテンションラベルレス仕様 140ミリリットル (x 3) 【Amazon.co.jp限定】",
+          "reason": "Repeated Writer attempt cannot resolve the hand-shaving topic versus the selected electric-shaver product. Independently verify p2 and reselect only if confirmed."
+        }
+      },
+      "isolated_replay": {
+        "result": "PASS",
+        "next_action": "product",
+        "original_draft_preserved": true,
+        "original_history_preserved": true,
+        "production_state_unchanged": true
+      }
+    }
+  ],
+  "recovery_rules": "After fixed SHA is CEO-approved and running on production, verify exact deployed revision and each unchanged terminal job revision; use the prepared Owner case fields in the existing owner-quality-case.json and existing reopen_writer_failed_after_owner_remediation; first three use Product image preflight, shaving-gel must immediately request_product_verification for p2 before Writer. Preserve history; no fabricated approval, no bulk reopen. Actual model outputs and review/publication require live verification.",
+  "regression_tests": [
+    "tests/test_adaptive_publish.py",
+    "tests/test_bu002_approval_only_publication_20261128.py",
+    "tests/test_candidate_first_20261201.py",
+    "tests/test_claim_qa.py",
+    "tests/test_claim_qa_reuse_20261122.py",
+    "tests/test_continuous_recovery_current.py",
+    "tests/test_designer_bootstrap_retry_20261130.py",
+    "tests/test_editorial_plan_review.py",
+    "tests/test_editorial_qa.py",
+    "tests/test_eyecatch_router.py",
+    "tests/test_fresh_review_count_20261205.py",
+    "tests/test_fresh_shared_intake.py",
+    "tests/test_full_flow_qa_regressions.py",
+    "tests/test_growth_recovery.py",
+    "tests/test_independent_quality_gate.py",
+    "tests/test_legacy_product_concurrency.py",
+    "tests/test_manufacturer_research.py",
+    "tests/test_owner_writer_recovery.py",
+    "tests/test_product_evidence_handoff.py",
+    "tests/test_product_image_audit.py",
+    "tests/test_product_reselection_failure_state.py",
+    "tests/test_product_review_return_20261201.py",
+    "tests/test_product_sources.py",
+    "tests/test_production_independent_acceptance_20261207.py",
+    "tests/test_production_inspection_boundaries_20261207.py",
+    "tests/test_production_routing_20261207.py",
+    "tests/test_provider_outage_resume_20261130.py",
+    "tests/test_qa.py",
+    "tests/test_qa_certification_gate.py",
+    "tests/test_qa_return_scoped_20261121.py",
+    "tests/test_role_artifact_io_boundary.py",
+    "tests/test_role_artifact_io_roles.py",
+    "tests/test_same_evidence_no_redundant_review.py",
+    "tests/test_stale_recovery_product_hold.py",
+    "tests/test_writer_description_feedback_20261126.py",
+    "tests/test_writer_length_feedback.py",
+    "tests/test_writer_no_count_instruction_20261125.py"
+  ],
+  "rework_instruction_ref": "CEO direct 2026-12-07: 指定範囲内で改修しろ（PR #599の再検査NG8項目）",
+  "rework_scope": [
+    "Reject stale Product acceptance and hold unresolved conflicting decisions; preserve exact unaffected products and prose.",
+    "Audit each of the six actual product images and validate complete identity receipts.",
+    "Refresh grouped price evidence on date mismatch without moving unaffected products.",
+    "Route recalled products and corrupt evidence to Product, invalidating dependent certificates.",
+    "Compensate unfulfilled admissions without duplicating active jobs.",
+    "Resume Reviewer or Product at the technical fault boundary without consuming Writer quality NG.",
+    "Use identical JST slug-deduplicated runtime-origin counting for Green and daily production.",
+    "Checkpoint fresh product searches and grouping in existing job artifacts."
+  ],
+  "staging_test_result": {
+    "status": "FIXED_SHA_INSPECTION_REQUIRED",
+    "previous_verified_full_regression_pass": 585,
+    "prior_independent_failures_resolved": 10,
+    "latest_additional_reproductions": [
+      "image-only repair interrupted after accepted evidence",
+      "malformed evidence/QA scheduler crash",
+      "malformed Planner assignment type",
+      "present corrupt Product checkpoint absent interpretation",
+      "four malformed active retry state cases"
+    ],
+    "limitations": "Fixed-SHA audit and real-data recovery replay to be attached separately; actual deployment and live production acceptance require CEO approval."
+  },
+  "rerework_instruction_ref": "CEO direct 2026-12-07: やれ。 (five remaining failures identified in the second reinspection of c35c8a2d and exact four recovery jobs)",
+  "rerework_acceptance": {
+    "image_only_repair": "actual role dispatch through Product, independent QA, QA certification and review-pending; external HTTP/model/registry fixtures only; Writer not called",
+    "active_slot_reservation": "count unfinished admitted runtime jobs, compensate only actual missed or abandoned slots, preserve existing local recovery behavior",
+    "product_cooldown": "300 seconds on actual Product independent-review output error, shared by Product only",
+    "candidate_resume": "12 candidates, crash at seventh verification after six accepted; verify remaining six without repeating search or six successful checks",
+    "commit_resume": "preserve older completed candidate pool and replay accepted fresh selection after five injected write-boundary failures",
+    "recovery_replay": "four real failed job snapshots, exact revisions; prepare Owner analysis and verify Product routing without production mutation"
+  },
+  "final_rework_instruction_ref": "CEO direct 2026-12-07: やれ。 (whole scope inspection following 6e026fdf; fix remaining confirmed failures and connected restart/exception paths)",
+  "final_rework_scope": [
+    "Designer timeout and all prepublication ordinary runtime infrastructure errors use the existing role-level five-minute cooldown; Writer output-contract errors are not quality verdicts.",
+    "Independent Claim QA returns exact unsupported text for removal/correction, without mandatory word-count padding.",
+    "Malformed Planner grouping is an output-contract failure, not candidate shortage: preserve the same durable Job and candidates, resume Planner after cooldown; a genuinely short pool remains candidate rejection.",
+    "Scheduler recomposition excludes every previously admitted minute and reserves live jobs; test all targets 1–96 and day-boundary capacity.",
+    "Startup legacy migration must not discard incomplete ordinary fresh checkpoints.",
+    "Preserve verified generated eyecatch bytes and the exact payload/evidence-bound receipt through Reviewer interruption or save interruption; retry Reviewer only, regenerate after a genuine visual rejection; no extra gate or queue."
+  ],
+  "common_failure_instruction_ref": "CEO direct 2026-12-07: shared execution failure handling across all five stages",
+  "common_failure_scope": [
+    "Central ordinary-production failure disposition and five-minute role-specific retry; only explicit independent quality rejection counts toward quality NG",
+    "Use existing recovery entrypoint for interrupted subprocesses; preserve job and completed artifacts",
+    "Distinguish invalid reviewer output from validated quality rejection; preserve exact Writer and Designer output across commit interruption",
+    "Preserve explicit domain returns, existing approval and publication contract, no new runtime or queue"
+  ],
+  "latest_rework_instruction_ref": "CEO direct 2026-12-07: complete all remaining correction and validation.",
+  "latest_rework_scope": [
+    "Recover registry-confirmed review arrival exactly once by review ID and submitted local day; preserve previous source and superseded review versions; repair only torn append tail.",
+    "Validate malformed Writer and Product checkpoints without reviving old acceptance; keep already approved publication independent of corrupt upstream quality journal.",
+    "Bind pinned parallel Product attempt to validated child, not merely revision equality; preserve stale request safety.",
+    "Extend independent tests to cover prior unobserved grouping, image, source, and Reviewer boundaries.",
+    "Retarget the existing provider-outage regression to the actual transactional quality counter and assert unchanged journal bytes. Isolate authorized publication dispatch from corrupt upstream quality state.",
+    "Reproduced image-only repair interrupted after evidence commit, malformed evidence/QA causing selector failure, malformed Planner ASIN output, and corrupt present Product checkpoint treated as absent. Fix only those failure boundaries; use existing quality transaction for image-only repair; preserve exact Writer draft and causal stage. Add failure-injection, source/receipt, actual dispatcher and legacy regression tests.",
+    "Reject malformed retry timestamps and provider retry records at existing active job validation boundary; retain original bytes in existing state hold and allow unrelated jobs to continue. Four reproduced corrupt-state cases pass."
+  ]
+}

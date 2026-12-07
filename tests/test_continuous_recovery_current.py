@@ -5,11 +5,18 @@ from growth_recovery import mark_failure
 def test_writer_has_no_retry_limit():
     assert 'writer retry exhausted' not in inspect.getsource(_writer_stage)
 
-def test_quality_retry_is_uncapped_until_tenth_consecutive_failure():
-    text = inspect.getsource(mark_failure)
-    assert 'consecutive_quality_failures' in text
-    assert 'count >= 10' in text
-    assert "state['status'] = 'FAILED'" in text
+def test_quality_retry_is_uncapped_until_tenth_consecutive_failure(tmp_path,monkeypatch):
+    import growth_recovery as gr
+    for name,path in {'STATE_ROOT':tmp_path,'JOBS_ROOT':tmp_path/'jobs','EVENTS_PATH':tmp_path/'events.jsonl'}.items():
+        monkeypatch.setattr(gr,name,path)
+    monkeypatch.setattr('operating_profile.normal_profile',lambda:True)
+    slug='quality-retry-contract'
+    gr.create_job(topic={'slug':slug,'category':'gadget'},evidence={},selection={},planning_provider={},viability_probes=[])
+    for count in range(1,11):
+        state=mark_failure(slug,stage='writer',failure_class='role_quality',failure_code='REVIEW_QA_FAILED',reason='verified rejection',role='writer',role_return=True)
+        assert state['consecutive_quality_failures']==count
+        assert state['status']==('ACTIVE' if count<10 else 'FAILED')
+        assert state['current_stage']==('QA_FAILED' if count<10 else 'WRITER_FAILED')
 
 def test_tenth_quality_failure_requires_ceo_inspection(tmp_path, monkeypatch):
     import growth_recovery as gr
