@@ -586,3 +586,7 @@ footer {
 .feature-index main{max-width:1200px}
 .feature-index main>.section-title{max-width:1200px;margin:2rem auto}
 .feature-index-heading{max-width:1200px;margin:0 auto 2rem;text-align:center}
+
+/* Link separation for migrated legacy thumbnails only. */
+#productList .amazon-product-image { display: block; }
+#productList .item-article-link { color: inherit; text-decoration: none; }

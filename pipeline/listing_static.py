@@ -28,11 +28,20 @@ def product_card(row: dict) -> str:
     category = html.escape(str(row['category']), quote=True)
     slug = html.escape(str(row['articleSlug']), quote=True)
     name = html.escape(str(row['name']))
-    img = html.escape(str(row['imageUrl']), quote=True)
+    img = html.escape(str(row.get('imageUrl') or ''), quote=True)
     title = html.escape(str(row.get('articleTitle') or ''))
+    thumbnail = f'<img src="{img}" alt="{name}" loading="lazy">' if img else ''
+    if row.get('amazonImageLink') and thumbnail:
+        href = html.escape(str(row['amazonUrl']), quote=True)
+        return (
+            f'<div class="item-card"><a href="{href}" class="amazon-product-image" target="_blank" rel="nofollow sponsored noopener">{thumbnail}</a>'
+            f'<a class="item-article-link" href="/article/{category}/{slug}.html">'
+            f'<span class="article-category">{CATEGORIES.get(row["category"], "")}</span>'
+            f'<h3>{name}</h3><p>{title}</p></a></div>'
+        )
     return (
         f'<a class="item-card" href="/article/{category}/{slug}.html">'
-        f'<img src="{img}" alt="{name}" loading="lazy">'
+        f'{thumbnail}'
         f'<span class="article-category">{CATEGORIES.get(row["category"], "")}</span>'
         f'<h3>{name}</h3><p>{title}</p></a>'
     )
