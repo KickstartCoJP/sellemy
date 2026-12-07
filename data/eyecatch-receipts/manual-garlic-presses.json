@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "3faecc1162e082c8a6cfbe3b55d8c7687d019565b143e7ce7ec7aea33d122f8c",
+  "generated_at": "2026-12-07T11:02:47.563888+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d6ff1540fdb63dadca14acfbfcba02b5d530669f406523f11a633ef1aef72566",
+  "member_binding_revision": 102,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3029b5fb5f9d176ca66220a05b6591f92a831749bba1ffab3bd12210be8314c6",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 10.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/07/rollout-2026-12-07T18-22-17-01a24fcf-9fa2-7c12-8639-0993c67ae743.jsonl",
+      "used_percent": 90.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 10.0,
+    "roll": 11,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-07T11:02:47.565053+00:00",
+  "summary": "手動のにんにくプレスを使う家庭の調理場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2502a-3b7b-70d3-ad92-8a74d7692286",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 80128,
+    "input_tokens": 102064,
+    "output_tokens": 1683,
+    "reasoning_output_tokens": 295,
+    "total_tokens": 103747,
+    "uncached_input_tokens": 21936
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle kitchen",
+  "visual_qa": {
+    "image_sha256": "d6ff1540fdb63dadca14acfbfcba02b5d530669f406523f11a633ef1aef72566",
+    "model": "gpt-6-sol",
+    "reason": "手でにんにくプレスを握り、刻まれたにんにくが皿に落ちている。指や器具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

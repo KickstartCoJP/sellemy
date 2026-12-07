@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3faecc1162e082c8a6cfbe3b55d8c7687d019565b143e7ce7ec7aea33d122f8c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17531,
+    "member_binding_revision": 4,
+    "output_tokens": 1216,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 344,
+    "reused_product_qa": true,
+    "session_id": "01a24df1-1daf-7380-a4c4-66c79106ab8d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2ee8d7f1aaa7630b3ebfde8ec1ad075a78fe7bcf1663ebf985c34a8bf559434c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「OXO オクソー ガーリック プレス にんにく絞り」から対象商品と識別できる。人気・定番という編集上の切り口に配置できるが、握りやすさなどの性能はタイトルだけで確証を得たものとして扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「LeLante ガーリックプレス にんにくつぶし器」から対象商品と識別できる。人気・定番という編集上の切り口に配置できる。掲載誌に関する文言を推薦の根拠として断定する必要はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cleaning_parts",
+            "quote": "Removable insert for easy cleaning."
+          }
+        ],
+        "reason": "掲載タイトルは「IKEA KONCIS 60173564 Garlic Press」。取得済みの商品ページには取り外せる中皿の記載があり、手入れを考える切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cleaning_parts",
+            "quote": "目詰まり 掃除用 クリーナー 付"
+          }
+        ],
+        "reason": "掲載タイトル「貝印 KAI にんにく 絞り器」「掃除用 クリーナー 付」「KAI KITCHEN DH8178」から対象商品と紹介切り口を識別できる。付属品の具体的な使い方は、このタイトルだけから広げて述べない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe",
+            "quote": "DISHWASHER SAFE AND EASY TO CLEAN"
+          }
+        ],
+        "reason": "取得済みの商品ページは「ZWILLING Pro Garlic Press」「37160-019」と識別し、食洗機対応を明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe",
+            "quote": "ShiningYarn ガーリックプレス にんにくつぶし器 ニンニクつぶしガーリ ックプレス ニンニク潰し器 にんにくおろし器 生姜対応 生姜破砕機 食洗機対応"
+          }
+        ],
+        "reason": "掲載タイトル「ShiningYarn ガーリックプレス」「食洗機対応」から対象商品と紹介切り口を識別できる。商品ページ本文による機能確認はなく、性能や使い勝手の具体的な断定には用いない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれもガーリックプレスとして識別でき、各紹介切り口に2件ずつ配置できる。商品本体の重複や対象外商品の積極的な証拠はない。p1、p2、p4、p6は商品掲載タイトル以外の資料がなく、本文で具体的な機能や性能を述べる際は、その主張を裏付ける根拠が必要。記事が未提出のため記事本文に関する判定項目はfalse。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
