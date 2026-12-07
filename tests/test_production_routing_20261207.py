@@ -34,14 +34,17 @@ def test_only_rejected_product_and_its_slot_change():
     replacement=grouped(rows,indexes=((6,3),(4,5)))
     with patch('planning_runtime.plan_candidate_groups',return_value=(replacement,{})):
         final,new,sel=cf.materialize_replacement(t,rows,old,{six[2]['asin']})
-    assert [p['asin'] for p in new]==[six[0]['asin'],six[1]['asin'],rows[6]['asin'],* [p['asin'] for p in six[3:]]]
+    assert [p['asin'] for p in new]==[six[0]['asin'],six[1]['asin'],rows[6]['asin'],*[p['asin'] for p in six[3:]]]
     assert final['comparison_axes']==t['comparison_axes']
     for i in (0,1,3,4,5):
-        assert new[i]==old['products'][i]
-    wrong=deepcopy(replacement);wrong['groups'][0]['label']='changed'
-    with patch('planning_runtime.plan_candidate_groups',return_value=(wrong,{})):
-        with pytest.raises(ValueError,match='changed'):
-            cf.materialize_replacement(t,rows,old,{six[2]['asin']})
+        for key in ('asin','amazon_title','sources','image_url'):
+            assert new[i][key]==old['products'][i][key]
+    changed=deepcopy(replacement);changed['groups'][0]['label']='new valid grouping'
+    with patch('planning_runtime.plan_candidate_groups',return_value=(changed,{})):
+        final,new,sel=cf.materialize_replacement(t,rows,old,{six[2]['asin']})
+    assert final['comparison_axes'][1]['label']=='new valid grouping'
+    cf.validate_group_evidence(final['comparison_axes'],sel,new)
+
 
 def controller(tmp_path):
     conf=json.loads((ROOT/'config/adaptive_publish.json').read_text())

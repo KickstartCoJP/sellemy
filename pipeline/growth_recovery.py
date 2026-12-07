@@ -1324,6 +1324,7 @@ def replace_product_evidence(slug: str, evidence: dict, selection: dict, *, pres
     identity_fields=('asin','amazon_title','brand','search_key')
     old_by_ref={p['ref']:p for p in old.get('products',[])}
     changed_refs=[p['ref'] for p in evidence['products'] if any(old_by_ref.get(p['ref'],{}).get(k)!=p.get(k) for k in identity_fields)]
+    preserve_return_feedback=preserve_draft
     preserve_draft=bool(preserve_draft and draft and old.get('comparison_axes')==evidence.get('comparison_axes'))
     artifacts={'evidence.json':evidence,'selection.json':selection}
     for name in ('payload.json','acceptance.json','qa.json','qa-certification.json','gate-feedback.json',
@@ -1331,6 +1332,8 @@ def replace_product_evidence(slug: str, evidence: dict, selection: dict, *, pres
         if preserve_draft and name=='payload.json':
             continue
         artifacts[name]={}
+    if preserve_return_feedback and prior_feedback.get('ceo_rework'):
+        artifacts['gate-feedback.json']={'ceo_rework':prior_feedback['ceo_rework']}
     if preserve_draft:
         artifacts['gate-feedback.json']={
             **{k:v for k,v in prior_feedback.items() if k=='ceo_rework'},

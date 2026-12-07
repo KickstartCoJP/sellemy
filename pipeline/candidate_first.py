@@ -133,111 +133,43 @@ def materialize(topic,pool):
     return ({**topic,'comparison_axes':axes,'_grouping_provider_metadata':metadata},selected,selection)
 
 def materialize_replacement(topic, pool, previous, excluded, *, refresh_price=None):
-    """Repair only the rejected slots; retain prior axes, order and exact evidence."""
-    from copy import deepcopy
-    from planning_runtime import plan_candidate_groups
-    old_selection=previous.get('selection') or {}
-    mode=old_selection.get('grouping_mode')
-    axes=previous.get('comparison_axes') or []
-    old_groups=old_selection.get('axes') or []
-    old_products=previous.get('products') or []
-    if mode not in ('features','price','standard') or len(old_products)!=6 or not old_groups:
-        raise ValueError('targeted replacement requires an existing accepted grouping')
+    """Replan on verified candidates; no previous comparison axis is mandatory.
+
+    Keep unaffected source records as candidates, not compulsory slots.
+    The normal Planner and independent Product QA validate the new arrangement.
+    """
     rejected=set(excluded)
+    old=previous.get('products') or []
+    if not rejected & {p['asin'] for p in old}:
+        raise ValueError('replacement requires an exact rejected product')
     by_asin={p['asin']:p for p in pool if p['asin'] not in rejected}
-    retained={p['asin']:p for p in old_products if p['asin'] not in rejected}
-    by_asin.update(retained)
-    if len(retained)==6 or len(by_asin)<6:
-        raise ValueError('targeted replacement has no rejected slot or insufficient candidates')
-    used=set(retained)
-    ranked=sorted((p for p in by_asin.values() if p['asin'] not in used),key=_rank)
-    selection=deepcopy(old_selection)
-    groups=selection['axes']
-    # Fixed popularity group: fill only its rejected positions, preserving the rest.
-    for i,entry in enumerate(groups[0]['products']):
-        if entry['asin'] in rejected:
-            if not ranked:
-                raise ValueError('no replacement for fixed popular slot')
-            p=ranked.pop(0);used.add(p['asin'])
-            groups[0]['products'][i]={'asin':p['asin'],'reason':p['amazon_title'],'anchor':None}
-    metadata={}
-    if mode!='standard' and any(e['asin'] in rejected for g in groups[1:] for e in g['products']):
-        # Planner may choose only replacement products for the existing feature/price groups.
-        pinned_groups=[{'id':g['axis_id'],'label':axis['label'],
-                        'retained_asins':[e['asin'] for e in g['products'] if e['asin'] not in rejected],
-                        'vacancies':sum(e['asin'] in rejected for e in g['products'])}
-                       for axis,g in zip(axes[1:],groups[1:])]
-        popular=[e['asin'] for e in groups[0]['products']]
-        plan,metadata=plan_candidate_groups(topic,list(by_asin.values()),
-                    replacement={'mode':mode,'popular_asins':popular,'groups':pinned_groups})
-        if not isinstance(plan,dict):
-            raise InvalidGroupingOutput('replacement grouping is not an object')
-        proposed=plan.get('groups') or []
-        if plan.get('mode')!=mode or not isinstance(proposed,list) or len(proposed)!=len(pinned_groups):
-            raise InvalidGroupingOutput('replacement changed existing grouping mode')
-        for group,axis,new,pinned in zip(groups[1:],axes[1:],proposed,pinned_groups):
-            if not isinstance(new,dict):
-                raise InvalidGroupingOutput('replacement returned a non-object group')
-            entries=new.get('products') or []
-            if not isinstance(entries,list) or not all(isinstance(e,dict) for e in entries):
-                raise InvalidGroupingOutput('replacement returned invalid product assignments')
-            ids=[e.get('asin') for e in entries]
-            if (new.get('id')!=axis['id'] or new.get('label')!=axis['label'] or len(entries)!=2
-                    or not all(isinstance(a,str) for a in ids) or len(set(ids))!=2 or not set(pinned['retained_asins'])<=set(ids)
-                    or not set(ids)<=set(by_asin)):
-                raise InvalidGroupingOutput('replacement changed an accepted group or retained product')
-            replacements=[e for e in entries if e['asin'] not in pinned['retained_asins']]
-            if len(replacements)!=pinned['vacancies'] or any(e['asin'] in used for e in replacements):
-                raise InvalidGroupingOutput('replacement reused an accepted or duplicate slot')
-            for i,entry in enumerate(group['products']):
-                if entry['asin'] not in rejected:
-                    continue
-                chosen=replacements.pop(0);p=by_asin[chosen['asin']]
-                if mode=='features':
-                    anchor={k:chosen.get(k) for k in ('source_url','quote')}
-                    if not _exact_anchor(p,anchor):
-                        raise InvalidGroupingOutput('replacement quote is not from the selected product')
-                else:
-                    anchor={'source':p.get('candidate_price_source'),
-                            'observed_at':p.get('candidate_price_observed_at'),
-                            'observed_price':p.get('observed_price')}
-                group['products'][i]={'asin':p['asin'],'reason':anchor.get('quote') or p['amazon_title'],'anchor':anchor}
-                used.add(p['asin'])
-    selected=[]
-    for group in groups:
-        for entry in group['products']:
-            p=by_asin[entry['asin']]
-            selected.append(p if p['asin'] in retained else
-                            {**p,'discovery_axis_id':group['axis_id'],'selection_reason':entry['reason']})
-    if len(selected)!=6 or len({p['asin'] for p in selected})!=6 or not set(retained)<= {p['asin'] for p in selected}:
-        raise ValueError('replacement did not retain all accepted products')
-    selection['candidate_count']=len(by_asin)
-    selection['retained_qa_passed_asins']=sorted(retained)
-    if mode=='price':
-        grouped_asins={e['asin'] for g in groups[1:] for e in g['products']}
-        days={str(p.get('candidate_price_observed_at') or '')[:10]
-              for p in selected if p['asin'] in grouped_asins}
-        if len(days)!=1 or '' in days or next(iter(days))!=datetime.now(timezone.utc).date().isoformat():
+    by_asin.update({p['asin']:p for p in old if p['asin'] in by_asin and p['asin'] not in rejected})
+    final,selected,selection=materialize(topic,list(by_asin.values()))
+    # Same-day prices remain mandatory when the newly chosen grouping uses price.
+    if selection['grouping_mode']=='price':
+        grouped={entry['asin'] for g in selection['axes'][1:] for entry in g['products']}
+        today=datetime.now(timezone.utc).date().isoformat()
+        if any(str(p.get('candidate_price_observed_at') or '')[:10]!=today for p in selected if p['asin'] in grouped):
             if refresh_price is None:
                 raise ValueError('price refresh required for retained and replacement products')
-            updated=[]
+            refreshed=[]
             for p in selected:
-                if p['asin'] in grouped_asins:
+                if p['asin'] in grouped:
                     fresh=refresh_price(p)
                     if not fresh:
                         raise RuntimeError('product price source unavailable for '+p['asin'])
                     p={**p,**fresh}
-                updated.append(p)
-            selected=updated
-            by_id={p['asin']:p for p in selected}
-            for group in groups[1:]:
-                for entry in group['products']:
-                    p=by_id[entry['asin']]
+                refreshed.append(p)
+            selected=refreshed
+            index={p['asin']:p for p in selected}
+            for g in selection['axes'][1:]:
+                for entry in g['products']:
+                    p=index[entry['asin']]
                     entry['anchor']={'source':p.get('candidate_price_source'),
-                                     'observed_at':p.get('candidate_price_observed_at'),
-                                     'observed_price':p.get('observed_price')}
-    validate_group_evidence(axes,selection,selected)
-    return {**topic,'comparison_axes':axes,'_grouping_provider_metadata':metadata},selected,selection
+                        'observed_at':p.get('candidate_price_observed_at'),
+                        'observed_price':p.get('observed_price')}
+            validate_group_evidence(final['comparison_axes'],selection,selected)
+    return final,selected,selection
 
 
 def collect(topic, *, search, verify, dedupe, cache_only, exclude=(), prior=None):
