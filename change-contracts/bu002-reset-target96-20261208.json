@@ -1,0 +1,22 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "CEO 2026-12-08: 制作数も96に戻して／設定値変えるだけだろ",
+  "instruction": "既存設定の制作目標seedを96件/日へリセットする。過去履歴は保持し新しい評価のみ増減に反映。実装変更なし。",
+  "implementer": "sellemy-ops direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-reset-target96-20261208.json",
+    "config/adaptive_publish.json",
+    "tests/test_adaptive_publish.py"
+  ],
+  "preserved_rules": [
+    "最大96、通常品質評価による増減、既存admission履歴、既存復旧経路、CEO承認、品質QA、安全基準、API0%、既存案件を維持。"
+  ],
+  "acceptance_tests": [
+    "tests/test_adaptive_publish.py"
+  ]
+}
