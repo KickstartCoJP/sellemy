@@ -1065,6 +1065,7 @@ def _reselect_candidate_first(slug, topic, progress, *, cache_only):
             seen={p['asin'] for p in retained}
             prior=retained+[p for p in prior if p['asin'] not in seen]
             extra['replacement']=old
+            topic={**topic,'_product_reselection_feedback':list(blocker.get('issues') or [])}
         final, six, probes = _select_candidate_first_topic(topic,{},cache_only=cache_only,prior=prior,excluded=excluded,
                                                        fresh_review_policy=fresh_policy,**extra)
         pool=final.pop('_verified_candidate_pool')
@@ -1073,6 +1074,7 @@ def _reselect_candidate_first(slug, topic, progress, *, cache_only):
         evidence=build_evidence(final,six,selection)
         final.pop('_product_acceptance',None)
         final.pop('_legacy_product_recovery_queries',None)
+        final.pop('_product_reselection_feedback',None)
         if progress.get('fresh_in_progress'):
             from growth_recovery import STATE_ROOT,_append_jsonl,utcnow
             commit_fresh_product_selection(slug,topic=final,evidence=evidence,selection=selection,probes=probes,pool=pool)

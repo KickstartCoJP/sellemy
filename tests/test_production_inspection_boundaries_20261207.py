@@ -28,39 +28,37 @@ def test_grouping_shape_errors_never_count_candidate_shortage(fault):
 
 
 @pytest.mark.parametrize('fault',['missing_group','no_rejected','not_enough','popular','bad_shape','bad_mode','bad_group','bad_entries','reused','fake_quote','price_old'])
-def test_replacement_pins_existing_group_and_only_changes_confirmed_slot(fault):
+def test_replacement_replans_without_fixed_previous_group(fault):
     rows=[product(i,'source facts '+str(i),100*i) for i in range(1,10)]
-    plan=grouped(rows)
-    if fault=='price_old':
-        plan=grouped(rows,mode='price',ids=('price_lower','price_higher'),labels=('low','high'))
-    topic,six,selection=planned_materialize(rows,plan)
+    topic,six,selection=planned_materialize(rows,grouped(rows))
     previous=evidence(topic,six,selection)
-    old=copy.deepcopy(previous)
     excluded={six[2]['asin']}
     proposal=grouped(rows,indexes=((6,3),(4,5)))
     if fault=='missing_group':previous['selection']={}
     elif fault=='no_rejected':excluded=set()
     elif fault=='not_enough':rows=rows[:6]
-    elif fault=='popular':excluded={six[0]['asin']}
+    elif fault=='popular':
+        excluded={six[0]['asin']};proposal={'mode':'standard','groups':[]}
     elif fault=='bad_shape':proposal=[]
-    elif fault=='bad_mode':proposal={'mode':'standard','groups':[]}
+    elif fault=='bad_mode':proposal={'mode':'invalid','groups':[]}
     elif fault=='bad_group':proposal['groups'][0]=[]
     elif fault=='bad_entries':proposal['groups'][0]['products']=[[],{}]
     elif fault=='reused':proposal=grouped(rows,indexes=((0,3),(4,5)))
     elif fault=='fake_quote':proposal['groups'][0]['products'][0]['quote']='invented'
     elif fault=='price_old':
-        excluded={six[0]['asin']}
+        proposal=grouped(rows,mode='price',ids=('price_lower','price_higher'),labels=('low','high'),indexes=((3,4),(7,8)))
+    old=copy.deepcopy(previous)
     with patch('planning_runtime.plan_candidate_groups',return_value=(proposal,{})):
-        if fault=='popular':
+        if fault in {'missing_group','popular'}:
             final,repaired,selected=materialize_replacement(topic,rows,previous,excluded)
-            assert [x['asin'] for x in repaired[1:]]==[x['asin'] for x in six[1:]]
-            assert repaired[0]['asin']!=six[0]['asin']
-            assert selected['grouping_mode']==selection['grouping_mode']
-        elif fault in {'missing_group','no_rejected','not_enough','price_old'}:
+            assert not excluded & {p['asin'] for p in repaired}
+            assert len({p['asin'] for p in repaired})==6
+            assert selected['grouping_mode']==('standard' if fault=='popular' else 'features')
+        elif fault in {'no_rejected','not_enough','price_old'}:
             with pytest.raises(ValueError):materialize_replacement(topic,rows,previous,excluded)
         else:
             with pytest.raises(InvalidGroupingOutput):materialize_replacement(topic,rows,previous,excluded)
-    if fault!='missing_group':assert previous==old
+    assert previous==old
 
 
 @pytest.mark.parametrize('kind',['valid','ambiguous','old_price','wrong_image','signin','robot','wrong_item'])
@@ -787,7 +785,8 @@ def test_actual_candidate_first_product_reselection(isolated,outcome):
             b._reselect_products(slug,cache_only=True)
             actual=gr.read_artifact(slug,'evidence.json')
             assert actual['products'][2]['asin']==rows[6]['asin']
-            for i in (0,1,3,4,5):assert actual['products'][i]==old['products'][i]
+            for i in (0,1,3,4,5):
+                for key in ('asin','amazon_title','sources','image_url'):assert actual['products'][i][key]==old['products'][i][key]
             assert not b.product_issues(actual)
         else:
             with pytest.raises((b.GrowthRuntimeError,b.PlanningError)):b._reselect_products(slug,cache_only=True)
