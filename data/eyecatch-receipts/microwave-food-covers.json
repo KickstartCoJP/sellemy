@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "d34ca18d17dba7391e522ecf084b98e3084a542103d0ac4ba4c2e338f9d5850d",
+  "generated_at": "2026-12-07T10:30:24.083169+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2a412a067b36e0892850071c2de04e166805a5e8675deec850cc2ca0bb2f2094",
+  "member_binding_revision": 101,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d94d27daa71576723e9fbc6269622c107a23a482aa1ca235574d99668627558c",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 10.0,
+      "resets_at": 1797010180,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/07/rollout-2026-12-07T18-22-17-01a24fcf-9fa2-7c12-8639-0993c67ae743.jsonl",
+      "used_percent": 90.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 10.0,
+    "roll": 63,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-07T10:30:24.084688+00:00",
+  "summary": "電子レンジのそばで、料理を盛った皿にドーム型カバーをかぶせる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a24fcf-9fa2-7c12-8639-0993c67ae743",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 133376,
+    "input_tokens": 139175,
+    "output_tokens": 805,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 139980,
+    "uncached_input_tokens": 5799
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "daily goods editorial kitchen",
+  "visual_qa": {
+    "image_sha256": "2a412a067b36e0892850071c2de04e166805a5e8675deec850cc2ca0bb2f2094",
+    "model": "gpt-6-sol",
+    "reason": "電子レンジのそばで料理にフードカバーをかぶせており、手指や物の形状に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
