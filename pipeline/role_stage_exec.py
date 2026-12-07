@@ -486,6 +486,11 @@ def main() -> None:
                 retry_before = state.get('provider_retry')
                 if defer_if_provider_waiting(args.slug, retry_role):
                     raise RuntimeError('provider cooldown pending')
+        if args.slug and args.role in {'writer','reviewer','product'}:
+            from growth_recovery import load_job
+            from unified_article_review import coo_returned_slugs
+            if coo_returned_slugs([load_job(args.slug)]):
+                raise ValueError('returned article belongs to COO recovery')
         if args.role == 'writer':
             from role_execution_writer import writer
             result = writer(args.slug)
@@ -626,7 +631,11 @@ def main() -> None:
                 transfers, excluded = consume_pending()
             due = (eligible_job(lane=request.get('lane'), excluded_slugs=excluded) if excluded
                    else eligible_job(lane=request.get('lane')))
-            unfinished = [job for job in all_jobs() if job.get('status') == 'ACTIVE' and job['slug'] not in excluded
+            rows=all_jobs()
+            if request.get('lane')!='publication':
+                from unified_article_review import coo_returned_slugs
+                excluded |= coo_returned_slugs(rows)
+            unfinished = [job for job in rows if job.get('status') == 'ACTIVE' and job['slug'] not in excluded
                           and job.get('current_stage') not in {
                               'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
             waiting = set() if request.get('lane') == 'publication' else provider_wait_roles(unfinished)

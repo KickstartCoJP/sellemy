@@ -31,11 +31,16 @@ def _claim(slug):
 
 def _check(slug, request, *, resuming=False):
     state = jobs.load_job(slug)
-    if (state.get('source') != 'legacy_repair' or state.get('current_stage') not in ELIGIBLE
-            or state.get('status') not in {'ACTIVE', 'FAILED'}
-            or not state.get('published_commit') or state['published_commit'] != request.get('published_commit')
+    manual=state.get('source')=='runtime'
+    eligible=ELIGIBLE | {'STATE_HOLD','PRODUCT_HOLD','PLANNING_HOLD','PLANNING_PENDING'} if manual else ELIGIBLE
+    if (state.get('source') not in {'runtime','legacy_repair'} or state.get('current_stage') not in eligible
+            or state.get('status') not in {'ACTIVE','FAILED'}
+            or (not manual and not state.get('published_commit'))
+            or state.get('published_commit') != request.get('published_commit')
             or state['updated_at'] != request.get('job_revision')):
-        raise ValueError('not the exact unassigned legacy recovery job')
+        raise ValueError('not the exact unassigned COO recovery job')
+    if manual and (not state.get('review_id') or request.get('returned_review_id')!=state['review_id']):
+        raise ValueError('exact returned review ID required')
     if state.get('review_id'):
         from unified_article_review import _registry
         registry, root = _registry()
@@ -43,12 +48,12 @@ def _check(slug, request, *, resuming=False):
         decision = registry.status(root, state['review_id'])
         if (previous.get('producer_kind') != 'sellemy-prepublish'
                 or previous.get('scope') != 'BU-002' or previous.get('slug') != slug
-                or decision.get('decision') != '差戻し'
+                or decision.get('decision') != '差戻し' or decision.get('archived')
                 or decision.get('reviewer_role') not in {'coo', 'ceo'}):
             raise ValueError('prior review is not a confirmed request for revision')
     category = state['category']
     canonical = f'https://www.sellemy.jp/article/{category}/{slug}.html'
-    if not (jobs.ROOT/'article'/category/(slug+'.html')).is_file():
+    if not manual and not (jobs.ROOT/'article'/category/(slug+'.html')).is_file():
         raise ValueError('existing article does not have its original URL')
     current = jobs.read_artifact(slug, 'evidence.json') or {}
     evidence = request['evidence']
@@ -123,7 +128,8 @@ def _consume(slug):
             applied = jobs.save_writer_result(
                 slug, payload=request['payload'], qa=request['qa'], findings=[],
                 feedback={'semantic_review': request['acceptance']['review']}, metadata={},
-                passed=True, reactivate_legacy=True,
+                passed=True, reactivate_legacy=state.get('source')=='legacy_repair',
+                coo_return_review_id=request.get('returned_review_id') if state.get('source')=='runtime' else None,
             )
             finished = {'status': 'submitted', 'input_sha256': transfer, 'review_id': applied['review_id']}
         jobs.write_artifact(slug, RESULT, finished)

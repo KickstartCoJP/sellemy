@@ -134,3 +134,77 @@ def test_only_canonical_return_can_be_superseded(job,monkeypatch,decision,raises
     coo.stage(slug,req)
     result,_=coo.consume_pending()
     assert result[0]['review_id'] != old
+
+
+@pytest.mark.parametrize('starting_stage,starting_status',[('STATE_HOLD','ACTIVE'),('WRITER_FAILED','FAILED')])
+def test_normal_return_moves_only_certified_coo_draft_to_a_fresh_review(job,monkeypatch,starting_stage,starting_status):
+    from types import SimpleNamespace
+    slug,state,req,old_file=job
+    old_file.unlink()  # A normal draft has never been publicly released.
+    rid='unified:BU002-writer-exact-old'
+    now=g._save_state({**state,'source':'runtime','current_stage':starting_stage,'status':starting_status,
+                       'published_commit':None,'review_id':rid},event='FIXTURE')
+    registry=SimpleNamespace(
+        read_one=lambda root, review_id:{'scope':'BU-002','producer_kind':'sellemy-prepublish','slug':slug},
+        status=lambda root, review_id:{'decision':'差戻し','reviewer_role':'coo','archived':False})
+    monkeypatch.setattr('unified_article_review._registry',lambda:(registry,None))
+    req={**req,'job_revision':now['updated_at'],'published_commit':None,'returned_review_id':rid}
+    with pytest.raises(ValueError,match='returned review ID'):
+        coo.stage(slug,{**req,'returned_review_id':'unified:wrong'})
+    coo.stage(slug,req)
+    assert g.load_job(slug)==now
+    assert not old_file.exists()
+    result,_=coo.consume_pending()
+    after=g.load_job(slug)
+    assert result[0]['status']=='submitted' and after['current_stage']=='COO_REVIEW_PENDING'
+    assert after['review_id']!=rid and after['status']=='ACTIVE' and after['published_commit'] is None
+    assert not old_file.exists()
+    assert coo.consume_pending()==([],set())
+
+
+def test_machine_retry_filters_only_bound_returned_normal_job(job,tmp_path,monkeypatch):
+    import sqlite3
+    from types import SimpleNamespace
+    import unified_article_review as u
+    db=tmp_path/'reviews.sqlite3'
+    with sqlite3.connect(db) as con:
+        con.execute('CREATE TABLE submissions(review_id,exact_payload,decision,reviewer_role,archived)')
+        for rid,slug,decision,archived in [('unified:r','returned','差戻し',0),
+                ('unified:a','approved','承認',0),('unified:x','archived','差戻し',1),
+                ('unified:m','wrong-slug','差戻し',0)]:
+            import json
+            con.execute('INSERT INTO submissions VALUES(?,?,?,?,?)',
+               (rid,json.dumps({'slug':slug,'scope':'BU-002','producer_kind':'sellemy-prepublish'}),decision,'coo',archived))
+    monkeypatch.setattr(u,'_registry',lambda:(SimpleNamespace(_database=lambda _:db),tmp_path))
+    def row(slug,rid,status='ACTIVE',stage='QA_FAILED'):
+        return {'slug':slug,'review_id':'unified:'+rid,'source':'runtime','status':status,'current_stage':stage}
+    rows=[row('returned','r'),row('approved','a'),row('archived','x'),row('wrong-row','m'),
+          row('republished','r','PUBLISHED','PUBLISHED'),row('fresh','n','ACTIVE','COO_REVIEW_PENDING')]
+    assert u.coo_returned_slugs(rows)=={'returned'}
+
+
+def test_return_does_not_inject_operating_text_or_route_to_writer(monkeypatch):
+    import unified_article_review as u
+    rid='unified:BU002-writer-exact'
+    item={'id':rid,'scope':'BU-002','producer_kind':'sellemy-prepublish','slug':'mount-hooks'}
+    e={'products':[{'ref':'p2','asin':'B01ZZZ0000'}]}; p={'slug':'mount-hooks'}
+    cert={'payload_sha256':digest(p),'evidence_sha256':digest(evidence_content(e)),
+          'qa_sha256':digest({}),'acceptance_sha256':digest({})}
+    rec={'decision':'差戻し','reviewer_role':'coo','handoff':'[商品再選定:p2] 社内レビュー証跡を確認。',
+         'decision_data':{'payload_sha256':digest(p),'evidence_sha256':digest(evidence_content(e)),
+                          'existing_qa_certification_sha256':digest(cert)}}
+    item['artifact_sha256']=digest(p)
+    state={'slug':'mount-hooks','status':'ACTIVE','source':'runtime','current_stage':'COO_REVIEW_PENDING','review_id':rid}
+    monkeypatch.setattr(u,'_decision',lambda v:(item,rec))
+    monkeypatch.setattr(u,'load_job',lambda _:state)
+    monkeypatch.setattr(u,'read_artifact',lambda _,k:{'evidence.json':e,'payload.json':p,'qa-certification.json':cert}.get(k,{}))
+    def unexpected(*args,**kwargs):raise AssertionError('machine work or gate feedback must not run')
+    monkeypatch.setattr(u,'write_artifact',unexpected)
+    monkeypatch.setattr(u,'record_review_product_rejection',unexpected)
+    calls=[]
+    monkeypatch.setattr(u,'set_stage',lambda *args,**kw:calls.append((args,kw)))
+    assert u.apply_result(rid)['next']=='STATE_HOLD'
+    assert calls[0][1]['detail']['recovery_owner']=='coo'
+    state['current_stage']='STATE_HOLD'
+    assert u.apply_result(rid)['already_applied']
+    assert len(calls)==1

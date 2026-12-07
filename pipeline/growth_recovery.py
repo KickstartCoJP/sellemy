@@ -750,8 +750,11 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None, exclud
                 print(f"Shared article decision recovery failed for {item['slug']}: {item['error']}", file=sys.stderr)
             if recovered['applied']:
                 rows = all_jobs()
+    from unified_article_review import coo_returned_slugs
+    excluded_slugs=set(excluded_slugs) | coo_returned_slugs(rows)
     current = now or utcnow()
-    waiting = set() if lane=='publication' else provider_wait_roles(rows, now=current)
+    waiting = set() if lane=='publication' else provider_wait_roles(
+        [row for row in rows if row['slug'] not in excluded_slugs], now=current)
     for row in rows:
         if row.get('status') in TERMINAL_STATUSES or row['slug'] in excluded_slugs:
             continue
@@ -828,13 +831,23 @@ def set_stage(slug: str, stage: str, *, event: str = 'STAGE_ADVANCED', detail: d
 
 def save_writer_result(slug: str, *, payload: dict, qa: dict, findings: list[str], feedback: dict,
                        metadata: dict, passed: bool, persist_payload: bool = True,
-                       reactivate_legacy: bool = False, quality_failure: dict | None = None) -> dict:
+                       reactivate_legacy: bool = False, quality_failure: dict | None = None,
+                       coo_return_review_id: str | None = None) -> dict:
     from qa_certification import certify
     state = load_job(slug)
     if reactivate_legacy and (not passed or state.get('source') != 'legacy_repair'
                               or not state.get('published_commit')):
         raise ValueError('only QA-passed previously published legacy recovery can reactivate')
-    from unified_article_review import WRITER_REVIEW_PREFIX
+    from unified_article_review import WRITER_REVIEW_PREFIX, current_result, coo_returned_slugs
+    if coo_return_review_id is not None:
+        if (not passed or state.get('source')!='runtime' or state.get('review_id')!=coo_return_review_id
+                or state.get('status') not in {'ACTIVE','FAILED'}
+                or state.get('current_stage') in {'COO_REVIEW_PENDING','CEO_REVIEW_PENDING','PUBLISH_PENDING','EYECATCH_PENDING'}
+                or current_result(slug).get('decision')!='差戻し'):
+            raise ValueError('COO recovery requires the exact returned normal article')
+        state['status']='ACTIVE'
+    elif coo_returned_slugs([state]):
+        raise ValueError('returned article belongs to COO recovery')
     if (state.get('current_stage')=='COO_REVIEW_PENDING'
             and str(state.get('review_id') or '').startswith(WRITER_REVIEW_PREFIX)):
         if (passed and read_artifact(slug,'payload.json')==payload
