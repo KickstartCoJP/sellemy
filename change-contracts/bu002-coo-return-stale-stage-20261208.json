@@ -1,0 +1,22 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "Sentinel_867abdcaae7c81918152cbaee6445b0d",
+  "instruction": "COO引受済みの通常記事へ遅れて届いた旧Writer/Reviewer/Product処理は、Job版や再試行数を書き換えずに終了する。",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-coo-return-stale-stage-20261208.json",
+    "pipeline/role_stage_exec.py",
+    "tests/test_coo_return_stale_role_20261208.py"
+  ],
+  "preserved_rules": [
+    "当該COO保有のJobだけを対象にし、通常の制作、承認、公開、既存QA、キュー、経費、Job版は変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_coo_return_stale_role_20261208.py"
+  ],
+  "implementer": "COO direct staging; no Codex development"
+}
