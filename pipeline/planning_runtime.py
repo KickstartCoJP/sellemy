@@ -212,7 +212,7 @@ def _invoke_planning(kind: str, command: list[str], model: str, prompt: str, tim
     return value
 
 
-def discover_candidates(*, candidate_first=False, fixed=None) -> list[dict]:
+def discover_candidates(*, candidate_first=False, fixed=None, excluded_slugs=(), rejected_themes=(), replenish=False) -> list[dict]:
     if candidate_first:
         from copy import deepcopy
         schema=deepcopy(PLANNING_SCHEMA)
@@ -222,15 +222,24 @@ def discover_candidates(*, candidate_first=False, fixed=None) -> list[dict]:
         item['required'].append('discovery_queries')
         item['properties']['discovery_queries']={'type':'array','minItems':1,'maxItems':2,
                                                 'items':{'type':'string','minLength':2}}
+        if replenish and not fixed:
+            schema['properties']['candidates']['maxItems']=3
         prompt = (
-          'Sellemyの通常記事の企画を1件だけ作る。商品カテゴリ、購入目的、自然な日本語の検索意図を定義する。'
+          ('Sellemyの通常記事の未試行企画候補を最大3件、互いに異なる商品カテゴリで補充する。' if replenish and not fixed else 'Sellemyの通常記事の企画を1件だけ作る。') +
+          '商品カテゴリ、購入目的、自然な日本語の検索意図を定義する。'
           'タイトル・比較軸・価格帯・細かい用途の指定は作らない。discovery_queriesは商品カテゴリ全体を'
           '拾う一般名や同義の検索語を1〜2個、特殊な機能・安全条件・ブランドは入れない。'
           '構造化JSONだけを返す。')
         if fixed:
             prompt+=' 引き継ぐ既存slug・カテゴリ・商品テーマは完全一致させる。\n'+json.dumps(fixed,ensure_ascii=False)
         else:
-            prompt+=' 既出の商品カテゴリは除外する。\n'+json.dumps(_context(),ensure_ascii=False)
+            context=_context()
+            if excluded_slugs or rejected_themes:
+                context['excluded_slugs']=sorted(set(excluded_slugs))
+                context['rejected_product_themes']=sorted(set(rejected_themes))
+                context['amazon_search_recovery_themes']=[slug for slug in context['amazon_search_recovery_themes'] if slug not in set(excluded_slugs)]
+                prompt+=' excluded_slugs と rejected_product_themes は再提案しない。候補補充では異なる商品カテゴリを選ぶ。'
+            prompt+=' 既出の商品カテゴリは除外する。\n'+json.dumps(context,ensure_ascii=False)
         def local():
             batch=_discover_local_candidates(prompt,schema=schema)
             return {'candidates':list(batch)},batch.provider_metadata
@@ -416,7 +425,7 @@ def validate_candidate(candidate: dict) -> None:
         raise PlanningError(f'invalid candidate slug: {candidate["slug"]}')
 
 
-def rank_candidates(candidates: list[dict], feedback: dict | None = None) -> list[dict]:
+def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rejections=None) -> list[dict]:
     feedback = feedback or load_feedback()
     existing = json.loads(ARTICLES.read_text(encoding='utf-8'))
     existing_slugs = {row['slug'] for row in existing}
@@ -432,10 +441,19 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None) -> lis
     for candidate in candidates:
         validate_candidate(candidate)
         theme = _normalize(candidate['product_theme'])
-        if (candidate['slug'] in existing_slugs or not theme
-                or theme in existing_themes
-                or any(old.get('slug') != candidate['slug']
-                       and _same_purchase_intent(candidate, old) for old in active_intents)):
+        reasons=[]
+        if candidate['slug'] in existing_slugs:
+            reasons.append('published_slug')
+        if not theme:
+            reasons.append('empty_product_theme')
+        if theme in existing_themes:
+            reasons.append('published_product_theme')
+        if any(old.get('slug') != candidate['slug']
+               and _same_purchase_intent(candidate, old) for old in active_intents):
+            reasons.append('existing_job_purchase_intent')
+        if reasons:
+            if rejections is not None:
+                rejections.append({'slug':candidate['slug'],'product_theme':candidate['product_theme'],'reasons':reasons})
             continue
         signals = candidate['signals']
         base = sum(max(0.0, min(1.0, float(signals.get(k, 0)))) * weight for k, weight in {

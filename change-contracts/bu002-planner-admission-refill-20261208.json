@@ -1,0 +1,38 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "COO-SELLEMY-PLANNER-ADMISSION-RECOVERY-20261208-001",
+  "instruction": "新規制作枠取得後、候補が既存記事・購入意図・既存Job・24時間以内の試行で除外された場合に、不採用理由を既存記録へ残し、別の候補を通常Planner経路で補充する。",
+  "implementer": "sellemy-ops direct staging; no Codex development or provider calls during inspection",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-planner-admission-refill-20261208.json",
+    "pipeline/planning_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_planner_admission_refill_20261208.py",
+    "tests/test_product_discovery_recovery_20261116.py",
+    "tests/test_production_inspection_boundaries_20261207.py"
+  ],
+  "preserved_rules": [
+    "既存rankの公開済みslug・同一商品class・既存Jobの購入意図と24時間実試行・QA disposition除外を維持。候補拒否を品質NG/provider障害に変換しない。",
+    "1枠につき作成Jobは1件。通常のProduct・Planner切り口・独立QA・COO/CEO・公開工程は変更しない。",
+    "既存Plannerとfresh-topic-attempts.jsonlのみ。新規台帳、API、手動Codex起動、権限・日次枠変更なし。",
+    "初回1件、全件除外時だけ最大3件の補充を既存Plannerに要求。候補補充は新しいslugかつ商品classを返す間だけ続け、反復時はNoFreshTheme。既存15分Role上限を維持。",
+    "明示提供候補を使う経路は補充せず、既存と同様に除外後NoFreshTheme。固定slugの再企画は1件のまま。"
+  ],
+  "acceptance_tests": [
+    "tests/test_planner_admission_refill_20261208.py"
+  ],
+  "regression_tests": [
+    "tests/test_candidate_first_20261201.py",
+    "tests/test_product_discovery_recovery_20261116.py::test_recently_attempted_topic_excluded_from_following_slot",
+    "tests/test_production_inspection_boundaries_20261207.py::test_no_fresh_theme_is_not_a_planner_outage",
+    "tests/test_planning_and_selection.py::ContinuousPlanningTests::test_planning_context_keeps_full_duplicate_guard_compact",
+    "tests/test_planning_and_selection.py::ContinuousPlanningTests::test_ranking_rejects_existing_intent_and_balances_categories"
+  ],
+  "verification_summary": "隔離環境で21件合格。実rank・全5除外理由・候補補充・反復停止・24h期限維持・providerエラー分離・実Job保存とadmission receiptを2枠で検証。モデル及び商品外部呼出はfixture。",
+  "scope_limit": "2026-12-08 10:17/10:26/10:35/10:44の本番admissionは4件ともNoFreshTheme、新規Jobなし。旧コードが除外候補と理由を保存しないため個別判定の遡及特定は不可。本番2連続実枠の受入はCEO承認後の実績で判定し、隔離試験を本番実績と扱わない。"
+}

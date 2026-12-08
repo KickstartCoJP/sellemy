@@ -37,7 +37,7 @@ def test_recently_attempted_topic_excluded_from_following_slot(tmp_path):
     (tmp_path/'fresh-topic-attempts.jsonl').write_text(json.dumps({
         'at':datetime.now(timezone.utc).isoformat(),'slug':'one','status':'STARTED'})+'\n')
     with (patch('growth_recovery.STATE_ROOT',tmp_path),
-          patch('planning_runtime.rank_candidates',side_effect=lambda x,*args:x),
+          patch('planning_runtime.rank_candidates',side_effect=lambda x,*args,**kwargs:x),
           patch('analytics_feedback.load_feedback',return_value={})):
         result=stage._plan(provided=[_topic('one'),_topic('two')],exclude=[])
     assert [x['slug'] for x in result['candidates']]==['two']

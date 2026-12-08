@@ -348,7 +348,7 @@ def test_generated_image_checkpoint_validates_bytes_and_dimensions(isolated,kind
 def test_no_fresh_theme_is_not_a_planner_outage(isolated):
     slug,p,e=new_job()
     from growth_recovery import NoFreshTheme
-    with patch('analytics_feedback.load_feedback',return_value={}),patch('planning_runtime.rank_candidates',side_effect=lambda rows,feedback:rows):
+    with patch('analytics_feedback.load_feedback',return_value={}),patch('planning_runtime.rank_candidates',side_effect=lambda rows,feedback,**kwargs:rows):
         with pytest.raises(NoFreshTheme) as error:
             rs._plan(provided=[{'slug':slug}],exclude=[])
     assert gr.handle_role_failure('planning','',error.value) is None
