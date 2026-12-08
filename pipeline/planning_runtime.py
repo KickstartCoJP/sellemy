@@ -103,7 +103,10 @@ class CandidateBatch(list):
 def _normalize(value: str) -> str:
     value = value.lower().replace('６', '6')
     value = re.sub(r'(おすすめ|比較|選び方|6選|6picks|top6)', '', value)
-    return re.sub(r'[^0-9a-z\u3040-\u30ff\u3400-\u9fff]+', '', value)
+    normalized = re.sub(r'[^0-9a-z\u3040-\u30ff\u3400-\u9fff]+', '', value)
+    # Confirmed same product class (COO 2026-12-08); retain exact matching
+    # for all other classes, especially storage bags for different uses.
+    return '食品用冷凍保存袋' if normalized == '食品用の冷凍保存袋' else normalized
 
 
 def _topic_tokens(value: str) -> set[str]:

@@ -1,0 +1,33 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "COO-SELLEMY-PLANNER-ADMISSION-DEDUPE-20261208-001",
+  "instruction": "食品用の冷凍保存袋と食品用冷凍保存袋の確認済み同一商品classを既存正規化で同一視し、再着手を除外する。",
+  "implementer": "sellemy-ops direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-food-freezer-dedupe-20261208.json",
+    "pipeline/planning_runtime.py",
+    "tests/test_food_freezer_dedupe_20261208.py"
+  ],
+  "preserved_rules": [
+    "既存の完全一致による同一class判定に確認済みの表記揺れ1対のみ追加。用途・商品classが別の場合は除外しない。包括的な「の」削除や曖昧一致を導入しない。",
+    "既存Job・破棄済みJob・24時間除外・Product/QA・公開承認を保持し、既存Job状態や記事に変更を加えない。ASIN1件一致だけで全商品classを同一扱いしない。",
+    "#620の候補補充と独立した最小差分。同じ既存Task内の回帰例。新規台帳、API、手動Codex起動なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_food_freezer_dedupe_20261208.py"
+  ],
+  "regression_tests": [
+    "tests/test_reader_value_handoff_20261119.py::test_published_product_category_blocks_different_search_intent",
+    "tests/test_reader_value_handoff_20261119.py::test_same_category_in_one_batch_keeps_best_candidate",
+    "tests/test_production_inspection_boundaries_20261207.py::test_no_fresh_theme_is_not_a_planner_outage",
+    "tests/test_product_discovery_recovery_20261116.py::test_recently_attempted_topic_excluded_from_following_slot",
+    "tests/test_candidate_first_20261201.py"
+  ],
+  "verification_summary": "実Jobのテーマ、slug、状態とB0DBLH8551の共通、探索候補30件を読み取り確認。旧rankで同一class=False、対象がrankを通過することを再現。隔離試験23件合格。新規回帰は対象対の除外、別class4例の通過、既存公開class・バッチ重複、旧Jobと破棄Jobの状態バイト同一、既存Job再作成拒否。",
+  "scope_limit": "#620承認後の通常実枠連続2件、補充時間、レビュー到達を別々に確認する受入条件は継続。旧Job保持と新Job破棄を維持。商品候補不足は原因と断定しない。"
+}
