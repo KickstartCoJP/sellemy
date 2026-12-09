@@ -1,0 +1,79 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6ee9b2d80771928b9a230defb978d2d681b1252cc095890b750451302a885448",
+  "metadata": {
+    "cost_usd": 0.0,
+    "duration_api_ms": null,
+    "duration_ms": 52426,
+    "input_tokens": 3789,
+    "model": "qwen3.5:27b",
+    "output_tokens": 594,
+    "output_validated": true,
+    "reused_product_qa": true,
+    "runtime": "local_ollama_independent",
+    "session_persisted": false,
+    "total_tokens": 4383
+  },
+  "payload_sha256": "9fcba86317b93d499c517af2ebf72813e7d87a6a71293baee81ac5c5a471809e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AsaNanaブランドの金属製5mL底部充填式アトマイザー（黒）であり、p4との外装素材の違いが明確です。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ヤマダアトマイザーのガラス製4mL上詰め式（スポイト・じょうご使用）であり、他社製品とは構造と容量が異なります。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "UULANFAブランドのアルミ製5mL底部充填式であり、AsaNana（p1）とは別ブランド・別設計であることがタイトルと説明から確認できます。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AsaNanaの「高級レザーシリーズ」と明記されており、p1の金属製とは外装素材が異なり、別シリーズとして区別可能です。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "TRAVALOブランドの「クラシック」モデルであり、p3とは別ブランド・別設計（インジケーターウィンドウ付きなど）であることが明確です。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Vivaplexの8mLガラス製上詰め式であり、容量と充填方式（内瓶取り出し型）で他製品と明確に区別されます。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6つの商品は、ブランド（AsaNana、ヤマダアトマイザー、UULANFA、TRAVALO、Vivaplex）、容量（4mL、5mL、8mL）、充填方式（底部充填式と上詰め式）、素材（金属・レザー・ガラス）のいずれかで明確に区別され、読者が用途や好みに基づいて選択可能な構成です。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_chat_review"
+}
