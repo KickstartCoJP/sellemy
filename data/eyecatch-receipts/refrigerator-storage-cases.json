@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "7ba42dd33496a208d51690f14cd4743ab1da62f414042fbb55db6b29e180dd92",
+  "generated_at": "2026-12-09T02:23:16.209427+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3dc2a93635a7b20a55bde38c026bf7e0e3f79a447c7305bd873d96cd252c16c8",
+  "member_binding_revision": 103,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "28cebde7fbe7f35b7a3d91cd67bdf90057fc61fecc3379bb2aa73adf6d12fd0f",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 24.0,
+      "resets_at": 1797279849,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T11-12-53-01a25893-3a7e-7ac0-b7b7-0a02b30f4d03.jsonl",
+      "used_percent": 76.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 24.0,
+    "roll": 48,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T02:23:16.210970+00:00",
+  "summary": "A hand slides an egg storage case onto a refrigerator shelf, with canned drinks and other foods in context. Verified PNG at 1536×1024.",
+  "thread_id": "01a25893-3a7e-7ac0-b7b7-0a02b30f4d03",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64128,
+    "input_tokens": 69725,
+    "output_tokens": 808,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 70533,
+    "uncached_input_tokens": 5597
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refrigerator organization lifestyle",
+  "visual_qa": {
+    "image_sha256": "3dc2a93635a7b20a55bde38c026bf7e0e3f79a447c7305bd873d96cd252c16c8",
+    "model": "gpt-6-sol",
+    "reason": "冷蔵庫内の収納ケースに卵や缶飲料が収められており、手や物の形にも明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
