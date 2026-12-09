@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "71812ed4d94c32e97419a753bd12c9b528201df41eac8b8b40ee9d3aca8bb132",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17496,
+    "member_binding_revision": 4,
+    "output_tokens": 1076,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 260,
+    "reused_product_qa": true,
+    "session_id": "01a2550b-5fa9-7970-9af1-0199dfbc8fda",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a8c36e8da233b01cb924681379a7cbc0a6adf2fb459683a2a39caa4fe4a5634d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "取得済みの商品ページに「Folding Container Basket, Handy Container with Handle」とあり、持ち運べる折りたたみ式のかごとして紹介できる。サイズ別の仕様は特定の選択肢に結び付けて扱う必要がある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名の「不二貿易 折りたたみ コンテナ かご」「取っ手付き」「86448」から、p1とは別の折りたたみ式のかごとして識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "register_basket",
+            "quote": "マハロカンパニー レジかごバスケット ショコラクッキー 幅507×奥行360×高さ240mm"
+          }
+        ],
+        "reason": "掲載名と選定時の引用に「マハロカンパニー レジかごバスケット ショコラクッキー」とあり、レジかご型の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "register_basket",
+            "quote": "MEMABABL Mercury Shopping Register Basket Storage Box Basket Interior Outdoor Camping BBQ Market"
+          }
+        ],
+        "reason": "取得済みの商品ページに「Mercury Shopping Register Basket」とあり、レジかご型として紹介できる。p3とは掲載上のブランドと商品が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stackable_basket",
+            "quote": "リングスター 収納バスケット スーパーバスケット SB-465 積み重ね可能 仕切り板別売 グリーン"
+          }
+        ],
+        "reason": "取得済みの商品ページに「リングスター 収納バスケット スーパーバスケット SB-465 積み重ね可能」とあり、積み重ねて保管する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stackable_basket",
+            "quote": "ヒマラヤ化学工業所 ハンドル 積重ね バスケット ブラック 日本製"
+          }
+        ],
+        "reason": "掲載名の「ヒマラヤ化学工業所 ハンドル 積重ね バスケット」から、積み重ねられるかごとして紹介できる。p5と同一商品であることを示す根拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件は掲載名からそれぞれ異なるかご・コンテナとして識別でき、各紹介切り口にも沿う。p1・p2は取っ手付きの折りたたみ式、p3・p4はレジかご、p5・p6は積み重ねられるバスケットとして紹介できる。明白な重複や対象外の商品を示す根拠はない。記事未提出のため、記事本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

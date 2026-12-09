@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "71812ed4d94c32e97419a753bd12c9b528201df41eac8b8b40ee9d3aca8bb132",
+  "generated_at": "2026-12-09T04:22:32.768046+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2780e8ee7198e2db46174c6810409fe9547aa71f3ea52de838b2cbe938490a04",
+  "member_binding_revision": 103,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "eec215ef52f1a2f66acd859aaaa1e735669fa70247fa4e115153cc884e9fe3eb",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 18.0,
+      "resets_at": 1797279848,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T11-12-53-01a25893-3a7e-7ac0-b7b7-0a02b30f4d03.jsonl",
+      "used_percent": 82.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 18.0,
+    "roll": 16,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T04:22:32.769341+00:00",
+  "summary": "A person carries one grocery basket into a lived-in home, showing its handle and everyday load. Verified PNG at 1536×1024.",
+  "thread_id": "01a25893-3a7e-7ac0-b7b7-0a02b30f4d03",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119424,
+    "input_tokens": 125215,
+    "output_tokens": 783,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 125998,
+    "uncached_input_tokens": 5791
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "grocery arrival lifestyle",
+  "visual_qa": {
+    "image_sha256": "2780e8ee7198e2db46174c6810409fe9547aa71f3ea52de838b2cbe938490a04",
+    "model": "gpt-6-sol",
+    "reason": "買い物かごを持つ人物が写っており、手足やかごに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
