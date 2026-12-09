@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "d5121179871935745262e568d04812f6a4249a94672e6fa78308736cc06a7398",
+  "generated_at": "2026-12-09T06:09:57.060866+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7809ee78046b8bd64074322391ed7fb6766748b5b0fb8ebc21eea2feb7ed9080",
+  "member_binding_revision": 104,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "24c938f1ad392ae9e923125b29fa5b7c49b9562705b19fc52f7f6df7e045ddaa",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 14.0,
+      "resets_at": 1797279848,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T13-40-56-01a2591a-c625-71d0-a086-eea98bfc8660.jsonl",
+      "used_percent": 86.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 14.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T06:09:57.062438+00:00",
+  "summary": "窓ガラスの水滴をスクイージーで拭き取る一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a2591a-c625-71d0-a086-eea98bfc8660",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 153472,
+    "input_tokens": 158996,
+    "output_tokens": 900,
+    "reasoning_output_tokens": 19,
+    "total_tokens": 159896,
+    "uncached_input_tokens": 5524
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Daily Goods window cleaning",
+  "visual_qa": {
+    "image_sha256": "7809ee78046b8bd64074322391ed7fb6766748b5b0fb8ebc21eea2feb7ed9080",
+    "model": "gpt-6-sol",
+    "reason": "手で窓用スクイージーを持ち、窓の水滴を拭き取っている場面で、明らかな解剖学的異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

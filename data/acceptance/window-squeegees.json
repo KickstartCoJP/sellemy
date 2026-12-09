@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d5121179871935745262e568d04812f6a4249a94672e6fa78308736cc06a7398",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19124,
+    "member_binding_revision": 4,
+    "output_tokens": 1125,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 279,
+    "reused_product_qa": true,
+    "session_id": "01a2578b-2dd5-7af0-8db3-7ff42972ed9e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "24c938f1ad392ae9e923125b29fa5b7c49b9562705b19fc52f7f6df7e045ddaa",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "MR.SIGA Multi-Purpose Silicone Squeegee, Ideal for Mirrors, Glass Tables, Windows, and Car Windshields"
+          }
+        ],
+        "reason": "掲載情報に「MR.SIGA Multi-Purpose Silicone Squeegee」とあり、窓を用途に含む。評価数30990件も「人気・定番」の紹介材料になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Convenient Window Cleaning Set: 1 x 35cm wide squeegee + 1 x microfiber washer"
+          }
+        ],
+        "reason": "掲載情報に「1 x 35cm wide squeegee + 1 x microfiber washer」とあり、窓用の清掃セットとして識別できる。評価数13881件も「人気・定番」の紹介材料になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "window_bathroom",
+            "quote": "MR.SIGA Rotatable Silicone Squeegee (with Suction Cup Hook), Bamboo Handle, Suitable for Bathrooms, Mirrors, Windows"
+          }
+        ],
+        "reason": "掲載タイトルに回転式シリコンスクイージーとあり、浴室と窓の両方が用途として明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "window_bathroom",
+            "quote": "For cleaning window glass and preventing water stains and mold in the bathroom"
+          }
+        ],
+        "reason": "BT762という型番で識別でき、掲載情報は窓ガラスと浴室での使用を明記している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "window_screen",
+            "quote": "Comes with a rubber drainer for cleaning glass"
+          },
+          {
+            "axis_id": "window_screen",
+            "quote": "You can clean windows and screens without the use of detergent"
+          }
+        ],
+        "reason": "掲載情報は本体の手持ち型ワイパーと示し、窓ガラスと網戸の清掃用途を明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "window_screen",
+            "quote": "Azuma Kogyo TK Expandable Glass Screen Door Wiper, Pink, One Piece for Cleaning Windows and Screen Doors"
+          }
+        ],
+        "reason": "掲載タイトルから、窓ガラスと網戸向けの伸縮型ワイパーとして識別できる。詳細仕様は裏付け資料がなく、タイトルを超える主張には使えない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも窓掃除に関係する本体または清掃セットで、割り当てられた紹介切り口に合う。p1とp3は同じブランドのシリコン製でも、p3には回転式の竹製ハンドルという構造上の違いがある。p2はスクイージーとウォッシャーのセット、p5は手持ち型、p6は伸縮型として識別できる。p6は商品掲載タイトルを超える仕様の裏付けがないため、未確認事項を記事の具体的主張に変えないこと。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
