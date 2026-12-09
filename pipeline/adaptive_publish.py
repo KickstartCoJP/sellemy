@@ -167,7 +167,11 @@ def evaluate_published_artifact(
     review_findings = [repr(finding) for finding in run_review_gate(payload, evidence)]
     # Post-publication audit judges actual content; do not turn absent/stale
     # production QA certificates or a deliberately unrun remote image audit into RED.
-    qa = run_qa(html, payload, evidence, require_semantic_acceptance=False,
+    display_evidence = evidence
+    from cover_webp import cover_display_url, cover_path
+    if (root / cover_path(slug)).is_file():
+        display_evidence = {**evidence, 'eyecatch_image': cover_display_url(evidence['eyecatch_image'], slug)}
+    qa = run_qa(html, payload, display_evidence, require_semantic_acceptance=False,
                 require_product_image_audit=False)
     content_issues = []
     if review_findings:
