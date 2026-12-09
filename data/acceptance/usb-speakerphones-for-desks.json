@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f70c74ecece074d8f068e4055716c7bf12fe63ccfef53097d37ed18665fe9ac4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19596,
+    "member_binding_revision": 4,
+    "output_tokens": 950,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 114,
+    "reused_product_qa": true,
+    "session_id": "01a25a2d-c8aa-7723-aa57-a073368b1499",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a019561e1bd36a0e46c62714d150d92534a0297b68424ba02e8aaaac87cf8b72",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Jabra SPEAK 510 MS is suitable for portability for 1 to 4 people"
+          }
+        ],
+        "reason": "掲載情報は「Jabra SPEAK 510 MS」を小規模会議向けスピーカーフォンと明記している。p3の「Speak2 40」とは製品名が異なり、色やセット内容だけの違いを示す根拠はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Anker PowerConf (Gray) [Conference Microphone Speaker]"
+          }
+        ],
+        "reason": "掲載情報は「Anker PowerConf」を会議用マイクスピーカーと明記し、会議での利用を説明している。独立した商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_usb",
+            "quote": "Connects with both USB C and USB A connectors with a single cable."
+          }
+        ],
+        "reason": "掲載情報は「Jabra Speak2 40」と明記し、USB-CとUSB-Aでの有線接続を説明している。USB有線接続の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_usb",
+            "quote": "Simply plug the cable into your computer's USB port and use the speaker and microphone."
+          }
+        ],
+        "reason": "掲載情報は「Elecom HS-SP01WH」を会議用スピーカーフォンと明記し、パソコンのUSB端子に接続して使うことを説明している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "linked_units",
+            "quote": "The EMEET OfficeCore M0 Plus speakerphone is equipped with 4 microphones"
+          },
+          {
+            "axis_id": "linked_units",
+            "quote": "this conference microphone can be connected to a second conference speakerphone using EMEET's dedicated linking cable"
+          }
+        ],
+        "reason": "掲載情報は「EMEET M0 Plus」をスピーカーフォンと明記し、専用ケーブルによる2台目との連結を説明している。p6とは製品名と掲載された構成が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "linked_units",
+            "quote": "The EMEET Luna Plus conference speaker"
+          },
+          {
+            "axis_id": "linked_units",
+            "quote": "Connect your conference speakerphones using EMEET's dedicated cascade cable"
+          }
+        ],
+        "reason": "掲載情報は「EMEET Luna Plus」をスピーカーフォンと明記し、専用ケーブルによる連結機能を説明している。p5とは製品名と掲載された構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも会議用スピーカーフォンで、商品名と掲載情報から別の商品として識別できる。各商品は割り当てられた紹介切り口に沿って紹介できる。記事本文は未提出のため、記事に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
