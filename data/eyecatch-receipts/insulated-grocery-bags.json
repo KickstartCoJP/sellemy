@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "fdfd57aeb107fa2786c3504c68a728f0d3c241e6781f0b17302c5a236e9d0f26",
+  "generated_at": "2026-12-09T05:03:29.150939+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3fec2cc46a4a0aca0a27a46c876a2526f3618120b889794988fc02e446fbc35e",
+  "member_binding_revision": 104,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "eb713240877d006ef9c73f71ad47c90d47526412ce7158f716fcf25a3c704e77",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 17.0,
+      "resets_at": 1797279849,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T13-40-56-01a2591a-c625-71d0-a086-eea98bfc8660.jsonl",
+      "used_percent": 83.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 17.0,
+    "roll": 76,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T05:03:29.152125+00:00",
+  "summary": "買い物後、保冷バッグから食料品を取り出す家庭の一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a2591a-c625-71d0-a086-eea98bfc8660",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 79360,
+    "input_tokens": 85172,
+    "output_tokens": 876,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 86048,
+    "uncached_input_tokens": 5812
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Daily Goods kitchen lifestyle",
+  "visual_qa": {
+    "image_sha256": "3fec2cc46a4a0aca0a27a46c876a2526f3618120b889794988fc02e446fbc35e",
+    "model": "gpt-6-sol",
+    "reason": "保冷バッグに食料品を入れる場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
