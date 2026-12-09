@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fde3beccd154d44000f74c2678073e33ed03cafbf97969925834b231f4c756af",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18010,
+    "member_binding_revision": 4,
+    "output_tokens": 1437,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 399,
+    "reused_product_qa": true,
+    "session_id": "01a25478-4bb0-7690-aa2e-379dfd75127c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "bbebe22b7cca6efef33a53728db1bc207c783e63d63724a717ebb64afc5a1006",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「3M コマンド フック マットブラック 耐荷重 1.8Kg 1個 CMD-WM」から、型番を持つ粘着式フックとして識別できる。人気・定番への配置はレビュー情報とも整合する。耐荷重の性能保証には追加の裏付けがない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "3M 17010-2JP Command Hook, Load Capacity 9.8 lbs (4.5 kg) (For polyethylene), XL Size, 2 Pieces"
+          }
+        ],
+        "reason": "検証済み掲載資料に「3M 17010-2JP Command Hook」「XL Size」「2 hooks, 6 tabs」とあり、p1やp3とは異なる型番・サイズのフックとして紹介できる。人気・定番への配置はレビュー情報とも整合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_item_shapes",
+            "quote": "A swing hook that can be securely installed on various smooth indoor surfaces such as glass and tiles For wall-mounted storage of kitchen tools, cleaning supplies, keys that are easy to forget, etc"
+          }
+        ],
+        "reason": "検証済み掲載資料に「Swing Hook 10-Pack CM20-10HN」「S Size」とあり、小物向けの形として紹介できる。p2とは型番、サイズ、フックの形が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_item_shapes",
+            "quote": "3M CM17-CI15HN 3M Command Hooks for Calendar 15 Pieces"
+          }
+        ],
+        "reason": "検証済み掲載資料に「CM17-CI15HN」「Command Hooks for Calendar」とあり、カレンダー用のフックとして識別できる。p3とは型番と示された用途が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "transparent_hooks",
+            "quote": "粘着強力フック 8cm×8cm 耐荷重25KG 壁掛け 透明フック ステンレス鋼 耐食性 錆びない (6, 透明)"
+          }
+        ],
+        "reason": "掲載名に「8cm×8cm」「壁掛け 透明フック」とあり、透明タイプの粘着式フックとして基本的な紹介ができる。ブランドや型番は不明で、耐荷重25KG・耐食性の表示は性能の裏付けとして扱えない。p6と同一品である積極的な根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "transparent_hooks",
+            "quote": "粘着 フックセット クリア 壁掛けフック 強力粘着フック 貼り付け跡なし 透明なフック 防水 (9枚)"
+          }
+        ],
+        "reason": "掲載名に「クリア 壁掛けフック」「透明なフック」とあり、透明タイプの粘着式フックとして基本的な紹介ができる。ブランドや型番は不明で、防水・貼り付け跡なしの表示は性能の裏付けとして扱えない。p5と同一品である積極的な根拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも粘着式の壁掛けフックとして記事テーマと割当グループに適合する。p1〜p4は掲載名の型番や用途で識別でき、p5・p6についても同一品と示す積極的な根拠はない。透明タイプ2商品は基本的な紹介が可能だが、p5の耐荷重・耐食性やp6の防水性など、掲載名中の性能表示を検証済みの事実として扱ってはならない。記事未提出のため記事本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
