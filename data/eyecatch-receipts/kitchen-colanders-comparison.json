@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "83265c758a5665d387fe22528210630911eb25e3d9034766732c72ae8716a229",
+  "generated_at": "2026-12-09T01:55:04.711548+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "33420a6c0b11f188e8d734e27b8fd3e34fd199df0d319fe94c66840c7eea9e1f",
+  "member_binding_revision": 102,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2aa5757fcff41be5858d39f7e5109d802a272ea05108f09eb8c2323fb00d8508",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 26.0,
+      "resets_at": 1797279849,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/07/rollout-2026-12-07T20-01-15-01a2502a-3b7b-70d3-ad92-8a74d7692286.jsonl",
+      "used_percent": 74.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 26.0,
+    "roll": 7,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T01:55:04.713603+00:00",
+  "summary": "家庭のキッチンで、野菜を入れたざるを持ち上げて水を切る場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2502a-3b7b-70d3-ad92-8a74d7692286",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 85504,
+    "input_tokens": 91307,
+    "output_tokens": 781,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 92088,
+    "uncached_input_tokens": 5803
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "33420a6c0b11f188e8d734e27b8fd3e34fd199df0d319fe94c66840c7eea9e1f",
+    "model": "gpt-6-sol",
+    "reason": "ざるで葉物の水を切っている場面で、手や腕、ざるに明らかな形状の破綻は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
