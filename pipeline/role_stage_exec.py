@@ -188,6 +188,7 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
                 continue
     seen_slugs=set()
     seen_themes=set()
+    market_offset=0
     rejected_slugs=set(exclude)|recent|advisory_slugs
     rejected_themes=set(advisory_themes)
     # Replenish only after all proposals were excluded, and only while the
@@ -196,7 +197,8 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
     while True:
         source=provided if provided is not None else discover_candidates(
             candidate_first=True,excluded_slugs=rejected_slugs,
-            rejected_themes=rejected_themes,replenish=bool(seen_slugs))
+            rejected_themes=rejected_themes,replenish=bool(seen_slugs),
+            from_market=True,market_offset=market_offset)
         rejections=[]
         ranked=rank_candidates(source,feedback,rejections=rejections)
         candidates=[]
@@ -218,6 +220,19 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
             rejected_slugs.add(row['slug'])
             if row.get('product_theme'):
                 rejected_themes.add(row['product_theme'])
+        if candidates and provided is None and any(c.get('market_discovery') for c in candidates):
+            # Select and mark only the winning proposal; unchosen observations stay unpicked.
+            from planner_market_discovery import reserve_pick
+            for candidate in candidates:
+                try:
+                    candidates = [reserve_pick(candidate)]
+                except NoFreshTheme:
+                    rejected_slugs.add(candidate['slug'])
+                    rejected_themes.add(candidate['product_theme'])
+                    continue
+                break
+            else:
+                candidates = []
         if candidates:
             return {'candidates':candidates,'provider':getattr(source,'provider_metadata',None),
                     'candidate_slugs':[c['slug'] for c in candidates]}
@@ -231,6 +246,9 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
                 novel=True
             seen_slugs.add(slug)
             seen_themes.add(theme)
+        market_offset += 1
+        if not source and getattr(source, 'provider_metadata', {}).get('market_theme_discovery') and market_offset <= 2:
+            continue
         if not novel:
             raise NoFreshTheme('planning replenishment repeated excluded themes without a novel candidate')
 
@@ -248,6 +266,9 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
     # One candidate per 15-minute role. Record the attempt before external
     # search/QA calls so a hard timeout still leaves a usable diagnostic.
     candidate = candidates[0]
+    if not cache_only:
+        from planner_market_discovery import require_pick
+        require_pick(candidate)
     checkpointed = candidate.get('candidate_first') is True and not cache_only
     if checkpointed:
         from comparison_acceptance import blocked

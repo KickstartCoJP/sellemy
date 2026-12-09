@@ -32,17 +32,27 @@ def setup(isolated,monkeypatch):
     gr._append_jsonl(gr.STATE_ROOT/'fresh-topic-attempts.jsonl',{'at':gr.utcnow().isoformat(),'slug':'recent-attempt','status':'STARTED'})
     return tmp
 
-def test_all_rejection_reasons_and_distinct_two_admissions(setup):
+def test_all_rejection_reasons_and_distinct_two_admissions(setup, monkeypatch):
     bad=[topic('published-article','別商品'),topic('published-theme','公開済商品'),
          topic('other-job','既存案件の商品'),topic('existing-job','別商品2'),topic('recent-attempt','直近の商品')]
     first=topic('new-first','新規商品一')
     second=topic('new-second','新規商品二')
     calls=[]
     batches=iter([[bad[0]],bad[1:4],[bad[4],first],[first],[second]])
+    observations = {
+        t['slug']: {'id': f'amazon-bsr:{123450+i}', 'theme': t['product_theme'], 'category': t['category'],
+                    'url': f'https://www.amazon.co.jp/gp/bestsellers/kitchen/{123450+i}',
+                    'observed_at': '2026-12-08T00:00:00+00:00'}
+        for i,t in enumerate([*bad,first,second])
+    }
+    monkeypatch.setattr('planner_market_discovery.discover_market_themes',
+                        lambda **_: list(observations.values()))
+
     def route(role,schema,prompt,local):
         calls.append((schema['properties']['candidates']['maxItems'],prompt))
         batch=next(batches)
-        return {'candidates':[{k:v for k,v in t.items() if k not in ('candidate_first','comparison_axes')} for t in batch]},{}
+        return {'candidates':[{**{k:v for k,v in t.items() if k not in ('candidate_first','comparison_axes')},
+                               'market_seed_id':observations[t['slug']]['id']} for t in batch]},{}
     rows=[product(i,'features '+str(i),100*i) for i in range(1,13)]
     with patch.object(pr,'route',side_effect=route),patch.object(b,'_git',return_value='fixture'),patch.object(b,'discover_products',return_value=rows),patch.object(b,'_verified_product',side_effect=lambda row,**kw:row),patch.object(pr,'plan_candidate_groups',return_value=({'mode':'standard','groups':[]},{})),patch('product_candidate_registry.is_ng',return_value=False),patch('safety_recall.unsafe_products',return_value=([],[])),patch.object(b,'independent_review',side_effect=independent):
         for slot,expected in [('10:17',first),('10:26',second)]:
@@ -65,6 +75,8 @@ def test_all_rejection_reasons_and_distinct_two_admissions(setup):
     assert reasons['other-job']==['existing_job_purchase_intent']
     assert reasons['existing-job']==['existing_job_slug']
     assert reasons['recent-attempt']==['attempted_within_24h']
+    picked=[e['slug'] for e in events if e.get('status')=='PLANNING_PICKED']
+    assert picked==['new-first','new-second']
     assert set(x['slug'] for x in gr.all_jobs())=={'existing-job','new-first','new-second'}
 
 def test_repeated_rejection_is_not_provider_failure(setup):

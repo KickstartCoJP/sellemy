@@ -1,0 +1,36 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "Sentinel_b4fb692906a88191832e739ef09d06e9 / Sentinel_9604f5754350819197e5844b9ea9ddf4 / Sentinel_002efeed5ecc819195a20d771f9aeb93",
+  "instruction": "Sellemy通常新規のPlannerに新しい商品テーマそのものを市場から探索させる。採用確定時に既存の企画履歴へ永続フラグを立て、新規で再採用しない。",
+  "implementer": "COO direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-planner-market-theme-discovery-20261209.json",
+    "pipeline/planner_market_discovery.py",
+    "pipeline/planning_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_planner_market_theme_discovery_20261209.py",
+    "tests/test_planner_admission_refill_20261208.py"
+  ],
+  "preserved_rules": [
+    "新規通常のPlannerだけが美容・日用品・家電のAmazon JP公開売れ筋分類を辿って実在の商品分類を選ぶ。固定の既刊テーマ一覧は送らず、既存公開記事・進行Jobとの事前照合と既存重複ガードを維持。ソースURL・観測時刻を既存Planner成果物に保持。観測は商品選定・性能根拠の代替ではない。",
+    "候補を見ただけではフラグを立てない。正式採用の1件のみ既存企画履歴に市場ID・テーマ・受渡しIDを原子的に記録。日を跨ぐ、別slug/別表記、並列、未公開・失敗でも二重採用しない。同じ既存Jobの再開は通常どおり。第2台帳・新規Queue・手動配送を追加しない。",
+    "ネットワーク/認証等の技術エラーは品質NG・ネタ切れに読み替えない。外部サイト非公開経路、認証操作、追加API課金なし。既存の候補補充、商品選定・独立QA・レビュー・公開、固定テーマ復旧は変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_planner_market_theme_discovery_20261209.py"
+  ],
+  "regression_tests": [
+    "tests/test_planner_admission_refill_20261208.py",
+    "tests/test_planning_theme_aliases_20261209.py",
+    "tests/test_food_freezer_dedupe_20261208.py",
+    "tests/test_candidate_first_20261201.py"
+  ],
+  "verification_summary": "実機でAmazon JPの3ジャンルの公開分類ナビから候補36件を観測（各12件）。通常Planner入口の観測選択・採用フラグ、既刊一覧を送らないこと、候補落選時の非採用、別名・日跨ぎ・6並列の排他、入力捏造・取得失敗を検査。関連55試験合格。生産Planner・本番Jobは動かさず、隔離E2Eと公開分類の読取で検証。",
+  "scope_limit": "Staging・固定SHAの正式CEO承認待ちまで。稼働再開、公開、既存Jobの書換、承認代行なし。承認後は既存の自然稼働で観測URL→採用1件→再採用除外→Product工程を照合。"
+}
