@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "6ee9b2d80771928b9a230defb978d2d681b1252cc095890b750451302a885448",
+  "generated_at": "2026-12-09T05:19:04.455364+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "86fa565f4e4d0dbd7537043bb79c7a796eabfccf4a38acc007ac1192e36a887c",
+  "member_binding_revision": 104,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9fcba86317b93d499c517af2ebf72813e7d87a6a71293baee81ac5c5a471809e",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 15.0,
+      "resets_at": 1797279849,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T13-40-56-01a2591a-c625-71d0-a086-eea98bfc8660.jsonl",
+      "used_percent": 85.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 15.0,
+    "roll": 82,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T05:19:04.456561+00:00",
+  "summary": "香水瓶と携帯用アトマイザーの補充口を確かめる一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a2591a-c625-71d0-a086-eea98bfc8660",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 116480,
+    "input_tokens": 122137,
+    "output_tokens": 969,
+    "reasoning_output_tokens": 57,
+    "total_tokens": 123106,
+    "uncached_input_tokens": 5657
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty travel vanity",
+  "visual_qa": {
+    "image_sha256": "86fa565f4e4d0dbd7537043bb79c7a796eabfccf4a38acc007ac1192e36a887c",
+    "model": "gpt-6-sol",
+    "reason": "香水ボトルからアトマイザーへ補充する場面で、手指や容器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
