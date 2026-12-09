@@ -1,0 +1,35 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "Sellemy CEO directive 2026-12-09: planner product-class deduplication",
+  "instruction": "Sellemy通常企画の入口で、確認済みの別表記が指す同一商品カテゴリを既刊・既存Job・同一候補群との照合で除外する。",
+  "implementer": "COO direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-planner-theme-dedupe-20261209.json",
+    "pipeline/planning_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_planning_theme_aliases_20261209.py"
+  ],
+  "preserved_rules": [
+    "通常企画の入口のみ。確認済み7商品classの表記揺れを一元化し、全角半角も揃える。電動や用途等の語を一律に剥がさず、部分一致・商品1件の一致だけで除外しない。未知の別名を自動的に同一とする変更ではない。",
+    "既存の除外理由と同一枠の候補補充を維持し、既存Job状態、既刊、商品の選定・独立QA・CEO／COO承認・公開経路を変更しない。差し戻しやデータの移動を行わない。",
+    "新規DB・AI／API呼出・サービス変更なし。CEOによる固定PR版承認まで本番反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_planning_theme_aliases_20261209.py"
+  ],
+  "regression_tests": [
+    "tests/test_food_freezer_dedupe_20261208.py",
+    "tests/test_reader_value_handoff_20261119.py",
+    "tests/test_candidate_first_20261201.py",
+    "tests/test_production_inspection_boundaries_20261207.py",
+    "tests/test_product_discovery_recovery_20261116.py"
+  ],
+  "verification_summary": "実際に漏れた2件と同様の既刊重複5組を対象に、既刊/Job照合14件、候補群・正規化1件、別商品7件、実入口の補充と反復2件を追加し、24件全合格。候補198合格・2失敗、無変更基準174合格・同一2失敗。差し戻し復旧と旧編集文面の既知試験は差分範囲外。",
+  "scope_limit": "未承認の重複レビューは承認やステータス退避をせず別途扱う。実反映後のみ、固定SHAの本番read-backと次回の自然な企画枠を照合する。"
+}

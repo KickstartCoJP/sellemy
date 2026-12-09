@@ -158,7 +158,7 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
 
 
 def _plan(*, provided: list | None, exclude: list[str]) -> dict:
-    from planning_runtime import discover_candidates, rank_candidates, _normalize
+    from planning_runtime import discover_candidates, rank_candidates, theme_dedupe_key
     from growth_recovery import NoFreshTheme, STATE_ROOT, state_path, _append_jsonl, utcnow
     from analytics_feedback import load_feedback
     from datetime import datetime, timedelta, timezone
@@ -226,7 +226,7 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
         novel=False
         for row in source:
             slug=row.get('slug')
-            theme=_normalize(str(row.get('product_theme') or ''))
+            theme=theme_dedupe_key(str(row.get('product_theme') or ''))
             if slug and theme and slug not in seen_slugs and theme not in seen_themes:
                 novel=True
             seen_slugs.add(slug)
