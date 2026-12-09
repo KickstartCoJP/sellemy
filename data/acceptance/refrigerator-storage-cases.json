@@ -1,0 +1,108 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7ba42dd33496a208d51690f14cd4743ab1da62f414042fbb55db6b29e180dd92",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19020,
+    "member_binding_revision": 4,
+    "output_tokens": 1173,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 359,
+    "reused_product_qa": true,
+    "session_id": "01a2536d-2a12-7983-8f9a-d1846c119a0f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f52a4fb48eeab47cdf319dfc231292049fa56d11dcafee9406c0dc6df1d65f76",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「冷蔵庫 缶 収納 缶ストッカー 350ml対応 1個 自動前出し」。缶を収納するケースとして識別でき、定番の収納用品を探すグループに適合する。追加仕様の裏付けは未取得。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Yamazaki 5763 Refrigerator Storage Case with Dividers, Black"
+          }
+        ],
+        "reason": "取得済みの商品ページは「Yamazaki 5763 Refrigerator Storage Case with Dividers, Black」と記載する。仕切り付きの冷蔵庫収納ケースとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "egg_storage",
+            "quote": "Yamazaki 5764 Refrigerator Middle Egg Case, White"
+          },
+          {
+            "axis_id": "egg_storage",
+            "quote": "Storage Capacity: 14 eggs (M/L)"
+          }
+        ],
+        "reason": "取得済みの商品ページは「Yamazaki 5764 Refrigerator Middle Egg Case, White」および「Storage Capacity: 14 eggs (M/L)」と記載する。卵収納グループに適合し、p2の仕切り付きケースとは用途が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「エッグホルダー 卵ケース 二段 ローリング式 卵収納ケース」。卵をまとめるケースとして紹介できる。追加仕様の裏付けは未取得。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "can_storage",
+            "quote": "Inomata-k 0383 Rolling Can Stocker 350"
+          },
+          {
+            "axis_id": "can_storage",
+            "quote": "Holds 8 11.8 fl oz (350 ml) cans."
+          }
+        ],
+        "reason": "取得済みの商品ページは「Inomata-k 0383 Rolling Can Stocker 350」および「Holds 8 11.8 fl oz (350 ml) cans」と記載する。缶収納グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "can_storage",
+            "quote": "Yamazaki 5766 Tower Refrigerator Can Stocker, White"
+          }
+        ],
+        "reason": "取得済みの商品ページは「Yamazaki 5766 Tower Refrigerator Can Stocker, White」と記載する。缶収納グループに適合し、p2の仕切り付きケース、p3の卵ケースとは商品名・型番・用途が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。6商品はいずれも冷蔵庫内の収納ケースで、割り当てられた紹介グループに適合する。確認できる商品名と型番・用途に明白な重複はなく、各商品を用途に沿って紹介できる。p1とp4の追加仕様は未確認のまま扱う。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
