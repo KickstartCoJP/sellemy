@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "3ff2fc85f683f85c52f74c59d3ea3918cd66bdab4ec8e561bba011c53d31e7fd",
+  "generated_at": "2026-12-09T04:24:28.942233+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5f6a618880116f3349d6aa68686920a0e5b689e8b5b3df527934ecf8bbc9dd23",
+  "member_binding_revision": 103,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8157817ee339e9465c3929a102f550a8e3d865d922a0a3bd5db0950ae25eb57a",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 18.0,
+      "resets_at": 1797279849,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T11-12-53-01a25893-3a7e-7ac0-b7b7-0a02b30f4d03.jsonl",
+      "used_percent": 82.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 18.0,
+    "roll": 96,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T04:24:28.943344+00:00",
+  "summary": "A person folds a fabric laundry basket beside a washing machine, with nearby storage space visible. Verified PNG at 1536×1024.",
+  "thread_id": "01a25893-3a7e-7ac0-b7b7-0a02b30f4d03",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 137728,
+    "input_tokens": 143633,
+    "output_tokens": 787,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 144420,
+    "uncached_input_tokens": 5905
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "laundry storage lifestyle",
+  "visual_qa": {
+    "image_sha256": "5f6a618880116f3349d6aa68686920a0e5b689e8b5b3df527934ecf8bbc9dd23",
+    "model": "gpt-6-sol",
+    "reason": "折りたたみ式の洗濯かごを洗濯機のそばで扱う場面で、手や腕、かごに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
