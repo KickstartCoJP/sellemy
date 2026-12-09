@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import unicodedata
 import shlex
 import subprocess
 from responses_provider import LOG, route
@@ -109,6 +110,27 @@ def _normalize(value: str) -> str:
     return '食品用冷凍保存袋' if normalized == '食品用の冷凍保存袋' else normalized
 
 
+# Exact, evidence-verified aliases for one product class. Do not strip
+# qualifiers globally; "electric", "for children", etc. can define another class.
+_PRODUCT_THEME_ALIASES = {
+    "手動ポテトマッシャー": "ポテトマッシャー",
+    "野菜用ピーラー": "手動ピーラー",
+    "野菜用皮むき器": "手動ピーラー",
+    "野菜の皮むき器": "手動ピーラー",
+    "キッチンミトン": "オーブンミトン",
+    "鍋型蒸し器": "蒸し鍋",
+    "浴室用排水口ヘアキャッチャー": "浴室排水口用ヘアキャッチャー",
+    "窓用すき間テープ": "窓用すきまテープ",
+    "手動フットファイル": "足裏用角質やすり",
+}
+
+
+def theme_dedupe_key(value: str) -> str:
+    """Resolve verified product-class aliases only at fresh admission."""
+    normalized = _normalize(unicodedata.normalize("NFKC", value))
+    return _PRODUCT_THEME_ALIASES.get(normalized, normalized)
+
+
 def _topic_tokens(value: str) -> set[str]:
     parts = re.findall(r'[a-z0-9]+', value.lower().replace('_', '-'))
     return {part for part in parts if len(part) >= 4 and part not in DIVERSITY_STOPWORDS and not part.isdigit()}
@@ -116,8 +138,8 @@ def _topic_tokens(value: str) -> set[str]:
 
 def _same_purchase_intent(candidate: dict, prior: dict) -> bool:
     """A product class may have only one article, regardless of reader intent."""
-    theme = _normalize(str(candidate.get('product_theme') or ''))
-    old_theme = _normalize(str(prior.get('product_theme') or ''))
+    theme = theme_dedupe_key(str(candidate.get('product_theme') or ''))
+    old_theme = theme_dedupe_key(str(prior.get('product_theme') or ''))
     return bool(theme and old_theme and theme == old_theme)
 
 
@@ -432,7 +454,7 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rej
     feedback = feedback or load_feedback()
     existing = json.loads(ARTICLES.read_text(encoding='utf-8'))
     existing_slugs = {row['slug'] for row in existing}
-    existing_themes = {_normalize(product_theme(row)) for row in existing}
+    existing_themes = {theme_dedupe_key(product_theme(row)) for row in existing}
     active_intents = _active_topic_intents()
     portfolio = _portfolio_signals(existing)
     category_counts = portfolio['category_counts']
@@ -443,7 +465,7 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rej
     ranked = []
     for candidate in candidates:
         validate_candidate(candidate)
-        theme = _normalize(candidate['product_theme'])
+        theme = theme_dedupe_key(candidate['product_theme'])
         reasons=[]
         if candidate['slug'] in existing_slugs:
             reasons.append('published_slug')
@@ -484,7 +506,7 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rej
     unique = []
     seen_themes = set()
     for row in sorted(ranked, key=lambda row: (-row['planning_score'], row['slug'])):
-        theme = _normalize(row['product_theme'])
+        theme = theme_dedupe_key(row['product_theme'])
         if theme not in seen_themes:
             unique.append(row)
             seen_themes.add(theme)
