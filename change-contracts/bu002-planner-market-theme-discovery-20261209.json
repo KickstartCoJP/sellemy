@@ -31,6 +31,6 @@
     "tests/test_food_freezer_dedupe_20261208.py",
     "tests/test_candidate_first_20261201.py"
   ],
-  "verification_summary": "実機でAmazon JPの3ジャンルの公開分類ナビから候補36件を観測（各12件）。通常Planner入口の観測選択・採用フラグ、既刊一覧を送らないこと、候補落選時の非採用、別名・日跨ぎ・6並列の排他、入力捏造・取得失敗を検査。関連55試験合格。生産Planner・本番Jobは動かさず、隔離E2Eと公開分類の読取で検証。",
+  "verification_summary": "実機でAmazon JPの3ジャンルの公開分類ナビから候補36件を観測（各12件）。通常Planner入口の観測選択・採用フラグ、既刊一覧を送らないこと、候補落選時の非採用、別名・日跨ぎ・6並列の排他、入力捏造・取得失敗を検査。関連55試験合格。生産Planner・本番Jobは動かさず、隔離E2Eと公開分類の読取で検証。 Plannerへは市場ID・商品分類名・ジャンルだけの短い候補表を渡し、参照URLと観測時刻は採用時の記録に保持。",
   "scope_limit": "Staging・固定SHAの正式CEO承認待ちまで。稼働再開、公開、既存Jobの書換、承認代行なし。承認後は既存の自然稼働で観測URL→採用1件→再採用除外→Product工程を照合。"
 }

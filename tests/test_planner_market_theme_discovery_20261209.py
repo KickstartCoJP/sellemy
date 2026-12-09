@@ -51,7 +51,8 @@ def test_real_planner_entry_observes_then_picks_only_winner(monkeypatch, fixture
     monkeypatch.setattr(market, 'discover_market_themes', supply)
     def provider(role,schema,prompt,local):
         assert role=='planner' and lookups
-        assert a['id'] in prompt and a['url'] in prompt and b['id'] in prompt
+        assert a['id'] in prompt and a['theme'] in prompt and b['id'] in prompt
+        assert a['url'] not in prompt  # Our receipt keeps URLs; choices need only id/label/group.
         assert 'existing_article_themes' not in prompt and '渡さない既刊' not in prompt
         assert schema['properties']['candidates']['items']['properties']['market_seed_id']['enum']==[a['id'],b['id']]
         return {'candidates':[topic('trivets-for-pots',a)]},{}
@@ -60,6 +61,7 @@ def test_real_planner_entry_observes_then_picks_only_winner(monkeypatch, fixture
     [selected]=result['candidates']
     assert selected['market_discovery']['picked']
     assert selected['market_discovery']['id']==a['id']
+    assert selected['market_discovery']['url']==a['url']
     market.require_pick(selected)
     assert market.picked_index()[0]=={a['id']}
     assert b['id'] not in market.picked_index()[0]
