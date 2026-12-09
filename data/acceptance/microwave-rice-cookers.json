@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d56a1d692ca37cbbd8dacd63431a0243bdd8c4e43606a4ded11c130896040cc2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19053,
+    "member_binding_revision": 4,
+    "output_tokens": 1294,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 179,
+    "reused_product_qa": true,
+    "session_id": "01a2573b-68a3-70e3-b4b4-f114aa445081",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d0607203f45ec2c8cc0e983ba56142bbdb09cc08fd2ada3393bc7eff8aa86571",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Joseph Joseph (ジョセフジョセフ) 電子レンジ用炊飯器 M-クイジーン 2L 4点セット"
+          }
+        ],
+        "reason": "Joseph JosephのM-クイジーン、品番450026として識別できる。掲載文の「電子レンジ用炊飯器」とセット内容から、定番の炊飯容器として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "電子レンジ専用炊飯器 備長炭入り ちびくろちゃん 2合炊き"
+          }
+        ],
+        "reason": "カクセーの「ちびくろちゃん」2合炊きとして識別できる。掲載文が電子レンジ専用炊飯器と明示しており、炊飯容器として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rice_focused",
+            "quote": "サーモス ごはんが炊ける弁当箱 約0.7合 ブラック JBS-360 BK"
+          }
+        ],
+        "reason": "サーモスのJBS-360 BKとして識別できる。掲載文にレンジで炊く弁当箱と容量が示され、少量のご飯を炊いて持ち運ぶ用途で紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rice_focused",
+            "quote": "スケーター(Skater) 電子レンジ スチーム ご飯メーカー ブラック 日本製 MWMR1-A"
+          }
+        ],
+        "reason": "スケーターのMWMR1-Aとして識別できる。掲載文が電子レンジ用のご飯メーカーと明示しており、炊飯用途に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multipurpose_cookware",
+            "quote": "鍋だけじゃなく、うどんなどの麺類や炊き込みご飯もできる優れもの。"
+          }
+        ],
+        "reason": "MIクリエーションズのKB-700として識別できる。掲載文に鍋、麺類、炊き込みご飯への使用が示され、ご飯以外にも使えるレンジ調理容器として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multipurpose_cookware",
+            "quote": "iwaki(イワキ) 耐熱ガラス キャセロール 1.5L B683 電子レンジ調理 炊飯 オーブン 蒸し器 煮込み ボウル 食洗機可"
+          }
+        ],
+        "reason": "iwakiのキャセロールB683として識別できる。掲載名に電子レンジ調理、炊飯、蒸し器、煮込みが示され、多用途の容器として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載情報上、それぞれ識別できる別の商品であり、電子レンジでご飯を炊くというテーマと担当グループに適合する。p5は掲載文に「炊き込みご飯もできる」、p6は商品名に「電子レンジ調理 炊飯」とあり、多用途グループでの紹介が成立する。商品間の重複を示す根拠はない。記事は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
