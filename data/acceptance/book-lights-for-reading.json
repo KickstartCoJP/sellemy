@@ -1,0 +1,99 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7b4e4a138841fb2cada2c699d27cd4464de4b4cadb05ef2407ca6ba0869218ee",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20234,
+    "member_binding_revision": 4,
+    "output_tokens": 1049,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 194,
+    "reused_product_qa": true,
+    "session_id": "01a25a8c-1f67-75c0-b310-6b1dfbb23e96",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d606a6e19dbdfaef13ae77e8c68744caac6046c65a66149e02f5f24a10166d6e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Gritin 読書灯LED ブックライト USB充電式…クリップデザイン」から読書用のクリップ式ライトと識別でき、定番の選択肢として紹介できる。個別仕様を本文で述べる際は、掲載タイトルで確認できる範囲に限る。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはGlocusentの充電式クリップ読書灯と示し、取得済みの商品説明には「5 levels of brightness」「5 LED beads」とある。読書用ライトとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "neck_worn",
+            "quote": "【5段階調色＆5段階調光】1800K～6000Kの5色の色温度に対応した首掛けライト"
+          }
+        ],
+        "reason": "掲載タイトルの「ネックライト 首掛けライト」と取得済みの商品説明の「首掛けライト」が一致し、首に掛けて使う読書灯として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Gritin ネックライト 首掛けライト…Type-C充電式」から首掛け式の読書灯と識別でき、担当グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "extended_head_clip",
+            "quote": "Equipped with 13 high-quality LEDs and a 2.76-inch long head"
+          }
+        ],
+        "reason": "取得済みの商品説明は13個のLEDと2.76インチの横長の照明部を明示しており、クリップ式の読書灯として担当グループに適合する。明るさや目への効果についての宣伝表現を性能の実証として扱う必要はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "extended_head_clip",
+            "quote": "26 high-quality LED chips arranged in two rows"
+          },
+          {
+            "axis_id": "extended_head_clip",
+            "quote": "a light head that extends to 4.25 inches"
+          }
+        ],
+        "reason": "取得済みの商品説明は2列の26個のLEDと4.25インチの横長の照明部を明示しており、クリップ式の読書灯として担当グループに適合する。p5とは記載された照明部の構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも読書灯で、割り当てられた紹介切り口に適合する。p1・p2はクリップ式、p3・p4は首掛け式、p5・p6は横長の照明部を備えたクリップ式として紹介できる。p2とp5について同一本体を示す積極的な根拠はなく、p5の掲載情報には「13 high-quality LEDs and a 2.76-inch long head」、p2には「5 LED beads」とある。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
