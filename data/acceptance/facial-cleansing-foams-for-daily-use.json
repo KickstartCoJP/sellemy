@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9cadaa4c74aadea6a40a9fd942dd76e7f49ddf5a02515b1d7c0ca635c7492648",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17127,
+    "member_binding_revision": 4,
+    "output_tokens": 1144,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 407,
+    "reused_product_qa": true,
+    "session_id": "01a25942-527f-7560-87be-451fdbf15c36",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "176d6f18370fb60e68c8e8678c1c8699780677a7890dc8ccdcd36899d4e20596",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「Nile Thick Foaming Face Wash for Men and Women」から洗顔料と識別できる。レビュー8374件という提供データも「人気・定番」の紹介に利用できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「Rosette Cleansing Paste Acne Clear 180g」からp1とは別の洗顔料と識別できる。レビュー4677件という提供データも「人気・定番」の紹介に利用できる。薬用効果の詳細は掲載名だけから広げて主張しない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_type",
+            "quote": "Curél Foaming Wash, 150ml / 5.1 fl oz"
+          }
+        ],
+        "reason": "掲載名「Curél Foaming Wash, 150ml」から泡タイプの洗顔料と識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_type",
+            "quote": "Bifesta(ビフェスタ) 炭酸 泡洗顔 ブライトアップ 洗顔フォーム 洗顔料 セット"
+          }
+        ],
+        "reason": "取得済みの商品掲載情報に「炭酸 泡洗顔 ブライトアップ」とあり、泡タイプの洗顔料として紹介できる。200g×2本という販売単位は、他の商品との独立性の根拠にはしていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clay_type",
+            "quote": "Kanebo Scrubbing Mud Wash Facial Cleanser, 130 Grams"
+          }
+        ],
+        "reason": "掲載名「Kanebo Scrubbing Mud Wash Facial Cleanser」から泥を使った洗顔料として識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clay_type",
+            "quote": "Biore Home De Beauty Deep Clay Facial Cleanser, 6.3 oz (180 g)"
+          }
+        ],
+        "reason": "掲載名「Biore Home De Beauty Deep Clay Facial Cleanser」からクレイを使った洗顔料として識別できる。p5とは異なる商品名・ブランドで、重複を示す情報はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はそれぞれ異なる洗顔料として識別でき、割り当てられた紹介切り口にも合う。商品名と掲載情報から個別の紹介は可能。任意仕様や洗浄効果の詳細は未確認のままとし、記事で具体的に主張する場合は別途根拠が必要。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
