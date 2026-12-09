@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8800520adbe4549f9feedcda7fa18c43cd7bf046841b6186b001dd73671091a7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17207,
+    "member_binding_revision": 4,
+    "output_tokens": 1258,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 423,
+    "reused_product_qa": true,
+    "session_id": "01a25aa7-9aee-7b33-8853-c41eb551a72e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a8db2de3bfdadd7383ac174dea5b17dead9507fdfc77d642fad0d6830c9c1b7a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「Seche セシェ ヴィート トップコート 14ml つやを放つトップコート」から、ツヤ仕上げのトップコートとして識別できる。人気・定番の枠で紹介できるが、乾燥速度など未提示の性能は主張できない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「トップコート 自然なツヤ」「ネイルラッカー用 NTT30」とあり、対象商品と型番を識別できる。人気・定番の枠で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "matte_finish",
+            "quote": "トップコート ツヤ消し 15mL (マットトップコート NTT35-)"
+          }
+        ],
+        "reason": "掲載名「トップコート ツヤ消し 15mL (マットトップコート NTT35-)」が、マット仕上げのトップコートであることを示す。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "matte_finish",
+            "quote": "Color SP011\nLiquid Volume 5 Milliliters\nSpecial Feature Long Wearing\nType Top Coat\nModel Name NAIL HOLIC Nail Holic\nItem Form Liquid\nFinish Type Matte"
+          }
+        ],
+        "reason": "検証済みの商品ページには「Color SP011」「Type Top Coat」「Finish Type Matte」とあり、SP011をマット仕上げのトップコートとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quick_dry",
+            "quote": "コージー ネイリスト トップコート クイッククリスタルコートII 速乾タイプ"
+          }
+        ],
+        "reason": "掲載名「コージー ネイリスト トップコート クイッククリスタルコートII 速乾タイプ」から、速乾タイプのトップコートとして識別できる。具体的な乾燥時間は示されていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quick_dry",
+            "quote": "MIKAGAMI Top Coat Nail Polish, Quick Drying, 10mL, Made in Japan"
+          }
+        ],
+        "reason": "検証済みの商品ページに「MIKAGAMI Top Coat Nail Polish, Quick Drying, 10mL, Made in Japan」とあり、速乾タイプのトップコートとして識別できる。具体的な乾燥時間や持続性能は主張できない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のため根拠情報のみを審査した。6商品はいずれもトップコートとして識別でき、指定された3つの紹介切り口に各2商品を配置できる。p2のNTT30とp3のNTT35は掲載名上で異なる仕上がりの商品であり、同一商品の色・包装違いと認める根拠はない。未確認の性能や使用結果を推薦理由には用いない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
