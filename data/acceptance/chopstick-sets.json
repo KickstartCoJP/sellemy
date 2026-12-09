@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c52a0b19845fc582b0f367a2f7b0a853e997c79ce3f175e3f6b58df929679cb7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19617,
+    "member_binding_revision": 4,
+    "output_tokens": 972,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 209,
+    "reused_product_qa": true,
+    "session_id": "01a258bf-6e65-7540-8030-c346cc4bb543",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a81fb998d25565a1ba93bba6810e2c7362038c4dd5247b328e66dd784f91ffe6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「エジソンのお箸III 右手用」「大人向け」とあり、箸として識別できる。レビュー数1891件も提示されており、人気・定番の紹介対象になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「エジソンのお箸II 18.5cm 5歳~ 右手用」とあり、p1とは異なる系列の箸として識別できる。レビュー数1793件も提示されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "natural_wood",
+            "quote": "本体:天然木、ポリエステルウレタン"
+          }
+        ],
+        "reason": "掲載情報の「カワイ 日本製箸 食洗機対応 木箸5膳セット」と「本体:天然木、ポリエステルウレタン」により、天然木を使った箸として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "natural_wood",
+            "quote": "材質:天然木"
+          }
+        ],
+        "reason": "掲載情報の「田中箸店 高級国産若狭塗箸」と「材質:天然木」により、p3とは別の商品で、天然木を使った箸として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "resin_shaped",
+            "quote": "持ち手は持ちやすく掴みやすい六角形。"
+          }
+        ],
+        "reason": "掲載情報に「SPS樹脂を使った樹脂製の箸」「持ち手は持ちやすく掴みやすい六角形」とあり、樹脂製で形状を選ぶグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "resin_shaped",
+            "quote": "樹脂製 来客用 先角 六角 黒 日本製 264833"
+          }
+        ],
+        "reason": "掲載情報に「サニーライフデザイン」「樹脂製」「先角 六角」とあり、p5とは別の商品として識別でき、樹脂製で形状を選ぶグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも箸で、各紹介グループに適合する。p1とp2は掲載情報で「エジソンのお箸III」と「エジソンのお箸II」と識別でき、同一商品の色・包装違いを示す根拠はない。各商品を個別に紹介できる事実があり、記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
