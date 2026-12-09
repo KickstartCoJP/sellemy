@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "8800520adbe4549f9feedcda7fa18c43cd7bf046841b6186b001dd73671091a7",
+  "generated_at": "2026-12-09T12:13:13.573073+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fffa3c36ce74d7f37dd45fb45256869eeb2120c1adab0e581fffa782bf6a6fe1",
+  "member_binding_revision": 105,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a8db2de3bfdadd7383ac174dea5b17dead9507fdfc77d642fad0d6830c9c1b7a",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 5.0,
+      "resets_at": 1797279848,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T16-42-22-01a259c0-df78-7531-87ad-071839c97f36.jsonl",
+      "used_percent": 95.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 5.0,
+    "roll": 25,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T12:13:13.574214+00:00",
+  "summary": "Verified 1536x1024 PNG showing clear top coat being applied during an at-home manicure.",
+  "thread_id": "01a259c0-df78-7531-87ad-071839c97f36",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152832,
+    "input_tokens": 158521,
+    "output_tokens": 776,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 159297,
+    "uncached_input_tokens": 5689
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial manicure detail",
+  "visual_qa": {
+    "image_sha256": "fffa3c36ce74d7f37dd45fb45256869eeb2120c1adab0e581fffa782bf6a6fe1",
+    "model": "gpt-6-sol",
+    "reason": "爪にトップコートを塗る場面で、見える手指や道具に明らかな形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
