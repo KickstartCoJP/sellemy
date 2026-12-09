@@ -1,0 +1,78 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "70a8c9f5aeede6472c852e3531bcebfefb1492bee60b606cb140f55dcc1593cc",
+  "metadata": {
+    "cost_usd": 0.0,
+    "duration_api_ms": null,
+    "duration_ms": 53285,
+    "input_tokens": 2365,
+    "model": "qwen3.5:27b",
+    "output_tokens": 616,
+    "reused_product_qa": true,
+    "runtime": "local_ollama_independent",
+    "session_persisted": false,
+    "total_tokens": 2981
+  },
+  "payload_sha256": "1188b8e6a1f35384214273d2cd0ca44773960df721c1d6a1c335d73801a4f5d5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "p6と比較して「ツボクサ葉エキス」や「グリチルリチン酸2K」の配合量が異なり、普通肌向けと敏感肌向けの明確な処方差が成分表から確認できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": false,
+        "axis_support": [],
+        "reason": "商品説明に「薬用」と記載されているものの、具体的な有効成分や配合成分のリストが提供されていないため、他商品との処方比較に必要な根拠が不足している。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メントール・カフェイン・カンフルを配合した清涼感重視の処方で、p4の保湿・肌質改善成分（ヒアルロン酸Naなど）とは明確に異なる機能性を持つ。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メントールを含まず、ヒアルロン酸Naや加水分解コラーゲンなどの保湿成分を主体とした処方で、p3の清涼感重視処方とは対照的な構成となっている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "「温泉藻RG92」を特許成分として配合し、ノンメントール・無香料・合成界面活性剤不使用など、他商品とは全く異なる低刺激処方を採用している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "p1と比較して「ツボクサ葉エキス」が追加され、敏感肌向けに最適化された成分構成となっており、容量差以外の明確な処方違いが存在する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "p1（普通肌）とp6（敏感肌）は成分表で「ツボクサ葉エキス」の有無や保湿成分の配合バランスが異なり、p3（メントール・カフェイン配合）とp4（ヒアルロン酸Na・加水分解コラーゲン配合）も機能性成分が明確に異なるため、容量や本数の違いを超えた別処方として比較可能である。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": false
+  },
+  "reviewer": "independent_chat_review"
+}
