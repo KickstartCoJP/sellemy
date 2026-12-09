@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "4783acdd092724d1b28f6b2452144348ecac3681406abf3b254ce8e73f6a8f96",
+  "generated_at": "2026-12-09T02:13:49.260154+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "24b3dd981f984e3d91fe5b5a48ce94f22b6575e3ef1450ac8c2f058ef54c4112",
+  "member_binding_revision": 103,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "840f7c2f1ada656a6a9b984504082e22066444152138d5980ec14c95d1eebbc8",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 24.0,
+      "resets_at": 1797279848,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/07/rollout-2026-12-07T20-01-15-01a2502a-3b7b-70d3-ad92-8a74d7692286.jsonl",
+      "used_percent": 76.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 24.0,
+    "roll": 7,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T02:13:49.261814+00:00",
+  "summary": "A person adjusts the rings of a translucent shower curtain in a calm home bathroom. Verified PNG at 1536×1024.",
+  "thread_id": "01a25893-3a7e-7ac0-b7b7-0a02b30f4d03",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 56960,
+    "input_tokens": 64439,
+    "output_tokens": 976,
+    "reasoning_output_tokens": 111,
+    "total_tokens": 65415,
+    "uncached_input_tokens": 7479
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in bathroom editorial",
+  "visual_qa": {
+    "image_sha256": "24b3dd981f984e3d91fe5b5a48ce94f22b6575e3ef1450ac8c2f058ef54c4112",
+    "model": "gpt-6-sol",
+    "reason": "浴室でシャワーカーテンを掛けている場面で、明らかな手足の異常や物体の破綻は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

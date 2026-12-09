@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4783acdd092724d1b28f6b2452144348ecac3681406abf3b254ce8e73f6a8f96",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19335,
+    "member_binding_revision": 4,
+    "output_tokens": 1193,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 421,
+    "reused_product_qa": true,
+    "session_id": "01a25462-8bad-7ab0-a57f-31202861b98b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1c1e80c4d45cbc31acefcba5d9205e7756a93fd1495089c818a4e9e3a3a7094f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「Amazonベーシック シャワーカーテン」「丈183 cm x 幅183 cm」「フック付き」と明示する。定番を探す読者にサイズと付属品を示して紹介できる。防カビ性能の実効性はこの資料だけでは判断しない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「AooHome シャワーカーテン」「120x150cm」「リング付き」と明示する。短めのサイズを探す読者に紹介できる。p6との同一性を示す証拠はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "translucent",
+            "quote": "Color: Translucent"
+          }
+        ],
+        "reason": "取得済みの商品掲載情報に「Color: Translucent」「Size: Width 47.2 inches (120 cm) x Length 72.0 inches (183 cm)」とあり、半透明タイプとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "translucent",
+            "quote": "【Size】: 180x180cm Material: PVC"
+          }
+        ],
+        "reason": "取得済みの商品掲載情報に「Translucent」「【Size】: 180x180cm Material: PVC」とあり、半透明タイプとして紹介できる。p3とは掲載ブランド、寸法、材質が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "larger_sizes",
+            "quote": "Size is 59 x 71 inches (150 x 180 cm)"
+          }
+        ],
+        "reason": "取得済みの商品掲載情報に「Size is 59 x 71 inches (150 x 180 cm)」とあり、幅150cm以上の切り口に合う。掲載名の「灰色のチェック」と取得済み説明の「solid gray color」は一致しないため、柄の断定には使えない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "larger_sizes",
+            "quote": "Size: Width 70.9 x Length 86.6 inches (180 x 220 cm)"
+          }
+        ],
+        "reason": "取得済みの商品掲載情報に「Size: Width 70.9 x Length 86.6 inches (180 x 220 cm)」「Color clear」とあり、幅150cm以上の透明なカーテンとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもシャワーカーテンで、掲載名と取得済みの商品情報から各紹介切り口への適合を判断できる。p2とp6は同じブランドだが、同一商品との積極的な証拠はない。記事本文がないため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
