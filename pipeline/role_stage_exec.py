@@ -158,38 +158,81 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
 
 
 def _plan(*, provided: list | None, exclude: list[str]) -> dict:
-    from planning_runtime import PlanningError, discover_candidates, rank_candidates
-    from growth_recovery import NoFreshTheme
+    from planning_runtime import discover_candidates, rank_candidates, _normalize
+    from growth_recovery import NoFreshTheme, STATE_ROOT, state_path, _append_jsonl, utcnow
     from analytics_feedback import load_feedback
-    feedback = load_feedback()
-    source = provided if provided is not None else discover_candidates(candidate_first=True)
-    candidates = [c for c in rank_candidates(source, feedback)
-                  if c.get('slug') not in set(exclude)]
-    # Preserve one-topic-per-run ownership and avoid immediately retrying a failed
-    # candidate on the next scheduled slot. Progress is durable, not a process log.
     from datetime import datetime, timedelta, timezone
-    from growth_recovery import STATE_ROOT
-    recent = set()
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=24)
-    for path in (STATE_ROOT / 'fresh-topic-attempts.jsonl',
-                 STATE_ROOT / 'product-qa-dispositions.jsonl'):
+    feedback = load_feedback()
+    # The existing 24h guard still covers actual attempts and QA dispositions.
+    # Planning-only rejection receipts are diagnostic/advisory, not new attempts.
+    recent=set()
+    advisory_slugs=set()
+    advisory_themes=set()
+    cutoff=datetime.now(timezone.utc)-timedelta(hours=24)
+    for path in (STATE_ROOT/'fresh-topic-attempts.jsonl', STATE_ROOT/'product-qa-dispositions.jsonl'):
         if not path.exists():
             continue
         for line in path.read_text(encoding='utf-8').splitlines():
             try:
-                event = json.loads(line)
-                at = datetime.fromisoformat(event.get('at', ''))
-                if at >= cutoff and event.get('slug'):
+                event=json.loads(line)
+                at=datetime.fromisoformat(event.get('at',''))
+                if at < cutoff or not event.get('slug'):
+                    continue
+                if event.get('status')=='PLANNING_REJECTED':
+                    advisory_slugs.add(event['slug'])
+                    if event.get('product_theme'):
+                        advisory_themes.add(event['product_theme'])
+                else:
                     recent.add(event['slug'])
-            except (ValueError, TypeError):
+            except (ValueError,TypeError):
                 continue
-    from growth_recovery import state_path
-    candidates = [c for c in candidates if c.get('slug') not in recent and not state_path(c['slug']).exists()]
-    if not candidates:
-        raise NoFreshTheme('planning produced no unattempted themes in the last 24 hours')
-    return {'candidates': candidates,
-            'provider': getattr(source, 'provider_metadata', None),
-            'candidate_slugs': [c['slug'] for c in candidates]}
+    seen_slugs=set()
+    seen_themes=set()
+    rejected_slugs=set(exclude)|recent|advisory_slugs
+    rejected_themes=set(advisory_themes)
+    # Replenish only after all proposals were excluded, and only while the
+    # provider produces new themes. Existing role timeout remains the bound.
+    # One selected theme still owns exactly one scheduled job.
+    while True:
+        source=provided if provided is not None else discover_candidates(
+            candidate_first=True,excluded_slugs=rejected_slugs,
+            rejected_themes=rejected_themes,replenish=bool(seen_slugs))
+        rejections=[]
+        ranked=rank_candidates(source,feedback,rejections=rejections)
+        candidates=[]
+        for c in ranked:
+            reasons=[]
+            if c['slug'] in exclude:
+                reasons.append('explicit_exclusion')
+            if c['slug'] in recent:
+                reasons.append('attempted_within_24h')
+            if state_path(c['slug']).exists():
+                reasons.append('existing_job_slug')
+            if reasons:
+                rejections.append({'slug':c['slug'],'product_theme':c.get('product_theme',''),'reasons':reasons})
+            else:
+                candidates.append(c)
+        for row in rejections:
+            _append_jsonl(STATE_ROOT/'fresh-topic-attempts.jsonl',{
+                'at':utcnow().isoformat(),'status':'PLANNING_REJECTED',**row})
+            rejected_slugs.add(row['slug'])
+            if row.get('product_theme'):
+                rejected_themes.add(row['product_theme'])
+        if candidates:
+            return {'candidates':candidates,'provider':getattr(source,'provider_metadata',None),
+                    'candidate_slugs':[c['slug'] for c in candidates]}
+        if provided is not None:
+            raise NoFreshTheme('supplied planning candidates contain no eligible unattempted theme')
+        novel=False
+        for row in source:
+            slug=row.get('slug')
+            theme=_normalize(str(row.get('product_theme') or ''))
+            if slug and theme and slug not in seen_slugs and theme not in seen_themes:
+                novel=True
+            seen_slugs.add(slug)
+            seen_themes.add(theme)
+        if not novel:
+            raise NoFreshTheme('planning replenishment repeated excluded themes without a novel candidate')
 
 
 def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
