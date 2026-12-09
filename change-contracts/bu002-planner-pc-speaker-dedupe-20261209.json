@@ -1,0 +1,31 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "Sentinel_4360f2d614c881918eaac05f4a771b73",
+  "instruction": "通常企画の入口で同一商品カテゴリの表記揺れを除外。#643の正式反映前に起票されたPC用スピーカーを追加の実例として扱う。",
+  "implementer": "COO direct staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-planner-pc-speaker-dedupe-20261209.json",
+    "pipeline/planning_runtime.py",
+    "tests/test_planning_theme_aliases_20261209.py"
+  ],
+  "preserved_rules": [
+    "確認済みの「PC用スピーカー」「PCスピーカー」「パソコン用スピーカー」だけを寄せる。他のスピーカー種類や語の部分一致には拡張しない。",
+    "通常企画の入口のみ。公開済み記事・既存Job／レビュー・商品QA・公開経路は変更しない。引き続き旧稿は未承認、差し戻しや台帳移動なし。",
+    "AI／API・新規DB・再起動なし。本番は既存の固定SHA正式承認経路のみ。"
+  ],
+  "acceptance_tests": [
+    "tests/test_planning_theme_aliases_20261209.py"
+  ],
+  "regression_tests": [
+    "tests/test_food_freezer_dedupe_20261208.py",
+    "tests/test_planner_admission_refill_20261208.py"
+  ],
+  "verification_summary": "実例の既刊と稼働中Jobの重複拒否、汎用ワイヤレススピーカーとテレビ用サウンドバーの非除外、全角PC別表記、#643の既存試験を検証。",
+  "scope_limit": "未承認の重複レビューは承認やステータス退避をせず別途扱う。実反映後のみ、固定SHAの本番read-backと次回の自然な企画枠を照合する。"
+}

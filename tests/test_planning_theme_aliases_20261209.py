@@ -17,6 +17,7 @@ CASES = [
     ("shower-drain-hair-catchers", "浴室用排水口ヘアキャッチャー", "bathroom-drain-hair-catchers", "浴室排水口用ヘアキャッチャー"),
     ("window-gap-sealing-tapes", "窓用すき間テープ", "window-draft-sealing-tape", "窓用すきまテープ"),
     ("manual-foot-files-for-callus-care", "手動フットファイル", "foot-callus-files-6-picks", "足裏用角質やすり"),
+    ("desktop-pc-speakers", "PC用スピーカー", "pc-speakers", "パソコン用スピーカー"),
 ]
 FEEDBACK = {"topic_metrics": [], "product_metrics": []}
 
@@ -79,6 +80,7 @@ def test_one_class_per_input_batch_and_fullwidth(planning_sources):
     ]
     assert len(pr.rank_candidates(candidates, FEEDBACK)) == 1
     assert pr.theme_dedupe_key("野菜用  ピーラー　６選") == pr.theme_dedupe_key("手動ピーラー")
+    assert pr.theme_dedupe_key("ＰＣスピーカー ６選") == pr.theme_dedupe_key("パソコン用スピーカー")
 
 
 @pytest.mark.parametrize(("different", "existing"), [
@@ -89,6 +91,8 @@ def test_one_class_per_input_batch_and_fullwidth(planning_sources):
     ("窓用断熱フィルム", "窓用すきまテープ"),
     ("電動角質リムーバー", "足裏用角質やすり"),
     ("食品用の冷蔵保存袋", "食品用冷凍保存袋"),
+    ("ワイヤレススピーカー", "パソコン用スピーカー"),
+    ("テレビ用サウンドバー", "パソコン用スピーカー"),
 ])
 def test_distinct_class_is_not_suppressed(planning_sources, different, existing):
     planning_sources.write_text(json.dumps([topic("existing-article", existing)], ensure_ascii=False))
