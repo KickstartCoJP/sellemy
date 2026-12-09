@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "e95883d1e64f3d866012743d4da86b6e8bf3f84734f09ff2df5676fd416eae69",
+  "generated_at": "2026-12-09T08:43:22.368583+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f8e83966c85ed138dafe66007320ba55525781077e5f4b48c63e2abaabd96f7e",
+  "member_binding_revision": 105,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8c76149dc116fc270e6b952a4ce8447e33c6c08d1fb8660ceda83745b28b59ab",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 11.0,
+      "resets_at": 1797279849,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T16-42-22-01a259c0-df78-7531-87ad-071839c97f36.jsonl",
+      "used_percent": 89.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 11.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T08:43:22.370001+00:00",
+  "summary": "Verified 1536x1024 PNG showing an HDMI splitter connecting one source to two screens displaying the same image.",
+  "thread_id": "01a259c0-df78-7531-87ad-071839c97f36",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 79488,
+    "input_tokens": 85164,
+    "output_tokens": 777,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 85941,
+    "uncached_input_tokens": 5676
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home technology",
+  "visual_qa": {
+    "image_sha256": "f8e83966c85ed138dafe66007320ba55525781077e5f4b48c63e2abaabd96f7e",
+    "model": "gpt-6-sol",
+    "reason": "HDMI分配器と複数の画面を接続する場面が写っており、明らかな手の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

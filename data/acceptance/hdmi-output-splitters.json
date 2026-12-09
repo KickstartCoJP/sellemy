@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e95883d1e64f3d866012743d4da86b6e8bf3f84734f09ff2df5676fd416eae69",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 22990,
+    "member_binding_revision": 4,
+    "output_tokens": 1359,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 235,
+    "reused_product_qa": true,
+    "session_id": "01a259ea-62d3-7672-a49a-2429d63b101e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8c76149dc116fc270e6b952a4ce8447e33c6c08d1fb8660ceda83745b28b59ab",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "NEWCAREの1入力3出力HDMI分配器。掲載文は「単一のHDMI入力機器の映像と音声信号を3つのHDMIディスプレイに同時分配できます」と明記しており、定番枠で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AstroAIの1入力2出力HDMI分配器。掲載文は「一つの入力画面を二つのモニターに配分し映す機械です」と明記しており、定番枠で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "four_outputs",
+            "quote": "1台のHDMI機器の信号を高画質・高音質のまま4台のHDMI入力端子付き機器（ディスプレイ・プロジェクターなど）に同時に分配出力できるHDMI分配器です。"
+          }
+        ],
+        "reason": "UGREENの1入力4出力HDMI分配器。掲載文に4台への同時分配が明記され、担当する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "four_outputs",
+            "quote": "1つのHDMI入力信号を4つの出力に同時分配します。接続したすべてのディスプレイに完全に同期した同一映像を表示できます。"
+          }
+        ],
+        "reason": "J-Wonlyusの1入力4出力HDMI分配器。掲載文に同じ映像の4出力への同時分配が明記され、担当する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_powered_two_outputs",
+            "quote": "BENFEI HDMIスプリッター 1入力2出力 4K@60Hz、HDR・HDCP 2.2・18Gbps・1x2 HDMI 2.0スプリッター [USB-C給電、アルミ筐体]"
+          }
+        ],
+        "reason": "BENFEIの1入力2出力HDMI分配器。掲載文は2画面への複製表示とUSB-C給電を明記しており、担当する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_powered_two_outputs",
+            "quote": "2画面同時出力: hdmi分配器 1入力2出力として1台の映像ソースを2台へ同時出力"
+          },
+          {
+            "axis_id": "usb_c_powered_two_outputs",
+            "quote": "Type C給電ポートで5V1A入力に対応"
+          }
+        ],
+        "reason": "avedio linksの1入力2出力HDMI分配器。掲載文は2画面同時出力とType C給電ポートを明記しており、担当する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもHDMI映像を複数画面へ分配する本体で、割り当てられた紹介切り口に適合する。掲載情報は各商品の出力数と、該当商品のUSB-C給電を明示しており、個別に紹介できる。p1とp5について同一本体を示す肯定的な根拠はなく、出力数も異なる。記事は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
