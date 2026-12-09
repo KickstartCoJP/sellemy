@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "aa857dd6b152b3ff7c6a81a11f9be08328365aea84742a505925047257e8c3af",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 22372,
+    "member_binding_revision": 4,
+    "output_tokens": 1238,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 181,
+    "reused_product_qa": true,
+    "session_id": "01a25913-71b5-7a03-928b-7eca6ef63f5f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "dfcf7effdce881c5bb3e0c6f5f016e5e760051a1b10ca88b7373e35a2a72f59a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "MiroPure ストレートブラシ 5列歯 ヘアアイロン ヒートブラシ"
+          }
+        ],
+        "reason": "掲載情報はMiroPureの5列歯ストレートブラシを示す。レビュー数5851件が「人気・定番」の発見用分類を支え、ストレートブラシを探す読者へ紹介できる。出典: https://www.amazon.co.jp/dp/B071Z6BN4G",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "アゲツヤ ヒートブラシ ブラシアイロン ポータブルミニブラシ"
+          }
+        ],
+        "reason": "掲載情報はアゲツヤのポータブルミニブラシを示す。レビュー数2121件が「人気・定番」の発見用分類を支え、小型のブラシアイロンを探す読者へ紹介できる。出典: https://www.amazon.co.jp/dp/B07N6ZXN27",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "roll_brush",
+            "quote": "ロールブラシアイロン 26mm HSB-02 ヘアアイロン 2段階温度調節 巻き髪 カール ボリュームアップ"
+          }
+        ],
+        "reason": "掲載タイトルからクレイツの26mmロールブラシアイロン、型番HSB-02と識別できる。カールやボリュームづくりを考える人向けの分類に合う。出典: https://www.amazon.co.jp/dp/B07T65Y1NG",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "roll_brush",
+            "quote": "クレイツイオン ロールブラシアイロン2 直径32mm CIBI-G32W"
+          }
+        ],
+        "reason": "掲載タイトルからクレイツの直径32mmロールブラシアイロン2、型番CIBI-G32Wと識別できる。p3とは型番が異なり、ロールブラシ型の分類に合う。出典: https://www.amazon.co.jp/dp/B013UKEX04",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cordless",
+            "quote": "ヒートブラシ コードレス ブラシアイロン スタイリングブラシ"
+          },
+          {
+            "axis_id": "cordless",
+            "quote": "USB充電式で持ち運びやすく"
+          }
+        ],
+        "reason": "掲載情報はROSEPLAZAのUSB充電式コードレスヒートブラシを示す。コンセントのない場所で使う分類に合う。出典: https://www.amazon.co.jp/dp/B0HGBWFQVW",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cordless",
+            "quote": "LINKA スリークオン コードレス ヘアアイロン ブラシアイロン"
+          },
+          {
+            "axis_id": "cordless",
+            "quote": "USB充電式のため、使用時はコードレスでOK。"
+          }
+        ],
+        "reason": "掲載情報はLINKAスリークオンという折りたたみ式の充電式ヒートブラシを示す。コンセントのない場所で使う分類に合い、p5とは異なるブランドの商品として識別できる。出典: https://www.amazon.co.jp/dp/B0FWQPCN2D",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事のないEvidence審査。6商品はいずれもヒートブラシ類で、割り当てられた紹介切り口に適合する。p3とp4は同じブランドのロールブラシ型だが、掲載タイトルにそれぞれ「26mm HSB-02」「直径32mm CIBI-G32W」と異なる型番があり、同一商品の色・包装違いを示す根拠はない。各商品の識別と簡潔な紹介に必要な情報があり、商品再選定を要する不適合や重複は確認されない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
