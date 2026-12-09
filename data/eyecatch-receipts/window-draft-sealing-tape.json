@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "75fde7cee5b3db5455143d0a578018f9cdec6b0e8cef6619af70d68ac036f071",
+  "generated_at": "2026-12-09T02:02:20.319078+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "68e30bb367bf7f614bd367083ff65096c4e0bb9ee392e6911d7a8c9452b057bf",
+  "member_binding_revision": 102,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "76de4f99e10f195b7dba7e3d487ea609b9791f51715532602e375f11599c1566",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 25.0,
+      "resets_at": 1797279849,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/07/rollout-2026-12-07T20-01-15-01a2502a-3b7b-70d3-ad92-8a74d7692286.jsonl",
+      "used_percent": 75.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 25.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T02:02:20.321220+00:00",
+  "summary": "窓枠のすき間にテープを合わせる冬の室内場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2502a-3b7b-70d3-ad92-8a74d7692286",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 140800,
+    "input_tokens": 146485,
+    "output_tokens": 797,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 147282,
+    "uncached_input_tokens": 5685
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "window-side home editorial",
+  "visual_qa": {
+    "image_sha256": "68e30bb367bf7f614bd367083ff65096c4e0bb9ee392e6911d7a8c9452b057bf",
+    "model": "gpt-6-sol",
+    "reason": "A person is applying draft-sealing tape along a window frame; the visible hands and window geometry appear plausible.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
