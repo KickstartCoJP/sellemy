@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "61119fe098641b5d807024605f832a8d22f3ee8599d2cefacb5dcaace193fc88",
+  "generated_at": "2026-12-09T02:11:44.119284+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a23c58066fd28e81ba5386310d97d3c93e9b639c95ebdb5a611df3ae3646a0ed",
+  "member_binding_revision": 102,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6808fab444e4d581e4bf9623db3f0f1233297ae3b801ab745c0e0bb9fe4a68bf",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 25.0,
+      "resets_at": 1797279849,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/07/rollout-2026-12-07T20-01-15-01a2502a-3b7b-70d3-ad92-8a74d7692286.jsonl",
+      "used_percent": 75.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 25.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T02:11:44.120802+00:00",
+  "summary": "玄関の狭い床面を、長い持ち手のほうきとちりとりで掃く場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2502a-3b7b-70d3-ad92-8a74d7692286",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 159360,
+    "input_tokens": 165067,
+    "output_tokens": 813,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 165880,
+    "uncached_input_tokens": 5707
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "entryway cleaning editorial",
+  "visual_qa": {
+    "image_sha256": "a23c58066fd28e81ba5386310d97d3c93e9b639c95ebdb5a611df3ae3646a0ed",
+    "model": "gpt-6-sol",
+    "reason": "玄関でほうきとちりとりを使っており、手足や道具に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
