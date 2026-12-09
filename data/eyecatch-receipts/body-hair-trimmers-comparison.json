@@ -1,0 +1,57 @@
+{
+  "evidence_sha256": "91d1ea8c11c1da8d0668dd9c90b625972c7d7ad7c0056a7978fbf8561bcabac3",
+  "generated_at": "2026-12-09T04:44:01.960975+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "af69eeda6f8140370cdee7f69981a923387554653c53b8f6cca127d8bd196469",
+  "member_binding_revision": 104,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2f6b05acbce0fc8031b586090346f925339394a9d7700bd43eb65cc0a55e3b66",
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 17.0,
+      "resets_at": 1797279848,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/09/rollout-2026-12-09T13-40-56-01a2591a-c625-71d0-a086-eea98bfc8660.jsonl",
+      "used_percent": 83.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 17.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-09T04:44:01.964172+00:00",
+  "summary": "洗面所で長さ調整用のガードを付けたボディトリマーを腕に当てる場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a2591a-c625-71d0-a086-eea98bfc8660",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 61312,
+    "input_tokens": 66900,
+    "output_tokens": 912,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 67812,
+    "uncached_input_tokens": 5588
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty bathroom grooming",
+  "visual_qa": {
+    "image_sha256": "af69eeda6f8140370cdee7f69981a923387554653c53b8f6cca127d8bd196469",
+    "model": "gpt-6-sol",
+    "reason": "腕の体毛をトリマーで整える場面が自然に描かれており、明らかな解剖学的異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
