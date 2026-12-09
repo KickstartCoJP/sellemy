@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d0f7f72311f81d38f36bd599ea28d4d537d5307d1ec67fe6344d0145184061be",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18784,
+    "member_binding_revision": 4,
+    "output_tokens": 958,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 178,
+    "reused_product_qa": true,
+    "session_id": "01a2542d-d677-71b1-8eb7-8e28633fb169",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0ff119af056f375c30b4434e2f1cc9fe2144dded4f4c1f125138695ee3ecbec0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「Rasenhosu PS30-56TXA」。シャワーホース本体で、掲載情報に長さ1.6mとアダプター5個付属の記載がある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「Sanei PS30-86TXA-W Shower Hose with Adapter」。シャワーホース本体で、掲載情報に長さ1.6mとアダプター5個付属の記載がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "included_adapters",
+            "quote": "Please note that this product comes with 2 adapters included, and other adapters are sold separately"
+          }
+        ],
+        "reason": "OFFOのシャワーホース本体。掲載情報に「this product comes with 2 adapters included」とあり、付属アダプターの切り口に合う。耐久性などの宣伝上の性能は確認済みの事実として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "included_adapters",
+            "quote": "Body Side Screws G1/2 and W24 Thread 20 Shared Adapter Included"
+          }
+        ],
+        "reason": "掲載名は「TOTO THYC77LLC Shower Hose」で、共用アダプター付属と明記されている。掲載情報には樹脂製シャワーエルボには取り付けられないとも記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hose_length",
+            "quote": "INAX shower hose 1.5m"
+          }
+        ],
+        "reason": "掲載名は「INAX shower hose 1.5m」。型番は不明だが、シャワーホース本体と長さ1.5mを確認でき、長さの切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hose_length",
+            "quote": "Takagi Shower Shower Hose (White) 1.6m No Tools Required Easy Installation JSH001WT"
+          }
+        ],
+        "reason": "掲載名は「Takagi Shower Shower Hose (White) 1.6m No Tools Required Easy Installation JSH001WT」。シャワーホース本体と長さ1.6mを確認でき、長さの切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもシャワーホース本体で、提示された商品名と掲載情報から各グループに沿って紹介できる。p1とp2は同じブランドだが型番と掲載素材が異なり、同一商品の色・包装違いと断定する根拠はない。記事本文がないため、記事に関する判定項目は評価対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
