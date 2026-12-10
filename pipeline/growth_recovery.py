@@ -1383,19 +1383,23 @@ def materialize_for_publish(slug: str, repo: Path = ROOT) -> None:
     image = job_dir(slug) / 'eyecatch.png'
     if not image.is_file() or image.stat().st_size == 0:
         raise RuntimeError(f'recovery eyecatch data missing: {slug}')
+    from cover_webp import cover_path, make_webp
+    try:
+        encoded, derivative = make_webp(image.read_bytes())
+    except (OSError, ValueError) as exc:
+        raise RuntimeError(f'recovery eyecatch PNG cannot be encoded: {slug}') from exc
     _atomic_json(repo / 'data' / 'acceptance' / f'{slug}.json', acceptance)
     _atomic_json(repo / 'data' / 'evidence' / f'{slug}.json', evidence)
     _atomic_json(repo / 'data' / 'payloads' / f'{slug}.json', payload)
     receipt = job_dir(slug) / 'eyecatch-receipt.json'
-    image_target = repo / 'img' / slug / f'{slug}.png'
+    image_target = repo / cover_path(slug)
     image_target.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(image, image_target)
+    _atomic_bytes(image_target, encoded)
     receipt_target = repo / 'data' / 'eyecatch-receipts' / f'{slug}.json'
-    receipt_target.parent.mkdir(parents=True, exist_ok=True)
-    if receipt.is_file():
-        shutil.copy2(receipt, receipt_target)
-    else:
-        _atomic_json(receipt_target, {})  # absent provenance, never a fabricated receipt
+    original_receipt = json.loads(receipt.read_text(encoding='utf-8')) if receipt.is_file() else {}
+    # The PNG generator/QA receipt remains unchanged; the separate derivative
+    # identifies the exact approved source and the exact public bytes.
+    _atomic_json(receipt_target, {**original_receipt,'public_asset': derivative})
 
 
 def record_execution(*, slug: str, role: str, event_type: str, stage: str,

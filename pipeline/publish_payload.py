@@ -331,12 +331,13 @@ def _update_top() -> dict:
     old_og = 'https://takayuki-sexy-suzuki.github.io/sellemy/'
     text = text.replace(old_og, 'https://www.sellemy.jp/')
     articles = json.loads(ARTICLES.read_text(encoding='utf-8'))
+    from cover_webp import cover_card_path
     cards = []
     for row in reversed(articles[-6:]):
         category = get_category(row['category'])
         cards.append(
             f'<a class="article-card" href="/article/{category.slug}/{html.escape(row["slug"])}.html">'
-            f'<img src="/img/{html.escape(row["slug"])}/{html.escape(row["slug"])}.png" alt="{html.escape(row["title"])}" />'
+            f'<img src="{html.escape(cover_card_path(row), quote=True)}" alt="{html.escape(row["title"])}" />'
             f'<div class="article-text"><span class="article-category">{category.label}</span><h2>{html.escape(row["title"])}</h2><p class="summary">{html.escape(row["summary"])}</p></div></a>'
         )
     block = f'{TOP_START}\n<section class="recent-publications"><div class="section-title"><h2>新着記事</h2></div><div class="article-list">{"".join(cards)}</div><p class="recent-navigation"><a href="/articles.html">美容・家電・日用品の比較記事をもっと見る</a><a href="/products.html">紹介商品をカテゴリ別に探す</a></p></section>\n{TOP_END}'
@@ -397,12 +398,14 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
     if job.get('current_stage') != 'PUBLISH_PENDING':
         raise RuntimeError('article is not pending publication')
     publication_review(slug, payload=payload, evidence=evidence)
-    eyecatch_path = ROOT / 'img' / slug / f'{slug}.png'
+    from cover_webp import cover_display_url, cover_path
+    eyecatch_path = ROOT / cover_path(slug)
     _require_article_eyecatch(eyecatch_path)
-    rendered = render_article(payload, evidence, related_features=article_related_features(slug, db_path=DB), validate=False)
+    display_evidence = {**evidence, 'eyecatch_image': cover_display_url(evidence['eyecatch_image'], slug)}
+    rendered = render_article(payload, display_evidence, related_features=article_related_features(slug, db_path=DB), validate=False)
     result = {'slug': slug, 'applied': False}
     now = _jst_now()
-    article_metadata = _update_articles(payload, evidence, allow_existing=allow_existing, now=now)
+    article_metadata = _update_articles(payload, display_evidence, allow_existing=allow_existing, now=now)
     rendered = _inject_article_times(rendered, article_metadata['metadata'])
     article_path = ROOT / 'article' / evidence['category'] / f'{slug}.html'
     article_path.write_text(rendered + '\n', encoding='utf-8')

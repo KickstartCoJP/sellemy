@@ -1,5 +1,6 @@
 from __future__ import annotations
-import hashlib, json, re, subprocess, time, urllib.request
+import hashlib, html, json, re, subprocess, time, urllib.request
+from urllib.parse import urljoin
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -25,6 +26,33 @@ def _get(url: str, timeout: int = 20):
     req = urllib.request.Request(url, headers={"User-Agent":"Sellemy-ProductionVerify/1.0"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return int(r.status), str(r.geturl()), r.read()
+
+def _get_public_cover(url: str, timeout: int = 20):
+    req = urllib.request.Request(url, headers={"User-Agent":"Sellemy-ProductionVerify/1.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return int(r.status), str(r.geturl()), r.headers.get_content_type(), r.read()
+
+
+def _verify_webp_cover(slug: str, text: str, og: str, repo_root: Path) -> tuple[int, str]:
+    expected_url = f'{BASE}/img/{slug}/{slug}.webp'
+    if urljoin(BASE, html.unescape(og)) != expected_url:
+        raise ProductionDeployError('OG cover URL differs from the released WebP')
+    hero = re.search(r'<div class="item-eyecatch">\s*<img src="([^"]+)"', text)
+    if not hero or urljoin(BASE, html.unescape(hero.group(1))) != expected_url:
+        raise ProductionDeployError('article hero differs from the released WebP')
+    catalog_status, _, catalog_data = _get(f'{BASE}/json/articles.json')
+    catalog = json.loads(catalog_data)
+    candidates = [row for row in catalog if row.get('slug') == slug]
+    if catalog_status != 200 or len(candidates) != 1 or urljoin(BASE, candidates[0].get('img', '')) != expected_url:
+        raise ProductionDeployError('catalog cover differs from the released WebP')
+    status, final, mime, remote = _get_public_cover(expected_url)
+    local = (repo_root / 'img' / slug / f'{slug}.webp').read_bytes()
+    if (status != 200 or final != expected_url or mime != 'image/webp'
+            or len(remote) < 12 or remote[:4] != b'RIFF' or remote[8:12] != b'WEBP'
+            or hashlib.sha256(remote).digest() != hashlib.sha256(local).digest()):
+        raise ProductionDeployError('public WebP bytes or MIME type differ from the released asset')
+    return status, final
+
 
 def verify(slug: str, category: str, commit: str, *, timeout_seconds: int = 420, poll_seconds: int = 10, expected_html_sha256: str | None = None) -> dict:
     article = f"{BASE}/article/{category}/{slug}.html"
@@ -69,9 +97,12 @@ def verify(slug: str, category: str, commit: str, *, timeout_seconds: int = 420,
     if not match:
         raise ProductionDeployError("og:image missing from production article")
     og = match.group(1)
-    og_status, og_final, _ = _get(og)
-    if og_status != 200:
-        raise ProductionDeployError(f"OG image HTTP {og_status}: {og_final}")
+    if (repo_root / 'img' / slug / f'{slug}.webp').is_file():
+        og_status, og_final = _verify_webp_cover(slug, text, og, repo_root)
+    else:
+        og_status, og_final, _ = _get(og)
+        if og_status != 200:
+            raise ProductionDeployError(f"OG image HTTP {og_status}: {og_final}")
     top_status, top_final, top_body = _get(f"{BASE}/")
     if top_status != 200 or (expected_html_sha256 is None and slug.encode() not in top_body):
         raise ProductionDeployError(

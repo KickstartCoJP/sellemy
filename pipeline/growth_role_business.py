@@ -797,7 +797,7 @@ def _write_json(path: Path, value: dict) -> None:
 
 def _expected_publish_paths(slug: str, category: str) -> set[str]:
     return {
-        f'article/{category}/{slug}.html', f'img/{slug}/{slug}.png',
+        f'article/{category}/{slug}.html', f'img/{slug}/{slug}.webp',
         f'data/acceptance/{slug}.json', f'data/evidence/{slug}.json', f'data/payloads/{slug}.json',
         f'data/eyecatch-receipts/{slug}.json',
         'data/sellemy.db', 'json/articles.json',

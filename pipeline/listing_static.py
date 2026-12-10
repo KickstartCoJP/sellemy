@@ -15,10 +15,12 @@ def article_card(row: dict) -> str:
     category = html.escape(str(row['category']), quote=True)
     slug = html.escape(str(row['slug']), quote=True)
     title = html.escape(str(row['title']))
+    from cover_webp import cover_card_path
     summary = html.escape(str(row.get('summary') or ''))
+    image = html.escape(cover_card_path(row), quote=True)
     return (
         f'<a class="article-card" href="/article/{category}/{slug}.html">'
-        f'<img src="/img/{slug}/{slug}.png" alt="{title}" loading="lazy">'
+        f'<img src="{image}" alt="{title}" loading="lazy">'
         f'<div class="article-text"><span class="article-category">{CATEGORIES.get(row["category"], "")}</span>'
         f'<h2>{title}</h2><p class="summary">{summary}</p></div></a>'
     )

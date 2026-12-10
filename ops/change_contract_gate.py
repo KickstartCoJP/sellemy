@@ -24,9 +24,9 @@ def changed_paths(base: str, head: str) -> set[str]:
     return set(filter(None, git('diff', '--name-only', '--diff-filter=ACDMRT', base, head).splitlines()))
 
 
-def publication_paths(slug: str, category: str) -> set[str]:
+def publication_paths(slug: str, category: str, *, image_format: str = 'png') -> set[str]:
     return {
-        f'article/{category}/{slug}.html', f'img/{slug}/{slug}.png',
+        f'article/{category}/{slug}.html', f'img/{slug}/{slug}.{image_format}',
         f'data/acceptance/{slug}.json', f'data/evidence/{slug}.json',
         f'data/payloads/{slug}.json', f'data/eyecatch-receipts/{slug}.json',
         'data/sellemy.db', 'json/articles.json', 'json/products.json',
@@ -63,12 +63,11 @@ def is_publication_only(changes: set[str], base: str, head: str) -> bool:
     if len(articles) != 1:
         return False
     category = articles[0].split('/')[1]
-    expected = publication_paths(slug, category)
-    if changes == expected:
-        return True  # Original new-article publication contract is untouched.
-    # UPDATE is safe only for an already-published identical URL in base,
-    # and only when every changed file is in this article's publication unit.
-    return changes.issubset(expected) and existing_publication_identity(base, slug, category)
+    units = (publication_paths(slug, category, image_format='webp'), publication_paths(slug, category))
+    if any(changes == u for u in units):
+        return True
+    # UPDATE stays restricted to a single article unit and an existing URL.
+    return any(changes.issubset(u) for u in units) and existing_publication_identity(base, slug, category)
 
 
 

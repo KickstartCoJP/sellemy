@@ -98,7 +98,9 @@ def test_real_designer_and_materialization_intake_uses_approved_shared_bytes(tmp
         gr.materialize_for_publish(slug,repo)
         import json
         assert json.loads((repo/'data'/'payloads'/f'{slug}.json').read_text())==new
-        assert (repo/'img'/slug/f'{slug}.png').read_bytes()==(folder/'eyecatch.png').read_bytes()
+        assert not (repo/'img'/slug/f'{slug}.png').exists()
+        with Image.open(repo/'img'/slug/f'{slug}.webp') as public:
+            assert (public.format, public.size)==('WEBP',(4,4))
         gr.write_artifact(slug,'payload.json',{**new,'h1':'post-approval drift'})
         with pytest.raises(ValueError): graph._preflight(slug)
         with pytest.raises(ValueError): gr.materialize_for_publish(slug,repo)

@@ -1,5 +1,7 @@
 """Exact human approval, no repeated business QA in the publishing path."""
 import json
+import hashlib
+from PIL import Image
 from pathlib import Path
 from unittest.mock import patch
 from contextlib import ExitStack
@@ -25,7 +27,7 @@ def seed(tmp, *, role=None, receipt=True):
     values={'state.json':{'slug':slug,'category':payload['category'],'current_stage':'PUBLISH_PENDING','status':'ACTIVE','review_id':rid},'payload.json':payload,'evidence.json':evidence,'acceptance.json':{'obsolete':'receipt'},'product-blocker.json':{'needs_product_reselection':True}}
     if receipt: values['eyecatch-receipt.json']={'generation_method':'generative_ai','provider':'legacy'}
     for name,data in values.items(): (folder/name).write_text(json.dumps(data))
-    (folder/'eyecatch.png').write_bytes(b'existing-image-data')
+    Image.new('RGB',(4,4)).save(folder/'eyecatch.png')
     return slug,folder,payload,evidence
 
 
@@ -61,13 +63,20 @@ def test_approved_article_materializes_and_applies_without_any_repeat_qa(tmp_pat
         recovery.materialize_for_publish(slug,site)
         assert publish.run(slug,apply=True,allow_existing=False)['applied'] is True
         assert (site/'article'/payload['category']/f'{slug}.html').is_file()
-        assert (site/'img'/slug/f'{slug}.png').read_bytes()==b'existing-image-data'
+        public_asset = site/'img'/slug/f'{slug}.webp'
+        with Image.open(public_asset) as public:
+            assert (public.format, public.size)==('WEBP',(4,4))
+        assert not (site/'img'/slug/f'{slug}.png').exists()
         retained=json.loads((site/'data'/'eyecatch-receipts'/f'{slug}.json').read_text())
+        derivative = retained.pop('public_asset')
+        assert derivative['master_sha256']==hashlib.sha256((folder/'eyecatch.png').read_bytes()).hexdigest()
+        assert derivative['public_sha256']==hashlib.sha256(public_asset.read_bytes()).hexdigest()
         assert retained==({'generation_method':'generative_ai','provider':'legacy'} if receipt else {})
+        assert json.loads((site/'data'/'evidence'/f'{slug}.json').read_text())==evidence
         assert json.loads((site/'data'/'acceptance'/f'{slug}.json').read_text())=={'obsolete':'receipt'}
 
 
-@pytest.mark.parametrize('fault',['no_approval','stale_payload','no_image','empty_image','wrong_stage'])
+@pytest.mark.parametrize('fault',['no_approval','stale_payload','no_image','empty_image','corrupt_image','wrong_stage'])
 def test_release_refuses_only_missing_data_or_invalid_approval_and_stage(tmp_path,fault):
     slug,folder,payload,evidence=seed(tmp_path)
     if fault=='no_approval':
@@ -77,6 +86,7 @@ def test_release_refuses_only_missing_data_or_invalid_approval_and_stage(tmp_pat
     elif fault=='stale_payload': (folder/'payload.json').write_text(json.dumps({**payload,'h1':'not approved'}))
     elif fault=='no_image': (folder/'eyecatch.png').unlink()
     elif fault=='empty_image': (folder/'eyecatch.png').write_bytes(b'')
+    elif fault=='corrupt_image': (folder/'eyecatch.png').write_bytes(b'not png')
     elif fault=='wrong_stage': (folder/'state.json').write_text(json.dumps({'current_stage':'QA_FAILED'}))
     site=tmp_path/'site'; site.mkdir()
     with patch.object(recovery,'JOBS_ROOT',tmp_path/'jobs'),patch.object(unified,'_registry',return_value=(db,tmp_path/'registry')),patch('publish_gate.require_publishing_enabled'):
