@@ -1,0 +1,340 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/dailygoods/dishwashing-liquids.html",
+  "category": "dailygoods",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "unscented",
+      "keywords": [
+        "香りを付けたくない人向けの無香性タイプ"
+      ],
+      "label": "香りを付けたくない人向けの無香性タイプ"
+    },
+    {
+      "id": "washing_style",
+      "keywords": [
+        "つけおきや水切れを意識して選ぶタイプ"
+      ],
+      "label": "つけおきや水切れを意識して選ぶタイプ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/dishwashing-liquids/dishwashing-liquids.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "508f6d3fe02da44ae14ac9df3f6e7941cf82df4e5b43574d3f301b924f43f66b",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6400,
+      "input_tokens": 17835,
+      "member_binding_revision": 4,
+      "output_tokens": 1390,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 456,
+      "session_id": "01a26ba9-15c9-7473-be09-9774983b7d57",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "ASIN B0BHCJ8N6Rの掲載名はJoyの食器用洗剤の詰め替え、1490mL×2本を示す。定番品を大容量で選ぶ切り口に沿って紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "ASIN B00573XTYEの掲載名はKaneyo Soapの食器・野菜用洗剤、4L入りを示す。p1とはブランドと商品が異なり、定番の大容量品として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "unscented",
+              "quote": "キュキュット【大容量】食器用洗剤 Natural Days＋除菌 無香性 つめかえ用 1250ml"
+            }
+          ],
+          "reason": "ASIN B0CTDX33KVの取得済み掲載情報は、キュキュット Natural Days＋除菌の無香性食器用洗剤と明記する。無香性の通常の液体タイプとして紹介できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "unscented",
+              "quote": "Kyukyutto Clear Foam Spray, Unscented, Refill, 48.2 fl oz (1,250 ml)"
+            }
+          ],
+          "reason": "ASIN B0FLDVXP5Lの選定アンカーは、無香性のキュキュット クリア泡スプレー詰め替えを示す。p3とは剤型と商品系列が異なり、無香性の選択肢として紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "washing_style",
+              "quote": "CHARMY Magica チャーミーマジカ 酵素+（プラス） 詰替大容量1000ml オレンジの香り 食器用洗剤"
+            }
+          ],
+          "reason": "ASIN B0GKNCGF7Bの取得済み掲載名は、CHARMY Magica 酵素＋の食器用洗剤を示す。つけおきを意識したタイプとして紹介できるが、汚れ落ちの実性能は掲載文だけでは確定しない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "washing_style",
+              "quote": "CHARMY Magica チャーミーマジカ 速乾+（プラス）カラッと除菌 詰替大容量1000ml シトラスグリーンの香り 食器用洗剤"
+            }
+          ],
+          "reason": "ASIN B0GKNY1QL3の取得済み掲載名は、CHARMY Magica 速乾＋の食器用洗剤を示す。p5の酵素＋とは異なるタイプで、水切れを意識する切り口に合う。水切れ時間などの性能値は掲載文だけでは実証されない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも食器用洗剤として識別でき、指定された各紹介切り口に2商品ずつ適合する。p5とp6は掲載名で酵素＋と速乾＋という異なるタイプが示されており、同一商品の色・容量違いと判断する根拠はない。性能の実証を要する主張は掲載文だけから採用しない。記事は未提出のため、記事専用の判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "Joy 【Bulk Purchase】 [Large Capacity] W Disinfectant Dish-Washing Detergent Refill Extra Large Jumbo 50.4 fl oz (1490 mL) x 2 pieces",
+      "asin": "B0BHCJ8N6R",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-12T10:33:09.394367+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81ugd4j7R4L._AC_UL320_.jpg",
+      "observed_price": 2100,
+      "product_id": "AMZ-B0BHCJ8N6R",
+      "provisional": true,
+      "rating": 4.5,
+      "ref": "p1",
+      "review_count": 3279,
+      "search_key": "Joy W Disinfectant Dish-Washing",
+      "selection_reason": "Joy 【Bulk Purchase】 [Large Capacity] W Disinfectant Dish-Washing Detergent Refill Extra Large Jumbo 50.4 fl oz (1490 mL) x 2 pieces",
+      "sources": []
+    },
+    {
+      "amazon_title": "Kaneyo Soap 【Large Capacity】 Vegetable & Dishwashing Kitchen Detergent Commercial Use 4L Lime Scent with Faucet Made in Japan",
+      "asin": "B00573XTYE",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-12T10:33:06.348053+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71raOg9F9YL._AC_UL320_.jpg",
+      "observed_price": 1291,
+      "product_id": "AMZ-B00573XTYE",
+      "provisional": true,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 2420,
+      "search_key": "Kaneyo Soap Vegetable & Dishwash",
+      "selection_reason": "Kaneyo Soap 【Large Capacity】 Vegetable & Dishwashing Kitchen Detergent Commercial Use 4L Lime Scent with Faucet Made in Japan",
+      "sources": []
+    },
+    {
+      "amazon_title": "Kyukyutto Dish Detergent, Natural Days + Disinfectant, Unscented, Refill, 48.2 fl oz (1,250 ml)",
+      "asin": "B0CTDX33KV",
+      "brand": "キュキュット",
+      "candidate_price_observed_at": "2026-12-12T10:33:09.394367+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "unscented",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61jwmLMEI-L._AC_UL320_.jpg",
+      "observed_price": 573,
+      "product_id": "AMZ-B0CTDX33KV",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p3",
+      "review_count": 953,
+      "search_key": "キュキュット Kyukyutto Dish Detergent, Natura",
+      "selection_reason": "キュキュット【大容量】食器用洗剤 Natural Days＋除菌 無香性 つめかえ用 1250ml",
+      "sources": [
+        {
+          "brand": "キュキュット",
+          "excerpt": "キュキュット【大容量】食器用洗剤 Natural Days＋除菌 無香性 つめかえ用 1250ml\nこの商品について\n長もち泡がパッ\n除菌・除渋・消臭・くすみ落とし・ウイルス除去も\nつめかえ大容量 › もっと見る\nブランド キュキュット\n商品の形状 液体\n香り 無香料\nユニット数 1250.0 ミリリットル\n素材タイプフリー 無香性\n商品の個数 1\n商品用途・使用方法 洗濯機洗い\n商品の重量 1.44 Kilograms\n商品特長 除菌\nパッケージサイズ名 超特大 表示を増やす\nキュキュットのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "キュキュット【大容量】食器用洗剤 Natural Days＋除菌 無香性 つめかえ用 1250ml",
+          "url": "https://www.amazon.co.jp/dp/B0CTDX33KV",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Kyukyutto Clear Foam Spray, Unscented, Refill, 48.2 fl oz (1,250 ml)",
+      "asin": "B0FLDVXP5L",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-12T10:33:09.394367+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "unscented",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81Jo1UAiGHL._AC_UL320_.jpg",
+      "observed_price": 1121,
+      "product_id": "AMZ-B0FLDVXP5L",
+      "provisional": true,
+      "rating": 4.6,
+      "ref": "p4",
+      "review_count": 736,
+      "search_key": "Kyukyutto Clear Foam Spray, Unsc",
+      "selection_reason": "Kyukyutto Clear Foam Spray, Unscented, Refill, 48.2 fl oz (1,250 ml)",
+      "sources": []
+    },
+    {
+      "amazon_title": "CHARMY Magica Enzyme + (Plus), Large Capacity, 33.8 fl oz (1,000 ml), Orange Scent, Dish Detergent",
+      "asin": "B0GKNCGF7B",
+      "brand": "チャーミー マジカ(CHARMY Magica)",
+      "candidate_price_observed_at": "2026-12-12T10:33:06.348053+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "washing_style",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71KP3+5cxdL._AC_UL320_.jpg",
+      "observed_price": 519,
+      "product_id": "AMZ-B0GKNCGF7B",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p5",
+      "review_count": 157,
+      "search_key": "チャーミー マジカ(CHARMY Magica) CHARMY Magica Enzyme +",
+      "selection_reason": "CHARMY Magica チャーミーマジカ 酵素+（プラス） 詰替大容量1000ml オレンジの香り 食器用洗剤",
+      "sources": [
+        {
+          "brand": "チャーミー マジカ(CHARMY Magica)",
+          "excerpt": "CHARMY Magica チャーミーマジカ 酵素+（プラス） 詰替大容量1000ml オレンジの香り 食器用洗剤\nこの商品について\nつけおき酵素分解でこびりつき・油汚れもラクに落とせる食器用洗剤\nスポンジ除菌&油汚れがサラサラ落ちる\n商品サイズ(幅×奥行×高さ):20.0cm×12.0cm×28.5cm\n原産国:日本\n内容量:1000ml › もっと見る\nブランド チャーミー マジカ(CHARMY Magica)\n商品の形状 液体\n香り オレンジ\nユニット数 1000.0 ミリリットル\n商品の個数 1\n商品の重量 1.05 Kilograms\n液体内容物を含む はい\nメーカー ライオン\n容量 1000 ミリリットル\nサイズ 詰替1000ml 表示を増やす\nチャーミー マジカ(CHARMY Magica)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "CHARMY Magica チャーミーマジカ 酵素+（プラス） 詰替大容量1000ml オレンジの香り 食器用洗剤",
+          "url": "https://www.amazon.co.jp/dp/B0GKNCGF7B",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "CHARMY Magica Quick Drying + (Plus) Karatto Disinfecting Refill, Large Capacity, 33.8 fl oz (1,000 ml), Citrus Green Scent, Dish Detergent",
+      "asin": "B0GKNY1QL3",
+      "brand": "チャーミー マジカ(CHARMY Magica)",
+      "candidate_price_observed_at": "2026-12-12T10:33:09.394367+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "washing_style",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/712-DyXifpL._AC_UL320_.jpg",
+      "observed_price": 548,
+      "product_id": "AMZ-B0GKNY1QL3",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p6",
+      "review_count": 166,
+      "search_key": "チャーミー マジカ(CHARMY Magica) CHARMY Magica Quick Dry",
+      "selection_reason": "CHARMY Magica チャーミーマジカ 速乾+（プラス）カラッと除菌 詰替大容量1000ml シトラスグリーンの香り 食器用洗剤",
+      "sources": [
+        {
+          "brand": "チャーミー マジカ(CHARMY Magica)",
+          "excerpt": "CHARMY Magica チャーミーマジカ 速乾+（プラス）カラッと除菌 詰替大容量1000ml シトラスグリーンの香り 食器用洗剤\nこの商品について\n除菌ができ、水切れ時間はわずか１５秒！カラッと清潔に仕上がる食器用洗剤\nスポンジ除菌&油汚れがサラサラ落ちる\n商品サイズ(幅×奥行×高さ):20.0cm×12.0cm×28.5cm\n原産国:日本\n内容量:1000ml › もっと見る\nブランド チャーミー マジカ(CHARMY Magica)\n商品の形状 液体\n香り シトラスグリーンの香り\nユニット数 1000.0 ミリリットル\n商品の個数 1\n商品の重量 1.06 Kilograms\n液体内容物を含む はい\nメーカー ライオン\n容量 1000 ミリリットル\nサイズ 詰替1000ml 表示を増やす\nチャーミー マジカ(CHARMY Magica)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "CHARMY Magica チャーミーマジカ 速乾+（プラス）カラッと除菌 詰替大容量1000ml シトラスグリーンの香り 食器用洗剤",
+          "url": "https://www.amazon.co.jp/dp/B0GKNY1QL3",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0BHCJ8N6R",
+            "reason": "Joy 【Bulk Purchase】 [Large Capacity] W Disinfectant Dish-Washing Detergent Refill Extra Large Jumbo 50.4 fl oz (1490 mL) x 2 pieces"
+          },
+          {
+            "anchor": null,
+            "asin": "B00573XTYE",
+            "reason": "Kaneyo Soap 【Large Capacity】 Vegetable & Dishwashing Kitchen Detergent Commercial Use 4L Lime Scent with Faucet Made in Japan"
+          }
+        ]
+      },
+      {
+        "axis_id": "unscented",
+        "products": [
+          {
+            "anchor": {
+              "quote": "キュキュット【大容量】食器用洗剤 Natural Days＋除菌 無香性 つめかえ用 1250ml",
+              "source_url": "https://www.amazon.co.jp/dp/B0CTDX33KV"
+            },
+            "asin": "B0CTDX33KV",
+            "reason": "キュキュット【大容量】食器用洗剤 Natural Days＋除菌 無香性 つめかえ用 1250ml"
+          },
+          {
+            "anchor": {
+              "quote": "Kyukyutto Clear Foam Spray, Unscented, Refill, 48.2 fl oz (1,250 ml)",
+              "source_url": "https://www.amazon.co.jp/dp/B0FLDVXP5L"
+            },
+            "asin": "B0FLDVXP5L",
+            "reason": "Kyukyutto Clear Foam Spray, Unscented, Refill, 48.2 fl oz (1,250 ml)"
+          }
+        ]
+      },
+      {
+        "axis_id": "washing_style",
+        "products": [
+          {
+            "anchor": {
+              "quote": "CHARMY Magica チャーミーマジカ 酵素+（プラス） 詰替大容量1000ml オレンジの香り 食器用洗剤",
+              "source_url": "https://www.amazon.co.jp/dp/B0GKNCGF7B"
+            },
+            "asin": "B0GKNCGF7B",
+            "reason": "CHARMY Magica チャーミーマジカ 酵素+（プラス） 詰替大容量1000ml オレンジの香り 食器用洗剤"
+          },
+          {
+            "anchor": {
+              "quote": "CHARMY Magica チャーミーマジカ 速乾+（プラス）カラッと除菌 詰替大容量1000ml シトラスグリーンの香り 食器用洗剤",
+              "source_url": "https://www.amazon.co.jp/dp/B0GKNY1QL3"
+            },
+            "asin": "B0GKNY1QL3",
+            "reason": "CHARMY Magica チャーミーマジカ 速乾+（プラス）カラッと除菌 詰替大容量1000ml シトラスグリーンの香り 食器用洗剤"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 28,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "dishwashing-liquids"
+}

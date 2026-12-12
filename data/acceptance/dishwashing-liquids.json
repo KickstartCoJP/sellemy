@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "508f6d3fe02da44ae14ac9df3f6e7941cf82df4e5b43574d3f301b924f43f66b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17835,
+    "member_binding_revision": 4,
+    "output_tokens": 1390,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 456,
+    "reused_product_qa": true,
+    "session_id": "01a26ba9-15c9-7473-be09-9774983b7d57",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c184ce55c364221a4c889cd2677f9c213d8b039f7d12062ba92a28b0ed48f368",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ASIN B0BHCJ8N6Rの掲載名はJoyの食器用洗剤の詰め替え、1490mL×2本を示す。定番品を大容量で選ぶ切り口に沿って紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ASIN B00573XTYEの掲載名はKaneyo Soapの食器・野菜用洗剤、4L入りを示す。p1とはブランドと商品が異なり、定番の大容量品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unscented",
+            "quote": "キュキュット【大容量】食器用洗剤 Natural Days＋除菌 無香性 つめかえ用 1250ml"
+          }
+        ],
+        "reason": "ASIN B0CTDX33KVの取得済み掲載情報は、キュキュット Natural Days＋除菌の無香性食器用洗剤と明記する。無香性の通常の液体タイプとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unscented",
+            "quote": "Kyukyutto Clear Foam Spray, Unscented, Refill, 48.2 fl oz (1,250 ml)"
+          }
+        ],
+        "reason": "ASIN B0FLDVXP5Lの選定アンカーは、無香性のキュキュット クリア泡スプレー詰め替えを示す。p3とは剤型と商品系列が異なり、無香性の選択肢として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washing_style",
+            "quote": "CHARMY Magica チャーミーマジカ 酵素+（プラス） 詰替大容量1000ml オレンジの香り 食器用洗剤"
+          }
+        ],
+        "reason": "ASIN B0GKNCGF7Bの取得済み掲載名は、CHARMY Magica 酵素＋の食器用洗剤を示す。つけおきを意識したタイプとして紹介できるが、汚れ落ちの実性能は掲載文だけでは確定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washing_style",
+            "quote": "CHARMY Magica チャーミーマジカ 速乾+（プラス）カラッと除菌 詰替大容量1000ml シトラスグリーンの香り 食器用洗剤"
+          }
+        ],
+        "reason": "ASIN B0GKNY1QL3の取得済み掲載名は、CHARMY Magica 速乾＋の食器用洗剤を示す。p5の酵素＋とは異なるタイプで、水切れを意識する切り口に合う。水切れ時間などの性能値は掲載文だけでは実証されない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも食器用洗剤として識別でき、指定された各紹介切り口に2商品ずつ適合する。p5とp6は掲載名で酵素＋と速乾＋という異なるタイプが示されており、同一商品の色・容量違いと判断する根拠はない。性能の実証を要する主張は掲載文だけから採用しない。記事は未提出のため、記事専用の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

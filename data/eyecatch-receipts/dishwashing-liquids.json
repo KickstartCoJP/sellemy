@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "508f6d3fe02da44ae14ac9df3f6e7941cf82df4e5b43574d3f301b924f43f66b",
+  "generated_at": "2026-12-12T20:11:38.518310+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5cb2cc739c1b13d84c133ba8fa963997c432f368a16308ff6a2fff4c4d4385fe",
+  "member_binding_revision": 115,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "42f11ec0665ff4c63d443bcc0ab0245e81c37cd282de57e20356709977ec4431",
+  "public_asset": {
+    "bytes": 152126,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5cb2cc739c1b13d84c133ba8fa963997c432f368a16308ff6a2fff4c4d4385fe",
+    "public_sha256": "318b6ae6f829d6b8c37757b76ff12157fba14b50626ebea96aebadd38117455a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 93.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T00-31-17-01a26ae1-3fcc-7222-8c72-7c23993efeb7.jsonl",
+      "used_percent": 7.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 93.0,
+    "roll": 24,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T20:11:38.519516+00:00",
+  "summary": "家庭のキッチンで食器用洗剤を使って皿を洗う一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a26ae1-3fcc-7222-8c72-7c23993efeb7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 135296,
+    "input_tokens": 141145,
+    "output_tokens": 704,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 141849,
+    "uncached_input_tokens": 5849
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen sink routine editorial",
+  "visual_qa": {
+    "image_sha256": "5cb2cc739c1b13d84c133ba8fa963997c432f368a16308ff6a2fff4c4d4385fe",
+    "model": "gpt-6-sol",
+    "reason": "食器を洗う場面が記事の内容と一致し、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
