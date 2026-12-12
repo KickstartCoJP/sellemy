@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3f39cf6073b49b5367e1df947f63f358464eda8ea22918f5f54db84da708060a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20261,
+    "member_binding_revision": 4,
+    "output_tokens": 1097,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 99,
+    "reused_product_qa": true,
+    "session_id": "01a26c51-2802-7853-bd13-2bc680db6a36",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f062ef6b0bb8a2e2dc2799b6f748b785af4cf6c2da3149de4034eae1d9b355f0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "下村工業 日本製 ヴェルダン 三徳 包丁 165mm モリブデン バナジウム 鋼 食洗機 対応 OVD-11 新潟 燕三条製"
+          }
+        ],
+        "reason": "掲載タイトルで下村工業のヴェルダン三徳包丁 OVD-11と識別できる。資料には「刃渡り165mm」「重量:130g」とあり、定番の三徳包丁を探す読者に具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "貝印 KAI 関孫六 三徳 包丁 匠創 165mm 日本製 サビにくい オールステンレス 食洗機対応 お手入れ簡単 シルバー AB5156"
+          }
+        ],
+        "reason": "掲載タイトルで貝印の関孫六 匠創 AB5156と識別できる。資料に「オールステンレス一体成型」とあり、p1とは異なるシリーズ・構造の三徳包丁として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lightweight_165mm",
+            "quote": "サイズ:約48×293×17ｍｍ 刃渡り:約165ｍｍ 重量:約108g"
+          }
+        ],
+        "reason": "掲載タイトルで貝印の関孫六 わかたけ AB5420と識別できる。資料の「刃渡り:約165ｍｍ 重量:約108g」が、重さを確認して選ぶ切り口を直接支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lightweight_165mm",
+            "quote": "サイズ(約):6.8×1×30.5cm、刃渡り/16.5cm\n本体重量(約):120g"
+          }
+        ],
+        "reason": "掲載タイトルでティファールのフレッシュキッチン K13402と識別できる。資料の「刃渡り/16.5cm」「本体重量(約):120g」により、割り当てられた切り口で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wood_handle",
+            "quote": "素材・材質:刃体=ステンレス複合材(刃材:特殊ステンレス刃物鋼、合せ材:ステンレススチール)、口金・尻金=ステンレススチール、柄=積層強化木"
+          }
+        ],
+        "reason": "掲載タイトルで貝印の関孫六 ダマスカス AE5200と識別できる。資料に「柄=積層強化木」とあり、木製の柄で選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wood_handle",
+            "quote": "ハンドル部：積層強化木にステンレス象嵌"
+          }
+        ],
+        "reason": "掲載タイトルで和 NAGOMIの三徳包丁 NAGOMI-STと識別できる。資料に「ハンドル部：積層強化木にステンレス象嵌」とあり、木製の柄で選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも三徳包丁で、掲載タイトルに異なるブランド・シリーズ・型番などが示されている。各商品は割り当てられた紹介切り口に合い、掲載資料に基づいて個別に紹介できる。記事本文は未提出のため、記事固有の項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
