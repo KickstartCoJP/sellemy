@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a15abf3fab2ea0ca13c46c9a3ab8f1eba2c576a3e2f816eb4132fbf4606744be",
+  "generated_at": "2026-12-12T15:32:43.054219+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "098b2a86e68cba5b4325874c520ba2a89a06b188d26afca847c22a337228a1bd",
+  "member_binding_revision": 115,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "eb5fdd87da7ef5e239bd84fcca40a740aa2012d13c9e21fe70049085fc980ecd",
+  "public_asset": {
+    "bytes": 161924,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "098b2a86e68cba5b4325874c520ba2a89a06b188d26afca847c22a337228a1bd",
+    "public_sha256": "10eab8c3fd563cee1afbfd9ca423c07d85fa670e02086b116e90ac7942c368a6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T23-01-52-01a26a8f-6467-7993-84e0-ec1422c560ca.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T15:32:43.056654+00:00",
+  "summary": "手動の泡立て器でドレッシングを混ぜる家庭のキッチン場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a26ae1-3fcc-7222-8c72-7c23993efeb7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 73216,
+    "input_tokens": 80177,
+    "output_tokens": 1215,
+    "reasoning_output_tokens": 188,
+    "total_tokens": 81392,
+    "uncached_input_tokens": 6961
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "098b2a86e68cba5b4325874c520ba2a89a06b188d26afca847c22a337228a1bd",
+    "model": "gpt-6-sol",
+    "reason": "手動の泡立て器でボウルの中身を混ぜている場面。手指や道具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
