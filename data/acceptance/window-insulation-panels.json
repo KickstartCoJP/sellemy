@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "89289077f4a1da0134d441edb978d6a84ab54a4c9d708737a03a2f12b1468b48",
+  "metadata": {
+    "eval_count": 643,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6362,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "5128577993640f6dffc441ca320bd3c2f68d913cdd3869c30d3c3dd349fe5899",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct large-format standing board (200x90cm) fitting 'popular' axis. Verified by manufacturer source.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct joint-style adjustable height board fitting 'popular' axis. Verified by marketplace listing.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 55cm height board with U-shape capability fitting 'height_55_60' axis. Verified by manufacturer and marketplace.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 60cm height board (52cm standing) fitting 'height_55_60' axis. Verified by retailer source.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct reversible pattern board (wood/star) fitting 'appearance' axis. Verified by marketplace listing.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct white snow pattern board fitting 'appearance' axis. Verified by retailer source.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'window-insulation-panels'. Each product fits its assigned discovery axis (popular, height_55_60, appearance) based on verified listing titles and specifications. No duplicates, accessories, or irrelevant categories were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
