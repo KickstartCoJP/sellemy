@@ -1,0 +1,98 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2642534080f3cfc2b212ca55473652df5989574f3592e1c122cdf364a7a3a105",
+  "metadata": {
+    "cost_usd": 0.0,
+    "duration_api_ms": null,
+    "duration_ms": 103750,
+    "input_tokens": 8215,
+    "model": "qwen3.5:27b",
+    "output_tokens": 979,
+    "reused_product_qa": true,
+    "runtime": "ollama",
+    "session_persisted": false,
+    "total_tokens": 9194
+  },
+  "payload_sha256": "59fdbf70370712c8182777435e112b49220021bae22ab4aaea398409a701e9ca",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AROMATICA のローズマリースクラブは、受賞歴や成分（アンデス湖塩）の記載があり、「人気・定番」軸に適合。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "星野家の手作りマッサージ塩は、大容量かつ「ボディ・ヘッド・フェイス」の多用途性を明記しており、「人気・定番」軸に適合。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scalp_body",
+            "quote": "✨頭皮とボディに使える「1 本 2 役の 2WAY スクラブ」"
+          }
+        ],
+        "reason": "hiritu のスクラブは「1 本 2 役の 2WAY スクラブ」と明記されており、「頭皮と体の両方に使えるタイプ」軸に適合。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scalp_body",
+            "quote": "SAN. サン ヘッドスクラブ プリティフローラルの香り 360g 頭皮 ボディ 2WAY"
+          }
+        ],
+        "reason": "SAN. のヘッドスクラブは「頭皮 ボディ 2WAY」と明記されており、「頭皮と体の両方に使えるタイプ」軸に適合。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scalp_cleansing",
+            "quote": "1 本で頭皮クレンジング×シャンプー◎"
+          }
+        ],
+        "reason": "supplands のスクラブシャンプーは「1 本で頭皮クレンジング×シャンプー」と明記されており、「頭皮を洗う工程も兼ねるタイプ」軸に適合。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scalp_cleansing",
+            "quote": "W クレンズで落とす&洗う！2way ケアでヘアケアを一気に叶える"
+          }
+        ],
+        "reason": "ウルラブのヘッドスクラブは「W クレンズで落とす&洗う！2way ケア」と明記されており、「頭皮を洗う工程も兼ねるタイプ」軸に適合。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "6 つの商品はすべて「頭皮スクラブ」カテゴリに適合し、互いに異なるブランド・ASIN・商品名で識別可能です。各商品は割り当てられた比較軸（人気・定番、頭皮と体の両方に使えるタイプ、頭皮を洗う工程も兼ねるタイプ）に明確に該当しており、重複や無関係な商品（アクセサリー類など）は確認されませんでした。根拠情報として Amazon 掲載情報およびメーカーページが提供されており、各商品の特性（2WAY 機能、クレンジング兼シャンプー機能等）を裏付ける十分な記述が含まれています。",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

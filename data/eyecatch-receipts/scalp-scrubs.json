@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2642534080f3cfc2b212ca55473652df5989574f3592e1c122cdf364a7a3a105",
+  "generated_at": "2026-12-12T05:37:13.270133+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "766537b7406cc3cd34404906186df30c40a7ef300707f58784b2364febece24e",
+  "member_binding_revision": 107,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "59fdbf70370712c8182777435e112b49220021bae22ab4aaea398409a701e9ca",
+  "public_asset": {
+    "bytes": 142642,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "766537b7406cc3cd34404906186df30c40a7ef300707f58784b2364febece24e",
+    "public_sha256": "77a70d39ed58257e7c2ba19cdf27886121898f491b7b09280446842fbd5db88b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T14-10-05-01a268a8-891a-73c1-bedd-df2d72fa7343.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 4,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T05:37:13.272480+00:00",
+  "summary": "洗髪前に髪を分け、頭皮スクラブの使用を準備する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a268a8-891a-73c1-bedd-df2d72fa7343",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 121216,
+    "input_tokens": 126860,
+    "output_tokens": 892,
+    "reasoning_output_tokens": 44,
+    "total_tokens": 127752,
+    "uncached_input_tokens": 5644
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom haircare editorial",
+  "visual_qa": {
+    "image_sha256": "766537b7406cc3cd34404906186df30c40a7ef300707f58784b2364febece24e",
+    "model": "gpt-6-sol",
+    "reason": "頭皮に手を当て、スクラブを指に取る様子が見えます。明らかな手指の異常や形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
