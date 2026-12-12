@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f9847aa91159ef71d225711e17521f562085e7220ce6fb4952a49757258d5d27",
+  "generated_at": "2026-12-12T06:43:27.461125+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "32da072353eef5f5898ccf004cf578529c40b64f8b3af41b488b22e90e3097dc",
+  "member_binding_revision": 109,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c29e650cf470fb440fbef0b6483d2f578b5fbdc7bc983de150807945ff1137b9",
+  "public_asset": {
+    "bytes": 150394,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "32da072353eef5f5898ccf004cf578529c40b64f8b3af41b488b22e90e3097dc",
+    "public_sha256": "78c2c1268082a1d3f245faf5daab41d9718c29aa3b8b2cf7f66a29ae002bf42f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T14-46-10-01a268c9-9302-7751-99e6-5f9f72f88f78.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 61,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T06:43:27.462614+00:00",
+  "summary": "室内の物干しロープに洗濯物を掛ける生活場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a268fc-590d-7971-93bf-99b00e777e15",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 89088,
+    "input_tokens": 96210,
+    "output_tokens": 1553,
+    "reasoning_output_tokens": 189,
+    "total_tokens": 97763,
+    "uncached_input_tokens": 7122
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home lifestyle",
+  "visual_qa": {
+    "image_sha256": "32da072353eef5f5898ccf004cf578529c40b64f8b3af41b488b22e90e3097dc",
+    "model": "gpt-6-sol",
+    "reason": "室内の物干しロープに洗濯物を干す場面で、明らかな手足の異常や物の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

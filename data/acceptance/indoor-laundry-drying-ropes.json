@@ -1,0 +1,83 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f9847aa91159ef71d225711e17521f562085e7220ce6fb4952a49757258d5d27",
+  "metadata": {
+    "cost_usd": 0.0,
+    "duration_api_ms": null,
+    "duration_ms": 68387,
+    "input_tokens": 6160,
+    "model": "qwen3.5:27b",
+    "output_tokens": 790,
+    "reused_product_qa": true,
+    "runtime": "ollama",
+    "session_persisted": false,
+    "total_tokens": 6950
+  },
+  "payload_sha256": "c29e650cf470fb440fbef0b6483d2f578b5fbdc7bc983de150807945ff1137b9",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "固定式ロープとして「人気・定番」軸に適合。ASIN とタイトルから明確に識別可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "伸縮式ワイヤーとして「人気・定番」軸に適合。ASIN とタイトルから明確に識別可能。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "伸縮式ワイヤーとして「使わないときに巻き取れるタイプ」軸に適合。ASIN とタイトルから明確に識別可能。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "retractable",
+            "quote": "Pull Out Drying Lines can be adjusted to fit between two walls, up to 4.4 metres apart. Total drying length: 22 m."
+          }
+        ],
+        "reason": "壁付け引き出し式として「使わないときに巻き取れるタイプ」軸に適合。メーカー情報で機能（22m、壁間 4.4m）が裏付けられ、他商品と明確に区別される。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ゴム製ロープとして「持ち運べるロープタイプ」軸に適合。ASIN とタイトルから明確に識別可能。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "折りたたみハンガー付きロープとして「持ち運べるロープタイプ」軸に適合。ASIN とタイトルから明確に識別可能。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "6 つの商品は、それぞれ異なる機能（固定式・伸縮ワイヤー・壁付け引き出し式・携帯用）と形態を持ち、重複や無関係な商品（アクセサリー等）の混在は見られません。各商品は割り当てられた比較軸（人気・定番、巻き取りタイプ、持ち運びタイプ）に適合しており、ASIN とタイトルから明確に識別可能です。根拠情報の不足はありますが、これは企画棄却の理由にはなりません。",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
