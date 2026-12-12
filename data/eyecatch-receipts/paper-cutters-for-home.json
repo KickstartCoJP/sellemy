@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2e2336b9cd9f1e82c0f0b004f5a7746d101b5b4faa137113546f975995a16445",
+  "generated_at": "2026-12-12T11:01:05.353379+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "eceaf7011efc969e46b3fda012d30305d45017e891cf60eafefc270da8f0feda",
+  "member_binding_revision": 112,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "100b28fa75ac7bbb6496c3390b70b7540ba77d830b1bf1f6e1ba6544fdcfc4ec",
+  "public_asset": {
+    "bytes": 152086,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "eceaf7011efc969e46b3fda012d30305d45017e891cf60eafefc270da8f0feda",
+    "public_sha256": "d37c114fd548339b83a747fb83ccddad46f34ec875a65841655fb61ae7c72c7a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T18-57-36-01a269af-c511-7e30-a4c8-12c503422ff8.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 92,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T11:01:05.354752+00:00",
+  "summary": "自宅の机で紙をペーパーカッターに合わせる場面。PNG形式と1536×1024を確認済み。",
+  "thread_id": "01a269af-c511-7e30-a4c8-12c503422ff8",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 97920,
+    "input_tokens": 103405,
+    "output_tokens": 737,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 104142,
+    "uncached_input_tokens": 5485
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workspace editorial",
+  "visual_qa": {
+    "image_sha256": "eceaf7011efc969e46b3fda012d30305d45017e891cf60eafefc270da8f0feda",
+    "model": "gpt-6-sol",
+    "reason": "家庭用ペーパーカッターを使う場面が写っており、手や裁断機に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
