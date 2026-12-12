@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2d3261019f2415ffcbc6004d87c4dd1386e4f057335580d901baac96a8695b76",
+  "generated_at": "2026-12-12T05:35:03.817931+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "10040ed6ba54909c3c40de9017a7ca9c601486a90576e065198dad7c3adc19a8",
+  "member_binding_revision": 107,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a61c6905205f305f80e5bc06d9a04305b58d30612256ece0a7f2a1311d60c931",
+  "public_asset": {
+    "bytes": 93014,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "10040ed6ba54909c3c40de9017a7ca9c601486a90576e065198dad7c3adc19a8",
+    "public_sha256": "5bfe008ef72bed0d95074c4673ca8f6f887a7df23e80cc827816da89f26567f6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T14-10-05-01a268a8-891a-73c1-bedd-df2d72fa7343.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 60,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T05:35:03.819959+00:00",
+  "summary": "浴室でクリームの表示を確認する使用前の場面。付属のヘラと使用を考える部位が分かり、PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a268a8-891a-73c1-bedd-df2d72fa7343",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 102912,
+    "input_tokens": 108336,
+    "output_tokens": 882,
+    "reasoning_output_tokens": 34,
+    "total_tokens": 109218,
+    "uncached_input_tokens": 5424
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom skincare editorial",
+  "visual_qa": {
+    "image_sha256": "10040ed6ba54909c3c40de9017a7ca9c601486a90576e065198dad7c3adc19a8",
+    "model": "gpt-6-sol",
+    "reason": "浴室でクリームのチューブを確認しながら脚をケアする場面で、明らかな手足の異常や物体の破綻は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
