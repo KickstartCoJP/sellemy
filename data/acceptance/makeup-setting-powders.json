@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "69da4e69a28efa9a716dfeb4f0bea6639f5e9fd62bfdf4e20556a4e7bbf447a1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20190,
+    "member_binding_revision": 4,
+    "output_tokens": 1058,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 194,
+    "reused_product_qa": true,
+    "session_id": "01a26934-bcc6-7171-91e2-330d5486649c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6a9a86e58f762fb163927180c8d6a6685218aa1b9f218e1d66a0c5fb3051cc57",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「キャンメイク マシュマロフィニッシュパウダーMO マットオークル 10g」で商品を識別できる。人気・定番グループに割り当てられたフェイスパウダーとして紹介可能。出典：https://www.amazon.co.jp/dp/B005MVFRXM",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルと商品情報の「ノーセバム ミネラルパウダー N」から識別できる。p1とはブランド・商品系列が異なり、人気・定番グループで紹介可能。掲載文中の効果表現は性能の証明として扱わない。出典：https://www.amazon.co.jp/dp/B0C851WQFJ",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "loose_powder",
+            "quote": "商品の形状 ルース"
+          }
+        ],
+        "reason": "掲載タイトル「KATE(ケイト)フェイスパウダーZ オイルブロック」と商品情報「商品の形状 ルース」が、商品識別と担当グループへの適合を支える。出典：https://www.amazon.co.jp/dp/B0B3DYZLS7",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "loose_powder",
+            "quote": "商品の形状 ルース"
+          }
+        ],
+        "reason": "掲載タイトル「Chacott(チャコット) フィニッシングパウダー マット カラー：763 クリア」と商品情報「商品の形状 ルース」が、商品識別と担当グループへの適合を支える。出典：https://www.amazon.co.jp/dp/B092MGXF47",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pressed_powder",
+            "quote": "商品の形状 プレスト"
+          }
+        ],
+        "reason": "掲載タイトルでPERFECT DIARYのブルーのプレストパウダーとして識別でき、商品情報も「商品の形状 プレスト」と記載する。タイトルの3gと商品情報の重量10gは一致しないため、容量は未確認として扱う。出典：https://www.amazon.co.jp/dp/B0F6MJRTQT",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pressed_powder",
+            "quote": "商品の形状 プレスト"
+          }
+        ],
+        "reason": "掲載タイトル「Funny Elves ソフトマットプレストパウダー … NU20 7g」と商品情報「商品の形状 プレスト」が、p5とは異なる商品の識別と担当グループへの適合を支える。掲載文中の持続時間などの性能表現は検証済みの事実として扱わない。出典：https://www.amazon.co.jp/dp/B07CVFXW95",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルと取得済みの商品情報から、それぞれ異なるフェイスパウダーとして識別できる。各商品は指定された紹介グループに適合し、確認できる事実に基づいて個別に紹介できる。記事本文は未提出のため、本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
