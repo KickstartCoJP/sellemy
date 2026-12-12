@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fa1dd5a330896c7c6724e88fec5896fcd62867a03fa9c26d52aaf28a0edca2fd",
+  "metadata": {
+    "eval_count": 1042,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6064,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "67aa9487d2f4e8d4e12e0eb02284d3691aadbbbaa26927364a99501cd455a339",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "受信ではイヤホンジャックのないスマートフォンで有線イヤホンを使って音楽を聞くことができる。スイッチで送信・受信の切り替えができます。"
+          }
+        ],
+        "reason": "サンワサプライ MM-BTAD6 is a valid Bluetooth receiver with a switch for TX/RX modes, fitting the 'popular' axis. Evidence confirms its function to use wired earphones with smartphones.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "3.5mm headphone out\n4.4mm balanced headphone out"
+          }
+        ],
+        "reason": "FIIO BTR17 is a high-quality receiver with both 3.5mm and 4.4mm outputs, fitting the 'popular' axis for users needing balanced connections. Evidence confirms its dual output capabilities.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable_earphones",
+            "quote": "小型＆ポータブル\n本製品は受信機能のみで、送信機能はありません。"
+          }
+        ],
+        "reason": "Uandear is a compact receiver-only device with volume buttons, fitting the 'portable_earphones' axis. Evidence confirms its small size and receive-only function.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable_earphones",
+            "quote": "ポータブルなデザイン\n2つの携帯電話を同時に接続できます。"
+          }
+        ],
+        "reason": "Bluebyte is a receiver with large control buttons and dual device connection, fitting the 'portable_earphones' axis. Evidence confirms its portability and multi-device support.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "headphones_home_audio",
+            "quote": "Bluetooth機能のないカーオーディオ、スピーカーやコンポ等とスマホやタブレットをワイヤレス接続可能"
+          }
+        ],
+        "reason": "Lavodio is a receiver suitable for wired headphones and home audio systems like stereos, fitting the 'headphones_home_audio' axis. Evidence confirms its compatibility with car audio and speakers.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "headphones_home_audio",
+            "quote": "【ダブルAUX出力ポート】\n2つのAUX出力ポートに加え、3.5mm AUXケーブル2本とRCAケーブル1本が同梱されています。"
+          }
+        ],
+        "reason": "SONRU is a receiver with dual AUX outputs and included RCA cables, fitting the 'headphones_home_audio' axis for connecting to home stereos. Evidence confirms its dual output ports and cable inclusion.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct Bluetooth audio receivers appropriate for the topic 'Bluetooth Audio Receivers for Wired Earphones'. They are correctly grouped into the three specified axes (Popular, Portable/Small, Headphones/Home Audio) with valid evidence supporting their identity and intended use. No duplicates, accessories, or irrelevant items were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
