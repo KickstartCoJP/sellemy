@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "80996c51c4f340612de842df9cbd0eb9e12a0ee6b1644bc860e86203cc9d2986",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19794,
+    "member_binding_revision": 4,
+    "output_tokens": 1292,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 384,
+    "reused_product_qa": true,
+    "session_id": "01a2691d-d2c3-74c2-b5cc-417d0f0c27e8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "90c764a33966b5a8f899e761343e4dbdddccae765fbe7c0f69e5a644238d9212",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「Amazon Basics Dynamic Sound Speakers, USB Connection, PC, Computer, Silver, 1 Set」はPC用スピーカーを示す。評価4.1、レビュー80,902件という候補データが「人気・定番」の紹介を支える。USBが音声入力か給電かは未確認。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「LOGICOOL Stereo Speaker Z120BW」で製品を識別できる。評価4.1、レビュー15,672件という候補データが「人気・定番」の紹介を支える。接続仕様は未確認。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_audio",
+            "quote": "USBオーディオ再生と電源供給が1本のケーブルを接続するだけで実現"
+          }
+        ],
+        "reason": "Creative Pebble V3として識別でき、掲載資料はUSB音声再生に対応すると明記している。p5のPebbleとは接続方式と世代を区別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_audio",
+            "quote": "Bluetooth 5.3、USBオーディオ、3.5mm AUX入力経由で簡単に接続できます"
+          }
+        ],
+        "reason": "コントロールポッド付きのAmazonベーシック製PCスピーカーとして識別でき、掲載資料にUSBオーディオ入力が明記されている。p1との同一本体を示す証拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aux_usb_power",
+            "quote": "音声入力用アナログケーブル：3.5mmピンプラグケーブルをパソコンのAUXやラインアウト端子、またはヘッドホン出力端子に接続します。２）電源用USBケーブル：パソコンのUSB端子に接続、またはUSB-AタイプのACアダプタに接続します。"
+          }
+        ],
+        "reason": "Creative Pebbleとして識別でき、掲載資料は3.5mm端子で音声を入力し、USBケーブルを給電のみに使うと明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aux_usb_power",
+            "quote": "3.5mmAUXケーブル (130 cm) 、USB Type-A給電ケーブル (130 cm )"
+          }
+        ],
+        "reason": "FUNLOGY Speakerとして識別でき、掲載資料に3.5mm音声入力用ケーブルとUSB給電ケーブルが明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも有線接続で使えるPCスピーカーとして紹介でき、指定された各グループに2件ずつ収まる。p1・p2は掲載名と評価件数から「人気・定番」の候補として紹介可能。p3・p4にはUSBオーディオ、p5・p6には3.5mm音声入力とUSB給電の記載がある。p3とp5はPebbleの異なる接続方式のモデルであり、p1とp4にも同一本体と断定できる根拠はない。記事本文は未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

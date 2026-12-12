@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "80996c51c4f340612de842df9cbd0eb9e12a0ee6b1644bc860e86203cc9d2986",
+  "generated_at": "2026-12-12T09:27:51.192565+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "68a02767fe15b2b1e6f34dddf9cfca3732acaee2bb949324e1eb658a0fd4860a",
+  "member_binding_revision": 111,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "90c764a33966b5a8f899e761343e4dbdddccae765fbe7c0f69e5a644238d9212",
+  "public_asset": {
+    "bytes": 113478,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "68a02767fe15b2b1e6f34dddf9cfca3732acaee2bb949324e1eb658a0fd4860a",
+    "public_sha256": "d0af46a74ea62031e84a7ff866afe60e5a9068b460a9fe0713cbb45f752ee387",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T17-31-42-01a26961-1ece-7901-8d0b-02e5911374fb.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 64,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T09:27:51.193929+00:00",
+  "summary": "有線スピーカーとパソコンの接続を整えるデスクの場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a26961-1ece-7901-8d0b-02e5911374fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 127104,
+    "input_tokens": 132701,
+    "output_tokens": 715,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 133416,
+    "uncached_input_tokens": 5597
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "desk connection editorial",
+  "visual_qa": {
+    "image_sha256": "68a02767fe15b2b1e6f34dddf9cfca3732acaee2bb949324e1eb658a0fd4860a",
+    "model": "gpt-6-sol",
+    "reason": "ノートパソコンに有線スピーカーが接続された場面で、手や機器に明らかな視覚的欠陥は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
