@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d0d65be975d2103a2b92eda09a9f8df14f2ad0d3436b3398cfc8c5991ef00b8a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18071,
+    "member_binding_revision": 4,
+    "output_tokens": 1154,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 286,
+    "reused_product_qa": true,
+    "session_id": "01a268ac-1097-7853-9a8c-8d6e5ac45903",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e3b2fa77161bd94249ba262d987e8cd69c86a4838ac1da07a2acf198eebcb78c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「チャスティ マスカラコームメタルN MP」から、対象のまつげ用コームとして紹介できる。評価4.3、レビュー1333件という候補データも「人気・定番」の選定を支える。追加仕様は未確認。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報は、ステンレス製コームと樹脂製コーム・スクリューブラシの2点セットと明記する。まつげを整える道具として紹介でき、評価4.2、レビュー454件という候補データがある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "comb_type",
+            "quote": "EIGSHOW アイブロウコーム ステンレスまつげセパレーター 眉毛グルーミング分離マスカラ(E860)"
+          }
+        ],
+        "reason": "掲載タイトル「EIGSHOW アイブロウコーム ステンレスまつげセパレーター 眉毛グルーミング分離マスカラ(E860)」から、コーム型のまつげ用器具と識別できる。追加仕様は未確認。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "comb_type",
+            "quote": "shu uemura Synthetic Eyebrow Brush Eyelash Comb Genuine Product"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトル「shu uemura Synthetic Eyebrow Brush Eyelash Comb Genuine Product」は、まつげ用コームを含む器具であることを示す。コーム型グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_type",
+            "quote": "Annhua スクリューブラシ 使い捨て まつ毛ブラシ 100本セット"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトルは「Annhua スクリューブラシ 使い捨て まつ毛ブラシ 100本セット」と明記する。ブラシ型グループに適合し、使い捨てのセットという用途を紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_type",
+            "quote": "Shu Uemura Mascara Brush, Genuine Product"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトル「Shu Uemura Mascara Brush, Genuine Product」から、マスカラ用ブラシとして識別でき、ブラシ型グループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルとASINから、それぞれまつげ用コーム、ブラシ、またはそのセットとして識別でき、担当グループに適合する。p4の「Synthetic Eyebrow Brush Eyelash Comb」とp6の「Mascara Brush」は掲載タイトル上で異なる器具を示しており、同一品とする積極的な根拠はない。未取得の任意仕様は未確認のまま扱えば、各商品を簡潔に紹介できる。記事本文がないため、記事固有の項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

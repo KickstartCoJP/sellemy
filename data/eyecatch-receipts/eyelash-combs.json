@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d0d65be975d2103a2b92eda09a9f8df14f2ad0d3436b3398cfc8c5991ef00b8a",
+  "generated_at": "2026-12-12T08:45:32.549679+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5e36283961f3b0736abf7bd93164f3ea43b55b4a0601887e8855a68f9225ff8b",
+  "member_binding_revision": 111,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e3b2fa77161bd94249ba262d987e8cd69c86a4838ac1da07a2acf198eebcb78c",
+  "public_asset": {
+    "bytes": 106044,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5e36283961f3b0736abf7bd93164f3ea43b55b4a0601887e8855a68f9225ff8b",
+    "public_sha256": "997d03f883483bab92a06475ab33bb0be78614f30b29075e1ff7e9f33b2c8d04",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T17-31-42-01a26961-1ece-7901-8d0b-02e5911374fb.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 19,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T08:45:32.551864+00:00",
+  "summary": "鏡の前でまつげコームを使う場面に、ブラシ型を添えた画像。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a26961-1ece-7901-8d0b-02e5911374fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 73472,
+    "input_tokens": 78901,
+    "output_tokens": 740,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 79641,
+    "uncached_input_tokens": 5429
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "5e36283961f3b0736abf7bd93164f3ea43b55b4a0601887e8855a68f9225ff8b",
+    "model": "gpt-6-sol",
+    "reason": "鏡を見ながらまつげにコームを当てている場面で、手や指、道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
