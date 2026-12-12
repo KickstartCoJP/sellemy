@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d1662f0b312fdd413962e3fc1e4347b1835cff55dc75a966f9aebd744bdcd15c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19443,
+    "member_binding_revision": 4,
+    "output_tokens": 1194,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 361,
+    "reused_product_qa": true,
+    "session_id": "01a259af-4428-78e2-acda-9980059d0d48",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5044a1de39fcd3b347e097e6ddfed219a66b8b5034d9860e0eb8c07ec5a7e29b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでタニタ KD-187 WHという計量器を識別でき、1g単位・最大1kgという記載からコーヒー豆の計量用途に合う。掲載時のレビュー件数は20412件。詳細資料はなく、タイトルにない機能は未確認。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「Manufacturer Model Number: VSTN-2000B」とあり、HARIOのドリップスケールとして識別できる。掲載時のレビュー件数は2429件。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "simultaneous_timer",
+            "quote": "It can simultaneously perform timer and weight measurements"
+          }
+        ],
+        "reason": "エレコム HCS-KS04BKとして識別できる。商品掲載資料に重量とタイマーの同時計測が明記され、担当する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "simultaneous_timer",
+            "quote": "Simultaneously measures the amount of water poured and extraction time"
+          }
+        ],
+        "reason": "タニタ KC-2G01-BKとして識別でき、p1のKD-187 WHとは型番と掲載された用途・機能が異なる。商品掲載資料に注湯量と抽出時間の同時計測が明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_portable",
+            "quote": "超小型キッチン量り 充電式 3モード切替 エスプレッソ用 収納ケース&シリコンパッド付属"
+          }
+        ],
+        "reason": "WACACO Exagram Proとして識別できる。商品掲載タイトルに「超小型キッチン量り」「収納ケース&シリコンパッド付属」とあり、持ち運びを重視する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_portable",
+            "quote": "L4.8\"*W2.76\"*H0.79\"(122mm*70mm*20mm)"
+          },
+          {
+            "axis_id": "compact_portable",
+            "quote": "Due to its smartphone-like size, it is very convenient to carry around"
+          }
+        ],
+        "reason": "watchgetのポケットデジタルスケールとして識別できる。商品掲載資料に寸法と携帯用途が記載され、持ち運びを重視する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はコーヒーの計量に使えるスケールとして識別でき、異なる型番・商品名が示されている。人気・定番の2件には掲載時のレビュー件数があり、残る4件には担当する切り口を示す商品掲載文言がある。6件とも個別に紹介できる。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
