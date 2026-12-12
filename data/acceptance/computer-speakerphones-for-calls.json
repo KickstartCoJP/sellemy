@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ccf262ffc4959d7e32d7b74efb5535d5184bbfb1c2b6259681297d6b5d105f56",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20695,
+    "member_binding_revision": 4,
+    "output_tokens": 904,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 136,
+    "reused_product_qa": true,
+    "session_id": "01a2690b-708f-7651-be6b-525b97c90743",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "eebc80601d9f49e6a72a26aac7de2f41fdbc23a5849a7d61101bcbd6902e4f55",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名が「Jabra SPEAK510 MS」と特定し、掲載文に「小規模会議に最適なBluetooth搭載スピーカーホン」「PCにUSBケーブルを接続」とある。定番の通話用候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名が「Anker PowerConf」「会議用マイクスピーカー」と特定し、掲載文に「Bluetoothによるワイヤレス接続と付属のUSB-C & USB-Aケーブルでの有線接続に対応」とある。定番の通話用候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c",
+            "quote": "USB Type-A とUSB Type-C両方のケーブルが付属しており、幅広い機器で使用可能です。"
+          }
+        ],
+        "reason": "掲載名が「AT-CSP1 スピーカーフォン」と特定し、USB接続による通話用として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c",
+            "quote": "USB CとUSB Aの両方のコネクターに1本のケーブルで接続可能。"
+          }
+        ],
+        "reason": "掲載名が「Jabra Speak2 40 スピーカーフォン」と特定し、SPEAK510 MSとは異なる製品名で識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aux_connection",
+            "quote": "接続技術 AUX, Bluetooth, USB"
+          }
+        ],
+        "reason": "掲載名が「EMEET Luna スピーカーフォン」と特定し、会議用の接続方法を軸に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aux_connection",
+            "quote": "Ｍ3 マイク スピーカーはBluetoothだけではなく、USB-C/USB-A/AUX接続も対応でき"
+          }
+        ],
+        "reason": "掲載名が「EMEET M3 会議用マイクスピーカー」と特定し、Lunaとは異なるモデル名で識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも通話用スピーカーフォンとして識別でき、各掲載情報から担当グループへの適合と簡潔な紹介が成立する。Jabra SPEAK510 MSとSpeak2 40、EMEET LunaとM3はそれぞれ異なる製品名で示されており、同一本体の色・包装違いを示す証拠はない。記事は未提出のため、記事本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
