@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a685ef7cbd47441637d73cbef1c85d32195ddc780311ea1f9bb613ceb54089f1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18145,
+    "member_binding_revision": 4,
+    "output_tokens": 1221,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 148,
+    "reused_product_qa": true,
+    "session_id": "01a268b9-361f-7c22-9a6d-f115d1cc5124",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "37d8ee0eda883bb636c7105948d9fa4dd3d05b953af995cf5e9b4b70e291b06f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "NILE 育毛剤 男性用 スカルプヘアローション 医薬部外品"
+          }
+        ],
+        "reason": "掲載タイトル「NILE 育毛剤 男性用 スカルプヘアローション 医薬部外品」から、男性用の頭皮向け育毛ローションとして紹介できる。人気・定番の切り口には、提示されたレビュー件数も利用できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "NILE 頭皮保湿ローション フケ かゆみ 乾燥"
+          }
+        ],
+        "reason": "掲載タイトル「NILE 頭皮保湿ローション フケ かゆみ 乾燥」から、頭皮の乾燥が気になる読者向けの保湿ローションとして紹介できる。p1と同一商品であることを示す資料はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cooling_medicated",
+            "quote": "サクセス 【Amazon.co.jp限定】約1.8倍 薬用育毛トニック エクストラクール 無香料 325g"
+          }
+        ],
+        "reason": "検証済みの掲載情報に「薬用育毛トニック エクストラクール 無香料 325g」とあり、清涼感を重視する薬用育毛トニックの切り口に合う。性能に関する宣伝文句は実証済みの効果として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cooling_medicated",
+            "quote": "インセント薬用育毛トニック プレミアムクール(無香料) 【医薬部外品】 260g×2本"
+          }
+        ],
+        "reason": "検証済みの掲載情報に「薬用育毛トニック プレミアムクール(無香料) 【医薬部外品】」とあり、指定の切り口に合う。260g×2本というセット数を独立した2商品とは数えていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rosemary_scent",
+            "quote": "AROMATICA Scalp Refreshing Hair Tonic Rosemary Root Enhancer 100ml – Scalp Care, Scalp, Hair, Dandruff, Dryness, Keratin, Sulfate-Free, Non-Silicone, Paraben-Free"
+          }
+        ],
+        "reason": "検証済みの掲載情報に「AROMATICA Scalp Refreshing Hair Tonic Rosemary Root Enhancer 100ml」および「Scent Rosemary」とあり、ローズマリーの表示で選ぶ頭皮ケアの切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rosemary_scent",
+            "quote": "【公式】WELEDA(ヴェレダ) オーガニック ヘアトニック 100mL スカルプケア 頭皮マッサージ 爽快 ローズマリーの香り"
+          }
+        ],
+        "reason": "掲載タイトル「WELEDA(ヴェレダ) オーガニック ヘアトニック 100mL スカルプケア 頭皮マッサージ 爽快 ローズマリーの香り」から、ローズマリーの香りで選ぶ頭皮ケア製品として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件の掲載タイトルは、育毛剤、頭皮保湿ローション、薬用育毛トニック、ローズマリーを表示する頭皮ケア製品として、それぞれの紹介切り口に沿う。p1とp2は同じNILEブランドだが、掲載タイトルが異なる用途の製品を示しており、同一商品の色・容量・セット違いと判断する根拠はない。確認できない任意仕様は記事中の事実として扱わない。記事は未提出のため、記事専用項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
