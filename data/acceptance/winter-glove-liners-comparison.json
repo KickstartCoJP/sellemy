@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1a04aac38e12cdc0788bfe37671b229ac05d3a02fa28ee4816d87b9a9af10ee7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17891,
+    "member_binding_revision": 4,
+    "output_tokens": 1078,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 274,
+    "reused_product_qa": true,
+    "session_id": "01a268ef-4288-7783-8364-c857cb2630fb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d6b6b83639d3ef960d0d8668891239b4dbb9645fcb49978d93b1ca10bc359794",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「Ace AG795 Inner Gloves, 5 Pairs (Pack of 10), Mesh Type」。商品説明にも手袋の下で使う用途があり、メッシュ型のインナー手袋として紹介できる。冬の保温性能は確認されていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「インナー NPU132 ノンコートタイプ」から商品とインナー用途を識別できる。ポリエステル製・洗濯可という掲載情報の範囲で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cotton",
+            "quote": "Otafuku Glove G-578 Cotton Smooth Gloves, Wrist Jersey, 100% Cotton, Left and Right"
+          }
+        ],
+        "reason": "掲載タイトルに「G-578」「100% Cotton」とあり、綿素材の手袋として識別できる。冬用手袋の下に着ける綿素材の候補として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cotton",
+            "quote": "おたふく手袋 ハンドガード[下履き手袋 綿100% 日本製 13ゲージ]"
+          }
+        ],
+        "reason": "掲載タイトルに「下履き手袋 綿100% 日本製 13ゲージ」とあり、下履き用途と綿素材の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_knit",
+            "quote": "The gloves are a thin 13 gauge type"
+          }
+        ],
+        "reason": "掲載タイトルは「A-219 M」「100% Nylon, 13 Gauge」と商品を識別し、取得済みの商品説明は薄手の13ゲージ型で革手袋の下に使う用途を示す。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_knit",
+            "quote": "18 Gauge Seamless Knit Gloves: Thin and fits well on your hand, so you can use it as regular gloves or inner gloves"
+          }
+        ],
+        "reason": "掲載タイトルは「B0620 EX Fit Gloves」と商品を識別し、取得済みの商品説明は18ゲージの薄手編み地とインナー手袋としての用途を示す。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルからそれぞれ識別でき、冬用手袋の下に着けるインナーを探す企画に適合する。各商品の紹介切り口には、掲載タイトルまたは取得済みの商品説明による根拠がある。p3とp5は同じメーカーだが、掲載タイトル上はG-578の綿100%手袋とA-219のナイロン100%手袋であり、同一商品の色・包装違いを示す証拠はない。記事本文がないため文章に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
