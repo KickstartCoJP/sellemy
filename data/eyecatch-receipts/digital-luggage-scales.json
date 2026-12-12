@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d3db3f44e1ec8296a140beb21adbf50b1ace0401a10e1ae5af8af17431e98f67",
+  "generated_at": "2026-12-12T06:10:26.948462+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "99368e3500f1beb9ec798bfde8b499bbfcdf51e0a876ebc262a4beef0363278d",
+  "member_binding_revision": 108,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8ee0e0e12228f00de999d504e7d9b04d7303e4fd1334e896334adfba047a202f",
+  "public_asset": {
+    "bytes": 121950,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "99368e3500f1beb9ec798bfde8b499bbfcdf51e0a876ebc262a4beef0363278d",
+    "public_sha256": "28046edf0860b8611c9bf9072e6743e1b98163dd502217b8edb136ec5788ed1e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T14-46-10-01a268c9-9302-7751-99e6-5f9f72f88f78.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T06:10:26.950004+00:00",
+  "summary": "旅行前にデジタルはかりでスーツケースを量る玄関の場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a268c9-9302-7751-99e6-5f9f72f88f78",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 130688,
+    "input_tokens": 136492,
+    "output_tokens": 718,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 137210,
+    "uncached_input_tokens": 5804
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "travel_preparation_lifestyle",
+  "visual_qa": {
+    "image_sha256": "99368e3500f1beb9ec798bfde8b499bbfcdf51e0a876ebc262a4beef0363278d",
+    "model": "gpt-6-sol",
+    "reason": "手でデジタルはかりを持ち、スーツケースの重さを量っている場面で、明らかな人体や物体の破綻は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
