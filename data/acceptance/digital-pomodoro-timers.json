@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d7d40f9aea16d45ceaadd1310ccdc515720d835b014c3f86b36ea58f394b8732",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19914,
+    "member_binding_revision": 4,
+    "output_tokens": 1043,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 159,
+    "reused_product_qa": true,
+    "session_id": "01a268e3-24b3-7050-a001-7bec739ba982",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6fd55127c90e64f703d617ead6bf00dee24cc5b76ade8332310a6a0044f25193",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「タニタ」「でか見えタイマー TD-384 WH」から商品を識別できる。「大画面」「マグネット スタンド付き」という掲載情報に基づき、定番のタイマーを探す読者へ簡潔に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの掲載情報は「TempPro キッチンタイマー デジタル 時計付き バックライト 大画面」と記載し、p1とは別の商品として識別できる。時計機能や画面表示を紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flip_preset",
+            "quote": "Simply turn the desired time side (5, 25, 30, 60 minutes) facing up, and the corresponding countdown starts"
+          }
+        ],
+        "reason": "確認済みの掲載情報はCubeBについて「Simply turn the desired time side (5, 25, 30, 60 minutes) facing up」と記載し、転がして時間を選ぶグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flip_preset",
+            "quote": "The Ticktime Max offers 7 types of preset countdown times (3/5/10/15/30/45/60 minutes) with a simple flip."
+          }
+        ],
+        "reason": "確認済みの掲載情報はTicktime Maxについて、向きを変えて選ぶ7種類の設定時間を記載している。CubeBとは商品名と記載された設定時間が異なり、このグループで個別に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "visual_remaining",
+            "quote": "キングジム 残り時間が一目でわかる「ビジュアルバータイマー プラス」 カラー バックライト 黒 VBT20-BK"
+          }
+        ],
+        "reason": "掲載タイトルの「キングジム」「ビジュアルバータイマー プラス」「VBT20-BK」から商品を識別できる。「残り時間が一目でわかる」という掲載情報が、視覚的に残り時間を見るグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "visual_remaining",
+            "quote": "mooas タイムループ デジタル 無騒音タイマー、ポモドーロ設定可能、カラ―タイマーリング、充電式 (ブラック/ホワイト)"
+          }
+        ],
+        "reason": "掲載タイトルの「mooas タイムループ」と「カラ―タイマーリング」から商品を識別できる。リングで時間を見る商品として、このグループで簡潔に紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもデジタルタイマーとしてテーマに適合し、商品名と掲載情報から個別に識別できる。各商品は指定された紹介グループに沿って紹介できる。p3とp4は同じブランドだが、CubeBとMAXという異なる商品名に加え、掲載された設定時間も異なり、同一本体と判断する積極的根拠はない。記事本文は未提出のため、本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
