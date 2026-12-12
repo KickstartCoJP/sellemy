@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ea81603757f14077bbba76463ce9a77ebc67271777ceb88e1b3e35d70d550fb5",
+  "metadata": {
+    "eval_count": 851,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7546,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "ff42ffb50b67e9d0f20ea03488164bde8e8daa148d982a94569f88c2cccb861a",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "MR.SIGA クリーニングクロス (B07HRCDDL1) は、4色×3枚の計12枚入りという明確なセット構成を持ち、'popular'軸に適合します。ASINと商品名から他商品との重複は確認されません。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "アズマ工業 窓・網戸クロス WD584 (B0FP4TYF76) は、表裏で繊維が異なる（ブラシ側とガラス拭き側）という明確な機能的特徴を持ち、'popular'軸に適合します。他商品との重複は確認されません。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "MR.SIGA ガラス用ウルトラファインマイクロファイバークロス (B07HRD6JKK) は、ガラス・鏡・食器向けに特化した商品であり、'glass_cloths'軸に適合します。p1とはサイズと用途が異なり、別商品です。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "TEIJIN ガラスダスター Mサイズ (B002UNCI50) は、長方形の形状とガラス・鏡向けという明確な用途を持ち、'glass_cloths'軸に適合します。他商品との重複は確認されません。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazonベーシック クリーニングクロス (B009FUF6DM) は、24枚入りの多目的セットであり、'multipurpose_multipacks'軸に適合します。他商品との重複は確認されません。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "HOMEXCEL マイクロファイバークロス (B098D79MQB) は、12枚入りの多目的セットであり、'multipurpose_multipacks'軸に適合します。他商品との重複は確認されません。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'window-cleaning-cloths'. Each product fits its assigned comparison axis (popular, glass_cloths, multipurpose_multipacks) based on verified listing titles and specifications. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
