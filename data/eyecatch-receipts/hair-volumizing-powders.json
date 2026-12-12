@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "304651a611f49451f33b81ce524c50864c69f351b0ca44d81320bf47e5ebb0a4",
+  "generated_at": "2026-12-12T13:35:06.061155+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ef9db2bb8d2d81ca9dd2a6b7c0424bc5365e9236e52ca9128c4e045e7c8dc5b0",
+  "member_binding_revision": 113,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c71b94dbc9c0e893a6248994c50cb16deaa3859e986dc13ffcb6d6a6f3fdc155",
+  "public_asset": {
+    "bytes": 113096,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ef9db2bb8d2d81ca9dd2a6b7c0424bc5365e9236e52ca9128c4e045e7c8dc5b0",
+    "public_sha256": "b23c16dac4bfc07cf88be1dad71f265ce23e6980f6d8d3d2c033fb0381dfd267",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T21-42-01-01a26a46-4bad-7583-89e2-7cea6622b52c.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 82,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T13:35:06.064157+00:00",
+  "summary": "A person applies hair powder at the part line beside a vanity mirror. Verified PNG, 1536x1024.",
+  "thread_id": "01a26a46-4bad-7583-89e2-7cea6622b52c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 135168,
+    "input_tokens": 141033,
+    "output_tokens": 793,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 141826,
+    "uncached_input_tokens": 5865
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity grooming editorial",
+  "visual_qa": {
+    "image_sha256": "ef9db2bb8d2d81ca9dd2a6b7c0424bc5365e9236e52ca9128c4e045e7c8dc5b0",
+    "model": "gpt-6-sol",
+    "reason": "髪の根元にパウダー用パフを当てており、見えている手指や腕に明らかな形状の異常はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
