@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "841cad2b15f80ce36aa9e5c47cc9a9f601251ae2c04156447fee9807bc3bf4a9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21809,
+    "member_binding_revision": 4,
+    "output_tokens": 1110,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 107,
+    "reused_product_qa": true,
+    "session_id": "01a26a3e-c9be-7900-99da-4783b1e484e1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ef3ff9d8d01bfc3b7a0869f0cc088a111829b2b8bdf7caf7d9e9d44bb147384c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ブランド MR.SIGA\n材質 セルロース"
+          }
+        ],
+        "reason": "掲載文に「青色のスクラブ層と水色のセルローススポンジ層で構成」とあり、両面を使う食器洗い用スポンジとして紹介できる。人気・定番という切り口には提示されたレビュー件数も手掛かりになるが、売上順位は断定できない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "サンサンスポンジ 4個セット キッチンスポンジ 食器洗い"
+          }
+        ],
+        "reason": "掲載文に「サンサンスポンジ 4個セット キッチンスポンジ 食器洗い」とあり、食器洗い用の商品として識別できる。提示されたレビュー件数は人気・定番の切り口を支える手掛かりになるが、商品名中の「一番売れてる」は実績の証明として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shaped_for_reaching_edges",
+            "quote": "折り曲げればお皿のフチまでらくらく洗えます。コップの底も洗いやすい長めの形です。"
+          }
+        ],
+        "reason": "おさかな形の食器洗い用スポンジで、掲載文に皿のふちやコップの底を洗う用途が明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shaped_for_reaching_edges",
+            "quote": "リーフ型スポンジの角で、洗いにくい容器のスミやグラスの底の汚れがキレイすっきり落とせます。"
+          }
+        ],
+        "reason": "リーフ型の食器洗い用スポンジで、掲載文に形の角を容器のすみやグラスの底に使う用途が明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "net_covered",
+            "quote": "2種類のネットが油汚れを拭き取り、こびりつき汚れをかき取るハイブリッドネットスポンジ。"
+          }
+        ],
+        "reason": "掲載文で「ハイブリッド ネット スポンジ」と識別され、2種類のネットを備えた食器洗い用として紹介できる。汚れ落ちや傷つきにくさの性能を断定するには、この宣伝文句だけに依拠しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "net_covered",
+            "quote": "ウレタンスポンジを包んだネットスポンジ"
+          }
+        ],
+        "reason": "掲載文で「泡立ちゆたか ネット スポンジ」と識別され、ウレタンスポンジをネットで包んだ食器洗い用として紹介できる。泡立ちなどの性能を断定するには、この宣伝文句だけに依拠しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも食器洗い用スポンジで、掲載文に示された構造や形から割当先に適合する。p5とp6は同じブランドのネットスポンジだが、掲載文にはそれぞれ「2種類のネット」と「ウレタンスポンジを包んだネットスポンジ」とあり、単なる色・入り数違いを示す証拠はない。各商品を個別に紹介できる情報がある。記事本文がないため、記事に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
