@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5120092fd3edcb4bdf1399766b228c0b73c1c19bcb6bc5e5b881800bb855ad97",
+  "metadata": {
+    "eval_count": 612,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7836,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "23391269bd62e1e2a723a6173383ef8bda1712a023f2e1a53b3d2bba11ba2b84",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product (Mushuda) fitting 'popular' axis. Manufacturer source confirms specs.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product (Mise-Roid) fitting 'popular' axis. Manufacturer source confirms specs and scent-free feature.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product (VECELO) fitting 'individual_zipper' axis. Marketplace listing confirms zipper type and dimensions.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product (TITIROBA) fitting 'individual_zipper' axis. Marketplace listing confirms zipper type, gusset, and insect pocket.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product (Aimedia) fitting 'rack_cover' axis. Manufacturer source confirms rack cover dimensions and material.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product (OTraki) fitting 'rack_cover' axis. Marketplace listing confirms rack cover dimensions and velcro closure.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items fitting their assigned axes (Popular, Individual Zipper, Rack Cover). No duplicates or category mismatches found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
