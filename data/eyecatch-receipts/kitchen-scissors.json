@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "98c91dd4aedc0c137587dfac75ee7ea24ac71df52ab9bbc528e7540995eb938c",
+  "generated_at": "2026-12-12T14:03:00.287140+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1297a70385120a14b0892f70ae437f12c1e294a83810092d0ce712a4333ec82b",
+  "member_binding_revision": 114,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4a924e1a6b5b67538dcf1b3c4e03cc2f9c3eb17582a0224ac55e88d750a87b5f",
+  "public_asset": {
+    "bytes": 137408,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1297a70385120a14b0892f70ae437f12c1e294a83810092d0ce712a4333ec82b",
+    "public_sha256": "878d96ab73e685806b3615b2f6d0ef9f84e747efa7b24589c331507d81bcdc8a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T21-42-01-01a26a46-4bad-7583-89e2-7cea6622b52c.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 90,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T14:03:00.290177+00:00",
+  "summary": "食卓でキッチンばさみを使って料理を切り分ける、自然な家庭の一場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a26a8f-6467-7993-84e0-ec1422c560ca",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 65536,
+    "input_tokens": 96520,
+    "output_tokens": 719,
+    "reasoning_output_tokens": 102,
+    "total_tokens": 97239,
+    "uncached_input_tokens": 30984
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "1297a70385120a14b0892f70ae437f12c1e294a83810092d0ce712a4333ec82b",
+    "model": "gpt-6-sol",
+    "reason": "食卓でキッチンばさみを使って料理を切っている場面で、手指や道具に明らかな視覚的欠陥はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

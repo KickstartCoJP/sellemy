@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "98c91dd4aedc0c137587dfac75ee7ea24ac71df52ab9bbc528e7540995eb938c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19346,
+    "member_binding_revision": 4,
+    "output_tokens": 1074,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 167,
+    "reused_product_qa": true,
+    "session_id": "01a26a39-44e7-77f3-a7dc-e28ebf079117",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c1f1e6ca8e6444edf5040ec4b6de2d6b06ae71204bf35ef6d4cf8d56dd45361e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ツヴィリング キッチンバサミ 料理ハサミ ツインL ステンレス 【日本正規販売品】 TWIN L ZWILLING 41370-001"
+          }
+        ],
+        "reason": "掲載名「ツヴィリング キッチンバサミ…ツインL…41370-001」で商品を識別できる。評価4.4、レビュー5517件という提示データも「人気・定番」の切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ツヴィリングJ.A.ヘンケルスジャパン ZWILLING J.A.HENCKELS ケルン 料理バサミ 11515-001"
+          }
+        ],
+        "reason": "掲載名「…ケルン 料理バサミ 11515-001」でp1とは異なる系列・型番の商品を識別できる。評価4.4、レビュー4724件という提示データも「人気・定番」の切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "curved_blades",
+            "quote": "貝印 KAI キッチンはさみ 料理家の逸品 カーブ 日本製 DH2501"
+          }
+        ],
+        "reason": "掲載名に「料理家の逸品 カーブ」と型番「DH2501」があり、カーブ刃の切り口に適合する。掲載情報には食卓での切り分け用途も記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "curved_blades",
+            "quote": "ピザのカットなど、卓上での切り分けにもお使いいただけます。"
+          }
+        ],
+        "reason": "掲載名「関孫六 カーブキッチン鋏 DH-3313」で識別でき、掲載情報はカーブ形状と卓上での切り分け用途を明記している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detachable_washable",
+            "quote": "まるごと水洗い可能、食洗機対応。分解できて清潔。"
+          }
+        ],
+        "reason": "掲載名に型番「35731」と「分解 洗える」があり、掲載情報にも「まるごと水洗い可能、食洗機対応。分解できて清潔」と記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detachable_washable",
+            "quote": "取り外して洗えます。"
+          }
+        ],
+        "reason": "掲載名「ヴェルダン キッチンバサミ…OVK-2」で識別でき、掲載情報に「取り外して洗えます」と記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもキッチンばさみで、掲載名に異なる商品系列または型番が示されている。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる。p3とp4は同じ貝印の商品だが、掲載名はそれぞれ「料理家の逸品 カーブ…DH2501」「関孫六 カーブキッチン鋏 DH-3313」であり、同一本体を示す積極的な根拠はない。記事は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
