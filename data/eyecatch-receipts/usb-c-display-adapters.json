@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4772a0b8cacdeefbe6d520bb4444aa5e67a67b34e66a52e34cbc866410094176",
+  "generated_at": "2026-12-12T08:26:12.212362+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "68fd7d87ece6609214161053d82fed8b40ec19b8c2f3cc04aa4b6656f1a954ca",
+  "member_binding_revision": 110,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fb48b5a508d1696e7bb657b94edb9ecd0788ba7cb8c382de50038cc91540db19",
+  "public_asset": {
+    "bytes": 81902,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "68fd7d87ece6609214161053d82fed8b40ec19b8c2f3cc04aa4b6656f1a954ca",
+    "public_sha256": "b0af0df50619a4228a85e2298c3a6d087b39456c5bb70408a4bc0f1faa8d4327",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T16-59-19-01a26943-775d-7ec2-bcf1-cb0ec355cc09.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 7,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T08:26:12.213765+00:00",
+  "summary": "USB-Cアダプターを介してノートPCと外部ディスプレイをつなぐ準備場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a26943-775d-7ec2-bcf1-cb0ec355cc09",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152576,
+    "input_tokens": 158355,
+    "output_tokens": 876,
+    "reasoning_output_tokens": 22,
+    "total_tokens": 159231,
+    "uncached_input_tokens": 5779
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial workspace lifestyle",
+  "visual_qa": {
+    "image_sha256": "68fd7d87ece6609214161053d82fed8b40ec19b8c2f3cc04aa4b6656f1a954ca",
+    "model": "gpt-6-sol",
+    "reason": "USB-CアダプターをノートPCとディスプレイにつなぐ場面が描かれ、手や機器に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

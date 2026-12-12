@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4772a0b8cacdeefbe6d520bb4444aa5e67a67b34e66a52e34cbc866410094176",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 24168,
+    "member_binding_revision": 4,
+    "output_tokens": 998,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 123,
+    "reused_product_qa": true,
+    "session_id": "01a26946-bff0-79b0-a34d-4aeb1e8d1f7b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fb48b5a508d1696e7bb657b94edb9ecd0788ba7cb8c382de50038cc91540db19",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「USB Type C HDMI 変換ケーブル 3M」とあり、HDMI入力の画面につなぐケーブルとして紹介できる。映像出力には接続元のDP Alt Mode対応が必要と明記されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「HDMI 4K@30Hz出力ポート、PD 100W充電ポート、USB-A 3.0ポート」とあり、HDMI出力と追加ポートを備えるアダプターとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "displayport_output",
+            "quote": "本製品は USB-C → DisplayPort の単方向映像伝送ケーブルです。"
+          }
+        ],
+        "reason": "掲載情報に「USB-C → DisplayPort の単方向映像伝送ケーブル」とあり、DisplayPort入力の画面につなぐ切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "displayport_output",
+            "quote": "入力:USB-C (オス)、出力:DP (メス)"
+          }
+        ],
+        "reason": "掲載情報に「入力:USB-C (オス)、出力:DP (メス)」とあり、DisplayPort入力の画面向けアダプターとして紹介できる。別売のDisplayPortケーブルが必要と記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_hdmi_output",
+            "quote": "USB Type Cポートを備えたデバイスを4K HDMI出力の2つの外部モニターに接続します。"
+          }
+        ],
+        "reason": "掲載情報に「2つの外部モニターに接続します」とあり、HDMI入力の画面を2台つなぐ切り口に適合する。macOSでの画面拡張には掲載上の制限がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_hdmi_output",
+            "quote": "USB Cポートを2つのHDMIディスプレイに接続することができます。"
+          }
+        ],
+        "reason": "掲載情報に「USB Cポートを2つのHDMIディスプレイに接続することができます」とあり、2画面向けの切り口に適合する。両ポート使用時の解像度制限も記載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のEvidence審査。6件はいずれもUSB-Cからディスプレイへ映像を出力する製品で、割り当てられた紹介切り口に適合する。p1とp3は同じUGREEN製だが、掲載情報はそれぞれ「USB C HDMI 変換」「USB C DisplayPort 変換」を示し、同一商品の色・包装違いを示す証拠はない。他の製品にも重複を示す積極的な証拠はない。各商品の接続形態を根拠に個別紹介が成立する。記事専用の判定項目は記事未提出のためfalse。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
