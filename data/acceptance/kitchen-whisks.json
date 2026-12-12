@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a15abf3fab2ea0ca13c46c9a3ab8f1eba2c576a3e2f816eb4132fbf4606744be",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19159,
+    "member_binding_revision": 4,
+    "output_tokens": 1211,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 439,
+    "reused_product_qa": true,
+    "session_id": "01a26aa8-bd1c-71a2-ba70-5b9f7632919d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c5d34076a8bd36f0d809eae39c47d9e9d7c208971cb28aa44712c3767946f39c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "OXOの小型ウィスクとして掲載され、寸法と素材が確認できる。p2とは掲載上の大きさとヘッド形状が異なる。評価件数はp2と共通で、個別の人気を示す数値とはみなさない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "OXOの大型バルーンウィスクとして掲載され、寸法と用途が確認できる。p1との違いを踏まえて紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_batch",
+            "quote": "少量のドレッシングやソース、溶き卵などをダマなく効率的に混ぜ合わせることができます。"
+          }
+        ],
+        "reason": "ドレッシング用ウィスクとして識別でき、掲載情報は少量の調味料を小さな容器で混ぜる用途を明示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_batch",
+            "quote": "サイズ:約頭部径3.8×全長23cm"
+          }
+        ],
+        "reason": "下村企販のスリム型33706として識別でき、細いヘッドと少量を泡立てる用途が掲載されている。p5とは線材本数も異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wire_24",
+            "quote": "下村企販 泡立ちがはやい 泡立て器 25.5cm 【日本製】 食洗機対応 線材24本"
+          }
+        ],
+        "reason": "下村企販の線材24本の泡立て器として掲載され、p4の線材16本のスリム型とは構成が異なる。掲載タイトルと本文で型番が一致しないため、型番を使った紹介は避ける必要がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wire_24",
+            "quote": "線材:24本"
+          }
+        ],
+        "reason": "ナガオの25cmの泡立て器として識別でき、掲載本文にも線材24本と明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも泡立て器で、各グループに沿って紹介できる。p1とp2は掲載情報で大きさと形状が異なり、p4とp5は線材本数が異なる。重複を示す積極的な根拠はない。「人気・定番」の評価件数はp1とp2で同一のため、各商品の独立した人気の証明としては扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
