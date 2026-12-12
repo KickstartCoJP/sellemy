@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6bc63058a0b5d902f277b9d54cda5ba1f8bb271898b5393348e075cef04921ea",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 22989,
+    "member_binding_revision": 4,
+    "output_tokens": 1120,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 318,
+    "reused_product_qa": true,
+    "session_id": "01a268f5-1d9c-77d0-9b0a-094e058f7b0b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "61111e9ac126962e6bceb3ecec4aedc464acb1fc5502a4114fb9727b66cd57c2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「DJI Mic Mini（2 TX + 1 RX + 充電ケース）」で、掲載情報に「コネクタタイプ 3.5mm接続、USB Type-C。」とある。無線マイクとして紹介できるが、スマートフォンの対応機種は未確認。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「Hollyland LARK M2（2TX+1 USB-C RX + 充電ケース）」とあり、USB-C受信機を含む無線マイクとして識別できる。p5とはモデル名が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_clip_on",
+            "quote": "USB C クリップ式ラベリア マイク、1.5M"
+          }
+        ],
+        "reason": "掲載名に「USB C クリップ式ラベリア マイク、1.5M」とあり、有線クリップ式の紹介グループに合う。個別機種との動作保証は断定しない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_clip_on",
+            "quote": "Sennheiser ゼンハイザー XS LAV USB-C クリップオンマイク USB-C 【国内正規品】 509261"
+          }
+        ],
+        "reason": "掲載名の「XS LAV USB-C クリップオンマイク」と型番「509261」から識別でき、有線クリップ式の紹介グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wireless_usb_c_receiver",
+            "quote": "セットには2台のトランスミッター、1台のUSB-Cレシーバーと必要なアクセサリーが付属"
+          }
+        ],
+        "reason": "掲載名は「Hollyland LARK A2」で、掲載情報に「2台のトランスミッター、1台のUSB-Cレシーバー」とある。p2のLARK M2とは異なるモデルとして識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wireless_usb_c_receiver",
+            "quote": "Type-C受信機をデバイスに挿し、マイクを装着するだけで、すぐに録音を開始できます。"
+          }
+        ],
+        "reason": "掲載情報に「モデル名 BY-V30」「コネクタタイプ USB Type-C」とあり、Type-C受信機を使う無線マイクとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもマイク本体を含み、商品名と掲載情報から異なる商品として識別できる。各商品は指定された紹介グループに沿って簡潔に紹介できる。p1のスマートフォンとの対応は掲載情報から確定できないため、記事で対応機種を断定しないこと。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
