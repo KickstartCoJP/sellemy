@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "bd4968bf8abcb7f21459ba9eb009652282c7c21ce96adadbf91435a31f7619df",
+  "generated_at": "2026-12-12T07:14:15.703983+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f2f9f1b0e0fcedede78c6eb2d2b57a12e8e1b73854bac1863cb4208f6a9807e2",
+  "member_binding_revision": 109,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ea0d76cdadd2333b656c3d83aae55b5fe52003e8abacb1214749e399780cc493",
+  "public_asset": {
+    "bytes": 131074,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f2f9f1b0e0fcedede78c6eb2d2b57a12e8e1b73854bac1863cb4208f6a9807e2",
+    "public_sha256": "be582e64c51e25b1200277710bfc0543e390ffb04ae5d82888fa3024f169561e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T15-41-38-01a268fc-590d-7971-93bf-99b00e777e15.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T07:14:15.705177+00:00",
+  "summary": "棚に固定したライトの向きを室内植物に合わせる場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a268fc-590d-7971-93bf-99b00e777e15",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 136448,
+    "input_tokens": 142340,
+    "output_tokens": 751,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 143091,
+    "uncached_input_tokens": 5892
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living setup scene",
+  "visual_qa": {
+    "image_sha256": "f2f9f1b0e0fcedede78c6eb2d2b57a12e8e1b73854bac1863cb4208f6a9807e2",
+    "model": "gpt-6-sol",
+    "reason": "室内の植物にライトを当てている場面で、手や照明器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
