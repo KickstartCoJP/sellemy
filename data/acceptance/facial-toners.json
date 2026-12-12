@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "79ceef71b3eaceba4bcc41775c3e3ea82984d00d6e7833e0509fc0c9561a437c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17738,
+    "member_binding_revision": 4,
+    "output_tokens": 1149,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 245,
+    "reused_product_qa": true,
+    "session_id": "01a26acc-7001-7aa0-b2ee-c5772c3507f7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c9c507505a4f3c5640b81d1bbb781427eac1c18e0aa9d5b5daa4f0dc25389ad1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "菊正宗 日本酒の化粧水 高保湿 500ml + 化粧水サシェ 1個付 セラミド 大容量"
+          }
+        ],
+        "reason": "掲載タイトルは「菊正宗 日本酒の化粧水 高保湿 500ml」と商品を識別できる。評価4.3、レビュー10398件という提示データも人気・定番の切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "麗白 ハトムギ化粧水 本体 大容量サイズ 1000ml"
+          }
+        ],
+        "reason": "掲載タイトルは「麗白 ハトムギ化粧水 本体 大容量サイズ 1000ml」と商品を識別できる。評価4.4、レビュー7334件という提示データも人気・定番の切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_capacity",
+            "quote": "Volume: 1,000 ml (33.8 fl oz)"
+          }
+        ],
+        "reason": "by Amazonのセラミド化粧水と識別でき、確認済みの商品情報に容量1000mlの記載がある。大容量の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_capacity",
+            "quote": "肌ラボ 極潤ヒアルロン化粧水 大容量ポンプタイプ400ml +極潤サシェット付"
+          }
+        ],
+        "reason": "掲載タイトルから肌ラボ 極潤ヒアルロン化粧水の400mlポンプタイプと識別できる。大容量の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fragrance_free",
+            "quote": "ナチュリエ(naturie) ハトムギ化粧水 (スキンコンディショナーR) 500ml ハトムギエキス/無香料/無着色/低刺激性/オイル・アルコール・界面活性剤フリー/大容量"
+          }
+        ],
+        "reason": "掲載タイトルからナチュリエのハトムギ化粧水（スキンコンディショナーR）と識別でき、無香料の表示がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fragrance_free",
+            "quote": "Specifications: Fragrance-free/No colorants/No mineral oil/Weakly acidic/Paraben-free/Phenoxyethanol-free/Alcohol-free"
+          }
+        ],
+        "reason": "掲載タイトルと確認済みの商品情報から、無印良品の敏感肌用・高保湿化粧水300ml、品番83434991と識別できる。商品情報に無香料の記載がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は掲載タイトルからそれぞれ別の化粧水として識別でき、担当する紹介切り口にも合う。人気・定番の2商品には評価件数と評価値があり、大容量と無香料表示の各商品には掲載タイトルまたは確認済みの商品情報に該当する記載がある。商品本文は未提出のため、記事に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
