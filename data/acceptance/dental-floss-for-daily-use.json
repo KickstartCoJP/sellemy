@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "13472a65d31960c871eb755bbb843a7c09e17eae8029c1d20c5f55dd22ee3bb5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17299,
+    "member_binding_revision": 4,
+    "output_tokens": 980,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 303,
+    "reused_product_qa": true,
+    "session_id": "01a26b4b-d0f8-7d51-8448-e61d16bba852",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "267ae2c436e588962f62612499556336785f115e5c13103d2245605e945ea026",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The listing title identifies Oral-B スーパーフロス 50本入, a dental floss product. Its recorded rating and review count support placement in the 人気・定番 discovery group without implying performance.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The listing title identifies デンタルプロ フレッシュ フロスピック 100本入, a floss pick distinct in form and product line from p1. Its recorded rating and review count support placement in 人気・定番.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "y_shaped",
+            "quote": "クリニカ アドバンテージ デンタルフロス Y字タイプ 30本入×3個"
+          }
+        ],
+        "reason": "The listing title explicitly identifies クリニカ アドバンテージ デンタルフロス Y字タイプ, fitting the assigned Y-shaped handle group.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "y_shaped",
+            "quote": "GUM Dental Floss & Pick (Y-shaped)"
+          }
+        ],
+        "reason": "The verified marketplace item identifies GUM デンタルフロス&ピック as Y-shaped. It is a different named product line from p3 and a different floss form from p6.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thread_shape",
+            "quote": "クリニカ アドバンテージ なめらかスリムフロス 40m×4個"
+          }
+        ],
+        "reason": "The listing title explicitly identifies クリニカ アドバンテージ なめらかスリムフロス, fitting the slim thread floss group and differing in form from the Y-shaped p3.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thread_shape",
+            "quote": "GUM Dental Floss (Wax, Inflating Type)"
+          }
+        ],
+        "reason": "The verified marketplace item identifies GUM デンタルフロス as a waxed, expanding type, fitting the thread floss group and differing in form from the Y-shaped p4.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. The six listing titles identify dental floss products that fit their assigned editorial groups and support concise, factual introductions. The two GUM items are identified as different forms: p4 is a Y-shaped floss pick and p6 is expanding thread floss. No affirmative evidence of a duplicate or unrelated product is supplied. Article-only fields are false because no article was submitted.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
