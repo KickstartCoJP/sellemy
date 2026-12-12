@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7af13f172f43aee1eb9a395e232c862278a23427995f11ef8365f3ea9f847e2a",
+  "generated_at": "2026-12-12T06:08:32.506245+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6d3b0091ece106282305deda83c0d7ee6d1bbc8b134eddbbb881df923f64d2a2",
+  "member_binding_revision": 108,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0de8672a8f3a34a5d7089cfe77c06dc8a6a3d3d72c634e1236a1dddb6accf346",
+  "public_asset": {
+    "bytes": 170378,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6d3b0091ece106282305deda83c0d7ee6d1bbc8b134eddbbb881df923f64d2a2",
+    "public_sha256": "4253a4cbcb0b18576369d2e0e3369bc019cb88b544e4aea12f075369ab979da6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T14-46-10-01a268c9-9302-7751-99e6-5f9f72f88f78.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 59,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T06:08:32.507745+00:00",
+  "summary": "オーブンの天板にベーキングマットを合わせる調理前の生活シーン。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a268c9-9302-7751-99e6-5f9f72f88f78",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 112640,
+    "input_tokens": 118257,
+    "output_tokens": 725,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 118982,
+    "uncached_input_tokens": 5617
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_baking_lifestyle",
+  "visual_qa": {
+    "image_sha256": "6d3b0091ece106282305deda83c0d7ee6d1bbc8b134eddbbb881df923f64d2a2",
+    "model": "gpt-6-sol",
+    "reason": "オーブン用ベーキングマットを敷いた天板にクッキー生地を並べており、手や腕、道具に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
