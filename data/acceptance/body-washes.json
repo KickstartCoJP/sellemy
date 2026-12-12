@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a915f99c87255f80ff5906e4c7782f6c67a69feb9bdfe4feac5d8e3fff1c0897",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 16869,
+    "member_binding_revision": 4,
+    "output_tokens": 1059,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 390,
+    "reused_product_qa": true,
+    "session_id": "01a269db-2c45-7bf0-8685-6f79df0ecc6c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3a181ab505ad3b88ed293aa31119790eec1b8773215b179302edf0b03e8d4322",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The supplied listing title identifies a Men's Biore ONE all-in-one whole-body washer refill with Herbal Green scent. It fits the body-wash topic. The title alone does not establish a benefit beyond the stated use.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The supplied listing title identifies a Men's Biore ONE Smooth Type all-in-one cleanser refill with Floral Savon scent and states use for hair, face and body. Its stated type differs from p1; the supplied material does not establish that they are the same product body.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_refill",
+            "quote": "by Amazon 無添加泡の石けんボディソープ 大容量 詰替え用 1450ml"
+          }
+        ],
+        "reason": "The verified marketplace excerpt identifies a by Amazon foaming body-soap refill. It fits the body-wash topic and assigned foam-refill group.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_refill",
+            "quote": "Cow Brand Additive-Free Cow Brand Additive-Free Foaming Body Soap Refill 450ml"
+          }
+        ],
+        "reason": "The supplied listing title identifies a Cow Brand foaming body-soap refill. It fits the body-wash topic and assigned foam-refill group. Optional specifications remain unverified.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "moisturizing_refill",
+            "quote": "Dove Body Soap Premium Moisture Care, Large Capacity, Refill"
+          }
+        ],
+        "reason": "The supplied listing title identifies a Dove Premium Moisture Care body-soap refill. Its moisture-care positioning fits the assigned group; the title does not prove moisturizing performance.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "moisturizing_refill",
+            "quote": "NIVEA Cream Care Body Wash W Rich Moisturizing European White Soap Scent Refill 1360ml"
+          }
+        ],
+        "reason": "The supplied listing title identifies a NIVEA Cream Care body-wash refill with rich-moisturizing positioning. It fits the assigned group; the title does not prove moisturizing performance.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. The supplied listing titles identify six body-wash products that fit their assigned discovery groups. No supplied evidence establishes a duplicate or a product outside the topic. Moisturizing wording supports the editorial grouping, but does not establish measured skin benefits. Article-only criteria are false because no article was supplied.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
