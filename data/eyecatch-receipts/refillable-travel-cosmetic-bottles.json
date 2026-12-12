@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b02f35b9a5cea75f2fb263e83958dd615cf650e7d6bcf442f471b82ac07d470a",
+  "generated_at": "2026-12-12T13:03:16.430313+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3df0d70fbb731b2b2f2467a2930411d0d3a8c8bb1919594af172dcf447b5fb64",
+  "member_binding_revision": 113,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ece0229645290cd8f2d9a9ddc28d69f636b9f66abe82c4319fc409519e1a6fa9",
+  "public_asset": {
+    "bytes": 120034,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3df0d70fbb731b2b2f2467a2930411d0d3a8c8bb1919594af172dcf447b5fb64",
+    "public_sha256": "6a337d489114e5c6a211577b9f112f5c602f6d2c72aa505e253a9c13f91e5e98",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T21-42-01-01a26a46-4bad-7583-89e2-7cea6622b52c.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 37,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T13:03:16.431507+00:00",
+  "summary": "A hand fills a travel bottle beside a toiletry pouch and spray bottle. Verified PNG, 1536x1024.",
+  "thread_id": "01a26a46-4bad-7583-89e2-7cea6622b52c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 61696,
+    "input_tokens": 67358,
+    "output_tokens": 809,
+    "reasoning_output_tokens": 35,
+    "total_tokens": 68167,
+    "uncached_input_tokens": 5662
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "travel packing editorial",
+  "visual_qa": {
+    "image_sha256": "3df0d70fbb731b2b2f2467a2930411d0d3a8c8bb1919594af172dcf447b5fb64",
+    "model": "gpt-6-sol",
+    "reason": "手の形や容器に明らかな破綻はなく、旅行用の詰め替え容器に液体を移す場面が記事の内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
