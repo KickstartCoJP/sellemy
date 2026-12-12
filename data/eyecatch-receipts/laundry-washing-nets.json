@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "12e8f5d4f7eaa219ce97c6686f1e16394683d0fe227e295f904508894fc99fc6",
+  "generated_at": "2026-12-12T10:41:46.259368+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7edf91b2fe564638de994bf7a798f714b3809a0d9d92a77abacc3e3b34d9d66f",
+  "member_binding_revision": 112,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a1d0894eee0f5329a059fe52ab15ebb9e9b810ae47df160f3ea1291234ea96d1",
+  "public_asset": {
+    "bytes": 198556,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7edf91b2fe564638de994bf7a798f714b3809a0d9d92a77abacc3e3b34d9d66f",
+    "public_sha256": "2313496a011dd1539806dd6a5a480f9dd595f5e3eaaaf5892e76c2406d5a2534",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T18-57-36-01a269af-c511-7e30-a4c8-12c503422ff8.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 17,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T10:41:46.262230+00:00",
+  "summary": "洗濯前に毛布を大きな洗濯ネットへ入れる場面。PNG形式と1536×1024を確認済み。",
+  "thread_id": "01a269af-c511-7e30-a4c8-12c503422ff8",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 79616,
+    "input_tokens": 85191,
+    "output_tokens": 749,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 85940,
+    "uncached_input_tokens": 5575
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in laundry scene",
+  "visual_qa": {
+    "image_sha256": "7edf91b2fe564638de994bf7a798f714b3809a0d9d92a77abacc3e3b34d9d66f",
+    "model": "gpt-6-sol",
+    "reason": "毛布を大きな洗濯ネットに入れる場面が自然に描かれ、手や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
