@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1c429fef99d1ba0351e1cd8427e37d84954d13073ecfdaab2f8f4c79a6845f41",
+  "generated_at": "2026-12-12T14:47:34.409459+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "aa99641c35410bbcb7332da7d7ec5d2b3aad1ce2bc29250421720eb0afefe8ec",
+  "member_binding_revision": 114,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "922499e0fc9651eeff20854277ebaa7483ec5439f8be52bce4d49107de87ef2d",
+  "public_asset": {
+    "bytes": 123388,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "aa99641c35410bbcb7332da7d7ec5d2b3aad1ce2bc29250421720eb0afefe8ec",
+    "public_sha256": "c099481299113402b1d68433334af68b241119d64519c9103f10d8f7e07ce456",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T23-01-52-01a26a8f-6467-7993-84e0-ec1422c560ca.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T14:47:34.411741+00:00",
+  "summary": "自宅のデスクで2人がUSBウェブカメラの映り方を確認する場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a26a8f-6467-7993-84e0-ec1422c560ca",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 170496,
+    "input_tokens": 175975,
+    "output_tokens": 631,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 176606,
+    "uncached_input_tokens": 5479
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "gadget_home_workspace",
+  "visual_qa": {
+    "image_sha256": "aa99641c35410bbcb7332da7d7ec5d2b3aad1ce2bc29250421720eb0afefe8ec",
+    "model": "gpt-6-sol",
+    "reason": "ノートパソコンにUSBウェブカメラが取り付けられており、記事のテーマに合っている。明らかな身体や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

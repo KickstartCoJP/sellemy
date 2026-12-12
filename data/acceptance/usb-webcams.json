@@ -1,0 +1,108 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1c429fef99d1ba0351e1cd8427e37d84954d13073ecfdaab2f8f4c79a6845f41",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 22898,
+    "member_binding_revision": 4,
+    "output_tokens": 1116,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 139,
+    "reused_product_qa": true,
+    "session_id": "01a26a9c-d2cb-7fa2-a137-d3f5b22a3070",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "98f10a169b0bb44806d1da05fa4204e5c2e4d21df0cd0e85668aef445a8e5a9f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「EMEET Webカメラ C960 HD1080P 200万画素 90°広角」でWebカメラ本体と型番を識別できる。固定フォーカスを記す取得済みの商品情報もあり、定番候補として個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「ロジクール ウェブカメラ C270n HD 720P 小型 USBカメラ マイク付」でWebカメラ本体と型番を識別できる。取得済みの商品情報には720p/30fpsと内蔵マイクの記載があり、個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_view",
+            "quote": "99度のワイドアングル設計により、一人でも複数人でもちょうど良い撮影範囲を実現。"
+          }
+        ],
+        "reason": "掲載タイトルでAOC AC310と識別できるWebカメラ本体。取得済みの商品情報が99度の画角と複数人での利用に言及しており、担当する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_view",
+            "quote": "【水平150°の超広角】横に広がった複数人を1画面に収めやすいワイドレンズを採用。"
+          }
+        ],
+        "reason": "掲載タイトルでサンワサプライ CMS-V53BKと識別できるWebカメラ本体。取得済みの商品情報が水平150度の画角と複数人での会議用途を明記している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "4k_autofocus",
+            "quote": "AOC AC410は、1200万画素のSONY IMX363センサーを搭載した4K対応Webカメラです。"
+          },
+          {
+            "axis_id": "4k_autofocus",
+            "quote": "PDAF（位相差検出オートフォーカス）技術を採用し、顔の動きや手元の資料、商品をカメラに近づける場面でも素早くピントを調整します。"
+          }
+        ],
+        "reason": "掲載タイトルでAOC AC410と識別でき、p3のAC310とは型番が異なる。取得済みの商品情報に4K対応とPDAFオートフォーカスの記載があり、担当する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "4k_autofocus",
+            "quote": "最大UHD4k（30FPS）の解像度を備えています。"
+          },
+          {
+            "axis_id": "4k_autofocus",
+            "quote": "EMEET S600 4k Webカメラは先進的なPDAFオートフォーカス技術を搭載し"
+          }
+        ],
+        "reason": "掲載タイトルでEMEET S600と識別でき、p1のC960とは型番が異なる。取得済みの商品情報に4K対応とPDAFオートフォーカスの記載があり、担当する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもUSB接続のWebカメラで、掲載タイトルと取得済みの商品情報から個別に識別できる。各商品は割り当てられた紹介切り口に合い、個別に紹介できる事実がある。記事本文は未提出のため、記事に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
