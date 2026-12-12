@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8d0a733a3d9c6c4f2173bb3adbd2781750b6405eb45c5dfa7a080ea5b03e8c24",
+  "metadata": {
+    "eval_count": 831,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6264,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "fb1f01af4c43bc969bdc895ba4a138a0d16d80564ad993f1aec7b0ff8405f357",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ポリエステル85％ナイロン15％製です。"
+          }
+        ],
+        "reason": "Distinct microfiber cloth set (MR.SIGA) fitting 'popular' axis. Verified material composition and color variety support the selection reason.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "約280×280mm"
+          }
+        ],
+        "reason": "Distinct microfiber cloth (Lec) fitting 'popular' axis. Manufacturer source confirms dimensions and intended use cases.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cotton_cloths",
+            "quote": "素材・材質:綿100%"
+          }
+        ],
+        "reason": "Distinct 100% cotton cloth (Nakamura) fitting 'cotton_cloths' axis. Marketplace listing explicitly states material.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cotton_cloths",
+            "quote": "吸水性、耐久性に優れた綿100％のガーゼふきんです。"
+          }
+        ],
+        "reason": "Distinct cotton gauze cloth (Sunbelm) fitting 'cotton_cloths' axis. Manufacturer source confirms 100% cotton material and gauze type.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dish_drying",
+            "quote": "ふきんにループが縫い付けられています。"
+          }
+        ],
+        "reason": "Distinct waffle-weave cloth with loop (KYOSAMA) fitting 'dish_drying' axis. Listing confirms dimensions and loop feature.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dish_drying",
+            "quote": "糸きれ、糸抜けしにくいのでケバが出にくいふきんです。"
+          }
+        ],
+        "reason": "Distinct microfiber cloth (3M Scotch-Brite) fitting 'dish_drying' axis. Manufacturer source confirms specific feature regarding lint resistance.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'kitchen-cleaning-cloths' topic. Each product fits its assigned discovery axis (popular, cotton_cloths, dish_drying) based on verified evidence from marketplace listings or manufacturer pages. No duplicates, accessories, or irrelevant categories were found. Evidence supports the specific claims made in selection reasons.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
