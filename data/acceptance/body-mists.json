@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d9ca36eb988cc4a5aaa8997a1969eedbcc479e07acd839b4f708c3356ebcf38c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19102,
+    "member_binding_revision": 4,
+    "output_tokens": 932,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 169,
+    "reused_product_qa": true,
+    "session_id": "01a26a70-83fe-7eb0-8b2b-c710c1918e79",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5fe81213ccdd055cbb3cfda25949417a1e2135c1ee289972fecef9988433c211",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文は「SHIRO サボン ボディコロン 100mL 香水」と識別し、「微細なミストをワンプッシュ」と記載している。ボディ向けの香りの選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「フィアンセ ボディミスト ピュアシャンプーの香り 50ml」で識別できる。シャンプーを思わせる香りの選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floral_scent",
+            "quote": "香り:アクアスター(透明感のあるピュアな花々の香り)"
+          }
+        ],
+        "reason": "掲載名「サムライウーマン アクアアスター フレグランスミスト (150mL)」で識別でき、掲載文に花々を思わせる香りとの記載がある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floral_scent",
+            "quote": "フリージアにローズやスズランが加った優しい香り。"
+          }
+        ],
+        "reason": "掲載名「ボディファンタジー ボディスプレー フリージア ボディミスト」で識別でき、掲載文に花の香りの構成が示されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hair_and_body",
+            "quote": "MOTON(モトン) ヘア&ボディミスト フラワーガーデンの香り 80ml"
+          }
+        ],
+        "reason": "掲載名でMOTONのフラワーガーデンの香りの製品と識別でき、髪と体の両方を対象とするミストとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hair_and_body",
+            "quote": "アクアシャボン ヘアー&ボディミスト 135mL (大好きなせっけん)"
+          }
+        ],
+        "reason": "掲載名でAQUA SAVONの「大好きなせっけん」と識別でき、髪と体の両方を対象とするミストとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "証拠のみの審査。6件はそれぞれ異なるブランド・商品名で識別でき、ボディミストの選択肢として各紹介グループに適合する。確認できた掲載文の範囲で個別に紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
