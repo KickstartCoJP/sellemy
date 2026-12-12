@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3d91fdbed8ec45e77d52bfc3f8a7b556c775451f7c266a40a478dd48041e4999",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19950,
+    "member_binding_revision": 4,
+    "output_tokens": 1155,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 200,
+    "reused_product_qa": true,
+    "session_id": "01a26b74-3b01-7463-9151-d0a956941199",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7f067612d17eee61d5e67152652ed6cd5ae8a108d3377e7655f27d0387d16863",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "[特徴] アレクサ対応! ちっちゃいスマートプラグ Tapo P105/A"
+          }
+        ],
+        "reason": "掲載タイトルの「スマートプラグ タイマー コンセント」と型番「Tapo P105/A」で商品を識別できる。人気・定番という切り口にはレビュー数4648件の観測値がある。アプリ操作も掲載本文に記載されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "パナソニック(Panasonic) ダイヤルタイマー 3時間形 コンセント直結式 ホワイト WH3201WP"
+          }
+        ],
+        "reason": "掲載タイトルの「ダイヤルタイマー 3時間形 コンセント直結式」と型番「WH3201WP」で識別できる。コンセントタイマーとしてテーマに合い、人気・定番という切り口にはレビュー数1074件の観測値がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "app_schedule",
+            "quote": "【スケジュール・タイマー・SwitchBot製品との連携】時間や曜日、日の出・日の入りに合わせて、接続した家電のON/OFFを自動化できます。"
+          }
+        ],
+        "reason": "掲載タイトルでSwitchBotのプラグミニと識別できる。掲載本文はアプリによる初期設定と、時間・曜日を使う電源の自動化を明示しており、担当グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "app_schedule",
+            "quote": "[スケジュール設定] 日々の生活リズムに合わせて、指定した時間にプラグの動作を指定可能です。"
+          }
+        ],
+        "reason": "掲載タイトルの型番「Tapo P110M」でp1とは別の商品として識別できる。掲載本文はスマホアプリでの設定と指定時刻のスケジュール設定を明示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "analog_daily",
+            "quote": "ON/OFF動作数:1動作～48動作 (15分単位)"
+          }
+        ],
+        "reason": "掲載タイトルのリーベックスのプログラムタイマー「PT26BK」で識別できる。掲載本文に15分単位のON/OFF設定が明記され、担当グループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "analog_daily",
+            "quote": "サンワダイレクト タイマー付き コンセント アナログ 24時間 小型 15分単位設定 電源オンオフ 700-TAP016"
+          }
+        ],
+        "reason": "掲載タイトルのサンワダイレクト「700-TAP016」で識別できる。タイトルと掲載本文の双方がアナログ式の15分単位設定を示し、担当グループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもコンセントに接続するタイマーまたはスマートプラグとして識別でき、担当する紹介切り口に合う。p1とp4は同じTapoブランドだが、掲載タイトルにそれぞれ「P105/A」「P110M」と異なる型番があり、重複を示す根拠はない。記事が未提出のため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

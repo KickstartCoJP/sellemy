@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3d91fdbed8ec45e77d52bfc3f8a7b556c775451f7c266a40a478dd48041e4999",
+  "generated_at": "2026-12-12T18:31:21.411482+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "95d67c73f061068e2b882a83c7cf5936db85a4e6f43ec6263b4a37689af28e04",
+  "member_binding_revision": 115,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "128b70b163d71c5c4a7dd2e2535e0569d2e5cdb150987fccf9a071b98c29995d",
+  "public_asset": {
+    "bytes": 120886,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "95d67c73f061068e2b882a83c7cf5936db85a4e6f43ec6263b4a37689af28e04",
+    "public_sha256": "4de7db2df2c87b1a009135b663bbf595286aeb159843a59f9194ac8044b167e0",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 93.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T00-31-17-01a26ae1-3fcc-7222-8c72-7c23993efeb7.jsonl",
+      "used_percent": 7.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 93.0,
+    "roll": 67,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T18:31:21.412653+00:00",
+  "summary": "リビングで照明につながるコンセントタイマーのダイヤルを設定する一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a26ae1-3fcc-7222-8c72-7c23993efeb7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 117120,
+    "input_tokens": 122770,
+    "output_tokens": 742,
+    "reasoning_output_tokens": 38,
+    "total_tokens": 123512,
+    "uncached_input_tokens": 5650
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "living room setup editorial",
+  "visual_qa": {
+    "image_sha256": "95d67c73f061068e2b882a83c7cf5936db85a4e6f43ec6263b4a37689af28e04",
+    "model": "gpt-6-sol",
+    "reason": "コンセントタイマーを手で操作する場面が自然に描かれており、明らかな手指や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
