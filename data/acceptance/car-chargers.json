@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9713feead7fc2169d9530c0db5a7f6505af5384703eea5b153598ee8ec489bfb",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 24294,
+    "member_binding_revision": 4,
+    "output_tokens": 1026,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 111,
+    "reused_product_qa": true,
+    "session_id": "01a2694d-88e1-7b93-941a-6d996c3f4365",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fe85db5e12c99079bfa220e220cff4b3415ddf45c8a19e49f266a493626eda4e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "LISEN車 充電器巻き取りしがーソケット usb【2026年・69W急速充電・最小4in1】シガーソケット USB-C+USB-L 80cmケーブル"
+          }
+        ],
+        "reason": "掲載タイトルと本文に巻き取り式の車載充電器であること、USB-CとUSB-Lのケーブルを内蔵することが示されている。人気・定番グループには掲載された評価4.3、レビュー26,306件も整合する。出力値には掲載内で食い違いがあるため、個別紹介で断定する根拠にはしない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Anker PowerDrive 2 Alloy"
+          }
+        ],
+        "reason": "Anker PowerDrive 2 Alloyとして識別でき、掲載本文は車内で2台を同時に充電できる製品と説明する。人気・定番グループには掲載された評価4.4、レビュー12,329件も整合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_usb_c",
+            "quote": "USB Type-Cの2ポートを同時使用した場合、出力は合計40Wとなります。"
+          }
+        ],
+        "reason": "EC-DC09BKとして識別でき、掲載本文がUSB-Cポート2基を明記している。指定グループで紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_usb_c",
+            "quote": "LISENミニメタル車載充電器は2つのUSB-Cポートを搭載"
+          }
+        ],
+        "reason": "掲載タイトルと本文がUSB-Cポート2基の車載充電器を示している。p1の巻き取り式ケーブル内蔵品とは構造が異なり、指定グループで紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_usb_a",
+            "quote": "最大30W出力のUSB-Cポート、最大22.5W出力のUSB-Aポートを搭載。"
+          }
+        ],
+        "reason": "Anker 323 Car Charger (52.5W)として識別でき、掲載本文がUSB-CとUSB-Aの各1ポートを明記している。指定グループで紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_usb_a",
+            "quote": "本製品usb-c シガーソケットは高速充電が可能なSCP急速USB A及びPD3.0のType Cポートを備え"
+          }
+        ],
+        "reason": "UGREEN EC305として識別でき、掲載タイトルと本文がUSB-CとUSB-Aを備える車載充電器と示している。指定グループで紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも車載充電器で、指定された紹介グループに適合する。p1は巻き取り式ケーブル内蔵、p4はUSB-Cポート2基で構造が異なる。p2とp5も掲載名とポート構成が異なる。各商品を個別に紹介するための情報はある。記事は未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
