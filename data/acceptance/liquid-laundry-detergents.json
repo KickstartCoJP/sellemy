@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e1b0c68a1133cb1d23cc20ac9a50967b87eab7c9341ef98f606f6c9fc6324743",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19909,
+    "member_binding_revision": 4,
+    "output_tokens": 1266,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 201,
+    "reused_product_qa": true,
+    "session_id": "01a26a4e-16ab-7be1-954a-582c56ba9dc3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7f170b0b6cfb4917dc8d85d6fe8c6875b944a6fd6aef1d0639b4d4f88539cee6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "トップ 【業務用 大容量】 クリアリキッド 抗菌 4kg 洗濯洗剤 詰め替え 蛍光剤無配合 部屋干し 洗剤 液体"
+          }
+        ],
+        "reason": "掲載情報に「トップ」「クリアリキッド 抗菌」「洗濯洗剤」「液体」とあり、液体洗剤として識別できる。レビュー数6124件も提示されており、「人気・定番」の紹介枠で扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "NANOX one(ナノックスワン) プロ 詰替メガジャンボ1730g パウダリーソープ"
+          }
+        ],
+        "reason": "掲載情報に「NANOX one(ナノックスワン) プロ」「洗濯洗剤」「ジェル」とあり、p1とは別の商品として識別できる。レビュー数4609件も提示されており、「人気・定番」の紹介枠で扱える。掲載文の洗浄性能に関する宣伝表現を実証済みの効果として扱う必要はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fabric_softener_included",
+            "quote": "ボールド 液体【大容量】1950g プレミアムブロッサムの香り 柔軟剤入り 洗濯洗剤 詰め替え"
+          }
+        ],
+        "reason": "掲載タイトルに「ボールド 液体」「柔軟剤入り 洗濯洗剤」と明記されており、割り当てられた枠に合う。香りも掲載情報で識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fabric_softener_included",
+            "quote": "柔軟剤入りの衣料用液体洗剤です。衣類にやさしい中性タイプ。"
+          }
+        ],
+        "reason": "掲載タイトルと説明に「カネヨ石鹸」「柔軟剤入り衣料用液体洗剤」とあり、p3とは異なる商品として識別できる。割り当てられた枠にも合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "indoor_drying",
+            "quote": "アタック 【大容量】抗菌EX 部屋干し用 高湿度90%密集干しでも天日干し級に強力消臭 洗濯洗剤 液体 つめかえ用2380ｇ"
+          }
+        ],
+        "reason": "掲載タイトルに「アタック」「抗菌EX 部屋干し用」「洗濯洗剤 液体」とあり、部屋干し向けの液体洗剤として紹介できる。消臭効果の強さは掲載文だけで実証されたものとは扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "indoor_drying",
+            "quote": "アリエール 液体【大容量】1930g 部屋干し＆スポーツ 洗濯洗剤 詰め替え【Amazon.co.jp限定】"
+          }
+        ],
+        "reason": "掲載タイトルに「アリエール」「部屋干し＆スポーツ 洗濯洗剤」とあり、p5とは異なる部屋干し向けの商品として識別できる。タイトルの1930gと掲載情報中の「詰め替え 1880g」は一致しないため、容量を記事で断定する際は解消が必要だが、商品適合性は損なわない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも衣料用の液体洗剤で、商品名と掲載情報から別の商品として識別できる。各商品は割り当てられた紹介切り口に適合し、確認できた事実を使って個別に紹介できる。記事本文は未提出のため、本文に関する項目は判定対象外としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
