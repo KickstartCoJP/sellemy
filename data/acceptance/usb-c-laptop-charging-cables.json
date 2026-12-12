@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1c08cfc94a60996b36996d1130a31173c0f4b28ccbcc0deb1d80554b400a023e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 22847,
+    "member_binding_revision": 4,
+    "output_tokens": 1078,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 245,
+    "reused_product_qa": true,
+    "session_id": "01a26954-4a00-7523-92c5-23d37690fea3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "07c081d95e08af296ebe8f76173e53b12bbb7348d7fc46137c2721799c5889ff",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「2M/2本 PD対応 100W/5A」「USBC to USBC 充電ケーブル」と本文の「USB-C給電対応のノートPC」から、対象商品と用途を識別できる。レビュー数の記録もあり、人気・定番の紹介枠で扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「UGREEN USB Type C ケーブル PD対応 60W」と本文の「ノートPCやタブレット端末、スマートフォン等」から、対象商品と用途を識別できる。レビュー数の記録もあり、人気・定番の紹介枠で扱える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_power",
+            "quote": "最大100W (20V×5A)"
+          }
+        ],
+        "reason": "掲載情報に「最大100W (20V×5A)」とあり、100W以上の給電に対応するケーブルの紹介枠に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_power",
+            "quote": "USB C 単ポート使用時は、最大140Wの高出力。"
+          }
+        ],
+        "reason": "掲載情報に「USB C 単ポート使用時は、最大140Wの高出力」とあり、100W以上の紹介枠に適合する。「2本のUSB-C ケーブルを1つにまとめました」とも記載され、個別の商品として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "silicone_exterior",
+            "quote": "外装にシリコン素材を使用した3層構造を採用"
+          }
+        ],
+        "reason": "掲載タイトルでPowerLine III Flowと識別でき、本文にシリコン外装とノートPCへの充電用途が記載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "silicone_exterior",
+            "quote": "シリコン素材を採用した、なめらかな手触りのケーブルです。"
+          }
+        ],
+        "reason": "掲載タイトルの型番「MPA-CCECSS10WH」で識別でき、シリコン素材のUSB-Cケーブルとして紹介枠に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のないEvidence審査。6商品はいずれもノートPC充電に使うUSB-Cケーブルとして識別でき、指定された紹介グループに適合する。UGREENのp2とp3は掲載情報にそれぞれ「最大60W」「最大100W (20V×5A)」とあり、Ankerのp4とp5はそれぞれ「2本のUSB-C ケーブルを1つにまとめました」「PowerLine III Flow USB-C & USB-C ケーブル」と記載されている。提示情報に同一商品の色・数量違いだけと示す根拠はない。記事本文に関する判定項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
