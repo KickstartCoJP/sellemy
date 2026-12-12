@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b770f81324ba41a0db1803af75fb164ea88a26be6722a01a6b54b3d19bc0ff3a",
+  "generated_at": "2026-12-12T13:22:58.886539+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4efdbf26ff5a9be730dfec87f067a3354aebbf762d4865958d453e7b9e4eba06",
+  "member_binding_revision": 113,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "94a3a7c4576332751aa2953bc0b2e1a73301f0c0c1a71346892ef66c26cf5d2d",
+  "public_asset": {
+    "bytes": 150314,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4efdbf26ff5a9be730dfec87f067a3354aebbf762d4865958d453e7b9e4eba06",
+    "public_sha256": "e219687d20c6aa68c98388b5970a687434a46a0df29c40ed4f437d3124867996",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T21-42-01-01a26a46-4bad-7583-89e2-7cea6622b52c.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T13:22:58.888511+00:00",
+  "summary": "A hand places sliced fruit on a food dehydrator tray in a home kitchen. Verified PNG, 1536x1024.",
+  "thread_id": "01a26a46-4bad-7583-89e2-7cea6622b52c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 80000,
+    "input_tokens": 85743,
+    "output_tokens": 770,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 86513,
+    "uncached_input_tokens": 5743
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "4efdbf26ff5a9be730dfec87f067a3354aebbf762d4865958d453e7b9e4eba06",
+    "model": "gpt-6-sol",
+    "reason": "手やフードドライヤーの形状に明らかな破綻はなく、記事のテーマにも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
