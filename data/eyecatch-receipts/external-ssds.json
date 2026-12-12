@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "006dc98e19f987debad88ddde446e33498a2207cf90d07f84b20f81b858e1ca9",
+  "generated_at": "2026-12-12T11:05:22.405449+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c910100450f1841392557bc04821b1bdf46368a47cf14046877eef0cab7f1d04",
+  "member_binding_revision": 112,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a31908e07026ba7d74821a93245c396f6eea7503a09d2e4a8f347e3640166669",
+  "public_asset": {
+    "bytes": 130718,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c910100450f1841392557bc04821b1bdf46368a47cf14046877eef0cab7f1d04",
+    "public_sha256": "4b7956b3b02002908fd63757464420477d624756e09531495af34bd27ae44558",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T18-57-36-01a269af-c511-7e30-a4c8-12c503422ff8.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T11:05:22.408070+00:00",
+  "summary": "外付けSSDのケーブルをパソコンのUSB-C端子に合わせる場面。PNG形式と1536×1024を確認済み。",
+  "thread_id": "01a269af-c511-7e30-a4c8-12c503422ff8",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115712,
+    "input_tokens": 121516,
+    "output_tokens": 748,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 122264,
+    "uncached_input_tokens": 5804
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern home desk editorial",
+  "visual_qa": {
+    "image_sha256": "c910100450f1841392557bc04821b1bdf46368a47cf14046877eef0cab7f1d04",
+    "model": "gpt-6-sol",
+    "reason": "手や指、SSDとケーブルの形状に明らかな破綻はなく、ノートパソコンに外付けSSDを接続する場面は記事の内容に合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
