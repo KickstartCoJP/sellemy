@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0220c0bda653acabd6a5a47a9b3bde5f95b5ea5401797317010edc4888f58b24",
+  "generated_at": "2026-12-12T06:06:40.199183+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d561fb4115572267a69223343a56dfbb6418bb493f7724441976eaaea6535f49",
+  "member_binding_revision": 108,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "157128121d3d434e2cc9abc50d97e81694bc9f2ac6a22600edf4bcfe1090204b",
+  "public_asset": {
+    "bytes": 162112,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d561fb4115572267a69223343a56dfbb6418bb493f7724441976eaaea6535f49",
+    "public_sha256": "64659e5d05ad066ef630db94fae676bb94a9189cb4006e76300d4b96e2390511",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T14-46-10-01a268c9-9302-7751-99e6-5f9f72f88f78.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 41,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T06:06:40.200672+00:00",
+  "summary": "衣類をたたんだ引き出しに仕切りを合わせる生活シーン。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a268c9-9302-7751-99e6-5f9f72f88f78",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 94208,
+    "input_tokens": 100088,
+    "output_tokens": 715,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 100803,
+    "uncached_input_tokens": 5880
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_organization_lifestyle",
+  "visual_qa": {
+    "image_sha256": "d561fb4115572267a69223343a56dfbb6418bb493f7724441976eaaea6535f49",
+    "model": "gpt-6-sol",
+    "reason": "引き出しの衣類を仕切りで整理している様子が明瞭で、手や仕切りに明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
