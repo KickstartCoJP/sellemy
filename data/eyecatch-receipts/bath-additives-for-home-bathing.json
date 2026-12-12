@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "367651153529ab572daabeb4a5e25f65ddd55a25add321b65b5f3e0db7bd9c7d",
+  "generated_at": "2026-12-12T23:20:53.288422+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f030f201f59537e1277682ad01a2b45bfcf5e197ad16d5944ca3a4b99ad2f494",
+  "member_binding_revision": 116,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "bf5162d7939c826f0661e7a141b3044d6ce5dee140929721c62356243e860044",
+  "public_asset": {
+    "bytes": 77996,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f030f201f59537e1277682ad01a2b45bfcf5e197ad16d5944ca3a4b99ad2f494",
+    "public_sha256": "00422d63fe386e11a4379859ff1aa39c3262c187af60d977c75ebd69a7ca3aef",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 92.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T07-40-55-01a26c6a-9827-7a91-83e1-7908b3955334.jsonl",
+      "used_percent": 8.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 92.0,
+    "roll": 0,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T23:20:53.289615+00:00",
+  "summary": "家庭の浴槽へ入浴剤を注ぐ一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a26c6a-9827-7a91-83e1-7908b3955334",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 86912,
+    "input_tokens": 92778,
+    "output_tokens": 795,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 93573,
+    "uncached_input_tokens": 5866
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home bath editorial",
+  "visual_qa": {
+    "image_sha256": "f030f201f59537e1277682ad01a2b45bfcf5e197ad16d5944ca3a4b99ad2f494",
+    "model": "gpt-6-sol",
+    "reason": "浴槽に白い入浴剤を注ぐ場面で、手や道具に明らかな形状の異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

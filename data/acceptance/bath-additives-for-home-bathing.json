@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "367651153529ab572daabeb4a5e25f65ddd55a25add321b65b5f3e0db7bd9c7d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20051,
+    "member_binding_revision": 4,
+    "output_tokens": 1047,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 144,
+    "reused_product_qa": true,
+    "session_id": "01a26c79-426f-7053-a49c-da895179b09d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3000dff4e269d00960f7cb83daede8ab06a15a2c6e2a765c5709cfaa794771ca",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "商品掲載情報に「シークリスタルス エプソムソルト オリジナル」「入浴剤 無香料」とあり、無香料の入浴剤として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "商品掲載情報に「温素 澄明の湯 入浴剤」「ヒノキ の香り」とあり、p1とは異なる商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "assorted_fizzy_tablets",
+            "quote": "ライオンケミカル 薬用発泡 入浴剤 8つの香り 炭酸 ガス 48錠入(8種×6錠)"
+          }
+        ],
+        "reason": "商品掲載情報に「ライオンケミカル 薬用発泡 入浴剤 8つの香り」「48錠入(8種×6錠)」とあり、香りを選べる発泡タイプに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "assorted_fizzy_tablets",
+            "quote": "発泡入浴剤「温泡」の「こだわりゆず・森・ローズ」と「フローラルシーン・ボタニカルタイム」を詰め合わせた選べて楽しい84錠入"
+          }
+        ],
+        "reason": "商品掲載情報に「発泡入浴剤『温泡』」の複数シリーズを詰め合わせた84錠入りとあり、香りを選べる発泡タイプに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cloudy_onsen_bath",
+            "quote": "奥飛騨温泉郷の天然湯の花100%。乳白色のミネラル豊富なにごり湯、ご家庭で温泉気分。250g入り。"
+          }
+        ],
+        "reason": "商品掲載情報の名称は「サカエ商事 天然湯の花 (徳用) F-250」で、説明に乳白色のにごり湯とある。brand欄の「Orly」と掲載名称には食い違いがあるため、記事ではブランドを断定せず掲載名称に沿って紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cloudy_onsen_bath",
+            "quote": "【湯色】まっ白な乳白色(にごりタイプ)"
+          }
+        ],
+        "reason": "商品掲載情報に「日本の名湯」「乳頭(秋田)」「にごり湯 温泉タイプ」とあり、p5とは異なる入浴剤として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。6商品はいずれも家庭用の入浴剤として識別でき、各紹介グループに適合する。発泡タイプの2商品は別ブランドの詰め合わせ、にごり湯タイプの2商品は天然湯の花と温泉タイプの入浴剤であり、同一商品の色・容量・包装違いとする根拠はない。各商品を確認できた特徴に沿って個別に紹介できる。効能や使用上の具体的な主張は記事作成時に別途審査する。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
