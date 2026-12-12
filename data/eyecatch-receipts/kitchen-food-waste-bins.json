@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7df333125b4d2137839d1f8418e55d56383b177cac017bf35c96d885efc9fafa",
+  "generated_at": "2026-12-12T04:38:37.126562+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a182ce5ecb27dd1ffdf92e9401d93776d7c7129e2e252a3dee120c134db20c97",
+  "member_binding_revision": 106,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "82a552737d7f15a00617efd069193897746228f889172397a31e8af61882077b",
+  "public_asset": {
+    "bytes": 100902,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a182ce5ecb27dd1ffdf92e9401d93776d7c7129e2e252a3dee120c134db20c97",
+    "public_sha256": "eae36ea16060cbba7855f35d4adca7e2be27cee586e259c96812453171337ace",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T13-24-14-01a2687e-8ff2-7743-9079-1f862be40b32.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 64,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T04:38:37.129249+00:00",
+  "summary": "キッチンのふた付きごみ箱へ野菜くずを捨てる生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2687e-8ff2-7743-9079-1f862be40b32",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 75264,
+    "input_tokens": 80811,
+    "output_tokens": 784,
+    "reasoning_output_tokens": 28,
+    "total_tokens": 81595,
+    "uncached_input_tokens": 5547
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "a182ce5ecb27dd1ffdf92e9401d93776d7c7129e2e252a3dee120c134db20c97",
+    "model": "gpt-6-sol",
+    "reason": "キッチンで生ごみをふた付きごみ箱に捨てる場面で、明らかな手足の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
