@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2d3261019f2415ffcbc6004d87c4dd1386e4f057335580d901baac96a8695b76",
+  "metadata": {
+    "eval_count": 971,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6434,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "a61c6905205f305f80e5bc06d9a04305b58d30612256ece0a7f2a1311d60c931",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "腕や脚はもちろん"
+          }
+        ],
+        "reason": "BSTEP 除毛クリーム is a distinct body hair removal cream (230g) fitting the 'popular' axis. Evidence confirms it is for arms and legs.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "クリームをぬるのも取るのも１本で簡単"
+          }
+        ],
+        "reason": "Epilat 除毛クリーム is a distinct body hair removal cream (150g) fitting the 'popular' axis. Evidence confirms it includes a spatula for application and removal.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vio_300g",
+            "quote": "付属のヘラをお肌に垂直に当てながらクリームを取り除く。"
+          }
+        ],
+        "reason": "Schick Body Hair Remover is a distinct body hair removal cream (150g) fitting the 'vio_300g' (spatula included) axis. Evidence confirms it includes a spatula and specifies usage restrictions.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vio_300g",
+            "quote": "専用のヘラで毛の根元までクリームが届くように"
+          }
+        ],
+        "reason": "CHAPUP Hair Remover is a distinct body hair removal cream (280g) fitting the 'vio_300g' (spatula included) axis. Evidence confirms it includes a dedicated spatula.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bath_use",
+            "quote": "お風呂場での使用OK。"
+          }
+        ],
+        "reason": "TBC Epil Remover N is a distinct body hair removal cream (200g) fitting the 'bath_use' axis. Evidence confirms it is usable in the bath and includes a spatula.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bath_use",
+            "quote": "150g チューブ + スポンジ"
+          }
+        ],
+        "reason": "Veet Pure Bath Time is a distinct body hair removal cream (150g) fitting the 'bath_use' axis. Evidence confirms it includes a sponge and is designed for bath time use.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct body hair removal creams appropriate for the topic. They correctly map to the three editorial axes (Popular, Spatula/Scraper included, Bath use) without being mere accessories or duplicates. Evidence supports their identity and specific features.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
