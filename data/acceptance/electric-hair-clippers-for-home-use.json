@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "243ed10b5731e6452f16a1e120b210994c68d6d38054bb1fd0bf3814d9b5b20c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19879,
+    "member_binding_revision": 4,
+    "output_tokens": 1024,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 247,
+    "reused_product_qa": true,
+    "session_id": "01a25a69-47e5-7ff2-86da-d7739d48f8a3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c730ab45d775216a1a9f1db0f16520bc91e24099edbff7eb4e30095fa5717db9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Douyearの充電式ヘアカッター。掲載情報に長さ調節用コームと本体ダイヤルの記載があり、家庭用の選択肢として紹介できる。人気・定番グループには、提示されたレビュー件数8388件が対応する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Ibealutyの充電式ヘアカッター。掲載情報に長さ調節とガイドコームの記載があり、家庭用の選択肢として紹介できる。人気・定番グループには、提示されたレビュー件数6449件が対応する。掲載文中の切れ味や乳児への安全性の宣伝は、実証済みの性能として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "corded_ac",
+            "quote": "【Power source】AC power (with power adapter)"
+          }
+        ],
+        "reason": "Panasonic ER511P-Gのヘアカッター。掲載情報の「AC power (with power adapter)」がコンセントにつないで使うグループを支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "corded_ac",
+            "quote": "power cord/ AC power"
+          }
+        ],
+        "reason": "PHILIPS HC3505/15のヘアカッター。掲載タイトルに「power cord/ AC power」とあり、コンセントにつないで使うグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_ac",
+            "quote": "can be used with or without cord"
+          }
+        ],
+        "reason": "PHILIPS HC3530/60のヘアカッター。掲載タイトルの「Charging/AC」と商品説明の「can be used with or without cord」が、充電・コンセント両用のグループを支える。p4とは給電方式と型番が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_ac",
+            "quote": "Power Source Charging/AC type"
+          }
+        ],
+        "reason": "Panasonic ER-GF42-Wのヘアカッター。掲載情報の「Power Source Charging/AC type」が充電・コンセント両用のグループを支える。p3とは給電方式と型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用ヘアカッターとして識別でき、指定された各紹介グループに適合する。p3とp6、p4とp5はそれぞれ型番と給電方式が異なる。各商品の紹介に使える情報があり、商品選定を差し戻す根拠はない。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
