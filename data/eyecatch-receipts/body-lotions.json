@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a43e9ffd4f3de2578c3842f2b205657ec351e9af6544386f3c45f47ed1ecda2c",
+  "generated_at": "2026-12-12T06:49:01.429340+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1f17ffa10c1444e36cf30d8ff2b516f23bc8cd74dfcf06b8eacada12f11dbc11",
+  "member_binding_revision": 109,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "efa5ccdc1e8cd113ffcc91537ec540d836ca78fdb37a6fe59d65bda5d5be9bff",
+  "public_asset": {
+    "bytes": 133516,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1f17ffa10c1444e36cf30d8ff2b516f23bc8cd74dfcf06b8eacada12f11dbc11",
+    "public_sha256": "be3dee5dcac431b855d38c380f403e23f6df5bd08bc4bdba289f8a1b1867329f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T15-41-38-01a268fc-590d-7971-93bf-99b00e777e15.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 13,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T06:49:01.430803+00:00",
+  "summary": "洗面台で腕にボディローションを塗る場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a268fc-590d-7971-93bf-99b00e777e15",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 100224,
+    "input_tokens": 105755,
+    "output_tokens": 718,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 106473,
+    "uncached_input_tokens": 5531
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity skincare",
+  "visual_qa": {
+    "image_sha256": "1f17ffa10c1444e36cf30d8ff2b516f23bc8cd74dfcf06b8eacada12f11dbc11",
+    "model": "gpt-6-sol",
+    "reason": "腕にローションを塗る場面で、手指や腕に明らかな形状の異常は見られず、記事の題材にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a43e9ffd4f3de2578c3842f2b205657ec351e9af6544386f3c45f47ed1ecda2c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19349,
+    "member_binding_revision": 4,
+    "output_tokens": 1126,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 151,
+    "reused_product_qa": true,
+    "session_id": "01a268d1-537e-74c0-a60f-df3c1535a05e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "efa5ccdc1e8cd113ffcc91537ec540d836ca78fdb37a6fe59d65bda5d5be9bff",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Vaseline(ヴァセリン) アドバンスドリペア ボディローション 無香性 ボディミルク 400ミリリットル (x 1)"
+          }
+        ],
+        "reason": "掲載名「アドバンスドリペア ボディローション 無香性」が商品と用途を識別する。評価4.4、レビュー8796件も提示されており、「人気・定番」で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Neutrogena ニュートロジーナ ノルウェーフォーミュラ インテンスリペア ボディエマルジョン 超乾燥肌用 保湿 ボディクリーム 無香料 単品 250ml"
+          }
+        ],
+        "reason": "掲載名「ノルウェーフォーミュラ インテンスリペア ボディエマルジョン」が商品を識別する。評価4.4、レビュー7786件も提示されており、「人気・定番」で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented",
+            "quote": "ジョンソンボディケア ドリーミーアロマミルク 500ml ラベンダーとカモミールの香り"
+          }
+        ],
+        "reason": "提示された掲載名に「ドリーミーアロマミルク」と「ラベンダーとカモミールの香り」があり、商品識別と香りの切り口への適合を確認できる。追加の性能主張には根拠がない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented",
+            "quote": "Vaseline(ヴァセリン)ディープリーエンリッチド ボディローション フォレストレモンの香り 300ml"
+          }
+        ],
+        "reason": "掲載名の「ディープリーエンリッチド ボディローション フォレストレモンの香り」により、p1とは異なる製品として識別でき、香りの切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "face_and_body",
+            "quote": "Cetaphil Moisturizing Lotion for Dry and Sensitive Skin; Suitable for Face & Body."
+          }
+        ],
+        "reason": "掲載情報は「セタフィル モイスチャライジング ローション」を識別し、顔と体への使用を明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "face_and_body",
+            "quote": "ケアセラ(CareCera) APフェイス&ボディ乳液 大容量本体 400ml"
+          }
+        ],
+        "reason": "掲載名「ケアセラ APフェイス&ボディ乳液 大容量本体 400ml」が商品を識別し、顔と体の切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもボディローションまたは乳液で、商品名から別の製品として識別でき、指定された紹介切り口に適合する。p1とp4は同じブランドだが、掲載名はそれぞれ「アドバンスドリペア ボディローション 無香性」と「ディープリーエンリッチド ボディローション フォレストレモンの香り」であり、同一商品の色・包装違いとする積極的な根拠はない。提示された名称、掲載情報、評価件数で各商品を簡潔に紹介できる。本文は未提出のため本文項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
