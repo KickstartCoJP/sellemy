@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "737df32021630fff11641b7c50b06ad9e15029550a1b3c6182015efc2e4dea7e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21238,
+    "member_binding_revision": 4,
+    "output_tokens": 1107,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 284,
+    "reused_product_qa": true,
+    "session_id": "01a26c5f-b497-7f82-b806-8cafaf860d58",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5bdb58469d793effd5e77bb7eda1bed5cc48f13fe4e30fcf29b639b18f69d4fd",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「電池式ペッパーミル 70ml容器」と明記する。候補データのレビュー数は2333件で、人気・定番の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「USB充電式」「110mlコンテナ」「充電ベース」を明記する。候補データのレビュー数は2168件で、人気・定番の切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact",
+            "quote": "サイズ(約):幅4×奥行4×高さ14cm (約180g)、スタンドセット時/幅7×奥行6×高さ15cm (約210g)"
+          }
+        ],
+        "reason": "「ラッセルホブス 充電式ミル ソルト＆ペッパー ミニ 7941JP」と識別でき、掲載情報に小型の寸法がある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact",
+            "quote": "CIRCLE JOY 小型 充電式ペッパーミルセット 電動 ステンレス製ペッパーミル 厚さを外部で調整する 30ml容器 木製収納ベース 2本セット ミニサイズ シルバー"
+          }
+        ],
+        "reason": "掲載タイトルに「小型 充電式ペッパーミルセット」「30ml容器」「ミニサイズ」とあり、小型タイプとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "charging_base",
+            "quote": "電動ミルをベースに置くだけで（充電ポートに合わせて）、2つの電動ミルを同時に充電できます。"
+          }
+        ],
+        "reason": "TOMEEMの電動ミルセットと識別でき、掲載情報は2本をベースに置いて充電できると明記する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "charging_base",
+            "quote": "充電ベース付きで、置くだけで簡単に充電できます。"
+          }
+        ],
+        "reason": "AIKAROの電動ソルト＆ペッパーミルセットと識別でき、掲載情報は充電ベース付属と明記する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも電動ソルト・ペッパーミルに該当し、各紹介切り口で個別に紹介できる。p1とp2は同じブランドだが、掲載情報では電池式70mlとUSB充電式110mlという構成の違いがある。p4も30mlの小型充電式セットとして識別できる。明白な重複や無関係な商品を示す根拠はない。記事が未提出のため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
