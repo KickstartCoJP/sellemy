@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ea25c8c9e5e87892f0944ff967e267c8c24b23e43573e5d4cafc1a49e293fd2b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21804,
+    "member_binding_revision": 4,
+    "output_tokens": 1152,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 241,
+    "reused_product_qa": true,
+    "session_id": "01a2697d-1046-7db2-9991-02092e4f9ce2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e16bc4a24572712f4eba4f66ac11db1e60a2de31d0dc4d88afa5f5cebdcd265c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「UGREEN カードリーダー USB-C/A SD TF 2in1 MicroSD」はSD・microSDを扱うUSB-Cカードリーダーと示す。レビュー数24657件も定番の紹介切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「SUNTRSI 3-in-1 Type-c/ライトニングー カードリーダー」は対象カテゴリの製品を示す。レビュー数21475件が定番の紹介切り口を支える。端子ごとの対応範囲は記事で断定しないこと。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_microsd",
+            "quote": "小型とストラップ付き：TF microSDリーダーは小さいデザインとフレンドリーなキーホルダーワイヤー付いて"
+          }
+        ],
+        "reason": "掲載情報はmicroSD用USB-Cリーダーと示し、「小型とストラップ付き」と明記している。p1のSD・microSD対応USB-C/A型とは構成が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_microsd",
+            "quote": "USB C 3.0オスプラグ付きのコンパクトなマイクロSDカードリーダー。"
+          }
+        ],
+        "reason": "掲載タイトルは「Amazonベーシック microSD カードリーダー USB C 3.0」。本文もコンパクトなmicroSD用リーダーと示しており、割り当てられた切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_charging",
+            "quote": "UGREEN sdカードリーダー マグネット式 カードリーダー 充電+転送同時·MagSafe"
+          }
+        ],
+        "reason": "掲載タイトルに「マグネット式」「充電+転送同時」とあり、磁石固定・充電同時対応の切り口に合う。p1、p3とは機能構成が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_charging",
+            "quote": "マグネットでピタッとくっつくUSB-Cカードリーダー。"
+          },
+          {
+            "axis_id": "magnetic_charging",
+            "quote": "カードリーダーとして使用しながらもお使いのスマホに最大42.5Wまでの高出力で パススルー急速充電が可能です。"
+          }
+        ],
+        "reason": "掲載本文に磁石固定と、カードリーダー使用中のパススルー充電が明記されている。Anker MagGo製品としてp5とも識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもスマートフォン向けUSB-Cカードリーダーとして紹介可能。p1はSD・microSD対応のUSB-C/A型、p3は小型のmicroSD用USB-C型、p5は磁石固定・充電同時対応型で、同じUGREENでも構成が異なる。ほかの3商品にも重複を示す根拠はない。各商品の掲載情報は割り当てられた紹介切り口を支えている。記事本文がないため、記事固有の項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

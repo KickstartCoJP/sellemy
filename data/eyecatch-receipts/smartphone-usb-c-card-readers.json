@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ea25c8c9e5e87892f0944ff967e267c8c24b23e43573e5d4cafc1a49e293fd2b",
+  "generated_at": "2026-12-12T09:44:37.748156+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "24a9b6be69277c20d599562df25a3094fff9c6edeb88757a6b3812d5a10258cd",
+  "member_binding_revision": 111,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e16bc4a24572712f4eba4f66ac11db1e60a2de31d0dc4d88afa5f5cebdcd265c",
+  "public_asset": {
+    "bytes": 115086,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "24a9b6be69277c20d599562df25a3094fff9c6edeb88757a6b3812d5a10258cd",
+    "public_sha256": "74c22964919c567290b5b52e0411026843cf5ef7414b93a1e19ed6f3a0495261",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T17-31-42-01a26961-1ece-7901-8d0b-02e5911374fb.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T09:44:37.749540+00:00",
+  "summary": "スマートフォンにつないだUSB-CカードリーダーへmicroSDカードを差し込む場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a26961-1ece-7901-8d0b-02e5911374fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 144896,
+    "input_tokens": 150677,
+    "output_tokens": 751,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 151428,
+    "uncached_input_tokens": 5781
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "close-up device interaction",
+  "visual_qa": {
+    "image_sha256": "24a9b6be69277c20d599562df25a3094fff9c6edeb88757a6b3812d5a10258cd",
+    "model": "gpt-6-sol",
+    "reason": "スマートフォンに接続したカードリーダーへmicroSDカードを差し込む場面で、手指や機器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
