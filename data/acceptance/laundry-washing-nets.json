@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "12e8f5d4f7eaa219ce97c6686f1e16394683d0fe227e295f904508894fc99fc6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21511,
+    "member_binding_revision": 4,
+    "output_tokens": 998,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 203,
+    "reused_product_qa": true,
+    "session_id": "01a269b9-ca90-7c72-9e1b-615726ade055",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "aceb290723dbd98340e91797eec35f7096aa3f1b2d3258c6d6f01d2f0370671b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報で90×110cmの特大洗濯ネットと識別できる。大きな洗濯物向けの選択肢として紹介可能で、観測されたレビュー数も人気・定番の切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「ふくらむ洗濯ネット」「じゃばら構造」「057235」からp1や角型商品とは異なる商品と識別できる。大物向けの選択肢として紹介可能で、観測されたレビュー数も人気・定番の切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mesh_type",
+            "quote": "特長1：目の粗いメッシュ生地の角型洗濯ネット"
+          }
+        ],
+        "reason": "型番057005の目の粗い角型洗濯ネットと識別できる。網目で選ぶ切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mesh_type",
+            "quote": "特長1：目の細かいメッシュ生地の角型洗濯ネット"
+          }
+        ],
+        "reason": "型番057007の目の細かい角型洗濯ネットと識別できる。p3とは網目の構造が異なり、網目で選ぶ切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "set_composition",
+            "quote": "L:60*50cm*1 M:50*40cm*2 S:40*30cm*2"
+          }
+        ],
+        "reason": "L・M・Sの3サイズを組み合わせた角型5枚セットと識別できる。サイズ構成で選ぶ切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "set_composition",
+            "quote": "ユノックス 約40×50cm洗濯ネット 角型【5枚セット】"
+          }
+        ],
+        "reason": "約40×50cmの角型5枚セットと識別できる。p5とはブランドとサイズ構成が異なり、セット内容で選ぶ切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも洗濯ネットで、各紹介切り口に2商品ずつ適合する。p3とp4は同じブランド・サイズだが、掲載情報にそれぞれ「目の粗いメッシュ生地」「目の細かいメッシュ生地」とあり、型番も057005と057007で異なる。ほかにも同一商品と判断できる根拠はない。各商品の形状、網目、サイズまたはセット内容に基づき、個別に紹介できる。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
