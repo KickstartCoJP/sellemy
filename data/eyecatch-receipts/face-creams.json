@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "fe1c1f32645f1af886ee1c0b47be09e7d4a6016b0e69cd925a0989ea3e45294d",
+  "generated_at": "2026-12-12T13:39:25.150255+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "23af166f966adaf0cc9d7a5caa90fd104010d14ee78188bdfe1769fe56ce0731",
+  "member_binding_revision": 113,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1389211d093365cb9c55e38c5f8e0782644723805dac9aef1684e45fe1f2a48e",
+  "public_asset": {
+    "bytes": 111960,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "23af166f966adaf0cc9d7a5caa90fd104010d14ee78188bdfe1769fe56ce0731",
+    "public_sha256": "b4155895a5c558860ddef5ffacf4b0434830e06b5623a25c0a1b75a2731d375c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T21-42-01-01a26a46-4bad-7583-89e2-7cea6622b52c.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 42,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T13:39:25.151653+00:00",
+  "summary": "A person applies face cream at a calm bathroom vanity. Verified PNG, 1536x1024.",
+  "thread_id": "01a26a46-4bad-7583-89e2-7cea6622b52c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 153600,
+    "input_tokens": 159252,
+    "output_tokens": 747,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 159999,
+    "uncached_input_tokens": 5652
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "daily skincare editorial",
+  "visual_qa": {
+    "image_sha256": "23af166f966adaf0cc9d7a5caa90fd104010d14ee78188bdfe1769fe56ce0731",
+    "model": "gpt-6-sol",
+    "reason": "A person is applying face cream to her cheek; the visible hand anatomy and objects appear plausible, and the image matches the article topic.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
