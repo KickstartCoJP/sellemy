@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f814bcb392338934c89ab6e4c79a4933f67e6948bda15841748c9ac26e26df46",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18125,
+    "member_binding_revision": 4,
+    "output_tokens": 1447,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 545,
+    "reused_product_qa": true,
+    "session_id": "01a25a56-12fa-75b2-b5d5-ff2754683bad",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "24e7eebf82d76e39dc5476bbbb1bb3d34e0f05374fff21cb39c388b3b7045833",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Customer Reviews\n4.6 4.6 out of 5 stars\n(82,021)"
+          }
+        ],
+        "reason": "掲載タイトルと取得済みの商品ページにHandy Laundryのウール製ドライヤーボールとあり、商品ページには「Size ‎6個 (x 1)」および「(82,021)」件のレビューが記載されている。人気・定番の切り口に合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「KINTOR ウールドライヤーボールXL 6個パック」。提示された評価4.6、レビュー10,264件は人気・定番の切り口を支える。性能に関する追加資料はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "four_pack",
+            "quote": "ハンディランドリーランドリードライヤーボール、衣類は柔らかく、ふわふわ、しわが少なく、静電気の付着が少ない、柔軟剤の自然な代替品、乾燥時間を短縮し、エネルギーを節約します(4個セット)"
+          }
+        ],
+        "reason": "掲載タイトルに「ハンディランドリーランドリードライヤーボール」および「(4個セット)」とあり、4個入りの切り口に合う。性能を述べる掲載文言は実証された効果として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "four_pack",
+            "quote": "内容:ドライヤーボール(合計4個)。"
+          }
+        ],
+        "reason": "取得済みの商品ページに「内容:ドライヤーボール(合計4個)。」とあり、XIEHEの4個入り商品として切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wool_material",
+            "quote": "100%ニュージーランドウールドライヤーボールXLサイズ – 6パック"
+          }
+        ],
+        "reason": "掲載タイトルは「100%ニュージーランドウールドライヤーボールXLサイズ – 6パック」で、ウール製の切り口に合う。赤ちゃんへの安全性、低刺激性、使用回数などの宣伝文句は確認済みの事実として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wool_material",
+            "quote": "ウール製ドライヤーボール 天然の柔軟剤 再利用可能"
+          }
+        ],
+        "reason": "掲載タイトルに「ウール製ドライヤーボール」とあり、ウール製の切り口に合う。p1と文言が近いものの、同一商品本体を示す資料は提示されていない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも衣類乾燥用ボールとして紹介でき、各2件の割り当ては既存の紹介切り口に合う。p1とp6の掲載文言は近いが、同一商品との確証はない。出典のない任意仕様や、掲載文中の乾燥時間短縮などの性能・安全性の主張は未確認として扱う。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

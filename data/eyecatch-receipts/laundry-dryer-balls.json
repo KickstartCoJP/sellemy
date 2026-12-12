@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f814bcb392338934c89ab6e4c79a4933f67e6948bda15841748c9ac26e26df46",
+  "generated_at": "2026-12-12T06:45:16.697392+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ac5667de45c5a0a669ba40c51e06603a55f6e39b97166734020cf41438826091",
+  "member_binding_revision": 109,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "24e7eebf82d76e39dc5476bbbb1bb3d34e0f05374fff21cb39c388b3b7045833",
+  "public_asset": {
+    "bytes": 106784,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ac5667de45c5a0a669ba40c51e06603a55f6e39b97166734020cf41438826091",
+    "public_sha256": "ef2a7157e0bd2d6d25f4f82594ddadd719709e16f0c10cb09538c008c1ba2e31",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T15-41-38-01a268fc-590d-7971-93bf-99b00e777e15.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 61,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T06:45:16.699373+00:00",
+  "summary": "乾燥機にウール製ドライヤーボールを入れる場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a268fc-590d-7971-93bf-99b00e777e15",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 63488,
+    "input_tokens": 69081,
+    "output_tokens": 730,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 69811,
+    "uncached_input_tokens": 5593
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in laundry scene",
+  "visual_qa": {
+    "image_sha256": "ac5667de45c5a0a669ba40c51e06603a55f6e39b97166734020cf41438826091",
+    "model": "gpt-6-sol",
+    "reason": "乾燥機の中の衣類にドライヤーボールを入れる場面が写っており、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
