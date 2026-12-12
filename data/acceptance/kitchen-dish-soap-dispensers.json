@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "143af7e03b8a226c362daf67905b69a651c2d4099644dc1ccbc7d8f8a926d0f8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19054,
+    "member_binding_revision": 4,
+    "output_tokens": 1317,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 321,
+    "reused_product_qa": true,
+    "session_id": "01a254cb-03f0-7d93-84be-65386c140c97",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ce21a50b41ced867c1b18f6cb79392e797febbaf3d0a4b8175cde11504b0c2dc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載商品名は「JASAI(ジャサイ) クリアガラスソープディスペンサー」「プレミアムキッチンソープディスペンサー」と明記する。ガラス製の据え置き型を探す読者に紹介できる。詳細仕様は未確認として扱う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報（https://www.amazon.co.jp/dp/B0829N8C9G）は「OXO(オクソー) ステンレス ソープ ディスペンサー 液体用 350ml」と記す。液体用の据え置き型として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sink_space",
+            "quote": "スポンジホルダー ソープディスペンサー付 ワンプッシュで洗剤が出せる"
+          }
+        ],
+        "reason": "掲載商品名は「スポンジホルダー ソープディスペンサー付 ワンプッシュで洗剤が出せる」と明記する。スポンジ置き場と洗剤容器をまとめたい用途に合う。単なるスポンジホルダーではなく、ディスペンサー付きの製品である。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sink_space",
+            "quote": "Wall Soap Dispenser, Suction Type, For Shampoo and Liquid Detergent"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報（https://www.amazon.co.jp/dp/B0091GD8AI?th=1）は「Wall Soap Dispenser, Suction Type, For Shampoo and Liquid Detergent」と記す。壁面への設置でシンク周りの置き場所を工夫する切り口に合う。掲載情報には取り付け面を滑らかで光沢のある面に限る注意もある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slim_countertop",
+            "quote": "Approx. W 2.2 x D 2.2 x H 7.3 inches (5.5 x 5.5 x 18.5 cm), Tower, Detergent"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報（https://www.amazon.co.jp/dp/B08VVZ2XPK?th=1）は山崎実業の5213について「Approx. W 2.2 x D 2.2 x H 7.3 inches (5.5 x 5.5 x 18.5 cm)」および「Detergent」と記す。細身の据え置き型という切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slim_countertop",
+            "quote": "combines a full metal material with a slim cylindrical shape"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報（https://www.amazon.co.jp/dp/B0863SPFX3?th=1）はGLUBEEのディスペンサーについて「Dishwashing Liquid」と「slim cylindrical shape」を記す。細身の据え置き型として紹介できる。掲載情報内の寸法表記には差があるため、正確な寸法は主張しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6件は掲載商品名とASINから、それぞれ識別できる食器用洗剤に使えるディスペンサーまたはディスペンサー付き製品であり、割り当てられた切り口にも合う。p1とp6を同一商品と示す積極的な根拠はない。未確認の仕様や性能を補わずに、各商品の形状や置き方に沿った簡潔な紹介が可能。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
