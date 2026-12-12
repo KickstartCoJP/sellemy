@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "dd23d05ea2f2d10bac19be3c8a8a4eb03fa9cbccb6bdc16e9752f37a01d82c00",
+  "generated_at": "2026-12-12T14:45:40.527044+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c5656826cdbcca085ec03cf0f1bd31055b008440d020224cf559749cb40d7c28",
+  "member_binding_revision": 114,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b40ccc6b0ce5d05056b0d5c9cb7c9828689ef493637cac6cffabb203faaff14d",
+  "public_asset": {
+    "bytes": 138510,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c5656826cdbcca085ec03cf0f1bd31055b008440d020224cf559749cb40d7c28",
+    "public_sha256": "a994babe120183976fcbec7319ff77b1a451074a5a2af174bd83856d698e57fd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T23-01-52-01a26a8f-6467-7993-84e0-ec1422c560ca.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T14:45:40.529551+00:00",
+  "summary": "キッチンで折りたたみ洗い桶に食器をつけ置きする一場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a26a8f-6467-7993-84e0-ec1422c560ca",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152320,
+    "input_tokens": 158131,
+    "output_tokens": 640,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 158771,
+    "uncached_input_tokens": 5811
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "daily_goods_home_utility",
+  "visual_qa": {
+    "image_sha256": "c5656826cdbcca085ec03cf0f1bd31055b008440d020224cf559749cb40d7c28",
+    "model": "gpt-6-sol",
+    "reason": "折りたたみ式の洗い桶に食器をつけ置きしている場面で、手や桶に明らかな形状の異常は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
