@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5a61aa99a533c25201aa35b23e91d66308950714cea17c4e594620d9a73c06de",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18104,
+    "member_binding_revision": 4,
+    "output_tokens": 1307,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 303,
+    "reused_product_qa": true,
+    "session_id": "01a26895-2f66-7972-ab19-b5f923718b98",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "54beb5c1b4c5ba5228fca32af4d36d698ed18b7944906876275262682057c40d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AMERTEERの充電式・赤色レーザー付きプレゼンター。取得済み掲載情報にスライド送り・戻しとUSB充電の記載があり、定番の操作機器として紹介できる（https://www.amazon.co.jp/dp/B07NQHGVLH）。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Canon PR1100-Rという型番で識別できる赤色レーザーポインター。取得済み掲載情報にワイヤレスでのスライド操作とUSBレシーバー接続の記載があり、定番の選択肢として紹介できる（https://www.amazon.co.jp/dp/B07SCDNFNC?th=1）。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "finger_worn",
+            "quote": "コクヨ パワポ操作用 フィンガープレゼンター 黒曜石 ELA-FP1"
+          }
+        ],
+        "reason": "商品名「コクヨ パワポ操作用 フィンガープレゼンター 黒曜石 ELA-FP1」から、プレゼンテーション用で指に装着する型の独立した商品と識別できる。追加仕様は未確認のまま扱う（https://www.amazon.co.jp/dp/B00D63BIAO）。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "finger_worn",
+            "quote": "An antibacterial remote control that can be worn on the finger for page forwarding and returning"
+          }
+        ],
+        "reason": "Canon PR5000-Cという型番で識別できるリング型ページクリッカー。取得済み掲載情報に指への装着とページ送り・戻しの記載があり、指定の切り口に合う（https://www.amazon.co.jp/dp/B09QCTFGBL?th=1）。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "green_laser",
+            "quote": "【緑レーザー + 遠隔操作 】 テクノロジック 「 レーザーポインター ミドリちゃんSlim 」"
+          }
+        ],
+        "reason": "商品名に「ミドリちゃんSlim」と型番「TCG-006」があり、緑色レーザーと遠隔操作を掲げるプレゼンテーション用機器として識別できる。追加の性能は未確認のまま扱う（https://www.amazon.co.jp/dp/B0CTQLBLBH）。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "green_laser",
+            "quote": "ロジクール ポインター R800t ブラック 緑色レーザー"
+          }
+        ],
+        "reason": "商品名の「ロジクール ポインター R800t」と「緑色レーザー」から、指定の切り口に合う独立したプレゼンテーション用機器と識別できる。追加の性能は未確認のまま扱う（https://www.amazon.co.jp/dp/B07RMQ2B69）。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもプレゼンテーション用の操作機器として識別でき、指定された3つの紹介切り口に各2商品が適合する。p2の「PR1100-R」は赤色レーザーポインター、p4の「PR5000-C」は指に装着するページクリッカーで、同一商品を示す根拠はない。p3・p5・p6は取得済みの商品名と掲載情報の範囲で紹介可能だが、未確認の仕様や性能を記事の事実として追加してはならない。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
