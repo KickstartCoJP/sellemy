@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "27d73c927f75d9c8f317319d11c7c37ab4eb9e7854ab1f0b88ac160624586133",
+  "metadata": {
+    "eval_count": 855,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6333,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "ea4e641419793719f4435619b0ee543c089e8b7cabbb36d85ac2b81d80840f95",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ANABAS SE-001 はタイマー機能付きの定番モデルとして「人気・定番」軸に適合。取扱説明書によるタイマー動作の根拠あり。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Toffy K-FS2 は半熟から固ゆでまで調整可能な機能を持ち、「人気・定番」軸に適合。メーカーページによる機能説明の根拠あり。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "sology は最大 7 個対応かつ固さ調節可能で、「卵の仕上がりを選びたい人向け」軸に適合。商品タイトルによる機能記載の根拠あり。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "アピックス エッグマイスターは温泉卵・半熟・固ゆでの多様な設定を持ち、「卵の仕上がりを選びたい人向け」軸に適合。メーカー資料によるモード記載の根拠あり。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Russell Hobbs 3000JP はゆで卵器として機能しつつ蒸し器としても利用可能で、「卵以外の蒸し料理にも使いたい人向け」軸に適合。メーカーページによるタイマー・蒸し機能の根拠あり。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Vitantonio VFS-20-I はエッグトレイとスチーマーの併用が可能で、「卵以外の蒸し料理にも使いたい人向け」軸に適合。メーカーページによる調理用途の根拠あり。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "6 つの商品はすべて「電気式ゆで卵メーカー/スチームクッカー」というカテゴリに適合し、互いに異なるブランド（ANABAS, Toffy, sology, アピックス, Russell Hobbs, Vitantonio）および型番・機能特性を有する独立した商品として識別可能です。色やパッケージの違いのみによる重複は確認されず、アクセサリーや交換部品が混在していることもありません。各商品は割り当てられた比較軸（人気・定番、卵の仕上がり選び、蒸し料理利用）に適合しており、提供された根拠情報（メーカー資料、商品タイトル等）から紹介と推薦が可能であることが確認されました。",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
