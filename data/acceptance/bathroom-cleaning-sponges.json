@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7edf4a39241a0761f5129d7c69aa2d94ef9540cd75bd45f34e512e239e5af111",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20342,
+    "member_binding_revision": 4,
+    "output_tokens": 1424,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 418,
+    "reused_product_qa": true,
+    "session_id": "01a269f4-91d4-7c22-aaad-c8ca1e13755b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "59ec5dc78b23936afac9e9447205d8be2aff0188b0a440de63ca6bb618062f09",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "製品の推奨用途 レンジ掃除, 風呂掃除, 食器洗い"
+          }
+        ],
+        "reason": "サンサンスポンジの4個セット。掲載情報に風呂掃除が推奨用途として明記されており、浴室にも使う定番のスポンジとして紹介できる。出典：https://www.amazon.co.jp/dp/B07T35N29H",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "山崎産業 コンドル ユニットバスボンくん 抗菌 ブルー"
+          }
+        ],
+        "reason": "山崎産業のユニットバスボンくん。浴室・浴槽向けの繊維製清掃具で、柄のあるタイプとして識別できる。出典：https://www.amazon.co.jp/dp/B00R12RDHS",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "textured_floor",
+            "quote": "長さ約5mmのツンツンブラシが浴室床の凸凹ミゾに入り込んで、ヌメリや汚れをしっかりかき出します。"
+          }
+        ],
+        "reason": "アズマ工業の床用ブラシスポG、型番BT751。凹凸のある浴室床の溝を洗う用途が明記されている。出典：https://www.amazon.co.jp/dp/B00CWTDHHA",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "textured_floor",
+            "quote": "細かなブラシで凸凹床の汚れをかき落とす"
+          }
+        ],
+        "reason": "東和産業のユニットバス用ブラシスポンジ、型番31347。細かな凹凸のある床を洗う用途が明記されており、p3とはブランドと型番が異なる。出典：https://www.amazon.co.jp/dp/B001KWLEZC",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adaptable_hand_sponge",
+            "quote": "中央に折り目が付いているので、ホースや桶などの挟み洗い、伸ばしたまま、折り曲げて厚みのあるスポンジにするなど、いろんな使い方ができます。"
+          }
+        ],
+        "reason": "サンコーのバスピカピカ、型番BF-53。中央の折り目で形を変え、桶やホースを挟んで洗える浴室用スポンジとして紹介できる。出典：https://www.amazon.co.jp/dp/B00H6ZVQ46",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adaptable_hand_sponge",
+            "quote": "ハード樹脂加工面と、ソフトなパイル面。両面で加工を変えているので、洗う場所によって使い分けができます。"
+          }
+        ],
+        "reason": "マーナの水垢取りスポンジ、型番W179GY。加工の異なる両面を洗う場所に応じて使い分けられ、浴槽や洗面台向けとして紹介できる。出典：https://www.amazon.co.jp/dp/B07W7PKZB8",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルと商品説明からそれぞれ識別でき、浴室掃除というテーマと割り当てられた紹介切り口に適合する。商品本体の重複を示す証拠はなく、各商品を確認済みの用途や形状に沿って紹介できる。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
