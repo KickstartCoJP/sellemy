@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "644b55315b34453ee19d2e21743657ff8367b66169d1b11176b42021a538f333",
+  "generated_at": "2026-12-12T04:45:37.636657+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e7afd463cf1516a6f392773e69e478e146fcb910185cc5db42c5db31cf932e5e",
+  "member_binding_revision": 106,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "96fb762c278c4b0517537da0ac92c358fa29c97462617c4bf2c1e6012ce53679",
+  "public_asset": {
+    "bytes": 68436,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e7afd463cf1516a6f392773e69e478e146fcb910185cc5db42c5db31cf932e5e",
+    "public_sha256": "63fdc543b6f0321cfbf35059f0f5faab180926b877c5e2f32607ecfdfe207bfa",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/12/rollout-2026-12-12T13-24-14-01a2687e-8ff2-7743-9079-1f862be40b32.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 79,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-12T04:45:37.638448+00:00",
+  "summary": "つけまつげの軸に細い筆でのりを塗る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2687e-8ff2-7743-9079-1f862be40b32",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 93184,
+    "input_tokens": 98942,
+    "output_tokens": 760,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 99702,
+    "uncached_input_tokens": 5758
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty_vanity",
+  "visual_qa": {
+    "image_sha256": "e7afd463cf1516a6f392773e69e478e146fcb910185cc5db42c5db31cf932e5e",
+    "model": "gpt-6-sol",
+    "reason": "つけまつげにのりを塗る場面で、手指や道具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "644b55315b34453ee19d2e21743657ff8367b66169d1b11176b42021a538f333",
+  "metadata": {
+    "eval_count": 668,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6381,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "96fb762c278c4b0517537da0ac92c358fa29c97462617c4bf2c1e6012ce53679",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "EMEDA brand false eyelash glue (5ml) clearly identified as a popular clear type with waterproof claims. Distinct from other brands.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Michebloomin brand false eyelash glue (5ml) identified as a clear type. Distinct from EMEDA and other brands.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Diamond Lash brand false eyelash glue (5ml) identified as a clear type with waterproof features. Distinct from other brands.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Shiseido brand false eyelash adhesive (3.3g) identified as a clear type. Distinct from other brands.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "D-UP brand false eyelash glue identified as a 'Super Hard' type. Distinct from clear types and other brands.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Dolly Wink brand false eyelash fix identified as a 'Hard' type. Distinct from clear types and other brands.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'false-eyelash-adhesives'. Each product fits its assigned comparison axis (popular, clear, hard_type) based on verified listing titles and manufacturer descriptions. No duplicates, accessories, or irrelevant categories were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
