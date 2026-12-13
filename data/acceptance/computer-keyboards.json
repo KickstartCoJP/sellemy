@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "37c5897a0bfd4c312dd9bfeba774c4f0128bb54f4ee550f20609d876f45d63d1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20821,
+    "member_binding_revision": 4,
+    "output_tokens": 1134,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 248,
+    "reused_product_qa": true,
+    "session_id": "01a26e61-826d-7b72-ab6b-b2baf5623df2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3eb00d7e659496caac0fe4b3e9b252b2f43c839268a1cb2d037fa2f372dc697d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Arteckの2.4G無線キーボード。掲載情報にはUSBレシーバー接続とテンキー付きの記載があり、独立した定番候補として紹介できる（https://www.amazon.co.jp/dp/B07D34L57F）。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ロジクールK295GP。掲載情報にはUnifying USBレシーバー接続とテンキー搭載の記載があり、p3の有線K120やp6のK380sとは異なる製品として識別できる（https://www.amazon.co.jp/dp/B08K2CHMWK）。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_full_size",
+            "quote": "フルサイズのテンキー付き有線キーボード"
+          }
+        ],
+        "reason": "ロジクールK120。掲載情報がUSB接続のテンキー付き有線キーボードと明記している（https://www.amazon.co.jp/dp/B00BJZ2JWC）。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_full_size",
+            "quote": "USB Aポートに接続して使用できる有線キーボードです。日本語配列の112キー仕様で、数字入力に便利なテンキーも搭載しています。"
+          }
+        ],
+        "reason": "サンワサプライSKB-L1UBKN。掲載情報がUSB接続、112キー、テンキー搭載と明記している（https://www.amazon.co.jp/dp/B09S38WHGV）。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_without_numpad",
+            "quote": "デスク周りのスペースを有効に使えるテンキーレスのコンパクトタイプです。"
+          }
+        ],
+        "reason": "エレコムTK-FDM105TXBK。掲載情報がテンキーレスのコンパクトな無線キーボードと明記している（https://www.amazon.co.jp/dp/B07NDM4CQZ）。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_without_numpad",
+            "quote": "薄型&軽量(415g)&コンパクト／ロングセラーのBluetoothキーボードK380がカラーと機能をアップデートして登場！"
+          }
+        ],
+        "reason": "ロジクールPEBBLE KEYS 2 K380sGR。掲載情報はコンパクトなBluetoothキーボードと説明しており、このグループで紹介できる。テンキーの有無は提示資料では明記されていないため、本文で断定する場合は別途根拠が必要（https://www.amazon.co.jp/dp/B0CJR8Y56J）。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6商品はいずれもキーボードで、掲載タイトルと商品説明から異なる製品として識別できる。各商品は割り当てられた紹介グループに適合し、個別に紹介できる事実がある。提示された未判定ペアにも、同一製品を示す積極的な根拠はない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
