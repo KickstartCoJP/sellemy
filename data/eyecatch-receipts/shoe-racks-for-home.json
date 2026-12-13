@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "85fd7b14df2508f631169f1dfd47d9b3374bd7c8db6470b9453b3ac0bf0990fa",
+  "generated_at": "2026-12-13T17:37:01.260653+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "465f100fb9c413a2880bb1d296bbb44017db21a1eb09af520b59effd18470578",
+  "member_binding_revision": 121,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1860967f40cb10cb991e0dcfb198c534ac643a3466b59070f104981838174dbe",
+  "public_asset": {
+    "bytes": 138674,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "465f100fb9c413a2880bb1d296bbb44017db21a1eb09af520b59effd18470578",
+    "public_sha256": "ccc50d5e2bf44f0d43e838e2b119f9a88598fb4660bb2e7b206e1d5790ea0ac7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T02-00-34-01a27059-5cb2-76f0-b1d1-276bc5fa7a12.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T17:37:01.262881+00:00",
+  "summary": "玄関で、伸縮するシューズラックの収納幅と小物を置ける天板を示す生活場面。PNG、1536x1024を確認済み。",
+  "thread_id": "01a27059-5cb2-76f0-b1d1-276bc5fa7a12",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 134912,
+    "input_tokens": 140411,
+    "output_tokens": 811,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 141222,
+    "uncached_input_tokens": 5499
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "465f100fb9c413a2880bb1d296bbb44017db21a1eb09af520b59effd18470578",
+    "model": "gpt-6-sol",
+    "reason": "天板付きのシューズラックと靴が明瞭に写っており、手足やラックに明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

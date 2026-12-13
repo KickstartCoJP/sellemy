@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "85fd7b14df2508f631169f1dfd47d9b3374bd7c8db6470b9453b3ac0bf0990fa",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20048,
+    "member_binding_revision": 4,
+    "output_tokens": 1035,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 242,
+    "reused_product_qa": true,
+    "session_id": "01a27067-9c16-7143-a02d-b9fe8f30c73d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f5d568b49834b084ce1bf0356a5e22dd40455d507c5d774b08790bfa6b5da640",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルが「SONGMICS シューズラック 10段…LSR110B02」と識別し、商品説明にも10段の靴収納ラックとある。縦方向に靴を収納する製品として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルが「Amazonベーシック シューズラック 50足用」と識別し、商品説明に「10段の収納スペース」「ロック付きのキャスター付き」とある。p1とはブランドと構造が異なる靴用ラックとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_width",
+            "quote": "伸縮 シューズラック ブラック 約W41~70×D25×H17.5cm フレーム frame"
+          }
+        ],
+        "reason": "掲載タイトルが山崎実業の伸縮シューズラック「フレーム frame」7210と識別している。幅を変えられる切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_width",
+            "quote": "八番屋 伸縮シューズラック スリム 省スペース フレーム 靴棚 46cmから84cm伸縮 3段 ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルが八番屋の3段伸縮シューズラックと識別している。p3とはブランド、段数、掲載された伸縮幅が異なり、幅を変えられる切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "with_top_board",
+            "quote": "6段オープンラック 玄関靴収納 メッシュ棚…木製天板…LBS044KD01"
+          }
+        ],
+        "reason": "掲載タイトルがVASAGLEの6段シューズラック「LBS044KD01」と識別し、木製天板を明記している。天板を使える切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "with_top_board",
+            "quote": "天板にはバッグや写真立て、雑貨も置けます。"
+          }
+        ],
+        "reason": "掲載タイトルがKitsureの4段シューズラックと識別し、商品説明に天板へ物を置けるとある。p5とはブランドと段数が異なる靴用ラックとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報のみを審査。6商品はいずれも靴用ラックで、掲載タイトルと商品説明から個別に識別でき、担当する紹介切り口にも合う。明白な重複や商品種別の不一致は見当たらない。記事本文に関する判定項目は未評価のためfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
