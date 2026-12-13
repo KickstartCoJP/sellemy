@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6b07b6a758066ead4c32ddaf99d3961d37e78ded53eb37a0993549686475ed5a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21573,
+    "member_binding_revision": 4,
+    "output_tokens": 1222,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 253,
+    "reused_product_qa": true,
+    "session_id": "01a26ffe-b927-7681-9945-d501d24c6c86",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "020669d840461418b7dc145b35484f04391856aec8049eed98310a299a91c720",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ProtoArc EM01 NL トラックボールマウス 静音 20°角度調整 無線 2.4G Bluetooth対応 3台同時接続 手首負担軽減"
+          }
+        ],
+        "reason": "Amazon掲載情報はProtoArc EM01 NLを親指操作のトラックボールとして示し、傾斜角度を0°と20°に調整できると記載している。p2とは型番が異なり、この機構も個別の紹介材料になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ProtoArc EM04 トラックボールマウス 静音 無線 Bluetooth/2.4GHz 3台同時接続 手首負担軽減 人間工学 親指操作 充電式"
+          }
+        ],
+        "reason": "Amazon掲載情報はProtoArc EM04を親指操作のトラックボールとして示し、Bluetoothと2.4GHz接続、静音設計を記載している。EM01 NLとは異なる型番の製品として識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "index_finger",
+            "quote": "エレコム マウス ワイヤレス (レシーバー付属) トラックボール 人差し指用 8ボタン ブラック M-DT2DRBK"
+          }
+        ],
+        "reason": "Amazon掲載タイトルに人差し指用と型番M-DT2DRBKが明記されている。レシーバー付属のワイヤレスモデルとして紹介でき、p4とは型番と掲載された接続方式が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "index_finger",
+            "quote": "エレコム マウス 有線/ワイヤレス/Bluetooth トラックボール人差指 中型ボール 8ボタン チルト機能 ブラック M-DPT1MRXBK"
+          }
+        ],
+        "reason": "Amazon掲載タイトルに人差し指操作と型番M-DPT1MRXBKが明記されている。有線・ワイヤレス・Bluetoothの接続方式が掲載され、p3と区別して紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ambidextrous",
+            "quote": "Ambidextrous design: A symmetrical design that allows comfortable operation for both right-handed and left-handed users"
+          }
+        ],
+        "reason": "Amazon掲載情報はKensington ExpertMouse K72359JPを左右両手で使える対称形のトラックボールと記載している。スクロールリングと大型ボールも個別の紹介材料になる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ambidextrous",
+            "quote": "Symmetrical design for both right and left-handed: With a reduced height design, this symmetrical design is suitable for both right and left-handed users."
+          }
+        ],
+        "reason": "Amazon掲載情報はKensington SlimBlade Pro K72085JPを左右両手で使える対称形のトラックボールと記載している。ボールを水平にひねるスクロール操作が掲載され、ExpertMouseとは別の製品として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもトラックボールマウスで、商品名・型番と掲載情報から異なる製品として識別できる。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる事実がある。記事本文がないため、文章に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

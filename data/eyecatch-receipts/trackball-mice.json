@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6b07b6a758066ead4c32ddaf99d3961d37e78ded53eb37a0993549686475ed5a",
+  "generated_at": "2026-12-13T15:42:56.627398+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "236c949f999a57c9aa190d96e654e56f507b08ef378be65e410853a49d31f9a8",
+  "member_binding_revision": 120,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d564c498f554ff1efba951d3b6c1944b72f3ea59c0e62da1e73f0ad0afa5408b",
+  "public_asset": {
+    "bytes": 114706,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "236c949f999a57c9aa190d96e654e56f507b08ef378be65e410853a49d31f9a8",
+    "public_sha256": "4f96308fe4fa7c2051c76d602702ba86d57e21d645833635919987c1c4af8251",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 86.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T23-50-39-01a26fe2-6aa2-7b22-874c-7c8c8eafe7e9.jsonl",
+      "used_percent": 14.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 86.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T15:42:56.628812+00:00",
+  "summary": "A hand using one trackball mouse at a modern home desk. Verified PNG, 1536x1024.",
+  "thread_id": "01a27010-44ee-73d0-b92c-109f9ca6d2c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 128896,
+    "input_tokens": 136138,
+    "output_tokens": 1893,
+    "reasoning_output_tokens": 353,
+    "total_tokens": 138031,
+    "uncached_input_tokens": 7242
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "236c949f999a57c9aa190d96e654e56f507b08ef378be65e410853a49d31f9a8",
+    "model": "gpt-6-sol",
+    "reason": "手がトラックボールマウスを自然に操作しており、明らかな指や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
