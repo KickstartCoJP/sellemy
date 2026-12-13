@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2387048f87cacb562dd97e3e1383f2131bafe27239a036a873d75a901c8eb05d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19620,
+    "member_binding_revision": 4,
+    "output_tokens": 989,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 153,
+    "reused_product_qa": true,
+    "session_id": "01a2701f-57b2-7c62-a2e7-205bee5238bc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "dc425c610c63572a61adc09e5ff13d772fd2a9ca6d95e51d322256fe3138c5b6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「粘着クリーナー1個と交換の詰め替え5個」を含む衣類用ローラーセットと明記する。本体を含む商品として紹介でき、レビュー数6482件は「人気・定番」の切り口にも沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルで衣類用の「コロフルモバイル」C4503と識別でき、本文に「テープ幅:75mm」「重量:39g」とある。衣類用本体として紹介でき、レビュー数911件も「人気・定番」の切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "ニトムズ コロコロ 本体 ケータイコロコロ 洋服用"
+          }
+        ],
+        "reason": "掲載タイトルは衣類用の「ケータイコロコロ」C0445と明記する。長さ9～14.3cm、重量63gという掲載情報もあり、持ち歩いて使う衣類用商品として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "携帯に便利なよう最小限の大きさにし、フック穴を付けました。"
+          }
+        ],
+        "reason": "掲載タイトルで「携帯用衣類クリーナー」MA0EJA1Aと識別できる。掲載情報にも「携帯に便利なよう最小限の大きさにし、フック穴を付けました」とあり、担当する切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wider_tape",
+            "quote": "テープ幅:80mm"
+          }
+        ],
+        "reason": "掲載タイトルは衣類用の「コロコロ 本体 ミニ」C0020と明記し、本文でも「テープ幅:80mm」を示す。指定された幅の衣類用本体として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wider_tape",
+            "quote": "テープ幅:100mm×30周巻"
+          }
+        ],
+        "reason": "掲載タイトルで衣類用「コロコロスマート」CC0074と識別でき、本文に「テープ幅:100mm×30周巻」とある。指定された幅の衣類用本体として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも衣類に使える粘着クリーナー本体として識別でき、指定された3つの紹介切り口に各2商品が適合する。ニトムズ製品も商品名・型番と確認できた構造やテープ幅が異なり、同一本体の色・包装違いと認める根拠はない。各商品を個別に紹介できる情報がある。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

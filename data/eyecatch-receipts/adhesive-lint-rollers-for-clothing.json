@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2387048f87cacb562dd97e3e1383f2131bafe27239a036a873d75a901c8eb05d",
+  "generated_at": "2026-12-13T16:26:54.568795+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a377e319453a7f73e3139704da26c09069314ae7605650a469cced418d44e198",
+  "member_binding_revision": 120,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "850302a0e522f113a8d922dfc8ec09bd22835a9cab40d822f5dd27d3f8787f16",
+  "public_asset": {
+    "bytes": 127586,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a377e319453a7f73e3139704da26c09069314ae7605650a469cced418d44e198",
+    "public_sha256": "258f11abc8992a1981dd1ffa5e7b5fd0e83c3e9cc1fd414f976018159b97f450",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T00-40-44-01a27010-44ee-73d0-b92c-109f9ca6d2c6.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 28,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T16:26:54.571096+00:00",
+  "summary": "A lint roller used on a jacket beside an everyday tote bag. Verified PNG, 1536x1024.",
+  "thread_id": "01a27010-44ee-73d0-b92c-109f9ca6d2c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 103808,
+    "input_tokens": 109684,
+    "output_tokens": 716,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 110400,
+    "uncached_input_tokens": 5876
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived_in_home",
+  "visual_qa": {
+    "image_sha256": "a377e319453a7f73e3139704da26c09069314ae7605650a469cced418d44e198",
+    "model": "gpt-6-sol",
+    "reason": "衣類に粘着クリーナーをかける場面で、手やクリーナーに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
