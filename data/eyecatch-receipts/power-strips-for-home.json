@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "63f1a77b54420e98b68b097b266ef6e278273de91df0fe1a1282de50717eb1b6",
+  "generated_at": "2026-12-13T20:01:14.824159+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b465b8bbe96872e05b79aa74e33eb8cc6ae3cf6e46c7b0a00b9b0a4064385b55",
+  "member_binding_revision": 122,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5e50821274f21a37b9fc0589199c184e6fefe6f33aa0f00f6cde40b68cd9e323",
+  "public_asset": {
+    "bytes": 116774,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b465b8bbe96872e05b79aa74e33eb8cc6ae3cf6e46c7b0a00b9b0a4064385b55",
+    "public_sha256": "bd8e5e10ed50b923565131298456a86924a4653c47ce1214f41cf0e4c2b97be9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T03-50-45-01a270be-3ab6-7e13-8567-6c922ee00112.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 8,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T20:01:14.825479+00:00",
+  "summary": "家庭のデスク脇に固定した電源タップと接続の様子を描いた一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a270be-3ab6-7e13-8567-6c922ee00112",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 54912,
+    "input_tokens": 58839,
+    "output_tokens": 796,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 59635,
+    "uncached_input_tokens": 3927
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living editorial",
+  "visual_qa": {
+    "image_sha256": "b465b8bbe96872e05b79aa74e33eb8cc6ae3cf6e46c7b0a00b9b0a4064385b55",
+    "model": "gpt-6-sol",
+    "reason": "机の端に固定されたUSB付き電源タップが写っており、目立つ形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
