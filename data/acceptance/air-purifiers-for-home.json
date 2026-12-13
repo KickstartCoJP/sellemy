@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c11572e78df9aff75cf601f167f8a26c3b09e6fc52b59d0b04585402fb5ec708",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20838,
+    "member_binding_revision": 4,
+    "output_tokens": 1025,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 245,
+    "reused_product_qa": true,
+    "session_id": "01a2713f-19cd-7ca2-929b-1b702501cd5b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "53c8c5946088e23417cbfe847f79f9672d9aef45f72d4db126484e6db5a58a7c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文でLevoit Core Miniと識別できる小型空気清浄機。Core 300とは系列名と掲載寸法が異なる。人気・定番の切り口では、提示された評価件数も紹介の手掛かりになる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【人気モデル、 20畳対応可能】"
+          }
+        ],
+        "reason": "掲載文でLevoit Core 300と識別できる空気清浄機。Core Miniとは系列名と掲載寸法が異なり、人気・定番の切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_rooms",
+            "quote": "空気清浄適用床面積(目安):6畳まで"
+          }
+        ],
+        "reason": "掲載文でシャープ FU-RC01-Wと識別できる空気清浄機。6畳までという掲載情報が、小さな部屋向けの切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_rooms",
+            "quote": "ブルーエア 空気清浄機 小型 12畳 卓上 寝室 玄関 脱臭 花粉 ペット Blue Mini Max 省エネ 軽量 オンラインモデル"
+          }
+        ],
+        "reason": "掲載文でBlue Mini Maxと識別できる空気清浄機。寝室や卓上向けという掲載情報が、小さな部屋向けの切り口を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "humidifying",
+            "quote": "最大加湿量 : 500mL/h"
+          }
+        ],
+        "reason": "掲載文でシャープ KC-S50W-Wと識別できる加湿空気清浄機。KI-SS50-Wとは基本型番が異なり、掲載された最大加湿量も異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "humidifying",
+            "quote": "最大加湿量 : 600mL/h"
+          }
+        ],
+        "reason": "掲載文でシャープ KI-SS50-Wと識別できる加湿空気清浄機。KC-S50W-Wとは基本型番が異なり、掲載された最大加湿量も異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された商品掲載情報では、6点はいずれも空気清浄機で、商品名・型番または系列から個別に識別できる。各商品は割り当てられた紹介切り口に適合し、事実に基づく簡潔な紹介が可能。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
