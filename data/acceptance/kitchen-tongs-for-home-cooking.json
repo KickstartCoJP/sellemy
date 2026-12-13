@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "97c71491e1e789071f4da60e8225ee74b691b89511246d7c43cf17420702925e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18585,
+    "member_binding_revision": 4,
+    "output_tokens": 863,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 104,
+    "reused_product_qa": true,
+    "session_id": "01a26f76-c554-7513-96cd-2134ad82264b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1b575e4215a43e7dffdbf9822f0d88c58774bae1fbfd374a53e02d193dd6bbf9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「OXO オクソー ナイロン ヘッド ロック トング 小」とあり、ナイロン製ヘッドとロック機構を備えた調理用トングとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「トーダイ トング ステンレス製 日本製 焼肉トング 焼肉 パスタ 料理 083372」とあり、料理用のステンレストングとして識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nylon_tips",
+            "quote": "サーモス ナイロントング ブラック キッチンツール KT-T001 BK"
+          }
+        ],
+        "reason": "掲載情報に「サーモス ナイロントング ブラック キッチンツール KT-T001 BK」とあり、抜粋には「パスタやサラダのとりわけにぴったり」と記載されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nylon_tips",
+            "quote": "素材・材質:金属部/ステンレススチール 先端部/66ナイロン(抗菌、ガラス繊維入)"
+          }
+        ],
+        "reason": "掲載情報で型番BTV7609を識別でき、先端部の素材が明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_fine_tongs",
+            "quote": "サイズ:14.7×4.5cm"
+          }
+        ],
+        "reason": "掲載情報に「オークス レイエ Leye」「ゆびさき トング」「LS1505」とあり、短いトングとしての寸法も示されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_fine_tongs",
+            "quote": "薬味の取り分けに便利な ミニトング 【日本製】 スリムで使いやすい 菜箸トング"
+          }
+        ],
+        "reason": "掲載情報に「下村企販 薬味の取り分けに便利な ミニトング」と型番44410があり、薬味など細かな食材を扱う用途に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも家庭料理用のトングで、掲載タイトルと商品情報から個別に識別できる。各商品は割り当てられた紹介切り口に適合し、具体的な紹介が可能。重複を示す肯定的な根拠はない。記事は未提出のため、記事本文に関する項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

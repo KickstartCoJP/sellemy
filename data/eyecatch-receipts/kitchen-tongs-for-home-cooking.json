@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "97c71491e1e789071f4da60e8225ee74b691b89511246d7c43cf17420702925e",
+  "generated_at": "2026-12-13T13:04:23.334232+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "337d4dec2b167fc22eb826eacf88ede945f21c23e748ed4018918283d94382f0",
+  "member_binding_revision": 118,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a1f295be522bf527bbad088695710e2446d71d0010b988ae22513614dd9ece48",
+  "public_asset": {
+    "bytes": 124322,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "337d4dec2b167fc22eb826eacf88ede945f21c23e748ed4018918283d94382f0",
+    "public_sha256": "b17349b8dc2c52b81bd18f9bfa6ed23740350c091cdcadc97b6e2bc92274ffb1",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 89.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T20-20-54-01a26f22-612f-72b1-93d6-5c16ac28a1a3.jsonl",
+      "used_percent": 11.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 89.0,
+    "roll": 85,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T13:04:23.335432+00:00",
+  "summary": "家庭のキッチンでトングを使い、料理に薬味を添える一場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a26f22-612f-72b1-93d6-5c16ac28a1a3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 118400,
+    "input_tokens": 124137,
+    "output_tokens": 798,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 124935,
+    "uncached_input_tokens": 5737
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Daily Goods home kitchen",
+  "visual_qa": {
+    "image_sha256": "337d4dec2b167fc22eb826eacf88ede945f21c23e748ed4018918283d94382f0",
+    "model": "gpt-6-sol",
+    "reason": "手とトングの形状に明らかな破綻はなく、キッチントングを使う場面が記事のテーマに合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
