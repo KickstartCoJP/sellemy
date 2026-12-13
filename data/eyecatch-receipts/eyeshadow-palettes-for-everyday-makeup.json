@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "90852f02729b194b568a17905ef32eda8827500b228c4ee9a2d9d5f28d76affe",
+  "generated_at": "2026-12-13T16:28:50.813477+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a5c4b88660b2069f826c8cad383a3df88359526eeab2c527a86bfcbd9ddb48eb",
+  "member_binding_revision": 120,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "40aec7047a99e949229b0840c247c6a8ccb7cdebb5c11943db8a7071f312202f",
+  "public_asset": {
+    "bytes": 168840,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a5c4b88660b2069f826c8cad383a3df88359526eeab2c527a86bfcbd9ddb48eb",
+    "public_sha256": "1a16f51abd65e208045b842413eafebb3e2cdf26a8adb901c019d11ea331863e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T00-40-44-01a27010-44ee-73d0-b92c-109f9ca6d2c6.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 80,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T16:28:50.815941+00:00",
+  "summary": "A brush selecting a shade from one everyday brown and pink eyeshadow palette. Verified PNG, 1536x1024.",
+  "thread_id": "01a27010-44ee-73d0-b92c-109f9ca6d2c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 122368,
+    "input_tokens": 128353,
+    "output_tokens": 753,
+    "reasoning_output_tokens": 25,
+    "total_tokens": 129106,
+    "uncached_input_tokens": 5985
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity_detail",
+  "visual_qa": {
+    "image_sha256": "a5c4b88660b2069f826c8cad383a3df88359526eeab2c527a86bfcbd9ddb48eb",
+    "model": "gpt-6-sol",
+    "reason": "アイシャドウパレットにブラシを当てる手が自然に写っており、明らかな形状や人体の異常は見られません。記事のテーマにも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
