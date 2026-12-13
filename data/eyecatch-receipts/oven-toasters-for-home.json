@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4c9d8179b520b564c9c4c7359bd30426075a288fff5b1904c7cdde30e49dbdb8",
+  "generated_at": "2026-12-13T21:31:05.540892+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "13421c02d4af4f853e4c34d29a8cf2f5dd1038123c80bc56ed029228c09f25af",
+  "member_binding_revision": 122,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6ef4514f070c1389e8be0db9f3b80bde20d274c6e41ecefee44fb1bc44466191",
+  "public_asset": {
+    "bytes": 120086,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "13421c02d4af4f853e4c34d29a8cf2f5dd1038123c80bc56ed029228c09f25af",
+    "public_sha256": "637cb9d935a9876fe9dadf413be33feae13ac635cfc8710539f2924e87abe3b0",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T03-50-45-01a270be-3ab6-7e13-8567-6c922ee00112.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 31,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T21:31:05.543216+00:00",
+  "summary": "朝食の準備中にオーブントースターへパンを入れる一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a270be-3ab6-7e13-8567-6c922ee00112",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 79744,
+    "input_tokens": 83475,
+    "output_tokens": 807,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 84282,
+    "uncached_input_tokens": 3731
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "13421c02d4af4f853e4c34d29a8cf2f5dd1038123c80bc56ed029228c09f25af",
+    "model": "gpt-6-sol",
+    "reason": "オーブントースターに食パンを入れる場面で、手や器具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
