@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "509728a1e7b2e803d02f91b2a4e566a0b845c317db2a8c9414329a5faed72ac2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20176,
+    "member_binding_revision": 4,
+    "output_tokens": 1081,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 133,
+    "reused_product_qa": true,
+    "session_id": "01a26d7d-0af3-7770-8f2d-3a3009345a69",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ffac5bca71ea55a93cca2e54187189175d92c697c8e0a9aaa1360d9518d22133",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "体重計 INSMART 体組成計 体脂肪計 24項目測定 体重計 スマホ連動"
+          }
+        ],
+        "reason": "掲載タイトルでINSMARTのスマホ連動体組成計と識別できる。評価4.2、レビュー54,056件の候補で、人気・定番の紹介に使える。測定精度などの宣伝上の性能は裏付けられていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "オムロン 体重 体組成計 カラダスキャン ホワイト HBF-214-W 厚さ28mmの薄型設計 大きな文字表示"
+          }
+        ],
+        "reason": "掲載タイトルに「カラダスキャン」「HBF-214-W」があり、p1とは別の体組成計と識別できる。評価4.3、レビュー21,178件の候補で、人気・定番の紹介に使える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "analog_battery_free",
+            "quote": "【電池不要】電池不要のシンプルなアナログ表示体重計"
+          }
+        ],
+        "reason": "タニタHA-650 BKのアナログ体重計。掲載情報に電池不要と大きな目盛板が明記され、このグループで紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "analog_battery_free",
+            "quote": "タニタ(Tanita) 体重計 アナログ 肥満度判定付き 電池不要 ブラック HA-552-BK"
+          }
+        ],
+        "reason": "タニタHA-552-BKのアナログ体重計。掲載情報に電池不要と肥満度判定付きが明記され、HA-650 BKとは異なる型番と機能で識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "easy_read_digital",
+            "quote": "最小表示:0~100gまで100g単位、100~150kgまで200g単位 表示文字高:46mm(LED)"
+          }
+        ],
+        "reason": "タニタHD-395 WHのデジタル体重計。掲載情報に大画面LED表示と文字高46mmがあり、表示の見やすさという紹介切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "easy_read_digital",
+            "quote": "表示が見やすい黒色背景の液晶デザインを採用し、数字がくっきり見やすく、快適に日々の測定が行えます。"
+          }
+        ],
+        "reason": "エレコムES03WHの体重計。掲載情報は黒色背景の見やすい数字表示を示しており、このグループで紹介できる。表示方式の細部は掲載文中で表現が揺れるため断定を避ける。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用体重計として識別でき、割り当てられた紹介グループに適合する。p3とp4は型番と表示機能が異なり、提示された未確定ペアにも重複を示す積極的な根拠はない。各商品の紹介に必要な事実が掲載情報にあり、記事は未提出のため記事本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
