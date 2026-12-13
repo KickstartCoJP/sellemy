@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "458a660a12a52b77ab48564bda532ece80007bb99655d0ce41ebd6d1697217f2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20378,
+    "member_binding_revision": 4,
+    "output_tokens": 1229,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 277,
+    "reused_product_qa": true,
+    "session_id": "01a26f51-7325-7953-888c-765eccdbe0aa",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0b869498a8d27e41daf0af3da5f447013541514e8fd40711769f6469f308c83e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「粘着クリーナー1個と交換の詰め替え5個を含みます」とあり、本体を含むセットとして識別できる。衣類や家具の毛・ほこり向けとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「スペアテープ ハイグレード SC」「【カーペット・ラグ用】床などの平滑面には使わないでください」とあり、用途と使用上の制限を明確にして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_handle_bodies",
+            "quote": "ニトムズ コロコロ どこでも用 本体 ロング フロアクリン 収納ケース付 長さ調節可能(61~97cm) フローリング・カーペット対応 30周 1巻入 C2470"
+          }
+        ],
+        "reason": "掲載タイトルの「本体 ロング フロアクリン」「長さ調節可能(61~97cm)」により、立ったまま床を掃除する本体という切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_handle_bodies",
+            "quote": "レック 激落ちくん 粘着クリーナー ジョイントタイプ 99cm (置くだけ 自立ケース付き) フローリング ・ カーペット 兼用"
+          }
+        ],
+        "reason": "掲載情報に「粘着クリーナー ジョイントタイプ 99cm」「立ったままでもサッと出し入れできるケース付き」とあり、ロング柄の本体として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_compatible_refills",
+            "quote": "ニトムズ コロコロ スペアテープ フロアクリン SC 45周 3巻入 テープ 替え スパっと切れる フローリング カーペット 畳 ペットの毛 ダニ 花粉 160mm幅 C4432"
+          }
+        ],
+        "reason": "掲載タイトルの「スペアテープ フロアクリン SC」「フローリング カーペット 畳」により、フローリングにも使える替えテープという切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_compatible_refills",
+            "quote": "レック 激コロ フローリング対応 粘着テープ 50周 スペア 3個入 / 切りやすい 斜めカット/カーペットクリーナー"
+          }
+        ],
+        "reason": "掲載情報に「フローリング対応 粘着テープ」「スペア 3個入」とあり、フローリングにも使える替えテープとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は本体・本体セット・替えテープとして識別でき、指定された3つの紹介切り口に各2商品が適合する。p2とp5は同じニトムズの替えテープだが、掲載情報では前者がカーペット・ラグ用のハイグレード SC C4312、後者がフローリングにも使えるフロアクリン SC C4432であり、同一商品の色や入数だけの違いを示す根拠はない。記事が未提出のため、記事本文に関する項目は評価対象外としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
