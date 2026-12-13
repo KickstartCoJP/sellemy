@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "acfedecb6b1a94f8c870127dc21964b61f98181e62f25c8ed542856d543f3da3",
+  "generated_at": "2026-12-13T16:46:27.018985+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ddf8a61b99d3e40148ccfe1e4112031908e3a17c198a1afe8e56d6cfb5ebf9a0",
+  "member_binding_revision": 120,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "21d35f05abd96db2cbb2d3ba98be24bf61331dccd63f15372ad38d0ee060cdaf",
+  "public_asset": {
+    "bytes": 234538,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ddf8a61b99d3e40148ccfe1e4112031908e3a17c198a1afe8e56d6cfb5ebf9a0",
+    "public_sha256": "ce085b13b9f3de34abc21c9813d5026fc1139c3d690a0c3d079d8df7bdb56b44",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T00-40-44-01a27010-44ee-73d0-b92c-109f9ca6d2c6.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 39,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T16:46:27.021744+00:00",
+  "summary": "A textured body-care mitt being picked up beside a bathroom sink. Verified PNG, 1536x1024.",
+  "thread_id": "01a27010-44ee-73d0-b92c-109f9ca6d2c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 189568,
+    "input_tokens": 195756,
+    "output_tokens": 1102,
+    "reasoning_output_tokens": 73,
+    "total_tokens": 196858,
+    "uncached_input_tokens": 6188
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom_preparation",
+  "visual_qa": {
+    "image_sha256": "ddf8a61b99d3e40148ccfe1e4112031908e3a17c198a1afe8e56d6cfb5ebf9a0",
+    "model": "gpt-6-sol",
+    "reason": "手が角質ケア用のミトンを持っており、明らかな指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
