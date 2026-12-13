@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c1058d760a10f42b38a89160ef383135d099bd547cb8d9a3ed69c28900f485cf",
+  "generated_at": "2026-12-13T22:27:58.438837+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d1bd57cad77fea735ee9ca2696995477530a8c508dffe669057b51f13d67078c",
+  "member_binding_revision": 123,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d6455afcd42073df08565fd8ab1a49c755dd38777513170b44d6848ab3df6fa1",
+  "public_asset": {
+    "bytes": 116210,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d1bd57cad77fea735ee9ca2696995477530a8c508dffe669057b51f13d67078c",
+    "public_sha256": "f3b5e63d3e0ca858b960aa7dd31cae7a1c1527c5bd8e588620ce94551f00af52",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T03-50-45-01a270be-3ab6-7e13-8567-6c922ee00112.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T22:27:58.440938+00:00",
+  "summary": "手持ちのスマホ用ジンバルで室内の植物を撮影する一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a27183-b29b-7133-afbc-543aa78014ea",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 91520,
+    "input_tokens": 97501,
+    "output_tokens": 1597,
+    "reasoning_output_tokens": 325,
+    "total_tokens": 99098,
+    "uncached_input_tokens": 5981
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle photography",
+  "visual_qa": {
+    "image_sha256": "d1bd57cad77fea735ee9ca2696995477530a8c508dffe669057b51f13d67078c",
+    "model": "gpt-6-sol",
+    "reason": "スマホをジンバルで支えて撮影しており、手や機材に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
