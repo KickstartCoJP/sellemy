@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8c2343067c7ea444b1b0953d4b12d37e8676db2e53585878bbb6ba7925107761",
+  "generated_at": "2026-12-13T18:14:51.907227+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7f0610e5ed6b1abaf334596bedaedaf45359a77c57b44f85cc9bc31b1a74759f",
+  "member_binding_revision": 121,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c1a0feb36631efa2892156f8e427abcd99db4ff75dc78a6529e228bf37b62850",
+  "public_asset": {
+    "bytes": 147748,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7f0610e5ed6b1abaf334596bedaedaf45359a77c57b44f85cc9bc31b1a74759f",
+    "public_sha256": "8439097f69ad6a74e1463810c360dbe3b9b475dcd7f76dfb13779a050df55e16",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 83.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T02-00-34-01a27059-5cb2-76f0-b1d1-276bc5fa7a12.jsonl",
+      "used_percent": 17.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 83.0,
+    "roll": 23,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T18:14:51.908657+00:00",
+  "summary": "室内物干しスタンドに布団、衣類、タオルを干す生活場面。PNG、1536x1024を確認済み。",
+  "thread_id": "01a27059-5cb2-76f0-b1d1-276bc5fa7a12",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 153216,
+    "input_tokens": 158987,
+    "output_tokens": 814,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 159801,
+    "uncached_input_tokens": 5771
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "7f0610e5ed6b1abaf334596bedaedaf45359a77c57b44f85cc9bc31b1a74759f",
+    "model": "gpt-6-sol",
+    "reason": "室内物干しスタンドに布団や衣類を干す場面で、明らかな人体や物の形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
