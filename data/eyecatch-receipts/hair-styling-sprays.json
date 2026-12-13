@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f4375722ea3a61faf81663dbba497055ecf611d04f102e57b4498162a16ffd0e",
+  "generated_at": "2026-12-13T11:22:34.104445+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "aea14b332f7fc0d6e01756a540861e36810b4410797a9bf2644bc853b60f001d",
+  "member_binding_revision": 118,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "03b46df1c01c950cc79e2995e56535490ddb3f5d68111564f69e33bba9339aa8",
+  "public_asset": {
+    "bytes": 77086,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "aea14b332f7fc0d6e01756a540861e36810b4410797a9bf2644bc853b60f001d",
+    "public_sha256": "bb707c227dcfcfd011504feb56fe4b71f2d41ac55ca7892a6cd52b962cd8202d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 89.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T13-01-03-01a26d8f-b061-7b51-8be5-0430e230e57b.jsonl",
+      "used_percent": 11.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 89.0,
+    "roll": 27,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T11:22:34.105574+00:00",
+  "summary": "前髪を整えながらヘアスプレーを手にする、落ち着いた洗面台の一場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a26f22-612f-72b1-93d6-5c16ac28a1a3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 88832,
+    "input_tokens": 95790,
+    "output_tokens": 1646,
+    "reasoning_output_tokens": 272,
+    "total_tokens": 97436,
+    "uncached_input_tokens": 6958
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "aea14b332f7fc0d6e01756a540861e36810b4410797a9bf2644bc853b60f001d",
+    "model": "gpt-6-sol",
+    "reason": "鏡の前でヘアスプレーを持ち、前髪を整えている様子が記事の内容に合っており、明らかな身体や物の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
