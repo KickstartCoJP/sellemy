@@ -1,0 +1,14 @@
+{
+  "schema":"kickstart-change-contract/v1",
+  "task_id":"TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref":"Sentinel_8e1e5a24f23c8191af02d802e68f131e",
+  "instruction":"通常Sellemyの候補から対象外と同一商品の違いを選別してから定番2枠を順位で決定する。6点に足りないときだけ不足分を補い、掲載案なしを通信障害と区別する。",
+  "implementer":"COO (manual; no new Codex invocation)",
+  "canonical_refs":["https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3","https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"],
+  "allowed_paths":["change-contracts/bu002-coo-grouping-preflight-20261213.json","pipeline/candidate_first.py","pipeline/planning_runtime.py","pipeline/growth_recovery.py","pipeline/growth_role_business.py","pipeline/fresh_review_count.py","tests/test_candidate_first_20261201.py","tests/test_coo_grouping_preflight.py"],
+  "preserved_rules":["候補取得→1回の既存Planner呼び出し→Product独立QA。商品6件、通常3枠×2点、既承認の価格帯・定番6件の順を維持。","候補・価格・固有ASIN・引用の照合、既存独立QA、安全検査、レビュー、公開、日次枠を変更しない。既刊・CEOレビュー中の稿・旧ルートを変更しない。","掲載案ゼロは業務上の未完、証跡保持。同一条件のprovider再試行に流さない。実際の利用枠・認証・通信エラーは従来の再試行を維持。","商品不足に限り保存済み候補を補充し、足りない場合のみ同じ既存検索で最大1回追加。無関係な用途・同一商品の差異で6件を水増ししない。"],
+  "acceptance_tests":["tests/test_candidate_first_20261201.py","tests/test_coo_grouping_preflight.py"],
+  "regression_tests":["tests/test_fresh_review_count_20261205.py","tests/test_role_artifact_io_boundary.py"],
+  "verification_summary":"関連39件PASS、ハンドソープ実保存30点の隔離リプレイで3枠×2点、外部Plannerの応答はfixture。QAバイパスなし。正式承認・本番再開前。",
+  "scope_limit":"候補の再判定と未成立の扱いのみ。61件の全件復旧・本番Planner成功・画像制作・公開は未確認。"
+}

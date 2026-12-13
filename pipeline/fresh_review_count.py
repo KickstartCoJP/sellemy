@@ -56,6 +56,18 @@ class FreshReviewPool:
         self.done_queries=set(saved.get('done_queries',[]))
         self.searched = len(self.done_queries)==len(self.queries)
 
+    def supplement_shortage(self):
+        # One bounded new search only after the saved raw candidates have been
+        # exhausted and fewer than six eligible products remain.
+        if len(self.pool) >= 6 or self.trace.get('grouping_shortage_search_attempted'):
+            return self.pool
+        self.trace['grouping_shortage_search_attempted'] = True
+        self.trace['verification_complete'] = False
+        self.done_queries.clear()
+        self.searched = False
+        self._save()
+        return self.fill()
+
     def _save(self):
         self.trace['examined_asins']=sorted(self.examined)
         if self.checkpoint is not None:

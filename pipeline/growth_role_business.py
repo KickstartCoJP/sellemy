@@ -475,7 +475,7 @@ def _refresh_replacement_price(product):
 
 
 def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prior=None,excluded=(),fresh_review_policy=False,replacement=None):
-    from candidate_first import collect, materialize, materialize_replacement, InvalidGroupingOutput
+    from candidate_first import collect, materialize, materialize_replacement, InvalidGroupingOutput, GroupingBlocked
     from safety_recall import unsafe_products
     fresh = None
     slug=topic['slug']
@@ -527,6 +527,24 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                     final,six,selection=materialize_replacement(topic,remaining,replacement,rejected_for_repair,refresh_price=None if cache_only else _refresh_replacement_price)
                 else:
                     final,six,selection=materialize(topic,remaining)
+        except GroupingBlocked as exc:
+            detail = {'reason':str(exc)[:1400], 'candidate_count':len(remaining),
+                      'excluded_asins': sorted(exc.rejected_asins), 'shortage':exc.shortage}
+            probes[0].update(grouping_block=detail)
+            exc.viability_probes = probes
+            if (fresh is not None and replacement is None and exc.shortage
+                    and exc.rejected_asins and attempt < 2):
+                rejected_for_repair.update(exc.rejected_asins)
+                remaining = fresh.reject(exc.rejected_asins)
+                if len(remaining) < 6:
+                    remaining = fresh.supplement_shortage()
+                if len(remaining) >= 6 and digest(remaining) != pool_revision:
+                    continue
+                detail['candidate_count'] = len(remaining)
+            if durable and replacement is None and not cache_only:
+                from growth_recovery import hold_fresh_grouping
+                hold_fresh_grouping(slug, detail, digest(remaining))
+            raise
         except (ValueError, PlanningError) as exc:
             probes[0].update(error=str(exc), candidate_count=len(remaining),
                              candidate_asins=[p['asin'] for p in remaining])

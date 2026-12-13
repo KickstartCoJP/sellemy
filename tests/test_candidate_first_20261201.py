@@ -98,7 +98,7 @@ class CandidateFirstTest(unittest.TestCase):
     def test_planner_is_called_with_complete_pool_and_existing_route(self):
         from planning_runtime import plan_candidate_groups
         rows=[product(i,'soft hair' if i in (3,4) else 'firm hair') for i in range(1,11)]
-        plan=grouped(rows)
+        plan={**grouped(rows), 'eligible_asins':[r['asin'] for r in rows], 'reason':''}
         with patch('planning_runtime.route',return_value=({'candidates':[plan]},{'route_selected':'codex'})) as route:
             topic,six,selection=materialize(TOPIC,rows)
         route.assert_called_once()
