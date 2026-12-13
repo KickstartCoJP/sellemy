@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "458a660a12a52b77ab48564bda532ece80007bb99655d0ce41ebd6d1697217f2",
+  "generated_at": "2026-12-13T12:26:55.433792+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "41fdf6fb1bc44a73846d2d1e54b4eeb3fa3751c54aafb52a69194da2d993c9bc",
+  "member_binding_revision": 118,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "71e0886fa8c84fdba38e250e2bd86ee8290ea32a5c6cc959c533f02ae3552523",
+  "public_asset": {
+    "bytes": 126070,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "41fdf6fb1bc44a73846d2d1e54b4eeb3fa3751c54aafb52a69194da2d993c9bc",
+    "public_sha256": "0650f332b05fbd1f594c6403707ee2c26e1f4f70baa619a4ca079b47417c66d8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 89.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T20-20-54-01a26f22-612f-72b1-93d6-5c16ac28a1a3.jsonl",
+      "used_percent": 11.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 89.0,
+    "roll": 44,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T12:26:55.434914+00:00",
+  "summary": "ラグとフローリングの境目で粘着クリーナーを使う生活場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a26f22-612f-72b1-93d6-5c16ac28a1a3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 100224,
+    "input_tokens": 105749,
+    "output_tokens": 779,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 106528,
+    "uncached_input_tokens": 5525
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Daily Goods lived-in home",
+  "visual_qa": {
+    "image_sha256": "41fdf6fb1bc44a73846d2d1e54b4eeb3fa3751c54aafb52a69194da2d993c9bc",
+    "model": "gpt-6-sol",
+    "reason": "衣類や床に使う粘着クリーナーが写っており、手指や道具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
