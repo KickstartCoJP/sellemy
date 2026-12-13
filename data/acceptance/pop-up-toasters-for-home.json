@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "322353ee9d3ecac7718e7bc3ec9f97d225a67f1f7cd7d7776175228ea8bafabc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19032,
+    "member_binding_revision": 4,
+    "output_tokens": 1051,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 186,
+    "reused_product_qa": true,
+    "session_id": "01a26fa4-dfd3-78e1-ab0d-204881b8864e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "93ce2707b09960e96fb3dbc1f91487ae13e4ee6139a70d161392798001972bc3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は型番TS-D404Wの2枚焼きポップアップトースターと示す。評価4.3、レビュー2517件の候補として「人気・定番」に置ける。出典：https://www.amazon.co.jp/dp/B00EI2NXG4",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は型番TS-D424Bの2枚焼きポップアップトースターと示す。評価4.3、レビュー2517件の候補として「人気・定番」に置ける。p1との同一本体を示す証拠はない。出典：https://www.amazon.co.jp/dp/B00F3Q7QAS",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thick_sliced_bread",
+            "quote": "10~4枚切りまで焼ける、ワイドな2つのスロット"
+          }
+        ],
+        "reason": "型番TT3425JPのポップアップトースター。掲載情報に4枚切りまで対応するスロットが明記され、担当する切り口に合う。出典：https://www.amazon.co.jp/dp/B095VMD8P1",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thick_sliced_bread",
+            "quote": "10枚~4枚切り食パン対応"
+          }
+        ],
+        "reason": "型番CTOV2003J-GRのポップアップトースター。掲載情報に4枚切りまで対応するとあり、担当する切り口に合う。出典：https://www.amazon.co.jp/dp/B01MXXC2KH",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "frozen_bread_and_reheating",
+            "quote": "冷凍パンや温めなおしもOK"
+          }
+        ],
+        "reason": "型番CTLA2003J-Wのポップアップトースター。掲載情報に冷凍パンと温め直しへの対応が明記されている。p4とは商品系列と型番が異なる。出典：https://www.amazon.co.jp/dp/B079NBWSBS",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "frozen_bread_and_reheating",
+            "quote": "[山善] ポップアップトースター ステンレス 焼色調節6段階 2枚焼き 冷凍パン あたため 簡単操作 シルバーブラック YUC-S851(B)"
+          }
+        ],
+        "reason": "型番YUC-S851(B)のポップアップトースター。掲載タイトルに冷凍パンと温めへの対応が示され、担当する切り口に合う。出典：https://www.amazon.co.jp/dp/B09HXJ9HCK",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用ポップアップトースターとして識別でき、各紹介切り口への所属を掲載情報で確認できる。p1とp2、p4とp5には重複を示す積極的な証拠がない。記事本文は未提出のため、記事に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
