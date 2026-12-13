@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "db4b751f3ce6513fbefa518f4c1977fe54022136f5dd300ff9a0a43f1f1628ed",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19334,
+    "member_binding_revision": 4,
+    "output_tokens": 1016,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 186,
+    "reused_product_qa": true,
+    "session_id": "01a26f41-8a37-7541-a7c5-0ff101c35249",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6bc8b4c7e35eb17a0423e84915ec548ad96d4197ac35510701711060c605d0cc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「リンレイ ウルトラハードクリーナー バス用 700ML」と明記し、用途を「バスルーム」としている。浴室用洗剤として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「スクラビングバブル ジャバEX 1つ穴用×3個」を風呂釜洗浄剤と明記する。浴槽表面ではなく風呂釜・配管の清掃用途として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bathtub_cleaning",
+            "quote": "浴槽をこすらずに洗える浴室用洗剤"
+          }
+        ],
+        "reason": "掲載情報は「ルックプラス」「バスタブクレンジング」と識別でき、「浴槽をこすらずに洗える浴室用洗剤」と記載する。浴槽清掃の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bathtub_cleaning",
+            "quote": "浴そうザラつき・床ヌメリこすらず３０秒"
+          }
+        ],
+        "reason": "掲載情報は「バスマジックリン エアジェット除菌EX」の本体390mlと明記し、「浴そうザラつき・床ヌメリ」を対象としている。浴槽清掃の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mold_removal",
+            "quote": "カビキラー カビ取り 3本パック 本体 400g+付け替え用 400g×2本"
+          }
+        ],
+        "reason": "掲載情報は「カビキラー カビ取り」の本体と付け替え用のセットと明記する。単独の詰め替え品ではなく、浴室のカビ取り剤として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mold_removal",
+            "quote": "【パッキンにも、目地にも】広い面のカビ取りにも、パッキンや目地のカビ取りにも使えます。"
+          }
+        ],
+        "reason": "掲載情報は「アズマジック カビ取り洗剤」CH880と識別でき、「パッキンにも、目地にも」と記載する。浴室のカビ取りの切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルと取得済みの商品情報からそれぞれ識別でき、浴室清掃というテーマと割り当てられた紹介切り口に適合する。p2は風呂釜・配管用で、浴槽表面用洗剤とは用途が異なるが、この広いテーマには含まれる。確認された重複はない。各商品の用途を説明できる根拠があり、記事は未提出のため本文に関する項目は判定しない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
