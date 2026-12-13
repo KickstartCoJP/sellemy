@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "31d25b86c3b5bce6e28f400826ee39168be3e1ea45c5510bb53b539f6d1d344b",
+  "generated_at": "2026-12-13T22:03:59.101894+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a6126ed3caabfc8fe27245eef81bf7236739ab191fd0b4cfc68c6549c8dccb8c",
+  "member_binding_revision": 122,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c037307d87cf129c035782f313e67e88440bbb968405941d439aaec412927ed6",
+  "public_asset": {
+    "bytes": 179804,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a6126ed3caabfc8fe27245eef81bf7236739ab191fd0b4cfc68c6549c8dccb8c",
+    "public_sha256": "cb4e355112d4345d8b95478b964c01ae12fd48e4b33a0d15be66acf8af4641cd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T03-50-45-01a270be-3ab6-7e13-8567-6c922ee00112.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 21,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T22:03:59.104153+00:00",
+  "summary": "洗髪後、髪をタオルで包んで留める一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a270be-3ab6-7e13-8567-6c922ee00112",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 128256,
+    "input_tokens": 132166,
+    "output_tokens": 828,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 132994,
+    "uncached_input_tokens": 3910
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "post-shower vanity editorial",
+  "visual_qa": {
+    "image_sha256": "a6126ed3caabfc8fe27245eef81bf7236739ab191fd0b4cfc68c6549c8dccb8c",
+    "model": "gpt-6-sol",
+    "reason": "The visible hands and arms appear anatomically plausible, and the image clearly shows a towel wrapped around the hair.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
