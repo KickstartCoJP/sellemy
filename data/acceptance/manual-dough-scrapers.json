@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "50df048f4ae9808916e7dd7d5cadd3655308d3cbf62ef37f7e44374f4afb6a90",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18938,
+    "member_binding_revision": 4,
+    "output_tokens": 1245,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 230,
+    "reused_product_qa": true,
+    "session_id": "01a26a51-f1f7-70c1-8183-17e23a077e2f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e23e6154297e18d2a548d2b67d8a1704f76fc41ef98316b2d5d3c3bc7ca0c122",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "タイガークラウン ドレッジ №554 ポリプロピレン 日本 WDL0701 クリーム 120×3×95mm"
+          }
+        ],
+        "reason": "掲載情報はドレッジ№554、ポリプロピレン製、幅120×奥行95mmと明記する。定番品を探す切り口で紹介でき、p2・p5と同一本体である根拠はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "タイガークラウン スパテラ・スケッパー 白 145×3×97mm 目盛付ドレッジ ポリエチレン 生地 流し込む ならす 裏ごし 555"
+          }
+        ],
+        "reason": "掲載情報は目盛付ドレッジ555、ポリエチレン製、145×3×97mmと明記する。p1とは型番・材質・寸法が異なり、手動の生地作業用品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dough_work",
+            "quote": "貝印 KAI スクレッパー Kai House Select エンボス レッド 日本製 DL6287"
+          }
+        ],
+        "reason": "掲載情報はスクレッパーDL6287と表面のエンボス加工を示す。生地作業向けとして紹介できるが、付着しにくさの実効性を断定する根拠にはならない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dough_work",
+            "quote": "ヨシカワ スケッパー パン作り 製パン カード ホームベーカリー倶楽部 日本製 SJ3325"
+          }
+        ],
+        "reason": "掲載情報はパン作り・製パン用のスケッパーSJ3325と明記する。p3とはブランド・型番が異なり、生地作業の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_choice",
+            "quote": "タイガークラウン スケッパー/PP 目盛付 ドレッジ №7000 日本製"
+          },
+          {
+            "axis_id": "material_choice",
+            "quote": "材質：ポリプロピレン"
+          }
+        ],
+        "reason": "掲載情報は目盛付ドレッジ№7000、材質はポリプロピレンと明記する。樹脂製の選択肢として紹介でき、№554・555と同一本体である根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_choice",
+            "quote": "霜鳥製作所 スケッパー 13.5cm ステンレス 日本製 428"
+          }
+        ],
+        "reason": "掲載情報は霜鳥製作所のスケッパー428をステンレス製と明記する。樹脂製のp5に対する材質選択肢として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidenceのみの審査。6商品はいずれも手動の生地用スクレッパー類として企画に適合する。タイガークラウンの3商品は掲載情報にそれぞれ№554、555、№7000と記され、№554と555は材質・寸法も異なる。同一本体の色・包装違いと示す根拠はない。各紹介切り口に2商品ずつ割り当てられ、掲載情報に基づく個別紹介が可能。エンボス加工による実際の付着軽減など、宣伝文句から性能を断定することは認めない。記事は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

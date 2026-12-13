@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "50df048f4ae9808916e7dd7d5cadd3655308d3cbf62ef37f7e44374f4afb6a90",
+  "generated_at": "2026-12-13T22:06:35.878768+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "df8c6fa2d0af779b6ae2e1575f1ccba8aa5e507e373311e55eb7c0a37bd9539f",
+  "member_binding_revision": 122,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "00c23b2eda250ab7a8a6b31215a426fb8cbba52ac99fcad4615f6b8338f48ca3",
+  "public_asset": {
+    "bytes": 154636,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "df8c6fa2d0af779b6ae2e1575f1ccba8aa5e507e373311e55eb7c0a37bd9539f",
+    "public_sha256": "d3ea138df52b9ef70f992434cf08c1f4d93a4690eb54dc88b598a096a726114a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T03-50-45-01a270be-3ab6-7e13-8567-6c922ee00112.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 79,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T22:06:35.880394+00:00",
+  "summary": "スケッパーでパン生地を寄せる家庭の調理場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a270be-3ab6-7e13-8567-6c922ee00112",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 140544,
+    "input_tokens": 144456,
+    "output_tokens": 816,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 145272,
+    "uncached_input_tokens": 3912
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home baking editorial",
+  "visual_qa": {
+    "image_sha256": "df8c6fa2d0af779b6ae2e1575f1ccba8aa5e507e373311e55eb7c0a37bd9539f",
+    "model": "gpt-6-sol",
+    "reason": "手でスケッパーを持ち、パン生地を扱う場面が自然に描かれている。明らかな指や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
