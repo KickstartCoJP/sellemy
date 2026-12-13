@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e8e427981bc98e812fcb3fee2995c6bbe93db919c81cea64762e897fd377dc7e",
+  "generated_at": "2026-12-13T14:51:29.980823+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "87873afa2d51f69565955e3d90a90d103fb85f03f938b4d7aa639c78fda841e8",
+  "member_binding_revision": 119,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2e192fcd473c19db26056c5ef4fabee78f2e688b3baf496667b923b425d7848f",
+  "public_asset": {
+    "bytes": 97646,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "87873afa2d51f69565955e3d90a90d103fb85f03f938b4d7aa639c78fda841e8",
+    "public_sha256": "bdf960854eeb9633d33b913d14b6e076da0357c5fd9d3e652419222e2328cde4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 88.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T20-20-54-01a26f22-612f-72b1-93d6-5c16ac28a1a3.jsonl",
+      "used_percent": 12.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 88.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T14:51:29.982017+00:00",
+  "summary": "洗面台脇の狭い場所でスプレーボトルを手にする、文字のない生活場面。PNG、1536x1024を確認済み。",
+  "thread_id": "01a26fe2-6aa2-7b22-874c-7c8c8eafe7e9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 65536,
+    "input_tokens": 96709,
+    "output_tokens": 602,
+    "reasoning_output_tokens": 33,
+    "total_tokens": 97311,
+    "uncached_input_tokens": 31173
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "87873afa2d51f69565955e3d90a90d103fb85f03f938b4d7aa639c78fda841e8",
+    "model": "gpt-6-sol",
+    "reason": "洗面所で手がスプレーボトルを持っており、手指やボトルに明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

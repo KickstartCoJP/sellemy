@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e8e427981bc98e812fcb3fee2995c6bbe93db919c81cea64762e897fd377dc7e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19446,
+    "member_binding_revision": 4,
+    "output_tokens": 896,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 138,
+    "reused_product_qa": true,
+    "session_id": "01a26fc8-d331-77e0-95f3-1453be40f12e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e6730d7ff820e73c0f6ddd8c68ec3cbc4eedfa80637d7f4f8585ff1d128e0345",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Qosea スプレーボトル」「500ml 3個」とあり、スプレー容器として識別できる。3本セットであることを別商品3点とは数えていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「住居用洗剤 スプレー容器(空容器) 400ml」とあり、家庭用のスプレー容器に該当する。掲載情報は「専用詰め替えスプレー容器」とも記しており、紹介時には対応する洗剤の用途を守る必要がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "angle_flexible",
+            "quote": "どんな角度でもスプレーできる振り子ホース式の霧吹き。"
+          }
+        ],
+        "reason": "掲載情報に「ザ･霧吹き 振り子ホース式 300ml」とあり、逆さでも使えるタイプとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "angle_flexible",
+            "quote": "色々な場所で使いやすいように逆さでもスプレーできる仕様にしました。"
+          }
+        ],
+        "reason": "掲載情報に「逆さでも使えるスプレーボトル 200mL MAI26A2A」とあり、p3とはブランドと製品が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spray_adjustable",
+            "quote": "霧の角度が調節できる、ノズルキャップ。"
+          }
+        ],
+        "reason": "掲載情報に「ダイヤスプレー ピストル型 500ml No.500」とあり、霧の広がりを調節できるスプレー容器として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spray_adjustable",
+            "quote": "霧状 直射 切り替えできる 5381"
+          }
+        ],
+        "reason": "掲載タイトルに「マグネット スプレーボトル」「霧状 直射 切り替えできる 5381」とあり、p5とは別の製品で、担当する切り口にも適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭で使うスプレー容器として識別でき、担当する紹介切り口にも適合する。商品本体の重複を示す根拠はない。各商品の特徴を根拠に沿って紹介できる。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
