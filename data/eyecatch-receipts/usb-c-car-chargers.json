@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "671e824614af008434aa0449647b1f0633e31045f9b17dde6184217459f30efb",
+  "generated_at": "2026-12-13T12:01:33.816460+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1fe13610b4660e191435baf457e3ee0eaa0c449510b9c553c5082a4798948f7b",
+  "member_binding_revision": 118,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "770c75488829896b77f0028adf4e392b0478e832787aeb0550aa6f4704b2f6d3",
+  "public_asset": {
+    "bytes": 119698,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1fe13610b4660e191435baf457e3ee0eaa0c449510b9c553c5082a4798948f7b",
+    "public_sha256": "c928c9c0baa515f9f703dfc4753d17d604493343c734ebe1378dcb83a4e53bb8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 89.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T20-20-54-01a26f22-612f-72b1-93d6-5c16ac28a1a3.jsonl",
+      "used_percent": 11.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 89.0,
+    "roll": 27,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T12:01:33.818109+00:00",
+  "summary": "車内のUSB-C充電器からノートPCへケーブルをつないだ編集写真。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a26f22-612f-72b1-93d6-5c16ac28a1a3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 41344,
+    "input_tokens": 68992,
+    "output_tokens": 764,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 69756,
+    "uncached_input_tokens": 27648
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Gadget car interior lifestyle",
+  "visual_qa": {
+    "image_sha256": "1fe13610b4660e191435baf457e3ee0eaa0c449510b9c553c5082a4798948f7b",
+    "model": "gpt-6-sol",
+    "reason": "車内の充電器からノートPCへケーブルがつながっており、明らかな形状の破綻や記事内容との不一致は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

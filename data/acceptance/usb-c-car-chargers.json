@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "671e824614af008434aa0449647b1f0633e31045f9b17dde6184217459f30efb",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 23824,
+    "member_binding_revision": 4,
+    "output_tokens": 1438,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 196,
+    "reused_product_qa": true,
+    "session_id": "01a26f29-7f9f-73f1-9165-b97d95c472ad",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9632d3c57bcb3c7199889edc53bc5846c403f02520ea933eb3484c7a8d3d3246",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": true,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "車載充電器として識別できる。掲載情報には「USB-C＋USB-L デュアル伸縮ケーブル設計」とあり、巻き取り式ケーブルを使いたい読者への紹介が成立する（https://www.amazon.co.jp/dp/B0DG914LY9）。人気・定番グループには、提示されたレビュー件数26321件も沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "車載充電器として識別できる。掲載情報の「内蔵USB-Cコイルケーブル、即プラグイン」はp1のデュアル伸縮ケーブルとは異なる構成を示し、ケーブル内蔵型を探す読者へ紹介できる（https://www.amazon.co.jp/dp/B0CBVGZJPD）。人気・定番グループには、提示されたレビュー件数7253件も沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_usb_c",
+            "quote": "USB Type-Cの2ポートを同時使用した場合、出力は合計40Wとなります。"
+          }
+        ],
+        "reason": "エレコム EC-DC09BKとして識別できる。掲載情報に「USB-C×2 2台同時充電」とあり、USB-C機器を2台つなぐグループに合う（https://www.amazon.co.jp/dp/B0BNPXS9B7）。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_usb_c",
+            "quote": "2つのUSB-Cポートが搭載されているため、2台の機器を同時にフルスピード充電することが可能です。（合計最大40W）"
+          }
+        ],
+        "reason": "Anker PowerDrive III Duoとして識別できる。掲載情報に「2つのUSB-Cポート」が明記され、USB-C機器を2台つなぐグループに合う（https://www.amazon.co.jp/dp/B07S61C7HX）。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_output_multiport",
+            "quote": "UGREEN【合計130W出力／最大PD100W／USB－C*2＆USB－A*1】カーチャージャー シガーソケット CD293"
+          }
+        ],
+        "reason": "UGREEN CD293として識別できる。掲載タイトルの「最大PD100W／USB－C*2＆USB－A*1」と本文のノートPCへの言及から、高出力・複数ポート型のグループに合う（https://www.amazon.co.jp/dp/B0B3D9XW8X）。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_output_multiport",
+            "quote": "2つのUSB-C ポートと1つのUSB-A ポートを搭載。合計最大167.5W出力で、ノートPCやスマートフォン、タブレット端末などの機器を3台同時に充電することができます。"
+          }
+        ],
+        "reason": "Anker Nano Car Charger (167.5W, 3 Ports)として識別できる。掲載情報はUSB-Cを2ポート、USB-Aを1ポート備え、ノートPCへの給電にも言及しており、高出力・複数ポート型のグループに合う（https://www.amazon.co.jp/dp/B0D1XPSLLW）。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも車載USB-C充電器で、割り当てられた紹介切り口に沿って個別に紹介できる。p1とp2は同じブランドだが内蔵ケーブルの構成が異なり、p4とp6も製品名とポート構成が異なる。提示資料に同一商品の色・包装違いを示す積極的な根拠はない。出力値や充電速度の宣伝文句は、この記事で実証された性能として扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
