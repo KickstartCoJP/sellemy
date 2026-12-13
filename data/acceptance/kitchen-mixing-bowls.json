@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f22799fcd7c76c00a20969d65a52183d84aa004dd139054c4b10f062f341a11d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19442,
+    "member_binding_revision": 4,
+    "output_tokens": 894,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 132,
+    "reused_product_qa": true,
+    "session_id": "01a26cfd-1243-7701-b334-e2f20ee05e79",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "dc2ed3f5eb0c2f7e6af9f9630e1ab9eb19e430437d2582603fe00ab7edede69f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は型番PST-BO-30Nの耐熱ガラス製ボウル4点セットと示し、250mlから1.5Lまでの構成を明記している。複数サイズを使い分ける定番の選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は型番BC-325の2.5L・単品ボウルと示す。p1の4点セットとは型番と構成が異なり、大きめの単品ボウルとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "deep_mixing",
+            "quote": "調理や下ごしらえに適合な深い形状のミキシングボウルです。"
+          }
+        ],
+        "reason": "掲載情報は型番MXPN-3704の3サイズのミキシングボウルで、深い形状を明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "deep_mixing",
+            "quote": "深型で材料がこぼれにくく、混ぜやすい。"
+          }
+        ],
+        "reason": "掲載情報は型番DF5406の21cmステンレス製ボウルと示し、深型と容量目盛りを明記している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_pouring",
+            "quote": "調理やお菓子作りに便利な注ぎ口の付いた片口ボール"
+          }
+        ],
+        "reason": "掲載情報は型番KB-1318の片口ボウル3点セットと示し、100ml・200ml・400mlの実用容量と注ぎ口を明記している。p3の深型ミキシングボウルとは用途と型番が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_pouring",
+            "quote": "目盛付き 注ぎ口付き 小分け ボール 240ml"
+          }
+        ],
+        "reason": "掲載タイトルは型番39401の注ぎ口付き小分けボウル3個組と示し、掲載本文は1個約240mlと明記している。p5とはブランド、型番、材質が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも調理用ボウルで、型番・構成・形状などから個別に識別できる。各商品は割り当てられた紹介切り口に適合し、掲載情報に基づく紹介が可能。記事本文がないため、本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
