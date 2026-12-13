@@ -1,0 +1,90 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b7292c65351217fbf95755ca7158562448b9dda4cec9020324bd75b284570e21",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18538,
+    "member_binding_revision": 4,
+    "output_tokens": 1067,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 300,
+    "reused_product_qa": true,
+    "session_id": "01a26d4d-3e17-75f2-a5df-8eecaa343459",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9cfc90899cda24c070c75b83cdfc38075a2520c90b3b93234b60baf2442202ea",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルから、Amazon Basicsの円筒形20Lペダル式ごみ箱と識別できる。定番品を探す切り口に置ける。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルから、Amazon Basicsの長方形30Lペダル式ごみ箱と識別できる。p1とは本体形状と容量が異なり、定番品を探す切り口に置ける。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "space_fit",
+            "quote": "横幅26cmの縦型のデザインで場所を取らないので、カウンターや冷蔵庫の横に置いても圧迫感を感じさせないスリムなゴミ箱です。"
+          }
+        ],
+        "reason": "SONGMICSのスリムなペダル式ごみ箱として識別でき、横幅を抑えて置く用途に合う。容量は掲載情報に48Lと50Lの食い違いがあるため、記事で確定値として使うには整理が必要。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルからRISU GSLW006のふた付きペダル式ごみ箱と識別でき、棚下での使用を示す記載がある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "waste_sorting",
+            "quote": "本体にゴミ袋をかけるだけでゴミ箱として使うことができます。"
+          }
+        ],
+        "reason": "山崎実業のルーチェ7553は、ごみ袋を掛けてごみ箱として使う分別用ホルダーと確認できる。家庭の分別用途に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルから、分別用のスリムなごみ箱3個セットと識別できる。セット数を独立した複数商品とは数えず、1つの選定商品として家庭の分別用途に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用のごみ箱、またはごみ箱として使う袋ホルダーに該当し、割り当てられた紹介切り口に合う。p1とp2は同じブランドだが、掲載タイトルに円筒形20Lと長方形30Lという本体形状・容量の違いが示されており、同一商品の色やセット数だけの違いとは判断されない。記事本文は未提出のため、本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
