@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "214d809fc6ec99209df853f7906ac2f64f11fd6302298f1a77c5294a8b017a03",
+  "generated_at": "2026-12-13T07:12:04.915245+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "88fdd90d99dc8177990bdcd683169fc541c8a1ef0812c7334e20aa30b5cad040",
+  "member_binding_revision": 117,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "febeaef5ecb6a9f6b0b9c84ac4636303a570227ead5e3753509ccb1c43451b97",
+  "public_asset": {
+    "bytes": 110102,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "88fdd90d99dc8177990bdcd683169fc541c8a1ef0812c7334e20aa30b5cad040",
+    "public_sha256": "32a333eb872f197929f01d384942ac15f0f90c9b67c7b093e7101f3e76f6f801",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T13-01-03-01a26d8f-b061-7b51-8be5-0430e230e57b.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 42,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T07:12:04.916366+00:00",
+  "summary": "ノートパソコンにつないだ卓上USBマイクの角度を調整する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a26d8f-b061-7b51-8be5-0430e230e57b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 55808,
+    "input_tokens": 85909,
+    "output_tokens": 700,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 86609,
+    "uncached_input_tokens": 30101
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "workspace editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "88fdd90d99dc8177990bdcd683169fc541c8a1ef0812c7334e20aa30b5cad040",
+    "model": "gpt-6-sol",
+    "reason": "USBマイクがパソコンにつながった卓上の場面で、手指や機器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

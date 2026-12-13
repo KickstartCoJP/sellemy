@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "214d809fc6ec99209df853f7906ac2f64f11fd6302298f1a77c5294a8b017a03",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21458,
+    "member_binding_revision": 4,
+    "output_tokens": 941,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 134,
+    "reused_product_qa": true,
+    "session_id": "01a26e2d-7557-7441-914a-9e2940bec3fc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b0b634acdcc089fee6364487d320f59c5547d6694a2d4f29ecc8c9c9b79d4b42",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies HyperX SoloCast 2 as a USB microphone for computers and states that it has a stand and mute control (https://www.amazon.co.jp/dp/B0FLKJ7FH7). Its recorded rating and review count support placement in 人気・定番.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies Amazon Basics AMZ-S6524A as a USB microphone for PCs and describes an adjustable stand and mute control (https://www.amazon.co.jp/dp/B0CL9BTQRF). Its recorded rating and review count support placement in 人気・定番.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "direct_usb",
+            "quote": "コードやベースは不要で、整理されたスペースを保つためのコンパクトなデザイン。"
+          }
+        ],
+        "reason": "The verified listing identifies C G CHANGEEK CGS-M1 as a computer USB microphone and explicitly says it plugs into a USB port without a cord or base (https://www.amazon.co.jp/dp/B08M37224H).",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "direct_usb",
+            "quote": "フラッシュドライブのような形状で、ポケットにも簡単に収納できます。ノートパソコンと一緒に持ち運び、必要なときに差し込んで使用できます。"
+          }
+        ],
+        "reason": "The verified listing identifies a DUNGZDUZ compact computer USB microphone and says it can be carried with a laptop and plugged in when needed (https://www.amazon.co.jp/dp/B0CNVZ27YH).",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_desk",
+            "quote": "K054のアームは全段フレキシブルデザインを採用しています。金属製のスタンドになっており、アームの全体が自由自在に調整可能です。"
+          }
+        ],
+        "reason": "The verified listing identifies FIFINE K054 as a tabletop computer USB microphone with an adjustable flexible arm (https://www.amazon.co.jp/dp/B0B6FTQTS8).",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_desk",
+            "quote": "製品の金属製連結棒なので、マイクスタンドの高さを2階段まで自由に調節できます。"
+          }
+        ],
+        "reason": "The verified listing identifies FIFINE K670 as a computer USB microphone with a height-adjustable stand (https://www.amazon.co.jp/dp/B079HRX2ZP). Its stated stand structure differs from K054's flexible arm; the supplied evidence does not affirm a duplicate.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. Six USB microphones fit the topic and their assigned groups. The verified listings identify distinct products, including FIFINE K054 (p5) and K670 (p6), whose stated stand designs differ. Each listing supplies enough facts for a concise, grounded introduction. No submitted article was available for article-only assessment.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
