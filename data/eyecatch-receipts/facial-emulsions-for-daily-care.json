@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0bb30cb880e399bff38fc2c7ca8122b7eb4ab252b936ffc759ce0f69f425c034",
+  "generated_at": "2026-12-13T14:34:57.781227+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9762a2153f4f7f8e09d5ddef7103206eeca442a617894d575a1ebc09c00d9cca",
+  "member_binding_revision": 118,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "07dd701df058ced979d0af50ba1bbb193c03b64a8c105505e4be98711407c5b8",
+  "public_asset": {
+    "bytes": 109480,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9762a2153f4f7f8e09d5ddef7103206eeca442a617894d575a1ebc09c00d9cca",
+    "public_sha256": "aaf9469c666d2076cfd54c79044408aa7f5e0961b59105145d8b657147167679",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 88.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T20-20-54-01a26f22-612f-72b1-93d6-5c16ac28a1a3.jsonl",
+      "used_percent": 12.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 88.0,
+    "roll": 40,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T14:34:57.782273+00:00",
+  "summary": "窓辺で顔用乳液を手に取る、日常のスキンケア場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a26f22-612f-72b1-93d6-5c16ac28a1a3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 155264,
+    "input_tokens": 160826,
+    "output_tokens": 809,
+    "reasoning_output_tokens": 24,
+    "total_tokens": 161635,
+    "uncached_input_tokens": 5562
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty daily skincare",
+  "visual_qa": {
+    "image_sha256": "9762a2153f4f7f8e09d5ddef7103206eeca442a617894d575a1ebc09c00d9cca",
+    "model": "gpt-6-sol",
+    "reason": "顔用の保湿剤を手に取る場面で、手や指、容器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0bb30cb880e399bff38fc2c7ca8122b7eb4ab252b936ffc759ce0f69f425c034",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18942,
+    "member_binding_revision": 4,
+    "output_tokens": 1131,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 286,
+    "reused_product_qa": true,
+    "session_id": "01a26fa9-707d-7421-b7e6-936fcd072848",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7c9f906d4881e84b4a0b60b5bed42ac3613cd6d36d2b40aad75374fe42570e67",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ケアセラ(CareCera) APフェイス&ボディ 乳液 200ml」から、顔にも使う乳液として識別できる。顔と体の両方をケアしたい読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ヘパソフト 低刺激 薬用 顔の乾燥改善 オールインワン (化粧水 乳液 美容液) ローション」から、乳液を含む顔用オールインワンとして識別できる。p1とは異なる商品で、顔の乾燥ケアを一品にまとめたい用途に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sensitive_skin",
+            "quote": "無印良品 敏感肌用乳液しっとり 200mL 84935336"
+          }
+        ],
+        "reason": "掲載名「無印良品 敏感肌用乳液しっとり 200mL 84935336」に敏感肌用の表示があり、指定グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sensitive_skin",
+            "quote": "肌タイプ 敏感肌"
+          }
+        ],
+        "reason": "掲載名「キュレル 潤浸保湿 乳液 120ml」で商品を識別でき、掲載情報の「肌タイプ 敏感肌」が指定グループへの適合を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "daytime_uv",
+            "quote": "なめらか本舗 リンクルUV乳液 1本6役 化粧水・美容液・乳液・クリーム・UVカット・ライトメイク効果 日焼け止め SPF43 PA+++"
+          }
+        ],
+        "reason": "掲載名「なめらか本舗 リンクルUV乳液」に「UVカット」「SPF43 PA+++」の表示があり、日中の紫外線対策を求める用途に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "daytime_uv",
+            "quote": "うるおいを与え、毎日の紫外線を防ぐ乳液"
+          }
+        ],
+        "reason": "掲載名「ニベアメン スキンコンディショナーバームUV 乳液」に「紫外線を防ぐ」「SPF25・PA++」の表示があり、日中用乳液として指定グループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載情報からそれぞれ識別でき、明白な重複はない。p2は顔用ローションだが、商品名に「化粧水 乳液 美容液」とあり、乳液を含むオールインワンとして企画に適合する。各商品は指定された紹介切り口に沿って個別に紹介できる。記事は未提出のため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
