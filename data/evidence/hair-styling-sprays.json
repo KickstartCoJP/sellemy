@@ -1,0 +1,370 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/hair-styling-sprays.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "curl_styling",
+      "keywords": [
+        "巻き髪のセットに使う"
+      ],
+      "label": "巻き髪のセットに使う"
+    },
+    {
+      "id": "bangs_styling",
+      "keywords": [
+        "前髪をセットする"
+      ],
+      "label": "前髪をセットする"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/hair-styling-sprays/hair-styling-sprays.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "f4375722ea3a61faf81663dbba497055ecf611d04f102e57b4498162a16ffd0e",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6400,
+      "input_tokens": 19544,
+      "member_binding_revision": 4,
+      "output_tokens": 1097,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 157,
+      "session_id": "01a26f03-bf3e-7d22-bdc7-9dde2ab005d5",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載名「ケープ 3D エスクトラキープ 無香料 セット 300グラム (x 2)」からヘアスプレーの2本組として識別できる。無香料という掲載情報で紹介でき、2本組を別商品2件とは数えていない。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載名「OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g」から商品を識別できる。定番候補として個別に紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "curl_styling",
+              "quote": "【ヘアアイロン用ベーススプレー】ヘアアイロン(コテ)の前にベース剤として使用する"
+            }
+          ],
+          "reason": "掲載名は「LUFT(ルフト) ヘアスプレー ベースタイプ 180g 無香料 ヘアアイロン・コテ専用」。掲載文にも「ヘアアイロン用ベーススプレー」とあり、巻き髪を作る前に使う切り口に合う。長時間の保持効果は実証済みの性能として扱わない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "curl_styling",
+              "quote": "ミルボン リッジカールスプレー 175g"
+            }
+          ],
+          "reason": "掲載名「ミルボン リッジカールスプレー 175g」からカール向けスプレーとして識別でき、巻き髪の切り口で紹介できる。具体的な保持性能は未確認のまま扱う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "bangs_styling",
+              "quote": "根元の立ち上がりや前髪をポイントで瞬時にセット。"
+            }
+          ],
+          "reason": "掲載名「ルベル・トリエ スプレー 10　170g」と掲載文の「根元の立ち上がりや前髪をポイントで瞬時にセット」から、前髪を整える用途に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "bangs_styling",
+              "quote": "バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ"
+            }
+          ],
+          "reason": "掲載名「OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g」は前髪用との記載を含む。p2とは異なる商品名で識別でき、前髪の切り口で紹介できる。極端な保持効果を事実として採用する根拠にはしない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "Evidence-only review。6件はいずれもヘアスタイリング用スプレーとして識別でき、各紹介切り口で個別に紹介できる。p2とp6は同一ブランドだが、掲載名はそれぞれ「ユニバーサルハードスプレー」「バリカタスプレー」であり、同一商品の色・数量違いと示す根拠はない。使用効果の強さは掲載文の宣伝表現から確定しない。記事は未提出のため記事専用項目は判定対象外。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "ケープ 3D エスクトラキープ 無香料 セット 300グラム (x 2)",
+      "asin": "B07V4CWL2K",
+      "brand": "ケープ",
+      "candidate_price_observed_at": "2026-12-13T04:05:43.736323+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61coIfgRyjL._AC_UL320_.jpg",
+      "observed_price": 1352,
+      "product_id": "AMZ-B07V4CWL2K",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p1",
+      "review_count": 3581,
+      "search_key": "ケープ 3D エスクトラキープ 無香料 セット 300グラム (x 2)",
+      "selection_reason": "ケープ 3D エスクトラキープ 無香料 セット 300グラム (x 2)",
+      "sources": [
+        {
+          "brand": "ケープ",
+          "excerpt": "ケープ 3D エスクトラキープ 無香料 セット 300グラム (x 2)\nこの商品について\n内容量:600g\n香り:無香料\n耐湿キープ処方\n押しやすい「らくらくテコ式ボタン」採用します。\nくずれやすい立体感・動き・ボリューム感さえも1日キープできます。 › もっと見る\n商品特長 ヒューミディティレジスタント\n髪質 ノーマル\n香り 無香料\n液体容量 10.6 液量オンス\n商品の形状 その他\nブランド ケープ\n商品の個数 2\nユニット数 600.0 グラム\n商品体積 22 ミリリットル\n対象ユーザー 長い髪や太い髪の大人、無香料製品を好む 表示を増やす\nケープのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ケープ 3D エスクトラキープ 無香料 セット 300グラム (x 2)",
+          "url": "https://www.amazon.co.jp/dp/B07V4CWL2K",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g オーシャントーキョー 美容室 サロン メンズ レディース マット キープ",
+      "asin": "B07VPGJR7Y",
+      "brand": "OCEAN TRICO(オーシャントリコ)",
+      "candidate_price_observed_at": "2026-12-13T04:05:42.558627+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41DNo3O4QhL._AC_UL320_.jpg",
+      "observed_price": 1760,
+      "product_id": "AMZ-B07VPGJR7Y",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p2",
+      "review_count": 2253,
+      "search_key": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g",
+      "selection_reason": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g オーシャントーキョー 美容室 サロン メンズ レディース マット キープ",
+      "sources": [
+        {
+          "brand": "OCEAN TRICO(オーシャントリコ)",
+          "excerpt": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g オーシャントーキョー 美容室 サロン メンズ レディース マット キープ\nこの商品について\nocean trico オーシャントリコ 原宿発の美容院プロデュースのヘアースプレー\nツヤを抑えたマットな質感で、どんなワックスにも合わせやすく、ライトからハードまで自由自在に決まる\n超微粒子で霧が細かく、柔らかいミストを均一に出すことができ、ムラができにくい\n汗・雨などの湿気に強く、お湯で流しやすい\nライジングウェーブ フリー ライトブルー オードトワレの香りを採用。 毎日使いたくなる爽やかな香り。 › もっと見る\n商品特長 シェイプ＆ホールド\n髪質 すべて\n香り ライジングウェーブ フリー ライトブルー\n液体容量 4.9 ミリリットル\n商品の形状 ヘアスプレー\nブランド OCEAN TRICO(オーシャントリコ)\n商品の個数 1\nユニット数 140.0 グラム\n商品体積 1000 ミリリットル\nメーカー フィッツコーポレーション 表示を増やす\nOCEAN TRICO(オーシャントリコ)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g オーシャントーキョー 美容室 サロン メンズ レディース マット キープ",
+          "url": "https://www.amazon.co.jp/dp/B07VPGJR7Y",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "LUFT(ルフト) ヘアスプレー ベースタイプ 180g 無香料 ヘアアイロン・コテ専用 補修 保湿 UVカット",
+      "asin": "B07K2TQKBS",
+      "brand": "LUFT(ルフト)",
+      "candidate_price_observed_at": "2026-12-13T04:05:42.558627+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "curl_styling",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61uamw1hdfL._AC_UL320_.jpg",
+      "observed_price": 1550,
+      "product_id": "AMZ-B07K2TQKBS",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 527,
+      "search_key": "LUFT(ルフト) ヘアスプレー ベースタイプ 180g 無香料 ヘアアイロン・コテ",
+      "selection_reason": "✅【ヘアアイロン用ベーススプレー】ヘアアイロン(コテ)の前にベース剤として使用することで、巻き髪が取れにくくなり、こだわりのカールを長時間キープ。細かなニュアンスも崩しません。",
+      "sources": [
+        {
+          "brand": "LUFT(ルフト)",
+          "excerpt": "LUFT(ルフト) ヘアスプレー ベースタイプ 180g 無香料 ヘアアイロン・コテ専用 補修 保湿 UVカット\nこの商品について\n✅【素髪っぽいのに、デザインキープ】LUFT（ルフト）のヘアスプレーはナチュラルで思い通りにキマる、隠れた実力派。\n✅【ヘアアイロン用ベーススプレー】ヘアアイロン(コテ)の前にベース剤として使用することで、巻き髪が取れにくくなり、こだわりのカールを長時間キープ。細かなニュアンスも崩しません。\n✅【デザインキープ&ダメージプロテクト処方】UVカット成分配合で、日々の紫外線ダメージから髪を守ります。ベタつかず、あなたに合わせた自然な仕上がりを1日キープ\n✅【パールエキスが髪を保湿】パールエキス(加水分解コンキオリン)配合で、ダメージを受けた髪を補修します。\n✅【無香料タイプ】あなたのお気に入りの香りを邪魔せず、シンプルな使用感へ。 › もっと見る\n商品特長 モイスチャライジング\n髪質 ダメージ\n素材タイプフリー 無香料\n香り 無香料\n液体容量 180 ミリリットル\n商品の形状 オイル, スプレー\nブランド LUFT(ルフト)\n商品の個数 1\nユニット数 180.0 グラム\nメーカー 株式会社Global Style Japan 表示を増やす\nLUFT(ルフト)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "LUFT(ルフト) ヘアスプレー ベースタイプ 180g 無香料 ヘアアイロン・コテ専用 補修 保湿 UVカット",
+          "url": "https://www.amazon.co.jp/dp/B07K2TQKBS",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ミルボン リッジカールスプレー 175g",
+      "asin": "B003AMNP9I",
+      "brand": "ミルボン(MILBON)",
+      "candidate_price_observed_at": "2026-12-13T04:05:44.779259+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "curl_styling",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41ELnh6crTL._AC_UL320_.jpg",
+      "observed_price": 1390,
+      "product_id": "AMZ-B003AMNP9I",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p4",
+      "review_count": 434,
+      "search_key": "ミルボン(MILBON) ミルボン リッジカールスプレー 175g",
+      "selection_reason": "ミルボン リッジカールスプレー 175g",
+      "sources": [
+        {
+          "brand": "ミルボン(MILBON)",
+          "excerpt": "ミルボン リッジカールスプレー 175g\nこの商品について\n商品サイズ (幅×奥行×高さ) :4×4×18cm\n内容量:175g › もっと見る\n髪質 普通\n香り フローラル\n商品の形状 スプレー\nブランド ミルボン(MILBON)\n商品の個数 1\nユニット数 175.0 グラム\n商品体積 120 ミリリットル\n対象ユーザー 全ての年代\nメーカー ミルボン\n素材の特徴 植物由来 表示を増やす\nブランド: ミルボン(MILBON)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ミルボン リッジカールスプレー 175g",
+          "url": "https://www.amazon.co.jp/dp/B003AMNP9I",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ルベル・トリエ スプレー 10　170g [並行輸入品]",
+      "asin": "B01GV1ZH04",
+      "brand": "Lebel",
+      "candidate_price_observed_at": "2026-12-13T04:05:43.736323+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "bangs_styling",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31AT0NlFWEL._AC_UL320_.jpg",
+      "observed_price": 1980,
+      "product_id": "AMZ-B01GV1ZH04",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p5",
+      "review_count": 651,
+      "search_key": "Lebel ルベル・トリエ スプレー 10 170g",
+      "selection_reason": "根元の立ち上がりや前髪をポイントで瞬時にセット。",
+      "sources": [
+        {
+          "brand": "Lebel",
+          "excerpt": "ルベル・トリエ スプレー 10　170g [並行輸入品]\nこの商品について\n根元の立ち上がりを瞬時にセット! こだわりの霧で「ふんわり・柔らか」なデザインをサポートするトリエ スプレーシリーズ 《瞬間セット・しっかりハード》 根元の立ち上がりや前髪をポイントで瞬時にセット。 毛先の動きやふくらみ感もきれいにしっかりとキープします。 アレンジスタイルやアップの仕上げに。 ●ラ・フランス&蜜リンゴの香り。\n色: パープル\nサイズ: 170グラム (x 1)\nパッケージ重量: 0.23 kg › もっと見る\n商品特長 エッジコントロール\n髪質 ノーマル\n素材タイプフリー 鉱物油フリー\n香り フルーツ系\n液体容量 170 ミリリットル\n商品の形状 スプレー\nブランド Lebel\n商品の個数 1\nユニット数 170.0 グラム\n商品体積 170 ミリリットル 表示を増やす\nブランド: Lebel",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ルベル・トリエ スプレー 10　170g [並行輸入品]",
+          "url": "https://www.amazon.co.jp/dp/B01GV1ZH04",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース",
+      "asin": "B0B78GBFPB",
+      "brand": "OCEAN TRICO(オーシャントリコ)",
+      "candidate_price_observed_at": "2026-12-13T04:05:44.779259+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "bangs_styling",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41UUNCE+BtL._AC_UL320_.jpg",
+      "observed_price": 1760,
+      "product_id": "AMZ-B0B78GBFPB",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p6",
+      "review_count": 395,
+      "search_key": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレ",
+      "selection_reason": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース",
+      "sources": [
+        {
+          "brand": "OCEAN TRICO(オーシャントリコ)",
+          "excerpt": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース\nこの商品について\n【Brand：ブランド】OCEAN TRICO（オーシャントリコ） 「髪が変われば、人生が変わる」 原宿No.1美容室「OCEAN TOKYO（オーシャントーキョー）」プロデュース、サロン仕様のメンズヘアスタイリング。\n【POINT：ポイント①】絶対前髪を崩したくないあなたへ：硬さを追求したサロン品質のバリカタスプレー。数ある成分から選び抜いた硬質樹脂が、わずか1秒の噴射でスタイルロック。湿気によるうねりやアホ毛・広がりを鉄壁ガードし、雨の日や汗をかくシーンでも「無敵※キープ」を維持。　※OCEAN TRICOシリーズ内でのセット力\n【POINT：ポイント②】OCEAN TOKYO(オーシャントーキョー)プロデュースのヘアスプレー：プロクオリティの微粒子ミストスプレーが少量噴射でキープを実現するため、固めてる感を出さない・白く粉を吹かない「やりすぎてないバリカタキープ」を実現。\n【こんな人におすすめ！】☑絶対にヘアスタイルを崩したくない / ☑うねり、広がりやすい髪 / ☑「やりすぎてないバリカタキープ」を実現したい › もっと見る\n髪質 すべて\n香り バリカタスプレー\n液体容量 167 ミリリットル\n商品の形状 ヘアスプレー\nブランド OCEAN TRICO(オーシャントリコ)\n商品の個数 1\nユニット数 140.0 グラム\nメーカー フィッツコーポレーション 表示を増やす\nOCEAN TRICO(オーシャントリコ)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース",
+          "url": "https://www.amazon.co.jp/dp/B0B78GBFPB",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07V4CWL2K",
+            "reason": "ケープ 3D エスクトラキープ 無香料 セット 300グラム (x 2)"
+          },
+          {
+            "anchor": null,
+            "asin": "B07VPGJR7Y",
+            "reason": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g オーシャントーキョー 美容室 サロン メンズ レディース マット キープ"
+          }
+        ]
+      },
+      {
+        "axis_id": "curl_styling",
+        "products": [
+          {
+            "anchor": {
+              "quote": "✅【ヘアアイロン用ベーススプレー】ヘアアイロン(コテ)の前にベース剤として使用することで、巻き髪が取れにくくなり、こだわりのカールを長時間キープ。細かなニュアンスも崩しません。",
+              "source_url": "https://www.amazon.co.jp/dp/B07K2TQKBS"
+            },
+            "asin": "B07K2TQKBS",
+            "reason": "✅【ヘアアイロン用ベーススプレー】ヘアアイロン(コテ)の前にベース剤として使用することで、巻き髪が取れにくくなり、こだわりのカールを長時間キープ。細かなニュアンスも崩しません。"
+          },
+          {
+            "anchor": {
+              "quote": "ミルボン リッジカールスプレー 175g",
+              "source_url": "https://www.amazon.co.jp/dp/B003AMNP9I"
+            },
+            "asin": "B003AMNP9I",
+            "reason": "ミルボン リッジカールスプレー 175g"
+          }
+        ]
+      },
+      {
+        "axis_id": "bangs_styling",
+        "products": [
+          {
+            "anchor": {
+              "quote": "根元の立ち上がりや前髪をポイントで瞬時にセット。",
+              "source_url": "https://www.amazon.co.jp/dp/B01GV1ZH04"
+            },
+            "asin": "B01GV1ZH04",
+            "reason": "根元の立ち上がりや前髪をポイントで瞬時にセット。"
+          },
+          {
+            "anchor": {
+              "quote": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース",
+              "source_url": "https://www.amazon.co.jp/dp/B0B78GBFPB"
+            },
+            "asin": "B0B78GBFPB",
+            "reason": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 30,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "hair-styling-sprays"
+}

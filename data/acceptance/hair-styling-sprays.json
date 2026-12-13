@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f4375722ea3a61faf81663dbba497055ecf611d04f102e57b4498162a16ffd0e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19544,
+    "member_binding_revision": 4,
+    "output_tokens": 1097,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 157,
+    "reused_product_qa": true,
+    "session_id": "01a26f03-bf3e-7d22-bdc7-9dde2ab005d5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "13572cf0206535320c59ae4b51b1eb1b73ea53c1f25b9867d16ecf95ea37a344",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ケープ 3D エスクトラキープ 無香料 セット 300グラム (x 2)」からヘアスプレーの2本組として識別できる。無香料という掲載情報で紹介でき、2本組を別商品2件とは数えていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g」から商品を識別できる。定番候補として個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "curl_styling",
+            "quote": "【ヘアアイロン用ベーススプレー】ヘアアイロン(コテ)の前にベース剤として使用する"
+          }
+        ],
+        "reason": "掲載名は「LUFT(ルフト) ヘアスプレー ベースタイプ 180g 無香料 ヘアアイロン・コテ専用」。掲載文にも「ヘアアイロン用ベーススプレー」とあり、巻き髪を作る前に使う切り口に合う。長時間の保持効果は実証済みの性能として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "curl_styling",
+            "quote": "ミルボン リッジカールスプレー 175g"
+          }
+        ],
+        "reason": "掲載名「ミルボン リッジカールスプレー 175g」からカール向けスプレーとして識別でき、巻き髪の切り口で紹介できる。具体的な保持性能は未確認のまま扱う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bangs_styling",
+            "quote": "根元の立ち上がりや前髪をポイントで瞬時にセット。"
+          }
+        ],
+        "reason": "掲載名「ルベル・トリエ スプレー 10　170g」と掲載文の「根元の立ち上がりや前髪をポイントで瞬時にセット」から、前髪を整える用途に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bangs_styling",
+            "quote": "バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ"
+          }
+        ],
+        "reason": "掲載名「OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g」は前髪用との記載を含む。p2とは異なる商品名で識別でき、前髪の切り口で紹介できる。極端な保持効果を事実として採用する根拠にはしない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review。6件はいずれもヘアスタイリング用スプレーとして識別でき、各紹介切り口で個別に紹介できる。p2とp6は同一ブランドだが、掲載名はそれぞれ「ユニバーサルハードスプレー」「バリカタスプレー」であり、同一商品の色・数量違いと示す根拠はない。使用効果の強さは掲載文の宣伝表現から確定しない。記事は未提出のため記事専用項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
