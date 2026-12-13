@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3ade0ffdfe3f2cab413476c503f02b21c45e966f3022a4f71884f217be2310dc",
+  "generated_at": "2026-12-13T16:24:58.688145+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cb887aa0bc43e2706219120ca757f3c7f6a0a88eac9208c36f2f43d66437a9ed",
+  "member_binding_revision": 120,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9d0d48de50e8500044f7a1afd612d11956efafaa772fc744e5dd7968bedf8eef",
+  "public_asset": {
+    "bytes": 155816,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "cb887aa0bc43e2706219120ca757f3c7f6a0a88eac9208c36f2f43d66437a9ed",
+    "public_sha256": "ca5f075cd879b3721e71b292d3b6e45bae2e18fa95807af1fbfaa4dbcc8fd544",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T00-40-44-01a27010-44ee-73d0-b92c-109f9ca6d2c6.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 62,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T16:24:58.690760+00:00",
+  "summary": "One silicone turner sliding beneath a pancake in a home kitchen. Verified PNG, 1536x1024.",
+  "thread_id": "01a27010-44ee-73d0-b92c-109f9ca6d2c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 85248,
+    "input_tokens": 91135,
+    "output_tokens": 711,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 91846,
+    "uncached_input_tokens": 5887
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived_in_kitchen",
+  "visual_qa": {
+    "image_sha256": "cb887aa0bc43e2706219120ca757f3c7f6a0a88eac9208c36f2f43d66437a9ed",
+    "model": "gpt-6-sol",
+    "reason": "フライ返しでパンケーキを持ち上げる場面で、手指や器具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
