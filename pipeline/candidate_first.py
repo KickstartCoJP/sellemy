@@ -6,6 +6,14 @@ class InvalidGroupingOutput(ValueError):
     """Planner returned a grouping that does not satisfy its output contract."""
 
 
+class GroupingBlocked(RuntimeError):
+    """A content selection outcome, not provider unavailability."""
+    def __init__(self, reason, *, rejected_asins=(), shortage=False):
+        super().__init__(reason)
+        self.rejected_asins = frozenset(rejected_asins)
+        self.shortage = shortage
+
+
 POOL_LIMIT = 30
 FLAT_ID = 'popular'
 # Historical evidence verification only. Never used to choose new axes.
@@ -73,6 +81,13 @@ def shortlist(topic, pool):
     plan,metadata = plan_candidate_groups(topic,rows)
     if not isinstance(plan,dict):
         raise InvalidGroupingOutput('Planner grouping is not an object')
+    if 'eligible_asins' in plan:
+        screened = set(plan['eligible_asins'])
+        from product_selection import dedupe_content_products
+        rows = dedupe_content_products([p for p in rows if p['asin'] in screened])[0]
+        if len(rows) < 6:
+            raise GroupingBlocked('Fewer than six after exact-product identity validation',
+                                  rejected_asins={p['asin'] for p in pool} - {p['asin'] for p in rows}, shortage=True)
     mode, chosen = plan.get('mode'),plan.get('groups')
     if mode=='standard' and chosen==[]:
         return mode,[(FLAT_ID,'人気・定番の6商品',rows[:6],{})],metadata

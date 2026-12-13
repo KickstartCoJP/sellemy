@@ -446,6 +446,9 @@ def handle_role_failure(operation, slug, error, *, before=None, process_interrup
     """
     if operation not in ROLE_FAILURE_ROUTES or isinstance(error,NoFreshTheme):
         return None
+    from candidate_first import GroupingBlocked
+    if isinstance(error, GroupingBlocked):
+        return None  # semantic no-plan: no provider throttle or identical retry
     if operation=='fresh_create':
         from product_selection import ProductSelectionError
         if isinstance(error,ProductSelectionError):
@@ -1176,6 +1179,25 @@ def retire(slug: str, reason: str) -> dict:
     state['discard_reason'] = reason
     state['next_retry_at'] = None
     return _save_state(state, event='RETIRED', detail={'reason': reason})
+
+
+def hold_fresh_grouping(slug, detail, pool_sha256):
+    """Preserve the original pre-Writer job and evidence; not a review action."""
+    state = load_job(slug)
+    if (state.get('source') != 'runtime' or state.get('status') != 'ACTIVE'
+            or state.get('current_stage') != 'WRITER_PENDING'
+            or state.get('review_id') or state.get('published_commit')):
+        raise ValueError('grouping hold cannot change a review or published job')
+    reason = detail['reason']
+    write_artifact(slug, 'product-hold.json', {
+        **detail, 'pool_sha256': pool_sha256,
+        'resume_condition': 'new eligible products or reviewed grouping remediation',
+    })
+    state.pop('provider_retry', None)
+    state.update(current_stage='PRODUCT_HOLD', next_retry_at=None,
+                 last_failure_class='missing_evidence', last_failure_code='PLANNER_GROUPING_NOT_READY',
+                 last_failure_reason=reason)
+    return _save_state(state, event='PLANNER_GROUPING_NOT_READY', detail={**detail, 'pool_sha256': pool_sha256})
 
 
 def hold_product_review_conflict(slug: str, *, reasons: list[str], pinned_asins: list[str]) -> dict:
