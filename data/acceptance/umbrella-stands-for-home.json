@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9663e8678a4acef2391a599e22431efc9204f83c1942e2fd388aa3cb7963899b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20425,
+    "member_binding_revision": 4,
+    "output_tokens": 1131,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 194,
+    "reused_product_qa": true,
+    "session_id": "01a27154-1e35-7a80-bc69-fe2b8555e4fc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8246670ed2596c826269d2c9b9a0bb23e1a331071dd4347734048f321eace3fb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "マグネット付きの上下ホルダーで傘を収納する商品。掲載情報に「付属品:マグネット2枚」「収納可能本数:長傘4本・折り畳み傘4本」とあり、傘立てとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "床置き型の傘立て。掲載情報に「サイズ:W110×D110×H300mm」「傘収納可能数:4本」「本体:スチール(粉体塗装)」とあり、p1のマグネット式とは構造が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_door",
+            "quote": "トレー付きマグネット アンブレラホルダー ホワイト 約W20XD7XH9.5cm スマート 傘立て 玄関扉収納 フック付き 5041"
+          }
+        ],
+        "reason": "トレーとフックを備えたマグネット式ホルダー。掲載情報に「トレー付きマグネット アンブレラホルダー」「玄関扉収納 フック付き 5041」「傘や折り畳み傘をかけて収納」とある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_door",
+            "quote": "マグネット アンブレラスタンド ブラック タワー tower 傘立て スリム 7642"
+          }
+        ],
+        "reason": "マグネット式の上下分離型傘立て。掲載情報に「マグネット アンブレラスタンド ブラック タワー tower 傘立て スリム 7642」「上部:幅16x奥行5x高さ5cm 下部:幅16x奥行5x高さ8cm」とあり、トレー付きで傘を掛けるp3とは構造が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_hanging",
+            "quote": "ハンギングかさたて ブラック 約W26.5XD15XH97cm スマート アンブレラスタンド"
+          }
+        ],
+        "reason": "床置きのハンギング式傘立て。掲載情報に「ハンギングかさたて ブラック 約W26.5XD15XH97cm」「傘収納可能数約8本」とあり、吊るして収納する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_hanging",
+            "quote": "傘立て (傘かけ) 玄関 スリム 【70cm傘対応】 幅50×奥行20×高さ103cm S字フック3個 2段"
+          }
+        ],
+        "reason": "床置きの2段式傘掛け。掲載情報に「幅50×奥行20×高さ103cm」「上段は通常の傘、下段は折りたたみ傘やかっぱなど」とあり、p5とは構造と収納の使い分けが異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用の傘収納に適合し、掲載情報から異なる構造や用途を識別できる。各紹介切り口に2商品ずつ配置され、商品ごとの具体的な紹介が可能。記事本文は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
