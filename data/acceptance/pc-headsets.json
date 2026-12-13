@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7bf3a275a14f23a2944f3df7536918534fe9f1bd6e8e4d43332b54808e712c71",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21412,
+    "member_binding_revision": 4,
+    "output_tokens": 1026,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 148,
+    "reused_product_qa": true,
+    "session_id": "01a26cad-f686-7fe3-bd88-b30805a0677b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b7b8cec4d01d61982d3e89c459719d8826426d907f7e1e47385b58c6f60b88ab",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「Razer BlackShark V2 X ゲーミングヘッドセット」「3.5mmアナログ」「PC」とあり、PCで使う有線ヘッドセットとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「TURTLE BEACH ゲーミングヘッドセット Recon 50 PC」「有線 3.5mm付」とあり、p1とはブランドと製品名が異なるPC向け製品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_meetings",
+            "quote": "【プラグアンドプレイ対応】USB-A端子をPCに挿すだけでソフトウェアをインストールせずに、あらゆるパソコンまたはMacコンピュータですぐに使用可能。"
+          }
+        ],
+        "reason": "掲載タイトルの「ロジクール ヘッドセット H340r」と、商品説明の「USB-A端子をPCに挿すだけ」という記載から、USB-A接続の会議用途に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_meetings",
+            "quote": "Jabra ヘッドセット Evolve 10 UC Stereo 有線 USB-A 両耳 マイク付 ノイズキャンセリング 軽量 会議用"
+          }
+        ],
+        "reason": "掲載タイトルに「Jabra ヘッドセット Evolve 10 UC Stereo 有線 USB-A」「会議用」とあり、指定グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c_options",
+            "quote": "【PC につなぐだけ、USB Type-A とUSB Type-Cに対応可能】ソフトウェアのインストールの必要がなく、USB 接続するだけで通話や音楽視聴、ゲームプレイ等に使用できます。Type-C 変換コードを付属していますので、幅広い機器に接続できます。"
+          }
+        ],
+        "reason": "掲載タイトルで「オーディオテクニカ ATH-102USB」と識別でき、商品説明にUSB Type-A接続と付属変換コードによるType-C接続が記載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c_options",
+            "quote": "パソコンのUSBタイプを気にしなくていい：本体だけで、USB-CとUSB-Aの両方に接続できます。"
+          }
+        ],
+        "reason": "掲載タイトルに「Jabra ヘッドセット Evolve 20 SE MS Stereo 有線 USB-C/A」とあり、p4のEvolve 10 UC Stereoとは異なるモデルとして識別できる。USB-AとUSB-Cの両接続も商品説明に記載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもPC向けヘッドセットとして識別でき、割り当てられた紹介グループに適合する。p4とp6は掲載タイトル上で異なるモデルとして識別でき、重複を示す根拠はない。記事未提出のため、本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
