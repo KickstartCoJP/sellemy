@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1947924f715c29820deb15eb834f01f49d004cced04cddeca56187ca8dfe48db",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19379,
+    "member_binding_revision": 4,
+    "output_tokens": 1111,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 207,
+    "reused_product_qa": true,
+    "session_id": "01a26e57-0cc6-7aa2-b3bb-1e616557e72f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "143a655c7f4193da763ad7beb83ceb62bb36a4fdf1f947579e8a30f6e4a64c8a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "[BOJ] Relief Sun : Rice + Probiotics [Beauty of Joseon] 米サンクリーム 50ml SPF50+ PA++++"
+          }
+        ],
+        "reason": "掲載タイトルはBeauty of Joseonの「Relief Sun : Rice + Probiotics」を日焼け止めとして示す。掲載情報には評価4.4、レビュー23235件があり、人気・定番の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "[Beauty of Joseon] Relief Sun Aqua-fresh : Rice + B5 [BOJ] ライスサンクリームアクアフレッシュ"
+          }
+        ],
+        "reason": "掲載タイトルは「Relief Sun Aqua-fresh : Rice + B5」を識別する。評価4.4、レビュー23235件があり、人気・定番の切り口に合う。本文にはp1と共通する説明があるため、成分の個別主張には使わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tone_up",
+            "quote": "UVイデア XL プロテクショントーンアップ ローズ+ 日焼け止め 化粧下地 SPF50+"
+          }
+        ],
+        "reason": "掲載タイトルが日焼け止め・化粧下地・トーンアップ用途を明示しており、指定グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tone_up",
+            "quote": "【d'Alba公式】ピンクトーンアップサンクリーム 50ml Tone-Up Sun Cream Pink 50ml"
+          }
+        ],
+        "reason": "掲載タイトルの「ピンクトーンアップサンクリーム」が商品と切り口を示す。掲載文中の耐水性に関する記載は食い違うため、推薦理由に用いない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pump_gel",
+            "quote": "NIVEA ニベアサン プロテクトウォータージェル SPF50/PA+++ ポンプ 140g"
+          }
+        ],
+        "reason": "掲載タイトルがニベアサンのウォータージェル、ポンプ容器、140gを示し、指定グループに合う。掲載文はウォータープルーフタイプではないと明記する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pump_gel",
+            "quote": "スキンアクア(SKIN AQUA) 50+ スーパーモイスチャージェル ポンプ 140g"
+          }
+        ],
+        "reason": "掲載タイトルがスキンアクアのスーパーモイスチャージェル、ポンプ容器、140gを示し、指定グループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも日常用の日焼け止めとして識別でき、指定された各グループに収まる。p1とp2は同一ブランドだが、掲載タイトルはそれぞれ「Relief Sun : Rice + Probiotics」と「Relief Sun Aqua-fresh : Rice + B5」で、同一商品と断定する根拠はない。各商品の紹介に必要な事実は掲載情報にある。記事は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
