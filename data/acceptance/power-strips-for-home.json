@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "63f1a77b54420e98b68b097b266ef6e278273de91df0fe1a1282de50717eb1b6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21434,
+    "member_binding_revision": 4,
+    "output_tokens": 1301,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 373,
+    "reused_product_qa": true,
+    "session_id": "01a270ed-d8ba-7b90-a9c0-188ca79d50c5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "72188f9dfb38c6d5b49e4bd264907b3c5e1ef6033a7dbe55492d3059a3207872",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに型番T-K6A-2630BK、6個口、3m、個別スイッチが示される電源タップ。評価4.5、レビュー13,349件の候補として「人気・定番」に配置できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに型番ECT-0102BK、10個口、2m、固定・吊下可能な回転パーツが示され、p1とは構造と型番が異なる。評価4.5、レビュー12,122件の候補として「人気・定番」に配置できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_ports",
+            "quote": "AC差込口9個口とUSBポート3口が一体となったのUSBタップです。"
+          }
+        ],
+        "reason": "掲載タイトルと商品説明にAC差込口9個、USB-Aポート2個、USB-Cポート1個が示され、コンセントとUSBを併用する紹介に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_ports",
+            "quote": "1つのUSB-Cポート、3つのUSB-Aポートと8つのAC差込口を搭載したマルチタップです。"
+          }
+        ],
+        "reason": "掲載タイトルと商品説明にAC差込口8個、USB-Aポート3個、USB-Cポート1個が示される。p3とはブランドとポート構成が異なり、割り当てられた切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "placement",
+            "quote": "底面には超強力なネオジム磁石を配しており、スチール製の家具や事務機などにしっかりと固定できます。"
+          }
+        ],
+        "reason": "掲載タイトルに型番ECT-1530BKとマグネット付きの10個口電源タップとあり、商品説明にもスチール製家具などへの固定方法が示される。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "placement",
+            "quote": "クリップ機構を搭載し、机などに挟んで利用することができる2ピン式の3個口タップです。"
+          }
+        ],
+        "reason": "掲載タイトルに型番ECT-1430BKとクリップ付きの3個口電源タップとあり、商品説明に机などへ挟む使い方が示される。p5とは固定方法と構造が異なる。商品情報欄の「電源コンセントの総数15」はタイトル・説明文の3個口と矛盾するため、個口数を記事に記載する際は3個口の根拠を用いる必要がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも電源タップで、掲載タイトルと商品説明から異なる構造・型番またはブランドを識別できる。各商品は割り当てられた紹介切り口に沿って紹介可能。記事が未提出のため、本文に関する判定項目はfalseとした。p6の「電源コンセントの総数15」はタイトル・説明文の「3個口」と矛盾するため、記事で15個口と記載する根拠にはできない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
