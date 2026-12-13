@@ -1,0 +1,123 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2de26e46097fc9a56d1b09746e0aabd29ebaae301cf1977d4e97c95a3c783021",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18571,
+    "member_binding_revision": 4,
+    "output_tokens": 1667,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 516,
+    "reused_product_qa": true,
+    "session_id": "01a26e77-f912-7d63-8145-e93be203faa9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b6d57846de7d46aaf82e57a6d1f52b7b8f0422ada0c9f2cfec3fea0942d6e7e8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [
+      {
+        "is_duplicate": false,
+        "items": [
+          {
+            "item": "function_structure_difference",
+            "left_quote": "(スムース/各500ml/植物アロマ)",
+            "reason": "掲載タイトルは異なる仕上がりのタイプを示す。",
+            "right_quote": "(リッチモイスト/各500ml/シトラスミックス)",
+            "status": "PASS"
+          },
+          {
+            "item": "manufacturer_brand_relation",
+            "left_quote": "ALLNA ORGANIC (オルナオーガニック)",
+            "reason": "同一ブランド・シリーズのため重複を確認すべき組み合わせだが、タイプの違いが示されている。",
+            "right_quote": "ALLNA ORGANIC (オルナオーガニック)",
+            "status": "PASS"
+          }
+        ],
+        "left_ref": "p1",
+        "reason": "同じシリーズのシャンプー・トリートメントセットだが、スムースとリッチモイストという異なるタイプとして掲載されている。色や数量だけの違いを示す証拠はない。",
+        "right_ref": "p2"
+      }
+    ],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルと取得済みの商品情報で、スムースタイプのシャンプーを含むセットと識別できる。評価・レビュー情報もあり、人気・定番の紹介枠で扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルと取得済みの商品情報で、リッチモイストタイプのシャンプーを含むセットと識別できる。p1とはタイプが異なり、人気・定番の紹介枠で扱える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medicated_scalp",
+            "quote": "Minon Medicated Hair Shampoo Main Bottle 450mL Hair Shampoo Sensitive Skin Itch Dandruff Moisturizing Dryness Care Weakly Acidic Low Irritation [Over-the-counter Drug]"
+          }
+        ],
+        "reason": "掲載タイトルと選定時の引用から、ミノンの薬用ヘアシャンプー本体と識別でき、薬用シャンプーの枠に合う。効能の断定には追加の根拠が必要。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medicated_scalp",
+            "quote": "h&s for men ボリュームアップ [頭皮ケア・ハリコシ] 薬用シャンプー 詰替 900mL [3個分] 【医薬部外品】"
+          }
+        ],
+        "reason": "取得済みの商品掲載情報で、h&s for menの薬用シャンプー詰替品と識別でき、頭皮の悩みを考える枠に合う。掲載文の効果表現をそのまま実証済みの性能として扱うべきではない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "damage_care",
+            "quote": "Diane Shampoo (Large Capacity) Damage Repair, Floral & Berry Scent, Diane DX Extra Damage Repair Refill 33.8 fl oz (1,000 ml)"
+          }
+        ],
+        "reason": "掲載タイトルと選定時の引用から、ダイアンのエクストラダメージリペアのシャンプー詰替品と識別でき、ダメージケアを掲げる枠に合う。補修効果の断定は避けられる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "damage_care",
+            "quote": "Pantene Shampoo, Refill, Large Capacity, 6.6 fl oz (2 L) (6.7 Bottles), Extra Damage Repair [Repair Breaks/Split Hairs] Formulated with Keratin"
+          }
+        ],
+        "reason": "掲載タイトルと選定時の引用から、パンテーンのエクストラダメージリペアのシャンプー詰替品と識別でき、ダメージケアを掲げる枠に合う。容量表記には不整合があるため、本文で具体的な容量を断定しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも日常使いのシャンプーを含み、指定された紹介グループに合う。p1とp2は同じシリーズのセットだが、掲載タイトルでスムースとリッチモイストという異なるタイプが明示されている。各商品の掲載タイトルと取得済み情報から、性能を断定せずに個別紹介できる。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
