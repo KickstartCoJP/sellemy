@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "db4b751f3ce6513fbefa518f4c1977fe54022136f5dd300ff9a0a43f1f1628ed",
+  "generated_at": "2026-12-13T12:20:58.787688+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "62932d0a29d928d286d8115d24ed62d0b069bc2fae855f3b7759f011b251346f",
+  "member_binding_revision": 118,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1ec026cb2ca006d477c24daa06fd3be26dbd997cacc6ade7e6eb654fdcebd41c",
+  "public_asset": {
+    "bytes": 84888,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "62932d0a29d928d286d8115d24ed62d0b069bc2fae855f3b7759f011b251346f",
+    "public_sha256": "e53d39c1c1585badee4d5e41fedcdbaeb3757f89f23318664217c29f45b77123",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 89.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/13/rollout-2026-12-13T20-20-54-01a26f22-612f-72b1-93d6-5c16ac28a1a3.jsonl",
+      "used_percent": 11.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 89.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T12:20:58.789155+00:00",
+  "summary": "浴槽とタイル床を背景に、掃除用スプレーを手にした一場面。PNG形式と1536x1024を確認済み。",
+  "thread_id": "01a26f22-612f-72b1-93d6-5c16ac28a1a3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 81536,
+    "input_tokens": 87355,
+    "output_tokens": 777,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 88132,
+    "uncached_input_tokens": 5819
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Daily Goods bathroom lifestyle",
+  "visual_qa": {
+    "image_sha256": "62932d0a29d928d286d8115d24ed62d0b069bc2fae855f3b7759f011b251346f",
+    "model": "gpt-6-sol",
+    "reason": "浴槽に洗剤を吹きかける場面で、手や物の形に明らかな破綻はなく、記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
