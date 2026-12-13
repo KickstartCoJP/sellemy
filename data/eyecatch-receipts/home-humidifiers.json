@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7f8a1f1c1bcb4963fb41d0fcfc6989634242d20abaab31a3ac1c5146de7b1598",
+  "generated_at": "2026-12-13T23:35:47.327803+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ec239f27278be9acd0b4582f6f50fdb2e9a1350f914736d3ee1e879dcdd28d83",
+  "member_binding_revision": 123,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "702d69d7571263a048dc86022953d81c6f2dee1717abac6e79ab17cbde43653c",
+  "public_asset": {
+    "bytes": 103286,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ec239f27278be9acd0b4582f6f50fdb2e9a1350f914736d3ee1e879dcdd28d83",
+    "public_sha256": "af4577e415cd3a3cb01211a8beb7f97a47a164ef20ab25855ce1e345844c0d0f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T07-26-26-01a27183-b29b-7133-afbc-543aa78014ea.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T23:35:47.329134+00:00",
+  "summary": "リビングで加湿器に給水する一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a27183-b29b-7133-afbc-543aa78014ea",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 96896,
+    "input_tokens": 102645,
+    "output_tokens": 787,
+    "reasoning_output_tokens": 20,
+    "total_tokens": 103432,
+    "uncached_input_tokens": 5749
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "室内の給水シーン",
+  "visual_qa": {
+    "image_sha256": "ec239f27278be9acd0b4582f6f50fdb2e9a1350f914736d3ee1e879dcdd28d83",
+    "model": "gpt-6-sol",
+    "reason": "室内で加湿器に上から給水する場面が写っており、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
