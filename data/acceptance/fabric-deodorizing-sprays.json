@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2caf41f30d34e5022adc2575d88aac6368dffbce61733a3dec57bf8e364161fc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 17017,
+    "member_binding_revision": 4,
+    "output_tokens": 1265,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 299,
+    "reused_product_qa": true,
+    "session_id": "01a26cca-3428-73d2-951b-8a3cfd2378af",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1b3c2e3115a0103077b25b1e1dfb0cfcd8b79d8e9fab20a7d430558d6b9d799a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": true,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ラボン(Lavons) ファブリックミスト ラグジュアリーリラックス [アンバーウッディ] 消臭 スプレー 370ml」から、対象商品と香りを識別できる。人気の根拠となる評価件数は提示されているが、p2と同数のため個別商品の人気を断定する材料にはしない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ラボン(Lavons) ファブリックミスト シャイニームーン[フローラルグリーン] 消臭 スプレー 370ml」から、p1とは異なる香りの対象商品として紹介できる。評価件数から個別商品の人気を断定することは避ける。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented_fabric_bottles",
+            "quote": "ファブリーズ with レノアハピネス W除菌 消臭スプレー 布用 アンティークローズ&フローラル 本体 370mL"
+          }
+        ],
+        "reason": "掲載名に「消臭スプレー 布用 アンティークローズ&フローラル 本体 370mL」とあり、香り付きの布用スプレー本体という担当グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented_fabric_bottles",
+            "quote": "ファブリーズ ナチュリス 除菌消臭スプレー 布用 レモングラス&ジンジャー 本体 370mL"
+          }
+        ],
+        "reason": "掲載名に「除菌消臭スプレー 布用 レモングラス&ジンジャー 本体 370mL」とあり、香り付きの布用スプレー本体として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unscented_fabric_bottles",
+            "quote": "ノンスメル清水香(せいすいか) 無香 本体 400mL 消臭スプレー 無香料 速乾 ベタつかない 界面活性剤不使用 除菌 服 空間"
+          }
+        ],
+        "reason": "掲載名に「無香 本体 400mL」「無香料」「服」とあり、無香料の衣類・布対応スプレー本体という担当グループに合う。速乾性などの性能は掲載名だけで実証されたものとして扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unscented_fabric_bottles",
+            "quote": "ハル・インダストリ 除菌 消臭 ミスト 無香料 (本体 300ml) 部屋 布製品用 車内 靴 汗臭 爬虫類 ペット"
+          }
+        ],
+        "reason": "掲載名に「ミスト 無香料 (本体 300ml)」「布製品用」とあり、無香料の布対応スプレー本体として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも布用の消臭スプレー本体として紹介できる。p1とp2は同じシリーズ・容量だが、掲載名には異なる香りが明記されており、同一商品の色や包装だけの違いと断定する根拠はない。ほかにも重複や対象外の商品を示す証拠はない。記事は未提出のため、記事本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
