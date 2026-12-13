@@ -71,6 +71,17 @@ def _job_gate(state, item):
 def prepare_result(item,decision,edited):
     if decision not in ('承認','否認','差戻し'):raise ValueError('invalid article decision')
     slug=item['slug'];state=load_job(slug)
+    if isinstance(edited,dict) and 'replacementPacketSha256' in edited:
+        from ai_management_os.local.review_execution import _current
+        registry,root=_registry()
+        current=_current.get()
+        req=current[2].get('request',{}) if current else {}
+        if (not current or Path(current[0]).resolve()!=Path(root).resolve() or current[1]!=item['id']
+                or (req.get('reviewer_role'),req.get('reviewer_identity'))!=('coo','mac-studio:sellemy-delegate')
+                or req.get('decision')!=decision or req.get('body',{}).get('editedSellemy')!=edited):
+            raise ValueError('authenticated COO replacement execution required')
+        from coo_review_product_prepare import prepare_from_review
+        return prepare_from_review(item,state,registry.status(root,item['id'])['decision'],edited,decision,reviewer_role='coo')
     legacy=_job_gate(state,item)
     original=read_artifact(slug,'payload.json');evidence=read_artifact(slug,'evidence.json')
     evidence_sha=digest(evidence_content(evidence))
@@ -136,7 +147,11 @@ def coo_returned_slugs(rows):
 
 
 def apply_result(review_id):
-    item,record=_decision(review_id);slug=item['slug'];state=load_job(slug)
+    item,record=_decision(review_id)
+    if (record.get('decision_data') or {}).get('replacement_packet_sha256'):
+        from coo_review_product_apply import apply
+        return apply(item,record)
+    slug=item['slug'];state=load_job(slug)
     target={'承認':'EYECATCH_PENDING','差戻し':'QA_FAILED','否認':'STATE_HOLD'}[record['decision']]
     handoff=record.get('handoff') or ''
     evidence=read_artifact(slug,'evidence.json')

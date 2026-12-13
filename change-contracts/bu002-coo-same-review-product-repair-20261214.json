@@ -1,0 +1,14 @@
+{
+  "schema":"kickstart-change-contract/v1",
+  "task_id":"TASK-BU002-COO-SAME-REVIEW-PRODUCT-REPAIR-20261214",
+  "instruction_ref":"Sentinel_3624131e333c8191931057d3ab11d5d3",
+  "instruction":"Sellemy通常公開前レビューで、未承認の同じIDを維持したまま、COOが必要商品の差し替え又は同商品の出典補完を行い、独立QA合格版だけを正式承認できるようにする。",
+  "implementer":"COO (manual; no new Codex invocation)",
+  "canonical_refs":["https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3","https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba"],
+  "allowed_paths":["change-contracts/bu002-coo-same-review-product-repair-20261214.json","pipeline/unified_article_review.py","pipeline/coo_review_product_prepare.py","pipeline/coo_review_product_apply.py","tests/test_coo_review_product_repair_20261214.py"],
+  "preserved_rules":["既存Mac Studio認証のCOO・BU-002の未承認公開前記事のみ。CEO権限、通常の編集承認、他BU、公開経路、日次枠は維持。","差戻し・非表示・別ID作成は行わない。同じURL、企画、枠、商品6点を維持し、指定枠以外の根拠は変更不可。","商品・企画・編集・主張・安全・画像QAを新版と結び付ける。旧版・他版の証跡流用不可。公開ゲートは既存のまま。","作業が中断しても記録済みの同一操作だけを再開。異なる版・別名義の再送・差分混在を通さない。"],
+  "acceptance_tests":["tests/test_coo_review_product_repair_20261214.py"],
+  "regression_tests":["tests/test_exact_shared_review_recovery_20261130.py","tests/test_product_review_return_20261201.py","tests/test_review_gate.py","tests/test_editorial_plan_review.py"],
+  "verification_summary":"隔離fixtureで既存OS executeと正式dispatchを通した。承認後に中断しても同一操作だけ再開。元IDと公開ゲートを維持。QA入力は隔離fixture、本番記事の修正・公開は未確認。",
+  "scope_limit":"Sellemyプログラムのみ。ポータルが既に読み込んだ旧モジュールへの反映は承認後に実機確認する。他BU・OSのソースを変更しない。"
+}
