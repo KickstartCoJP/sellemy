@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f22799fcd7c76c00a20969d65a52183d84aa004dd139054c4b10f062f341a11d",
+  "generated_at": "2026-12-13T21:01:27.707991+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5d55e64541f004395811d2e8c0dfe1adfc1e294865776ca4b58c65ef2a9a39cf",
+  "member_binding_revision": 122,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ce80e1151ce78d654c15cc8ed455d111bd5a7114c5806b9a8e0fe9e560c46111",
+  "public_asset": {
+    "bytes": 123496,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5d55e64541f004395811d2e8c0dfe1adfc1e294865776ca4b58c65ef2a9a39cf",
+    "public_sha256": "f2d5f7ec8e9bf3cc4a00bb6b5c5bf37d7c963ffd974d36e3e3155f18a1f7438a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T03-50-45-01a270be-3ab6-7e13-8567-6c922ee00112.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 96,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-13T21:01:27.709946+00:00",
+  "summary": "深型ボウルで混ぜる調理場面に、小さな片口ボウルを添えたアイキャッチ。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a270be-3ab6-7e13-8567-6c922ee00112",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 67456,
+    "input_tokens": 71216,
+    "output_tokens": 832,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 72048,
+    "uncached_input_tokens": 3760
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "5d55e64541f004395811d2e8c0dfe1adfc1e294865776ca4b58c65ef2a9a39cf",
+    "model": "gpt-6-sol",
+    "reason": "大きなガラス製ボウルで生地を混ぜ、手前に片口の小さなボウルが見える。手や道具にも明らかな破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
