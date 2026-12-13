@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "464a8e027cabbffdc2ed7965afd4558d57983977c33db4f337262c5e3c126b64",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18930,
+    "member_binding_revision": 4,
+    "output_tokens": 1103,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 145,
+    "reused_product_qa": true,
+    "session_id": "01a27169-da2a-7112-8c5c-d1be91349f3c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d6bcd0f79afec132f871c903484c7953a8ce9089eb9cd0b1ad8f2015ff54fd67",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B000RO7EA8）の「エクラドゥアルページュ EDP」「香り フローラル」から、日常使いの香水として紹介できる。人気・定番という切り口には提示されたレビュー件数7875件も沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B000GT0UH8）の「アランドロン サムライ EDT 100ml」から香水として識別できる。人気・定番という切り口には提示されたレビュー件数6657件も沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "soap_shampoo",
+            "quote": "爽やかなフルーツが香る 清潔感漂う石けんをイメージした「サボン」の香り"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0BBL67TJZ）の「SHIRO サボン オードパルファン 40mL 香水」と石けんをイメージした香りの記載が、商品識別と担当グループを支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "soap_shampoo",
+            "quote": "AQUA SAVON(アクアシャボン) アクアシャボン 香水 オードトワレ 80ml (EDT・SP) (ウォータリーシャンプー)"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B003LR0W1G）の商品名に「オードトワレ」「ウォータリーシャンプー」があり、香水として識別でき、担当グループにも合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "white_floral",
+            "quote": "リリーやマグノリアなどの華やかで清楚な香り"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0BBLX55R4）の「SHIRO ホワイトリリー オードパルファン 40mL 香水」とリリーやマグノリアの記載が、p3とは異なる香りの商品としての識別と担当グループを支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "white_floral",
+            "quote": "ホワイトリリーとジャスミンが奏でる上品で清らかなフローラルの香り。"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0D53FR2YM）の「thany. 香水 ホワイトリリー 50ml」とホワイトリリー、ジャスミンの香りの記載が、商品識別と担当グループを支える。香りの持続時間などの性能主張は、この判定の根拠にしていない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも香水として識別でき、指定された3つの紹介切り口に各2商品が適合する。p3とp5は同じSHIROの製品だが、掲載タイトルはそれぞれ「サボン」と「ホワイトリリー」という異なる香りを示しており、同一商品の色・包装違いを示す根拠はない。各商品について、掲載情報に基づく簡潔な紹介が可能。記事本文は未提出のため、記事のみを対象とする項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
