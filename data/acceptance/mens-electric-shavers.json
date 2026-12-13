@@ -1,0 +1,112 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "868a3606237df8eb3d4969968dbefaebba269b4f56b86cc2ea646548a4da6896",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18912,
+    "member_binding_revision": 4,
+    "output_tokens": 1011,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 131,
+    "reused_product_qa": true,
+    "session_id": "01a26d59-338a-7963-a93d-2c718521d9ce",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "128db1c461ee7720bb797a7fdbf723e6c6aeab79f17dcb0b316b1ab81d355508",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「ブラウン シェーバー シリーズ3 3010s」とあり、メンズ電気シェーバー本体として識別できる。人気・定番グループで紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「ブラウン シェーバー シリーズ3 310s」とあり、p1とは異なる型番のメンズ電気シェーバー本体として識別できる。人気・定番グループで紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_compact",
+            "quote": "旅行・出張の携帯に便利なコンパクトボディ"
+          },
+          {
+            "axis_id": "battery_compact",
+            "quote": "電源 乾電池式"
+          }
+        ],
+        "reason": "掲載情報に「ES3832P-S」「旅行・出張の携帯に便利なコンパクトボディ」「電源 乾電池式」とあり、担当グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_compact",
+            "quote": "旅行・出張の携帯に便利なコンパクトサイズ"
+          },
+          {
+            "axis_id": "battery_compact",
+            "quote": "電源 乾電池式"
+          }
+        ],
+        "reason": "掲載情報に「ES4815P-S」「旅行・出張の携帯に便利なコンパクトサイズ」「電源 乾電池式」とある。p3とは型番と刃数が異なる本体で、担当グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washable_multi_blade",
+            "quote": "泉精器製作所 イズミ 電気シェーバー ソリッドシリーズ 4枚刃 往復式 本体丸洗い ブルー (替刃 + 1個付) IZF-V559-A-EA"
+          }
+        ],
+        "reason": "掲載タイトルに「4枚刃 往復式 本体丸洗い」「IZF-V559-A-EA」とあり、替刃が付属するシェーバー本体として担当グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washable_multi_blade",
+            "quote": "5枚刃モデル 往復式シェーバー IZF-V553W レッド"
+          },
+          {
+            "axis_id": "washable_multi_blade",
+            "quote": "本体丸洗い仕様（IPX7基準）"
+          }
+        ],
+        "reason": "掲載情報に「5枚刃モデル 往復式シェーバー IZF-V553W」「本体丸洗い仕様（IPX7基準）」とあり、p5とは型番と刃数が異なる本体で、担当グループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもメンズ電気シェーバー本体で、各掲載情報の型番や刃数から別商品として識別できる。3つの紹介グループにも各2商品が適合し、個別の商品紹介に必要な情報がある。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
