@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "58a8d985cd7c0ece2b1bfe0bf83d82851b165d3130d3a2c38dd4c8196c27b186",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20320,
+    "member_binding_revision": 4,
+    "output_tokens": 1357,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 300,
+    "reused_product_qa": true,
+    "session_id": "01a27371-d68e-7de2-bcc6-a5ca03a2ce45",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "cb93fa0c8c6dd67ead40999a684f48c3887678fe66ee659992f01b7d135d4c70",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "UGREEN NAS DXP4800 Plus 4 Bay Desktop NAS"
+          }
+        ],
+        "reason": "掲載タイトルの「UGREEN NAS DXP4800 Plus 4 Bay Desktop NAS」から、4ベイのNAS本体と識別できる。人気・定番の切り口で紹介でき、他のUGREEN製品とは型番とベイ数が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Synology NAS Kit 2 Bay DS223 Quad Core CPU 2GB Memory"
+          }
+        ],
+        "reason": "掲載資料の「Synology NAS Kit 2 Bay DS223」から、2ベイのDS223と識別できる。人気・定番の切り口で紹介でき、DS223jおよびDS225+とは型番が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_bay_1gbe",
+            "quote": "【Drive Bays】2 units * Please purchase compatible HDD separately as no HDD is included\n【Product Specifications】Manufacturer Model Number: DS223j CPU: Realtek RTD1619B (4-core) Memory: 1 GB LAN Port: 1 Gbit x 1"
+          }
+        ],
+        "reason": "掲載資料に「Manufacturer Model Number: DS223j」と「LAN Port: 1 Gbit x 1」があり、1GbE接続の2ベイNASという割当てに合う。DS223とは型番が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_bay_1gbe",
+            "quote": "UGREEN NASync DH2300 2-Bay Desktop NAS"
+          },
+          {
+            "axis_id": "two_bay_1gbe",
+            "quote": "With a 1GbE port and RAID mode"
+          }
+        ],
+        "reason": "掲載タイトルの「UGREEN NASync DH2300 2-Bay Desktop NAS」と本文の「1GbE port」から、割り当てられた切り口に合うNAS本体と識別できる。DXP4800 PlusおよびDXP2800とは型番が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_bay_2_5gbe",
+            "quote": "【Drive Bays】2 units * HDDs are not included, so please purchase compatible HDDs separately\n【Product Specifications】 Manufacturer's Model Number: DS225+ CPU: Intel Celeron (4-core) Memory: 2 GB LAN Ports: 1x 2.5 Gbit, 1x 1 Gbit"
+          }
+        ],
+        "reason": "掲載資料に「Model Number: DS225+」と「LAN Ports: 1x 2.5 Gbit, 1x 1 Gbit」があり、2.5GbE接続の2ベイNASという割当てに合う。DS223およびDS223jとは型番が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_bay_2_5gbe",
+            "quote": "UGREEN NASync DXP2800 2 Bay Desktop NAS Kit, Intel N100 Quad Core CPU, 8GB DDR5 RAM, 2.5GbE, 2 * M.2 NVMe Slots, 4K HDMI, Network Attached Storage (Hard Drive Not Included)"
+          }
+        ],
+        "reason": "掲載タイトルに「UGREEN NASync DXP2800 2 Bay Desktop NAS Kit」と「2.5GbE」があり、割り当てられた切り口に合うNAS本体と識別できる。ほかのUGREEN製品とは型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも家庭向けNAS本体として識別でき、型番・ベイ数などから互いに異なる商品と判断できる。各商品は割り当てられた紹介切り口に適合し、掲載情報に基づく簡潔な紹介が可能。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
