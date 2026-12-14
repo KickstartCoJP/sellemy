@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c8fead3468316fe68c42abfdd7967eb69164c1ed77e2f13a39eb9182475c074e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19665,
+    "member_binding_revision": 4,
+    "output_tokens": 982,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 100,
+    "reused_product_qa": true,
+    "session_id": "01a271cf-e92a-7bd1-97bf-0d2b4a87c9cd",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5e4e86b3c41472e175ae8b742c23f2c5bf3dbf26603040a08a26e37023520058",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ANUA Heartleaf Pore Deep Cleansing Foam"
+          }
+        ],
+        "reason": "掲載名は「ANUA Heartleaf Pore Deep Cleansing Foam」で、洗顔料として識別できる。記録されたレビュー数は22,207件で、「人気・定番」の紹介対象として成立する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)"
+          }
+        ],
+        "reason": "掲載名は「Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)」。洗顔ネット付きの洗顔料であり、付属品だけを選んだものではない。記録されたレビュー数は8,389件。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_lather_needed",
+            "quote": "Gel type face cleanser that does not foam."
+          }
+        ],
+        "reason": "Bioréの洗顔ジェルとして識別できる。掲載情報の「Gel type face cleanser that does not foam」が、泡立て不要の切り口を直接支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_lather_needed",
+            "quote": "A dense, rich carbonated foam that cannot be made by hand※1 can be easily created with just one push"
+          }
+        ],
+        "reason": "Bifestaの泡状洗顔料として識別できる。2本セットという販売形態は他の商品との重複を示さない。掲載情報の「just one push」が、手で泡立てずに使える切り口を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "enzyme_cleansers",
+            "quote": "FANCL Deep Clear Face Wash Powder, 30 Pieces, Enzyme Face Cleansing, Pores"
+          }
+        ],
+        "reason": "FANCLの個包装の酵素洗顔パウダーとして識別できる。商品名と掲載情報に酵素洗顔であることが明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "enzyme_cleansers",
+            "quote": "Melano CC Deep Clear Enzyme Face Wash 200G (EC Limited)"
+          }
+        ],
+        "reason": "メラノCCの酵素洗顔料として識別できる。商品名に酵素洗顔と明記され、掲載情報にも酵素配合の記述がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも洗顔料として識別でき、割り当てられた紹介切り口に適合する。ANUAとNileにはそれぞれ22,207件・8,389件のレビューが記録されており「人気・定番」の紹介に使える。Bioréは「does not foam」、Bifestaは「just one push」で泡が出るとの掲載情報があり、泡立てる手間をかけずに使える。FANCLとメラノCCは商品名に「Enzyme Face Cleansing」「Enzyme Face Wash」と明記されている。別商品の重複を示す証拠はない。記事は未提出のため、記事本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,380 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/facial-cleansers-for-daily-use.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "no_lather_needed",
+      "keywords": [
+        "泡立てる手間をかけずに使えるタイプ"
+      ],
+      "label": "泡立てる手間をかけずに使えるタイプ"
+    },
+    {
+      "id": "enzyme_cleansers",
+      "keywords": [
+        "酵素配合の洗顔料"
+      ],
+      "label": "酵素配合の洗顔料"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/facial-cleansers-for-daily-use/facial-cleansers-for-daily-use.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "c8fead3468316fe68c42abfdd7967eb69164c1ed77e2f13a39eb9182475c074e",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6400,
+      "input_tokens": 19665,
+      "member_binding_revision": 4,
+      "output_tokens": 982,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 100,
+      "session_id": "01a271cf-e92a-7bd1-97bf-0d2b4a87c9cd",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ANUA Heartleaf Pore Deep Cleansing Foam"
+            }
+          ],
+          "reason": "掲載名は「ANUA Heartleaf Pore Deep Cleansing Foam」で、洗顔料として識別できる。記録されたレビュー数は22,207件で、「人気・定番」の紹介対象として成立する。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)"
+            }
+          ],
+          "reason": "掲載名は「Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)」。洗顔ネット付きの洗顔料であり、付属品だけを選んだものではない。記録されたレビュー数は8,389件。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "no_lather_needed",
+              "quote": "Gel type face cleanser that does not foam."
+            }
+          ],
+          "reason": "Bioréの洗顔ジェルとして識別できる。掲載情報の「Gel type face cleanser that does not foam」が、泡立て不要の切り口を直接支える。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "no_lather_needed",
+              "quote": "A dense, rich carbonated foam that cannot be made by hand※1 can be easily created with just one push"
+            }
+          ],
+          "reason": "Bifestaの泡状洗顔料として識別できる。2本セットという販売形態は他の商品との重複を示さない。掲載情報の「just one push」が、手で泡立てずに使える切り口を支える。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "enzyme_cleansers",
+              "quote": "FANCL Deep Clear Face Wash Powder, 30 Pieces, Enzyme Face Cleansing, Pores"
+            }
+          ],
+          "reason": "FANCLの個包装の酵素洗顔パウダーとして識別できる。商品名と掲載情報に酵素洗顔であることが明記されている。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "enzyme_cleansers",
+              "quote": "Melano CC Deep Clear Enzyme Face Wash 200G (EC Limited)"
+            }
+          ],
+          "reason": "メラノCCの酵素洗顔料として識別できる。商品名に酵素洗顔と明記され、掲載情報にも酵素配合の記述がある。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも洗顔料として識別でき、割り当てられた紹介切り口に適合する。ANUAとNileにはそれぞれ22,207件・8,389件のレビューが記録されており「人気・定番」の紹介に使える。Bioréは「does not foam」、Bifestaは「just one push」で泡が出るとの掲載情報があり、泡立てる手間をかけずに使える。FANCLとメラノCCは商品名に「Enzyme Face Cleansing」「Enzyme Face Wash」と明記されている。別商品の重複を示す証拠はない。記事は未提出のため、記事本文に関する判定は行っていない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "ANUA Heartleaf Pore Deep Cleansing Foam, 5.07 fl oz (150 ml), Facial Wash, Blackhead Care, Makeup Remover, Sensitive Skin, Dry Skin, Combination Skin Skin Care, Korean Cosmetics [Official Genuine Item",
+      "asin": "B0BVV8BNYJ",
+      "brand": "ANUA",
+      "candidate_price_observed_at": "2026-12-13T23:47:18.225274+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51Kpw2r-pIL._AC_UL320_.jpg",
+      "observed_price": 1490,
+      "product_id": "AMZ-B0BVV8BNYJ",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p1",
+      "review_count": 22207,
+      "search_key": "ANUA Heartleaf Pore Deep Cleansing Fo",
+      "selection_reason": "ANUA Heartleaf Pore Deep Cleansing Foam, 5.07 fl oz (150 ml), Facial Wash, Blackhead Care, Makeup Remover, Sensitive Skin, Dry Skin, Combination Skin Skin Care, Korean Cosmetics [Official Genuine Item",
+      "sources": [
+        {
+          "brand": "ANUA",
+          "excerpt": "ANUA Heartleaf Pore Deep Cleansing Foam, 5.07 fl oz (150 ml), Facial Wash, Blackhead Care, Makeup Remover, Sensitive Skin, Dry Skin, Combination Skin Skin Care, Korean Cosmetics [Official Genuine Item\nAbout this item\n🤍Cleans pores and sebum thoroughly, ANUA Dock-um Pore Deep Cleansing Foam\nMoist foam deeply cleanses down to the deepest pores\n🤍 Deep Cleansing Patented ingredient Anti-Sebum P effectively cares for excess sebum\n🤍Care for your fluctuating skin after washing with dokutami active ingredients\nHow to use: Take an appropriate amount after washing your face, lather thoroughly, massage your entire face, and then rinse off › See more product details\nBrand ANUA\nItem Weight 0.44 g\nItem dimensions L x W x H 9 x 5 x 9 cm\nScent Unscented\nAge Range (Description) Adult\nSkin Type Combination, Oily, Sagging Skin\nItem Package Quantity 1\nProduct Benefits Hydrating, Moisturizing\nSpecial Feature Dirt Removal\nActive Ingredients Hyaluronic Acid See more\nVisit the ANUA Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ANUA Heartleaf Pore Deep Cleansing Foam, 5.07 fl oz (150 ml), Facial Wash, Blackhead Care, Makeup Remover, Sensitive Skin, Dry Skin, Combination Skin Skin Care, Korean Cosmetics [Official Genuine Item",
+          "url": "https://www.amazon.co.jp/dp/B0BVV8BNYJ?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)",
+      "asin": "B0F3N3TLBZ",
+      "brand": "Nile",
+      "candidate_price_observed_at": "2026-12-13T23:47:14.353800+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61HpGbT+WJL._AC_UL320_.jpg",
+      "observed_price": 2280,
+      "product_id": "AMZ-B0F3N3TLBZ",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p2",
+      "review_count": 8389,
+      "search_key": "Nile Thick Foaming Face Wash Unisex F",
+      "selection_reason": "Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)",
+      "sources": [
+        {
+          "brand": "Nile",
+          "excerpt": "Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)\nAbout this item\nContent: 5.29 oz (with dedicated facial cleansing net included)\n【Face Care Set with Included Facial Cleansing Net】This face care set includes a dedicated facial cleansing net. Rolling the ultra-dense foam on your skin will effectively cleanse away pore dirt and excess sebum. You can easily start using a fine and bouncy dense foam facial cleansing from the day you receive it\n【Refreshing and clean feeling suitable for a wide range of skin types】 The highly cushiony and ultra-rich foam reduces skin friction during cleansing while gently washing. It caters to a wide range of skin types from dry skin to oily skin, and features a refreshing and clean feeling rather than a greasy and moist finish\n【Adsorbing and cleaning specialized for skin with high sebum】 The super concentrated foam created with a special cleansing net adsorbs and cleans the shine and stickiness that appears on skin with high sebum. This face care set reduces frictional damage to the skin while removing excess sebum, achieving a refreshing and clean wash\nMud and Dense Foam Approach to Pores: The dense foam and mud ingredients absorb and cleanse the causes of dirt and keratin plugs lurking deep in the pores, leading to clear skin without roughness. A convenient face care set that provides a healthy skin environment with daily facial cleansing\n【Usage Method】 Dispense approximately 0.8 in of the product into the included facial cleansing net and whip it thoroughly to incorporate air. The denser the foam, the more water the cleansing net holds, so make sure to wring out the net well before use to create a firm and elastic dense foam. Gently roll the foam over your skin to cleanse without scrubbing, and then rinse off with lukewarm water › See more product details\nBrand Nile\nItem Weight 150 g\nItem dimensions L x W x H 41 x 41 x 185 mm\nScent Bergamot\nAge Range (Description) Adult\nSkin Type All\nItem Form Cream\nNumber of Items 1\nUnit Count 1.00 Count\nItem Highlight Men's Face Care Face Wash See more\nVisit the Nile Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)",
+          "url": "https://www.amazon.co.jp/dp/B0F3N3TLBZ?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Bioré Biore \"Ouchi de Este\" Face Cleansing Gel For Smooth Skin Refreshing Relaxation Aroma Fragrance 240 Grams (x 1) [Amazon.co.jp Exclusive]",
+      "asin": "B07XSWXJX2",
+      "brand": "Bioré",
+      "candidate_price_observed_at": "2026-12-13T23:47:14.353800+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "no_lather_needed",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51ixMa0TKOL._AC_UL320_.jpg",
+      "observed_price": 1082,
+      "product_id": "AMZ-B07XSWXJX2",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p3",
+      "review_count": 7415,
+      "search_key": "Bioré Biore \"Ouchi de Este\" Face Clean",
+      "selection_reason": "How to use: Gel type face cleanser that does not foam. Lightly wet the face and apply an appropriate amount (about 1.2 inches (3 cm) in diameter) to the entire face. For areas where pores are concerned about, please thicken the gel and blend it in a circular motion when you roll it. Then rinse well › See more product details",
+      "sources": [
+        {
+          "brand": "Bioré",
+          "excerpt": "Bioré Biore \"Ouchi de Este\" Face Cleansing Gel For Smooth Skin Refreshing Relaxation Aroma Fragrance 240 Grams (x 1) [Amazon.co.jp Exclusive]\nAbout this item\nContents: 8.5 oz (240 g) (80 servings) (1.6 times regular size)\nProduct Size (Width x Depth x Height): 3.0 x 1.9 x 8.2 inches (75 x\nScent: A relaxing aroma\nFor those concerned about dirt pores. \"Clear Square Stopper Formula\" Disassembles and Drops Square Stoppers\nBrand Name: Biore\nHow to use: Gel type face cleanser that does not foam. Lightly wet the face and apply an appropriate amount (about 1.2 inches (3 cm) in diameter) to the entire face. For areas where pores are concerned about, please thicken the gel and blend it in a circular motion when you roll it. Then rinse well › See more product details\nBrand Bioré\nItem Weight 240 g\nItem dimensions L x W x H 50 x 40 x 180 mm\nScent Orchid\nAge Range (Description) Adult\nSkin Type All\nItem Package Quantity 1\nProduct Benefits Pore Treatment\nSpecial Feature Large Capacity, Pore Care\nItem Form Face Wash See more\nVisit the Bioré Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bioré Biore \"Ouchi de Este\" Face Cleansing Gel For Smooth Skin Refreshing Relaxation Aroma Fragrance 240 Grams (x 1) [Amazon.co.jp Exclusive]",
+          "url": "https://www.amazon.co.jp/dp/B07XSWXJX2?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Bifesta(ビフェスタ) Sparkling Bubble Cleansing Foam Bright Up Face Wash Cleanser Set Attention Label-less Design 200 Gram (x 2) [Amazon.co.jp Exclusive]",
+      "asin": "B0868KL4P2",
+      "brand": "Bifesta",
+      "candidate_price_observed_at": "2026-12-13T23:47:14.353800+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "no_lather_needed",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/610Dte-yyqL._AC_UL320_.jpg",
+      "observed_price": 1447,
+      "product_id": "AMZ-B0868KL4P2",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 2119,
+      "search_key": "Bifesta (ビフェスタ) Sparkling Bubble Cleansi",
+      "selection_reason": "A dense, rich carbonated foam that cannot be made by hand※1 can be easily created with just one push Fine bubbles penetrate deep into your pores and lift and remove dirt and dullness *2 [*1 Carbon dioxide gas (base ingredient) *2 Old keratin]",
+      "sources": [
+        {
+          "brand": "Bifesta",
+          "excerpt": "Bifesta(ビフェスタ) Sparkling Bubble Cleansing Foam Bright Up Face Wash Cleanser Set Attention Label-less Design 200 Gram (x 2) [Amazon.co.jp Exclusive]\nAbout this item\nDue to product renewal, you may receive a renewed item with a different package (200g×2). Please understand this in advance\nA dense, rich carbonated foam that cannot be made by hand※1 can be easily created with just one push Fine bubbles penetrate deep into your pores and lift and remove dirt and dullness *2 [*1 Carbon dioxide gas (base ingredient) *2 Old keratin]\nContains lactic acid (a component that softens the skin) Removes old dead skin cells to lead to bright skin [Brightening Type]\nThe fluffy foam acts as a cushion to protect delicate skin while adsorbing dirt, and gently cleanses the skin while leaving moisture with moisturizing ingredients. [Adsorptive hyaluronic acid]\nMade in Japan\nContent: 200 g x 2 tubes › See more product details\nBrand Bifesta\nItem Weight 480 g\nScent Unscented\nAge Range (Description) Adult\nSkin Type Normal\nItem Package Quantity 1\nSpecial Feature Pore Care\nItem Form Face Wash\nMaterial Feature Allergy tested\nMaterial Type Free Alcohol Free, Paraben Free, Uncolored See more\nVisit the Bifesta(ビフェスタ) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bifesta(ビフェスタ) Sparkling Bubble Cleansing Foam Bright Up Face Wash Cleanser Set Attention Label-less Design 200 Gram (x 2) [Amazon.co.jp Exclusive]",
+          "url": "https://www.amazon.co.jp/dp/B0868KL4P2?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "FANCL Deep Clear Face Wash Powder, 30 Pieces, Enzyme Face Cleansing, Pores",
+      "asin": "B091PJNLCB",
+      "brand": "FANCL",
+      "candidate_price_observed_at": "2026-12-13T23:47:14.353800+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "enzyme_cleansers",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51QOhnDEycL._AC_UL320_.jpg",
+      "observed_price": 1980,
+      "product_id": "AMZ-B091PJNLCB",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p5",
+      "review_count": 5164,
+      "search_key": "FANCL Deep Clear Face Wash Powder, 30",
+      "selection_reason": "FANCL Deep Clear Face Wash Powder, 30 Pieces, Enzyme Face Cleansing, Pores",
+      "sources": [
+        {
+          "brand": "FANCL",
+          "excerpt": "FANCL Deep Clear Face Wash Powder, 30 Pieces, Enzyme Face Cleansing, Pores\nAbout this item\n【Enzyme-Based Face Wash to Wash Off Pore Clogs, Dark Spots, and Blackheads】An enzyme cleanser that removes dirt, blackheads, and keratin plugs from pores at once, leaving skin moist and smooth. Powder blended with charcoal and clay quickly transforms into a cushion foam that gently envelops the skin. It captures impurities while maintaining moisture, providing a clear and tight pore sensation without tightness. Continued use leads to less noticeable pore dirt on the skin. Single-use portion type. *Simply create a rich foam with the included net. *In consideration of the environment, the outer packaging has been switched from plastic case to FSC-certified paper packaging. Accordingly, the product number has been changed. There is no change in the contents\n【使用順序】 Cleansing ⇒ Deep Clear Facial Powder ⇒ Toner ⇒ Essence ⇒ Mask ⇒ Milk Lotion\nUsage Amount/Number of Days Used/Freshness Period: Use 1 piece from pack of 30 every day (either morning or night) for 30 days. Use immediately after opening. If left sealed, pieces remain usable for up to 3 years. Contains no preservatives, fragrances, synthetic pigments, petroleum surfactants, or UV absorbers of any kind. *Includes manufacturing date\nAll Ingredients: Potassium cocoyl glycinate, mannitol, (coconut fatty acid/palm fatty acid/sunflower fatty acid) sodium glutamate, PEG-75, dextrin, pullulan, sodium lauroyl glutamate, sodium myristate, agar, pyrophyllite, potassium myristate, hydroxypropyl starch phosphoric acid, alpha-glucan, talc, quartz, sodium laurate, behenyl alcohol, potassium laurate, protease, charcoal, sodium hyaluronate, silica, sodium palmitate, cornstarch, stearic acid, potassium palmitate, lauric acid, hydroxypropyl methylcellulose, glycerin, allantoin, disodium phosphate, potassium phosphate, iron oxide › See more product details\nBrand FANCL\nItem Weight 12 g\nItem dimensions L x W x H 30 x 25 x 15 mm\nScent Unscented\nAge Range (Description) Adult\nSkin Type All\nItem Package Quantity 1\nProduct Benefits Pore Treatment\nSpecial Feature (Thick and thick foam cleans your pores. ]\nActive Ingredients Potassium Coil Glycinate, Manitol, Cocoil/Palmoyl/Sunflower Ayl Glutamate, Peg-75, Dextrin, Pullurun, Sodium Lauryl Glutamate, Sodium Mystin, Agar, Pyrophylite, Potassium Mystin, Hydroxypropyl Dimpenphosphate, Alpha Glucan, Talc, Quartz, S Sodium Laurate, Baenyl Alcohol, Potassium Laurate, Protease, Carbon Powder, Sodium Hyaluronate, Silica, Sodium Palmitate, Zea May Starch, Potassium Stearate, Potassium Palmitate, Lauric Acid, Hydroxypropyl Cellulose, Glycerin, Allantoin, Sodium Phosphate. Potassium Phosphate, Iron OxidePotassium Coil Glycinate, Manitol, Cocoil/Palmoyl/Sunflower Ayl Glutamate, Peg-75, Dextrin, Pullur… See more See more\nVisit the ファンケル(FANCL) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "FANCL Deep Clear Face Wash Powder, 30 Pieces, Enzyme Face Cleansing, Pores",
+          "url": "https://www.amazon.co.jp/dp/B091PJNLCB?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Melano CC Deep Clear Enzyme Face Wash 200G (EC Limited)",
+      "asin": "B0FPMHKT3C",
+      "brand": "メラノCC",
+      "candidate_price_observed_at": "2026-12-13T23:47:14.353800+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "enzyme_cleansers",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51bO3cEhu5L._AC_UL320_.jpg",
+      "observed_price": 1180,
+      "product_id": "AMZ-B0FPMHKT3C",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p6",
+      "review_count": 777,
+      "search_key": "メラノCC Melano CC Deep Clear Enzyme Face",
+      "selection_reason": "Melano CC Deep Clear Enzyme Face Wash 200G (EC Limited)",
+      "sources": [
+        {
+          "brand": "メラノCC",
+          "excerpt": "Melano CC Deep Clear Enzyme Face Wash 200G (EC Limited)\nAbout this item\nEnzyme x Vitamin C formula. Daily facial wash for pore care\nBrand Name: Melano CC\nManufacturer: ロート製薬\nContains a protein-dissolving enzyme to effectively remove protein dirt. Additionally, the inclusion of pure Vitamin C helps to maintain moisture while removing pore dirt, leading to smooth and clear skin. It contains a high amount of moisturizer, and the adsorption foam containing clay (kaolin) effectively traps pore dirt. Patented for enzyme stabilization in tube form\nIngredients: Glycerin, water, palmitic acid, myristic acid, potassium hydroxide, BG, diglycerin, lauric acid, stearic acid, lauryl glucoside, ascorbic acid, 3-O-ethyl ascorbic acid, protease, PG, sodium alginate, hydroxypropyl methylcellulose, polyquotanium-7, kaolin, titanium dioxide, aluminum hydroxide, glyceryl stearate (SE), BHT, sodium metabisulfite, fragrance › See more product details\nBrand メラノCC\nItem Weight 200 g\nScent Orange\nAge Range (Description) Adult\nSkin Type All\nProduct Benefits Pore Treatment\nSpecial Feature Dirt Removal, Exfoliating Care, It won't steal moisture, Light up your skin, Pore Care\nActive Ingredients Enzymes/Vitamin C\nItem Form Cream\nNumber of Items 1 See more\nVisit the メラノCC Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Melano CC Deep Clear Enzyme Face Wash 200G (EC Limited)",
+          "url": "https://www.amazon.co.jp/dp/B0FPMHKT3C",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0BVV8BNYJ",
+            "reason": "ANUA Heartleaf Pore Deep Cleansing Foam, 5.07 fl oz (150 ml), Facial Wash, Blackhead Care, Makeup Remover, Sensitive Skin, Dry Skin, Combination Skin Skin Care, Korean Cosmetics [Official Genuine Item"
+          },
+          {
+            "anchor": null,
+            "asin": "B0F3N3TLBZ",
+            "reason": "Nile Thick Foaming Face Wash Unisex Face Care Set (Face Wash Net Included)"
+          }
+        ]
+      },
+      {
+        "axis_id": "no_lather_needed",
+        "products": [
+          {
+            "anchor": {
+              "quote": "How to use: Gel type face cleanser that does not foam. Lightly wet the face and apply an appropriate amount (about 1.2 inches (3 cm) in diameter) to the entire face. For areas where pores are concerned about, please thicken the gel and blend it in a circular motion when you roll it. Then rinse well › See more product details",
+              "source_url": "https://www.amazon.co.jp/dp/B07XSWXJX2?th=1"
+            },
+            "asin": "B07XSWXJX2",
+            "reason": "How to use: Gel type face cleanser that does not foam. Lightly wet the face and apply an appropriate amount (about 1.2 inches (3 cm) in diameter) to the entire face. For areas where pores are concerned about, please thicken the gel and blend it in a circular motion when you roll it. Then rinse well › See more product details"
+          },
+          {
+            "anchor": {
+              "quote": "A dense, rich carbonated foam that cannot be made by hand※1 can be easily created with just one push Fine bubbles penetrate deep into your pores and lift and remove dirt and dullness *2 [*1 Carbon dioxide gas (base ingredient) *2 Old keratin]",
+              "source_url": "https://www.amazon.co.jp/dp/B0868KL4P2?th=1"
+            },
+            "asin": "B0868KL4P2",
+            "reason": "A dense, rich carbonated foam that cannot be made by hand※1 can be easily created with just one push Fine bubbles penetrate deep into your pores and lift and remove dirt and dullness *2 [*1 Carbon dioxide gas (base ingredient) *2 Old keratin]"
+          }
+        ]
+      },
+      {
+        "axis_id": "enzyme_cleansers",
+        "products": [
+          {
+            "anchor": {
+              "quote": "FANCL Deep Clear Face Wash Powder, 30 Pieces, Enzyme Face Cleansing, Pores",
+              "source_url": "https://www.amazon.co.jp/dp/B091PJNLCB"
+            },
+            "asin": "B091PJNLCB",
+            "reason": "FANCL Deep Clear Face Wash Powder, 30 Pieces, Enzyme Face Cleansing, Pores"
+          },
+          {
+            "anchor": {
+              "quote": "Melano CC Deep Clear Enzyme Face Wash 200G (EC Limited)",
+              "source_url": "https://www.amazon.co.jp/dp/B0FPMHKT3C"
+            },
+            "asin": "B0FPMHKT3C",
+            "reason": "Melano CC Deep Clear Enzyme Face Wash 200G (EC Limited)"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 30,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "facial-cleansers-for-daily-use"
+}
