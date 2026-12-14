@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a68b35b18ef7bf31d895e6c229f46e31ffe0e10d4196e166dc2b16cf019ed041",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19375,
+    "member_binding_revision": 4,
+    "output_tokens": 1157,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 315,
+    "reused_product_qa": true,
+    "session_id": "01a27667-f3b0-70e3-8f66-479c0a4cb547",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9c7c4785ca389d17cc717c290cd8257862ad1fd49078ee3eece4eec57f79904d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料の「SanDisk Ultra SDHC Card 32 GB」「UHS-I U1 CLASS10」から、カメラ向けSDカードとして識別できる。Ultraという系列と32GB容量を紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料の「SanDisk 64GB Extreme SDXC UHS-I Memory Card」「SDSDXV2-064G-GNCIN」から、p1のUltraやp3のExtreme PROとは異なる系列の商品と分かる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uhs_i_v30",
+            "quote": "SanDisk 32GB Extreme PRO SDHC UHS-I Memory Card - C10, U3, V30, 4K UHD, SD Card - SDSDXXO-032G-GN4IN"
+          }
+        ],
+        "reason": "掲載資料の「Extreme PRO SDHC UHS-I」「U3, V30」「SDSDXXO-032G-GN4IN」から商品を識別でき、担当する切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uhs_i_v30",
+            "quote": "Gigastone SD Card 128GB 4K Camera Pro SDXC A1 V30 U3 C10 100 MB/s High Speed"
+          }
+        ],
+        "reason": "掲載資料の「Gigastone SD Card 128GB 4K Camera Pro SDXC A1 V30 U3 C10」と「Model Name GS-SDXC-128GB-A1V30-B」から、カメラ向けSDカードとして識別できる。V30は明記されているが、UHS-I対応は未確認。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uhs_ii_v60",
+            "quote": "ProGrade Digital SDXC UHS-II V60 GOLD 128GB Memory Card"
+          }
+        ],
+        "reason": "掲載資料の「ProGrade Digital SDXC UHS-II V60 GOLD 128GB Memory Card」から商品を識別でき、担当する切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uhs_ii_v60",
+            "quote": "Nextorage UHS-II V60 SDXC SD Card 128GB 4K Recording F2SE"
+          }
+        ],
+        "reason": "掲載資料の「Nextorage UHS-II V60 SDXC SD Card 128GB 4K Recording F2SE」からp5とは別の商品系列として識別でき、担当する切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はSDカードとして企画に適合し、Ultra、Extreme、Extreme PRO、Gigastone Camera Pro、ProGrade GOLD、Nextorage F2SEとして個別に識別できる。各商品の掲載情報から、割り当てられた紹介切り口に沿う簡潔な紹介が可能。p4のUHS-I対応は提示資料では未確認のため、記事で断定しない。記事本文は未提出であり、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
