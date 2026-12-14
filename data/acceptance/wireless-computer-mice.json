@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f607496f6c970ef8603c2cbb2224996743628c7d7372ecf39a246802737d2484",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19612,
+    "member_binding_revision": 4,
+    "output_tokens": 1130,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 271,
+    "reused_product_qa": true,
+    "session_id": "01a273be-006e-7662-8613-7f6effa36124",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7c054e0a95739b279cf224fefdc9e264d81e883b5e779030b86423c57ab1ad47",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルが「BSMBW315BK」を特定し、掲載情報には2.4GHzワイヤレス、USBレシーバー、戻る・進むボタンが記載されている。定番のUSB接続型マウスとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルが「M185BL M185」を特定し、掲載情報には付属USBを差し込む接続方法と左右対称型が記載されている。p5・p6とは型番・系列が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bluetooth_connection",
+            "quote": "接続技術 Bluetooth"
+          }
+        ],
+        "reason": "掲載タイトルが「M-TM10BBBK/EC」を特定し、掲載情報にはBluetooth接続、薄型、静音スイッチが記載されている。Bluetooth接続のグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bluetooth_connection",
+            "quote": "■Bluetooth5.0採用"
+          }
+        ],
+        "reason": "掲載タイトルが「BSMBB305BK」を特定し、掲載情報にはBluetooth 5.0と戻る・進むボタンが記載されている。p1のBSMBW315BKとは型番と接続方式が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fast_scroll",
+            "quote": "長いファイルやウェブページを素早く移動できる高速スクロールホイール搭載"
+          }
+        ],
+        "reason": "掲載タイトルが「SEB-M705」を特定し、掲載情報には高速スクロールホイールとUSBレシーバー接続が記載されている。長い文書やWebページを扱うグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fast_scroll",
+            "quote": "勢いよく回すと高速スクロールに切り替わる／独自のSmartWheelを搭載したフィット感抜群の静音ワイヤレスマウス 【レギュラーサイズ】"
+          }
+        ],
+        "reason": "掲載タイトルが「Signature M650MGR」を特定し、掲載情報にはSmartWheelによる高速スクロールへの切り替えが記載されている。p5のSEB-M705とは別系列で、同じグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもワイヤレスマウスで、掲載タイトルの型番・系列と記載された機能から個別に識別できる。バッファローの2商品はBSMBW315BKとBSMBB305BKで接続方式が異なり、ロジクールの3商品もM185、SEB-M705、Signature M650という別系列である。各商品は割り当てられた紹介グループに適合し、掲載情報に基づく簡潔な紹介が成立する。記事本文は未提出のため、記事のみで判定する項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
