@@ -1,0 +1,83 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "88827deebdf849291e925f8bf2eb1a9e82c80d50a1ff22a48c72b2318ba38c27",
+  "metadata": {
+    "eval_count": 768,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6676,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "ccc72c86ceae43c8a13a6791f056adc0bcf24adccc9f2a597f3bcd8a94d46ca9",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Kanavi glass nail file is a distinct product fitting the 'popular' axis based on high review count and listing title. Identity is clear from ASIN and title.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "MR.GREEN stainless steel file is a distinct product fitting the 'popular' axis. Identity is clear from ASIN and title.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_grit",
+            "quote": "Coarse and fine dual grit for shaping and smoothing the nail"
+          }
+        ],
+        "reason": "ZWILLING Premium Nail File is a distinct product fitting the 'dual_grit' axis. Source excerpt explicitly confirms 'Coarse and fine dual grit'.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_grit",
+            "quote": "2-way use on both front and back: Both rough and smooth surfaces provide a clean finish"
+          }
+        ],
+        "reason": "KAI Jewel Nail File is a distinct product fitting the 'dual_grit' axis. Source excerpt confirms '2-way use on both front and back: Both rough and smooth surfaces'.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Rozally Emery Board is a distinct product fitting the 'emery_board' axis. Identity is clear from ASIN and title.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Cozy Honpo Emery Board (6-pack) is a distinct product fitting the 'emery_board' axis. Identity is clear from ASIN and title.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'nail files' category and fit their assigned discovery axes (popular, dual_grit, emery_board). No duplicates or irrelevant accessories were found. Evidence supports product identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

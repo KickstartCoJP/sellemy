@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "88827deebdf849291e925f8bf2eb1a9e82c80d50a1ff22a48c72b2318ba38c27",
+  "generated_at": "2026-12-14T13:11:09.749881+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "44135c2aacd8748475f4e69d3b17a4f410030bb395bdd5dde9cd1974b266204f",
+  "member_binding_revision": 126,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ccc72c86ceae43c8a13a6791f056adc0bcf24adccc9f2a597f3bcd8a94d46ca9",
+  "public_asset": {
+    "bytes": 78388,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "44135c2aacd8748475f4e69d3b17a4f410030bb395bdd5dde9cd1974b266204f",
+    "public_sha256": "a0d6b61f9ea79cf1b6205a01d79813e4d6604c6b046fc2410d98ae1005664564",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T18-11-55-01a273d2-a8ff-7482-9d17-3ef0dc1248df.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 12,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T13:11:09.751727+00:00",
+  "summary": "Verified a 1536×1024 PNG showing one nail file shaping a fingernail at a home vanity.",
+  "thread_id": "01a273d2-a8ff-7482-9d17-3ef0dc1248df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 145920,
+    "input_tokens": 151767,
+    "output_tokens": 636,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 152403,
+    "uncached_input_tokens": 5847
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home nail-care editorial",
+  "visual_qa": {
+    "image_sha256": "44135c2aacd8748475f4e69d3b17a4f410030bb395bdd5dde9cd1974b266204f",
+    "model": "gpt-6-sol",
+    "reason": "爪やすりで爪を整える場面が写っており、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
