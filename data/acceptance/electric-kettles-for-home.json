@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1260555d2ac2d27163afb4c0fd530face58be509ca338c8cfcc26c4b9c7ef5bb",
+  "metadata": {
+    "eval_count": 708,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 9087,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "0fb95430cc8f9f91b4022f0a71c1dadb80b1260f867735798fd71fe9dd0ba7f1",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Hiro Corporation KTK-300-G is a distinct 1.0L electric kettle fitting the 'popular' axis. Verified via marketplace listing with specific model number and capacity.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Yamazen EGL-C1281 is a distinct 0.8L electric kettle with temperature control fitting the 'popular' axis. Verified via marketplace and official product page.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "IRIS OHYAMA IBKT-800AZ-B is a distinct 0.8L electric kettle with removable lid fitting the 'removable_lid_08l' axis. Verified via marketplace listing.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "T-Fal KO6408JP is a distinct 0.8L electric kettle with removable lid fitting the 'removable_lid_08l' axis. Verified via marketplace listing.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Yamazen YKPA-1215 is a distinct 1.5L electric kettle fitting the 'larger_capacity' axis. Verified via marketplace listing.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "T-Fal KO5901JPA is a distinct 1.2L electric kettle fitting the 'larger_capacity' axis. Verified via marketplace listing.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items with verified identities (ASIN, Brand, Model Number) fitting their assigned comparison axes. No duplicates or irrelevant categories detected.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
