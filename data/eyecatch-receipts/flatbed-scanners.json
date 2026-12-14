@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a32b2b8c9c26f0a1e4cbac5e33e6bde004fda3346ae6a9ac3e235979e8685cc9",
+  "generated_at": "2026-12-14T22:32:52.199774+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1a2671bcce120b082618612bad6220d5002496a1ac4473736c6633640ca82893",
+  "member_binding_revision": 128,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0e3c0544fecbc6c38a43f1ac9fcb578a5c12309f464a32552516fab04bf06c94",
+  "public_asset": {
+    "bytes": 110250,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1a2671bcce120b082618612bad6220d5002496a1ac4473736c6633640ca82893",
+    "public_sha256": "453b7a204152b042b7e7ab8ffa2354f5abee6fda06d7aa2f36ba63b8eab8ff85",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T07-17-03-01a276a1-75c7-71f2-8c4a-b6900ff96bae.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 56,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T22:32:52.202152+00:00",
+  "summary": "自宅の作業机でフラットベッドスキャナーに原稿を置く場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a276a1-75c7-71f2-8c4a-b6900ff96bae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 44928,
+    "input_tokens": 68430,
+    "output_tokens": 851,
+    "reasoning_output_tokens": 52,
+    "total_tokens": 69281,
+    "uncached_input_tokens": 23502
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "1a2671bcce120b082618612bad6220d5002496a1ac4473736c6633640ca82893",
+    "model": "gpt-6-sol",
+    "reason": "フラットベッドスキャナーに紙を置く場面で、手指や機器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
