@@ -1,0 +1,11 @@
+{
+  "schema":"kickstart-change-contract/v1",
+  "task_id":"TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref":"Sentinel_8fd798a3b83081918a320f35d5265cba",
+  "instruction":"既刊除湿機記事のメーカー発火防止注意の対象型番1件について、推薦・購入リンク・商品一覧を正しい現行型番に差し替え、元の型番について注意喚起への案内を追加する。回収と記載しない。",
+  "implementer":"COO direct",
+  "canonical_refs":["共通正本","COO正本","Sellemy 20 Operating Model","Sellemy 30 Content Production Pipeline"],
+  "allowed_paths":["article/gadget/home-dehumidifiers-6-picks.html","data/evidence/home-dehumidifiers-6-picks.json","data/payloads/home-dehumidifiers-6-picks.json","json/products.json","change-contracts/bu002-public-dehumidifier-safety-20261214.json","tests/test_public_dehumidifier_safety_20261214.py"],
+  "preserved_rules":["URL、掲載日、記事一覧、残る5商品を一切変更しない。","承認前にはマージ・本番反映しない。"],
+  "acceptance_tests":["tests/test_public_dehumidifier_safety_20261214.py"]
+}
