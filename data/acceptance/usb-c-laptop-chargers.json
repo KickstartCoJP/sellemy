@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2244fba47aa281b56a3981c09ed2f865ef02b138d3ec26011476a0fb2407b2cf",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 25473,
+    "member_binding_revision": 4,
+    "output_tokens": 1017,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 163,
+    "reused_product_qa": true,
+    "session_id": "01a27380-4043-77c2-99e4-3ef6f233fd1d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a17ee49fddbf78f1123edae1d9913eb89ccf63df6a50690b5d1b8373c2bacd80",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでAnker Nano II 65W、USB-C×1の充電器と識別できる。掲載本文にも「スマートフォンからノートPCまで幅広い機器に急速充電できるUSB充電器」とあり、テーマに合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでUGREEN Nexode 65W、USB-C×2とUSB-A×1の充電器と識別できる。掲載本文の「最大65W出力（USB-C単ポート使用時）で、ノートPCからスマホまで幅広いデバイスを高速充電可能」がテーマへの適合を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "single_port_100w",
+            "quote": "1ポートなら最大100Wのフルパワー集中"
+          }
+        ],
+        "reason": "掲載タイトルでUGREENの100W充電器、75cmの巻き取り式USB-Cケーブル内蔵と識別できる。掲載本文はUSB-Cポートを1つ使用した場合の最大100W出力を明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "single_port_100w",
+            "quote": "USB Type-Cポートへの1ポート接続時は、USB Power Delivery 100Wを出力。"
+          }
+        ],
+        "reason": "掲載タイトルでエレコムの型番EC-AC104100BKの充電器と識別できる。掲載本文はUSB-C単ポート使用時の100W出力とノートパソコンへの給電用途を示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "integrated_cable",
+            "quote": "約95cmの巻き取り式Type-Cケーブルを本体に内蔵しており、ノートPCやスマートフォンの充電に対応。"
+          }
+        ],
+        "reason": "掲載タイトルでTOPADREの65W充電器、95cmの巻き取り式USB-Cケーブル内蔵と識別できる。掲載本文はノートPCへの充電用途も示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "integrated_cable",
+            "quote": "Type-Cケーブルと一体型の設計で別に配線不要"
+          }
+        ],
+        "reason": "掲載タイトルでDalugoの65W USB-Cノートパソコン充電器と識別できる。掲載本文はケーブル一体型であることを明記している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもUSB-Cでノートパソコンに給電する充電器として識別でき、指定された各紹介切り口に2商品ずつ適合する。p2とp3は同じUGREEN製だが、掲載情報には65W・USB-C×2とUSB-A×1の製品と、100W・巻き取り式ケーブル内蔵の製品という構造上の違いがある。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
