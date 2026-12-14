@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4afb5ecbdaac3e03b137810f26a2e269d5e11bb943e920ccd5caa267d7f69e5a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18020,
+    "member_binding_revision": 4,
+    "output_tokens": 1053,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 251,
+    "reused_product_qa": true,
+    "session_id": "01a275ee-5cda-7a82-8209-70c71abc50b6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "336ddbdc19c54a646adb5e9d8ab963efefc183e2284722b4c8b7c3768cc76146",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "OXO Whisk, Small, Stainless Steel, Anti-Fatigue Grip, Baking, Dressing, Dishwasher Safe"
+          }
+        ],
+        "reason": "OXOの小型ステンレス製泡立て器。掲載情報に「Size: 23 x 5 x 4 cm」「Head: Stainless steel」とあり、定番の手持ち泡立て器として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazon Basics Stainless Steel Whisk, Gray, Set of 3"
+          }
+        ],
+        "reason": "Amazon Basicsの泡立て器3本セット。掲載情報に「Whisk Utensil Set of 3 (23 cm, 25 cm, 29 cm)」とあり、p1とはブランドと販売構成が異なる泡立て器として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_container",
+            "quote": "Kai Corporation DH3118 Whisk SELECT100 Dressing"
+          }
+        ],
+        "reason": "KAIのSELECT100シリーズ、DH3118。商品名に「Whisk SELECT100 Dressing」とあり、ドレッシング作りなど少量調理に沿って紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_container",
+            "quote": "Ideal for Small Amounts of Whisking Easy to Mix Even in Small Containers"
+          }
+        ],
+        "reason": "下村企販のコンパクトな泡立て器。掲載情報に「Head Diameter 3.5 x Total Length 21.5 cm」とあり、商品名にも小さな容器での使用が示されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "silicone_head",
+            "quote": "Handle: 18-10 stainless steel; Body: Partially silicone"
+          }
+        ],
+        "reason": "WMF W1873006030。掲載情報に「Body: Partially silicone」とあり、シリコーンを使った泡立て器という切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "silicone_head",
+            "quote": "Materials: Head: Silicone resin (heat-resistant temperature up to 446°F (230°C)); Head (wire) and handle metal parts: Stainless steel"
+          }
+        ],
+        "reason": "Tefal K21417。掲載情報に「Head: Silicone resin」とあり、シリコーンを使った泡立て器として紹介できる。p5とはブランド・型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも泡立て器で、提示された商品名・ブランド・型番・構成から異なる商品として識別できる。各商品は割り当てられた紹介切り口に合い、個別に紹介できる事実がある。記事本文がないため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
