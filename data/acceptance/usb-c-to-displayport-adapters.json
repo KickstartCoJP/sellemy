@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4ced7694ec974cc0480854637c5162bbe18ba375e8ca825b06de7a2cf0616523",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20851,
+    "member_binding_revision": 4,
+    "output_tokens": 1210,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 201,
+    "reused_product_qa": true,
+    "session_id": "01a276ab-24ab-7421-b774-e4276cfe69eb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b20f65297ffec7c173cd41a0ed5a0f6e5edec29053578550e15f5524ba2b1165",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "UGREEN 8K 60Hz USB C DisplayPort Converter Cable 2M Unidirectional"
+          }
+        ],
+        "reason": "確認済みの掲載情報はUGREENの2mのUSB-C―DisplayPort片方向ケーブルと明記している。レビュー件数も提示されており、人気・定番グループで紹介できる。p6はDisplayPort 2.1アダプターとして掲載され、同一商品を示す根拠はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "提示された商品名はCable MattersのUSB-C―DisplayPort 1.4アダプターで、確認済み掲載情報には「Cable Matters 201086」と接続端子が示されている。レビュー件数を踏まえて人気・定番グループで紹介できる。追加の性能仕様は未確認として扱う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "direct_connection_cables",
+            "quote": "Designed with a USB-C male connector and a DisplayPort male connector, it enables direct connection to your computer and 8K monitor without needing a separate DisplayPort cable."
+          }
+        ],
+        "reason": "確認済み掲載情報は両端にUSB-CとDisplayPortのオス端子を持つ1.8mケーブルと明記しており、ケーブル1本で接続するグループに適合する。p2のアダプターとは掲載上の商品形態が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "direct_connection_cables",
+            "quote": "BENFEI Bi-Directional USB-C to DisplayPort 1.4 Cable (8K@60Hz / 4K@240Hz, Thunderbolt 4 Compatible, Gray, 1.8m) - Not for Portable USB-C Monitor"
+          }
+        ],
+        "reason": "確認済み掲載情報はBENFEIの1.8mのUSB-C―DisplayPort 1.4双方向ケーブルと明記している。指定グループに適合し、接続方向と給電を要するモニターに関する掲載上の制限も紹介時に扱える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dp21_adapters",
+            "quote": "Cable Matters 80Gbps USB C DisplayPort 2.1 Adapter"
+          }
+        ],
+        "reason": "確認済み掲載情報はCable MattersのUSB-C―DisplayPort 2.1アダプターと明記しており、指定グループに適合する。p2の掲載名はDisplayPort 1.4アダプターで、同一商品を示す根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dp21_adapters",
+            "quote": "UGREEN USB-C DisplayPort Adapter DP 2.1 Up to 16K@60Hz 8K@120Hz 80Gbps High"
+          }
+        ],
+        "reason": "確認済み掲載情報はUGREENのUSB-C―DisplayPort 2.1アダプターと明記しており、指定グループに適合する。p1は2mの片方向ケーブルとして掲載され、同一商品を示す根拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもUSB-CとDisplayPortを接続する対象商品で、指定された各グループに適合する。ケーブルとアダプター、DisplayPort 1.4と2.1など、掲載情報から選び方につながる違いを紹介できる。未確定の組み合わせに、同一商品だと示す積極的な根拠はない。記事本文は未提出のため、記事固有の項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
