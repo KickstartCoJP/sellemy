@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a32b2b8c9c26f0a1e4cbac5e33e6bde004fda3346ae6a9ac3e235979e8685cc9",
+  "metadata": {
+    "eval_count": 707,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8620,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "0e3c0544fecbc6c38a43f1ac9fcb578a5c12309f464a32552516fab04bf06c94",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Canon LIDE 400 is a distinct A4 flatbed scanner suitable for the 'popular' axis. Evidence confirms identity and basic specs.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Plustek OpticSlim 1180 is a distinct A3 flatbed scanner suitable for the 'popular' axis. Evidence confirms identity and A3 capability.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Epson DS-1730 is a distinct A4 flatbed scanner with ADF suitable for the 'a4_original_types' axis. Evidence confirms identity and ADF features.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Epson GT-X980 is a distinct high-resolution A4 flatbed scanner suitable for the 'a4_original_types' axis. Evidence confirms identity and 6400dpi spec.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Epson GT-S660 is a distinct A4 flatbed scanner suitable for the 'a4_documents_and_books' axis. Evidence confirms identity and photo/document scanning features.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Sanwa Direct 400-SCN063 is a distinct A4 book scanner suitable for the 'a4_documents_and_books' axis. Evidence confirms identity and non-destructive scanning capability.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'flatbed-scanners' topic. No duplicates or irrelevant categories (e.g., accessories) were found. Each product fits its assigned discovery axis based on available evidence.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
