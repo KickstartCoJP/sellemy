@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6971a7a8c394321ded5318a9b97062f2f4ba9350bddf67db8511f196670f48fb",
+  "metadata": {
+    "eval_count": 688,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 9048,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "5d872845b8f105ac546fea4d9bf48274c34e51107e2821930c9d2567227f2713",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Sony WF-C510 is a distinct in-ear model fitting the 'popular' axis. Manufacturer source confirms Ambient Sound mode and IPX4 rating.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Xiaomi Redmi Buds 6 Play is a distinct in-ear model fitting the 'popular' axis. Marketplace listing confirms AI Call Noise Reduction and 36h playback.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Anker Soundcore P40i is a distinct in-ear model fitting the 'anc' axis. Listing confirms Ultra Noise Cancelling 2.0 feature.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Xiaomi Redmi Buds 8 Lite is a distinct in-ear model fitting the 'anc' axis. Listing confirms Hybrid ANC up to 42dB.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Anker Soundcore V20i is a distinct open-ear model fitting the 'open_ear' axis. Listing confirms Open-Ear design and earhook form factor.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Shokz OpenFit Air 2 is a distinct open-ear model fitting the 'open_ear' axis. Manufacturer source confirms OpenFit design and lack of ANC.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items fitting their assigned axes (popular, anc, open_ear). No duplicates or irrelevant categories detected. Evidence supports identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
