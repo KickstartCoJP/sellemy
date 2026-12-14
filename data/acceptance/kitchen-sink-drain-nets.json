@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ec466afac1d57ef827f9df597c13f3efafb42442f2666e30a69c36c1a17bbe26",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19814,
+    "member_binding_revision": 4,
+    "output_tokens": 1186,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 258,
+    "reused_product_qa": true,
+    "session_id": "01a2735a-bd86-7802-b320-9b80b7468392",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "260d58f2474305bb1c2c5acdc67f1684e14ec43f28c73905a040023bdeb6dcbf",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "排水口・三角コーナー兼用"
+          }
+        ],
+        "reason": "掲載情報はSA-092を「排水口・三角コーナー兼用」のストッキングタイプとして識別している。100枚入りという記載もあり、定番候補として具体的に紹介できる。出典：https://www.amazon.co.jp/dp/B079672MTJ",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はMagicfourの浅型排水口向け水切りネットを200枚入りとして識別している。材質は同じ掲載情報内で「ポリエステル、伸縮ゴム」と「ポリエチレン (PE)」が食い違うため、材質を推薦根拠にしなければ紹介できる。出典：https://www.amazon.co.jp/dp/B0FV8J3MDV",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shallow_drain",
+            "quote": "水切り ストッキングネット 浅型 排水口用"
+          }
+        ],
+        "reason": "掲載タイトルに型番ZB-4924と「ストッキングネット 浅型 排水口用」があり、浅型向けの商品として識別・紹介できる。出典：https://www.amazon.co.jp/dp/B01HPV82EC",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shallow_drain",
+            "quote": "ごみシャット 浅型排水口用 大容量 100枚入り ストッキングタイプ"
+          }
+        ],
+        "reason": "掲載タイトルに型番M-341と「浅型排水口用」「ストッキングタイプ」があり、浅型向けの商品として識別・紹介できる。出典：https://www.amazon.co.jp/dp/B09KV674SJ",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "net_material_and_form",
+            "quote": "水切りネット 兼用 ストッキングタイプ"
+          }
+        ],
+        "reason": "掲載タイトルに型番NSK-100と「兼用 ストッキングタイプ」があり、ネットの形状を選ぶ切り口で紹介できる。出典：https://www.amazon.co.jp/dp/B071X87FBL",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "net_material_and_form",
+            "quote": "ごみシャット 排水口用 50枚入り 不織布タイプ"
+          }
+        ],
+        "reason": "掲載タイトルに型番M-308と「排水口用」「不織布タイプ」があり、不織布という形状・素材の切り口で紹介できる。p4とは型番とタイプが異なる。出典：https://www.amazon.co.jp/dp/B0107L9TJE",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも排水口用の水切りネット・ごみ袋として識別でき、割り当てられた紹介切り口に沿って紹介できる。p4とp6は同じブランドだが、掲載情報ではそれぞれ浅型排水口用ストッキングタイプのM-341と、不織布タイプのM-308であり、同一商品の色・数量違いを示す証拠はない。p2の材質表記には食い違いがあるため、材質は未確認として扱う。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
