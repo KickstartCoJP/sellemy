@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "72d9e4804ecab7ca37c91da459b0289ee0370a893b1b831f7b31a552cf458a8c",
+  "metadata": {
+    "eval_count": 681,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6333,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "4af2ed8793f825759c28d436badbc7060a5d25c73ddac4e7fb415fc86ad08130",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct brand (Shishida Seishindo) and model (B-500). Marketplace listing confirms identity and basic specs.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct brand (Shiseido) and model (N 231). Manufacturer source confirms adapter ring feature for different pencil sizes.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct brand (Chifure) and specific model (S with eyebrow brush). Marketplace listing confirms it is a common sharpener for Chifure pencils.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct brand (KAI/BeSELECTION) and model. Marketplace listing confirms identity and material (metal).",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct brand (NARS) and model (#9910). Manufacturer source confirms dual-blade design and removable adapter.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct brand (Cezanne) and model. Manufacturer source confirms it is a dedicated sharpener for Cezanne pencils to prevent core breakage.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products (p1-p6) are distinct cosmetic pencil sharpeners from different brands (Shishida Seishindo, Shiseido, Chifure, KAI, NARS, Cezanne). They fit the 'popular' category axis. No duplicates, accessories-only items, or irrelevant categories were found. Evidence supports product identity and basic features.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

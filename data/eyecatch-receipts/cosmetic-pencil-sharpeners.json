@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "72d9e4804ecab7ca37c91da459b0289ee0370a893b1b831f7b31a552cf458a8c",
+  "generated_at": "2026-12-14T23:13:32.380704+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4735a648cfec0889bbb1218e3e16adf801070391e23163eabdbd5ca7b1bb3ada",
+  "member_binding_revision": 128,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4af2ed8793f825759c28d436badbc7060a5d25c73ddac4e7fb415fc86ad08130",
+  "public_asset": {
+    "bytes": 99474,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4735a648cfec0889bbb1218e3e16adf801070391e23163eabdbd5ca7b1bb3ada",
+    "public_sha256": "57afb89fc2ad50bac236a58757d067e659f3b1be546124cb5a3dca431783aa8f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T07-17-03-01a276a1-75c7-71f2-8c4a-b6900ff96bae.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T23:13:32.381782+00:00",
+  "summary": "化粧台でコスメ用ペンシルをシャープナーに差し込む場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a276a1-75c7-71f2-8c4a-b6900ff96bae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 155136,
+    "input_tokens": 160825,
+    "output_tokens": 802,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 161627,
+    "uncached_input_tokens": 5689
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_vanity",
+  "visual_qa": {
+    "image_sha256": "4735a648cfec0889bbb1218e3e16adf801070391e23163eabdbd5ca7b1bb3ada",
+    "model": "gpt-6-sol",
+    "reason": "両手でコスメ用シャープナーとペンシルを持つ様子が自然で、明らかな指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
