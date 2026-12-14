@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "aec408d1ac0f8171b6ae6d80ead1f9c8009e460c5f19ec1e89d6d7eb3d378bbd",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18119,
+    "member_binding_revision": 4,
+    "output_tokens": 1037,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 264,
+    "reused_product_qa": true,
+    "session_id": "01a2736b-afaf-7970-8491-2fa3d7a381c4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "201c27a36f3d03de0aee7985f4fb559b179226a737c870cc79176369652d3bc6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報「NYX Professional Makeup…グリッタープライマー 01」で商品を識別できる。アイメイク用プライマーとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報「キャンメイク ラスティングマルチアイベース WP01 フロスティクリア 8g」で商品を識別できる。アイベースとして企画に適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tinted_base",
+            "quote": "色 ヌードベージュ"
+          }
+        ],
+        "reason": "掲載情報「excel(エクセル)フィットアイベース…アイシャドウ下地」と「色 ヌードベージュ」が、商品と色つきの切り口を裏付ける。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tinted_base",
+            "quote": "色 PP ピンクパール"
+          }
+        ],
+        "reason": "掲載情報「キャンメイク アイシャドウベースPP ピンクパール 2g」と「色 PP ピンクパール」が、商品と色つきの切り口を裏付ける。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gel_or_liquid",
+            "quote": "商品の形状 ジェル"
+          }
+        ],
+        "reason": "掲載情報「アーバンディーケイ アイシャドウ プライマー ポーション #ORIGINAL」と「商品の形状 ジェル」が、商品と担当する形状の切り口を裏付ける。容量表記には食い違いがあるため、容量を確定した事実として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gel_or_liquid",
+            "quote": "商品の形状 リキッド"
+          }
+        ],
+        "reason": "掲載情報「NARS スマッジプルーフ アイシャドーベース」と「商品の形状 リキッド」が、商品と担当する形状の切り口を裏付ける。容量・重量表記には食い違いがあるため、確定した事実として扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品の掲載情報には、それぞれ異なる商品名・系列が示され、いずれも目元用ベースという企画に適合する。p2「ラスティングマルチアイベース WP01」とp4「アイシャドウベースPP ピンクパール」は別の系列名で掲載されており、同一本体の色違いと示す根拠はない。色つき、ジェル・リキッドの各切り口も掲載情報で確認できる。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
