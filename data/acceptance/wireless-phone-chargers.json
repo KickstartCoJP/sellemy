@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2143fe9cc86a640ba3ebeed003c95fca59895df4059d0855e37c7e331cef0e09",
+  "metadata": {
+    "eval_count": 743,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 10294,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "5e24c0a4f5ab73dd228e2f63d51663c48d950c06b9fa09aade8f485c9eb3dde0",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Anker PowerWave 10 Stand is a distinct non-magnetic stand charger fitting the 'popular' axis. Evidence confirms 7.5W/10W output and case compatibility.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Anker MagGo Wireless Charger (Stand) is a distinct magnetic stand charger fitting the 'popular' axis. Evidence confirms Qi2 support, 15W output, and 360-degree rotation.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Anker Zolo Wireless Charger (Magnetic, Pad) is a distinct magnetic pad charger fitting the 'magnetic_single_pad' axis. Evidence confirms Qi2 support, 15W output, and compact design.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Apple MagSafe Charger is a distinct magnetic pad charger fitting the 'magnetic_single_pad' axis. Evidence confirms Qi2.2 support, 25W capability with specific adapter, and iPhone compatibility.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) is a distinct foldable multi-device charger fitting the 'foldable_three_device' axis. Evidence confirms simultaneous charging for phone, watch, and earbuds.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Lamicall 3-in-1 Wireless Charger is a distinct foldable multi-device charger fitting the 'foldable_three_device' axis. Evidence confirms 15W output, MagSafe compatibility, and compact folding design.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items fitting their assigned axes (Popular, Magnetic Single Pad, Foldable 3-in-1). No duplicates or irrelevant categories detected. Evidence supports identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
