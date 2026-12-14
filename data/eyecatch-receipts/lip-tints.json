@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "02d5524e747688707238e75de184089b98cf33ed467cbda8c267983061c2a3a4",
+  "generated_at": "2026-12-14T00:46:39.244216+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "98c44cf55f3cc1dab07f8ffe0bd8b7c56789a098f44501e4898eb8115e413345",
+  "member_binding_revision": 124,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "cfdcd1181c26392150566f333f12899a81127547689c2c4fc4c39d489e545a54",
+  "public_asset": {
+    "bytes": 91138,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "98c44cf55f3cc1dab07f8ffe0bd8b7c56789a098f44501e4898eb8115e413345",
+    "public_sha256": "f8c2705ba55fe61a5423fdac6e5a63433616f5ca0221b9ffc90f182a0e3ffeb2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T09-39-47-01a271fd-cb10-7f21-a333-c505ce7c446d.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T00:46:39.245417+00:00",
+  "summary": "リップティントを塗る日常のメイクシーン。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a271fd-cb10-7f21-a333-c505ce7c446d",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 95744,
+    "input_tokens": 101651,
+    "output_tokens": 764,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 102415,
+    "uncached_input_tokens": 5907
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty vanity close-up",
+  "visual_qa": {
+    "image_sha256": "98c44cf55f3cc1dab07f8ffe0bd8b7c56789a098f44501e4898eb8115e413345",
+    "model": "gpt-6-sol",
+    "reason": "リップティントを唇に塗る場面で、手指や容器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
