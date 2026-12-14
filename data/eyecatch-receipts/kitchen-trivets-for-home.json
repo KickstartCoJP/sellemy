@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0b3a8c8ad20bf2761512ea2a7f7a8c56af219cc3e1a2c0c80701064053eaad91",
+  "generated_at": "2026-12-14T20:54:00.126832+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2a6b933dbebfc42442d4787874fd62a242bf020c42d1c3d879fe7cf4d9ae7731",
+  "member_binding_revision": 127,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "42304a02f130913e906c9de85c65f1591cd6bfd151354629d3f8b5d4d2e677ef",
+  "public_asset": {
+    "bytes": 117816,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2a6b933dbebfc42442d4787874fd62a242bf020c42d1c3d879fe7cf4d9ae7731",
+    "public_sha256": "000c188651afb25204a7866be16280a94f06abffac030b31100de8e1d2a778e0",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T01-06-55-01a2754e-9bc4-72a0-8146-77f28f3a61f3.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 64,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T20:54:00.127954+00:00",
+  "summary": "鍋を木製の鍋敷きに置く家庭の台所シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2754e-9bc4-72a0-8146-77f28f3a61f3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 97408,
+    "input_tokens": 103105,
+    "output_tokens": 680,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 103785,
+    "uncached_input_tokens": 5697
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen",
+  "visual_qa": {
+    "image_sha256": "2a6b933dbebfc42442d4787874fd62a242bf020c42d1c3d879fe7cf4d9ae7731",
+    "model": "gpt-6-sol",
+    "reason": "鍋の下に木製の鍋敷きが見え、手や物の形にも明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
