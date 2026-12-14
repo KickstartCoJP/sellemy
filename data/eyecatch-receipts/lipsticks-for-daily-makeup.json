@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b5370b5b61f3bf20cac224ff8e52fa73d47e2a3e67e9c524521279da8014f6d7",
+  "generated_at": "2026-12-14T12:52:46.938908+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a9b4db2430d1871fa1ba631d234f6b68f49329ca16c071a37c59df0805cb158b",
+  "member_binding_revision": 126,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b5fa92ba3aa8b45fa3f7939796a8156d5c8d4a321900c137de4e066eb4d28f1e",
+  "public_asset": {
+    "bytes": 74750,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a9b4db2430d1871fa1ba631d234f6b68f49329ca16c071a37c59df0805cb158b",
+    "public_sha256": "9e597ef5ea5dfb5068b116148e3f5e053bc0d75b956a9fc15310fe276114f278",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T18-11-55-01a273d2-a8ff-7482-9d17-3ef0dc1248df.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 26,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T12:52:46.941318+00:00",
+  "summary": "Verified a 1536×1024 PNG showing a single lipstick being applied at a home vanity.",
+  "thread_id": "01a273d2-a8ff-7482-9d17-3ef0dc1248df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 87936,
+    "input_tokens": 134034,
+    "output_tokens": 629,
+    "reasoning_output_tokens": 16,
+    "total_tokens": 134663,
+    "uncached_input_tokens": 46098
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "everyday vanity editorial",
+  "visual_qa": {
+    "image_sha256": "a9b4db2430d1871fa1ba631d234f6b68f49329ca16c071a37c59df0805cb158b",
+    "model": "gpt-6-sol",
+    "reason": "口紅を鏡の前で塗る場面で、手指や鏡、口紅に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
