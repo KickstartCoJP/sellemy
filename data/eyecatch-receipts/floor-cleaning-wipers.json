@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6b320293b39bbeb700892bbf356230773a74e7231899fa54f53aadfbf603a73d",
+  "generated_at": "2026-12-14T00:42:57.008376+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fe53f36aa933f0962daa4c61eeedf981eac05a76222f89a199ae36c960b80b87",
+  "member_binding_revision": 124,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6672da91b32d7c1b8cab791f56dba83197b56301f9d5faf0c5f619d97c134f02",
+  "public_asset": {
+    "bytes": 160608,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "fe53f36aa933f0962daa4c61eeedf981eac05a76222f89a199ae36c960b80b87",
+    "public_sha256": "511afea7a83a2a664c173ec85fe86e018ca2b6bf1be6f8bc785e3504a7fd3641",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T09-39-47-01a271fd-cb10-7f21-a333-c505ce7c446d.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T00:42:57.009657+00:00",
+  "summary": "家具の下をフローリングワイパーで掃除する生活シーン。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a271fd-cb10-7f21-a333-c505ce7c446d",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59264,
+    "input_tokens": 64988,
+    "output_tokens": 782,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 65770,
+    "uncached_input_tokens": 5724
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "fe53f36aa933f0962daa4c61eeedf981eac05a76222f89a199ae36c960b80b87",
+    "model": "gpt-6-sol",
+    "reason": "女性がフローリングワイパーでソファの下を掃除しており、手足や道具に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

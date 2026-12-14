@@ -1,0 +1,93 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6b320293b39bbeb700892bbf356230773a74e7231899fa54f53aadfbf603a73d",
+  "metadata": {
+    "eval_count": 958,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 9786,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "6672da91b32d7c1b8cab791f56dba83197b56301f9d5faf0c5f619d97c134f02",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "3M Microfiber Mop (FM-B) is a distinct reusable cloth mop. It fits the 'popular' axis as a standard microfiber solution.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Kao Quickle Wiper is the market standard for disposable sheet wipers. It fits the 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_spaces",
+            "quote": "ヘッドの厚み16mmの薄型フルフラット構造で、あきらめていたわずか2cmのスキマまで入り込み奥まで拭きとれる"
+          }
+        ],
+        "reason": "Wave Wiper features a 16mm thin head explicitly designed for narrow spaces (2cm gaps). It fits the 'narrow_spaces' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_spaces",
+            "quote": "【360度回転可能なヘッドで、床掃除が楽々に】 小回りがきくヘッドで、スムーズにお掃除ができます。テーブルの下や椅子の脚まわり、お掃除しにくい狭い家具のすき間や階段までフロアワイパーですっきり拭けます。"
+          }
+        ],
+        "reason": "3M Flooring Wiper is a disposable sheet type with a 360-degree rotating head for narrow spaces. It is distinct from p1 (reusable cloth) and fits the 'narrow_spaces' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cloth_compatible",
+            "quote": "コンドル ぞうきんが使えるフローリングワイパーＮ"
+          }
+        ],
+        "reason": "Condor Rag-compatible Wiper is specifically designed to attach household rags. It fits the 'cloth_compatible' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cloth_compatible",
+            "quote": "【シート·雑巾 対応簡単】乾湿両用モップ：簡単にぞうきんが取り付けられる。取り付けるシートは各社共通、ウエットシート、ドライシート、雑巾ワイパーどちらも対応できます。"
+          }
+        ],
+        "reason": "CLEANHOME Wiper supports rags and various sheets. It fits the 'cloth_compatible' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'floor-cleaning-wipers' topic. p1 (3M Microfiber Mop) and p4 (3M Flooring Wiper) are functionally distinct (reusable cloth vs. disposable sheet mechanism) despite sharing a brand. p2, p3, p5, p6 represent unique brands or specific feature sets (narrow space, rag-compatible). No proven duplicates or irrelevant categories found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
