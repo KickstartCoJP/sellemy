@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2244fba47aa281b56a3981c09ed2f865ef02b138d3ec26011476a0fb2407b2cf",
+  "generated_at": "2026-12-14T08:04:27.735216+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "394689a0f8bd217425ff318fec00983a4059c1286b1629a9a1ffbdb8c25b673e",
+  "member_binding_revision": 125,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "77f39b7388eea12ef070fd7b2c75c215e32d301cbdf9a7a7841b244e2bea16c6",
+  "public_asset": {
+    "bytes": 141366,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "394689a0f8bd217425ff318fec00983a4059c1286b1629a9a1ffbdb8c25b673e",
+    "public_sha256": "c81f6fc46b01e81f91dc11e324d0b7d8bc422ec4e4a8d3a9b9ac7add77e18850",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 78.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T16-38-37-01a2737d-3e7b-7cc0-9014-0c4b1d80df47.jsonl",
+      "used_percent": 22.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 78.0,
+    "roll": 27,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T08:04:27.736329+00:00",
+  "summary": "USB-Cケーブルをノートパソコンにつなぐ生活場面。保存済みファイルのPNG形式と1536x1024寸法を確認済み。",
+  "thread_id": "01a2737d-3e7b-7cc0-9014-0c4b1d80df47",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 134272,
+    "input_tokens": 140030,
+    "output_tokens": 861,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 140891,
+    "uncached_input_tokens": 5758
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workspace editorial",
+  "visual_qa": {
+    "image_sha256": "394689a0f8bd217425ff318fec00983a4059c1286b1629a9a1ffbdb8c25b673e",
+    "model": "gpt-6-sol",
+    "reason": "ノートパソコンにUSB-Cケーブルを接続している場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
