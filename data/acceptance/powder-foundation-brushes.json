@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1d60a0855662cbc9b0d5225fddd57bb0e7328cc7f8d563fc01531e2e776d21ee",
+  "metadata": {
+    "eval_count": 614,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8568,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "349f3a4a058b79c7daf7f9a4d00623ac44cb1543d2fb9e08f1c5070ede996766",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct DUcare flat-top foundation brush. Fits 'popular' axis based on high review count and listing title.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct Shiseido foundation brush with case. Fits 'popular' axis as a well-known brand item.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct EcoTools full powder brush. Fits 'powder_face' axis as a dedicated powder tool.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct Vela.Yue multi-function brush. Fits 'powder_face' axis with specific powder application claims.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct DUcare slide-style portable brush. Fits 'portable_powder' axis with clear storage mechanism.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct SIXPLUS rotating magnetic brush. Fits 'portable_powder' axis with unique compact design.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'powder-foundation-brushes'. They correctly map to the three editorial axes (popular, powder_face, portable_powder) with two products per axis. No duplicates, accessories, or irrelevant categories were found. Evidence supports product identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
