@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "06fe51dce907bc4ba2c2f01fb028777c3096026225c36456c0a369a5a3d6630e",
+  "generated_at": "2026-12-14T20:49:07.231859+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "37d6748b9d99ee83c3174d4a36c55e2b0a20742e7334c340d7157bedc0aba74d",
+  "member_binding_revision": 127,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "63d9828a11287b6da97cd04d89237ce6b0ca3e9957624578906a2c6c554b2e7b",
+  "public_asset": {
+    "bytes": 137284,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "37d6748b9d99ee83c3174d4a36c55e2b0a20742e7334c340d7157bedc0aba74d",
+    "public_sha256": "cf10aedc398661d79926965119aab6e9c08fcac47b41b52fb3b25b9981659318",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T01-06-55-01a2754e-9bc4-72a0-8146-77f28f3a61f3.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 68,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T20:49:07.232996+00:00",
+  "summary": "玄関で持ち物に忘れ物防止タグを取り付ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2754e-9bc4-72a0-8146-77f28f3a61f3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 79104,
+    "input_tokens": 84888,
+    "output_tokens": 651,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 85539,
+    "uncached_input_tokens": 5784
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern everyday entryway",
+  "visual_qa": {
+    "image_sha256": "37d6748b9d99ee83c3174d4a36c55e2b0a20742e7334c340d7157bedc0aba74d",
+    "model": "gpt-6-sol",
+    "reason": "鍵についた忘れ物防止タグとスマートフォンが写っており、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

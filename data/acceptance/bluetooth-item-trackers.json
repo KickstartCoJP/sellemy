@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "06fe51dce907bc4ba2c2f01fb028777c3096026225c36456c0a369a5a3d6630e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21779,
+    "member_binding_revision": 4,
+    "output_tokens": 1067,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 222,
+    "reused_product_qa": true,
+    "session_id": "01a2763f-efb9-7c52-bd32-4d1e819c995a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f7fb3a1b4db1bee825c23faeec97d9fe8c959561cec124c0ae43136633b2c08c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Compatible with Apple's 'Find My': Locate your lost items on the 'Find My' network of iPhone, iPad, and Mac devices."
+          }
+        ],
+        "reason": "eufy Security SmartTrack Cardというカード型の紛失防止商品。掲載資料に「Compatible with Apple's 'Find My'」とあり、財布などに入れる用途を紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Works with Google's Find Hub: Locate lost items using the Find Hub network on Android devices."
+          }
+        ],
+        "reason": "eufy SmartTrack Cardというカード型の紛失防止商品。掲載資料に「Works with Google's Find Hub」とあり、p1とは対応する探索ネットワークが異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "android_find_hub",
+            "quote": "This product is for Android only. It is not compatible with Apple or HUAWEI"
+          }
+        ],
+        "reason": "DyoacのAndroid専用タグ。掲載資料にAndroid専用でApple非対応と明記され、Android向けグループで紹介できる。位置精度などの宣伝上の性能は推薦根拠に含めない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "android_find_hub",
+            "quote": "本製品は純正アプリ「FindHub」に完全対応"
+          }
+        ],
+        "reason": "YIERSANのAndroid専用タグのセット。掲載資料に「FindHub」に対応すると記載され、Android向けグループに合う。4色セットという販売形態だけを別商品性の根拠にはしていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ios_android_choice",
+            "quote": "Compatible with Apple \"search\" network and Google Find My Device."
+          }
+        ],
+        "reason": "Xiaomi Tagという紛失防止タグ。掲載資料にAppleとGoogleの探索ネットワークへの対応が記載され、両OSから選ぶグループに合う。1個・4個の数量違いは別商品として数えていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ios_android_choice",
+            "quote": "Smart tag compatible with both Apple 'Find My' and Google 'Find Hub'"
+          }
+        ],
+        "reason": "UGREEN FineTrack Slim Duo 2 FT503というカード型の紛失防止商品。掲載資料にAppleとGoogleのネットワークへの対応、および同時使用不可と明記され、両OSから選ぶグループで紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも紛失防止タグまたはカードで、割り当てられた紹介グループに適合する。p1とp2は同じeufyのカード型だが、掲載資料ではp1がAppleの「Find My」、p2がAndroidの「Find Hub」に対応すると明記され、機能上の違いがある。記事本文がないため、記事に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
