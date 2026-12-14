@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a68b35b18ef7bf31d895e6c229f46e31ffe0e10d4196e166dc2b16cf019ed041",
+  "generated_at": "2026-12-14T21:24:04.373687+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ed02f20d4b1d6627eaa5ed622d318224f569873a07c9769928e98cbed47246ac",
+  "member_binding_revision": 127,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "37cc2e2c1644f36aa9e101d0ebc84a12b58c57dddfe02304c0a1f64c5f6c7e3d",
+  "public_asset": {
+    "bytes": 146526,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ed02f20d4b1d6627eaa5ed622d318224f569873a07c9769928e98cbed47246ac",
+    "public_sha256": "fd9260939e388442b8d451cee2d4a90cfc71a08b98217a04d94a22b395b9da22",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T01-06-55-01a2754e-9bc4-72a0-8146-77f28f3a61f3.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 47,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T21:24:04.374943+00:00",
+  "summary": "撮影前にSDカードをカメラのスロットへ差し込む場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2754e-9bc4-72a0-8146-77f28f3a61f3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115456,
+    "input_tokens": 121259,
+    "output_tokens": 720,
+    "reasoning_output_tokens": 54,
+    "total_tokens": 121979,
+    "uncached_input_tokens": 5803
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "camera preparation close-up",
+  "visual_qa": {
+    "image_sha256": "ed02f20d4b1d6627eaa5ed622d318224f569873a07c9769928e98cbed47246ac",
+    "model": "gpt-6-sol",
+    "reason": "カメラのカードスロットにSDカードを差し込む場面で、手指や機材に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
