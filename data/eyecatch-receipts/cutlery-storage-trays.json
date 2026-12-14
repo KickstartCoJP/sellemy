@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5dd28833051ae9c37d7f595b28f7f31852a6affc5fab1f41897f58a4d0fab893",
+  "generated_at": "2026-12-14T00:38:39.957993+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "be94370968ae03fef240b756b1f3e5875eda0e7aac5bfc01fae903a00a2d3dc5",
+  "member_binding_revision": 123,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "76729b0edcb1a48c28406b3a1589d7a8e79926b675389cdfcaa39f2ebae74341",
+  "public_asset": {
+    "bytes": 172326,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "be94370968ae03fef240b756b1f3e5875eda0e7aac5bfc01fae903a00a2d3dc5",
+    "public_sha256": "bad137a24ad6448c39e6b8965cd54b7adafca4d082e603b8a5f1848a2680a64a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T07-26-26-01a27183-b29b-7133-afbc-543aa78014ea.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T00:38:39.959437+00:00",
+  "summary": "引き出し内のカトラリートレーを幅に合わせる一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a27183-b29b-7133-afbc-543aa78014ea",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 151680,
+    "input_tokens": 157465,
+    "output_tokens": 793,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 158258,
+    "uncached_input_tokens": 5785
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "キッチン収納の手元シーン",
+  "visual_qa": {
+    "image_sha256": "be94370968ae03fef240b756b1f3e5875eda0e7aac5bfc01fae903a00a2d3dc5",
+    "model": "gpt-6-sol",
+    "reason": "引き出し内のカトラリー収納トレーが明瞭で、手指やトレーに明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
