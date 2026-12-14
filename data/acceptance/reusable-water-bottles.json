@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d7d56b700502133a03a69700e5468f258cd7614f07ed28241b97c8358b4cc50f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19361,
+    "member_binding_revision": 4,
+    "output_tokens": 988,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 133,
+    "reused_product_qa": true,
+    "session_id": "01a273ba-c872-7e62-958a-d54a9776da28",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6ccc684fe39876ae9fc70107046f5bee31e792fcf0a39700651d72c8a4cef8ae",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「KINTO (キントー) ウォーターボトル 500ml」「20131」とあり、水筒として識別できる。レビュー数6186件の観測値があり、人気・定番グループで紹介可能。出典：https://www.amazon.co.jp/dp/B08HV45RRT",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「WENS ウェンズ 530ml」「AWPB-501MD」とあり、p1とは異なる水筒として識別できる。レビュー数5350件の観測値があり、人気・定番グループで紹介可能。出典：https://www.amazon.co.jp/dp/B0D7PKFT8P",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe",
+            "quote": "食洗機(食器洗い乾燥機)対応でお手入れかんたん"
+          }
+        ],
+        "reason": "掲載情報にタイガー魔法瓶の「スクリュー マグ」「MMZ-W050GW」とあり、水筒として識別できる。食洗機対応の記載がある。出典：https://www.amazon.co.jp/dp/B0CFWPQTLM",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe",
+            "quote": "特徴:食洗機対応"
+          }
+        ],
+        "reason": "掲載情報に象印の「SM-RS50-AD」とあり、p3とは異なる水筒として識別できる。食洗機対応の記載がある。出典：https://www.amazon.co.jp/dp/B0CQTNPL5R",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "one_touch",
+            "quote": "ワンタッチオープン"
+          }
+        ],
+        "reason": "掲載情報にサーモスの「JOF-500 AWH」「ワンタッチオープン」とあり、水筒として識別でき、担当グループに適合する。出典：https://www.amazon.co.jp/dp/B07QHF1D3T",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "one_touch",
+            "quote": "飲みやすさにこだわったワンプッシュマグ（水筒）"
+          }
+        ],
+        "reason": "掲載情報にタイガー魔法瓶の「ワンプッシュ」「MKR-W50NW」とあり、スクリュー式のp3とは異なる水筒として識別できる。出典：https://www.amazon.co.jp/dp/B0DC6M9NJ2",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも水筒で、掲載タイトルから個別に識別でき、各紹介グループに適合する。p3とp6は同じブランドだが、掲載タイトルにそれぞれ「スクリュー マグ」「ワンプッシュ」と異なる開閉方式および異なる型番が示されており、重複を示す根拠はない。記事が未提出のため、記事本文に関する項目は判定しない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

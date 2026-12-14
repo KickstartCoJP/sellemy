@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d7d56b700502133a03a69700e5468f258cd7614f07ed28241b97c8358b4cc50f",
+  "generated_at": "2026-12-14T09:24:15.851034+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7019c7970a2d5c98da08ef7f9a0dc93d6255abee7b4201395aa01fc36d6790a9",
+  "member_binding_revision": 126,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "758fe9cc5384538a55aead668f34118ffccf79cf18096a47dc468b1d746ef856",
+  "public_asset": {
+    "bytes": 131260,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7019c7970a2d5c98da08ef7f9a0dc93d6255abee7b4201395aa01fc36d6790a9",
+    "public_sha256": "b26a1cac692e9e333f83d6bd3acfc5a762f82ea0950eb4b26e6aa8e4d4f44460",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 77.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T18-11-55-01a273d2-a8ff-7482-9d17-3ef0dc1248df.jsonl",
+      "used_percent": 23.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 77.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T09:24:15.852267+00:00",
+  "summary": "Verified a 1536×1024 PNG showing one reusable water bottle and its lid in a calm home washing scene.",
+  "thread_id": "01a273d2-a8ff-7482-9d17-3ef0dc1248df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 75904,
+    "input_tokens": 81990,
+    "output_tokens": 1066,
+    "reasoning_output_tokens": 162,
+    "total_tokens": 83056,
+    "uncached_input_tokens": 6086
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "7019c7970a2d5c98da08ef7f9a0dc93d6255abee7b4201395aa01fc36d6790a9",
+    "model": "gpt-6-sol",
+    "reason": "水筒とふたが自然に描かれ、見えている手指や物の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
