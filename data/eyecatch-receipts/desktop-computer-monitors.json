@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "32eea6c709eaa45bae6197299395098ea22a522f4508c688aedc2969d7c916a2",
+  "generated_at": "2026-12-14T02:11:04.422112+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "46e264d1a4efc9b428c648aa4f5c7cac7e3619c49774b1d4c1fa44d977403833",
+  "member_binding_revision": 124,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "855a95042996f8ee66c52a064fbf3b3e2bd00d7c480cdf863cff78d01e37c470",
+  "public_asset": {
+    "bytes": 109812,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "46e264d1a4efc9b428c648aa4f5c7cac7e3619c49774b1d4c1fa44d977403833",
+    "public_sha256": "5caed1783686b483852611eac88311881b63c40791df31c50ef8c6c8c1ce1afe",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T09-39-47-01a271fd-cb10-7f21-a333-c505ce7c446d.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 27,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T02:11:04.423370+00:00",
+  "summary": "家庭のデスクでPCモニターの接続を確かめる場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a271fd-cb10-7f21-a333-c505ce7c446d",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 132608,
+    "input_tokens": 138378,
+    "output_tokens": 807,
+    "reasoning_output_tokens": 20,
+    "total_tokens": 139185,
+    "uncached_input_tokens": 5770
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern desk editorial",
+  "visual_qa": {
+    "image_sha256": "46e264d1a4efc9b428c648aa4f5c7cac7e3619c49774b1d4c1fa44d977403833",
+    "model": "gpt-6-sol",
+    "reason": "モニターにケーブルを接続する場面で、手や機器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
