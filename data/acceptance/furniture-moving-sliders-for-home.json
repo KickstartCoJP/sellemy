@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "10beae1a03d99690114e8839262c296f8d820e27ad86d6a0bf7393a842fd670b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20630,
+    "member_binding_revision": 4,
+    "output_tokens": 1227,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 292,
+    "reused_product_qa": true,
+    "session_id": "01a275fa-cd52-7e92-900b-f064e2c10207",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d2590aa4954cdf61ee608ceb7dbe44cbb7a70dbcbc39e58bf926b152572c65ac",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Furniture Sliders 8-Pack, Diameter 89mm, Furniture Moving Pads"
+          }
+        ],
+        "reason": "covercornerの直径89mmのフェルト製家具スライダー8枚組として識別できる。掲載情報にフェルトとEVAの構成があり、家具の脚の下に置くタイプとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Felt Furniture Sliders for Hardwood Floors X-Protector 8-Piece Set 3.5 inches"
+          }
+        ],
+        "reason": "X-Protectorの硬質床向けフェルト製家具スライダー8枚組として識別できる。p1とはブランドが異なり、同一商品の証拠はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fixed_to_furniture_legs",
+            "quote": "25mm Round Furniture Moving Pads with Nails"
+          }
+        ],
+        "reason": "GINOYAの釘で脚に留める直径25mmの丸型スライダーとして識別できる。椅子の脚に固定して使うグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fixed_to_furniture_legs",
+            "quote": "Self-Adhesive Furniture Sliders, 20 Pieces, 1.0 inch (25 mm) Square Furniture Moving Pad"
+          }
+        ],
+        "reason": "GINOYAの粘着式25mm角型スライダーとして識別できる。p3とは取り付け方法と形状が異なり、椅子の脚に固定して使うグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_surface",
+            "quote": "For tatami mats and carpets: Size: Diameter approx. 3.54 inches (9 cm), Thickness 0.43 inches (1.1 cm), Material: Plastic plate + EVA."
+          }
+        ],
+        "reason": "Acrossの畳・カーペット用として販売される8枚組スライダーと識別できる。掲載情報はこの床面向け仕様をプラスチック板とEVAの構成として示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_surface",
+            "quote": "For flooring. Size: Diameter approx. 3.46 inches (8.8 cm), Thickness 0.43 inches (1.1 cm). Material: EVA + Felt."
+          }
+        ],
+        "reason": "Acrossのフローリング用として販売される8枚組スライダーと識別できる。掲載情報はこの床面向け仕様をEVAとフェルトの構成として示しており、p5とは床面に接する素材と用途が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも家具移動用スライダーで、指定された紹介グループに適合する。p3とp4は同一ブランドだが、釘留めの丸型と粘着式の角型で取り付け方法と形状が異なる。p5とp6は同一ブランドの床面別仕様で、掲載タイトルはそれぞれ畳・カーペット用とフローリング用を示し、掲載情報は滑走面をプラスチックとフェルトとして区別している。各商品を用途に沿って個別に紹介できる。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

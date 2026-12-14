@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "10beae1a03d99690114e8839262c296f8d820e27ad86d6a0bf7393a842fd670b",
+  "generated_at": "2026-12-14T22:05:26.157652+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ce854e8f90d3c7edfc02379495462f746eabcc43fe56804ee508f98389c356f3",
+  "member_binding_revision": 127,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1b3fe7d251c52279fde5dfaa6af060f4eef6f7250e0a409ede3b85f97e90bd34",
+  "public_asset": {
+    "bytes": 129846,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ce854e8f90d3c7edfc02379495462f746eabcc43fe56804ee508f98389c356f3",
+    "public_sha256": "c8bdf9065912113f80355e6eae8ea43f4f59b81b00d95d00c82d246303525ff8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T01-06-55-01a2754e-9bc4-72a0-8146-77f28f3a61f3.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 30,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T22:05:26.158807+00:00",
+  "summary": "木製テーブルの脚の下に家具移動用スライダーを置く場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2754e-9bc4-72a0-8146-77f28f3a61f3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152064,
+    "input_tokens": 157804,
+    "output_tokens": 678,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 158482,
+    "uncached_input_tokens": 5740
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in floor-level home scene",
+  "visual_qa": {
+    "image_sha256": "ce854e8f90d3c7edfc02379495462f746eabcc43fe56804ee508f98389c356f3",
+    "model": "gpt-6-sol",
+    "reason": "家具の脚の下にスライダーを置く場面が明確で、手足や家具に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
