@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b1654e24de39e7228a4ea3582a718a183f5dcc4c2eb14f5dc3a3bd9f1e83a71a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19315,
+    "member_binding_revision": 4,
+    "output_tokens": 1200,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 353,
+    "reused_product_qa": true,
+    "session_id": "01a27423-a2cd-7103-b9eb-d3602a11130e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8378bdb8139d034cc92b3a19f86fdb6eb0bf13fb73e2a2480c29ade90109cd39",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「リーフ&ボタニクス ハンドソープ ユーカリ 本体 250mL」で本体と香りを識別できる。評価4.4、レビュー2796件という掲載データも「人気・定番」の紹介切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「MIYOSHI 泡のハンドソープ 本体」「無香料」「350mL」でp1とは異なる商品を識別できる。評価4.6、レビュー2228件という掲載データが「人気・定番」の紹介切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_pump",
+            "quote": "薬用 泡ハンドソープ シトラスフルーティの香り 本体大型ポンプ 500ml+詰め替え 450ml"
+          }
+        ],
+        "reason": "掲載名に薬用泡ハンドソープの本体大型ポンプ500mlと詰め替え450mlのセットであることが明記されている。比較対象となる本体を含み、泡ポンプの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_pump",
+            "quote": "ビオレｕ 泡ハンドソープ 金木犀の香り 240ml ポンプ"
+          }
+        ],
+        "reason": "掲載名「ビオレｕ 泡ハンドソープ 金木犀の香り 240ml ポンプ」で、泡ポンプ本体として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aroma_choice",
+            "quote": "ティーツリー葉油×ラベンダー油×オレンジ果皮油を基調としています。"
+          }
+        ],
+        "reason": "掲載名はオルナ オーガニックのハンドソープ500mlを示し、掲載文には香りの構成が記されている。香りで選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aroma_choice",
+            "quote": "ビオレ ザ ハンド 泡 ハンドソープ 深くて温かみのあるハーバルウッドの香り ポンプ 280ml"
+          }
+        ],
+        "reason": "掲載名「ビオレ ザ ハンド 泡 ハンドソープ」「ハーバルウッドの香り」「ポンプ 280ml」で識別できる。p4とは掲載上の商品系列と香りが異なり、香りで選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用ハンドソープとして識別でき、指定された紹介切り口に沿って個別に紹介できる。p4とp6は同じブランド系列だが、掲載名が異なる商品系列を示しており、同一本体や色違いと断定する根拠はない。記事本文は未提出のため、本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

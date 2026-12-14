@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b1654e24de39e7228a4ea3582a718a183f5dcc4c2eb14f5dc3a3bd9f1e83a71a",
+  "generated_at": "2026-12-14T10:51:04.989740+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "56dd0743b4c175102682a707adb99acd3c0e20eb1e522b352445e60e428d1be2",
+  "member_binding_revision": 126,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "95607bb2ed41367df9386dd6afd7129587b10481ae3110b9594b91638b99ebb9",
+  "public_asset": {
+    "bytes": 104362,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "56dd0743b4c175102682a707adb99acd3c0e20eb1e522b352445e60e428d1be2",
+    "public_sha256": "c6d2041dd4d3e6dd8853f4f13e8fc64ef2dd07a1ec1abcc9fb51b29c18ea06f8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T18-11-55-01a273d2-a8ff-7482-9d17-3ef0dc1248df.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 90,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T10:51:04.990715+00:00",
+  "summary": "Verified a 1536×1024 PNG showing one hand-soap pump in use at a home sink.",
+  "thread_id": "01a273d2-a8ff-7482-9d17-3ef0dc1248df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64384,
+    "input_tokens": 98455,
+    "output_tokens": 616,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 99071,
+    "uncached_input_tokens": 34071
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in washbasin editorial",
+  "visual_qa": {
+    "image_sha256": "56dd0743b4c175102682a707adb99acd3c0e20eb1e522b352445e60e428d1be2",
+    "model": "gpt-6-sol",
+    "reason": "ハンドソープのポンプから泡を手に取る場面で、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
