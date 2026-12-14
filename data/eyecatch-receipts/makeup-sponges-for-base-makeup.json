@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f6e97e8599e52f22555d08a33f12a041cd031c96b4e600cbcaf48da7dc0d6b36",
+  "generated_at": "2026-12-14T05:52:33.515447+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cf6753cbbe22ddf2d5e5eba91e53957094357554f531f4df105b820fcb35c9b0",
+  "member_binding_revision": 124,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3c117a4d2147bf4c0def89835cd31987327ddbe877e5b7d61da4241aa74dce40",
+  "public_asset": {
+    "bytes": 129358,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "cf6753cbbe22ddf2d5e5eba91e53957094357554f531f4df105b820fcb35c9b0",
+    "public_sha256": "2b2ad5e78f2a79eb19d99f3aa97d48a7cce6862556d194a8acba0dbc0ac47337",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T09-39-47-01a271fd-cb10-7f21-a333-c505ce7c446d.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 87,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T05:52:33.517454+00:00",
+  "summary": "スポンジの先端を鼻まわりに当てるベースメイクの場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a271fd-cb10-7f21-a333-c505ce7c446d",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 103168,
+    "input_tokens": 156868,
+    "output_tokens": 786,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 157654,
+    "uncached_input_tokens": 53700
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom vanity editorial",
+  "visual_qa": {
+    "image_sha256": "cf6753cbbe22ddf2d5e5eba91e53957094357554f531f4df105b820fcb35c9b0",
+    "model": "gpt-6-sol",
+    "reason": "ベースメイク用スポンジを頬に当てている場面で、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

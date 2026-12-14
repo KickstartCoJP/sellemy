@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f6e97e8599e52f22555d08a33f12a041cd031c96b4e600cbcaf48da7dc0d6b36",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19866,
+    "member_binding_revision": 4,
+    "output_tokens": 1201,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 173,
+    "reused_product_qa": true,
+    "session_id": "01a2730e-b21e-7581-a170-4411eab9ec23",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3c117a4d2147bf4c0def89835cd31987327ddbe877e5b7d61da4241aa74dce40",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SIXPLUS シックスプラス 多機能メイク用スポンジパフ 化粧スポンジ　ドロップ型　メイクアップスポンジ　斜めカット　乾湿兼用"
+          }
+        ],
+        "reason": "掲載名と商品説明に「ドロップ型」「斜めカット」「乾湿兼用」とあり、ベースメイク用スポンジとして紹介できる。掲載評価4.2、レビュー4456件は「人気・定番」の発見切り口にも沿う。出典：https://www.amazon.co.jp/dp/B01N6IERJ3",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ロージーローザ バリュースポンジN ハウス型タイプS30P ピンク"
+          }
+        ],
+        "reason": "掲載名の「バリュースポンジN ハウス型タイプS30P」と説明の「SBR製のメイクスポンジ」から、形状を明示したベースメイク用スポンジとして紹介できる。掲載評価4.3、レビュー1783件も「人気・定番」の切り口に沿う。出典：https://www.amazon.co.jp/dp/B0146F7BBU",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detail_application",
+            "quote": "ロージーローザ バリュースポンジN ウェッジ型タイプ 30P 【目元や小鼻の周りなどのポイントカバー使いに】"
+          }
+        ],
+        "reason": "掲載名に「ウェッジ型タイプ」と「目元や小鼻の周りなどのポイントカバー使いに」とあり、細かい部分に使う形というグループに適合する。p2とは掲載上の形状が異なる。出典：https://www.amazon.co.jp/dp/B0146F718S",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detail_application",
+            "quote": "商品用途・使用方法 アイメイク,ポイントメイク\n形状 三角形"
+          }
+        ],
+        "reason": "掲載名の「NKO-4501 トライアングル形」と説明の「商品用途・使用方法 アイメイク,ポイントメイク」から、細かい部分への使用を紹介できる。出典：https://www.amazon.co.jp/dp/B0017LJ318",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_use",
+            "quote": "水を含ませて固く絞って使うと、水あり使用でベースメークを仕上げることも可能"
+          }
+        ],
+        "reason": "掲載名でブラックスポンジ pro と識別でき、説明に水を含ませて絞る使い方とベースメイクへの使用が明記されている。出典：https://www.amazon.co.jp/dp/B0DJNNT83Y",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_use",
+            "quote": "水で湿らせて使う、濡れ感演出スポンジ"
+          }
+        ],
+        "reason": "掲載名でウォータリーパフと識別でき、説明に水で湿らせて使うスポンジであることが明記されている。出典：https://www.amazon.co.jp/dp/B09Q2CHWV3",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6商品はいずれもベースメイク用スポンジとして識別でき、割り当てられた紹介グループに適合する。p2とp3は同じシリーズだが、掲載名はそれぞれハウス型とウェッジ型を示しており、色や数量だけの違いを示す根拠はない。記事本文は未提出のため、記事に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
