@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "095016a44f0a591d39b9fa13213771cf93e5898f76387c6555b1ce9a2371091b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19095,
+    "member_binding_revision": 4,
+    "output_tokens": 891,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 235,
+    "reused_product_qa": true,
+    "session_id": "01a27303-0904-76c2-9f95-ce216d49eeb8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "28776fc9c4e4519cfa4bae8299da0e37d400fb34bebc72996db5b7efeab6830a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AIMIKE's four-piece hair-clip set is identifiable from its verified listing. Its 4.4 rating and 26,498 reviews support placement in the popularity group without relying on the listing's performance claims.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Lolalet's six-piece hair-clip set is identifiable from its verified listing. Its 4.2 rating and 9,286 reviews support placement in the popularity group.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "partial_hair",
+            "quote": "Used for blocking and holding bangs, cutting and hair arrangement"
+          }
+        ],
+        "reason": "The verified listing identifies a three-piece KISARG duck-style pin set and states it is used for holding bangs. This supports a concise introduction in the partial-hair group.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "partial_hair",
+            "quote": "Kai Corporation HA1333 Hair Clip, Small Bangs, Hair Clip, Salon Specifications"
+          }
+        ],
+        "reason": "The verified listing identifies KAI HA1333 as a hair clip for bangs. The title and excerpt differ on size, so an article should avoid an unqualified size claim; the product's identity and group fit remain clear.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_claw",
+            "quote": "Large Hair Clip: With a size of 5.1 in, it has sawtooth anti-slip teeth"
+          }
+        ],
+        "reason": "The verified listing identifies a single large KISARG hair clip with toothed gripping edges, suitable for the large-clip group. Its structure differs from the duck-style pin listed as p3.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_claw",
+            "quote": "This large hair claw is recommended for those who want to enjoy easy hair arrangement"
+          }
+        ],
+        "reason": "The verified listing identifies a two-piece Herbeluemily large hair-claw set and describes its leaf shape. It fits the assigned group and has a distinct brand and design from p5.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. Six hair clips fit the topic and their assigned groups. Verified listing excerpts support a concise introduction for each product. No affirmative evidence establishes a duplicate; p3 is a duck-style pin for holding bangs, while p5 is a large toothed clip. Article-only criteria are false because no article was supplied.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
