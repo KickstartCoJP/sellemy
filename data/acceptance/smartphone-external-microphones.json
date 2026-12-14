@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "534ad8da6f7a3ec72aa66ec8209acd0a07d3b2aeae1b83b32f73192a30b6c990",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20793,
+    "member_binding_revision": 4,
+    "output_tokens": 963,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 232,
+    "reused_product_qa": true,
+    "session_id": "01a27617-0537-7c11-9726-84a52328a15e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "83739b86bfcdcb5ac429310ebdd91e67e95375631fd5c799116498dab00634b8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はDJI Mic Miniの送信機2台、受信機1台、充電ケースを含むワイヤレスマイクと示し、スマートフォンでの撮影用途にも言及している。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はHollyland LARK A2の送信機2台とUSB-C受信機を含むワイヤレスマイクと示し、対応するスマートフォンでの動画制作用途に言及している。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "desktop_usb",
+            "quote": "The K66 microphone features noise reduction, a mute key, microphone volume key, monitor volume key, and echo key"
+          }
+        ],
+        "reason": "掲載資料はZealSound K66を卓上で使うUSBマイクと示し、Type-C機器やスマートフォンへの接続にも言及している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "desktop_usb",
+            "quote": "1 x Durable Professional K66 Series RGB Desktop Microphone 1 x sturdy metal vibration-proof stand base"
+          }
+        ],
+        "reason": "掲載資料はZealSound K66PROを卓上USBマイクと示す。K66と異なるタッチ操作やRGB照明が記載され、独立した紹介が可能。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_video",
+            "quote": "Model Name CVM-V30 LITE\nConnectivity Technology 0.1 in TRS/TRRS\nConnector Type 3.5 mm Jack"
+          }
+        ],
+        "reason": "掲載資料はCOMICA CVM-V30 LITEをスマートフォンモードのある3.5 mm接続の動画用マイクと示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_video",
+            "quote": "Shure MV88 USB-C Stereo Microphone, Compatible with IOS, iPhone and Android, External Video Recording Microphone"
+          }
+        ],
+        "reason": "掲載資料はShure MV88 USB-Cをスマートフォンに直接接続する動画撮影用マイクと示している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもスマートフォン用外付けマイクとして紹介でき、各グループにも適合する。p3はK66、p4はK66PROとして掲載され、p4の資料にはK66との操作上の違いが明記されている。商品重複を示す根拠はない。記事本文がないため、記事固有の判定項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
