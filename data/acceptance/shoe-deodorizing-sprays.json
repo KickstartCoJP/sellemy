@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5baaaba81231dddc37af66f0b90fd0529fa6a26e7835f5fde54710d76b87303d",
+  "metadata": {
+    "eval_count": 774,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7462,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "bd36585401e60d8fd87aa6d618213a7e33c6cb1ee2d4f0ec33f6a92d6cab9814",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Dr. Scholl's is a well-known brand (popular axis). Source confirms it is an unscented shoe spray with antibacterial/mildew properties and 48-hour effect. Distinct from others by brand reputation and 'unscented' feature.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Butenarock (Hisamitsu) is a major pharmaceutical brand (popular axis). Source confirms it is a disinfectant/antibacterial spray for shoes. Distinct from p1 by brand and specific formulation focus.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Odoeater is explicitly labeled 'Sneaker Disinfectant & Deodorizing Mist' (sneaker_sports axis). Source confirms it targets sneaker fibers. Distinct by specific target use case and bulk packaging.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "'Feeling of Shoes Premium Hybrid For Sports' explicitly targets sports shoes (sneaker_sports axis). Source confirms 'Fresh Citrus Scent' and effectiveness on athletic shoes. Distinct by scent and specific sports formulation.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AROMIC is explicitly labeled 'Natural Aroma' (scented axis). Source confirms use of 6 essential oils including peppermint and hinoki. Distinct by natural ingredient focus.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "DABLOCKS is explicitly labeled 'Musk Scent' (scented axis). Source confirms 'Refreshing Musk Fragrance'. Distinct from p5 by specific scent type and large capacity.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'shoe deodorizing sprays'. Each product fits its assigned discovery axis (popular, sneaker_sports, scented) based on verified listing titles and source excerpts. No duplicates, accessories, or irrelevant categories were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

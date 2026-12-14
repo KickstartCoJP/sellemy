@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5baaaba81231dddc37af66f0b90fd0529fa6a26e7835f5fde54710d76b87303d",
+  "generated_at": "2026-12-14T14:56:59.498588+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "91ca6e3ab47dc1ba147685e694205588eaf3ba9706b900f2fbebb1a0107aca33",
+  "member_binding_revision": 126,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "bd36585401e60d8fd87aa6d618213a7e33c6cb1ee2d4f0ec33f6a92d6cab9814",
+  "public_asset": {
+    "bytes": 176948,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "91ca6e3ab47dc1ba147685e694205588eaf3ba9706b900f2fbebb1a0107aca33",
+    "public_sha256": "d8d2c62103bc6e404450cf99cab3d05eb39332a6b1a3165001638b28731e97e8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T18-11-55-01a273d2-a8ff-7482-9d17-3ef0dc1248df.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T14:56:59.500096+00:00",
+  "summary": "Verified a 1536×1024 PNG showing one shoe spray beside a pair of sneakers in a home entryway.",
+  "thread_id": "01a273d2-a8ff-7482-9d17-3ef0dc1248df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 111744,
+    "input_tokens": 169637,
+    "output_tokens": 661,
+    "reasoning_output_tokens": 31,
+    "total_tokens": 170298,
+    "uncached_input_tokens": 57893
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home entryway editorial",
+  "visual_qa": {
+    "image_sha256": "91ca6e3ab47dc1ba147685e694205588eaf3ba9706b900f2fbebb1a0107aca33",
+    "model": "gpt-6-sol",
+    "reason": "靴に消臭スプレーを吹きかける場面で、手や物の形に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
