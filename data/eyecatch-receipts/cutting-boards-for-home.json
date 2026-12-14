@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2090d8cb75dd5b575337f1224de61857426caee2411401e4312ae4e6edf18db5",
+  "generated_at": "2026-12-14T11:04:54.829616+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "298cd385361abcf3e7cfa6d6613ebcba7604033dabbb45a304fe0304ceea9372",
+  "member_binding_revision": 126,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7ab4cb3fe2ea8fa3c9b9e26f0170c842ea51847f840f4f97de42a7bd22ad71f7",
+  "public_asset": {
+    "bytes": 125546,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "298cd385361abcf3e7cfa6d6613ebcba7604033dabbb45a304fe0304ceea9372",
+    "public_sha256": "7676667ead04e2bd310189832449fda0d73286ff947fac0fdf0289855224181a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T18-11-55-01a273d2-a8ff-7482-9d17-3ef0dc1248df.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 34,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T11:04:54.831000+00:00",
+  "summary": "Verified a 1536×1024 PNG showing one cutting board in use beside a home kitchen sink.",
+  "thread_id": "01a273d2-a8ff-7482-9d17-3ef0dc1248df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 110848,
+    "input_tokens": 116242,
+    "output_tokens": 644,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 116886,
+    "uncached_input_tokens": 5394
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen preparation editorial",
+  "visual_qa": {
+    "image_sha256": "298cd385361abcf3e7cfa6d6613ebcba7604033dabbb45a304fe0304ceea9372",
+    "model": "gpt-6-sol",
+    "reason": "家庭用のまな板でキュウリを切る場面が写っており、手や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
