@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9d4ae436368f587e6e9400a7e7376b8570d92d4ae4caad1e7f1575a4b8877769",
+  "generated_at": "2026-12-14T00:44:47.933448+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "11ad8fa070c13f823cafc5e1809407e0e88b45a4a010e1545487d30c9dbb3188",
+  "member_binding_revision": 124,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f7eaccd9379d7696beaafef74c0a04f2c11547975af425d2e2d34a5bb766209a",
+  "public_asset": {
+    "bytes": 101118,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "11ad8fa070c13f823cafc5e1809407e0e88b45a4a010e1545487d30c9dbb3188",
+    "public_sha256": "6a16c154089dcefa6c488ebbde6b03171d08c90d6eac185657f3fa083ef076f8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T09-39-47-01a271fd-cb10-7f21-a333-c505ce7c446d.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 96,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T00:44:47.934420+00:00",
+  "summary": "手鏡で目元を確かめる、自然なメイク前の生活シーン。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a271fd-cb10-7f21-a333-c505ce7c446d",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 77696,
+    "input_tokens": 83293,
+    "output_tokens": 769,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 84062,
+    "uncached_input_tokens": 5597
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity editorial",
+  "visual_qa": {
+    "image_sha256": "11ad8fa070c13f823cafc5e1809407e0e88b45a4a010e1545487d30c9dbb3188",
+    "model": "gpt-6-sol",
+    "reason": "女性が手鏡を持って目元のメイクを確認しており、手指や鏡に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
