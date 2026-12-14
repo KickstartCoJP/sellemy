@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "02d5524e747688707238e75de184089b98cf33ed467cbda8c267983061c2a3a4",
+  "metadata": {
+    "eval_count": 697,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6571,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "cfdcd1181c26392150566f333f12899a81127547689c2c4fc4c39d489e545a54",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Opera Lip Tint N is a well-known classic lip tint in Japan, fitting the 'popular' axis. The official product page confirms identity.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "rom&nd JL Tint is a highly rated bestseller with significant review count, fitting the 'popular' axis. Government listing confirms product identity.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Cezanne Watery Tint explicitly states 'Watery' in the name and description, fitting the 'water_tint' axis. Official page confirms identity.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "rom&nd DEWY·FUL WATER TINT explicitly states 'Water Tint' and describes hydrating/water-based texture, fitting the 'water_tint' axis. Marketplace listing confirms identity.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "TIRTIR Water Rhythm Glow Tint Mini explicitly states 'Mini' in the title and has a small item weight (1.8g), fitting the 'mini_size' axis. Marketplace listing confirms identity.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "DINTO Blugro Mini Lip Tint explicitly states 'Mini' in the title and description ('Compact mini size'), fitting the 'mini_size' axis. Marketplace listing confirms identity.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'lip-tints' category and correctly mapped to their assigned comparison axes (popular, water_tint, mini_size). No duplicates or irrelevant categories detected.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
