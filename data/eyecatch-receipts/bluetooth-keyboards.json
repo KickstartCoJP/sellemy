@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b460463396ce38f97207b70cba8e6d959d8214cb96d940e44ad7d46ac1f20649",
+  "generated_at": "2026-12-14T10:33:11.489058+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c0c09b00396ef2f57fb38f601be0e1418fb300aec54cf23fa1a4cc8bae247e37",
+  "member_binding_revision": 126,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a39d9ee8207883ab7fd30d3e748047eda567c3691fc45059822cb4d0d18e000a",
+  "public_asset": {
+    "bytes": 132348,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c0c09b00396ef2f57fb38f601be0e1418fb300aec54cf23fa1a4cc8bae247e37",
+    "public_sha256": "02861f135b5accb656d78b0c300067f9459144eb9d32139a01403c269fcfc42d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 77.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/14/rollout-2026-12-14T18-11-55-01a273d2-a8ff-7482-9d17-3ef0dc1248df.jsonl",
+      "used_percent": 23.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 77.0,
+    "roll": 21,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T10:33:11.491526+00:00",
+  "summary": "Verified a 1536×1024 PNG showing one wireless keyboard in use beside a tablet and laptop.",
+  "thread_id": "01a273d2-a8ff-7482-9d17-3ef0dc1248df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 75008,
+    "input_tokens": 80574,
+    "output_tokens": 657,
+    "reasoning_output_tokens": 20,
+    "total_tokens": 81231,
+    "uncached_input_tokens": 5566
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern home desk editorial",
+  "visual_qa": {
+    "image_sha256": "c0c09b00396ef2f57fb38f601be0e1418fb300aec54cf23fa1a4cc8bae247e37",
+    "model": "gpt-6-sol",
+    "reason": "机上のキーボード、タブレット、ノートパソコンは記事内容に合っており、手指や機器に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
