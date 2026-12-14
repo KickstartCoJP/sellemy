@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4ced7694ec974cc0480854637c5162bbe18ba375e8ca825b06de7a2cf0616523",
+  "generated_at": "2026-12-14T22:36:50.726463+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "55a5f9fa77a3154b87a4209625974c24b11ef47a4d0fadd596316258dbcf109e",
+  "member_binding_revision": 128,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b20f65297ffec7c173cd41a0ed5a0f6e5edec29053578550e15f5524ba2b1165",
+  "public_asset": {
+    "bytes": 89242,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "55a5f9fa77a3154b87a4209625974c24b11ef47a4d0fadd596316258dbcf109e",
+    "public_sha256": "8e3e5e78e72e1b61a8585f4a2dfba7f1d2b8430f305a6636a3f7b4310acff333",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T07-17-03-01a276a1-75c7-71f2-8c4a-b6900ff96bae.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 72,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T22:36:50.728342+00:00",
+  "summary": "ノートパソコンと外部モニターを変換アダプターでつなぐ机上の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a276a1-75c7-71f2-8c4a-b6900ff96bae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 81408,
+    "input_tokens": 87024,
+    "output_tokens": 875,
+    "reasoning_output_tokens": 38,
+    "total_tokens": 87899,
+    "uncached_input_tokens": 5616
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_workspace",
+  "visual_qa": {
+    "image_sha256": "55a5f9fa77a3154b87a4209625974c24b11ef47a4d0fadd596316258dbcf109e",
+    "model": "gpt-6-sol",
+    "reason": "USB-C端子をノートPCに接続しようとする手と変換アダプターが自然に描かれており、明確な形状や指の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
