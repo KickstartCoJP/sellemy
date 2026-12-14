@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f5356bff68eff37c64610c87b335ebf37d50489dbfbe9ebf3f0f0c69e83b5944",
+  "metadata": {
+    "eval_count": 729,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8707,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "1f3caa129f304ee11f7fed76f8e096eac55236b34ce0bc9266fe7f2f0973dddf",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct folding bath lid (Topre L14) fitting the 'popular' axis. Verified via ASIN B001GTS65A and listing title.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct compact folding bath lid (Ohe Next M11) fitting the 'popular' axis. Verified via ASIN B002EP0O0U and listing title.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct shutter-style bath lid (Ohe M-11) fitting the 'shutter' axis. Verified via ASIN B0041O4BMY and listing title.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct shutter-style bath lid (Belca MS-SM12-W) fitting the 'shutter' axis. Verified via ASIN B0DQSLP2QK and listing title.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct combination panel bath lid (Ohe M-1) fitting the 'panel_combination' axis. Verified via ASIN B002EOWUVM and listing title.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct combination panel bath lid (Topre L15) fitting the 'panel_combination' axis. Verified via ASIN B013Q4YTMG and listing title.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'bath-lids-for-home' topic. They correctly map to the three comparison axes (popular, shutter, panel_combination) with no evidence of duplicates or category mismatches. Product identities are verified via ASIN and listing titles.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
