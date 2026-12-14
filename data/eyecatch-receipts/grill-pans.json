@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5d631a0f1bcd4de8a23159434ba166418f3e222f6668105228849a6d3d5a7a09",
+  "generated_at": "2026-12-14T22:46:48.644219+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ee04733608bc98a8246541dd7314774ba797d6643fa843d39e1093a42e6e19b6",
+  "member_binding_revision": 128,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fb376b293a4effdf1401f67c24bdec96fff74be542765bb3bb6349b327e10783",
+  "public_asset": {
+    "bytes": 154734,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ee04733608bc98a8246541dd7314774ba797d6643fa843d39e1093a42e6e19b6",
+    "public_sha256": "a174464da382c519227397244c0fb228822ef2a7ea16bfcd14ead73f84a5fd0a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T07-17-03-01a276a1-75c7-71f2-8c4a-b6900ff96bae.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-14T22:46:48.645900+00:00",
+  "summary": "家庭のコンロに置いたグリルパンへ野菜を並べる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a276a1-75c7-71f2-8c4a-b6900ff96bae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 118272,
+    "input_tokens": 124038,
+    "output_tokens": 791,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 124829,
+    "uncached_input_tokens": 5766
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_kitchen",
+  "visual_qa": {
+    "image_sha256": "ee04733608bc98a8246541dd7314774ba797d6643fa843d39e1093a42e6e19b6",
+    "model": "gpt-6-sol",
+    "reason": "コンロ上のグリルパンで野菜を焼く場面が写っており、手や調理器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
