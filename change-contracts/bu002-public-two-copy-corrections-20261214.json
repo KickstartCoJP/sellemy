@@ -1,0 +1,29 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "Sentinel_d83d4e86ceb081918a6c0b042c56aad8",
+  "instruction": "既刊の確認済み不備2件だけ修正。トラックボールの重複文と、浴用手袋のセット内訳。文字数を揃える変更は行わない。",
+  "implementer": "COO direct",
+  "canonical_refs": [
+    "正本設計・更新マスター正本",
+    "全Role共通｜Chat実行品質・回答規範 正本",
+    "Sellemy 20 Operating Model",
+    "Sellemy 30 Content Production Pipeline"
+  ],
+  "allowed_paths": [
+    "article/beauty/body-exfoliating-gloves.html",
+    "article/gadget/trackball-mice.html",
+    "change-contracts/bu002-public-two-copy-corrections-20261214.json",
+    "data/payloads/body-exfoliating-gloves.json",
+    "data/payloads/trackball-mice.json",
+    "json/products.json",
+    "tests/test_public_two_copy_corrections_20261214.py"
+  ],
+  "preserved_rules": [
+    "公開URLと日時、商品ID・ASIN、画像URL、購入リンク、導入文、通常運用は変更しない。",
+    "正式CEOレビュー承認までは本番に反映しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_two_copy_corrections_20261214.py"
+  ]
+}
