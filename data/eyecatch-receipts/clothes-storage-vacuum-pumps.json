@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "649185852fe9c43792d7af461be90c958fcac49ff6fe189ce6203752d5614d87",
+  "generated_at": "2026-12-15T09:39:44.411603+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c0c8f92138373aa4d87ea9f48028887da53dd97c8182ebe5e27005d75fb5bb24",
+  "member_binding_revision": 137,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "dc892610664422dea64f2dd4a502fa93c71277e5bb707f37a3542434a171254b",
+  "public_asset": {
+    "bytes": 159966,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c0c8f92138373aa4d87ea9f48028887da53dd97c8182ebe5e27005d75fb5bb24",
+    "public_sha256": "efe14fb903b5a846822b3635578a38941298dc97552042e67ef6ba07c1107906",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T18-35-53-01a2790e-f61b-7ae2-b209-2968d98a9a02.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 34,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T09:39:44.413086+00:00",
+  "summary": "A pump meets the valve of a clothes compression bag beside an open linen closet. Verified PNG, 1536x1024.",
+  "thread_id": "01a2790e-f61b-7ae2-b209-2968d98a9a02",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64127,
+    "input_tokens": 70288,
+    "output_tokens": 725,
+    "reasoning_output_tokens": 10,
+    "total_tokens": 71013,
+    "uncached_input_tokens": 6161
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home storage",
+  "visual_qa": {
+    "image_sha256": "c0c8f92138373aa4d87ea9f48028887da53dd97c8182ebe5e27005d75fb5bb24",
+    "model": "gpt-6-sol",
+    "reason": "衣類圧縮袋をポンプで圧縮する場面で、手指や腕、物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
