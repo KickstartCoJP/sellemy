@@ -70,11 +70,12 @@ export SELLEMY_EYECATCH_CODEX_MODEL=gpt-6-sol
 # Fail closed unless all six Amazon product images pass byte-level identity audit.
 export SELLEMY_REQUIRE_PRODUCT_IMAGE_AUDIT=1
 
-# The existing launch agent supervises two independent lanes over the same jobs.
+# The existing launch agent also supervises COO re-review intake over the same jobs.
 # Each lane starts its next tick without waiting for the other lane to finish.
 # No second LaunchAgent, queue, or durable job store is introduced.
 run_lane() {
-  local lane="$1" child=0
+  local lane="$1" child=0 interval=60
+  if [[ "$lane" == "coo-review-intake" ]]; then interval=10; fi
   shift
   trap 'if (( child > 0 )); then kill "$child" 2>/dev/null || true; fi; exit 0' TERM INT HUP
   while true; do
@@ -82,7 +83,7 @@ run_lane() {
     child=$!
     wait "$child" || true
     child=0
-    /bin/sleep 60 &
+    /bin/sleep "$interval" &
     child=$!
     wait "$child" || true
     child=0
@@ -96,5 +97,7 @@ fi
 PRODUCTION_PID=$!
 run_lane publication &
 PUBLICATION_PID=$!
-trap 'kill "$PRODUCTION_PID" "$PUBLICATION_PID" 2>/dev/null || true; wait || true; exit 0' TERM INT HUP
-wait "$PRODUCTION_PID" "$PUBLICATION_PID"
+run_lane coo-review-intake &
+COO_INTAKE_PID=$!
+trap 'kill "$PRODUCTION_PID" "$PUBLICATION_PID" "$COO_INTAKE_PID" 2>/dev/null || true; wait || true; exit 0' TERM INT HUP
+wait "$PRODUCTION_PID" "$PUBLICATION_PID" "$COO_INTAKE_PID"

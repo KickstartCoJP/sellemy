@@ -178,6 +178,10 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
         raise ValueError('recovery-only requires publish without scheduled admission')
     if publish and lane is None:
         require_publishing_enabled(ROOT)
+    if lane == 'coo-review-intake':
+        if not publish or scheduled or recovery_only or cache_only:
+            raise ValueError('COO review intake is a standalone supervised lane')
+        return execute_role('state_queue', request={'lane':'coo-review-intake'})
     if lane == 'publication':
         try:
             return _publication_tick(result, cache_only=cache_only)
@@ -397,7 +401,7 @@ def main() -> None:
     parser.add_argument('--cache-only', action='store_true')
     parser.add_argument('--scheduled', action='store_true')
     parser.add_argument('--recovery-only', action='store_true')
-    parser.add_argument('--lane', choices=('production','publication'))
+    parser.add_argument('--lane', choices=('production','publication','coo-review-intake'))
     args = parser.parse_args()
     try:
         result = run(publish=args.publish, cache_only=args.cache_only,
@@ -408,7 +412,8 @@ def main() -> None:
         print(json.dumps({'status': 'blocked_before_publish',
                           'error': f'{type(exc).__name__}: {exc}'}, ensure_ascii=False))
         raise SystemExit(2) from exc
-    print(json.dumps(result, ensure_ascii=False))
+    if args.lane != 'coo-review-intake' or result.get('coo_direct_recovery'):
+        print(json.dumps(result, ensure_ascii=False))
 
 
 if __name__ == '__main__':

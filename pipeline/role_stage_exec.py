@@ -672,37 +672,42 @@ def main() -> None:
             else:
                 raise ValueError(f'invalid scheduler operation: {operation}')
         elif args.role == 'state_queue':
-            from growth_recovery import eligible_job, all_jobs, provider_wait_roles
-            transfers, excluded = [], set()
-            if request.get('lane') == 'production':
+            if request.get('lane') == 'coo-review-intake':
                 from coo_direct_recovery import consume_pending
-                transfers, excluded = consume_pending()
-            due = (eligible_job(lane=request.get('lane'), excluded_slugs=excluded) if excluded
-                   else eligible_job(lane=request.get('lane')))
-            rows=all_jobs()
-            if request.get('lane')!='publication':
-                from unified_article_review import coo_returned_slugs
-                excluded |= coo_returned_slugs(rows)
-            unfinished = [job for job in rows if job.get('status') == 'ACTIVE' and job['slug'] not in excluded
-                          and job.get('current_stage') not in {
-                              'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
-            waiting = set() if request.get('lane') == 'publication' else provider_wait_roles(unfinished)
-            result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles': sorted(waiting)}
-            if transfers:
-                result['coo_direct_recovery'] = transfers
-            if request.get('lane') == 'production' and request.get('include_legacy_product_batch'):
-                from growth_recovery import utcnow
-                from role_stage_client import PRODUCT_BATCH_LIMIT
-                now = utcnow()
-                batch = []
-                if due and 'product' not in waiting and _parallel_product_ready(due, now):
-                    batch = [due]
-                    for row in sorted(unfinished, key=lambda item: (item.get('updated_at') or '', item['slug'])):
-                        if len(batch) >= PRODUCT_BATCH_LIMIT:
-                            break
-                        if row['slug'] != due['slug'] and _parallel_product_ready(row, now):
-                            batch.append(row)
-                result['legacy_product_batch'] = [{k: row[k] for k in ('slug', 'updated_at')} for row in batch]
+                transfers, _ = consume_pending(only_returned_runtime=True)
+                result = {'coo_direct_recovery': transfers}
+            else:
+                from growth_recovery import eligible_job, all_jobs, provider_wait_roles
+                transfers, excluded = [], set()
+                if request.get('lane') == 'production':
+                    from coo_direct_recovery import consume_pending
+                    transfers, excluded = consume_pending()
+                due = (eligible_job(lane=request.get('lane'), excluded_slugs=excluded) if excluded
+                       else eligible_job(lane=request.get('lane')))
+                rows=all_jobs()
+                if request.get('lane')!='publication':
+                    from unified_article_review import coo_returned_slugs
+                    excluded |= coo_returned_slugs(rows)
+                unfinished = [job for job in rows if job.get('status') == 'ACTIVE' and job['slug'] not in excluded
+                              and job.get('current_stage') not in {
+                                  'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'OWNER_EYECATCH_PENDING'}]
+                waiting = set() if request.get('lane') == 'publication' else provider_wait_roles(unfinished)
+                result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles': sorted(waiting)}
+                if transfers:
+                    result['coo_direct_recovery'] = transfers
+                if request.get('lane') == 'production' and request.get('include_legacy_product_batch'):
+                    from growth_recovery import utcnow
+                    from role_stage_client import PRODUCT_BATCH_LIMIT
+                    now = utcnow()
+                    batch = []
+                    if due and 'product' not in waiting and _parallel_product_ready(due, now):
+                        batch = [due]
+                        for row in sorted(unfinished, key=lambda item: (item.get('updated_at') or '', item['slug'])):
+                            if len(batch) >= PRODUCT_BATCH_LIMIT:
+                                break
+                            if row['slug'] != due['slug'] and _parallel_product_ready(row, now):
+                                batch.append(row)
+                    result['legacy_product_batch'] = [{k: row[k] for k in ('slug', 'updated_at')} for row in batch]
         elif args.role == 'already_published':
             result = {'slugs': _reconcile_already_published_jobs()}
         elif args.role == 'recovery':
