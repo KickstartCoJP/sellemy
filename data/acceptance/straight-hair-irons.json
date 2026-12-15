@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a68ef5c18c212d485c61ba4f30684ac403525240f622c927c5b5178587994b83",
+  "metadata": {
+    "eval_count": 770,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8619,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "8e475348f270cc50927a87a58e19e94ddaa932d310a0a16bc6d650255f2dc543",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SALONIA SL-004SGO is a verified corded straight iron (24mm) with ceramic plates and negative ion function. It fits the 'popular' axis as a best-selling classic model with high review count.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Bioprogramming Hair Buroon 4D Plus is a verified corded straight iron with unique 4D plate technology. It fits the 'popular' axis as a high-end, well-known brand option distinct from p1.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Koizumi KHR-7450/H is a verified cordless 2-way iron (straight/curl) with USB charging. It fits the 'cordless' axis perfectly based on manufacturer specs.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Tescom TS510A-C is a verified cordless mobile hair iron with USB charging and 3 temperature settings. It fits the 'cordless' axis as a distinct compact option from p3.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SALONMOON 24mm is a verified corded 2-way iron (straight/curl) with titanium plates and digital temperature control. It fits the 'straight_curl_2way' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "MONUSO 25mm is a verified corded 2-way iron (straight/curl) with ceramic plates and digital display. It fits the 'straight_curl_2way' axis as a distinct budget-friendly option from p5.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'straight-hair-irons' topic. Each product fits its assigned discovery axis (popular, cordless, straight_curl_2way) based on verified listing titles and manufacturer data. No duplicates, accessories-only items, or category mismatches were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

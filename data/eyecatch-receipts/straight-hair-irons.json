@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a68ef5c18c212d485c61ba4f30684ac403525240f622c927c5b5178587994b83",
+  "generated_at": "2026-12-15T03:56:15.846939+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4ef5eef4e9bfe64b596ed02a284157d33eb10bd3efb3f17e7c671bbfc3074e05",
+  "member_binding_revision": 132,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8e475348f270cc50927a87a58e19e94ddaa932d310a0a16bc6d650255f2dc543",
+  "public_asset": {
+    "bytes": 108250,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4ef5eef4e9bfe64b596ed02a284157d33eb10bd3efb3f17e7c671bbfc3074e05",
+    "public_sha256": "ad8167e22e5635a9c6afa8e6166fab11cc86de0bcbe2cb15b5f1f4f57e19f322",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T12-26-25-01a277bc-b5b9-74c3-ac2a-bfd9418d2497.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 72,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T03:56:15.848018+00:00",
+  "summary": "鏡の前で毛束を分け、ストレートヘアアイロンを使う前の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a277bc-b5b9-74c3-ac2a-bfd9418d2497",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 150168,
+    "input_tokens": 156303,
+    "output_tokens": 669,
+    "reasoning_output_tokens": 36,
+    "total_tokens": 156972,
+    "uncached_input_tokens": 6135
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lifestyle Scene",
+  "visual_qa": {
+    "image_sha256": "4ef5eef4e9bfe64b596ed02a284157d33eb10bd3efb3f17e7c671bbfc3074e05",
+    "model": "gpt-6-sol",
+    "reason": "鏡の中で髪を持つ手とヘアアイロンを持つ手に明らかな形状異常はなく、記事のテーマにも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
