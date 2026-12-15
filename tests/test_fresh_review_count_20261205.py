@@ -110,7 +110,9 @@ def test_old_discovery_rating_filter_remains_identical():
     assert {p['asin'] for p in fresh}=={rows[i]['asin'] for i in (0,1,2,4)}
 
 def test_fresh_entry_passes_six_through_existing_safety_and_qa():
-    rows=[row(i,c) for i,c in enumerate([120,105,80,25,5,1],1)]
+    rows=[{**row(i,c),'sources':[dict(source_type='marketplace_item',verified=True,
+           url=f'https://example.test/dp/fixture-{i}',excerpt=f'Verified model {i}')]}
+          for i,c in enumerate([120,105,80,25,5,1],1)]
     with patch.object(b,'discover_products',return_value=rows),patch.object(b,'_verified_product',side_effect=lambda p,**_:p),\
          patch('planning_runtime.plan_candidate_groups',return_value=({'mode':'standard','groups':[]},{'source':'test'})) as planner,\
          patch('safety_recall.unsafe_products',return_value=([],{})) as safety,\

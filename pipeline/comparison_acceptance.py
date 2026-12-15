@@ -45,6 +45,14 @@ def source_text(product):
     return ' '.join(x for x in parts if x).strip()
 
 
+def has_verified_excerpt(product):
+    sources = (product.get('sources') or []) if isinstance(product, dict) else []
+    return any(isinstance(source, dict) and source.get('verified') is True
+               and str(source.get('url') or '').startswith('https://')
+               and str(source.get('excerpt') or '').strip()
+               for source in sources)
+
+
 def verified_excerpt_issues(evidence):
     """Only exact per-product verified excerpts qualify a product for Writer."""
     products = evidence.get('products') or [] if isinstance(evidence, dict) else []
@@ -53,11 +61,7 @@ def verified_excerpt_issues(evidence):
     missing = []
     for index, product in enumerate(products, 1):
         ref = str(product.get('ref') or f'p{index}') if isinstance(product, dict) else f'p{index}'
-        sources = product.get('sources') or [] if isinstance(product, dict) else []
-        if not any(isinstance(source, dict) and source.get('verified') is True
-                   and str(source.get('url') or '').startswith('https://')
-                   and str(source.get('excerpt') or '').strip()
-                   for source in sources):
+        if not has_verified_excerpt(product):
             missing.append(f'{ref}: verified source excerpt absent')
     return missing
 

@@ -1,0 +1,14 @@
+{
+  "schema":"kickstart-change-contract/v1",
+  "task_id":"TASK-BU002-VERIFIED-EVIDENCE-BEFORE-REVIEW-20261215",
+  "instruction_ref":"Sentinel_f0cd1e85f4948191a2fd373b2c4e25a9",
+  "instruction":"通常のレビューに出典未確認の商品の原稿が届く原因を解消する。商品選定で検証済み根拠を必須にし、根拠のない商品名だけでWriter・CEOレビューに進めない。",
+  "implementer":"COO (manual; no new Codex invocation)",
+  "canonical_refs":[".runtime/sellemy-codex/brief.md","config/comparison-acceptance.md"],
+  "allowed_paths":["change-contracts/bu002-fresh-verified-evidence-admission-20261215.json","pipeline/comparison_acceptance.py","pipeline/fresh_review_count.py","pipeline/growth_role_business.py","pipeline/unified_article_review.py","tests/test_coo_fresh_source_admission.py","tests/test_fresh_review_count_20261205.py"],
+  "preserved_rules":["BU-002の通常新規Product候補と新規レビュー登録だけを対象。既存の承認・公開・既刊・他BU・日次枠・購入リンク・在庫確認なしの運用を維持。","出典未確認は候補外。既存の有効候補で不足なら既存の補充を1回だけ実行。その後も足りなければ未レビューの元JobをProduct工程の既存保留に置き、CEO差戻し・否認・非表示・重複登録なし。","出典を満たせば既存の商品選定・独立QAへ。実レビュー提出時にも、6商品に参照可能な検証済み出典の引用があるか再照合する。"],
+  "acceptance_tests":["tests/test_coo_fresh_source_admission.py","tests/test_fresh_review_count_20261205.py"],
+  "regression_tests":["tests/test_candidate_first_20261201.py","tests/test_product_sources.py"],
+  "verification_summary":"本番台帳読取：29件91商品は出典が空でも現行QA合格。保存済み候補では29件中24件に出典付き候補が6件以上。隔離テストで候補選別、不足時のProduct保留、QA合格の模擬入力でも登録拒否、正常稿・旧復旧フロー維持を確認。",
+  "scope_limit":"商品に適切か、終売していないかの別判定は今回未変更。変更は正式CEO承認前に本番へ昇格しない。"
+}

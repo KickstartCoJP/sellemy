@@ -212,6 +212,10 @@ def _submit_certified_writer(state):
     slug=state['slug'];rid=state['review_id']
     payload=read_artifact(slug,'payload.json');evidence=read_artifact(slug,'evidence.json')
     from qa_certification import require_certification
+    from comparison_acceptance import verified_excerpt_issues
+    if state.get('source') == 'runtime' and not state.get('published_commit'):
+        if gaps := verified_excerpt_issues(evidence):
+            raise ValueError('fresh review verified product evidence missing: ' + '; '.join(gaps))
     require_certification(read_artifact(slug,'qa-certification.json'),payload,evidence,
                           read_artifact(slug,'qa.json'),read_artifact(slug,'acceptance.json'))
     registry,root=_registry()

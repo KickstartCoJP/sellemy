@@ -36,13 +36,15 @@ def eligible_prior(product):
 
 class FreshReviewPool:
     """Reuse one query snapshot and verified candidates; relax only on shortage."""
-    def __init__(self, topic, *, search, verify, verify_unrated, dedupe, exclude=(), prior=None, checkpoint=None, saved=None):
+    def __init__(self, topic, *, search, verify, verify_unrated, dedupe, exclude=(), prior=None, checkpoint=None, saved=None,
+                 require_verified_source=False):
         self.topic = topic
         self.verify = verify
         self.verify_unrated = verify_unrated
         self.dedupe = dedupe
         self.excluded = set(exclude)
-        self.pool = [p for p in prior or [] if p['asin'] not in self.excluded and eligible_prior(p)]
+        self.require_verified_source = require_verified_source
+        self.pool = [p for p in prior or [] if p['asin'] not in self.excluded and self._eligible(p)]
         self.pool = self.dedupe(self.pool)[0][:POOL_LIMIT]
         self.checkpoint=checkpoint
         saved=saved or {}
@@ -55,6 +57,10 @@ class FreshReviewPool:
         self.queries = qs
         self.done_queries=set(saved.get('done_queries',[]))
         self.searched = len(self.done_queries)==len(self.queries)
+
+    def _eligible(self, product):
+        from comparison_acceptance import has_verified_excerpt
+        return eligible_prior(product) and (not self.require_verified_source or has_verified_excerpt(product))
 
     def supplement_shortage(self):
         # One bounded new search only after the saved raw candidates have been
@@ -120,7 +126,7 @@ class FreshReviewPool:
                     continue
                 product = self.verify(candidate,cache_only=False) if rated else self.verify_unrated(candidate)
                 self.examined.add(asin)
-                if product and eligible_prior(product) and len(self.dedupe([*self.pool,product])[0]) == len(self.pool)+1:
+                if product and self._eligible(product) and len(self.dedupe([*self.pool,product])[0]) == len(self.pool)+1:
                     self.pool.append(product)
                 self._save()
             self.trace['review_count_tiers'].append({'minimum':minimum,'added':len(self.pool)-before,

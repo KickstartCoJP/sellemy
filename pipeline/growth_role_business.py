@@ -498,13 +498,27 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
         fresh = FreshReviewPool(topic,search=discover_products,verify=_verified_product,
                                verify_unrated=_verified_unrated_product,dedupe=dedupe_content_products,
                                exclude=excluded,prior=prior,checkpoint=save_progress if durable else None,
-                               saved=progress if durable else None)
+                               saved=progress if durable else None, require_verified_source=True)
         pool,trace=fresh.fill(),fresh.trace
+        if len(pool) < 6:
+            pool = fresh.supplement_shortage()
         topic={**topic,'review_count_policy':POLICY}
     else:
         pool,trace=collect(topic,search=discover_products,verify=_verified_product,
                            dedupe=dedupe_content_products,cache_only=cache_only,exclude=excluded,prior=prior)
     probes=[{'slug':topic['slug'],'candidate_count':len(pool),'discovery':trace}]
+    if fresh is not None and len(pool) < 6:
+        from comparison_acceptance import digest
+        reason = f'Only {len(pool)} candidates have verified product-page evidence; six required before Writer'
+        detail = {'reason':reason, 'candidate_count':len(pool), 'shortage':True,
+                  'missing_verified_product_evidence':True}
+        probes[0]['grouping_block']=detail
+        if durable and replacement is None:
+            from growth_recovery import hold_fresh_grouping
+            hold_fresh_grouping(slug,detail,digest(pool))
+        error=GroupingBlocked(reason,shortage=True)
+        error.viability_probes=probes
+        raise error
     remaining=pool
     rejected_for_repair=set(excluded)
     for attempt in range(3):
