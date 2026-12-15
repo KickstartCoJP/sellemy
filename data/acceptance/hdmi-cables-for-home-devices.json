@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "57b07cd5516aa492b7dde65bd4c31b0b7397a41a499bf4500dab8d8c94bf252e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21651,
+    "member_binding_revision": 4,
+    "output_tokens": 1141,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 93,
+    "reused_product_qa": true,
+    "session_id": "01a2790b-1908-79b2-8553-99fcfb06f7fe",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "093dc6f1c1d4382a82fceae8999cbad76394a6cc84cf1ebb0bdcc84ed53dd351",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazonベーシック HDMI ケーブル ハイスピード 4K ARC対応 1.8m(タイプAオス - タイプAオス)ブラック"
+          }
+        ],
+        "reason": "掲載タイトルは「Amazonベーシック HDMI ケーブル ハイスピード 4K ARC対応 1.8m」。レビュー数471715件の候補情報があり、「人気・定番」で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Ubluker 10K 8K 4K HDMI 2.1ケーブル 2M認証、ウルトラハイスピードHDMIケーブル認証取得済み 48Gbps"
+          }
+        ],
+        "reason": "掲載タイトルは「Ubluker 10K 8K 4K HDMI 2.1ケーブル 2M認証」。レビュー数35899件の候補情報があり、「人気・定番」で紹介できる。p1とはブランドが異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_bandwidth",
+            "quote": "Sniokco 10K 8K 4K HDMI 2.1 ケーブル 2M、認証済み48Gbps超高速HDMI® ケーブル 0.01ms ナイロン編み素材"
+          }
+        ],
+        "reason": "掲載タイトルはSniokcoの2m HDMIケーブルを示し、「認証済み48Gbps」と記載する。「4K・高リフレッシュレートの接続を見据える」切り口に合う。掲載文中の応答速度や画質改善は、この審査で実証された性能として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_bandwidth",
+            "quote": "UGREEN 8K@60Hz HDMIケーブル HDMI2.1 Ultra HighSpeed 認証取得 UHD HDR eARC 1M"
+          }
+        ],
+        "reason": "掲載タイトルはUGREENの1m HDMIケーブルを示し、「8K@60Hz」「Ultra HighSpeed 認証取得」と記載する。p3とはブランドと長さが異なり、高帯域を見据える切り口で個別に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slim_cable",
+            "quote": "ケーブル長 1m、太さ(φ) 4.2mmの細線ケーブル、重さ 30.5g、17.7 x 22.8 x 8.5mmのコンパクト端子を採用。"
+          }
+        ],
+        "reason": "掲載タイトルにHanwhaの型番「UMA-HDMI10T」があり、商品説明には「太さ(φ) 4.2mmの細線ケーブル」とある。細いケーブルで配線する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slim_cable",
+            "quote": "【外形寸法(ケーブル長)】1m【ケーブルの太さ】3.7mm"
+          }
+        ],
+        "reason": "掲載タイトルにバッファローの型番「BSHD3S10BK/N」があり、商品説明には「ケーブルの太さ】3.7mm」とある。p5とはブランドと型番が異なり、細いケーブルで配線する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもHDMIケーブルで、掲載タイトルに示されたブランドや型番から互いに異なる商品として識別できる。人気・定番の2商品には多数のレビューがあり、高帯域向けの2商品には該当する掲載情報があり、細線の2商品にはケーブルの太さが明記されている。各商品を割り当てられた切り口で紹介できる。記事本文は未提出のため、本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

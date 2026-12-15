@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "57b07cd5516aa492b7dde65bd4c31b0b7397a41a499bf4500dab8d8c94bf252e",
+  "generated_at": "2026-12-15T10:03:56.119666+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c6ae1b743cf554ec126d45d7532ce38dfc83672a7533b3f56867e156e777e266",
+  "member_binding_revision": 137,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "093dc6f1c1d4382a82fceae8999cbad76394a6cc84cf1ebb0bdcc84ed53dd351",
+  "public_asset": {
+    "bytes": 114196,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c6ae1b743cf554ec126d45d7532ce38dfc83672a7533b3f56867e156e777e266",
+    "public_sha256": "fda0dedeeff979d83af76c1ae57d1e6b6e018099c34494395829808bce922e1e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T18-35-53-01a2790e-f61b-7ae2-b209-2968d98a9a02.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 67,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T10:03:56.121254+00:00",
+  "summary": "A hand aligns an HDMI plug with a device beside a television, with the cable route visible. Verified PNG, 1536x1024.",
+  "thread_id": "01a2790e-f61b-7ae2-b209-2968d98a9a02",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 156382,
+    "input_tokens": 162525,
+    "output_tokens": 725,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 163250,
+    "uncached_input_tokens": 6143
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home media connection",
+  "visual_qa": {
+    "image_sha256": "c6ae1b743cf554ec126d45d7532ce38dfc83672a7533b3f56867e156e777e266",
+    "model": "gpt-6-sol",
+    "reason": "HDMIケーブルの端子を機器のポートに差し込む場面で、手や機器に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
