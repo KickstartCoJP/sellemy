@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "20a12d60a6fe6595fbd227f868c98b9e52512c0203a20d7ea1098ab7a15d6218",
+  "generated_at": "2026-12-15T16:38:34.799831+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "df44e67c9cb27cd236241e3663b8d8eddc80f34eb9a995e7b2f8b5d53044d08a",
+  "member_binding_revision": 138,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "98665c0110bb73ffdb1a4c2c0333e6834503e239aace0a91c25e70d44db5203e",
+  "public_asset": {
+    "bytes": 94644,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "df44e67c9cb27cd236241e3663b8d8eddc80f34eb9a995e7b2f8b5d53044d08a",
+    "public_sha256": "28fff91be660a0f4cb630d30f3e19b60db68e940b91882940d0e5698512f3082",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 66.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T21-34-24-01a279b2-62fd-7e32-a6ff-76c76a69f87c.jsonl",
+      "used_percent": 34.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 66.0,
+    "roll": 95,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T16:38:34.801053+00:00",
+  "summary": "窓辺に室内用テレビアンテナを置き、テレビまでの配線を確かめる一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a279b2-62fd-7e32-a6ff-76c76a69f87c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 135941,
+    "input_tokens": 140228,
+    "output_tokens": 812,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 141040,
+    "uncached_input_tokens": 4287
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "df44e67c9cb27cd236241e3663b8d8eddc80f34eb9a995e7b2f8b5d53044d08a",
+    "model": "gpt-6-sol",
+    "reason": "窓際に室内用アンテナを設置する場面が写っており、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
