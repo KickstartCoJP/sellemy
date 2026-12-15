@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b19f3bef485132e3eff938e1e2a3b92f1c642ba0e4c11226845e61046bb1f255",
+  "generated_at": "2026-12-15T03:24:13.312651+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fcc458e443f0d3002798ad6e1e5f1416395f7138380e30df8389bbc59440324c",
+  "member_binding_revision": 131,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "415e04a485ae9346feaf5daeb24475e2bbfbd96d939d090b4b5ee8179402e295",
+  "public_asset": {
+    "bytes": 102942,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "fcc458e443f0d3002798ad6e1e5f1416395f7138380e30df8389bbc59440324c",
+    "public_sha256": "1adf41a4d2a963cdd38301c2a180a0e611aa4929fc4fee4a633ecfd133b83495",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T11-53-14-01a2779e-5150-7fd3-9a2e-dc9e4ac7ba4b.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 46,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T03:24:13.314412+00:00",
+  "summary": "鏡を見ながら電動シェーバーを眉の輪郭に当てる場面を描いた。保存されたPNGの存在と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2779e-5150-7fd3-9a2e-dc9e4ac7ba4b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 157199,
+    "input_tokens": 163221,
+    "output_tokens": 708,
+    "reasoning_output_tokens": 26,
+    "total_tokens": 163929,
+    "uncached_input_tokens": 6022
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "eyebrow grooming vanity",
+  "visual_qa": {
+    "image_sha256": "fcc458e443f0d3002798ad6e1e5f1416395f7138380e30df8389bbc59440324c",
+    "model": "gpt-6-sol",
+    "reason": "眉まわりに電動シェーバーを当てている場面で、手指や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
