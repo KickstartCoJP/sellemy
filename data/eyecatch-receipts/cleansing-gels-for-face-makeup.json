@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "42a872797d524cef64fb320e8199bbe3f300d32b8b3bfac014369090d9595391",
+  "generated_at": "2026-12-15T09:37:34.172863+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "befaeb3d92b901ae78577a2791a91d6267f5392c11b1dcc0ae2b7279d6ed5672",
+  "member_binding_revision": 137,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7b7e7cd623fb136f112b750afcb299fdbb121ef679d58d8c0dc64c056284ffdf",
+  "public_asset": {
+    "bytes": 73284,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "befaeb3d92b901ae78577a2791a91d6267f5392c11b1dcc0ae2b7279d6ed5672",
+    "public_sha256": "548c0881ef4fdd120c0f1ba03fc01c7f4510235d4574f10919c353203f8616de",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T17-36-06-01a278d8-3825-7f82-8b04-131726ba001b.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 29,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T09:37:34.174245+00:00",
+  "summary": "A hand dispenses cleansing gel beside a sink and makeup-stained cotton pad. Verified PNG, 1536x1024.",
+  "thread_id": "01a2790e-f61b-7ae2-b209-2968d98a9a02",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 76248,
+    "input_tokens": 83470,
+    "output_tokens": 1360,
+    "reasoning_output_tokens": 224,
+    "total_tokens": 84830,
+    "uncached_input_tokens": 7222
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "befaeb3d92b901ae78577a2791a91d6267f5392c11b1dcc0ae2b7279d6ed5672",
+    "model": "gpt-6-sol",
+    "reason": "クレンジングジェルを手に取る場面で、手指や容器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
