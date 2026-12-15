@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "73e74047bebd3c4072285b88f6e5037687a706f9c50e6f4726d3dbafea5c5722",
+  "metadata": {
+    "eval_count": 1087,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 10177,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "f9c601b893b42ae7a85894d66e29922b015ed9ec79763eaf8db555916d2a9ef5",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Reusable Cotton Pads (20 Pack). Bamboo cotton make-up removal pads. 20 reusable make-up remover pads, a storage container and washable laundry bag."
+          }
+        ],
+        "reason": "Greenzla (B07T8BVYGS) is a distinct 20-pack set with a storage container and laundry bag, fitting the 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "15 Natural & Organic Double Layered Face Pads with Laundry Bag; Bamboo Wipes for Facial Cleansing. BAMBOO VELOUR 12枚・BAMBOO TERRY 3枚"
+          }
+        ],
+        "reason": "ODOXIA (B07SRXVJGW) is a distinct 15-pack set featuring two types of pads (velour and terry) with a laundry bag, fitting the 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "twenty_pad_sets",
+            "quote": "素材:オーガニックバンブーコットン100%...同種の柔らかい竹綿パッド20枚とコットンランドリーバッグ1個"
+          }
+        ],
+        "reason": "Minasuki (B08HJ6CWKN) is a distinct 20-pack of single-material bamboo cotton pads with a laundry bag, fitting the 'twenty_pad_sets' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "twenty_pad_sets",
+            "quote": "ブラックバンブーコットン10個、ダークグレーバンブーチャコール10個...材質と構造は2種類で、単なる色違いではない"
+          }
+        ],
+        "reason": "Sopurrrdy (B0975R3MX7) is a distinct 20-pack set containing two different materials (black bamboo cotton and dark grey bamboo charcoal), fitting the 'twenty_pad_sets' axis. It is not a duplicate of p3 due to material composition differences.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "care_accessory_sets",
+            "quote": "フェイスメイク用の再利用可能なトナーパッド16個、巾着メッシュバッグ1個、蓋付きの竹製ボックス1個が含まれます"
+          }
+        ],
+        "reason": "Glamlily (B08GPRHD5P) is a distinct 16-pack set including a bamboo holder and mesh bag, fitting the 'care_accessory_sets' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "care_accessory_sets",
+            "quote": "SISI サステナブルコットン 2枚入...ユニット数 2個"
+          }
+        ],
+        "reason": "SISI (B0DKMVBZY1) is a distinct 2-pack set for trial/small quantity use, fitting the 'care_accessory_sets' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products (p1-p6) are distinct items with verified identities based on ASIN, brand, and specific product features (e.g., pad count, material composition, included accessories). They correctly map to the three editorial axes: 'popular' (p1, p2), 'twenty_pad_sets' (p3, p4), and 'care_accessory_sets' (p5, p6). The potential duplicate concern between p3 and p4 is resolved by evidence showing distinct material compositions (single bamboo cotton vs. mixed bamboo/charcoal) and different manufacturers. No accessories or refills are incorrectly included as main products.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

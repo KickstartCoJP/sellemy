@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "73e74047bebd3c4072285b88f6e5037687a706f9c50e6f4726d3dbafea5c5722",
+  "generated_at": "2026-12-15T05:42:54.746412+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "63551a89b53d0caa6b60ee9d2bb9de79a0c7d70298578753e7740b156831c718",
+  "member_binding_revision": 134,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f9c601b893b42ae7a85894d66e29922b015ed9ec79763eaf8db555916d2a9ef5",
+  "public_asset": {
+    "bytes": 154004,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "63551a89b53d0caa6b60ee9d2bb9de79a0c7d70298578753e7740b156831c718",
+    "public_sha256": "f125fdce084bd6a52de1e80d0b071ac76afb0688aea17f43fcfda6d03fbd03c1",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T14-33-47-01a27831-51b0-7fd1-bc35-16ac20c3c39c.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T05:42:54.748208+00:00",
+  "summary": "Verified 1536x1024 PNG showing a reusable cotton pad in use beside a vanity, with storage and a wash pouch.",
+  "thread_id": "01a27831-51b0-7fd1-bc35-16ac20c3c39c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64577,
+    "input_tokens": 70527,
+    "output_tokens": 593,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 71120,
+    "uncached_input_tokens": 5950
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined_vanity",
+  "visual_qa": {
+    "image_sha256": "63551a89b53d0caa6b60ee9d2bb9de79a0c7d70298578753e7740b156831c718",
+    "model": "gpt-6-sol",
+    "reason": "A woman is using a cotton pad on her face, with additional pads beside the sink. No clear anatomical or object defects are visible.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
