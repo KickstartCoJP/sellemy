@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e532eaf76b2c16a570f5ab4ee3ba4b81c067e5ab61142f56888bbcc0fd3f2d70",
+  "generated_at": "2026-12-15T06:32:42.490934+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ae8a4434ed3bb71ddc8ca265aa316e8dbef050bd076fbf7b29102621eec86059",
+  "member_binding_revision": 135,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7dd6a2d1a906615af0c2dd786459360df24704145ca65d28230401c1a717012c",
+  "public_asset": {
+    "bytes": 107334,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ae8a4434ed3bb71ddc8ca265aa316e8dbef050bd076fbf7b29102621eec86059",
+    "public_sha256": "2d19432f15828b399a668f647992a08651514eec734faa656fbc2920c0f69317",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T15-18-08-01a27859-e771-7ab2-87eb-edb4baa7e254.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 65,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T06:32:42.492130+00:00",
+  "summary": "A single digital thermo-hygrometer being positioned for easy reading in a living room. Verified PNG, 1536x1024.",
+  "thread_id": "01a27859-e771-7ab2-87eb-edb4baa7e254",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59493,
+    "input_tokens": 65562,
+    "output_tokens": 663,
+    "reasoning_output_tokens": 32,
+    "total_tokens": 66225,
+    "uncached_input_tokens": 6069
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern home editorial",
+  "visual_qa": {
+    "image_sha256": "ae8a4434ed3bb71ddc8ca265aa316e8dbef050bd076fbf7b29102621eec86059",
+    "model": "gpt-6-sol",
+    "reason": "デジタル温湿度計が室内に置かれており、手や物の形にも明らかな視覚的欠陥はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

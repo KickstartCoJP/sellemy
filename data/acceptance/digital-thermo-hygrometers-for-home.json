@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e532eaf76b2c16a570f5ab4ee3ba4b81c067e5ab61142f56888bbcc0fd3f2d70",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21485,
+    "member_binding_revision": 4,
+    "output_tokens": 1071,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 179,
+    "reused_product_qa": true,
+    "session_id": "01a2785e-3746-7500-9f6f-44c3921bcfb9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3a59bd64f61457cbdde829a0ff9c83712b86262052c313f4512ad11e950f82fb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「TempPro 温湿度計 デジタル温度計 湿度計」と「顔マーク」「3WAY設置」から、家庭向け温湿度計として識別でき、定番商品を探す読者に機能を紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「SwitchBot Digital Thermometer/Hygrometer」と、アプリでの温湿度確認に関する記述から、p1とは異なる温湿度計として識別できる。家庭での温湿度確認という主題に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clock_display",
+            "quote": "タニタ 温湿度計 時計 温度 湿度 デジタル 卓上 マグネット ライトブルー TT-585 BL"
+          }
+        ],
+        "reason": "掲載商品名に「タニタ 温湿度計 時計 温度 湿度 デジタル」および「TT-585 BL」とあり、時刻も確認できる温湿度計として識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clock_display",
+            "quote": "◆カレンダー表示・時計機能付き"
+          }
+        ],
+        "reason": "掲載情報の「TEM-210B-W 08-1446」と「カレンダー表示・時計機能付き」から、p3とは異なる時刻表示付き温湿度計として識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "max_min_display",
+            "quote": "HATUSOKU Digital Thermometer/Hygrometer, Maximum Minimum Temperature and Humidity Display, Thermometer, Hygrometer, Room Thermometer, Palm Size, Stand, Hanging, Magnet ON03"
+          }
+        ],
+        "reason": "掲載商品名に「HATUSOKU Digital Thermometer/Hygrometer, Maximum Minimum Temperature and Humidity Display」と「ON03」があり、最高・最低温湿度を確認する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "max_min_display",
+            "quote": "BaldrTherm ソーラー式 デジタル温湿度計 高精度 二重電源 大画面 見やすい 最高最低記録 快適度表示 2WAY 設置 コンパクト 冬の体調管理 インフルエンザ対策 ペット 観葉植物 リビング オフィス 車内 ホワイト B0590TH-v6 (1, シンプル)"
+          }
+        ],
+        "reason": "掲載情報の「BaldrTherm ソーラー式 デジタル温湿度計」「最高最低記録」「B0590TH-v6」から、p5とは異なる温湿度計として識別でき、最高・最低値を確認する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも家庭向けデジタル温湿度計で、提示された商品名と掲載情報から互いに異なる商品として識別できる。各商品は割り当てられた紹介切り口に適合し、事実に基づく簡潔な紹介が可能。記事本文がないため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
