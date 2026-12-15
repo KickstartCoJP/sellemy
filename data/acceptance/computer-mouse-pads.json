@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8c21281a4da737518091a3caaa996ab031428f6872851ec68b86ef2e39ec9bf2",
+  "metadata": {
+    "eval_count": 705,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7614,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "5ff9102610b64a0f17a2bd8d63e789ec531435f60c9d8db35241416e9334e8f4",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SteelSeries QcK mini is a distinct small-sized gaming mouse pad (25x21cm) fitting the 'popular' axis. Verified by marketplace listing and brand specs.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Elecom MP-113BK is a distinct standard mouse pad (15x18cm) fitting the 'popular' axis. Verified by marketplace and manufacturer official site.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon Basics Mouse Pad with Gel Handrest is a distinct integrated wrist rest type fitting the 'integrated_wrist_rest' axis. Verified by marketplace listing.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Elecom MP-ACF001WBK is a distinct wide integrated wrist rest type fitting the 'integrated_wrist_rest' axis. Verified by marketplace listing with specific feature details.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Logicool G G640 is a distinct large surface gaming mouse pad fitting the 'larger_surface' axis. Verified by marketplace listing.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Senetem XL Mouse Pad is a distinct extra-large desk mat fitting the 'larger_surface' axis. Verified by marketplace listing.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'computer-mouse-pads'. Each product fits its assigned discovery axis (popular, integrated_wrist_rest, larger_surface) based on verified listing titles and specifications. No duplicates, accessories-only items, or category mismatches were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
