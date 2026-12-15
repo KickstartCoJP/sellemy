@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "dd1add447ac178f529bccb439d2d3aaef2350e8f0e0e82ea721a021900bbc885",
+  "metadata": {
+    "eval_count": 694,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7998,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "a6bde2ff66cf4c2f2bd72e97b1de87684618fb4e8c0e7ae21202d21c8874d77a",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SALONIA SL-004SGO is a verified straight iron (24mm) fitting the 'popular' axis. Distinct from other items by function and model.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Create C73312 is a verified curling iron (38mm) fitting the 'popular' axis. Distinct from other items by function and model.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SALONIA SL-008BE is a verified curling iron (25mm) fitting the 'curl' axis. Distinct from p1 by function and model.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Create J7206 is a verified curling iron (19mm) fitting the 'curl' axis. Distinct from p2 by size and model.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SALONIA SL-002AW is a verified 2-way iron (32mm) fitting the 'straight_curl_2way' axis. Distinct from p1 and p3 by function.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Vidal Sassoon VSI-3250/KJ is a verified 2-way iron (32mm) fitting the 'straight_curl_2way' axis. Distinct from p5 by brand and model.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items with verified identities (ASIN, Brand, Model Number) fitting their assigned comparison axes. No duplicates or irrelevant categories detected.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
