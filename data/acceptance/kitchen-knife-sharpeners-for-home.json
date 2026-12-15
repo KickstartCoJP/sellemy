@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "23be479d811cc16c127e90cce6608dc81c697f3b7fd39b8234e3aead215f145e",
+  "metadata": {
+    "eval_count": 804,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7871,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "9fd03485590f250e2c99984fc24d612ce24ee1e814ff8a280058464a8a2dc1fc",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Kyocera RS-20BK(N) is a verified manual roll sharpener with fine ceramic stones, explicitly designed for metal double-edged knives. It fits the 'popular' axis as a standard, widely recognized household tool.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Shimomura Kogyo Verdant VDS-01 is a verified Japanese-made double sharpener with rough and fine stages using molybdenum vanadium steel. It fits the 'popular' axis as a high-quality domestic option.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SHARPAL 119N is a verified stick-type diamond sharpener with 1200 grit. It fits the 'stick_type' axis as a dedicated rod-style tool for fine sharpening.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "KAI AP0540 is a verified stick-type diamond sharpener. It fits the 'stick_type' axis as another distinct rod-style option from a major kitchenware brand.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "KAI Sekisunroku AP0308 is a verified 3-stage sharpener combining diamond and ceramic stones. It fits the 'multiple_stages' axis as it explicitly covers rough, medium, and finishing steps.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Kataoka Seisakujyo Brieto M151 is a verified water-based 3-stage sharpener with specific grit specifications (PWA#100, #180, #400). It fits the 'multiple_stages' axis as a distinct wet-sharpening system.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'kitchen-knife-sharpeners-for-home'. Each product fits its assigned discovery axis (popular, stick_type, multiple_stages) based on verified listing titles and manufacturer/retailer sources. No duplicates, accessories, or irrelevant categories were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
