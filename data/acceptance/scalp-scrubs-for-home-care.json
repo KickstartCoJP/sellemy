@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1d672142f442d0819427f14e6ecc17d41d050dac820662464519958d1f90be19",
+  "metadata": {
+    "eval_count": 736,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6946,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "1e1f25577aff679b5c023d92b41cf45772c1136c0eac8ecefa5a1aceb51853bb",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AROMATICA Rosemary Scalp Scrub is a distinct scalp scrub. Verified as 'popular' via award mention in title and high review count (2033). Source confirms identity and key features (salt cleansing, vegan).",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "UU:ON Head Scrub is a distinct scalp scrub. Verified as 'popular' via listing title and brand presence. Source confirms identity (White Tea scent, Mannan scrub) and volume.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "hiritu Scalp & Body Scrub is a distinct item. Verified as 'scalp_body' via manufacturer source explicitly stating 'Scalp & Body' usage and Pear & Musk scent.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SAN. Head Scrub is a distinct item. Verified as 'scalp_body' via retailer source explicitly stating 'Head & Body 2WAY' and Pretty Floral scent.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SABON Head Scrub is a distinct item. Verified as 'mint_scent' via manufacturer source explicitly stating 'Refreshing Mint' and mint oil inclusion.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "MUJI Plant Fermentation Fluid Head Scrub is a distinct item. Verified as 'mint_scent' via marketplace listing explicitly stating 'Mint Scent' and product type.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'scalp-scrubs-for-home-care' topic. Each product fits its assigned discovery axis (popular, scalp_body, mint_scent) based on verified listing titles and source excerpts. No duplicates, accessories, or irrelevant categories were detected. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

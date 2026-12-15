@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1d672142f442d0819427f14e6ecc17d41d050dac820662464519958d1f90be19",
+  "generated_at": "2026-12-15T07:23:37.292587+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0922975bd538ef6631cc3d2596343e7fd9f48ea8cd4ba9125bd53d5f7ae4c74d",
+  "member_binding_revision": 135,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1e1f25577aff679b5c023d92b41cf45772c1136c0eac8ecefa5a1aceb51853bb",
+  "public_asset": {
+    "bytes": 142844,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0922975bd538ef6631cc3d2596343e7fd9f48ea8cd4ba9125bd53d5f7ae4c74d",
+    "public_sha256": "2a813eafd3f9a72bb63e305816b800055c8b0b4b6b51e615d2e3db4e56f0e094",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T15-18-08-01a27859-e771-7ab2-87eb-edb4baa7e254.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 59,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T07:23:37.294464+00:00",
+  "summary": "Scalp scrub being applied along a hair part in a home bathroom. Verified PNG, 1536x1024.",
+  "thread_id": "01a27859-e771-7ab2-87eb-edb4baa7e254",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 114075,
+    "input_tokens": 120187,
+    "output_tokens": 667,
+    "reasoning_output_tokens": 14,
+    "total_tokens": 120854,
+    "uncached_input_tokens": 6112
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home bathroom skincare editorial",
+  "visual_qa": {
+    "image_sha256": "0922975bd538ef6631cc3d2596343e7fd9f48ea8cd4ba9125bd53d5f7ae4c74d",
+    "model": "gpt-6-sol",
+    "reason": "頭皮にスクラブを塗る様子が自然に描かれており、手指や腕に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
