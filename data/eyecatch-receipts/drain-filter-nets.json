@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f764f177c3445a67b73c09b0e39857ac3dc619148f64bf223cffe8ebc64ec55d",
+  "generated_at": "2026-12-15T18:57:06.295641+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d0b5c19fea33f5c07580c2e4ae6e60419adb1f456a1bdb3c624d89f4a68279a0",
+  "member_binding_revision": 139,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5e6b913d5961268023e30d611e8be2e898fa05a835cf1578d30fde2ca4aceaf9",
+  "public_asset": {
+    "bytes": 138434,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d0b5c19fea33f5c07580c2e4ae6e60419adb1f456a1bdb3c624d89f4a68279a0",
+    "public_sha256": "7f92fa646cfb5c117b0360a5492271a40d618e13002e617bf4947f37b1ec0c18",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T02-11-15-01a27aaf-dd49-7da0-90a2-62489e6f9713.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T18:57:06.296913+00:00",
+  "summary": "キッチンのごみ受けに排水口ネットを取り付ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a27aaf-dd49-7da0-90a2-62489e6f9713",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 104984,
+    "input_tokens": 111139,
+    "output_tokens": 816,
+    "reasoning_output_tokens": 14,
+    "total_tokens": 111955,
+    "uncached_input_tokens": 6155
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen sink preparation scene",
+  "visual_qa": {
+    "image_sha256": "d0b5c19fea33f5c07580c2e4ae6e60419adb1f456a1bdb3c624d89f4a68279a0",
+    "model": "gpt-6-sol",
+    "reason": "キッチンの排水口付近でネットを取り付ける場面が写っており、手や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
