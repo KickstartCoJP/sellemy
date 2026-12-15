@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "41a4a15994bf04efb215d1f91a0009d76589bbd3b4f4601c2e203677df77adce",
+  "generated_at": "2026-12-15T00:12:51.428813+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "44a49ea7fc5869546fcb030d0d60c092e165b821d859c1e75c9114e1b5e5dfbf",
+  "member_binding_revision": 129,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3d264fb175bd5b9deba92d8a0fdb6d4a1151699b2112ed632e1babffa4871f05",
+  "public_asset": {
+    "bytes": 97946,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "44a49ea7fc5869546fcb030d0d60c092e165b821d859c1e75c9114e1b5e5dfbf",
+    "public_sha256": "4ed33d44c7316b34c17862a02ea8bf5ae8f64457c24919c05019f2afbb8587f2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T08-42-33-01a276ef-be4b-7250-af6b-260c69e9dfbe.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T00:12:51.430139+00:00",
+  "summary": "鏡の前でピンク系リップグロスを塗る場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a276ef-be4b-7250-af6b-260c69e9dfbe",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 130048,
+    "input_tokens": 135893,
+    "output_tokens": 698,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 136591,
+    "uncached_input_tokens": 5845
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "44a49ea7fc5869546fcb030d0d60c092e165b821d859c1e75c9114e1b5e5dfbf",
+    "model": "gpt-6-sol",
+    "reason": "リップグロスを塗る場面で、手指や鏡の映り込みに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
