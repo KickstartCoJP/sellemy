@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f5ad91fa6470886547ce1fbcbfd438b5cf3c8a790aedb8fb6566104596100d18",
+  "metadata": {
+    "eval_count": 748,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8113,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "eb05cc9a2fbc415a446aea621c28f7492b1f15876ef9e589d3aaddcb3abee3b6",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic DS-FP600-W is a distinct compact ceramic heater. Manufacturer specs confirm power (600/590W) and dimensions.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Yamazen HF-J123(W) is a distinct standard ceramic heater. Manufacturer manual confirms power (1200/1100W) and dimensions.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "IRIS OHYAMA PCH-125D-W is a distinct motion-sensor heater. Manufacturer specs confirm sensor function and power (1200W).",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "IRIS OHYAMA JCH-M082T is a distinct motion-sensor heater with different capacity (760/710W) and features compared to p3.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic DS-FKX1206-H is a distinct humidifying heater. Manufacturer specs confirm tank capacity (2.8L) and power.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SHARP HX-TK12-W is a distinct humidifying heater. Manufacturer manual confirms tank capacity (3.1L) and dual operation.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products (p1-p6) are distinct ceramic fan heaters appropriate for the topic 'ceramic-fan-heaters-for-home'. They correctly map to the three discovery axes: 'popular' (p1, p2), 'motion_sensor' (p3, p4), and 'humidifying' (p5, p6). No duplicates were found; p3 and p4 are distinct models with different capacities and features despite both having motion sensors. Evidence sources (manufacturer manuals/specs) sufficiently support the product identities and key claims.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
