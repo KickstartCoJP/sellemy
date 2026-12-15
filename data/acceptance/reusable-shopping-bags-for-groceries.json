@@ -1,0 +1,93 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3e1b0eb5fc44823cfbe8ad1f2a65c7d07292e03b950c81da54fc8677d01d1494",
+  "metadata": {
+    "eval_count": 923,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7014,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "2894ec46507aea97d07624d320ef0cc5f0429d244ed6b0f87c16d723948d7508",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "DEAN & DELUCA is a well-known brand (popular axis). Verified by Amazon listing and manufacturer page with specific dimensions (43x37x14cm).",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "BOSSBUNNY is a distinct brand with specific features (insulated, water repellent) fitting the popular axis. Verified by Amazon listing.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_shopping_load",
+            "quote": "サイズ 約415×340mm（持ち手含まず）、たたみ時 約90×140mm。耐荷重 約20kg。"
+          }
+        ],
+        "reason": "Regile 2 L-size is explicitly a large capacity bag (20kg load, 415x340mm) fitting the 'large_shopping_load' axis. Verified by manufacturer specs.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_shopping_load",
+            "quote": "[Cosylive] エコバッグ 防水 折畳み 人気 大容量25L"
+          }
+        ],
+        "reason": "Cosylive bag is marketed as 'Large Capacity 25L' fitting the 'large_shopping_load' axis. Verified by Amazon listing title.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_carry",
+            "quote": "本体 約290×360mm、容量 約14L。ゴムバンドでコンパクトにまとめられる。"
+          }
+        ],
+        "reason": "Kururito Daily Bag is a compact bag (14L, folds with rubber band) fitting the 'compact_carry' axis. Verified by manufacturer specs.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_carry",
+            "quote": "キャプテンスタッグ(CAPTAIN STAG) エコバッグ 買い物バッグ コンパクトエコバッグ ブランシュ"
+          }
+        ],
+        "reason": "Captain Stag Blanche is a compact eco bag fitting the 'compact_carry' axis. Verified by Amazon listing and manufacturer series specs.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'reusable shopping bags'. Each product fits its assigned discovery axis (popular, large_shopping_load, compact_carry) based on verified listing titles and manufacturer specifications. No duplicates, accessories, or irrelevant categories were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
