@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "647d52e4ba073f2b25898125d3020b8e1d9341fa40b43d7e9fe34acda95f8c62",
+  "generated_at": "2026-12-15T03:38:05.416070+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d6030b1401084c126943c25bdc92e5aef0f22d3dda34e714809e94dff3d4334d",
+  "member_binding_revision": 132,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8205a577e8ce069af4faee91bfdc64ce61870d43ba1c825b91938acfc374f190",
+  "public_asset": {
+    "bytes": 112838,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d6030b1401084c126943c25bdc92e5aef0f22d3dda34e714809e94dff3d4334d",
+    "public_sha256": "aeda096ed6d3153a0c5e6ea58db43ef070e122aef4d6e69cfd0b6d6690fb1146",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T12-26-25-01a277bc-b5b9-74c3-ac2a-bfd9418d2497.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T03:38:05.419945+00:00",
+  "summary": "洗濯機から物干し場へ、洗った衣類をかごで運ぶ家庭の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a277bc-b5b9-74c3-ac2a-bfd9418d2497",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59620,
+    "input_tokens": 65672,
+    "output_tokens": 623,
+    "reasoning_output_tokens": 12,
+    "total_tokens": 66295,
+    "uncached_input_tokens": 6052
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lifestyle Scene",
+  "visual_qa": {
+    "image_sha256": "d6030b1401084c126943c25bdc92e5aef0f22d3dda34e714809e94dff3d4334d",
+    "model": "gpt-6-sol",
+    "reason": "洗濯かごに入れた衣類を、洗濯機から物干しへ運ぶ場面が自然に描かれている。手足やかごに明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
