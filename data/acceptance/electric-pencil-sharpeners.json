@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "71e4d05a8a60d662f354f488e43cf7e9c7ebc24f6ffd510978553db5db7c8af5",
+  "metadata": {
+    "eval_count": 1033,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7458,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "9502df50365f5fca637d56f4227478be976ce7df922bb4dfe1a98172cc8042fa",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "電動シャープナー A-05N ブラック 商品コード043723。交流100Vで、削り上がると空回りする。"
+          }
+        ],
+        "reason": "Verified as a distinct popular model (Debika A-05N) with specific features like auto-stop and waste case capacity confirmed by manufacturer source.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "電池でも使えるのでどこでも削れるトイ感覚の電動鉛筆削り。ムダ削り防止機能つき。安全オートストップ機能つき。"
+          }
+        ],
+        "reason": "Verified as a distinct popular model (Nakabayashi DPS-311KB) with battery operation and safety features confirmed by marketplace listing.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "automatic_feed",
+            "quote": "品番FS-760。USBの差込口をMicro-BからType-Cへ順次変更。出荷時期と色で切替が異なる。"
+          }
+        ],
+        "reason": "Verified as a distinct automatic feed model (Plus SASITEMI FS-760) with top-loading mechanism confirmed by manufacturer notice.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "automatic_feed",
+            "quote": "【小学生でも使いやすい全自動式】鉛筆をまっすぐ差し込んで軽く回すと、自動送りで削り始めます。削り終わると鉛筆が自動で戻ります。"
+          }
+        ],
+        "reason": "Verified as a distinct automatic feed model (TOKAIZ Lite LEK-J01) with auto-feed and auto-return features confirmed by marketplace listing.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "colored_pencils",
+            "quote": "VA5 Black; for No.2 pencils and colored pencils; dual power options USB or AA batteries."
+          }
+        ],
+        "reason": "Verified as a distinct colored pencil compatible model (Deli VA5) with specific support for colored pencils confirmed by manufacturer source.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "colored_pencils",
+            "quote": "EPS600B。使用電源AC100V 50/60Hz。外径8mmまでの木製鉛筆。色鉛筆用の差込口あり。"
+          }
+        ],
+        "reason": "Verified as a distinct colored pencil compatible model (Asuka DUO EPS600B) with dedicated colored pencil slot confirmed by manufacturer source.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct electric pencil sharpeners appropriate for the topic. Each product fits its assigned comparison axis (popular, automatic_feed, colored_pencils) based on verified listing titles and manufacturer specifications. No duplicates, accessories, or unrelated items were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
