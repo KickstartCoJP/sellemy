@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6cb385d68fce04c7863acb00782fdbb582a5d6b111b106f36281de2eed74545c",
+  "generated_at": "2026-12-15T15:09:15.478349+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "eb57ed5fade5060a6213122a5523abd109266906a033e2ef1b7955b72b0e5089",
+  "member_binding_revision": 138,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f3fb7763984f52e7fc536994e1b7efe823116d98f591ab951e2837a26d13fe75",
+  "public_asset": {
+    "bytes": 139294,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "eb57ed5fade5060a6213122a5523abd109266906a033e2ef1b7955b72b0e5089",
+    "public_sha256": "5466ed20bdcc028f162eabf4ac14fad9e55789a88c6c1f368859e41d17e6294a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T21-34-24-01a279b2-62fd-7e32-a6ff-76c76a69f87c.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 3,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T15:09:15.479742+00:00",
+  "summary": "家庭のキッチンで器に食品用ラップをかける一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a279b2-62fd-7e32-a6ff-76c76a69f87c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 85118,
+    "input_tokens": 89515,
+    "output_tokens": 775,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 90290,
+    "uncached_input_tokens": 4397
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "eb57ed5fade5060a6213122a5523abd109266906a033e2ef1b7955b72b0e5089",
+    "model": "gpt-6-sol",
+    "reason": "食品用ラップを料理の入った器にかけており、手や物の形に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
