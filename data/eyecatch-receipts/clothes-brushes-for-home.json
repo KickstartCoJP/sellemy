@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9a2213f508b272a73e4e16a364a0a62e0f37c71b9eec4377a15dea13b534fcf0",
+  "generated_at": "2026-12-15T09:52:32.246743+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b7588cb537f336efb77536282debd45f1887ef1eb553098bba1b79d723dc5c8e",
+  "member_binding_revision": 137,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fd25058429c49bd8a2cf9de9ef63f0e9895e4975bb661e8d37f98684a0cac89e",
+  "public_asset": {
+    "bytes": 128898,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b7588cb537f336efb77536282debd45f1887ef1eb553098bba1b79d723dc5c8e",
+    "public_sha256": "2c776cb0599e06d46338c294e41a97673ca96ebb37991b914f904f6f97c15f36",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T18-35-53-01a2790e-f61b-7ae2-b209-2968d98a9a02.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 83,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T09:52:32.248165+00:00",
+  "summary": "A clothes brush touches lint on a hanging navy jacket, with its bristles and handle visible. Verified PNG, 1536x1024.",
+  "thread_id": "01a2790e-f61b-7ae2-b209-2968d98a9a02",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 137979,
+    "input_tokens": 144122,
+    "output_tokens": 725,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 144847,
+    "uncached_input_tokens": 6143
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "wardrobe garment care",
+  "visual_qa": {
+    "image_sha256": "b7588cb537f336efb77536282debd45f1887ef1eb553098bba1b79d723dc5c8e",
+    "model": "gpt-6-sol",
+    "reason": "衣類のほこりをブラシで払う場面が写っており、手指やブラシに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
