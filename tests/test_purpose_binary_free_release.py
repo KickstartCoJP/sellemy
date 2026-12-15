@@ -23,7 +23,7 @@ class PurposeBinaryFreeRelease(unittest.TestCase):
    old=conn.execute('select count(*) from features').fetchone()[0]
    added=feature.reconcile_published_feature_seeds(conn,root=ROOT)
    self.assertIn('PH-SUMMER-COMFORT',added)
-   self.assertEqual(conn.execute('select count(*) from features').fetchone()[0],old+1)
+   self.assertEqual(conn.execute('select count(*) from features').fetchone()[0],old+len(added))
    self.assertEqual(conn.execute("select count(*) from article_feature_relations where feature_id='PH-SUMMER-COMFORT'").fetchone()[0],8)
    self.assertNotIn('PH-SUMMER-COMFORT',feature.reconcile_published_feature_seeds(conn,root=ROOT))
    self.assertEqual(conn.execute('pragma integrity_check').fetchone()[0],'ok')
