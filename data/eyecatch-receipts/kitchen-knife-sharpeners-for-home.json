@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "23be479d811cc16c127e90cce6608dc81c697f3b7fd39b8234e3aead215f145e",
+  "generated_at": "2026-12-15T05:30:35.626682+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "45cd701c1c4d97fcf22c52500b43847d5397562c048d77a166b22bc7f7ab4cf1",
+  "member_binding_revision": 133,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9fd03485590f250e2c99984fc24d612ce24ee1e814ff8a280058464a8a2dc1fc",
+  "public_asset": {
+    "bytes": 129196,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "45cd701c1c4d97fcf22c52500b43847d5397562c048d77a166b22bc7f7ab4cf1",
+    "public_sha256": "42063346eab239829c8bb1b209832cc995372c95279ca46d52077def03bbb1e8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T13-16-49-01a277ea-d8dd-7cf2-9cdf-1a9e981b2304.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 70,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T05:30:35.628326+00:00",
+  "summary": "家庭のキッチンで包丁の刃を溝型研ぎ器に当てる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a277ea-d8dd-7cf2-9cdf-1a9e981b2304",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 155170,
+    "input_tokens": 161426,
+    "output_tokens": 804,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 162230,
+    "uncached_input_tokens": 6256
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen detail editorial",
+  "visual_qa": {
+    "image_sha256": "45cd701c1c4d97fcf22c52500b43847d5397562c048d77a166b22bc7f7ab4cf1",
+    "model": "gpt-6-sol",
+    "reason": "包丁を溝型研ぎ器で研ぐ場面が写っており、手指や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
