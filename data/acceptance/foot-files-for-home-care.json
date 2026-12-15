@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ef15683ff96a6f54ca24790b135be5b9cd96281bc56eb877e440ea3fe95bfc77",
+  "metadata": {
+    "eval_count": 735,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 10084,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "4cb6b371a2315b74a7f48d42f7ca556db84414fb6620c78296ad125c3a18263a",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic ES-WE22-N is a distinct AC-powered foot file. Verified by manufacturer specs and marketplace listing. Fits 'popular' axis as a well-known brand model.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Dr. Scholl's Pedi Perfect Pro is a distinct USB-rechargeable foot file with multiple heads. Verified by marketplace listing. Fits 'popular' axis as a leading brand model.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic ES2502PP-G is a distinct dry-battery foot file. Verified by manufacturer specs and marketplace listing. Fits 'dry_battery' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "KOIZUMI KLC-0342/W is a distinct dry-battery foot file with swing head. Verified by manufacturer specs and marketplace listing. Fits 'dry_battery' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "PRITECH BCM-1852 is a distinct USB-rechargeable foot file with IPX6 waterproofing. Verified by marketplace listing and manufacturer part page. Fits 'usb_roller' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "L'UGX LG628 is a distinct USB-rechargeable foot file with high torque and LCD display. Verified by marketplace listing and manufacturer page. Fits 'usb_roller' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'foot files for home care'. They are correctly grouped into three discovery axes (Popular, Dry Battery, USB Rechargeable) with two products per axis. No duplicates, accessories-only items, or category mismatches were found. Evidence supports product identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
