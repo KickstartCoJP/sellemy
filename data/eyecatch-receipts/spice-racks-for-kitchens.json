@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "54e00441758cc7bc4a73a93534e696bfa4a152bda6cbc62ece6eeff5d9e726c7",
+  "generated_at": "2026-12-15T07:00:22.279309+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6853031bb4ef0ee0555b3c23df904cc134d91cea36356d64ff960c1e352eb1e7",
+  "member_binding_revision": 135,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "636e600e4529a52a9960723bfdc04a024045e0e6c2e5f0fccd555466d34dfbed",
+  "public_asset": {
+    "bytes": 128452,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6853031bb4ef0ee0555b3c23df904cc134d91cea36356d64ff960c1e352eb1e7",
+    "public_sha256": "ae2789948df344f5a23d6cf610147f33c33198f2d99723e9923f5cce7a0bfd8e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T15-18-08-01a27859-e771-7ab2-87eb-edb4baa7e254.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 81,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T07:00:22.280710+00:00",
+  "summary": "A single spice rack on a kitchen counter, with a jar being placed to show shelf clearance. Verified PNG, 1536x1024.",
+  "thread_id": "01a27859-e771-7ab2-87eb-edb4baa7e254",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 95744,
+    "input_tokens": 101858,
+    "output_tokens": 696,
+    "reasoning_output_tokens": 35,
+    "total_tokens": 102554,
+    "uncached_input_tokens": 6114
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "6853031bb4ef0ee0555b3c23df904cc134d91cea36356d64ff960c1e352eb1e7",
+    "model": "gpt-6-sol",
+    "reason": "調味料を並べたスパイスラックが写っており、手や棚に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
