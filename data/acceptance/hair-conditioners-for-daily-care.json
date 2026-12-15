@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4b8d5998d4df9c21460b812c620b9f35edeb21455372a6e642f4e95a8c500d60",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 18101,
+    "member_binding_revision": 4,
+    "output_tokens": 1009,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 240,
+    "reused_product_qa": true,
+    "session_id": "01a27770-48e9-7d33-b090-4ff4e02283e5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b7e548a3c9be43fbac3b7d0a2e7fb403722c17cfe07e73207b39213c02b842cb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「ハーバルエッセンス コンディショナー 本体 400ml ビオリニュー モロッカンオイル」から商品と容量を識別できる。評価4.3、レビュー2529件という提示情報があり、人気・定番の候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「オクト [医薬部外品] 薬用リンス マイルドフローラルの香り 320ml×2個」から商品を識別できる。リンスは記事のヘアケア用途に合う。評価4.4、レビュー1556件という提示情報があり、人気・定番の候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pump",
+            "quote": "ディアボーテ オイルインコンディショナー(リッチ&リペア)ポンプ500g"
+          }
+        ],
+        "reason": "掲載タイトルでディアボーテのリッチ&リペアのコンディショナーと識別でき、「ポンプ500g」が指定された紹介切り口を裏付ける。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pump",
+            "quote": "キュレル コンディショナー ポンプ 420ml"
+          }
+        ],
+        "reason": "掲載タイトルでキュレルのコンディショナーと識別でき、「ポンプ 420ml」が指定された紹介切り口を裏付ける。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "capacity_600ml_plus",
+            "quote": "内容量:600ml"
+          }
+        ],
+        "reason": "掲載タイトルで熊野油脂の馬油コンディショナーと識別でき、掲載情報の内容量600mlが指定された容量条件を満たす。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "capacity_600ml_plus",
+            "quote": "内容量:1000mL"
+          }
+        ],
+        "reason": "掲載タイトルでサロンリンクのアミノコンディショナーと識別でき、掲載情報の内容量1000mLが指定された容量条件を満たす。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも日常のヘアケアを扱うテーマに合うコンディショナーまたはリンスで、掲載タイトルから互いに異なる商品として識別できる。ポンプ容器と600mL以上の容量は各商品の掲載情報で確認できる。「人気・定番」は提示された評価・レビュー件数を選定の手掛かりとし、人気順位を断定しなければ紹介可能。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
