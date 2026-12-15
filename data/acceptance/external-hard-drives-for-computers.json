@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ceaaf020ec76cbb2765f0d0b3e58cd2eaad4b09f676d29485d1799a0d24ed97c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20278,
+    "member_binding_revision": 4,
+    "output_tokens": 1047,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 200,
+    "reused_product_qa": true,
+    "session_id": "01a27b4b-a0ac-7f22-98a4-5371f272a9ea",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b41102c4107ef8291568a8c826f7678fee4592a39b02015265d89ee956d95304",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「WD Elements Portable」「WDBUZG0010BBK-WESN」「容量:1TB」と明記する。パソコン向けポータブルHDDとして紹介でき、p2とは製品系列が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「My Passport」「WDBPKJ0050BBK-WESN」「容量: 5TB」と明記する。パソコン向けポータブルHDDとして紹介でき、p1とは製品系列が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "サイズ:(幅×高さ×奥行):76×14×115mm※本体のみ(突起物除く)、質量:約175g※本体のみ"
+          }
+        ],
+        "reason": "掲載情報は「ポータブルHDD 2TB」「HD-PCFS2.0U3-BBA」と明記し、本体寸法と質量も示す。持ち運びを考える読者に具体的に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "バスパワーに対応USBからの電源供給で、ACアダプターなど余分な機器が不要。"
+          }
+        ],
+        "reason": "掲載情報は「HD-TPA1U3-B」「Canvio USB 3.0対応ポータブルHDD 1TB」と明記する。p3とは型番と製品系列が異なり、USB給電のポータブル型として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ac_desktop",
+            "quote": "付属品:USBケーブル, ACアダプター, クイックインストールガイド"
+          }
+        ],
+        "reason": "掲載情報は「WD Elements Desktop」「WDBBKG0080HBK-JESN」「容量:8TB」と明記する。据え置き型の外付けHDDで、ACアダプターの付属も示されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ac_desktop",
+            "quote": "主な付属品 USB3.1(Gen1)ケーブル(1m)、ACアダプター、取扱説明書（保証書）"
+          }
+        ],
+        "reason": "掲載情報は「HD-NRLD4.0U3-BA 4TB 外付けハードディスクドライブ」と明記する。据え置き型として紹介でき、p5とはブランドと型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしの根拠情報レビュー。6商品はいずれもパソコン向け外付けHDDで、型番または製品系列と掲載情報から識別できる。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる事実がある。明白な重複や対象外の商品を示す根拠はない。記事本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ceaaf020ec76cbb2765f0d0b3e58cd2eaad4b09f676d29485d1799a0d24ed97c",
+  "generated_at": "2026-12-15T20:07:17.926751+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b8d433806562fd6d9b5b55f0a5cfb1edc7ebd815fc4b1e48f07725a515ee3821",
+  "member_binding_revision": 139,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b41102c4107ef8291568a8c826f7678fee4592a39b02015265d89ee956d95304",
+  "public_asset": {
+    "bytes": 124682,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b8d433806562fd6d9b5b55f0a5cfb1edc7ebd815fc4b1e48f07725a515ee3821",
+    "public_sha256": "bf2bcf8e5f551191afce2e5af7405376349a201a5b6dc8c1a5bd45c2dddf5b71",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T02-11-15-01a27aaf-dd49-7da0-90a2-62489e6f9713.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 34,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T20:07:17.928180+00:00",
+  "summary": "自宅のデスクで外付けHDDをノートパソコンへ接続する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a27aaf-dd49-7da0-90a2-62489e6f9713",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 163333,
+    "input_tokens": 169699,
+    "output_tokens": 867,
+    "reasoning_output_tokens": 36,
+    "total_tokens": 170566,
+    "uncached_input_tokens": 6366
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home desk connection scene",
+  "visual_qa": {
+    "image_sha256": "b8d433806562fd6d9b5b55f0a5cfb1edc7ebd815fc4b1e48f07725a515ee3821",
+    "model": "gpt-6-sol",
+    "reason": "ノートパソコンに外付けHDDを接続する場面で、手指や機器に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
