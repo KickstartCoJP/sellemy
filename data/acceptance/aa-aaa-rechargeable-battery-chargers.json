@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "59c259779e06e65b3027725e76af7ed5b96b517918e150ac6d5c1ec322cbec7c",
+  "metadata": {
+    "eval_count": 807,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 9621,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "3de90aacbbc2644999882cf9e46cffb1be06281882c2577fc70f1dda100f2f44",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic BQ-CC73AM-K is a distinct rapid charger model. Verified as 'popular' category item with specific model number and features (rapid charge, LED status) confirmed in source.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic BQ-CC71AM-K is a distinct standard charger model. Verified as 'popular' category item with specific model number and features (individual sensing) confirmed in source.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic BQ-CC87LAM-K is a distinct USB input/output rapid charger. Verified features include USB charging capability and mobile battery function, fitting the 'usb_input_output' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic BQ-CC91AM-K is a distinct USB input/output charger. Verified features include USB charging and mobile battery function, fitting the 'usb_input_output' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "EBL ALL4 (MYMYC0006AEB) is a distinct charger supporting both NiMH and 1.5V Lithium batteries. Verified by manufacturer documentation, fitting the 'nimh_lithium' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "XTAR L4 Pro is a distinct charger supporting both NiMH and 1.5V Lithium batteries with discharge/refresh functions. Verified by manufacturer documentation, fitting the 'nimh_lithium' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items with verified identities (ASINs and model numbers differ). They correctly map to the three editorial axes: 'popular' (Panasonic BQ-CC73AM-K, BQ-CC71AM-K), 'usb_input_output' (Panasonic BQ-CC87LAM-K, BQ-CC91AM-K), and 'nimh_lithium' (EBL ALL4, XTAR L4 Pro). No duplicates or irrelevant categories were found. Evidence supports the specific features claimed for each axis.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
