@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a6bbd15f4196149bba1ff3f1cc83064f3af7632af8020b7ec53734c833ee2bbe",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20366,
+    "member_binding_revision": 4,
+    "output_tokens": 1065,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 155,
+    "reused_product_qa": true,
+    "session_id": "01a278ef-a493-7230-b58c-804a7ee607db",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4d51e2f4ac2901a606645befdfdbfb07465cc25d8054e05fdb5dc25be3ebcce8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Amazonベーシック 充電池 単4形 ニッケル水素電池 4本 800mAh」とあり、定番候補として個別に紹介できる。充電回数は掲載タイトルと説明文で食い違うため、確定事実として扱えない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Amazonベーシック 充電池 単3形 ニッケル水素電池 4本」「2000mAh」とある。p1とは電池の形が異なり、定番候補として個別に紹介できる。充電回数の記載には食い違いがある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aaa_household",
+            "quote": "【仕様】電圧：1.2V　容量：1100mAh 　単4充電池 8個パック 収納ケース付き"
+          }
+        ],
+        "reason": "掲載情報に「EBL 単4電池 充電式 1100mAh 8個パック ニッケル水素 収納ケース付き」とあり、単4形を使う家庭での選択肢として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aaa_household",
+            "quote": "消費電力の少ないリモコンや、充電池を初めてお使いの方に!"
+          }
+        ],
+        "reason": "掲載情報に「エネループ お手軽モデル」「単4形 充電池」「BK-4LCD/4H」とあり、単4形の家庭用候補として識別できる。リモコン用途も掲載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aa_high_capacity",
+            "quote": "TOSHIBA(東芝) ニッケル水素電池 充電式IMPULSE 高容量タイプ 単3形充電池(min.2,400mAh) 4本 TNH-3A 4P"
+          }
+        ],
+        "reason": "掲載情報に「充電式IMPULSE 高容量タイプ 単3形充電池(min.2,400mAh)」「TNH-3A 4P」とあり、容量を見て選ぶ単3形の候補として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aa_high_capacity",
+            "quote": "最小容量2,500mAhのハイエンドモデル。"
+          }
+        ],
+        "reason": "掲載情報に「エネループ プロ」「最小容量2500mAh」「単3形」「BK-3HCD/4HA」とあり、p4とは形と商品系列が異なる。容量を見て選ぶ単3形の候補として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。6商品はいずれも家庭向けの充電式ニッケル水素電池で、単3形・単4形や商品系列によって識別できる。各商品は割り当てられた紹介切り口に適合し、掲載情報には個別紹介に使える事実がある。充電回数など記載が食い違う事項は、記事で未確認のまま具体的に主張しないこと。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
