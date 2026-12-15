@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "db6efc28339bb9063e1fb7e4ef8520cb608dddf1d688820c0bebfbfad6ea493e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 21000,
+    "member_binding_revision": 4,
+    "output_tokens": 1090,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 130,
+    "reused_product_qa": true,
+    "session_id": "01a277e7-20dd-75a3-9cc9-24c49fdee7a5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f49bf75fc7639bc1be54d748d31c2d9dab304651ff7c3f58c26fa6c5181581ab",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルが「TP-Link」「中継機」「RE330」を示す。中継用途に加え、掲載文には有線LAN接続によるアクセスポイント利用とOneMesh対応の記載があり、定番グループで具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルが「バッファロー」「中継機」「WEX-1166DHPS2/N」を示し、p1とはブランドと型番が異なる。掲載文の「Wi-Fiエリアを拡大」「高速Wi-Fi規格11acに対応」を根拠に、定番グループで紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wifi5_ap",
+            "quote": "TP-Link WiFi 無線LAN 中継器 RE450/A 11ac 1300+450Mbps ハイパワー コンセント直挿し ブリッジ APモード付き メーカー保証3年"
+          }
+        ],
+        "reason": "掲載タイトルが中継器「RE450/A」を特定し、11acとAPモードを明記する。p4のRE650とは型番が異なり、掲載文にはギガLANポートの記載もある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wifi5_ap",
+            "quote": "TP-Link WIFI 無線LAN 中継器 11ac/n/a/g/b AC2600 1733 + 800Mbps ビームフォーミング MU-MIMO デュアルバンド APモード 3年保証 RE650"
+          }
+        ],
+        "reason": "掲載タイトルが中継器「RE650」を特定し、11acとAPモードを明記する。掲載文にも有線LANポートと外部アンテナ4本の記載があり、割り当てられたグループで紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wifi6_mesh",
+            "quote": "[メッシュ対応] EasyMeshとOneMeshに対応。同機能のメッシュ対応ルーターと接続することでメッシュWiFi環境を構築。"
+          }
+        ],
+        "reason": "掲載タイトルがWi-Fi 6対応中継器「RE700X/A」を特定する。掲載文は「EasyMeshとOneMeshに対応。同機能のメッシュ対応ルーターと接続することでメッシュWiFi環境を構築」と明記しており、グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wifi6_mesh",
+            "quote": "【メッシュWi-Fiにも対応】EasyMesh対応ルーターと組み合わせることでメッシュ環境へのアップグレードが可能です。"
+          }
+        ],
+        "reason": "掲載タイトルがバッファローのWi-Fi 6中継機「WEX-3000AX4EA/N」を特定する。掲載文はEasyMesh対応ルーターとの組み合わせを明記し、直挿しと据え置きの設置方法も記載している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも家庭用Wi-Fi中継機で、掲載タイトルに示されたブランド・型番から別商品として識別できる。各商品は割り当てられた紹介グループに適合し、確認済みの特徴を使って個別に紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
