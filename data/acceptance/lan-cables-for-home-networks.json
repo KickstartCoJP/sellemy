@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "db3780c04fdc229eb7f7a2e3b192c0e512b4ba7781e40087e0387a9bca5dc4c6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20323,
+    "member_binding_revision": 4,
+    "output_tokens": 1173,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 170,
+    "reused_product_qa": true,
+    "session_id": "01a27a9a-eb1d-7f83-9d79-8e855f77ed3e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e6702b0d955f913d13bb032627c0931ba7c0a34449799b1917fa45c9c623b752",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazonベーシック LANケーブル 1.5m RJ45 CAT6準拠 HL-001762 ブラック"
+          }
+        ],
+        "reason": "Amazon掲載情報は「Amazonベーシック LANケーブル 1.5m RJ45 CAT6準拠 HL-001762 ブラック」と明記する。短いCAT6対応ケーブルとして紹介でき、レビュー件数129847件も人気・定番という切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "UGREEN LANケーブル CAT8 1M メッシュ素材 40Gbps/2000MHz 高耐久 爪折れ防止"
+          }
+        ],
+        "reason": "Amazon掲載情報は「UGREEN LANケーブル CAT8 1M メッシュ素材」と明記する。p1とはブランドと規格が異なるケーブルで、レビュー件数64933件も人気・定番という切り口を支える。掲載文中の速度・耐久性の宣伝表現を実使用性能の証明とは扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_flat",
+            "quote": "LANケーブル 20m CAT6 フラットlanケーブル"
+          }
+        ],
+        "reason": "Amazon掲載情報は「LANケーブル 20m CAT6 フラットlanケーブル」と明記し、ブランド欄はLovicool。20mのフラット配線という指定切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_flat",
+            "quote": "サンワサプライ LANケーブル パソコン、LANハブ対応 CAT6 フラットタイプ 1Gbps/250MHz ギガビット イーサネットケーブル RJ45コネクタ ツメ折れ防止 (10m) ホワイト LA-FL6-10W"
+          }
+        ],
+        "reason": "Amazon掲載情報は「サンワサプライ」「CAT6 フラットタイプ」「(10m)」「LA-FL6-10W」と明記する。10mのフラット配線に合い、p3とはブランド・長さ・型番が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cat6a_standard",
+            "quote": "バッファロー LANケーブル カテゴリ6a モデム ストレート ノーマルタイプ ブラック BSLS6ANU20BK"
+          }
+        ],
+        "reason": "Amazon掲載情報は「バッファロー LANケーブル カテゴリ6a」「ノーマルタイプ」「BSLS6ANU20BK」と明記する。CAT6Aの標準タイプとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cat6a_standard",
+            "quote": "エレコム LANケーブル CAT6A 0.3m 爪折れ防止コネクタ スタンダード ブルー LD-GPA/BU03"
+          }
+        ],
+        "reason": "Amazon掲載情報は「エレコム LANケーブル CAT6A 0.3m」「スタンダード」「LD-GPA/BU03」と明記する。短いCAT6A標準タイプとして紹介でき、p5とはブランド・型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6件はいずれも家庭用ネットワーク向けLANケーブルで、提示された商品名・ブランド・長さ・規格・型番から別個の商品として識別できる。各商品は指定された紹介切り口に適合し、確認できた事実を使って個別に紹介できる。通信性能などの販売文句は実測結果として採用しない。記事は未提出のため、記事専用の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
