@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "16e0c60b185af7ec22d3d57d72dc1191f534140d336c0fe82ecb3af4173f93c0",
+  "metadata": {
+    "eval_count": 1001,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8078,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "eecf127085a825661d0d6b4f15d198ddff1c6bb589bc20b4b4f48bd86bd22e7d",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "No.3530 エクセレント500 500mL。8cmストレートノズル。金属部品等の洗浄用。"
+          }
+        ],
+        "reason": "Distinct product: Furu Pura No.3530 Diamond Spray Excellent 500. Fits 'popular' axis as a standard refillable spray bottle with an 8cm nozzle for cleaning metal parts and general use.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "住居用洗剤 つめかえスプレー容器 400mL 業務用。花王の製品以外は入れないこと。"
+          }
+        ],
+        "reason": "Distinct product: Kao Professional Series Refillable Spray Container 400ml. Fits 'popular' axis as a widely used refill container specifically for Kao household detergents.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "angled_spraying",
+            "quote": "どの角度からでも噴霧できる振り子ホース。"
+          }
+        ],
+        "reason": "Distinct product: Maruhachi Sangyou #30 The Mist Pendulum Hose Type. Fits 'angled_spraying' axis due to its pendulum hose mechanism allowing spraying from any angle.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "angled_spraying",
+            "quote": "横向き・逆さまでも使える。"
+          }
+        ],
+        "reason": "Distinct product: Yamazaki Sangyo Canyon Spray H-500. Fits 'angled_spraying' axis as it allows continuous spraying even when upside down or sideways.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spray_form",
+            "quote": "細かな霧が続く。"
+          }
+        ],
+        "reason": "Distinct product: Maruhachi Sangyou Air Mist One 200ml. Fits 'spray_form' axis as it is designed to produce a fine mist suitable for plants and cleaning.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spray_form",
+            "quote": "泡タイプのお風呂・トイレ用洗剤の詰替え向け。"
+          }
+        ],
+        "reason": "Distinct product: MUJI Reversible Foam Spray Bottle 400ml. Fits 'spray_form' axis as it is specifically designed to dispense foam for bath and toilet detergents.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'household-cleaning-spray-bottles'. Each product fits its assigned comparison axis (popular, angled_spraying, spray_form) based on verified listing titles and manufacturer descriptions. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
