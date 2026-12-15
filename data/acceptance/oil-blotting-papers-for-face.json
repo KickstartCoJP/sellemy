@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "75dcd74d045ea319f19e4b90f767ce2f25e1e4c5cef7c3dfdb7d9020b862fae3",
+  "metadata": {
+    "eval_count": 693,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8236,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "4a897c27dc20d22c706072c9fb8899d00ad27b05dd2f589750303eb6f3786715",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: Gatsby Powder Blotting Paper (2-pack). Fits 'popular' axis. Verified by marketplace and manufacturer sources.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: Orbis Large Blotting Paper (5-pack). Fits 'popular' axis. Verified by marketplace source.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: Gatsby Blotting Film (2-pack). Fits 'film' axis. Different form factor (film vs paper) from p1. Verified by marketplace and manufacturer sources.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: Hakugen Earth Oil Clear Film. Fits 'film' axis. Different brand and specific film technology (color change) from p3. Verified by marketplace and manufacturer sources.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: Rosy Rosa Mino Washi Hemp Blotting Paper. Fits 'hemp_paper' axis. Verified by marketplace source stating 100% hemp.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: DUcare Blotting Paper. Fits 'hemp_paper' axis. Verified by marketplace source and independent test citing 100% hemp material.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'oil-blotting papers'. The grouping into 'popular', 'film', and 'hemp_paper' is supported by product titles and verified source excerpts. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
