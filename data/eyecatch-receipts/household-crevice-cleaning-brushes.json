@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "33d23fa01b596aee9715fe591453502cb2c22704d67e04087a11af3b96ad7844",
+  "generated_at": "2026-12-15T05:15:04.238697+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "db225ed17519ab9174d291e4d592e5bf399baa0f8506713035b22d6e63915103",
+  "member_binding_revision": 133,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4a478597a63973b452cfbce5647af18d07c1d1b75d63f91c734fcfc73fb77e8f",
+  "public_asset": {
+    "bytes": 100418,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "db225ed17519ab9174d291e4d592e5bf399baa0f8506713035b22d6e63915103",
+    "public_sha256": "a9229a70f4d57a57a415f38dbcff6e91617eebc05f2f3f462530b5f3b27f70c1",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T13-16-49-01a277ea-d8dd-7cf2-9cdf-1a9e981b2304.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 85,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T05:15:04.239720+00:00",
+  "summary": "浴室ドアのレールにブラシの毛先を当てる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a277ea-d8dd-7cf2-9cdf-1a9e981b2304",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 117805,
+    "input_tokens": 124038,
+    "output_tokens": 783,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 124821,
+    "uncached_input_tokens": 6233
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "household detail editorial",
+  "visual_qa": {
+    "image_sha256": "db225ed17519ab9174d291e4d592e5bf399baa0f8506713035b22d6e63915103",
+    "model": "gpt-6-sol",
+    "reason": "手で細いブラシを持ち、浴室のドアレールを掃除している。明らかな形状の破綻や記事内容との不一致は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
