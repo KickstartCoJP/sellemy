@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "18609be1dddc49257526578c69d87a42a0c135db7595dc2feb28339936a9a279",
+  "metadata": {
+    "eval_count": 725,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7565,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "66018f5a98ee5697c84b58d5e2a285f4a1470badcf01431b9759c59c0c9ea1a6",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "KATE Designing Eyebrow 3D EX is a well-known powder eyebrow product. The listing title and source confirm it is a distinct powder item suitable for the 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Excel Color Edit Powder Brow is a distinct 4-color palette powder. Manufacturer source confirms its nature as a powder eyebrow product suitable for the 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "DECORTÉ Contouring Powder Eyebrow is explicitly marketed for both eyebrows and nose shadow. Manufacturer source confirms this dual function, fitting the 'nose_shadow' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Cezanne Eyebrow & Shade Powder is explicitly titled as a nose shadow and eyebrow powder. Listing confirms it is a distinct product fitting the 'nose_shadow' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Chifure Eyebrow Powder GR30 Greenish Brown includes accent colors for nuance. Listing confirms the 'Greenish Brown' shade and accent color feature, fitting the 'nuance_color' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Visée Fluff Design Eyebrow Powder BR-4 Pink Brown is a distinct product with a pink-brown nuance. Manufacturer source confirms the color and product type, fitting the 'nuance_color' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'eyebrow powders'. Each product fits its assigned discovery axis (popular, nose_shadow, nuance_color) based on verified listing titles and manufacturer descriptions. No duplicates, accessories, or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
