@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e362773d9f34135f5cde13202f8fecaf2d38bd400e7fffa5996a622e3f7695c5",
+  "generated_at": "2026-12-15T12:36:25.246139+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a04940985d84cd5329adb0d1a1c8df0af9d0c2cd4657a0dd2c5583a22b2f280a",
+  "member_binding_revision": 138,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e3b1e4661a3d36e6bbf4c9f321cc5c866ff1b2697ca1e9b52fd480605ebcd049",
+  "public_asset": {
+    "bytes": 136090,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a04940985d84cd5329adb0d1a1c8df0af9d0c2cd4657a0dd2c5583a22b2f280a",
+    "public_sha256": "e8cb623b2b4a153c0afaefb9775869f95fdcea1fe6a61d9113fa6a0c7bc37e85",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T18-35-53-01a2790e-f61b-7ae2-b209-2968d98a9a02.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 95,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T12:36:25.247738+00:00",
+  "summary": "室内の温湿度計を確認する、気圧計を添えた落ち着いたリビングの一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a279b2-62fd-7e32-a6ff-76c76a69f87c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 106720,
+    "input_tokens": 113135,
+    "output_tokens": 1696,
+    "reasoning_output_tokens": 248,
+    "total_tokens": 114831,
+    "uncached_input_tokens": 6415
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "a04940985d84cd5329adb0d1a1c8df0af9d0c2cd4657a0dd2c5583a22b2f280a",
+    "model": "gpt-6-sol",
+    "reason": "室内で温湿度計と壁掛けの気圧計が見え、手や腕にも明らかな形の異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

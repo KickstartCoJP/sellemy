@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e362773d9f34135f5cde13202f8fecaf2d38bd400e7fffa5996a622e3f7695c5",
+  "metadata": {
+    "eval_count": 667,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8780,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "e3b1e4661a3d36e6bbf4c9f321cc5c866ff1b2697ca1e9b52fd480605ebcd049",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SwitchBot Thermo-Hygrometer Pro is a distinct smart home device with app connectivity and multi-room monitoring, fitting the 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Ohm Electric HB-T03B-W is a distinct compact digital unit with heatstroke prevention features, fitting the 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Dretec O-402WTDI is a distinct large-screen digital unit with wall-mount/stand options, fitting the 'desktop_thermohygrometers' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Empex EX-2831 is a distinct Japanese-made analog/digital hybrid with universal design, fitting the 'desktop_thermohygrometers' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Tanita TT-594 is a distinct weather station with barometer and graph display, fitting the 'weather_stations' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Empex BM-727 is a distinct analog wall-mounted weather station with natural wood finish, fitting the 'weather_stations' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct, relevant to the 'home-weather-stations' topic, and correctly assigned to their respective comparison axes (popular, desktop_thermohygrometers, weather_stations). No duplicates or irrelevant items detected.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
