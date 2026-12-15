@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "fafc032588701ca98f4bad7112b9b49e614555201bccd634137cf4a465e9173c",
+  "generated_at": "2026-12-15T03:50:21.295545+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "887a3691d610c02cb0affbb863f6926be26d1bb1ac7d7a90471699d8e3d0d2d8",
+  "member_binding_revision": 132,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c58c7bc30479ce3102c8caf4b0e9c2762942a9d851bded942875be2364eab727",
+  "public_asset": {
+    "bytes": 131454,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "887a3691d610c02cb0affbb863f6926be26d1bb1ac7d7a90471699d8e3d0d2d8",
+    "public_sha256": "256ce2ac132de94791f3be513ad41802a72a71ae7ac7b50dcdc5937ac192877e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T12-26-25-01a277bc-b5b9-74c3-ac2a-bfd9418d2497.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 26,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T03:50:21.296950+00:00",
+  "summary": "物干し竿に掛けた厚手の寝具を洗濯ばさみで留める場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a277bc-b5b9-74c3-ac2a-bfd9418d2497",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 113738,
+    "input_tokens": 119754,
+    "output_tokens": 633,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 120387,
+    "uncached_input_tokens": 6016
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Detail in Context",
+  "visual_qa": {
+    "image_sha256": "887a3691d610c02cb0affbb863f6926be26d1bb1ac7d7a90471699d8e3d0d2d8",
+    "model": "gpt-6-sol",
+    "reason": "手が洗濯ばさみで布団を物干し竿に留めており、明らかな解剖学的異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

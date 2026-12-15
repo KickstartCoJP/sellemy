@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fafc032588701ca98f4bad7112b9b49e614555201bccd634137cf4a465e9173c",
+  "metadata": {
+    "eval_count": 1063,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7134,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "c58c7bc30479ce3102c8caf4b0e9c2762942a9d851bded942875be2364eab727",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "最大開口：約12cm。PP樹脂（本体）、金属（バネ）。6個、グレー。一般的な洗濯ばさみでは挟みづらい厚手の布団・毛布向け。"
+          }
+        ],
+        "reason": "Distinct large-capacity clip (fogman) for thick items like futons. Fits 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "お徳用お洗濯ピンチ 50個入 日本製。品番 Pinch50P-OB3-04990-219356。"
+          }
+        ],
+        "reason": "Distinct bulk value pack (Nishida OB3) with 50 units. Fits 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "everyday_laundry_pinches",
+            "quote": "東和産業 CLR 洗濯ピンチ 16個入 ブルー"
+          }
+        ],
+        "reason": "Distinct standard plastic laundry pinches (Toyo CLR) for everyday use. Fits 'everyday_laundry_pinches' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "everyday_laundry_pinches",
+            "quote": "大木製作所00357-9。オールステンレス製で、挟む・留めるなど万能に使えるピンチ。1セット10個。"
+          }
+        ],
+        "reason": "Distinct stainless steel pinches (Oki Seisakusho) offering material durability. Fits 'everyday_laundry_pinches' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rod_pinches",
+            "quote": "43×34×90mm、ブルー、10個入、JAN4901983200332。竿の上から洗濯物を挟むタイプ。"
+          }
+        ],
+        "reason": "Distinct wide rod clamp (Toyo CLR Wide) designed for hanging over rods. Fits 'rod_pinches' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rod_pinches",
+            "quote": "ニシダ(Nishida) ビッグ竿ピンチ Wバネ 8個入 NST2 222851 幅4×奥行7.3×高さ11cm ホワイト"
+          }
+        ],
+        "reason": "Distinct big rod pinch with W-spring (Nishida NST2) for strong grip on rods. Fits 'rod_pinches' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products (p1-p6) are distinct items appropriate for the topic 'laundry clothespins'. They are correctly grouped into three axes: 'popular' (large capacity vs. bulk value), 'everyday_laundry_pinches' (standard plastic vs. stainless steel), and 'rod_pinches' (wide rod clamps). No duplicates, accessories, or irrelevant categories were found. Evidence supports product identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
