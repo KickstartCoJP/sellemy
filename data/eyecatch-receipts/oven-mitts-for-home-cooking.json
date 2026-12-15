@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a5a4407362306a6b34018667876bd48041dc03f723bed9e5d08fe9e74c184435",
+  "generated_at": "2026-12-15T06:00:41.572483+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0395a70264f75a0c8e6d312c407f1a5ee2535b4110d4612d527db7c55aab80ef",
+  "member_binding_revision": 134,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "14900b9444035cf9bf09c9400c35ab464c7830cce05066f3ba75721b3678c4be",
+  "public_asset": {
+    "bytes": 171088,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0395a70264f75a0c8e6d312c407f1a5ee2535b4110d4612d527db7c55aab80ef",
+    "public_sha256": "6264e2504f649c779d399fb3bfc896be982125732067516a58f9576864063182",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T14-33-47-01a27831-51b0-7fd1-bc35-16ac20c3c39c.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 37,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T06:00:41.574595+00:00",
+  "summary": "Verified 1536x1024 PNG showing a cloth oven mitt gripping a pot handle in a home kitchen.",
+  "thread_id": "01a27831-51b0-7fd1-bc35-16ac20c3c39c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 135385,
+    "input_tokens": 141302,
+    "output_tokens": 559,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 141861,
+    "uncached_input_tokens": 5917
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_cooking_scene",
+  "visual_qa": {
+    "image_sha256": "0395a70264f75a0c8e6d312c407f1a5ee2535b4110d4612d527db7c55aab80ef",
+    "model": "gpt-6-sol",
+    "reason": "鍋つかみを着けた手で鍋の取っ手を持っており、目立つ形状や人体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
