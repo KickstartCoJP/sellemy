@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7e17c7bb5d4142a0ff653072bfb462a9fb2ecf59d0f58bbeb5d26e648085fbb9",
+  "metadata": {
+    "eval_count": 1168,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8065,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "9149052dea209d4631105dc1135d1799b62f7b6da4d9ac33654ad20ce4993486",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "メーカーは B08TM4WH2Q を収納ケース付きプレミアムトイレブラシ本体とする。交換ヘッド SJ21781 に適合する。"
+          }
+        ],
+        "reason": "MR.SIGA toilet brush with case is a distinct, popular model. Manufacturer source confirms identity and compatibility with replacement heads (SJ21781), validating the 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ASIN B0BBFVVG6H。フローラルソープの香り。本体付属4個＋交換用12個の計16個。"
+          }
+        ],
+        "reason": "Scrubbing Bubbles flushable toilet brush is a distinct product with a specific scent and refill count (16 total). Manufacturer and retail sources confirm the bundle composition, fitting the 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "replaceable_heads",
+            "quote": "【Amazon.co.jp限定】3M スコッチブライト トイレ掃除 トイレブラシ 除菌・防汚EX 使い捨て スポンジ 洗剤付 本体 取替15個 T-557-15HC EX"
+          }
+        ],
+        "reason": "3M Scotch-Brite disposable sponge brush is a distinct item with a unique mechanism (sponge + detergent). Marketplace listing confirms the 'replaceable_heads' axis via its 15-replacement bundle.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "replaceable_heads",
+            "quote": "本体 B00168（JAN 4903320042919）、ラバー加工のヘッドを備え、交換用ラバーブラシ（別売、JAN 4903320042933）を装着できる。"
+          }
+        ],
+        "reason": "LEC Gekiochi One-Touch Exchange toilet cleaner is a distinct product with a rubber head and separate replacement parts. Manufacturer source confirms the 'replaceable_heads' functionality.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_cases",
+            "quote": "無印良品 トイレブラシ・ケース付 幅10×奥行10×高さ38cm 38755654 白"
+          }
+        ],
+        "reason": "MUJI toilet brush with case is a distinct item with specific compact dimensions (10x10x38cm). Marketplace listing confirms the 'compact_cases' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_cases",
+            "quote": "Size: Approx. 3.1 x 15.0 x 4.0 inches (80 x 380 x 102 mm)"
+          }
+        ],
+        "reason": "MARNA SLIM toilet brush is a distinct item with slim dimensions (80x380x102mm). Marketplace listing confirms the 'compact_cases' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products (p1-p6) are distinct items appropriate for the 'toilet-cleaning-brushes-for-home' topic. They correctly map to the three editorial axes: 'popular' (p1, p2), 'replaceable_heads' (p3, p4), and 'compact_cases' (p5, p6). No duplicates, accessories-only items, or category mismatches were found. Evidence supports product identity and axis fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
