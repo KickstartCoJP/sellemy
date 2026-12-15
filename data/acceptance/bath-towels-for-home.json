@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "748456c6767757eac18f91a52fa03133bcb960238ef8bb9ca2b20dc9217c4a52",
+  "metadata": {
+    "eval_count": 687,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8375,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "1631b4f2083fe8e01db153860e22f546c1a6e588c4a275b665ffd9ee5d8491cf",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 'Volume Rich' thick cotton towel (480GSM) fitting the 'popular' axis. Verified by marketplace listing title and specs.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct large microfiber towel (70x140cm) fitting the 'popular' axis. Verified by retailer listing title and material specs.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 'Lightness Reason' thin cotton towel (305GSM) fitting the 'thin_cotton' axis. Verified by marketplace listing title and specs.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct Imabari thin cotton towel fitting the 'thin_cotton' axis. Verified by retailer listing title and material description.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 'Mini Bath Towel' (45x100cm) fitting the 'compact_bath_towels' axis. Verified by manufacturer and marketplace listings.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct compact microfiber towel set (20x43 inches) fitting the 'compact_bath_towels' axis. Verified by marketplace listing title and specs.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'bath-towels-for-home' topic and correctly assigned to their respective discovery axes (popular, thin_cotton, compact_bath_towels). No duplicates or irrelevant categories were found. Evidence supports product identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
