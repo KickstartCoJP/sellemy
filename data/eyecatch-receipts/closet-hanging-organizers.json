@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a3cebd26a45a37b6f6495e56c2f93218172ce8f146dc9376ee87fa295ab9a6bb",
+  "generated_at": "2026-12-15T05:44:58.360392+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "20139ba94d72d4575589a16279c70aabab98e8ae765db18cb37c2f7086e08772",
+  "member_binding_revision": 134,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "dd02ed102be90831dc5b2d7f5f02bd82ab37a942e55247bef1baa8f0a741c209",
+  "public_asset": {
+    "bytes": 140694,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "20139ba94d72d4575589a16279c70aabab98e8ae765db18cb37c2f7086e08772",
+    "public_sha256": "183acb6ab48a2104afe9d9b5d2e6224f62bce64b5549a7c1982b51efe3a18051",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T14-33-47-01a27831-51b0-7fd1-bc35-16ac20c3c39c.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 30,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T05:44:58.362012+00:00",
+  "summary": "Verified 1536x1024 PNG showing one hanging closet organizer with clothes, small accessories, and a bag.",
+  "thread_id": "01a27831-51b0-7fd1-bc35-16ac20c3c39c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82359,
+    "input_tokens": 88268,
+    "output_tokens": 556,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 88824,
+    "uncached_input_tokens": 5909
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_organization_scene",
+  "visual_qa": {
+    "image_sha256": "20139ba94d72d4575589a16279c70aabab98e8ae765db18cb37c2f7086e08772",
+    "model": "gpt-6-sol",
+    "reason": "クローゼットの吊り下げ収納に衣類や小物、バッグが整理されており、見える手や物の形に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

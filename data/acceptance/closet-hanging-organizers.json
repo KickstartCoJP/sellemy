@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a3cebd26a45a37b6f6495e56c2f93218172ce8f146dc9376ee87fa295ab9a6bb",
+  "metadata": {
+    "eval_count": 693,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8583,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "dd02ed102be90831dc5b2d7f5f02bd82ab37a942e55247bef1baa8f0a741c209",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 3-tier hanging rack (YOUDENOVA) suitable for 'popular' axis. Verified as a standalone storage unit with moisture-proof features.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 6-tier hanging rack (Towa Sangyo) suitable for 'popular' axis. Verified via manufacturer page as a specific model (85695) with paper core.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 6-tier rack with pockets (Amazon Basics) suitable for 'small_item_compartments' axis. Verified listing confirms pocket feature.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 5-tier rack with drawers and side pockets (YOUDENOVA) suitable for 'small_item_compartments' axis. Verified listing confirms drawer functionality distinct from p1.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct slim 5-tier bag storage rack (Astro) suitable for 'bag_storage' axis. Verified via manufacturer page as a specialized bag organizer.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 4-tier bamboo-core rack (YRCBEHFU) suitable for 'bag_storage' axis. Verified listing confirms large capacity and bag storage capability.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'closet-hanging-organizers'. Each product fits its assigned comparison axis (popular, small_item_compartments, bag_storage) based on verified listing titles and specifications. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
