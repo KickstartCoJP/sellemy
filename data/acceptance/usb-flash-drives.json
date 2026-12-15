@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0b3ea3b86e16f9d64ab44b4b21c44c6a089dc26a596b3fecb29987db898d62d0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19317,
+    "member_binding_revision": 4,
+    "output_tokens": 1130,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 198,
+    "reused_product_qa": true,
+    "session_id": "01a27762-e8fc-7010-bb18-fd387cf31357",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "51777db012ceff9377a3e20bf69981b417f73ea1003a28f85a58bce4aa713a6a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Kingston キングストン USBメモリ 64GB … DataTraveler Exodia M DTXM/64GB」から、64GBのUSBメモリとして識別できる。人気・定番の枠で紹介できるが、掲載情報中の端子収納方式には食い違いがあるため、その方式を紹介事実には使わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「バッファロー USBメモリ 32GB … RUF3-K32GA-BK/N」から識別できる。掲載抜粋にも「USB3.0対応 USBメモリ バリューモデル 32GB ブラック」とあり、人気・定番の枠で容量と基本的な用途を紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_connector",
+            "quote": "USB Type-CおよびType-Aデバイス用の2-in-1フラッシュドライブ"
+          }
+        ],
+        "reason": "掲載タイトルの「SanDisk 64GB Ultra Dual Drive Go … SDDDC3-064G-G46」から識別できる。掲載抜粋にType-CとType-Aの両方を使う製品と明記され、担当する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_connector",
+            "quote": "USB CとUSB Aデュアルポート搭載"
+          }
+        ],
+        "reason": "掲載タイトルの「Amazonベーシック USBフラッシュドライブ … (USB CとUSB Aデュアルポート搭載) 128GB」から識別でき、担当する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sliding_connector",
+            "quote": "片手で簡単操作、キャップレスのスライド式USBコネクタ採用"
+          }
+        ],
+        "reason": "掲載タイトルの「シリコンパワー USBメモリ 32GB USB3.0 スライド式 Blaze B05 … SP032GBUF3B05V1H」から識別できる。掲載抜粋にもスライド式端子が明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sliding_connector",
+            "quote": "バッファロー USBメモリ 64GB ノックスライド式 USB3.2Gen1 RUF3-KS64GA-WH/N"
+          }
+        ],
+        "reason": "掲載タイトル「バッファロー USBメモリ 64GB ノックスライド式 USB3.2Gen1 RUF3-KS64GA-WH/N」から識別でき、スライド式端子の切り口に合う。p2とは掲載された型番・系列が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもUSBメモリで、掲載タイトルに示されたブランド・製品系列または型番から個別に識別できる。各商品は割り当てられた紹介切り口に適合し、確認済みの容量や端子形状などに基づいて紹介できる。p2とp6は同じブランドだが、掲載タイトルはそれぞれ「RUF3-K32GA-BK/N」と「RUF3-KS64GA-WH/N」を示しており、同一商品の色・包装違いとする積極的根拠はない。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
