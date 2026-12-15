@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a5a4407362306a6b34018667876bd48041dc03f723bed9e5d08fe9e74c184435",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19279,
+    "member_binding_revision": 4,
+    "output_tokens": 1241,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 177,
+    "reused_product_qa": true,
+    "session_id": "01a27843-4728-7e71-9eae-43f0887f0faf",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "98e611db8da953503bdfe3426665d4af9df3ebfb4324e575e514657718f2d87c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載文でLoveuingのシリコン製オーブンミトンと識別できる。家庭料理向けの定番候補として紹介可能。掲載文の耐熱・防水・滑り止めは実証済みの性能として扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載文「OXO 耐熱ミトン シリコン オーブンミット 長め ブラック」で識別できる。長めのミトンという形状を説明して紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_grip",
+            "quote": "商品サイズ：W9.2×D7×H7.2cm(1つあたり)　　▪商品重量：約70g(1つあたり)　　▪内寸　開口部：W8.8×D6.5cm"
+          }
+        ],
+        "reason": "確認済みの商品掲載文に「マグネット シリコーン 鍋つかみ 2個組」と型番「tower 1957」があり、小型の鍋つかみとして識別できる。記載の耐熱温度は手に熱が伝わらないことを意味しない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_grip",
+            "quote": "鍋のノブやハンドルをしっかりつかめる小型ミトン。"
+          }
+        ],
+        "reason": "確認済みの商品掲載文でストウブのノブミトン、型番Z1033-715と識別できる。鍋のノブやハンドルをつかむ小型の製品としてグループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fabric_mittens",
+            "quote": "素材・材質:生地/綿35%・ポリエステル65%、裏面シルバーコーティング加工/綿100%、中綿/ポリエステル100%"
+          }
+        ],
+        "reason": "確認済みの商品掲載文でパール金属の布製ミトン、型番N-7738と識別できる。生地と中綿の記載があり、布製ミトンのグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fabric_mittens",
+            "quote": "【規格】素材：綿100% サイズ：約14*18cm 両手セットの2枚1組です。"
+          }
+        ],
+        "reason": "確認済みの商品掲載文でcaremeの2枚組の綿製ミトンと識別できる。布製ミトンのグループに合う。掲載文の保護性能や幅広い用途は実証済みとして扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも家庭料理向けの鍋つかみ・ミトンとして識別でき、割り当てられた紹介グループに合う。商品本体の重複を示す根拠はなく、各商品を個別に紹介できる。耐熱性能など、掲載文だけでは実証できない主張は記事で断定しないこと。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
