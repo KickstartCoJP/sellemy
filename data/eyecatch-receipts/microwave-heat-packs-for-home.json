@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7046c95912713e669aea44c1f53d0c2af50cf11cac8eb9d6c40848a9eab2bf9d",
+  "generated_at": "2026-12-15T06:19:33.498008+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0e4d9590826af508226584ec6de6a44bf17fba74579f6cdc2ecd7d9911122ae3",
+  "member_binding_revision": 135,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0a55799f76426c3d5821828af1770a08dbd599bd73228fde690a2b538fad327d",
+  "public_asset": {
+    "bytes": 160550,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0e4d9590826af508226584ec6de6a44bf17fba74579f6cdc2ecd7d9911122ae3",
+    "public_sha256": "c5b5ffc000d0eeba85bfc31f9fd04d879a563d84f307889f8cefd40d633645ad",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T14-33-47-01a27831-51b0-7fd1-bc35-16ac20c3c39c.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 66,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T06:19:33.500085+00:00",
+  "summary": "A microwave-warmed pad in use at home. Verified PNG, 1536x1024.",
+  "thread_id": "01a27859-e771-7ab2-87eb-edb4baa7e254",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 105558,
+    "input_tokens": 111892,
+    "output_tokens": 1665,
+    "reasoning_output_tokens": 322,
+    "total_tokens": 113557,
+    "uncached_input_tokens": 6334
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "0e4d9590826af508226584ec6de6a44bf17fba74579f6cdc2ecd7d9911122ae3",
+    "model": "gpt-6-sol",
+    "reason": "首と肩に温熱パッドを当てている様子が記事内容に合い、手指や腕に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
