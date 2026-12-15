@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a11761ab5141ca2cd4f7c09aebabb8fd80d06b3e023d4de34b6bb92832011e37",
+  "metadata": {
+    "eval_count": 1140,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8112,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "bdcbd42f23b7b6e330cb5f9722ca0718aa041649fbcf6c0180f6a99f6b389fe4",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "体組成計BC-705N ホワイト。登録者の中から測定者を認識し、測定から結果表示までを自動で行う乗るピタ機能。体重、体脂肪率、内臓脂肪レベル、筋肉量、基礎代謝量、体内年齢、BMIを表示。"
+          }
+        ],
+        "reason": "TANITA BC-705N is a verified body composition meter with 'Step-on' recognition. It fits the 'popular' axis as a standard model with multiple measurement metrics (body fat, muscle mass, etc.) confirmed by manufacturer sources.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "オムロン 体重体組成計 KRD-203 カラダスキャン 販売商品コードKRD-203-W/KRD-203-DB。体重、体脂肪率を表示、測定値の前回値表示。"
+          }
+        ],
+        "reason": "OMRON KRD-203-DB is a verified body composition meter with automatic recognition. It fits the 'popular' axis as a distinct alternative to p1, offering weight and body fat measurement confirmed by manual and listing.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "smartphone_recording",
+            "quote": "体組成計BC-768。Bluetooth接続で対応スマートフォンのヘルスプラネットと連携し、測定データを管理。"
+          }
+        ],
+        "reason": "TANITA BC-768 is a verified body composition meter with Bluetooth connectivity for smartphone data management. It fits the 'smartphone_recording' axis perfectly.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "smartphone_recording",
+            "quote": "アイスブルー KRD-403T-B。スマートフォンアプリ OMRON connect 対応。Bluetooth通信で測定結果を転送。"
+          }
+        ],
+        "reason": "OMRON KRD-403T-B is a verified body composition meter compatible with the OMRON connect app via Bluetooth. It fits the 'smartphone_recording' axis as a distinct alternative to p3.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "simple_weight_display",
+            "quote": "HD-395 ホワイト。大型赤色LED表示。乗ると電源が入るステップオン。"
+          }
+        ],
+        "reason": "TANITA HD-395 is a verified digital scale focusing on weight display with a large LED screen. It fits the 'simple_weight_display' axis as it lacks body composition features found in p1/p3.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "simple_weight_display",
+            "quote": "BS-163WT ホワイト JAN 4536117018110。薄型ボディスケール。表示部100×60mm。"
+          }
+        ],
+        "reason": "Dretec BS-163WT is a verified digital body scale with a large display. It fits the 'simple_weight_display' axis as a distinct alternative to p5 from a different brand.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'digital bathroom scales'. They correctly map to the three editorial axes (popular, smartphone_recording, simple_weight_display) with verified evidence. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
