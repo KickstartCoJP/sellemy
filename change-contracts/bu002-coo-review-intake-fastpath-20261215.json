@@ -1,0 +1,17 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "Sentinel_4b100947c45c81918fb094939333a493",
+  "instruction": "COOが引き取った公開前記事の修正版が、新規記事の作業終了を待たないと正式レビューに戻らない滞留を解消する。",
+  "implementer": "COO direct staging; no Codex development",
+  "canonical_refs": ["https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3","https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba","https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"],
+  "allowed_paths": ["change-contracts/bu002-coo-review-intake-fastpath-20261215.json","ops/run-growth.sh","pipeline/coo_direct_recovery.py","pipeline/growth_runtime.py","pipeline/role_stage_exec.py","tests/test_coo_intake_fast_path.py"],
+  "preserved_rules": [
+    "既存の本番ランチャーの排他ロック内で同じ復旧受付を10秒間隔で確認。対象は正式に引き取った未公開の記事のみ。新規の差戻し・別台帳・別の承認経路は作らない。",
+    "同じ復旧関数、案件ロック、QA証跡・版照合、レビュー登録を使用し、既存取り込みとの重複を防ぐ。引継ぎ入力にズレがあれば従来どおり失敗。",
+    "専用処理は修正版のレビュー登録まで。企画作成・承認・公開・日次96件の計数・画像QA・権限を変更しない。"
+  ],
+  "acceptance_tests": ["tests/test_coo_intake_fast_path.py"],
+  "regression_tests": ["tests/test_coo_direct_recovery.py","tests/test_product_image_audit.py"],
+  "verification_summary": "既存ケースのログで275秒の待ちを再現。隔離環境で既存回帰と新規テスト26件、zsh構文に合格。実運用の60秒以内復帰は本番反映後に計測。"
+}

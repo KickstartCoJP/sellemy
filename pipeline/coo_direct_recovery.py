@@ -136,13 +136,15 @@ def _consume(slug):
         return {'slug': slug, **finished}
 
 
-def consume_pending():
-    """Only called at the start of the existing serialized production tick."""
+def consume_pending(*, only_returned_runtime=False):
+    """Drain the existing inbox under the supervised growth lock."""
     if os.environ.get('SELLEMY_GROWTH_LOCKED') != '1':
         return [], set()
     results, excluded = [], set()
     for row in jobs.all_jobs():
         slug = row['slug']
+        if only_returned_runtime and not (row.get('source') == 'runtime' and row.get('current_stage') == 'STATE_HOLD' and row.get('review_id')):
+            continue
         if not (jobs.job_dir(slug) / INPUT).is_file():
             continue
         if len(results) < LIMIT:
