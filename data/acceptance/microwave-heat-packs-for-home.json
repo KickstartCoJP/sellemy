@@ -1,0 +1,93 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7046c95912713e669aea44c1f53d0c2af50cf11cac8eb9d6c40848a9eab2bf9d",
+  "metadata": {
+    "eval_count": 846,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7675,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "0a55799f76426c3d5821828af1770a08dbd599bd73228fde690a2b538fad327d",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct large gel pad (30x20cm) fitting the 'popular' axis. Verified by manufacturer site and retailer listing.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct microwaveable water bottle (Yutapon) fitting the 'popular' axis. Verified by marketplace listing details.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "neck_shoulder",
+            "quote": "【首肩にフィットする専用形状と適度な重み】首から肩まで広く包み込む専用形状。"
+          }
+        ],
+        "reason": "Distinct neck/shoulder shaped adzuki bean warmer fitting the 'neck_shoulder' axis. Verified by marketplace listing with specific shape description.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "neck_shoulder",
+            "quote": "ふわふわ素材の洗える専用カバー付きです。"
+          }
+        ],
+        "reason": "Distinct neck/shoulder microwaveable warmer (Yutapon) fitting the 'neck_shoulder' axis. Verified by manufacturer site.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_area",
+            "quote": "腰やおなか、首肩といろいろな部位に使いやすいひも付きの温熱パッドです。"
+          }
+        ],
+        "reason": "Distinct belt-style adzuki bean warmer for waist/back fitting the 'large_area' axis. Verified by manufacturer site.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_area",
+            "quote": "現品サイズ:約30×40×2cm"
+          }
+        ],
+        "reason": "Distinct large size (30x40cm) steam pad fitting the 'large_area' axis. Verified by marketplace listing with dimensions.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'microwave-heat-packs-for-home'. They correctly map to the three comparison axes (popular, neck_shoulder, large_area) with no evidence of duplicates, accessories masquerading as main products, or category mismatches. Evidence supports product identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
