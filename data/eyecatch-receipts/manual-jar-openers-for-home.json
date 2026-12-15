@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0cbbe585c36f60bfcadf967946fd10e253f4c71c28e0059ff28271e8f91d2fdb",
+  "generated_at": "2026-12-15T17:52:33.075661+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "73a6106fa23c957c46bd973f7c65049d743b53ed99f562565f3db1f4f973e04a",
+  "member_binding_revision": 139,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "af11b723e68e6420d4783ef43b9e20afabe4f5f2510f5b6b51c97958a5c08414",
+  "public_asset": {
+    "bytes": 142100,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "73a6106fa23c957c46bd973f7c65049d743b53ed99f562565f3db1f4f973e04a",
+    "public_sha256": "fdd07555445d34a3563c81ee1a9d65178c4cf77ce2a961075abcbfa14c424cf8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 64.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T02-11-15-01a27aaf-dd49-7da0-90a2-62489e6f9713.jsonl",
+      "used_percent": 36.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 64.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T17:52:33.076952+00:00",
+  "summary": "家庭のキッチンで瓶のふたにオープナーを当てる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a27aaf-dd49-7da0-90a2-62489e6f9713",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 67086,
+    "input_tokens": 73293,
+    "output_tokens": 789,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 74082,
+    "uncached_input_tokens": 6207
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home kitchen editorial scene",
+  "visual_qa": {
+    "image_sha256": "73a6106fa23c957c46bd973f7c65049d743b53ed99f562565f3db1f4f973e04a",
+    "model": "gpt-6-sol",
+    "reason": "両手で瓶を支え、オープナーでふたを挟んでいる。見える指や道具の形に明らかな破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
