@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ef15683ff96a6f54ca24790b135be5b9cd96281bc56eb877e440ea3fe95bfc77",
+  "generated_at": "2026-12-15T09:34:44.882056+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b3a2b6be5208d5c15f4ecd6ee83960659bdbf9ad3369a0d6454f4fc1c2743a53",
+  "member_binding_revision": 136,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4cb6b371a2315b74a7f48d42f7ca556db84414fb6620c78296ad125c3a18263a",
+  "public_asset": {
+    "bytes": 107928,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b3a2b6be5208d5c15f4ecd6ee83960659bdbf9ad3369a0d6454f4fc1c2743a53",
+    "public_sha256": "8bd5177f11afdf6a80da4f3309e7f73e3f9ee74b5a8015ee6cdebb8cb99dc264",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T17-36-06-01a278d8-3825-7f82-8b04-131726ba001b.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T09:34:44.884263+00:00",
+  "summary": "Verified 1536x1024 PNG showing one electric foot file at the heel in a home care setting.",
+  "thread_id": "01a278d8-3825-7f82-8b04-131726ba001b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 164867,
+    "input_tokens": 170816,
+    "output_tokens": 685,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 171501,
+    "uncached_input_tokens": 5949
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home foot-care scene",
+  "visual_qa": {
+    "image_sha256": "b3a2b6be5208d5c15f4ecd6ee83960659bdbf9ad3369a0d6454f4fc1c2743a53",
+    "model": "gpt-6-sol",
+    "reason": "電動角質リムーバーをかかとに当てている場面で、手足や器具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
