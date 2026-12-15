@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8eb086ab8f8d3bd19ae82385992af2ddbb5bd112ffeaa82dc00e0e47de88361b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 18088,
+    "member_binding_revision": 4,
+    "output_tokens": 830,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 165,
+    "reused_product_qa": true,
+    "session_id": "01a2772e-511c-7c72-b19c-e8a67140fed0",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7c193e03a4aa59240af55c133216eefef110bc22be9bd2978235613866fefbd8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Tabibijyo Smooth Heel Cream」とブランド「旅美人」から、かかと用クリームとして識別できる。人気・定番の紹介枠に適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Dr. Schol Heel Moisturizing Cream」と説明文の「Moisturizing Care for Heels」から、かかと用クリームとして識別できる。人気・定番の紹介枠に適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "urea_formulated",
+            "quote": "TO-PLAN Heel Cream, 3.9 oz (110 g), Urea Formulated Cream"
+          }
+        ],
+        "reason": "掲載タイトルがTO-PLANのかかと用クリームと尿素配合を明示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "urea_formulated",
+            "quote": "Moisturizing ingredients: Contains urea, royal jelly extract, and propolis extract"
+          }
+        ],
+        "reason": "掲載タイトルがKOUNBARのフットクリームを識別し、掲載説明が尿素配合を明示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented_care",
+            "quote": "Indulge in the hints of lavender scent"
+          }
+        ],
+        "reason": "掲載タイトルがL'Occitaneのフットクリームを識別し、掲載説明がラベンダーの香りを明示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented_care",
+            "quote": "Citrus Herbal Scent"
+          }
+        ],
+        "reason": "掲載タイトルがBaby Footのフットクリームを識別し、掲載説明がシトラスハーブの香りを明示している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件は商品名と掲載情報からそれぞれ異なるフットケア用クリームとして識別でき、各商品は割り当てられた紹介切り口に適合する。尿素配合と香りの切り口には、各商品の掲載文に明示的な根拠がある。記事は未提出のため、記事本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8eb086ab8f8d3bd19ae82385992af2ddbb5bd112ffeaa82dc00e0e47de88361b",
+  "generated_at": "2026-12-15T01:08:46.912865+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "15bdc050e3a9dfbdfbb0bd8f1816279d7122328b39f02d8ae8952f18b3afc870",
+  "member_binding_revision": 129,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c01317c018e7f5389f4aa757c98bd45566f8ef6a777ccef47dc9198a4d26ceb7",
+  "public_asset": {
+    "bytes": 130994,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "15bdc050e3a9dfbdfbb0bd8f1816279d7122328b39f02d8ae8952f18b3afc870",
+    "public_sha256": "77ab6afa9738f2018f2273415f26408ba652b0ce0ce82ef48b7d0bdd8748dd76",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T08-42-33-01a276ef-be4b-7250-af6b-260c69e9dfbe.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 7,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T01:08:46.914615+00:00",
+  "summary": "寝室でかかとにクリームを塗る日常のケア場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a276ef-be4b-7250-af6b-260c69e9dfbe",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 147936,
+    "input_tokens": 153876,
+    "output_tokens": 687,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 154563,
+    "uncached_input_tokens": 5940
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty daily care lifestyle",
+  "visual_qa": {
+    "image_sha256": "15bdc050e3a9dfbdfbb0bd8f1816279d7122328b39f02d8ae8952f18b3afc870",
+    "model": "gpt-6-sol",
+    "reason": "かかとにクリームを塗る場面が自然に描かれ、明らかな解剖学的異常や形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
