@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d049e8865b1c65891adf04d698887f58b6a2aec02a3cac5bd857af3813b30bf6",
+  "metadata": {
+    "eval_count": 833,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8069,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "8bc897174520d45c11fda7c163bff266e9af8f62ab5bc7814752369cb326ad6f",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Rui Smiths Pro 2 End Cuticle Pusher is a distinct stainless steel dual-ended tool. Verified by Amazon listing (B0176926CW) and brand description confirming 'surgical steel' and 'Style 106'. Fits 'popular' axis as a metal/resin hybrid type.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Kai Create Tree HC-0869 is a distinct dual-ended tool with a polycarbonate handle and stainless steel ripper. Verified by manufacturer (Kai) and retailer listings confirming model number and materials. Fits 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Beauty World Oil-in Cuticle Pusher Pen (AOP580) is a distinct pen-type tool with oil. Verified by Amazon and manufacturer site confirming 'Oil-in' feature and model AOP580. Fits 'pen_or_ceramic' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Ducato Cuticle Scraper Slim is a distinct ceramic-tipped tool. Verified by Amazon and manufacturer (Chantilly) confirming 'ceramic tip' and 'polystyrene handle'. Fits 'pen_or_ceramic' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "COLORBIRD Wood Sticks are distinct disposable wooden sticks (100 count). Verified by Amazon listing confirming 'Orange Wood' material and 'disposable' nature. Fits 'wood_or_metal' axis as the wood option.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Takumi Cuticle Metal Pusher is a distinct metal tool. Verified by Amazon listing (B019TTYQKW) confirming 'Metal Pusher' and brand 'iro gel'. Fits 'wood_or_metal' axis as the metal option.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'manual-cuticle-pushers'. Each product fits its assigned comparison axis (popular/metal-resin, pen/ceramic, wood/metal) based on verified listing titles and source excerpts. No duplicates, accessories mixed as main products, or irrelevant categories were found. Evidence supports meaningful individual recommendations.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
