@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cf6da2fa97245420bf9d1f83fe3726154466081e8de6b33ee46410149ba3b68e",
+  "metadata": {
+    "eval_count": 761,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7927,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "f8b44b338e1300d6b94e70ec26f1fa362c5c63eec059cb25f57b2af34bb7a917",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "OPI NLL15 is a distinct, popular nail polish with verified manufacturer data confirming the sheer golden rose color and 15mL volume. Fits 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "CANMAKE N66 is a distinct product with verified manufacturer data confirming it is a clear color with gold pearls. Fits 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "OSAJI 15 Doukutsu is a distinct sheer color nail polish with verified manufacturer data confirming the specific color description. Fits 'sheer_color' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "MIKAGAMI Sheer Beige is a distinct product with verified marketplace data confirming the sheer beige color and 8mL volume. Fits 'sheer_color' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "NAIL HOLIC GR703 is a distinct product with verified manufacturer data confirming the 5mL volume. Fits 'smaller_bottles' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "PLAYFUL pun-25 is a distinct product with verified manufacturer and retailer data confirming the 10mL volume. Fits 'smaller_bottles' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items (different brands, ASINs, and specific color/variant codes) appropriate for the 'home manicure nail polish' topic. They correctly map to the three discovery axes: 'popular' (OPI, CANMAKE), 'sheer_color' (OSAJI, MIKAGAMI), and 'smaller_bottles' (NAIL HOLIC 5mL, PLAYFUL 10mL). No duplicates or irrelevant categories were found. Evidence supports product identity and basic specifications.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

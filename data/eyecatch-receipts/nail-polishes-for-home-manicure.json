@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cf6da2fa97245420bf9d1f83fe3726154466081e8de6b33ee46410149ba3b68e",
+  "generated_at": "2026-12-15T06:03:34.967000+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "92c37f535e5dd142e24dc0ff337e37faca8b253f6e4e9b1ee362a861bea2425f",
+  "member_binding_revision": 134,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f8b44b338e1300d6b94e70ec26f1fa362c5c63eec059cb25f57b2af34bb7a917",
+  "public_asset": {
+    "bytes": 134372,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "92c37f535e5dd142e24dc0ff337e37faca8b253f6e4e9b1ee362a861bea2425f",
+    "public_sha256": "68a303370fd3c26549449670c761383a461087c9e68956ea93e0cff7fd32cff8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T14-33-47-01a27831-51b0-7fd1-bc35-16ac20c3c39c.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T06:03:34.968091+00:00",
+  "summary": "Verified 1536x1024 PNG showing sheer nail polish being applied in one at-home manicure scene.",
+  "thread_id": "01a27831-51b0-7fd1-bc35-16ac20c3c39c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 153027,
+    "input_tokens": 158909,
+    "output_tokens": 568,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 159477,
+    "uncached_input_tokens": 5882
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "at_home_manicure",
+  "visual_qa": {
+    "image_sha256": "92c37f535e5dd142e24dc0ff337e37faca8b253f6e4e9b1ee362a861bea2425f",
+    "model": "gpt-6-sol",
+    "reason": "自宅で爪にマニキュアを塗る場面で、見えている手指や道具に明らかな異常はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
