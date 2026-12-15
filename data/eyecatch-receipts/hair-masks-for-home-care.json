@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5e8e33142e05bbfb442cb47997834763fbb186330452143945e351ba5c0a63ef",
+  "generated_at": "2026-12-15T19:08:49.461168+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c09cb3edbb3f5bbc95981a56ab40876fbcab2fba3b39ded0f54798ced175381f",
+  "member_binding_revision": 139,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f6ac1d32c94b46f5b55f31bd635dc1983b6c5e28632cb83d9807a7f524ba5220",
+  "public_asset": {
+    "bytes": 90792,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c09cb3edbb3f5bbc95981a56ab40876fbcab2fba3b39ded0f54798ced175381f",
+    "public_sha256": "620aaa05a3ce87c2d43fb2de3144adeea8d767bb5b77ced4de367135ce4af762",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T02-11-15-01a27aaf-dd49-7da0-90a2-62489e6f9713.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T19:08:49.462198+00:00",
+  "summary": "自宅の洗面台でヘアマスクを手に取る使用前の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a27aaf-dd49-7da0-90a2-62489e6f9713",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 166373,
+    "input_tokens": 173286,
+    "output_tokens": 1234,
+    "reasoning_output_tokens": 75,
+    "total_tokens": 174520,
+    "uncached_input_tokens": 6913
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom vanity preparation scene",
+  "visual_qa": {
+    "image_sha256": "c09cb3edbb3f5bbc95981a56ab40876fbcab2fba3b39ded0f54798ced175381f",
+    "model": "gpt-6-sol",
+    "reason": "ヘアマスクの容器とコームが写っており、見えている手指や物の形に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
