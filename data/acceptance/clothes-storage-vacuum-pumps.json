@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "649185852fe9c43792d7af461be90c958fcac49ff6fe189ce6203752d5614d87",
+  "metadata": {
+    "eval_count": 770,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 9886,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "dc892610664422dea64f2dd4a502fa93c71277e5bb707f37a3542434a171254b",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon Basics vacuum bag set with hand pump. Distinct from others as it is a manual pump set (non-electric) and a well-known brand option for the 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SUOCO rechargeable pump set with 9 bags. Distinct from p1 (manual vs electric) and p3/p4 (different brand, bag count, and specific dimensions). Fits 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Vacbird rechargeable pump set with 10 bags. Distinct from p2 (different brand, bag count 10 vs 9, different dimensions). Fits 'rechargeable_pump_sets' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "WANALIT rechargeable pump set with 12 bags (4 sizes). Distinct from p3 (different brand, bag count 12 vs 10, different size configuration). Fits 'rechargeable_pump_sets' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Earl(R) Airsh standalone electric pump (corded). Distinct from p6 (corded vs cordless/rechargeable). Fits 'standalone_pumps' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ETENWOLF AIR 3 standalone rechargeable pump. Distinct from p5 (rechargeable vs corded). Fits 'standalone_pumps' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'clothes-storage-vacuum-pumps'. The selection correctly covers three editorial axes: two popular sets (p1, p2), two rechargeable pump sets with bags (p3, p4), and two standalone pumps (p5, p6). No duplicates or irrelevant accessories were found. Evidence supports the identity and grouping of each product.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
