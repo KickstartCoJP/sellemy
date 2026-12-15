@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6956cece0ae585d98396d0a9180f6cb7cb41133efba8b8c2243cec3042af5b41",
+  "generated_at": "2026-12-15T03:52:22.682941+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "17cf359e5ec82c60400fc308a73984e8d99934018b39c043bba34b51b8c08a6b",
+  "member_binding_revision": 132,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a0275a1e5ee19bf625d7e670a6ba41013581e2ed2eeddc4d65eb42d1b5a4352b",
+  "public_asset": {
+    "bytes": 72154,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "17cf359e5ec82c60400fc308a73984e8d99934018b39c043bba34b51b8c08a6b",
+    "public_sha256": "32e57998214aa72011f261c47eac9c71304fdab6710ec7c5b859e8bc28d68772",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T12-26-25-01a277bc-b5b9-74c3-ac2a-bfd9418d2497.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 94,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T03:52:22.684282+00:00",
+  "summary": "洗面台の引き出しに、コードとともに折りたたんだヘアドライヤーを収める場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a277bc-b5b9-74c3-ac2a-bfd9418d2497",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 131888,
+    "input_tokens": 137967,
+    "output_tokens": 647,
+    "reasoning_output_tokens": 20,
+    "total_tokens": 138614,
+    "uncached_input_tokens": 6079
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Detail in Context",
+  "visual_qa": {
+    "image_sha256": "17cf359e5ec82c60400fc308a73984e8d99934018b39c043bba34b51b8c08a6b",
+    "model": "gpt-6-sol",
+    "reason": "引き出しにヘアドライヤーを収納する場面で、手や製品に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
