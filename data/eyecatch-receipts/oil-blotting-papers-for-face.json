@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "75dcd74d045ea319f19e4b90f767ce2f25e1e4c5cef7c3dfdb7d9020b862fae3",
+  "generated_at": "2026-12-15T01:53:49.355028+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ef8f3ac89914adbfdfc32db1f3079a46c7577c1e84dbf112eeab41230cb3c2df",
+  "member_binding_revision": 130,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4a897c27dc20d22c706072c9fb8899d00ad27b05dd2f589750303eb6f3786715",
+  "public_asset": {
+    "bytes": 101864,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ef8f3ac89914adbfdfc32db1f3079a46c7577c1e84dbf112eeab41230cb3c2df",
+    "public_sha256": "c37b5d9e5c7d4fc55728316458ed40266752c42f506b5b5f0a76374bcae218eb",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T10-28-23-01a27750-a46f-7693-9412-31470cb24cf4.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 2,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T01:53:49.357386+00:00",
+  "summary": "外出前に鏡を見ながら、冊子から取り出したあぶらとり紙を額に当てる一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a27750-a46f-7693-9412-31470cb24cf4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 69160,
+    "input_tokens": 73551,
+    "output_tokens": 771,
+    "reasoning_output_tokens": 25,
+    "total_tokens": 74322,
+    "uncached_input_tokens": 4391
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial beauty lifestyle",
+  "visual_qa": {
+    "image_sha256": "ef8f3ac89914adbfdfc32db1f3079a46c7577c1e84dbf112eeab41230cb3c2df",
+    "model": "gpt-6-sol",
+    "reason": "額にあぶらとり紙を当てており、手や指に明らかな形状の異常は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
