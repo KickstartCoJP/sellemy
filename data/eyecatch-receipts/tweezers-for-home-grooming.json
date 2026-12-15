@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b13e399ae7b04ba33de91af442cd7ed4509c9013421350777124d699dfec0b96",
+  "generated_at": "2026-12-15T15:41:36.802864+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ed53e843828afbf4d38c0717637449407e31de93cca70670c979f6e5b6607c6f",
+  "member_binding_revision": 138,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4f77164838c67705bc8918dac94dbbc20e7f0af3895f410f2610eca2a7eb1c27",
+  "public_asset": {
+    "bytes": 84068,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ed53e843828afbf4d38c0717637449407e31de93cca70670c979f6e5b6607c6f",
+    "public_sha256": "bbf21cc1d82e76cc1a5f5a6b92258af4251cbfc3979d517f2618748bbe38c3dd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T21-34-24-01a279b2-62fd-7e32-a6ff-76c76a69f87c.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T15:41:36.803993+00:00",
+  "summary": "自宅の洗面台で毛抜きの先端を確かめる、落ち着いた身支度の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a279b2-62fd-7e32-a6ff-76c76a69f87c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 97849,
+    "input_tokens": 102085,
+    "output_tokens": 786,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 102871,
+    "uncached_input_tokens": 4236
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity_editorial",
+  "visual_qa": {
+    "image_sha256": "ed53e843828afbf4d38c0717637449407e31de93cca70670c979f6e5b6607c6f",
+    "model": "gpt-6-sol",
+    "reason": "鏡を見ながら毛抜きを持つ様子が自然で、手指や道具に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
