@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fd5dfed4a9ba7e36f294291d01a38226368576b25c2a6c4dac6ad45b0fb1af04",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 22076,
+    "member_binding_revision": 4,
+    "output_tokens": 1105,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 152,
+    "reused_product_qa": true,
+    "session_id": "01a27836-2ad1-7b42-b094-20eaa94b14ef",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "21a730c090e6bd9a6a73b60179eaf9f77dcf5ad534ed4e06f4db1954c8a485ac",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "LKEの掲載情報（https://www.amazon.co.jp/dp/B0H6SDFP72）に「モデル名 S5」「ジェルネイルライトです」とあり、家庭向けライトとして紹介できる。人気・定番の切り口には、提示されたレビュー5726件という観測値も使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "JODSONEの掲載タイトル（https://www.amazon.co.jp/dp/B0GMZ94YLW）は「ジェルネイルライト UV+LED 24灯 自動センサー搭載」と明示する。人気・定番の切り口には、提示されたレビュー5451件という観測値も使える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_heat_mode",
+            "quote": "【低ヒートモード】弱い照射光から徐々に光を強め"
+          }
+        ],
+        "reason": "La Curieの掲載情報（https://www.amazon.co.jp/dp/B078YSVC6P）はジェルネイル用ライトと明示し、低ヒートモードの操作上の特徴を記載する。熱や肌への効果は実証済みとは扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_heat_mode",
+            "quote": "10秒・30秒・60秒・99秒（低ヒート）・120秒の5段階タイマー"
+          }
+        ],
+        "reason": "Zhiethoyの掲載情報（https://www.amazon.co.jp/dp/B0FC2JJB9H）はジェルネイル用ライトと明示し、99秒の低ヒート設定を記載する。速硬化や安全性などの宣伝上の性能主張は推薦根拠に含めない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foot_nail_use",
+            "quote": "底板はマグネット式で簡単に取り外しが可能なので、本体を上から被せることでフットネイルでも無理なく自然な姿勢でご使用いただけます。"
+          }
+        ],
+        "reason": "RENAGEの掲載情報（https://www.amazon.co.jp/dp/B0D9VSNJWJ）はジェルネイル用ライトと明示し、底板を外して足のネイルに使う構造を記載する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foot_nail_use",
+            "quote": "ジェルネイル用ライト uvライト レジン用 硬化ライト プロ用 人気 業界注目低ヒート機能 全ジェル対応 三階段タイマー 手足両用"
+          }
+        ],
+        "reason": "NAILGIRLSの掲載タイトル（https://www.amazon.co.jp/dp/B0BP9X5MT6）は「ジェルネイル用ライト」「手足両用」と明示する。足のネイル向けとして紹介できるが、硬化性能の宣伝表現は実証済みとは扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事のない根拠情報のみの審査。6件はいずれもジェルネイル硬化用ライトとして掲載され、各商品の掲載情報から割り当てられた紹介切り口に沿って紹介できる。商品の同一性を示す積極的な証拠はなく、p3とp4の未判定ペアも重複とは認定しない。性能・安全性に関する宣伝表現の実証までは認めない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
