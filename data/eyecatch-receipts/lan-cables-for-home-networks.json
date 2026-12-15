@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "db3780c04fdc229eb7f7a2e3b192c0e512b4ba7781e40087e0387a9bca5dc4c6",
+  "generated_at": "2026-12-15T16:57:13.904448+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "88dc5d999cca72a719789252fd608d87f60d8c4a202e9c30aa16efec264346f7",
+  "member_binding_revision": 138,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e6702b0d955f913d13bb032627c0931ba7c0a34449799b1917fa45c9c623b752",
+  "public_asset": {
+    "bytes": 147572,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "88dc5d999cca72a719789252fd608d87f60d8c4a202e9c30aa16efec264346f7",
+    "public_sha256": "026a87bd91b9d36d827a760689afcb0f5f7ce0ef9862c2e26b831d124f55e038",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 65.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T21-34-24-01a279b2-62fd-7e32-a6ff-76c76a69f87c.jsonl",
+      "used_percent": 35.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 65.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T16:57:13.905595+00:00",
+  "summary": "家庭の作業スペースでLANケーブルをルーターに接続し、机までの配線経路を見せる一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a279b2-62fd-7e32-a6ff-76c76a69f87c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 148778,
+    "input_tokens": 153068,
+    "output_tokens": 822,
+    "reasoning_output_tokens": 19,
+    "total_tokens": 153890,
+    "uncached_input_tokens": 4290
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_gadget_detail",
+  "visual_qa": {
+    "image_sha256": "88dc5d999cca72a719789252fd608d87f60d8c4a202e9c30aa16efec264346f7",
+    "model": "gpt-6-sol",
+    "reason": "ルーターにLANケーブルを接続する場面が写っており、手やケーブルに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
