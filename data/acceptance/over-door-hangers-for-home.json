@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9c7abd07cb927009be6662814e3de7e67b328310a7ac716cca08abd65ca5039a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 19764,
+    "member_binding_revision": 4,
+    "output_tokens": 917,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 127,
+    "reused_product_qa": true,
+    "session_id": "01a27796-f4d6-72e0-82ed-7d6e84e5e0fd",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f2e3746c83647f4d566bab5bb1ddc33cbd9d4ffa98dc17dfb9ad68cdd1bedf4c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": true,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「smart 折り畳みドアハンガースマート ホワイト」と商品説明の「取り付けタイプ ドア取り付け」から、定番枠で紹介できる折り畳み式のドアハンガーと識別できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「使わない時は収納できる ドアハンガー ホワイト タワー tower 5514」と商品説明の「取り付けタイプ ドア取り付け」から、p1とは異なるtower系列のドアハンガーとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vertical_storage",
+            "quote": "サイズ:幅14×奥行き15cm×高さ86cm"
+          }
+        ],
+        "reason": "掲載タイトル「ジョイントハンガー リングス ブラック 6243」と商品説明にあるドア用フックから対象カテゴリに合う。高さ86cmという掲載寸法が縦長の紹介切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vertical_storage",
+            "quote": "サイズ:ドア用フック使用時/約W7.5×D8×H77cm"
+          }
+        ],
+        "reason": "掲載タイトル「ジョイントバッグハンガー チェーン S ホワイト 6510」からバッグ用の別商品と識別できる。ドア用フック使用時の高さ77cmが縦長の紹介切り口を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "horizontal_storage",
+            "quote": "サイズ【約】:幅30x奥行7x高さ6cm"
+          }
+        ],
+        "reason": "掲載タイトル「ドアハンガー スマート ワイド ホワイト」と幅30cmの掲載寸法から、横方向に使うドアハンガーとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "horizontal_storage",
+            "quote": "ドアハンガー 猫 5連 横型 ブラック 7935"
+          }
+        ],
+        "reason": "掲載タイトル「ドアハンガー 猫 5連 横型 ブラック 7935」が横型の5連商品と明示しており、横に並べて掛ける紹介切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもドアに取り付ける収納用品として紹介でき、掲載タイトルから異なる商品系列・型番・用途または形状を識別できる。各商品の掲載情報は、割り当てられた紹介切り口に沿う簡潔な紹介を支える。重複を示す積極的な根拠はない。記事本文がないため、記事固有の項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
