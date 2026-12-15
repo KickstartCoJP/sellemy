@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0f91d17ed05cadd8beb91700a285985bc8b39d9b4c76440c8ab87cd2bf229ffa",
+  "generated_at": "2026-12-15T09:41:51.156929+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9f4da4b0b9dafdb65cdc52e628f6acf71cb2bed6f7084d2111afc9d896eb64a6",
+  "member_binding_revision": 137,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0b4aede60611e32ec13013a232d603863a5e148227d423b93ac36660f6086b14",
+  "public_asset": {
+    "bytes": 159242,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9f4da4b0b9dafdb65cdc52e628f6acf71cb2bed6f7084d2111afc9d896eb64a6",
+    "public_sha256": "f46c822ab91f0c0007fa8eafa42e04a40ddd0232f3bdc075db4ca05bab361125",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T18-35-53-01a2790e-f61b-7ae2-b209-2968d98a9a02.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 2,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T09:41:51.158239+00:00",
+  "summary": "A stick vacuum cleans along the edge of a rug and hard floor, with its head and dust cup visible. Verified PNG, 1536x1024.",
+  "thread_id": "01a2790e-f61b-7ae2-b209-2968d98a9a02",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82501,
+    "input_tokens": 88635,
+    "output_tokens": 754,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 89389,
+    "uncached_input_tokens": 6134
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living cleaning scene",
+  "visual_qa": {
+    "image_sha256": "9f4da4b0b9dafdb65cdc52e628f6acf71cb2bed6f7084d2111afc9d896eb64a6",
+    "model": "gpt-6-sol",
+    "reason": "女性がスティック掃除機で床を掃除しており、手足や掃除機に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
