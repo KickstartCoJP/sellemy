@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6459d9ef51a28866aac854421d455e009441581939493116c045c241c4df680c",
+  "generated_at": "2026-12-15T05:58:45.564350+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1ea2cfe36f6d849857defec24a1c719c4feab5b3a65a65db2f9fa9f59576a01b",
+  "member_binding_revision": 134,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f6afffb07a5d704a50d1c44fb6a7e531855a8b2acce9f460dfd5bb8eb20dfd02",
+  "public_asset": {
+    "bytes": 170888,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1ea2cfe36f6d849857defec24a1c719c4feab5b3a65a65db2f9fa9f59576a01b",
+    "public_sha256": "a598990218f75c49927fe4fd172c14b98fb5fedb684285ddd0a06c25fd47ed10",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T14-33-47-01a27831-51b0-7fd1-bc35-16ac20c3c39c.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 83,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T05:58:45.565771+00:00",
+  "summary": "Verified 1536x1024 PNG showing friends using a shutter remote with a tripod-mounted smartphone.",
+  "thread_id": "01a27831-51b0-7fd1-bc35-16ac20c3c39c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 117634,
+    "input_tokens": 123549,
+    "output_tokens": 587,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 124136,
+    "uncached_input_tokens": 5915
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "remote_group_photo_scene",
+  "visual_qa": {
+    "image_sha256": "1ea2cfe36f6d849857defec24a1c719c4feab5b3a65a65db2f9fa9f59576a01b",
+    "model": "gpt-6-sol",
+    "reason": "スマホを三脚に設置し、女性がシャッターリモコンを持って撮影している。明らかな手足の異常や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
