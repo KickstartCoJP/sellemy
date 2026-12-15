@@ -1,0 +1,93 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0f91d17ed05cadd8beb91700a285985bc8b39d9b4c76440c8ab87cd2bf229ffa",
+  "metadata": {
+    "eval_count": 911,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8473,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "0b4aede60611e32ec13013a232d603863a5e148227d423b93ac36660f6086b14",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "TWINBIRD TC-E123SBK is a verified corded stick/handheld vacuum. The listing title and description confirm it as a popular model with 1.2M+ sales, fitting the 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Makita CL108 is a verified cordless stick vacuum with a capsule dust collection system. It is a standard model fitting the 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "paper_bag",
+            "quote": "紙パック式 コードレススティック PKV-BK3P-C ベージュ。"
+          }
+        ],
+        "reason": "Hitachi PKV-BK3P-C is explicitly identified as a 'paper bag type' cordless stick vacuum in both manufacturer and marketplace sources. It fits the 'paper_bag' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "paper_bag",
+            "quote": "“軽量：約1.1kg”紙パック式スティッククリーナー。"
+          }
+        ],
+        "reason": "IRIS OHYAMA MagiCaleena is explicitly described as a 'paper bag type' stick vacuum in the listing. It fits the 'paper_bag' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "self_propelled_head",
+            "quote": "orage史上最高品質のヘッド：自立式・自走式ヘッドでお掃除をサポート。"
+          }
+        ],
+        "reason": "Orage RR11 is explicitly described as having a 'self-propelled head' (自走式ヘッド) in the listing. It fits the 'self_propelled_head' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "self_propelled_head",
+            "quote": "自走式パワーノズル"
+          }
+        ],
+        "reason": "Panasonic MC-SB55K-A is explicitly identified as having a 'self-propelled power nozzle' (自走式パワーノズル) in manufacturer and marketplace sources. It fits the 'self_propelled_head' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct stick vacuum cleaners appropriate for the topic. Each product fits its assigned discovery axis (popular, paper_bag, self_propelled_head) based on verified listing titles and manufacturer descriptions. No duplicates, accessories, or unrelated categories were found. Evidence supports the identity and grouping of all items.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
