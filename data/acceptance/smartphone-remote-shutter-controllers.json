@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6459d9ef51a28866aac854421d455e009441581939493116c045c241c4df680c",
+  "metadata": {
+    "eval_count": 1099,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8741,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "f6afffb07a5d704a50d1c44fb6a7e531855a8b2acce9f460dfd5bb8eb20dfd02",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CamKix ワイヤレス Bluetooth スマートフォン用カメラシャッターリモートコントロール - 素晴らしい写真と自撮りの作成 ブルー D0027-SRC-BLU\nこの商品について\nセルフィー以上の楽しみを！スマホやタブレットを手に持たずに写真や動画を撮影できる、理想的なワイヤレスソリューションです。"
+          }
+        ],
+        "reason": "CamKix (B0113W5ZOO) is a distinct Bluetooth shutter remote with verified marketplace data supporting its 'popular' axis assignment. Features like carabiner and strap attachment are clearly stated.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "JOBY スマートフォン用リモコンシャッター インパルス Bluetooth JB01573-PKK"
+          }
+        ],
+        "reason": "JOBY (B07JFT1XTW) is a distinct product from a reputable brand, fitting the 'popular' axis. Verified sources confirm its Bluetooth shutter functionality.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable",
+            "quote": "【長寿命充電式バッテリー】 内蔵充電電池でUSBケーブル接続により急速充電可能。"
+          }
+        ],
+        "reason": "paipeitech (B0H398VZW7) is a distinct rechargeable remote. The listing explicitly mentions '充電式バッテリー' (rechargeable battery) and USB charging, fitting the 'rechargeable' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable",
+            "quote": "充電式ワイヤレス自撮りリモコンでズームイン・ズームアウト、カメラ切替、撮影・録画のスタートを遠隔操作できます。"
+          }
+        ],
+        "reason": "paipeitech (B0HPT4T3RW) is a distinct model (PPRC012) from p3. It features advanced controls like zoom and camera switching, fitting the 'rechargeable' axis while offering different functionality.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "carry_attachment",
+            "quote": "エレコム Bluetooth自撮りリモコン 小型 ストラップ付属 ブラック P-SRB01BK"
+          }
+        ],
+        "reason": "ELECOM (B0FMHZ11RB) is a distinct product from a major Japanese brand. The title explicitly states 'ストラップ付属' (strap included), fitting the 'carry_attachment' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "carry_attachment",
+            "quote": "ポータブルな吊り下げ穴のデザインにより、キーチェーンに掛けることができます。"
+          }
+        ],
+        "reason": "MLqkpwy (B0DG8H66RD) is a distinct product with a unique egg-shaped design and a hanging hole for keychains, fitting the 'carry_attachment' axis. It is clearly different from p5 in form factor.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products (p1-p6) are distinct items with unique ASINs, brands, and functional characteristics suitable for the assigned comparison axes. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
