@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4d484df39d42dbd568603c3ec9d006acf570c9796842fb1e8db94feb98aca8ef",
+  "generated_at": "2026-12-15T08:56:41.247765+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "bd48fd92506faf3468df4c8b2836d8c844a01ea6cbae3b7682f43abcceee97fc",
+  "member_binding_revision": 136,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a9e26b703e25f86fac74b2be65a8bc1b638b79e9703da01f1c3e68b1c6ffa218",
+  "public_asset": {
+    "bytes": 85968,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "bd48fd92506faf3468df4c8b2836d8c844a01ea6cbae3b7682f43abcceee97fc",
+    "public_sha256": "87f0756aad2020fa17416b9550eb514ce7180f56a68ac44fa3d188e87a03e702",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T17-36-06-01a278d8-3825-7f82-8b04-131726ba001b.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 58,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T08:56:41.249615+00:00",
+  "summary": "Verified 1536x1024 PNG showing a toilet deodorizer being placed on a bathroom shelf.",
+  "thread_id": "01a278d8-3825-7f82-8b04-131726ba001b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 128839,
+    "input_tokens": 134832,
+    "output_tokens": 718,
+    "reasoning_output_tokens": 47,
+    "total_tokens": 135550,
+    "uncached_input_tokens": 5993
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home",
+  "visual_qa": {
+    "image_sha256": "bd48fd92506faf3468df4c8b2836d8c844a01ea6cbae3b7682f43abcceee97fc",
+    "model": "gpt-6-sol",
+    "reason": "トイレ内で手が消臭剤を棚に置いている場面で、手や物の形に明らかな異常は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
