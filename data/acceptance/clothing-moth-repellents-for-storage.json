@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "09f0820a90bf3378296c73c174a0c6d1aeabce74d7546b6c0f9a669a1a454acc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19157,
+    "member_binding_revision": 4,
+    "output_tokens": 1012,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 239,
+    "reused_product_qa": true,
+    "session_id": "01a27b57-66dc-7683-9c4c-7deb86db760b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e658ac5b952ac11b486caabcb3ad304cf9bee1be8ab414c4f9d5548b91f50d3f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「ピレパラアース 1年用 無臭タイプ 引き出し・衣装ケース用 48包入 防虫剤」とあり、収納場所と商品を識別できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「ムシューダ 衣類用 防虫剤」「【用途】せんい製品防虫剤 引き出し 衣装ケース用」とあり、p1とは別ブランドの該当商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "closet_storage",
+            "quote": "【用途】せんい製品防虫剤 クローゼット用"
+          }
+        ],
+        "reason": "掲載情報がクローゼット用のムシューダを特定している。p2の引き出し・衣装ケース用とは用途の記載が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "closet_storage",
+            "quote": "衣類にニオイがつかない無香タイプのクローゼット用防虫剤徳用"
+          }
+        ],
+        "reason": "掲載情報に「衣類にニオイがつかない無香タイプのクローゼット用防虫剤徳用」とあり、クローゼット用のミセスロイドとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kimono_storage",
+            "quote": "【用途】せんい製品防虫剤 和服用"
+          }
+        ],
+        "reason": "掲載タイトル「ムシューダ1年防虫 和服用3枚」と用途表示から、和服用の商品として識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kimono_storage",
+            "quote": "白元アース ミセスロイドきもの用 3組"
+          }
+        ],
+        "reason": "掲載タイトル「白元アース ミセスロイドきもの用 3組」が、きもの用のミセスロイドを特定している。p5とは別ブランドの商品である。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも衣類保管用の防虫剤で、引き出し・衣装ケース用、クローゼット用、和服用という掲載上の用途が各割当と整合する。ムシューダのp2・p3・p5、ミセスロイドのp4・p6は用途と製品形態の記載が異なり、同一商品の色・包装・数量だけの違いを示す証拠はない。各商品を事実に沿って個別に紹介できる。記事本文は未提出のため、記事専用項目は未評価を示すfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
