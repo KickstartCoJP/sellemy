@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cd3feb1ff95707932235c197f0d31a8ef498ea8b37f8bddb3558b8f28653b8bd",
+  "generated_at": "2026-12-15T03:20:17.525772+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4ed5de698400955cd558ed112254d4673623f0f41cbb4ea032331a57a0a2eaa2",
+  "member_binding_revision": 131,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0dfa05b14b21a9139d126356b4ec0dd6a58af9f112d2786c5f72a701c6a280bd",
+  "public_asset": {
+    "bytes": 82220,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4ed5de698400955cd558ed112254d4673623f0f41cbb4ea032331a57a0a2eaa2",
+    "public_sha256": "c0997fabbd2e03cff0b0e749de4c03aff3dff5e7cde7f6c4a8b0d80e84496d65",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T11-53-14-01a2779e-5150-7fd3-9a2e-dc9e4ac7ba4b.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T03:20:17.527457+00:00",
+  "summary": "洗面台で美容液を指先に取る場面を描いた。保存されたPNGの存在と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2779e-5150-7fd3-9a2e-dc9e4ac7ba4b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 120845,
+    "input_tokens": 126924,
+    "output_tokens": 698,
+    "reasoning_output_tokens": 29,
+    "total_tokens": 127622,
+    "uncached_input_tokens": 6079
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "skincare preparation close-up",
+  "visual_qa": {
+    "image_sha256": "4ed5de698400955cd558ed112254d4673623f0f41cbb4ea032331a57a0a2eaa2",
+    "model": "gpt-6-sol",
+    "reason": "A dropper dispenses serum onto a hand; the visible hands and objects show no clear anatomical or geometric defects, and the scene matches the article topic.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
