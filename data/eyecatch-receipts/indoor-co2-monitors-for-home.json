@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0005bca1ab3fb5f336b373abc5b45e19e9f91663799feb0382e4580e6085a7da",
+  "generated_at": "2026-12-15T21:51:34.826758+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a2c9f5e1c829731e2caf8861a0982e1db5ffe1bb63d82bf2d557725314f03275",
+  "member_binding_revision": 140,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1f4df72cd0d311d78f53903c8a38677600516f88bc3d01caae744ec6fa5b8f69",
+  "public_asset": {
+    "bytes": 139698,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a2c9f5e1c829731e2caf8861a0982e1db5ffe1bb63d82bf2d557725314f03275",
+    "public_sha256": "df773e5481c1d1a323fa7d93a9c6f8dec7c11d43fd8970045969b041b490449d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T05-25-42-01a27b61-e107-7240-b57a-5a537b919b1f.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T21:51:34.828121+00:00",
+  "summary": "自宅でCO2モニターの表示を確認する場面を描いた、検証済みの1536x1024 PNG。",
+  "thread_id": "01a27b61-e107-7240-b57a-5a537b919b1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 74091,
+    "input_tokens": 80250,
+    "output_tokens": 678,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 80928,
+    "uncached_input_tokens": 6159
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern home lifestyle",
+  "visual_qa": {
+    "image_sha256": "a2c9f5e1c829731e2caf8861a0982e1db5ffe1bb63d82bf2d557725314f03275",
+    "model": "gpt-6-sol",
+    "reason": "室内で女性がCO2モニターを見ており、明らかな人体や物体の形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
