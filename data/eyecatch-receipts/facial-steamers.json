@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5f7e69b77eb0a196e8dc9a0e47fbe154eee8f05b2f30745925bec9162b859be2",
+  "generated_at": "2026-12-15T06:54:16.185306+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ad3a08e0b73aa41b16d42be712f3cb9ecc4961cf42309f1209ac1b6cd15cf428",
+  "member_binding_revision": 135,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0cf274e1b5ce2ed2bc7f536ce2eff95c89ebd52da07adb4dc3b565b58355fa15",
+  "public_asset": {
+    "bytes": 131474,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ad3a08e0b73aa41b16d42be712f3cb9ecc4961cf42309f1209ac1b6cd15cf428",
+    "public_sha256": "a661fb23bf15404a8c4b46a9c4b83d53fbb6c3c5b159ed84d33ddb99fc1f53f2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T15-18-08-01a27859-e771-7ab2-87eb-edb4baa7e254.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 75,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T06:54:16.186647+00:00",
+  "summary": "A single facial steamer in use at a home vanity, with the outlet and mist direction visible. Verified PNG, 1536x1024.",
+  "thread_id": "01a27859-e771-7ab2-87eb-edb4baa7e254",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 77587,
+    "input_tokens": 83599,
+    "output_tokens": 646,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 84245,
+    "uncached_input_tokens": 6012
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity skincare editorial",
+  "visual_qa": {
+    "image_sha256": "ad3a08e0b73aa41b16d42be712f3cb9ecc4961cf42309f1209ac1b6cd15cf428",
+    "model": "gpt-6-sol",
+    "reason": "女性がフェイススチーマーの蒸気を浴びており、手指や製品に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
