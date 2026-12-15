@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "78391e675adb05a46e35e90d907c5599543a18ce4755717aa0feaf1591411c65",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6400,
+    "input_tokens": 20857,
+    "member_binding_revision": 4,
+    "output_tokens": 1161,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 143,
+    "reused_product_qa": true,
+    "session_id": "01a278ad-c17d-7f22-9a18-8c6e729c2fd3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fbc075d1f228dc458dd144c3e6cd9f9ca268d91f44332ae8af5c843f2cadf506",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "BERIBES ヘッドホン bluetooth 120 時間再生 6つのEQモード ワイヤレスヘッドフォン Bluetooth 6.0 内蔵マイク付き"
+          }
+        ],
+        "reason": "BERIBESのBluetoothヘッドホン本体。掲載情報に「6つのEQモード」とあり、日常の音楽鑑賞向けに紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "KVIDIO ヘッドホン Bluetooth ワイヤレス - 65h再生 - 折りたたみ マイク付き"
+          }
+        ],
+        "reason": "KVIDIOのBluetoothヘッドホン本体。掲載情報に折りたたみ式とあり、持ち運びを含む日常利用の選択肢として紹介できる。p1とはブランドが異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "noise_cancelling",
+            "quote": "自動最適化するハイブリッド&アダプティブノイズキャンセリングと自然な外音取り込み機能。"
+          }
+        ],
+        "reason": "Sennheiser MOMENTUM 4 Wirelessのヘッドホン本体。掲載情報がノイズキャンセリング機能を明記しており、担当グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "noise_cancelling",
+            "quote": "ウルトラノイズキャンセリング2.0：周囲の騒音レベルに応じてノイズキャンセリングの強さを自動で調節します。"
+          }
+        ],
+        "reason": "Anker Soundcore Space Oneのヘッドホン本体。掲載情報が騒音レベルに応じたノイズキャンセリング調節を明記しており、担当グループに合う。p3とは別ブランド・別製品である。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lightweight_on_ear",
+            "quote": "ソニー(SONY) ワイヤレスヘッドホン WH-CH520:Bluetooth対応/軽量設計 約147g/専用アプリ対応により好みの音質にカスタマイズできる「イコライザー」設定対応/ベージュ WH-CH520 C 小"
+          },
+          {
+            "axis_id": "lightweight_on_ear",
+            "quote": "耳の位置 オンイヤー\nヘッドホン型式 オンイヤー"
+          }
+        ],
+        "reason": "Sony WH-CH520のヘッドホン本体。掲載情報にオンイヤー型、約147gとあり、軽量なオンイヤー型のグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lightweight_on_ear",
+            "quote": "149gの軽量ボディとコンパクトでミニマルなデザインにより、持ち運びやすく、日常のさまざまなシーンで音楽や動画の視聴が楽しめます。"
+          },
+          {
+            "axis_id": "lightweight_on_ear",
+            "quote": "耳の位置 オンイヤー\nヘッドホン型式 オンイヤー"
+          }
+        ],
+        "reason": "JVCケンウッド Victor HA-S60W-Bのヘッドホン本体。掲載情報にオンイヤー型、149gとあり、担当グループに合う。p5とはブランド・型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしの根拠情報レビュー。6件はいずれもBluetoothヘッドホンの本体として識別でき、異なるブランドまたは型番で構成されている。各商品の掲載情報は、割り当てられた紹介切り口に沿った簡潔な紹介を支える。明白な重複やカテゴリ不適合は見当たらない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
