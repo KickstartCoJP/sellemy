@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8c21281a4da737518091a3caaa996ab031428f6872851ec68b86ef2e39ec9bf2",
+  "generated_at": "2026-12-15T05:35:42.154771+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f8cc06382410651c21dd968b1e251b5806a06a4e6a9701ebd78bdeefe164bb14",
+  "member_binding_revision": 134,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5ff9102610b64a0f17a2bd8d63e789ec531435f60c9d8db35241416e9334e8f4",
+  "public_asset": {
+    "bytes": 138442,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f8cc06382410651c21dd968b1e251b5806a06a4e6a9701ebd78bdeefe164bb14",
+    "public_sha256": "18710fce07a8028b6cc7131948d541376b4a3302d18cc5993b07f343e4a00fe9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T13-16-49-01a277ea-d8dd-7cf2-9cdf-1a9e981b2304.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 50,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T05:35:42.156208+00:00",
+  "summary": "1536x1024 PNG verified. A single lived-in desk scene shows a mouse pad’s footprint and usable movement area.",
+  "thread_id": "01a27831-51b0-7fd1-bc35-16ac20c3c39c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 136131,
+    "input_tokens": 144160,
+    "output_tokens": 1618,
+    "reasoning_output_tokens": 344,
+    "total_tokens": 145778,
+    "uncached_input_tokens": 8029
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "f8cc06382410651c21dd968b1e251b5806a06a4e6a9701ebd78bdeefe164bb14",
+    "model": "gpt-6-sol",
+    "reason": "マウスパッドとマウスを使う手が自然に見え、明らかな形状の破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
