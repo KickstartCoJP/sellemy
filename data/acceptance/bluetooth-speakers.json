@@ -1,0 +1,122 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8bb0eeaa72fd58ede9b1bb047267398d4431df97abb3633f648455b8ab4d7f78",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 19553,
+    "member_binding_revision": 4,
+    "output_tokens": 1144,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 147,
+    "reused_product_qa": true,
+    "session_id": "01a277c2-f84e-71d3-ae44-0779e633fc02",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1d21ee5d89a1ffb6afb02d177a249a828555c28c8d141453be06734b5aaba4a9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【Popular Long-Selling Model】Upgraded from two 3W drivers in the first generation SoundCore to two high-performance 6W drivers"
+          }
+        ],
+        "reason": "掲載タイトルの「Anker SoundCore 2 (Black) USB Type-C Charging [Small Bluetooth Speaker]」で製品を識別できる。掲載本文の「Popular Long-Selling Model」は人気・定番の切り口を支え、Bluetoothスピーカーとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Popular Bluetooth Speaker: This is a small, portable speaker equipped with Bluetooth (5.3)."
+          }
+        ],
+        "reason": "掲載タイトルの「FUNLOGY Portable Mini」と掲載本文の「Popular Bluetooth Speaker: This is a small, portable speaker equipped with Bluetooth (5.3).」から、製品の識別と人気・定番グループへの適合を判断できる。AUXケーブルの同梱については掲載本文に矛盾があり、確定した事実として扱えない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_outdoor",
+            "quote": "【Hand Size】With a palm-sized, lightweight design of approximately 200g, it is easy to carry"
+          },
+          {
+            "axis_id": "compact_outdoor",
+            "quote": "【IP67 Dustproof/Waterproof】With IP67 level dustproof and waterproof performance"
+          }
+        ],
+        "reason": "「Xiaomi Sound Pocket」という製品名で識別できる。掲載本文は手のひらサイズとIP67の防塵・防水を明記しており、持ち運びや水辺を考えるグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_outdoor",
+            "quote": "With a palm-sized compact design and up to 20 hours of long playback"
+          },
+          {
+            "axis_id": "compact_outdoor",
+            "quote": "IP67 dustproof and waterproof performance for outdoor use"
+          }
+        ],
+        "reason": "掲載タイトルの「Anker Soundcore Select 4 Go」で製品を識別できる。掲載本文に手のひらサイズとIP67の防塵・防水が示され、担当グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "desktop_wired",
+            "quote": "Connectivity Technology Input terminal: 0.25 inch (6.3 mm) TRS (balanced) / RCA / 0.1 inch (3.5 mm) AUX / Bluetooth"
+          }
+        ],
+        "reason": "掲載タイトルの「Edifier MR3 Studio Monitor Speaker」で製品を識別できる。BluetoothとTRS・RCA・AUX入力が掲載されており、机に置いて有線入力も使うグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "desktop_wired",
+            "quote": "Connectivity Technology Auxiliary, Bluetooth, USB"
+          },
+          {
+            "axis_id": "desktop_wired",
+            "quote": "Model Name SP-PBLV3-BK"
+          }
+        ],
+        "reason": "掲載タイトルの「Creative Pebble V3」と掲載本文の型番「SP-PBLV3-BK」で製品を識別できる。Bluetooth、USB、補助入力への対応が掲載され、机で有線入力も使うグループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のないEvidenceのみの審査。6商品は掲載タイトルからそれぞれ異なる製品として識別でき、各商品のBluetooth対応と担当グループへの適合を掲載情報が支えている。p1とp4は同じSoundcoreブランドだが、掲載タイトルはそれぞれ「SoundCore 2」と「Soundcore Select 4 Go」であり、同一製品を示す積極的な根拠はない。本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
