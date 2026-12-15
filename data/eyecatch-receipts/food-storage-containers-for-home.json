@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "623b3fe9486f1df01278105adae1f9a683f27cbec4701b0788dae202b09ddcf0",
+  "generated_at": "2026-12-15T03:11:23.033843+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c3e03c7a555b88b82a3a0045d4e62f70ef057273ebeaa3abfd428142121ab08b",
+  "member_binding_revision": 131,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3654a06bd004dff6c9c2a64656568e534f7b3210f6c86a96d7bf0f01744b52be",
+  "public_asset": {
+    "bytes": 151676,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c3e03c7a555b88b82a3a0045d4e62f70ef057273ebeaa3abfd428142121ab08b",
+    "public_sha256": "6796e0583aea0054451481a9810f3576ae66285dae7c62a795f6666d36eb38cc",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T11-53-14-01a2779e-5150-7fd3-9a2e-dc9e4ac7ba4b.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 20,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T03:11:23.037012+00:00",
+  "summary": "棚の乾物をすくう動作を主役に、作り置きを小分けした容器も同じ台所に収めた。保存先のPNGと1536x1024の寸法を確認済み。",
+  "thread_id": "01a2779e-5150-7fd3-9a2e-dc9e4ac7ba4b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 83991,
+    "input_tokens": 90167,
+    "output_tokens": 714,
+    "reasoning_output_tokens": 15,
+    "total_tokens": 90881,
+    "uncached_input_tokens": 6176
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen lifestyle",
+  "visual_qa": {
+    "image_sha256": "c3e03c7a555b88b82a3a0045d4e62f70ef057273ebeaa3abfd428142121ab08b",
+    "model": "gpt-6-sol",
+    "reason": "乾物を保存容器からすくい、作り置きを小分け容器に入れた台所の場面。手指や容器に明らかな形状の破綻は見えない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
