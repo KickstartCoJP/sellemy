@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "18609be1dddc49257526578c69d87a42a0c135db7595dc2feb28339936a9a279",
+  "generated_at": "2026-12-15T02:08:17.086837+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2644f57e789a88fcff605b0c9d6a3f4455fa1cc7fef96356da6864c12c7f617a",
+  "member_binding_revision": 130,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "66018f5a98ee5697c84b58d5e2a285f4a1470badcf01431b9759c59c0c9ea1a6",
+  "public_asset": {
+    "bytes": 128978,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2644f57e789a88fcff605b0c9d6a3f4455fa1cc7fef96356da6864c12c7f617a",
+    "public_sha256": "83ffc309acaecb0425b268b93c9abee2214fdbbfa63b7547bd903a98ddb0d3e5",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T10-28-23-01a27750-a46f-7693-9412-31470cb24cf4.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 83,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T02:08:17.088505+00:00",
+  "summary": "鏡の前で眉パウダーをブラシに取り、眉頭を整える一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a27750-a46f-7693-9412-31470cb24cf4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 95130,
+    "input_tokens": 99485,
+    "output_tokens": 733,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 100218,
+    "uncached_input_tokens": 4355
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity",
+  "visual_qa": {
+    "image_sha256": "2644f57e789a88fcff605b0c9d6a3f4455fa1cc7fef96356da6864c12c7f617a",
+    "model": "gpt-6-sol",
+    "reason": "眉にブラシでパウダーを塗っており、手指や道具に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
