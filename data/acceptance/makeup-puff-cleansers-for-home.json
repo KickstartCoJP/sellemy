@@ -1,0 +1,103 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "80639a7f92d102edfa8a4f866bc99b97349462edc5bfeb158bc1839c2f751ce3",
+  "metadata": {
+    "eval_count": 1163,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 9179,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "f012e1c410821ed41a8865e760d3749145e3f1465721a8a40dc935cd3953c0e5",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "通常サイズ500ml、専用洗浄カップ付き。化粧筆を洗浄する液体。掲載画像の白キャップ、ボトルのラベルと付属の透明カップはAmazonの商品画像と同じ形状。"
+          }
+        ],
+        "reason": "Verified as Hakundo Kumano Brush Resetter (500ml). Distinct liquid cleaner with a dedicated cup. Manufacturer source confirms usage for puffs/sponges.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "puff_sponge_liquid",
+            "quote": "パフクリーナー 80mL。商品番号9989、JAN4908064099892。ファンデーションを使う化粧パフのお手入れ用。"
+          }
+        ],
+        "reason": "Verified as ORBIS Puff Cleaner (80ml). Distinct liquid cleaner specifically for foundation puffs. Manufacturer source confirms 'dry application' method.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "puff_sponge_liquid",
+            "quote": "パフ・スポンジ専用洗剤 80mL、JAN4979909734971。短い白キャップとピンク地のラベルの液体ボトル。品名の対象はパフとスポンジ。"
+          }
+        ],
+        "reason": "Verified as DAISO Puff Sponge Detergent (80ml). Distinct liquid cleaner for puffs and sponges. Manufacturer source confirms product identity and target.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "用途:パフ、スポンジ、ブラシ用。正味量90mL、JAN4989409101838、商品コード1010183。"
+          }
+        ],
+        "reason": "Verified as PROSIA Puff Sponge Cleaner (90ml). Distinct liquid cleaner for puffs, sponges, and brushes. Manufacturer source confirms usage instructions.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cleanser_application",
+            "quote": "手やスポンジをぬらさずにスポンジの汚れた部分に液をつけ、指の腹でやさしくなじませ、水かぬるま湯ですすぐ。"
+          }
+        ],
+        "reason": "Verified as Shiseido Sponge Cleaner N 198 (120ml) set. Distinct liquid cleaner sold with cotton pads. Manufacturer source confirms 'dry application' method.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cleanser_application",
+            "quote": "[How to use] - 1.Wet the brush or puff 2. Gently rub the brush or puff to create a foam."
+          }
+        ],
+        "reason": "Verified as Studio17 Brush & Puff Cleanser. Distinct solid (bar) type cleaner requiring wetting before use. Marketplace source confirms usage method.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'makeup puff cleansers'. They are correctly grouped into three discovery axes (Popular, Puff/Sponge Liquid, Cleanser Application) with two products per axis. Product identities are verified via ASIN and manufacturer/marketplace sources. No duplicates, accessories-only items, or irrelevant categories were found. Evidence supports the specific usage methods (liquid vs. solid, wet vs. dry application) required for the editorial grouping.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
