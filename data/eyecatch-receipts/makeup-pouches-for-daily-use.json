@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c819718aa010c4be8f8c43a389550752b3921249bbc48da0c8a5cad581459d0e",
+  "generated_at": "2026-12-15T19:21:59.042626+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "776a9a48cccaa919aec3f28866461fb96e496cef37f65f33130e9e0ab2047c39",
+  "member_binding_revision": 139,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "19674854d65789868b96a8f76860a934aeda68b7707d9464a87c1c78f90a8659",
+  "public_asset": {
+    "bytes": 137528,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "776a9a48cccaa919aec3f28866461fb96e496cef37f65f33130e9e0ab2047c39",
+    "public_sha256": "557a485f2b7c30e07262a58aa0723d9b100bbbb2d78ff04b19e5cdef2c5f51ee",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T02-11-15-01a27aaf-dd49-7da0-90a2-62489e6f9713.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 2,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T19:21:59.044033+00:00",
+  "summary": "化粧品をポーチへ収める朝の身支度の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a27aaf-dd49-7da0-90a2-62489e6f9713",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 144370,
+    "input_tokens": 150651,
+    "output_tokens": 814,
+    "reasoning_output_tokens": 10,
+    "total_tokens": 151465,
+    "uncached_input_tokens": 6281
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "morning vanity packing scene",
+  "visual_qa": {
+    "image_sha256": "776a9a48cccaa919aec3f28866461fb96e496cef37f65f33130e9e0ab2047c39",
+    "model": "gpt-6-sol",
+    "reason": "手や腕に明らかな形の異常はなく、化粧ポーチと化粧品が記事の内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
