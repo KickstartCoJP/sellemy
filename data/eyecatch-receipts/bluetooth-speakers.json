@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8bb0eeaa72fd58ede9b1bb047267398d4431df97abb3633f648455b8ab4d7f78",
+  "generated_at": "2026-12-15T03:48:23.669383+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ea742657b3b8b571aa722de167285fd9d3536a9206d9fe25b0588c45fec67e3d",
+  "member_binding_revision": 132,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1d21ee5d89a1ffb6afb02d177a249a828555c28c8d141453be06734b5aaba4a9",
+  "public_asset": {
+    "bytes": 144230,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ea742657b3b8b571aa722de167285fd9d3536a9206d9fe25b0588c45fec67e3d",
+    "public_sha256": "f305400905cea858fd1f37573fad5b6ed2c81ef9f4fb996e77bea6c95c3acb25",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T12-26-25-01a277bc-b5b9-74c3-ac2a-bfd9418d2497.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T03:48:23.670740+00:00",
+  "summary": "デスクのBluetoothスピーカーを持ち運ぼうとする一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a277bc-b5b9-74c3-ac2a-bfd9418d2497",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 95781,
+    "input_tokens": 101740,
+    "output_tokens": 625,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 102365,
+    "uncached_input_tokens": 5959
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lifestyle Scene",
+  "visual_qa": {
+    "image_sha256": "ea742657b3b8b571aa722de167285fd9d3536a9206d9fe25b0588c45fec67e3d",
+    "model": "gpt-6-sol",
+    "reason": "手や指、スピーカーの形状に明らかな破綻はなく、Bluetoothスピーカーをデスクで使う場面として記事の内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
