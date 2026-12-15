@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b1c37083dc956d2aa3c956240727c5aaa7a14c1677f15e6162b459d58732a0fe",
+  "generated_at": "2026-12-15T15:57:44.863444+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3d1ce6613923e49ab24e7346bd5f597d21d219cf878ecf69726927ce2d1ad1df",
+  "member_binding_revision": 138,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "053a391af07516499be0b20dfbe5eeee6e81d0ff62abea0ebecbc256eab56e6c",
+  "public_asset": {
+    "bytes": 138756,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3d1ce6613923e49ab24e7346bd5f597d21d219cf878ecf69726927ce2d1ad1df",
+    "public_sha256": "3d1a1f43f73cff1213b25454b69e78f73c5ce9221521011a3068c575cc64b274",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 67.0,
+      "resets_at": 1797654258,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/15/rollout-2026-12-15T21-34-24-01a279b2-62fd-7e32-a6ff-76c76a69f87c.jsonl",
+      "used_percent": 33.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 67.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T15:57:44.864910+00:00",
+  "summary": "スマートフォンの画面にガラスフィルムを合わせる一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a279b2-62fd-7e32-a6ff-76c76a69f87c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 110496,
+    "input_tokens": 114715,
+    "output_tokens": 777,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 115492,
+    "uncached_input_tokens": 4219
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_gadget_detail",
+  "visual_qa": {
+    "image_sha256": "3d1ce6613923e49ab24e7346bd5f597d21d219cf878ecf69726927ce2d1ad1df",
+    "model": "gpt-6-sol",
+    "reason": "Two hands are holding a glass screen protector above an iPhone; no clear anatomical or geometric defect is visible.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
