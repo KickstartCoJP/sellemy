@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2afd3a9bd2a9a6110ed11d0bf465ade88a40574cb48d460352a592fb434ddb9c",
+  "metadata": {
+    "eval_count": 676,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8220,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "15e54cea412578554c83f1b6bfa9a527e4d6bc690b990f38ed4bc10815c9c32c",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct square roll cake tray (28.5cm) by Shimomura Kigyouhan. Fits 'popular' axis as a well-known Japanese brand item.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct square roll cake tray (25cm) by Tiger Crown. Fits 'popular' axis as a classic aluminum-coated steel pan.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct rectangular baking tray (13 inch) by Bakeley with mesh. Fits 'rectangular_trays' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct rectangular aluminum sheet pan (1/4 size) by Thunder Group. Fits 'rectangular_trays' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct square cake pan (28cm) by Bake Choice with parchment sheets. Fits 'square_cake_trays' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct square roll cake tray (23cm) by Asai Shoten (Altite). Fits 'square_cake_trays' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'oven baking trays'. They are correctly grouped into 'popular', 'rectangular_trays', and 'square_cake_trays' based on their shape and intended use. No duplicates (color/pack only) or irrelevant accessories were found. Evidence supports product identity and category fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
