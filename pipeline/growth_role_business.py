@@ -32,7 +32,6 @@ from planning_runtime import PlanningError, discover_candidates, rank_candidates
 from publish_gate import (
     require_publishing_enabled, PublishGate, PublishGateError, recover_unpublished_commit_after_remote_race, sync_clean_main,
 )
-from purpose_relation_discovery import run as run_purpose_relation_discovery
 from product_selection import ProductSelectionError, dedupe_content_products, select_six
 from product_sources import fetch_amazon_item_source
 from manufacturer_research import research_selected
@@ -1654,11 +1653,5 @@ def _post_publish(adaptive: AdaptivePublishController, result: dict, slug: str, 
         result['controller_after'] = bridge_state
         result['status'] = 'published_feedback_failed'
         raise GrowthRuntimeError(f'feedback Task/Event bridge failed: {bridge_error}') from bridge_error
-    try:
-        purpose = run_purpose_relation_discovery()
-        result['purpose_relation_discovery'] = {
-            'generated_at': purpose['generated_at'], 'source_snapshot': purpose['source_snapshot'],
-            'global': purpose['global'], 'local_processing': purpose['local_processing'],
-        }
-    except Exception as purpose_error:
-        result['purpose_relation_discovery_error'] = f'{type(purpose_error).__name__}: {purpose_error}'
+    # Purpose discovery owns its separate scheduled runtime and reads the
+    # published article projection. Do not run it in the publication lane.

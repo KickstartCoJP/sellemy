@@ -1,0 +1,28 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "CEO direct 2026-12-16: 修正して（直前の公開後QA完了後のPurpose分析同期実行の切り離し） / WATCHDOG-GROWTH-POSTPUBLISH-JOURNAL-TIMEOUT-20261216-001",
+  "instruction": "Remove the synchronous Purpose discovery call from Growth postpublish after durable evaluation and Feedback bridge. Purpose keeps its existing independently scheduled runtime reading the Growth article projection. No retry or new scheduler/queue.",
+  "implementer": "sellemy-ops direct Mac Studio staging; no Codex development",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dd67ec6a100817fbda8ff40403bb0a3",
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e",
+    "https://app.notion.com/p/3e967ec6a100819aa4b2ebdb6e459706",
+    "https://app.notion.com/p/3fa67ec6a10081f78584f112e37012b1"
+  ],
+  "allowed_paths": [
+    "change-contracts/20261216-growth-postpublish-purpose-boundary.json",
+    "pipeline/growth_role_business.py",
+    "tests/test_growth_postpublish_purpose_boundary_20261216.py"
+  ],
+  "preserved_rules": [
+    "Existing CEO sample, publication commit, adaptive postpublication QA/journal and real Feedback bridge including exact idempotency and fail-closed failures unchanged.",
+    "No changes to article data, jobs, publication volume, role communication, QA, approval or timeout settings; no replay of previously published articles.",
+    "Existing Purpose independent schedule and canonical article projection, semantic model and QA remain untouched. No new runtime or queue.",
+    "CEO exact SHA staging promotion required; next ordinary publication must match durable journal and no duplicate feedback."
+  ],
+  "acceptance_tests": [
+    "tests/test_growth_postpublish_purpose_boundary_20261216.py"
+  ]
+}
