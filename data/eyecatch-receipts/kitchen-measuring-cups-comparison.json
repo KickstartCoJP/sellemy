@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d488b9ed88bc38bd57ba1a2155eecc82d202cfa1bd815317466259d86f46cf88",
+  "generated_at": "2026-12-16T00:46:09.907076+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "23b87a25436b9eca7d626e82ea25938b483b2eda3d7eb3f15fe5f7297cd16e94",
+  "member_binding_revision": 143,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "78aa148d2f5000522d79ce7edea59c0a2915944dac1b004f9d9b6e7049ebd9e0",
+  "public_asset": {
+    "bytes": 106856,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "23b87a25436b9eca7d626e82ea25938b483b2eda3d7eb3f15fe5f7297cd16e94",
+    "public_sha256": "307972323743dda207abf668071463a5a65df4fbb524ec86a078362625cfbaf9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T09-39-05-01a27c49-de23-7462-8fe7-220d977fae9e.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 66,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-16T00:46:09.908446+00:00",
+  "summary": "調理中に計量カップへ水を注ぎ、目盛りと水位を確認する場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a27c49-de23-7462-8fe7-220d977fae9e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 101170,
+    "input_tokens": 107315,
+    "output_tokens": 618,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 107933,
+    "uncached_input_tokens": 6145
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "23b87a25436b9eca7d626e82ea25938b483b2eda3d7eb3f15fe5f7297cd16e94",
+    "model": "gpt-6-sol",
+    "reason": "キッチンで計量カップに水を注ぐ場面で、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
