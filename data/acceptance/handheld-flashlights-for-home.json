@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7e00c27f7979ebc8d522e5dabd6a330777ffb3e7cf4ed761f28de2913aff7348",
+  "metadata": {
+    "eval_count": 739,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8909,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "86a449920c6430ba86cf4f5e621a325cf6c3a16878ab37ddd8b0fc00f097d7d0",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Lepro LED flashlight (B005FEGYCO) is a distinct, popular AA-battery model with zoom and IP44 rating, fitting the 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Blukar LED flashlight (B0B42R2GKP) is a distinct rechargeable Type-C model with IPX6 rating and 4 modes, fitting the 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic BF-BG44K-W (B0D2ZJNBD3) is a distinct AA-battery model sold with Eneloop NEO batteries, fitting the 'battery_ready' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "OHM LHP-3211C7 (B0BN738Y14) is a distinct AAA-battery model with a hook and glow-in-the-dark switch, fitting the 'battery_ready' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Aseki (B0HG4CB7T4) is a distinct rechargeable model featuring COB area lighting and 7 modes, fitting the 'area_light' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Panasonic BF-BM20P-W (B0CJTWTHR6) is a distinct model with lantern functionality and battery level check, fitting the 'area_light' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'handheld-flashlights-for-home' topic. Each product fits its assigned discovery axis (popular, battery_ready, area_light) based on verified listing titles and specifications. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
