@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d536b57f98ff9b2238ce92b4ca11170224757cabf3a5aee5c5d196cb31109d0a",
+  "metadata": {
+    "eval_count": 663,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7668,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "5728cd3812872c2f17b3f0ee5cb03eec435503665255dda0860133305ff72334",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Palmer's Coconut Hydrate Body Oil is a distinct popular body oil. Manufacturer source confirms identity and coconut oil content.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Johnson's Baby Oil Unscented is a distinct popular body/baby oil. Manufacturer source confirms identity and mineral oil base.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SAKURA&NATURAL Rice Bran Oil is a distinct rice bran oil product. Marketplace and manufacturer sources confirm 100% natural rice bran oil identity.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Macadamia-ya Rice Bran Oil is a distinct rice bran oil product. Manufacturer source confirms identity and usage for body care/massage.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "WELEDA Arnica Massage Oil is a distinct scented massage oil. Manufacturer source confirms identity and herbal scent profile.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Macadamia-ya Rose Geranium Blend is a distinct scented massage oil. Marketplace and manufacturer sources confirm identity as a rice oil base with rose geranium essential oil.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'body oils' category and fit their assigned discovery axes (popular, rice_bran, scented_massage). No duplicates or irrelevant categories detected. Evidence supports product identity and basic usage claims.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
