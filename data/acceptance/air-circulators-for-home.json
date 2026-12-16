@@ -1,0 +1,93 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d9bba5ea8221df8e1bc7317b6abc4ae484884184502741a7483989071afc6b74",
+  "metadata": {
+    "eval_count": 963,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8355,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "6774fc3b6e8f0773b9fee5659e5b275dda93dc26990f4d6d0114b0e456c445fe",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "YAMAZEN AAS-KW15 is a distinct compact model (10 tatami) with specific silent mode specs and manual oscillation features, fitting the 'popular' category.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Koizumi KCF-1561/C is a distinct DC motor model with remote control and specific 'easy disassembly' features, fitting the 'popular' category.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "auto_oscillation_18_tatami",
+            "quote": "3D random airflow. Automatically oscillates up/down and left/right. Delivers wind to every corner of the room."
+          }
+        ],
+        "reason": "Iris Ohyama (B0DWWZ1FMK) is a distinct 18-tatami model with '3D random airflow' and automatic oscillation, fitting the 'auto_oscillation_18_tatami' category.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "auto_oscillation_18_tatami",
+            "quote": "上下左右自動首振り"
+          }
+        ],
+        "reason": "Amazon Basics (B0C9ZT34H3) is a distinct 18-tatami DC motor model with automatic oscillation, fitting the 'auto_oscillation_18_tatami' category.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "disassembly_for_cleaning",
+            "quote": "コンパクト 全分解"
+          }
+        ],
+        "reason": "Iris Ohyama PCF-MKM15EC-W is a distinct 8-tatami model explicitly marketed with 'full disassembly' (全分解) for cleaning, fitting the 'disassembly_for_cleaning' category.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "disassembly_for_cleaning",
+            "quote": "お手入れ簡単 分解丸洗い"
+          }
+        ],
+        "reason": "Iris Ohyama PCF-HD15EC-W is a distinct 8-tatami model with 'disassemble wash' (分解丸洗い) features, fitting the 'disassembly_for_cleaning' category.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items with valid ASINs and clear differentiation based on brand, model number, capacity (tatami size), motor type, and specific features (oscillation patterns, disassembly capabilities). The grouping into 'popular', 'auto_oscillation_18_tatami', and 'disassembly_for_cleaning' is supported by the provided evidence. No duplicates or irrelevant items were detected.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
