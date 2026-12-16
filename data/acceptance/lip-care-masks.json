@@ -1,0 +1,126 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "83057574c54d62d763b4f712cf107f0cb9543d32ec12ca0b27c4359d87d2d908",
+  "metadata": {
+    "eval_count": 1326,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7100,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "51dfc4682a85405fb259c87eb11db6875c1338525c8f92d2fbf3afad3a54affd",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [
+      {
+        "is_duplicate": false,
+        "items": [
+          {
+            "item": "same_product_body",
+            "left_quote": "1回分。美容液パッドで拭いた後、保湿用美容液シートを唇に約1分貼る。",
+            "reason": "Both are single-use sheet masks from the same brand line, but sources confirm different formulations (Standard vs. Plumper with Vanillyl Butyl Ether) and distinct usage sensations.",
+            "right_quote": "1回分。約1分貼るシートにバニリルブチル配合、ピリピリとした使用感。",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "function_structure_difference",
+            "left_quote": "保湿用美容液シート",
+            "reason": "Function differs: p5 is for general moisturizing, p6 includes a plumping effect with a tingling sensation.",
+            "right_quote": "バニリルブチル配合、ピリピリとした使用感",
+            "status": "UNKNOWN"
+          }
+        ],
+        "left_ref": "p5",
+        "reason": "Distinct functional variants (Standard vs. Plumper) with different ingredients and intended effects.",
+        "right_ref": "p6"
+      }
+    ],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ベリーのオーバーナイトリップマスク。ベリーフルーツ由来の保湿成分とヤシ油を配合。"
+          }
+        ],
+        "reason": "Laneige Lip Sleeping Mask is a well-known jar-type overnight mask. Source confirms berry fruit moisturizing ingredients and coconut oil.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Vita Glazed Lip Maskは夜用。スパチュラですくい、唇全体へ均一に塗る。"
+          }
+        ],
+        "reason": "TOCOBO Vita Glazed Lip Mask is a jar-type overnight mask. Source confirms it is for night use and applied with a spatula.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "night_care",
+            "quote": "14.5g。カカドゥプラム版。就寝前などに唇に塗る。"
+          }
+        ],
+        "reason": "SELFBEAUTY Good Night Lip Mask is a jar-type night mask. Source confirms Kakadu Plum and Squalane ingredients for intensive care.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "night_care",
+            "quote": "無香料・無着色。日中のお手入れにも使用可。清潔な指またはリップブラシでなじませる。"
+          }
+        ],
+        "reason": "ORBIS Release by Touch Lip Mask is a jar-type mask. Source confirms it is fragrance-free and color-free, usable day or night.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "single_use",
+            "quote": "1回分。美容液パッドで拭いた後、保湿用美容液シートを唇に約1分貼る。"
+          }
+        ],
+        "reason": "Trendholic Lip Aid Concentrated Mask is a single-use sheet mask. Source confirms the 2-step process (pad then sheet) for about 1 minute.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "single_use",
+            "quote": "1回分。約1分貼るシートにバニリルブチル配合、ピリピリとした使用感。"
+          }
+        ],
+        "reason": "Trendholic Lip Aid Concentrated Mask (Plumper) is a single-use sheet mask variant. Source confirms it contains Vanillyl Butyl Ether for a plumping effect and tingling sensation.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'lip care masks'. The grouping into 'popular', 'night_care' (jar/balm type), and 'single_use' (sheet/step-type) is logically sound. Products p5 and p6 are confirmed as distinct variants (Standard vs. Plumper with different ingredients like Vanillyl Butyl Ether) based on manufacturer sources, not mere packaging differences. No unrelated categories or accessories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

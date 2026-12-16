@@ -1,0 +1,413 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/lip-care-masks.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "night_care",
+      "keywords": [
+        "夜のケアに使う塗るタイプ"
+      ],
+      "label": "夜のケアに使う塗るタイプ"
+    },
+    {
+      "id": "single_use",
+      "keywords": [
+        "1回分の集中マスク"
+      ],
+      "label": "1回分の集中マスク"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/lip-care-masks/lip-care-masks.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "83057574c54d62d763b4f712cf107f0cb9543d32ec12ca0b27c4359d87d2d908",
+    "metadata": {
+      "eval_count": 1326,
+      "model": "qwen3.5:27b",
+      "prompt_eval_count": 7100,
+      "provider": "ollama"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": true,
+      "claims_grounded": true,
+      "complete_comparison": true,
+      "distinct_products": true,
+      "duplicate_pair_checks": [
+        {
+          "is_duplicate": false,
+          "items": [
+            {
+              "item": "same_product_body",
+              "left_quote": "1回分。美容液パッドで拭いた後、保湿用美容液シートを唇に約1分貼る。",
+              "reason": "Both are single-use sheet masks from the same brand line, but sources confirm different formulations (Standard vs. Plumper with Vanillyl Butyl Ether) and distinct usage sensations.",
+              "right_quote": "1回分。約1分貼るシートにバニリルブチル配合、ピリピリとした使用感。",
+              "status": "UNKNOWN"
+            },
+            {
+              "item": "function_structure_difference",
+              "left_quote": "保湿用美容液シート",
+              "reason": "Function differs: p5 is for general moisturizing, p6 includes a plumping effect with a tingling sensation.",
+              "right_quote": "バニリルブチル配合、ピリピリとした使用感",
+              "status": "UNKNOWN"
+            }
+          ],
+          "left_ref": "p5",
+          "reason": "Distinct functional variants (Standard vs. Plumper) with different ingredients and intended effects.",
+          "right_ref": "p6"
+        }
+      ],
+      "editorial_voice_appropriate": true,
+      "internal_qa_leak_absent": true,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ベリーのオーバーナイトリップマスク。ベリーフルーツ由来の保湿成分とヤシ油を配合。"
+            }
+          ],
+          "reason": "Laneige Lip Sleeping Mask is a well-known jar-type overnight mask. Source confirms berry fruit moisturizing ingredients and coconut oil.",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Vita Glazed Lip Maskは夜用。スパチュラですくい、唇全体へ均一に塗る。"
+            }
+          ],
+          "reason": "TOCOBO Vita Glazed Lip Mask is a jar-type overnight mask. Source confirms it is for night use and applied with a spatula.",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "night_care",
+              "quote": "14.5g。カカドゥプラム版。就寝前などに唇に塗る。"
+            }
+          ],
+          "reason": "SELFBEAUTY Good Night Lip Mask is a jar-type night mask. Source confirms Kakadu Plum and Squalane ingredients for intensive care.",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "night_care",
+              "quote": "無香料・無着色。日中のお手入れにも使用可。清潔な指またはリップブラシでなじませる。"
+            }
+          ],
+          "reason": "ORBIS Release by Touch Lip Mask is a jar-type mask. Source confirms it is fragrance-free and color-free, usable day or night.",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "single_use",
+              "quote": "1回分。美容液パッドで拭いた後、保湿用美容液シートを唇に約1分貼る。"
+            }
+          ],
+          "reason": "Trendholic Lip Aid Concentrated Mask is a single-use sheet mask. Source confirms the 2-step process (pad then sheet) for about 1 minute.",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "single_use",
+              "quote": "1回分。約1分貼るシートにバニリルブチル配合、ピリピリとした使用感。"
+            }
+          ],
+          "reason": "Trendholic Lip Aid Concentrated Mask (Plumper) is a single-use sheet mask variant. Source confirms it contains Vanillyl Butyl Ether for a plumping effect and tingling sensation.",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": true,
+      "reason": "All six products are distinct items appropriate for the topic 'lip care masks'. The grouping into 'popular', 'night_care' (jar/balm type), and 'single_use' (sheet/step-type) is logically sound. Products p5 and p6 are confirmed as distinct variants (Standard vs. Plumper with different ingredients like Vanillyl Butyl Ether) based on manufacturer sources, not mere packaging differences. No unrelated categories or accessories were found.",
+      "recommendation_conclusion": true,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "ラネージュ リップスリーピングマスク ベリー 20g リップクリーム リップマスク リップバーム リップスクラブ 唇 パック 保湿 韓国",
+      "asin": "B07XXPHQZK",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-14T06:28:30.636467+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/717s+TFbdEL._AC_UL320_.jpg",
+      "observed_price": 2365,
+      "product_id": "AMZ-B07XXPHQZK",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p1",
+      "review_count": 61316,
+      "search_key": "ラネージュ リップスリーピングマスク ベリー 20g リップクリ",
+      "selection_reason": "ラネージュ リップスリーピングマスク ベリー 20g リップクリーム リップマスク リップバーム リップスクラブ 唇 パック 保湿 韓国",
+      "sources": [
+        {
+          "excerpt": "ベリーのオーバーナイトリップマスク。ベリーフルーツ由来の保湿成分とヤシ油を配合。",
+          "source_type": "manufacturer_official",
+          "title": "ラネージュ リップスリーピングマスク",
+          "url": "https://jp.laneige.com/products/lip-sleeping-mask",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "TOCOBO(トコボ) ビタグレーズドリップマスク 20ml 高保湿 ツヤ 濃密バーム リップパック ナイトリップケア 唇の乾燥対策 うるおいケア 韓国コスメ",
+      "asin": "B0CBTJNF6Z",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-14T06:28:30.636467+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61In9JSv1SL._AC_UL320_.jpg",
+      "observed_price": 1780,
+      "product_id": "AMZ-B0CBTJNF6Z",
+      "provisional": false,
+      "rating": 4.6,
+      "ref": "p2",
+      "review_count": 1519,
+      "search_key": "TOCOBO(トコボ) ビタグレーズドリップマスク 20ml 高",
+      "selection_reason": "TOCOBO(トコボ) ビタグレーズドリップマスク 20ml 高保湿 ツヤ 濃密バーム リップパック ナイトリップケア 唇の乾燥対策 うるおいケア 韓国コスメ",
+      "sources": [
+        {
+          "excerpt": "Vita Glazed Lip Maskは夜用。スパチュラですくい、唇全体へ均一に塗る。",
+          "source_type": "manufacturer_official",
+          "title": "TOCOBO Vita Glazed Lip Mask",
+          "url": "https://tocobo.us/collections/best-sellers/products/lip-mask-4-options",
+          "verified": true
+        },
+        {
+          "excerpt": "Vita Glazed Lip Mask、20mL。",
+          "source_type": "manufacturer_official",
+          "title": "TOCOBO リップ商品一覧",
+          "url": "https://www.tocobo.co.kr/category/lip/52/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【公式】SELFBEAUTY ユニコニック グッドナイト リップマスク 14.5g カカドゥプラム リップ下地 夜用リップ 唇パック 保湿 乾燥対策 ビタミンC ナイトリップ",
+      "asin": "B08S35W1YT",
+      "brand": "self beauty",
+      "candidate_price_observed_at": "2026-12-14T06:28:30.636467+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "night_care",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/513UZHcA5mL._AC_UL320_.jpg",
+      "observed_price": 1950,
+      "product_id": "AMZ-B08S35W1YT",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p3",
+      "review_count": 384,
+      "search_key": "self beauty SELFBEAUTY ユニコニック グッドナイト リップマスク",
+      "selection_reason": "【公式】SELFBEAUTY ユニコニック グッドナイト リップマスク 14.5g カカドゥプラム リップ下地 夜用リップ 唇パック 保湿 乾燥対策 ビタミンC ナイトリップ",
+      "sources": [
+        {
+          "brand": "self beauty",
+          "excerpt": "SELFBEAUTY Uniconic, Good Night Lip Mask, 0.5 oz (14.5 g), Kakadu Plum Lip Base, Night Lip, Lip Pack, Moisturizing, Dry Protection, Vitamin C, Night Trip\nAbout this item\n【Thick, Closely-Attaching Night Mask】The balm, which melts at body temperature, attaches perfectly to your lips, preventing dryness during sleep and maintaining plump moisture until morning\nFormulated with Kakadu Plum & Squalane: Plant extracts containing vitamin C and squalane moisturize down to the stratum corneum, providing intensive care for lips prone to dryness and flakiness\n【Smooth Lips with Gentle Exfoliation】Apply generously at night and allow to absorb. Afterward, gently wipe off with a tissue or cotton swab for smooth, well-adhering lipstick\n【Vegan & Allergen-Free Fragrance】Made with a vegan formula free from petroleum jelly (petrolatum) and animal-derived ingredients, providing a pleasant feel even for sensitive lips\n【Matte Lip and Tint Base Primer】Whether used as a night-time intensive lip mask, a base for matte lips, or a primer before layering lips, applying a thin layer can prevent dryness and flaking, supporting smooth lipstick adherence with 2-STEP care › See more product details\nBrand self beauty\nItem Form Cream\nSkin Type All, Combination, Dry, Normal, Oily, Sensitive\nColor 1. Kakaduplum\nProduct Benefits Moisturizing\nFlavor western smoke\nMaterial Feature Plant Base\nMaterial Type Free Animal By Product Free, Hypoallergenic, Vegetarian\nItem Weight 90 g\nNumber of Items 1 See more\nVisit the self beauty Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "SELFBEAUTY Uniconic, Good Night Lip Mask, 0.5 oz (14.5 g), Kakadu Plum Lip Base, Night Lip, Lip Pack, Moisturizing, Dry Protection, Vitamin C, Night Trip",
+          "url": "https://www.amazon.co.jp/dp/B08S35W1YT?th=1",
+          "verified": true
+        },
+        {
+          "excerpt": "14.5g。カカドゥプラム版。就寝前などに唇に塗る。",
+          "source_type": "retailer",
+          "title": "SELF BEAUTY グッドナイトリップマスク カカドゥプラム",
+          "url": "https://store.dearpalee.com/items/110489947",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "オルビス(ORBIS) リリースバイタッチ リップマスク ◎夜用保湿リップマスク◎ リップクリーム 01.リップマスク 1個 (x 1)",
+      "asin": "B08L8RNBRK",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-14T06:28:30.636467+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "night_care",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51k7IOt6XKL._AC_UL320_.jpg",
+      "observed_price": 1320,
+      "product_id": "AMZ-B08L8RNBRK",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 118,
+      "search_key": "オルビス(ORBIS) リリースバイタッチ リップマスク ◎夜用",
+      "selection_reason": "オルビス(ORBIS) リリースバイタッチ リップマスク ◎夜用保湿リップマスク◎ リップクリーム 01.リップマスク 1個 (x 1)",
+      "sources": [
+        {
+          "excerpt": "無香料・無着色。日中のお手入れにも使用可。清潔な指またはリップブラシでなじませる。",
+          "source_type": "manufacturer_official",
+          "title": "オルビス リリースバイタッチ リップマスク",
+          "url": "https://www.orbis.co.jp/small/1551023/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "トレンドホリック リップエイド 集中マスク カサつき 荒れ 角質OFF ぷるぷる 美容液 マスク リップケア 1回分 保湿",
+      "asin": "B098TR47M3",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-14T06:28:30.636467+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "single_use",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61yL6hbbt+L._AC_UL320_.jpg",
+      "observed_price": 330,
+      "product_id": "AMZ-B098TR47M3",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 366,
+      "search_key": "トレンドホリック リップエイド 集中マスク カサつき 荒れ 角質",
+      "selection_reason": "トレンドホリック リップエイド 集中マスク カサつき 荒れ 角質OFF ぷるぷる 美容液 マスク リップケア 1回分 保湿",
+      "sources": [
+        {
+          "excerpt": "1回分。美容液パッドで拭いた後、保湿用美容液シートを唇に約1分貼る。",
+          "source_type": "manufacturer_official",
+          "title": "石澤研究所 リップエイド集中マスク",
+          "url": "https://www.ishizawa-lab.co.jp/trendholic-aid/lipaid.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "トレンドホリック リップエイド 集中マスク (プランパー) カサつき 荒れ 角質OFF ぷるぷる 美容液 プランプアップ リップケア 1回分",
+      "asin": "B0B1X4RDQ6",
+      "brand": "",
+      "candidate_price_observed_at": "2026-12-14T06:28:30.636467+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "single_use",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61FkBqniMHL._AC_UL320_.jpg",
+      "observed_price": 330,
+      "product_id": "AMZ-B0B1X4RDQ6",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p6",
+      "review_count": 134,
+      "search_key": "トレンドホリック リップエイド 集中マスク (プランパー) カサ",
+      "selection_reason": "トレンドホリック リップエイド 集中マスク (プランパー) カサつき 荒れ 角質OFF ぷるぷる 美容液 プランプアップ リップケア 1回分",
+      "sources": [
+        {
+          "excerpt": "1回分。約1分貼るシートにバニリルブチル配合、ピリピリとした使用感。",
+          "source_type": "manufacturer_official",
+          "title": "石澤研究所 リップエイド集中マスク プランパー",
+          "url": "https://www.ishizawa-lab.co.jp/trendholic-aid/lipaidplumper.html",
+          "verified": true
+        },
+        {
+          "excerpt": "通常とプランパーはそれぞれ配合を別掲。",
+          "source_type": "manufacturer_official",
+          "title": "石澤研究所 通常・プランパー全成分",
+          "url": "https://www.ishizawa-lab.co.jp/seibun/trendholic-aid.html",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": {
+              "quote": "ベリーのオーバーナイトリップマスク。ベリーフルーツ由来の保湿成分とヤシ油を配合。",
+              "source_url": "https://jp.laneige.com/products/lip-sleeping-mask"
+            },
+            "asin": "B07XXPHQZK",
+            "reason": "ベリーのジャー入り夜用リップマスク。寝る前に唇へ塗るタイプで、内容量は20gです。"
+          },
+          {
+            "anchor": {
+              "quote": "Vita Glazed Lip Maskは夜用。スパチュラですくい、唇全体へ均一に塗る。",
+              "source_url": "https://tocobo.us/collections/best-sellers/products/lip-mask-4-options"
+            },
+            "asin": "B0CBTJNF6Z",
+            "reason": "ジャーに入ったバーム状のリップマスク。スパチュラでとって唇全体に広げる、20mLの夜用タイプです。"
+          }
+        ]
+      },
+      {
+        "axis_id": "night_care",
+        "products": [
+          {
+            "anchor": {
+              "quote": "14.5g。カカドゥプラム版。就寝前などに唇に塗る。",
+              "source_url": "https://store.dearpalee.com/items/110489947"
+            },
+            "asin": "B08S35W1YT",
+            "reason": "カカドゥプラムを使った14.5g入りの夜用リップマスク。ピンクのジャーから取って唇に塗るタイプです。"
+          },
+          {
+            "anchor": {
+              "quote": "無香料・無着色。日中のお手入れにも使用可。清潔な指またはリップブラシでなじませる。",
+              "source_url": "https://www.orbis.co.jp/small/1551023/"
+            },
+            "asin": "B08L8RNBRK",
+            "reason": "寝る前だけでなく、日中にも使える無香料・無着色のジャー入りリップマスク。指先かリップブラシで唇になじませます。"
+          }
+        ]
+      },
+      {
+        "axis_id": "single_use",
+        "products": [
+          {
+            "anchor": {
+              "quote": "1回分。美容液パッドで拭いた後、保湿用美容液シートを唇に約1分貼る。",
+              "source_url": "https://www.ishizawa-lab.co.jp/trendholic-aid/lipaid.html"
+            },
+            "asin": "B098TR47M3",
+            "reason": "美容液パッドで唇を整えてから、シートを約1分貼る1回分のリップマスク。塗ったまま寝るタイプとは手順が違います。"
+          },
+          {
+            "anchor": {
+              "quote": "1回分。約1分貼るシートにバニリルブチル配合、ピリピリとした使用感。",
+              "source_url": "https://www.ishizawa-lab.co.jp/trendholic-aid/lipaidplumper.html"
+            },
+            "asin": "B0B1X4RDQ6",
+            "reason": "1回分の2ステップ式。パッドの後にシートを約1分貼ります。温感を伴うプランパータイプで、通常タイプとはシートの配合が異なります。"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 18,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "lip-care-masks"
+}
