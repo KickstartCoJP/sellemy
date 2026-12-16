@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "83f85f26b9d2c15a4ff2e7b5ddccf3cbe1ee3619bb2de387083acde1b25c6f1a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20245,
+    "member_binding_revision": 4,
+    "output_tokens": 914,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 133,
+    "reused_product_qa": true,
+    "session_id": "01a27c2d-e41d-7773-9890-18d77a9aad08",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "05b54ef735eb2dae1c6a9c3f710e69669b14fce4338aa410c346d7ca74686c26",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メーカー資料に「Rechargeable Night Light」「Wireless Motion Sensor Night Light; Closet, Cabinet」とあり、収納向けの充電式人感ライトとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料の「NIT-BLA6JF-WN 06-0133 LED Motion Sensor Light with Hanger」から、ハンガー付きの人感ライトと識別できる。「4 AAA batteries」とあり、p1の充電式ライトとは点灯用電源も異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_sensor_bar",
+            "quote": "人感センサーライト 室内 LED バー ライト 充電式 キャビネットライト 2200mAh 40cm"
+          }
+        ],
+        "reason": "掲載資料に「LED バー ライト 充電式 キャビネットライト」「40cm」とあり、充電式バー型ライトの切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_sensor_bar",
+            "quote": "薄型バー形状（200×30×20mm）。マグネット／3M両面テープ。人感センサー。USB Type-C充電式。"
+          }
+        ],
+        "reason": "メーカー資料に「薄型バー形状（200×30×20mm）」「人感センサー。USB Type-C充電式」とあり、充電式バー型センサーライトとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "touch_control",
+            "quote": "短く押すとオン/オフになり、長押しすると明るさを調節できます。"
+          }
+        ],
+        "reason": "掲載資料に「タッチライト」とあり、「短く押すとオン/オフになり、長押しすると明るさを調節できます」と操作方法も示されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "touch_control",
+            "quote": "The light bar is very easy to use with touch control."
+          }
+        ],
+        "reason": "掲載資料に「2000mAh Touch Light」「Three color temperature settings and five brightness levels」とあり、手で操作するライトとして紹介できる。p5との違いはセット数だけに依存せず、掲載された調光・調色機能から説明できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも収納まわりで使えるライトとして識別でき、指定された各紹介切り口に2商品ずつ適合する。掲載情報から各商品の点灯方式や形状などを説明できる。商品本体の重複や対象外商品の積極的な証拠はない。記事未提出のため記事本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
