@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3eb6899bed52c70231271bb3cc223accb5700f751cbc63342aad85017c95bba7",
+  "generated_at": "2026-12-16T00:55:09.874776+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a0c9e4eedc25c27cb1e51f6112da375bba195e7fbea6b89bfc48e55ddcb7dfb5",
+  "member_binding_revision": 143,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ca2b7be754b3062cbd2648175e7754fbc92c1c4ca501684b842195205e3ed475",
+  "public_asset": {
+    "bytes": 108506,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a0c9e4eedc25c27cb1e51f6112da375bba195e7fbea6b89bfc48e55ddcb7dfb5",
+    "public_sha256": "f967029c3f3c222802a8d3f6099f4f59f4e83597a924d9efebdc4443c0846472",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T09-39-05-01a27c49-de23-7462-8fe7-220d977fae9e.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 65,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-16T00:55:09.875874+00:00",
+  "summary": "自宅の食卓で電動オープナーをコルク栓に合わせる場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a27c49-de23-7462-8fe7-220d977fae9e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 137952,
+    "input_tokens": 144137,
+    "output_tokens": 640,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 144777,
+    "uncached_input_tokens": 6185
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "a0c9e4eedc25c27cb1e51f6112da375bba195e7fbea6b89bfc48e55ddcb7dfb5",
+    "model": "gpt-6-sol",
+    "reason": "電動ワインオープナーでワインボトルを開ける場面が写っており、手指や物の形に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

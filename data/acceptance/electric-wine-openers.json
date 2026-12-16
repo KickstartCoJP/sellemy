@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3eb6899bed52c70231271bb3cc223accb5700f751cbc63342aad85017c95bba7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20216,
+    "member_binding_revision": 4,
+    "output_tokens": 1248,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 231,
+    "reused_product_qa": true,
+    "session_id": "01a27c2a-aa11-7c40-97b0-33da1acf6f8f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ca2b7be754b3062cbd2648175e7754fbc92c1c4ca501684b842195205e3ed475",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B08SM8VMDM）は「AIKARO - 電動ワインボトルオープナー 自動電子コルクスクリュー、電池式」と明記する。電池式の本体として紹介でき、人気・定番の枠には提示されたレビュー情報もある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B0G4PKVVPR）は「レコルト 充電式ワインオープナー」「RWO-1(BK)」と明記する。充電式の本体として紹介でき、人気・定番の枠には提示されたレビュー情報もある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_powered",
+            "quote": "【電池式軽量 】単三形電池4本電池を取り付けるタイプです。"
+          }
+        ],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B08VNMMS24）は電動ワインオープナーで、「単三形電池4本電池を取り付けるタイプ」と記す。電池式の切り口に合う。候補名の「ステンレス製」は取得した掲載本文の「本体はABS素材」と食い違うため、材質の主張には使えない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_powered",
+            "quote": "【使用電池】単３電池×４本(別売り)"
+          }
+        ],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B07ZKC6M9P）は「イージーワインオープナー」「EWO-2(W)」および「単３電池×４本(別売り)」と記す。電池式の本体として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable",
+            "quote": "CLITON 4-in-1 Electric Bottle Opener Set Professional Rechargeable Wine Corkscrew with Foil Cutter, Vacuum Wine Stopper, Champagne Stopper"
+          }
+        ],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B0C6CZ7KGT）の商品名は「CLITON 4-in-1 Electric Bottle Opener Set Professional Rechargeable Wine Corkscrew」と記す。充電式オープナー本体を含むセットであり、付属品だけの候補ではない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable",
+            "quote": "AIKARO - 電動ワイン栓抜き 自動コルク抜き, 充電式（セット A）"
+          }
+        ],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B0DZD8HB8W）は「AIKARO - 電動ワイン栓抜き 自動コルク抜き, 充電式（セット A）」と明記する。充電式の本体として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも電動ワインオープナーとして掲載され、各紹介切り口に2件ずつ該当する。懸念のある同一ブランドの組でも、p1は電池式、p6は充電式、p2は充電式RWO-1(BK)、p4は電池式EWO-2(W)と掲載資料に記されており、色やセット内容だけが異なる同一本体とする積極的な根拠はない。各商品の紹介に使える事実があり、商品再選定を要する不適合や重複は示されていない。記事は未提出のため、記事本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
