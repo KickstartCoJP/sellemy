@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "85773f2dced44681c490df4e6c989cdeac1bd29c8a880c75d30b2bbf966a3ce8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20140,
+    "member_binding_revision": 4,
+    "output_tokens": 1069,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 194,
+    "reused_product_qa": true,
+    "session_id": "01a27c26-9ecc-7e40-bf63-488d6fc8633e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "de8182a443a277a109fc08ca88fc6b434783c3d09a4ded8fb7ae29278e2ce94a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "クレジットカードサイズ 携帯用 ポケットルーペ【3倍＆6倍】2種類レンズ／LEDライト／収納用ソフトケース付き"
+          }
+        ],
+        "reason": "掲載情報にカードサイズの携帯用ルーペ、3倍・6倍のレンズとLEDライトが明記されている。日常の持ち歩きに向く選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "手持ち スタンドルーペ 【倍率3.5倍&25倍】2種類レンズ／LEDライト5灯／ブラックライト 付き"
+          }
+        ],
+        "reason": "掲載情報に手持ち・スタンド兼用、3.5倍・25倍のレンズが明記されている。p1とは形状と使い方が異なる選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lighted_pocket",
+            "quote": "池田レンズ工業 LED ライト付き 携帯用 スイングルーペ 3.5倍 35mm CLE-35"
+          }
+        ],
+        "reason": "掲載情報でCLE-35という型番、携帯用スイングルーペ、レンズ径約35mmと識別できる。持ち歩けるポケットルーペに該当する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lighted_pocket",
+            "quote": "品名：ポケットルーペ50（品番：3155）"
+          }
+        ],
+        "reason": "掲載情報で品番3155のポケットルーペ50、レンズ径50mmと識別できる。p3のCLE-35とは別の型番・形状の商品で、持ち歩けるポケットルーペに該当する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lens_diameter",
+            "quote": "ミザールテック MIZAR-TEC 手持ちルーペ 倍率2.5倍 レンズ径90mm 高倍率タイプ 日本製 RL-90"
+          }
+        ],
+        "reason": "掲載情報でRL-90という型番の手持ちルーペ、レンズ径90mmと識別できる。レンズの大きさを切り口に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lens_diameter",
+            "quote": "レンズサイズ:60mm径"
+          }
+        ],
+        "reason": "掲載情報で型番1740-460のハンディルーペ、レンズ径60mmと識別できる。p5とはブランド・型番・レンズ径が異なり、同じ切り口で紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報審査。6商品はルーペとして識別でき、各紹介グループに適合する。p1とp2、p3とp4には同一品の色・包装違いを示す積極的な根拠がなく、掲載情報には形状や型番の違いがある。各商品を事実に沿って紹介できる。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
