@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b603ecc6e2c37f76a363096b07f07a12cd37494f3803949731955b15ba3519d5",
+  "generated_at": "2026-12-16T00:17:52.719461+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "eb09fc83ea8ae0f7b65b2252c711ecbc85cb3aedc8d4498e435760715f191c67",
+  "member_binding_revision": 141,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "21c1b4aeb25f0dddfb9bccc510a303a6f61bff3c5335d1f7ee7b395f425cbea5",
+  "public_asset": {
+    "bytes": 232672,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "eb09fc83ea8ae0f7b65b2252c711ecbc85cb3aedc8d4498e435760715f191c67",
+    "public_sha256": "bcb5292197544f3fc6272fa3c6557c526cea694f03ebbcd7c04e954c2ce2a6c7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T08-56-01-01a27c22-6dd6-74c3-9426-f981f5965dee.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-16T00:17:52.721010+00:00",
+  "summary": "ドレッサーでメイクブラシをケースの仕切りに収める場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a27c22-6dd6-74c3-9426-f981f5965dee",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 147507,
+    "input_tokens": 151740,
+    "output_tokens": 807,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 152547,
+    "uncached_input_tokens": 4233
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "brush organization at a dressing table",
+  "visual_qa": {
+    "image_sha256": "eb09fc83ea8ae0f7b65b2252c711ecbc85cb3aedc8d4498e435760715f191c67",
+    "model": "gpt-6-sol",
+    "reason": "巻き型のメイクブラシケースとブラシが写っており、手や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
