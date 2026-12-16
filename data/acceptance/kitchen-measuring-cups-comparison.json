@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d488b9ed88bc38bd57ba1a2155eecc82d202cfa1bd815317466259d86f46cf88",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 18560,
+    "input_tokens": 18699,
+    "member_binding_revision": 4,
+    "output_tokens": 1028,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 177,
+    "reused_product_qa": true,
+    "session_id": "01a27c29-d98a-72c2-93d6-a83177161da9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "78aa148d2f5000522d79ce7edea59c0a2915944dac1b004f9d9b6e7049ebd9e0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載情報に「Measuring Cup」「500 ml」「BLACKS C-8622」とあり、計量カップとして識別できる。レビュー件数5717件も、指定された「人気・定番」の紹介に利用できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載情報に「DH3111 SELECT100 Measuring Cup, Set of 2」「50 ml」とあり、少量を量る計量カップとして識別できる。指定された「人気・定番」に配置でき、p1とは型番と容量が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "glass_cups",
+            "quote": "HARIO(ハリオ) メジャーカップ ワイド 耐熱ガラス 取っ手付 マルチ 500ml 日本製 CMJW-500"
+          }
+        ],
+        "reason": "確認済み掲載情報に「CMJW-500」と「材質:耐熱ガラス」があり、ガラス製の計量カップとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "glass_cups",
+            "quote": "Material: Full physical tempered glass"
+          }
+        ],
+        "reason": "確認済み掲載情報に「Fire King H498/2615L13 Measuring Cup」「Material: Full physical tempered glass」とあり、p3とは異なる型番のガラス製計量カップとして識別できる。容量表記には500 mlと0.47 Lの食い違いがあるため、正確な容量の主張には使えない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "microwave_dishwasher_cups",
+            "quote": "Microwave Safe, Dishwasher Safe"
+          }
+        ],
+        "reason": "確認済み掲載情報に「&NE NIM-168 Measuring Cup」「Microwave Safe, Dishwasher Safe」とあり、指定された電子レンジ・食洗機対応グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "microwave_dishwasher_cups",
+            "quote": "OXO オクソー 計量カップ アングルドメジャーカップ 中 500ml 電子レンジ 食洗機 対応 耐熱 トライタン製"
+          }
+        ],
+        "reason": "確認済み掲載タイトルに「OXO オクソー 計量カップ アングルドメジャーカップ 中 500ml 電子レンジ 食洗機 対応」とあり、指定グループに適合する。内側の傾斜した目盛りも掲載情報に明記され、p5とは異なる商品として紹介できる。材質表記には食い違いがあるため、材質の具体的な主張には使えない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルと確認済みの商品情報から、それぞれ異なる計量カップとして識別できる。各商品は指定された紹介グループに適合し、用途に沿って個別に紹介できる。記事本文がないため、記事固有の判定項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
