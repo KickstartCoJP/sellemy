@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c2bdf149acf98ca30a7837d44fa59a1e0ef53b746599bc7748d786d8914e5493",
+  "metadata": {
+    "eval_count": 723,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 10998,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "2a808e37f265add4adc78e140583dc6f9533462cd89b06a2cd3f9f98558b0130",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 2-in-2-out HDMI KVM with 4K60Hz and USB3.0, fitting 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 2-in-1-out HDMI KVM with 4K60Hz and USB2.0, fitting 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 2-in-3-out HDMI+DP KVM with 8K60Hz and triple monitor support, fitting 'multiple_monitors' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 2-in-2-out HDMI2.1 KVM with 8K60Hz and dual monitor support, fitting 'multiple_monitors' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 2-in-1-out DP1.4 KVM with 8K60Hz/4K240Hz, fitting 'computer_video_connections' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct USB-C+HDMI KVM with 100W PD and mixed connector support, fitting 'computer_video_connections' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products (p1-p6) are distinct KVM switches with verifiable differences in input/output configurations (2-in-2-out vs 2-in-1-out), connector types (HDMI-only vs HDMI+DP vs USB-C+HDMI), resolution capabilities (4K vs 8K), and monitor support (single vs dual vs triple). No duplicates or irrelevant items found. Evidence supports meaningful recommendation within assigned axes.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

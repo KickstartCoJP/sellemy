@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c2bdf149acf98ca30a7837d44fa59a1e0ef53b746599bc7748d786d8914e5493",
+  "generated_at": "2026-12-16T00:12:18.268581+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9225bfeeecf5f2ababd095814ad983124321946dbbf74d119c4efd2bad1613c1",
+  "member_binding_revision": 141,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2a808e37f265add4adc78e140583dc6f9533462cd89b06a2cd3f9f98558b0130",
+  "public_asset": {
+    "bytes": 109712,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9225bfeeecf5f2ababd095814ad983124321946dbbf74d119c4efd2bad1613c1",
+    "public_sha256": "8b138a47d9cd6686334dc4f75d4866863dcd736d0053b8b8cd90874090d3054f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T08-56-01-01a27c22-6dd6-74c3-9426-f981f5965dee.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 14,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-16T00:12:18.269695+00:00",
+  "summary": "複数のパソコンでモニターを共有するKVMスイッチの場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a27c22-6dd6-74c3-9426-f981f5965dee",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 109703,
+    "input_tokens": 113914,
+    "output_tokens": 835,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 114749,
+    "uncached_input_tokens": 4211
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern shared-workspace scene",
+  "visual_qa": {
+    "image_sha256": "9225bfeeecf5f2ababd095814ad983124321946dbbf74d119c4efd2bad1613c1",
+    "model": "gpt-6-sol",
+    "reason": "KVMスイッチにノートパソコン、デスクトップパソコン、モニターが接続された場面で、明らかな形状や手の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
