@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "acf1b0dcb3c57e89b8844d126a01419cf71cb12a8c80f20d6e31dcdab56e7e3d",
+  "metadata": {
+    "eval_count": 775,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8294,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "cd709b38407df337d6538ea8d1f75f456746be8f3b4514839678f3c3a324e270",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Soflan Aroma Rich is a distinct fabric softener refill (2000ml) with a specific 'Diana' rose scent. It fits the 'popular' axis as a high-volume, well-reviewed item.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Laundrin Classic Floral is a distinct fabric softener refill (1440ml) with a classic floral scent. It fits the 'popular' axis as a high-volume item with manufacturer verification.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Soflan Premium Deodorizing is a distinct fabric softener refill (2100ml) specifically marketed for odor control and room drying. It fits the 'odor_care' axis based on manufacturer claims regarding deodorizing effects.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Humming Deodorizing Feeling is a distinct fabric softener refill (2600ml) with a refreshing green scent and antibacterial claims. It fits the 'odor_care' axis based on listing title and description.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Sarasa No Coloring Additives is a distinct fabric softener refill (1640ml) explicitly marketed as additive-free and safe for babies. It fits the 'formulation_preferences' axis based on verified listing details.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Humming Bare Skin Care is a distinct fabric softener refill (2000ml) explicitly marketed as unscented and fragrance-free. It fits the 'formulation_preferences' axis based on verified listing details.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'fabric-softeners-for-laundry'. Each product fits its assigned discovery axis (popular, odor_care, formulation_preferences) based on verified listing titles and source excerpts. No duplicates, accessories, or unrelated categories were found. Missing optional specifications do not invalidate the selection.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
