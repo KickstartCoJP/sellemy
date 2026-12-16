@@ -1,0 +1,93 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8863b9c6fbfb16028f82ece35f3a3de87bb6af5bccce3dffa6e4049cf4826ab5",
+  "metadata": {
+    "eval_count": 860,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 9255,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "d4c41d058dad913f37f07988b6f2ba1b762b0ea0952b21d24241656ca74b3649",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Koh Gen Do Maifansui Aqua Foundation is a distinct, high-end liquid foundation fitting the 'Popular' axis. Evidence confirms identity and basic specs.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Revlon ColorStay Longwear is a distinct mass-market liquid foundation fitting the 'Popular' axis. Evidence confirms identity and basic specs.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spf50_or_higher",
+            "quote": "SPF50・PA++++ 夏に気になるメイクくずれと紫外線、どちらも一度に解決できる実力派ファンデーション。"
+          }
+        ],
+        "reason": "ORBIS Perfect UV Liquid Foundation is a distinct product with verified SPF50+ specs, fitting the 'SPF50 or higher' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spf50_or_higher",
+            "quote": "SPF50+ PA++++ ファンデーション リキッド状"
+          }
+        ],
+        "reason": "MAQUILLAGE Essence Liquid EX is a distinct product with verified SPF50+ specs, fitting the 'SPF50 or higher' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "matte_finish",
+            "quote": "テカりを抑えて崩れにくく、セミマットな仕上がりに。"
+          }
+        ],
+        "reason": "Maybelline Fit Me Liquid Foundation R is a distinct product with verified semi-matte finish claims, fitting the 'Matte Finish' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "matte_finish",
+            "quote": "ナチュラルに光をまとうルミマット肌へ。"
+          }
+        ],
+        "reason": "Maybelline Super Stay Lumi Matte Liquid Foundation is a distinct product (different series and formulation from p5) with verified matte finish claims, fitting the 'Matte Finish' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct liquid foundations appropriate for the topic. They correctly map to the three comparison axes (Popular, SPF50+, Matte Finish) with two items per axis. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
