@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9d606ef93fd879bca9d64ad31144a1e878edd92ef41cfce6b7c7ee232cc9a89f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 17619,
+    "member_binding_revision": 4,
+    "output_tokens": 997,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 145,
+    "reused_product_qa": true,
+    "session_id": "01a27c27-d912-7630-8fdd-a300f3e5b8c8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1b0d6eeb382ee3958c6ab5c80cf2276e6d7d4e7d7674a0cdfb37b230aa5d4895",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Wellnice Shoe Keeper Shoe Tree High-Grade Red Cedar Fits 24.5-29cm with Brush and Sheepskin Shoe Polishing Cloth"
+          }
+        ],
+        "reason": "掲載資料に「Wellnice Shoe Keeper Shoe Tree」とあり、対象商品を識別できる。人気・定番グループには提示された評価4.3、レビュー4153件も対応する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Shoe Keeper Shoe Tree with Brush and Sheepskin Polishing Cloth, Red Cedar, Fits 23.5-29cm, Wooden"
+          }
+        ],
+        "reason": "Matunokiの掲載資料に「Shoe Keeper Shoe Tree」とあり、対象商品を識別できる。人気・定番グループには提示された評価4.3、レビュー2163件も対応する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mens",
+            "quote": "Collonil (コロニル) Domestic Genuine Product 【SHOE TREE】 Shoe Keeper Wooden Stretcher Prevents Shape Distortion Wrinkle Removal Shape Maintenance Deodorant Moisture Absorption Fragrance Men's Leather"
+          }
+        ],
+        "reason": "掲載資料でCollonilのシューキーパーと識別でき、メンズ向けと明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mens",
+            "quote": "[グリフォーネ] プロ御用達 高級靴専用 ネジ式 シューキーパー AM58 ヒンジ ネジ式 高級 木製 メンズ シューツリー ブナ"
+          }
+        ],
+        "reason": "掲載資料でGRIFONEのネジ式シューキーパーAM58と識別でき、メンズ向けと明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wooden",
+            "quote": "商品コード9510075000。中央バネ式、パイン材と亜鉛メッキ鉄、フリーサイズ24.0～28.0cm。公式店の販売掲載。"
+          }
+        ],
+        "reason": "公式店の資料で商品コード9510075000の木製シューキーパーと識別でき、提示資料には対象ASINへの対応も記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wooden",
+            "quote": "メーカーはウッドキーパーCをスプリングタイプの木製キーパーと表示。"
+          }
+        ],
+        "reason": "対象ASINの掲載資料はColumbus Wood Keeperと記し、提示された公式資料も木製キーパーと記している。木材の種類や寸法は確認済みの事実として扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも革靴用シューキーパーとして紹介でき、各商品の掲載情報から指定された紹介グループへの適合を確認できる。商品本体の重複を示す積極的な根拠はない。性能をうたう掲載文言は、実証済みの性能として扱わない。記事本文がないため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
