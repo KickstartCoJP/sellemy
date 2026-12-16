@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c5d30f00d103f193932913cb0330df47ae63fbc00977d132cdd302282bab58aa",
+  "generated_at": "2026-12-15T23:49:38.738002+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "978dc778c629a95fc084495db1d9906a28deb35205ab0b5b7438dc630a1b9b42",
+  "member_binding_revision": 140,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b4976cf4d13c1b03a6563493f3c6382b309051ec4d1ca31b1d761f91d966b2b0",
+  "public_asset": {
+    "bytes": 131342,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "978dc778c629a95fc084495db1d9906a28deb35205ab0b5b7438dc630a1b9b42",
+    "public_sha256": "2478fdeb58895d637ac19fcff98f0e7dd2ab173dbabbe06f0f703bdb6e4d0f5b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T05-25-42-01a27b61-e107-7240-b57a-5a537b919b1f.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T23:49:38.739404+00:00",
+  "summary": "鏡の前でカールアイロンを使う場面を描いた、検証済みの1536x1024 PNG。",
+  "thread_id": "01a27b61-e107-7240-b57a-5a537b919b1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 163850,
+    "input_tokens": 169795,
+    "output_tokens": 699,
+    "reasoning_output_tokens": 22,
+    "total_tokens": 170494,
+    "uncached_input_tokens": 5945
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "978dc778c629a95fc084495db1d9906a28deb35205ab0b5b7438dc630a1b9b42",
+    "model": "gpt-6-sol",
+    "reason": "女性がカールアイロンで髪を巻いており、手指や器具に明らかな形状の異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
