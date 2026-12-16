@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c5d30f00d103f193932913cb0330df47ae63fbc00977d132cdd302282bab58aa",
+  "metadata": {
+    "eval_count": 728,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8640,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "b4976cf4d13c1b03a6563493f3c6382b309051ec4d1ca31b1d761f91d966b2b0",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Create C73310 SR-32 Ion Curl Pro is a distinct curling iron (32mm) fitting the 'popular' axis. Verified by Amazon listing and brand details.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Salonia Ceramic Curling Iron (25mm) is a distinct curling iron fitting the 'popular' axis. Verified by Amazon listing and manufacturer manual.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Salonia 2-Way Straight & Curly Hair Iron (32mm) is a distinct 2-way iron fitting the 'two_way' axis. Verified by Amazon listing and manufacturer manual.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Vidal Sassoon VSI-2550/KJ is a distinct 2-way iron (25mm) fitting the 'two_way' axis. Verified by Amazon listing and manufacturer official site.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Create Grace Curl (32mm) is a distinct curling iron with international voltage compatibility fitting the 'overseas_voltage' axis. Verified by Amazon listing.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Vidal Sassoon VSI-3214/KJ is a distinct curling iron (32mm) with international voltage compatibility fitting the 'overseas_voltage' axis. Verified by Amazon listing.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'curling-irons-for-hair-styling'. Each product fits its assigned discovery axis (popular, two_way, overseas_voltage) based on verified listing titles and specifications. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
