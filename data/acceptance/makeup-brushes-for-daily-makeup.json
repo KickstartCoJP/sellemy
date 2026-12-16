@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "08272b7b161ead4b704ce5772af5e2f2044e0e1aff34d93e447ca7e64e425455",
+  "metadata": {
+    "eval_count": 615,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 10164,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "a0838a886744ec8e935dc6a9a169c2d3b9dd453efab00d575ef646ec154792e4",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct base makeup set (Foundation + Concealer) from DUcare. Fits 'popular' axis.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 11-piece full set from SIXPLUS. Fits 'popular' axis.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct single Concealer Brush (V01) from DUcare. Fits 'base_makeup_by_area' axis.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct single Multi Foundation Brush from Rosy Rosa. Fits 'base_makeup_by_area' axis.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 6-piece Eye Makeup Set from DUcare. Fits 'eye_makeup_sets' axis.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 3-piece Eye Shadow Set from KAI. Fits 'eye_makeup_sets' axis.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'makeup brushes' category and their assigned discovery axes (popular, base_makeup_by_area, eye_makeup_sets). No duplicates or irrelevant accessories were found. Evidence supports product identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

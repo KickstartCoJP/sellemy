@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "08272b7b161ead4b704ce5772af5e2f2044e0e1aff34d93e447ca7e64e425455",
+  "generated_at": "2026-12-16T00:22:32.959920+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b8c7155eab78be49042dad95159a57b62f42d1d269144cc8f8587401c89afebd",
+  "member_binding_revision": 142,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a0838a886744ec8e935dc6a9a169c2d3b9dd453efab00d575ef646ec154792e4",
+  "public_asset": {
+    "bytes": 93446,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b8c7155eab78be49042dad95159a57b62f42d1d269144cc8f8587401c89afebd",
+    "public_sha256": "84acb6df6fd53b30371864bf09593c77b624692cea328bd0ab50d8254e14746f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T08-56-01-01a27c22-6dd6-74c3-9426-f981f5965dee.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 53,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-16T00:22:32.961327+00:00",
+  "summary": "普段のメイクに使うブラシを選ぶ場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a27c39-f68d-7922-ba8d-72281628effb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59508,
+    "input_tokens": 65769,
+    "output_tokens": 1078,
+    "reasoning_output_tokens": 137,
+    "total_tokens": 66847,
+    "uncached_input_tokens": 6261
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "b8c7155eab78be49042dad95159a57b62f42d1d269144cc8f8587401c89afebd",
+    "model": "gpt-6-sol",
+    "reason": "鏡の中で頬にブラシを当てる姿と、手前でブラシを持つ手に明らかな解剖学的異常や破綻は見られず、記事のテーマにも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
