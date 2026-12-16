@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "401969271ca599d728d3f10337742422a1b999c4115a9b445ae576b9409577ae",
+  "metadata": {
+    "eval_count": 767,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 8283,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "ec24f2a49ed3f1149e87b51b46ffa685281963d25e4914a01871cabef19373f0",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct corded steam iron (SIR-01-A) fitting the 'popular' axis. Manufacturer manual confirms identity and usage.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct handheld garment steamer (DT7132J0) fitting the 'popular' axis. Marketplace listing and manufacturer manual confirm identity and features.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct cordless steam iron (TA-FV440) fitting the 'cordless' axis. Marketplace listing confirms identity and cordless feature.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct cordless steam iron (FV6470J0) fitting the 'cordless' axis. Marketplace listing confirms identity and high steam output.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 2-way steamer/iron (NI-FS70A) fitting the 'hanging_and_press' axis. Marketplace listing confirms hanging and press capabilities.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct 2-way steamer/iron (DV4050J0) fitting the 'hanging_and_press' axis. Marketplace listing confirms compact design and 2-way function.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products (p1-p6) are distinct items with unique ASINs and model numbers appropriate for the 'steam-irons-for-home' topic. They correctly map to the three comparison axes: p1/p2 (popular), p3/p4 (cordless), p5/p6 (hanging_and_press). No evidence of duplicates, accessories masquerading as main products, or category mismatches was found. The 'UNDETERMINED' status in unresolved_pairs reflects a lack of positive duplicate evidence rather than a defect; distinct model numbers (DT7132J0, FV6470J0, DV4050J0) confirm they are different products.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
