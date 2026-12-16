@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e0d8e7c628194a24c4f3ec3b589faed2b584c5cd37ee9f918caac835c15764a4",
+  "generated_at": "2026-12-16T00:26:20.223740+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "45bb77513112d59fbf25a15ac4c0a533e298472c33d6a94900bce77c299f5811",
+  "member_binding_revision": 142,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e0354b461e9cb58232fedebf21bd9381d9cb539a727db8a8a19daa3ae6195941",
+  "public_asset": {
+    "bytes": 86742,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "45bb77513112d59fbf25a15ac4c0a533e298472c33d6a94900bce77c299f5811",
+    "public_sha256": "2c46abf181eb380605e0337262f22738edb2d4260e065ad88a9be06a423e85d5",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T09-21-43-01a27c39-f68d-7922-ba8d-72281628effb.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 70,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-16T00:26:20.225343+00:00",
+  "summary": "洗面台で石けんをトレーに置く場面。設置場所と水回りが伝わる構図。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a27c39-f68d-7922-ba8d-72281628effb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 79822,
+    "input_tokens": 85866,
+    "output_tokens": 784,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 86650,
+    "uncached_input_tokens": 6044
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in washroom scene",
+  "visual_qa": {
+    "image_sha256": "45bb77513112d59fbf25a15ac4c0a533e298472c33d6a94900bce77c299f5811",
+    "model": "gpt-6-sol",
+    "reason": "A hand places a bar of soap on a soap dish beside a sink; no clear anatomical or geometric defect is visible.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
