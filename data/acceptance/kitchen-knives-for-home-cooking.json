@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d4502b1279016f2df6a12e72a169f4ad9a2f028cf34dcbc1c6a13a7ca581acf5",
+  "metadata": {
+    "eval_count": 752,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 7658,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "796bb0c0c7bc6c4367bc870621e6e8fafb68d032fdfe16c3347f804f5604b1b7",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: Shimomura Kogyo Verdun Santoku (165mm). Fits 'popular' axis. Manufacturer source confirms specs (Mo-V steel, 165mm blade).",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: KAI Kansunroku Takumi Saku Santoku (165mm). Fits 'popular' axis. Manufacturer source confirms specs (All stainless, 165mm blade).",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: Victorinox Swiss Classic Paring Knife (11cm). Fits 'small_knives' axis. Marketplace listing confirms serrated blade and 11cm length.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: T-fal Fresh Kitchen Utility Knife (12cm). Fits 'small_knives' axis. Manufacturer source confirms Titanium coating and 12cm blade.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: T-fal Fresh Kitchen Chef Knife (15cm). Fits 'chef_knives' axis. Manufacturer source confirms 15cm blade and Titanium coating.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct product: PAUDIN Gyuto Knife (200mm). Fits 'chef_knives' axis. Marketplace listing confirms 200mm blade, wooden handle, and 5Cr15Mov steel.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the 'kitchen-knives-for-home-cooking' topic. They correctly map to the three comparison axes (popular, small_knives, chef_knives) with no evidence of duplicates, accessories masquerading as main products, or category mismatches. Evidence supports product identity and basic specifications.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

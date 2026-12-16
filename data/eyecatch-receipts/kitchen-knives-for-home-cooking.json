@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d4502b1279016f2df6a12e72a169f4ad9a2f028cf34dcbc1c6a13a7ca581acf5",
+  "generated_at": "2026-12-16T00:02:50.379258+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6b8fde3cff15299eff3a3090f0b8a24140e189fdcbaa740a8fe7d464f1ffbaf4",
+  "member_binding_revision": 141,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "796bb0c0c7bc6c4367bc870621e6e8fafb68d032fdfe16c3347f804f5604b1b7",
+  "public_asset": {
+    "bytes": 208212,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6b8fde3cff15299eff3a3090f0b8a24140e189fdcbaa740a8fe7d464f1ffbaf4",
+    "public_sha256": "8becd8739af2b315c11e81d2d85308e7ce1f29cc4c1417cd10238f41c5b79a17",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T08-56-01-01a27c22-6dd6-74c3-9426-f981f5965dee.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 28,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-16T00:02:50.380839+00:00",
+  "summary": "家庭の台所で包丁を使って食材を切る場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a27c22-6dd6-74c3-9426-f981f5965dee",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 84725,
+    "input_tokens": 88906,
+    "output_tokens": 768,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 89674,
+    "uncached_input_tokens": 4181
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home cooking scene",
+  "visual_qa": {
+    "image_sha256": "6b8fde3cff15299eff3a3090f0b8a24140e189fdcbaa740a8fe7d464f1ffbaf4",
+    "model": "gpt-6-sol",
+    "reason": "包丁でにんじんを切る場面が記事の内容に合っており、手指や包丁に明らかな視覚的欠陥はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
