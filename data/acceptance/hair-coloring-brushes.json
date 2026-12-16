@@ -1,0 +1,93 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "082805eaa4e5c46399ddebc0521dbd473073072c2c53532cfd99fbedb14b3910",
+  "metadata": {
+    "eval_count": 860,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6919,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "1e25560dac24f7658aa6e92dda6adcc58ee06b35169ee182afd29a24de37f431",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Sanbi K-60 is a verified standard hair dye brush (popular axis). Manufacturer source confirms identity and specs.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Osaka Brush M-28 is a verified standard hair dye brush (popular axis). Retailer source confirms identity and specs.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_hair",
+            "quote": "約0.15mmの超極細毛を使用。ブロンズ。日本製。"
+          }
+        ],
+        "reason": "Sanbi K-70 is a verified soft hair dye brush with ultra-fine bristles (brush_hair axis). Manufacturer source confirms 'ultra-fine 0.15mm' feature.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_hair",
+            "quote": "天然毛 馬毛100％ ベス工業 DY-500。日本製。"
+          }
+        ],
+        "reason": "Vess DY-500 is a verified natural horsehair brush (brush_hair axis). Manufacturer source confirms '100% Horsehair' feature.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "comb",
+            "quote": "カラーブラシ ヘアダイブラシ コーム 髪染め プロ仕様"
+          }
+        ],
+        "reason": "Headai-03 is a verified brush with comb feature (comb axis). Marketplace listing explicitly states 'Comb' in title and description.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "comb",
+            "quote": "カラートリートメントが乗せやすく、こぼれにくい２ライン式のブラシです。"
+          }
+        ],
+        "reason": "A's style ntr-brush is a verified brush with comb feature (comb axis). Manufacturer source confirms '2-line brush' and design for detailed coloring.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'hair-coloring-brushes'. Each product fits its assigned discovery axis (popular, brush_hair, comb) based on verified listing titles and manufacturer/retailer sources. No duplicates or irrelevant categories were found.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
