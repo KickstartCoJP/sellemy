@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "83f85f26b9d2c15a4ff2e7b5ddccf3cbe1ee3619bb2de387083acde1b25c6f1a",
+  "generated_at": "2026-12-16T00:48:10.478247+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5ec29b81e966ecf8d104a7567b1db73857e7f45e9d85dca035267b6a282123a6",
+  "member_binding_revision": 143,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "05b54ef735eb2dae1c6a9c3f710e69669b14fce4338aa410c346d7ca74686c26",
+  "public_asset": {
+    "bytes": 108832,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5ec29b81e966ecf8d104a7567b1db73857e7f45e9d85dca035267b6a282123a6",
+    "public_sha256": "d25f19fc442d0a33eba790fcd9e28abc9e800dbb24ba876aa6fca504eedab365",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T09-39-05-01a27c49-de23-7462-8fe7-220d977fae9e.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 14,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-16T00:48:10.479423+00:00",
+  "summary": "クローゼット内のライトが衣類を照らし、服を選ぶ場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a27c49-de23-7462-8fe7-220d977fae9e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119536,
+    "input_tokens": 125658,
+    "output_tokens": 616,
+    "reasoning_output_tokens": 12,
+    "total_tokens": 126274,
+    "uncached_input_tokens": 6122
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "5ec29b81e966ecf8d104a7567b1db73857e7f45e9d85dca035267b6a282123a6",
+    "model": "gpt-6-sol",
+    "reason": "クローゼット内のライトが衣類を照らしており、手や収納の形にも明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
