@@ -1,0 +1,73 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "89e8702a462faf1e3d861bbc7554182b57e8af579463c390db97f60af211174d",
+  "metadata": {
+    "eval_count": 625,
+    "model": "qwen3.5:27b",
+    "prompt_eval_count": 6643,
+    "provider": "ollama",
+    "reused_product_qa": true
+  },
+  "payload_sha256": "5f02fd185473c77c9bcd01f7af17fb6150774bc1f1ea83eed98d883ddb31c6e1",
+  "review": {
+    "buying_guidance": true,
+    "claims_grounded": true,
+    "complete_comparison": true,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": true,
+    "internal_qa_leak_absent": true,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct eyebrow razor (L-shape) fitting 'popular' axis. Verified by manufacturer source.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct manual face shaver (holder with blade) fitting 'popular' axis. Verified by manufacturer source.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct disposable razor with micro-guard fitting 'guarded_manual' axis. Verified by manufacturer source.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct guarded razor for wide areas fitting 'guarded_manual' axis. Verified by manufacturer source.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct electric stick shaver fitting 'electric_face_shavers' axis. Verified by manufacturer source.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Distinct electric battery-operated shaver fitting 'electric_face_shavers' axis. Verified by manufacturer source.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": true,
+    "reason": "All six products are distinct items appropriate for the topic 'facial razors for home'. They correctly map to the three comparison axes (popular, guarded_manual, electric_face_shavers) with two products per axis. No duplicates, accessories mistaken for main products, or irrelevant categories were found. Evidence supports product identity and group fit.",
+    "recommendation_conclusion": true,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
