@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cba898ba409a5d0579aa7db31ee241ae772e9a1d0d8ba6ecaba43559261eb152",
+  "generated_at": "2026-12-15T23:45:55.302388+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6cc9e4e4cf76f65990156be0a76dd1d18c08d1ecc4091ec03f0e43bbf9fa48d7",
+  "member_binding_revision": 140,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9a58bb14d1b2daa3177c478ac1176c1ce6e850d14b2a8a4274e1f3010a24c904",
+  "public_asset": {
+    "bytes": 94970,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6cc9e4e4cf76f65990156be0a76dd1d18c08d1ecc4091ec03f0e43bbf9fa48d7",
+    "public_sha256": "5dc11ea79fd73a1f448370111b55e0c00e2109f1ac55b747ceda46d6a5cf9fdb",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T05-25-42-01a27b61-e107-7240-b57a-5a537b919b1f.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-15T23:45:55.303475+00:00",
+  "summary": "浴槽脇の床と目地をブラシで掃除する場面を描いた、検証済みの1536x1024 PNG。",
+  "thread_id": "01a27b61-e107-7240-b57a-5a537b919b1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 128109,
+    "input_tokens": 134094,
+    "output_tokens": 696,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 134790,
+    "uncached_input_tokens": 5985
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom cleaning lifestyle",
+  "visual_qa": {
+    "image_sha256": "6cc9e4e4cf76f65990156be0a76dd1d18c08d1ecc4091ec03f0e43bbf9fa48d7",
+    "model": "gpt-6-sol",
+    "reason": "浴槽と床の境目をブラシで掃除している場面で、手やブラシに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
