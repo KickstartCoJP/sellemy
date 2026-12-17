@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e537717797b41990f3d606c9b6e5d56d7557e5770cfb1642a47ea12a7ff13c87",
+  "generated_at": "2026-12-17T23:29:23.480520+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "22d701fa67384691d8f500dc822460c78e9b9bd9d7b7532519739e5633f76e14",
+  "member_binding_revision": 148,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f050b0ce1a741f20fea86395bd6e94b0fb996e1b9445bb4595782bd6a29abcc9",
+  "public_asset": {
+    "bytes": 145480,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "22d701fa67384691d8f500dc822460c78e9b9bd9d7b7532519739e5633f76e14",
+    "public_sha256": "ddea690dd24e9c60c6a510b981b908986d30047bfc998a7e898b34e51760019f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T08-14-34-01a28649-35d3-7032-a6ed-1b8ce0cbb72e.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T23:29:23.481652+00:00",
+  "summary": "家庭の台所で料理用温度計のプローブを食材に差し込む場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28649-35d3-7032-a6ed-1b8ce0cbb72e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 121179,
+    "input_tokens": 127348,
+    "output_tokens": 844,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 128192,
+    "uncached_input_tokens": 6169
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "daily goods kitchen lifestyle",
+  "visual_qa": {
+    "image_sha256": "22d701fa67384691d8f500dc822460c78e9b9bd9d7b7532519739e5633f76e14",
+    "model": "gpt-6-sol",
+    "reason": "料理用温度計をローストチキンに差している場面で、手指や器具に明らかな視覚的欠陥は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
