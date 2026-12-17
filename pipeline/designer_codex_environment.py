@@ -57,9 +57,43 @@ def require_shared_source():
             actual=hashlib.sha256((independent/'pipeline/purpose_auto_production.py').read_bytes()).hexdigest()
             if spec['target'] == 'pipeline/purpose_auto_production.py' and actual == spec['after_sha256']:
                 return
+            # A reviewed successor pins both existing Purpose entry files. The
+            # original rollback digest remains accepted; neither branch relies
+            # on a mutable local digest, a caller override, or relaxed matching.
+            if _reviewed_independent_source_matches(production, independent, actual):
+                return
         except (OSError,ValueError,KeyError,TypeError):
             pass
     raise DesignerEnvironmentError('Independent Purpose Designer bridge not installed at approved hash')
+
+
+def _reviewed_independent_source_matches(production: Path, independent: Path, actual: str) -> bool:
+    import hashlib
+    import json
+
+    # This manifest is part of the exact CEO-reviewed Core release, not the
+    # writable independent Purpose runtime. Fail closed for missing/drifted bytes.
+    expected_paths = {
+        'pipeline/purpose_auto_production.py',
+        'pipeline/purpose_regular_ops_tick.py',
+    }
+    try:
+        manifest_path = production/'ops/purpose-designer-reviewed-independent-source.json'
+        spec = json.loads(manifest_path.read_bytes())
+        files = spec['files']
+        if (spec.get('schema') != 'sellemy-purpose-designer-approved-source/v1'
+                or set(files) != expected_paths
+                or actual != files['pipeline/purpose_auto_production.py']):
+            return False
+        return all(
+            isinstance(files[name], str)
+            and len(files[name]) == 64
+            and not (independent/name).is_symlink()
+            and hashlib.sha256((independent/name).read_bytes()).hexdigest() == files[name]
+            for name in sorted(expected_paths)
+        )
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
 
 
 @contextmanager
