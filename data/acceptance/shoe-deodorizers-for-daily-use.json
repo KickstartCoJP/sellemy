@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "18b582c23c5f02d756cdd8fc1441d4497882b42799183cc48cb034811ca2d9b6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20910,
+    "member_binding_revision": 4,
+    "output_tokens": 1249,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 167,
+    "reused_product_qa": true,
+    "session_id": "01a27e07-9eb8-75d3-b2f2-0ac4db14482b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c0a97c06398c8d8053af94189017982ff434f1e9c64b86dad675eda5700210cf",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "グランズレメディ モアビビちゃんの魔法の粉 無香料 50g 靴の消臭パウダー"
+          }
+        ],
+        "reason": "掲載タイトルに「グランズレメディ」「無香料 50g」「靴の消臭パウダー」とあり、靴用の粉末消臭剤として識別できる。レビュー数14560件も定番を探す切り口の手掛かりになる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Dr.Scholl 靴専用 【消臭・抗菌靴スプレー】瞬間消臭×抗菌・防カビ 48時間消臭効果持続 日本製 無香性 150mL"
+          }
+        ],
+        "reason": "掲載タイトルに「Dr.Scholl 靴専用」「消臭・抗菌靴スプレー」「無香性 150mL」とあり、p1とは形状が異なる靴用消臭剤として識別できる。レビュー数9724件も定番を探す切り口の手掛かりになる。持続時間や抗菌性能は、この審査では実証済みの効果として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "powder",
+            "quote": "①靴の中に直接ふりかけます。（片足で2〜3回振り）"
+          }
+        ],
+        "reason": "掲載タイトルは「ＷＩＬＬ ＣＬＥＮＳ」の靴用消臭パウダーを示し、掲載文には「靴の中に直接ふりかけます」とある。p1・p4とはブランドの異なる商品として識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "powder",
+            "quote": "【使用方法】靴の中にパウダーを1～2回振り入れ、上下左右に靴を動かし、パウダーを靴の中全体に馴染ませます。"
+          }
+        ],
+        "reason": "掲載タイトルは「靴NICO」の80g入り靴用消臭パウダーを示し、掲載文に靴の中へ振り入れる使い方がある。記載された除菌率などの性能値を推薦の根拠にはしない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "in_shoe",
+            "quote": "【除湿+脱臭】除湿剤に備長炭と活性炭を特殊配合しているので、湿気をとりながら気になるニオイを脱臭します。"
+          }
+        ],
+        "reason": "掲載タイトルに「ドライペット」「備長炭 除湿剤 シートタイプ くつ用」とあり、靴の中に置くシートとして識別できる。掲載文は湿気取りと脱臭の用途を明記しており、靴の消臭というテーマにも沿う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "in_shoe",
+            "quote": "【ハナマル良品 シューキーパー型 靴 消臭 脱臭 竹炭 バッグ セット内容】①竹炭バッグ「75g/個」"
+          }
+        ],
+        "reason": "掲載タイトルと掲載文に「ハナマル良品」のシューキーパー型竹炭バッグとあり、p5のシート型除湿剤とは別の商品として識別できる。靴に入れて置く使い方に沿う。吸着力や使用年数などの宣伝上の性能主張は実証済みとして扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はそれぞれ異なるブランドと形状・用途で識別でき、靴の消臭というテーマと割り当てられた紹介切り口に適合する。各商品の掲載資料には、個別に紹介するための事実がある。記事本文がないため、本文に関する項目は評価対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
