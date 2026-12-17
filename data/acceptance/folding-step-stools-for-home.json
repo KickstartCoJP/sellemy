@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "54eb2501af7b4f513e0780075f21f912dbc9586f5faf54dd2e774a809cec87c2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19922,
+    "member_binding_revision": 4,
+    "output_tokens": 1341,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 250,
+    "reused_product_qa": true,
+    "session_id": "01a27d5c-f4b6-79c3-ac49-945ee3563e17",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "48d96543b647792834598c99d58f387a5ec9895f5519ceec12363c531bd5c345",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "不二貿易 踏み台 折りたたみ椅子 ステップ台 高さ39cm 滑り止め付き カーキ 86077"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B08317CTR3）は型番86077の折りたたみ踏み台と記載し、使用時の高さ39cm、折りたたみ時の奥行4.5cmを示す。家庭用踏み台として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "不二貿易 踏み台 折りたたみ椅子 ステップ台 高さ22cm 滑り止め付き カーキ 86073"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B08317H73G）は型番86073の折りたたみ踏み台と記載し、使用時の高さ22cm、折りたたみ時の奥行4.5cmを示す。p1とは高さと型番が異なり、低い一段の踏み台として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_step",
+            "quote": "ステップ高さ（cm）：1段目約23.5／2段目約45／3段目約67"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0CTSVKPWG）はOSU-3Rを3段の折りたたみステップと記載し、各段の高さを約23.5cm、約45cm、約67cmと示す。多段タイプとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_step",
+            "quote": "イーサプライ 脚立 折りたたみ 2段 耐荷重160kg ステップ 家庭用 手すりなし クリームベージュ EEX-KYA21BG"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0CYH4DX6W）はEEX-KYA21BGを家庭用の折りたたみ式2段脚立と記載する。多段タイプとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_single_step",
+            "quote": "東谷(Azumaya-kk) クラフタースツール LL 折りたたみ 踏み台 高さ45cm 耐荷重80kg ブラック LFS-413BK"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B085C2F7TC）はLFS-413BKを高さ45cmの折りたたみ踏み台と記載する。高めの一段タイプとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_single_step",
+            "quote": "パークレーン 折りたたみ踏み台 幅40.5×奥行34×高さ45cm 耐荷重100kg ハイタイプ ステップ台 すべり止め付き コンパクト アイボリー"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0CKTCB28L）はパークレーンの折りたたみ踏み台と記載し、高さ45cmを示す。p5と寸法は同じだが、同一商品本体と示す根拠はなく、高めの一段タイプとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用の折りたたみ踏み台として識別でき、各紹介グループに適合する。p1とp2は同一ブランドの系列だが、型番が86077と86073、使用時の高さが39cmと22cmで異なり、用途に応じて個別に紹介できる。重複を示す肯定的な根拠はない。記事は未提出のため、記事本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
