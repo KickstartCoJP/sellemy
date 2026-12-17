@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "95d13895bda2fadea610c7edbadb242b7b8ebcc4646100f63635c60e0088ffbf",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23296,
+    "member_binding_revision": 4,
+    "output_tokens": 1273,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 297,
+    "reused_product_qa": true,
+    "session_id": "01a27d01-3e1d-7792-85f0-723ed3e54ef3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "33ec02411393fe4b1ea8f481338a7fdca3274f342d8b024ba6846b6e4d77a381",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "EVICIVのEVC-1506Sとして識別できる。掲載情報に「サブモニターやセカンドモニターとして、在宅勤務・リモートワーク」とあり、自宅で画面を増やす用途に合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "InnoViewの15.6インチモバイルモニターとして識別できる。掲載情報は「メールを確認しながら文書を編集」する複数画面の用途を示しており、家庭でのPC作業向けに紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_desktop",
+            "quote": "KOORUI モニター 21.5インチ pcモニター 120Hz フルhd 液晶ディスプレイ VAパネル非光沢 スリムベゼル/アイケア・ブルーライト軽減/傾き調整/HDMI＋VGAポート/VESAマウント対応,E2212H"
+          }
+        ],
+        "reason": "KOORUI E2212Hとして識別できる。掲載タイトルに「21.5インチ pcモニター」とあり、机に据え置く21.5型のグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_desktop",
+            "quote": "【Amazon.co.jp 限定】IODATA モニター 21.5型 省電力 (HDMI/アナログRGB/スピーカ付/VESA) EX-A221DB"
+          }
+        ],
+        "reason": "IODATA EX-A221DBとして識別できる。掲載タイトルに「モニター 21.5型」とあり、机に据え置く21.5型のグループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_refresh_gaming",
+            "quote": "IODATA GCFX ゲーミングモニター 24.5型 240Hz 1ms (HDMI/DP/VESA/チルト角調整) EX-GD251UH"
+          }
+        ],
+        "reason": "IODATA EX-GD251UHとして識別できる。掲載タイトルに「ゲーミングモニター 24.5型 240Hz」とあり、240Hz対応のグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_refresh_gaming",
+            "quote": "KTC 24.5インチ ゲーミングモニター 240Hz FHD Fast IPS HDR10 AdaptiveSync対応 3年保証 H25T7-A"
+          },
+          {
+            "axis_id": "high_refresh_gaming",
+            "quote": "【240Hzオーバークロック対応】 最大240Hzの高リフレッシュレートに対応"
+          }
+        ],
+        "reason": "KTC H25T7-Aとして識別できる。掲載タイトルに「ゲーミングモニター 240Hz」とあり、240Hz対応のグループに合う。掲載本文は最大240Hzをオーバークロック対応としているため、紹介時にはその条件を保つ必要がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもコンピュータ用モニターとして識別でき、割り当てられた紹介グループに適合する。p1・p2はブランドが異なるモバイルモニター、p4・p5は同一ブランドでも型番と用途が異なる。据え置き、持ち運び、ゲーム用途の選択肢を、各商品の掲載情報に基づいて紹介できる。記事は未提出のため、記事本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
