@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e72bee0b9366139097b45415e8520e582b9bda75461447ccc8a8100f8807bec0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20745,
+    "member_binding_revision": 4,
+    "output_tokens": 930,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 133,
+    "reused_product_qa": true,
+    "session_id": "01a27bc1-fcbd-7b30-a99c-f790856740fe",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f1a673744566909785e83a59f8232980e7210e886d6f3878bcb99b7ebce69ad5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon商品ページの掲載名にPHILIPSの鼻・耳・眉毛トリマー「NT3650/16」とあり、鼻毛ケアの対象商品と識別できる。提示された評価件数も人気・定番という紹介切り口の参考になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon商品ページの掲載名にパナソニックの鼻毛カッター「ER-GN11-K」とある。提示された評価件数を人気・定番の参考にでき、他のパナソニック製品とは基本型番が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washable_electric",
+            "quote": "水洗いできるスマート洗浄"
+          }
+        ],
+        "reason": "Amazon商品ページの掲載名でパナソニック「ER-GN70-K」を識別でき、掲載文に「水洗いできるスマート洗浄」とある。水洗い対応の電動タイプとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washable_electric",
+            "quote": "本体ごと「そのまま水洗い」できるから、いつも清潔"
+          }
+        ],
+        "reason": "Amazon商品ページの掲載名でパナソニック「ER-GN31-K」を識別でき、掲載文に本体ごとの水洗いが明記されている。p3とは基本型番が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "manual",
+            "quote": "手動タイプなので、電池交換や充電は不要。"
+          }
+        ],
+        "reason": "Amazon商品ページはJoigeoの手動式鼻毛カッターとして掲載し、電池・充電が不要と明記している。安全性や切れ味に関する宣伝表現を裏付けられた性能として扱う必要はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "manual",
+            "quote": "電気を使わない完全手動式のため、充電切れや電池交換の手間が一切かかりません。"
+          }
+        ],
+        "reason": "Amazon商品ページはKELEVOの手動式鼻毛カッターとして掲載し、電気を使わないと明記している。p5との同一本体を示す積極的な根拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも鼻毛カッターとして識別でき、割り当てられた紹介グループに適合する。確認できた商品情報で各商品を簡潔に紹介できる。重複を示す積極的な根拠はなく、未確認の性能や安全性は記事の事実として扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

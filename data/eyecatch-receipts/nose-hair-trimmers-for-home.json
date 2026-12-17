@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e72bee0b9366139097b45415e8520e582b9bda75461447ccc8a8100f8807bec0",
+  "generated_at": "2026-12-17T23:18:09.485948+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a0670599fcd598d1bd74e0d6b3676e404895a5d37af22af4d25d40f8d2c2c607",
+  "member_binding_revision": 148,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f1a673744566909785e83a59f8232980e7210e886d6f3878bcb99b7ebce69ad5",
+  "public_asset": {
+    "bytes": 132862,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a0670599fcd598d1bd74e0d6b3676e404895a5d37af22af4d25d40f8d2c2c607",
+    "public_sha256": "b9cc52b243dcddc9a8d0b9c86cee073940849923451d951d1ec1820bf77e2f99",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T08-14-34-01a28649-35d3-7032-a6ed-1b8ce0cbb72e.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T23:18:09.487132+00:00",
+  "summary": "洗面台で鼻毛カッターを使う直前の場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28649-35d3-7032-a6ed-1b8ce0cbb72e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 65905,
+    "input_tokens": 72072,
+    "output_tokens": 851,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 72923,
+    "uncached_input_tokens": 6167
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "a0670599fcd598d1bd74e0d6b3676e404895a5d37af22af4d25d40f8d2c2c607",
+    "model": "gpt-6-sol",
+    "reason": "鼻毛カッターを鼻元に持つ人物が写っており、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
