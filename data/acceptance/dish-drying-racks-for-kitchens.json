@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0e75fd1ddb16c13e00d40e02ea4ddae75f57acc650044e10b6aa8b78ee14782d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19376,
+    "member_binding_revision": 4,
+    "output_tokens": 1233,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 271,
+    "reused_product_qa": true,
+    "session_id": "01a27c1f-a9d8-7691-9a5a-04de8af2c01f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c1f1b1d3858ab10d5e8011fc43793b15e43b81e8bf83788b7e88fcd2229e425b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "パール金属 金属 食器 水切り かご 水が流れる トレー付 ブラック タテ置き 黒 アルデオ HB-4594"
+          }
+        ],
+        "reason": "掲載タイトルの「アルデオ HB-4594」「水が流れる トレー付」「タテ置き」から、トレー付きの食器用水切りかごとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "HOLO PP+TPR 水切りかご 折りたたみ 水切り 食器ラック バスケット ディッシュラック 止水栓付き 洗い桶"
+          }
+        ],
+        "reason": "掲載タイトルに「折りたたみ 水切り 食器ラック」「止水栓付き 洗い桶」とあり、折りたたみ式の水切りかごとして紹介できる。乾燥速度や安全性などの宣伝上の主張は推薦根拠に含めない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sink_layout",
+            "quote": "排水のずるは移動できるので縦置き・横置きどちらでも対応できます。"
+          }
+        ],
+        "reason": "掲載情報は型番0048の水切りラックを示し、排水ノズルを移動して縦置き・横置きに対応する旨を明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sink_layout",
+            "quote": "設置可能なシンクサイズ:シンク内奥行き40.5cm以上、51.5cm以下"
+          }
+        ],
+        "reason": "掲載タイトルに「シンク 水切りラック 伸縮」「SH-024」とあり、設置可能なシンク内奥行きも示されている。シンクの寸法に合わせる切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "with_hood",
+            "quote": "リス(RISU) 水切りかご ディッシュドレイナー フード付き L ホワイト 幅33.2×奥行45.5×高さ27.1cm HOME&HOME 日本製"
+          }
+        ],
+        "reason": "掲載タイトルからHOME&HOMEのフード付き水切りかごと識別できる。タイトルのLと詳細欄のMは食い違うため、サイズを特定した紹介には使えない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "with_hood",
+            "quote": "イノマタ化学(Inomata-k) 水切りセット クリアーフード付き M型 日本製"
+          }
+        ],
+        "reason": "掲載タイトルに「水切りセット クリアーフード付き M型」、詳細欄に型番0050とあり、フード付きの水切りセットとして識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも食器用の水切りかご・ラックで、割り当てられた紹介切り口に沿って個別に紹介できる。p3とp6は同じメーカーだが、掲載情報では型番が0048と0050で異なり、p6には「クリアーフード付き」とある。重複を示す積極的な根拠はない。p5は掲載タイトルがL、詳細欄がMで食い違うため、記事でサイズを断定する際は正確なバリエーションの確認が必要。記事は未提出のため記事専用項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

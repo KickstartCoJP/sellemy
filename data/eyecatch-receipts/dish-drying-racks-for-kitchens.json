@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0e75fd1ddb16c13e00d40e02ea4ddae75f57acc650044e10b6aa8b78ee14782d",
+  "generated_at": "2026-12-17T22:21:11.130012+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "baf12c2ec28b9d41e10f9b6a432c3252a470ee554fadee1f9cb7c1ddeca2ed9b",
+  "member_binding_revision": 145,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c1f1b1d3858ab10d5e8011fc43793b15e43b81e8bf83788b7e88fcd2229e425b",
+  "public_asset": {
+    "bytes": 131202,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "baf12c2ec28b9d41e10f9b6a432c3252a470ee554fadee1f9cb7c1ddeca2ed9b",
+    "public_sha256": "09a0bcfc52152075ecf9187d552ef5594b6699dbb3714b53a7a483705f991a13",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-15-05-01a28612-bf1c-74d2-9947-7a24fdf4b05c.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 78,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T22:21:11.131457+00:00",
+  "summary": "食器を置く量、シンク横の設置スペース、水受けからの排水が伝わる生活シーン。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a28616-c467-7962-bdde-fc31ab96d4ab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 89521,
+    "input_tokens": 97268,
+    "output_tokens": 1754,
+    "reasoning_output_tokens": 322,
+    "total_tokens": 99022,
+    "uncached_input_tokens": 7747
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen lifestyle",
+  "visual_qa": {
+    "image_sha256": "baf12c2ec28b9d41e10f9b6a432c3252a470ee554fadee1f9cb7c1ddeca2ed9b",
+    "model": "gpt-6-sol",
+    "reason": "食器用水切りかごを使う台所の場面で、見えている手や食器、かごに明らかな形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
