@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6742b876b37f6035dc9999d03db5eff920db333cdde930a3481c3c04bf1352a1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19354,
+    "member_binding_revision": 4,
+    "output_tokens": 1131,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 311,
+    "reused_product_qa": true,
+    "session_id": "01a2846e-01f8-74f1-b5ad-f8f2add059b9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f9910845f65b50c079a2599f1b7310b9323cf239d2e9742027b1bb0ac6532da6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「マグネット まな板スタンド」「5138」、掲載本文は「対応サイズ:厚み約2.5㎝・約1.5㎝までのまな板を各1枚ずつ収納可能」と記載。まな板用で、取り付け方式も識別できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「吸盤まな板スタンド」「3499」、掲載本文は「吸盤:PVC×4」「シンクの内壁面にも取り付け可能」と記載。p1とは取り付け構造が異なるまな板用商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "board_only_countertop",
+            "quote": "まな板をコンパクトに立てて収納。薄いまな板と厚手のまな板を収納可能。"
+          }
+        ],
+        "reason": "掲載タイトルは「まな板スタンド」「2496」、掲載本文は「まな板をコンパクトに立てて収納」と記載。置き型のまな板収納として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "board_only_countertop",
+            "quote": "パール金属 シンプルストレージ まな板 スタンド HB-1991"
+          }
+        ],
+        "reason": "掲載タイトルは「まな板 スタンド HB-1991」。掲載本文の「製品サイズ:(約)幅115×奥行130×高さ100mm」「すべり止め/合成ゴム」も、置き型のまな板収納という割り当てと整合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "board_and_knife",
+            "quote": "tower カッティングボード&ナイフスタンド タワー ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルは「カッティングボード&ナイフスタンド」。まな板と包丁を一緒に収納するグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "board_and_knife",
+            "quote": "パール金属 シンプルストレージ 包丁・まな板 スタンド ホワイト HB-312"
+          }
+        ],
+        "reason": "掲載タイトルは「包丁・まな板 スタンド」「HB-312」。まな板と包丁を一緒に収納するグループに適合し、p5とはブランドと商品系列が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしの根拠情報レビュー。6商品はいずれもまな板スタンドで、マグネット式・吸盤式・置き型・包丁との兼用という識別可能な違いがある。各商品の掲載情報から担当グループへの適合と個別紹介が成立する。提示された未判定ペアに重複を示す積極的な根拠はない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
