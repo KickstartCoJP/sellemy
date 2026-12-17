@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e537717797b41990f3d606c9b6e5d56d7557e5770cfb1642a47ea12a7ff13c87",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23478,
+    "member_binding_revision": 4,
+    "output_tokens": 1181,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 190,
+    "reused_product_qa": true,
+    "session_id": "01a28002-99ac-7130-ae78-8e3c754273a0",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9dc727a3cf4ae8dfcd7e09de3f7594324b8afbcdc8f66a2096c1230e95876a17",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0BLHCPFZV）は「TempPro 温度計 料理 デジタル 中心温度」と記載し、食品に差し込む調理温度計として紹介できる。人気・定番という切り口では、提示された評価4.0、レビュー41,571件も選定の手掛かりになる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載タイトル（https://www.amazon.co.jp/dp/B07RQ6VWDV）は「タニタ Tanita 温度計 料理 調理 IPX2 防滴仕様」「TT-583 GR」と記載する。調理用スティック温度計として識別でき、人気・定番の切り口には提示された評価4.2、レビュー6,428件も沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "temperature_alert",
+            "quote": "設定温度到達時はアラームでお知らせ。"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0GMGRPL67）は「1mワイヤープローブ タイマー付き」の調理用温度計と記載し、「設定温度到達時はアラームでお知らせ」と明記する。指定グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "temperature_alert",
+            "quote": "設定した温度になるとアラームで知らせてくれる"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B017LH9NJ8）は「ドリテック お知らせアラーム付クッキング温度計 ホワイト O-263WT」と識別し、設定温度で鳴るアラームを明記する。指定グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ipx7_waterproof",
+            "quote": "タニタ Tanita 温度計 料理 調理 IPX7 防水 -50~250度 ホワイト TT-508N WH はかった温度を記憶 スティック温度計"
+          }
+        ],
+        "reason": "Amazon掲載タイトル（https://www.amazon.co.jp/dp/B07CZ61DDS）は「IPX7 防水」「TT-508N WH」と記載する。調理用スティック温度計であり、IPX7防水タイプのグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ipx7_waterproof",
+            "quote": "TempPro 温度計 料理 デジタル IPX7防水 丸洗い可能 揚げ物 天ぷら 油 肉 コーヒー ミルク お菓子作り パン作り キッチン 調理用"
+          }
+        ],
+        "reason": "Amazon掲載タイトル（https://www.amazon.co.jp/dp/B0FRS519QY）は「TempPro 温度計 料理 デジタル IPX7防水 丸洗い可能」と記載する。調理用温度計であり、IPX7防水タイプのグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも家庭用の調理温度計で、指定された各紹介切り口に適合する。提示された掲載情報には、同一商品の色・包装違いだけだと示す積極的な証拠はない。各商品の識別と紹介に必要な事実があり、記事作成へ進められる。記事本文がないため、文章に関する項目は未審査としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
