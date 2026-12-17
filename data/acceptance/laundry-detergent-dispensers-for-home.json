@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e2a2c4add7a25efa5e665f8a6aa2a1e5960cc28358daf9a22e8028908071a8e9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19052,
+    "member_binding_revision": 4,
+    "output_tokens": 954,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 232,
+    "reused_product_qa": true,
+    "session_id": "01a27d9f-4222-7711-81cf-577560e9a0a7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e8b83c9967cb893c11ef148e0cdcc6ac882c670d787846ffb3c295c470c9a5b5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はレックの洗濯用詰め替えボトルW00109と特定し、押して計量する方式と1000mlの容量を記載している。レビュー数も定番品を探す切り口での紹介に使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はツバキスタイルの衣料洗剤・柔軟剤用600ml詰替ボトルを示す。透明で残量が見えるという記載があり、定番品を探す読者にも用途を説明できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "transparent",
+            "quote": "中身の確認がしやすい透明の洗剤ボトル。"
+          }
+        ],
+        "reason": "マルハチ産業の液体洗剤ボトル104116と特定でき、透明タイプへの適合が明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "transparent",
+            "quote": "色 透明 (Transparent)"
+          }
+        ],
+        "reason": "VorsiProの洗濯洗剤用収納ボトルとして掲載され、透明タイプへの適合が明記されている。容量はタイトルの1800mlと本文の1400mlが食い違うため、確定した仕様として紹介しない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_capacity",
+            "quote": "容量/500mL"
+          }
+        ],
+        "reason": "リッチェルのホバー マグネット液体洗剤ボトル110089と特定でき、500mL以下の容量から選ぶ切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_capacity",
+            "quote": "無印良品 衣類洗剤用ボトル 450mL 76012559"
+          }
+        ],
+        "reason": "無印良品の衣類洗剤用ボトル76012559と特定でき、450mLとして掲載されているため容量の切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしの根拠審査。6商品はいずれも洗濯洗剤用の容器として識別でき、担当グループに適合する。商品本体の重複を示す根拠はない。p4の容量は掲載タイトルと本文で食い違うため未確認のまま扱うが、透明タイプとしての紹介は可能。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
