@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "76550391abcb131959dd89afb88aa833067138213d13fa803a93c1ba12c63286",
+  "generated_at": "2026-12-17T22:28:09.122761+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "472739983c152d5876f96c19537b5cd9fd88ff0d3d9f4df18222b6102476384e",
+  "member_binding_revision": 145,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "751ef95fd0b4b894ac4dde5343b4a360b84b6e3b1cf4479bb08f08aa9f336afb",
+  "public_asset": {
+    "bytes": 78752,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "472739983c152d5876f96c19537b5cd9fd88ff0d3d9f4df18222b6102476384e",
+    "public_sha256": "446926de4b226e335ca99defd8c3c4d440c52910fdb78ffa2d3132e33f9934fa",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-19-28-01a28616-c467-7962-bdde-fc31ab96d4ab.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 50,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T22:28:09.124007+00:00",
+  "summary": "USBメモリをノートパソコンの端子へ差し込む場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a28616-c467-7962-bdde-fc31ab96d4ab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 81999,
+    "input_tokens": 88032,
+    "output_tokens": 802,
+    "reasoning_output_tokens": 28,
+    "total_tokens": 88834,
+    "uncached_input_tokens": 6033
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "file handoff workspace",
+  "visual_qa": {
+    "image_sha256": "472739983c152d5876f96c19537b5cd9fd88ff0d3d9f4df18222b6102476384e",
+    "model": "gpt-6-sol",
+    "reason": "USBメモリをノートPCに差し込む場面が写っており、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

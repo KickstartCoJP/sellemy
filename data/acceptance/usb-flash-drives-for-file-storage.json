@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "76550391abcb131959dd89afb88aa833067138213d13fa803a93c1ba12c63286",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19566,
+    "member_binding_revision": 4,
+    "output_tokens": 1020,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 231,
+    "reused_product_qa": true,
+    "session_id": "01a27d1a-11a2-7452-8365-cc901ec3d89b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3188b00efaad6f5e854e83db07c5b2c75fb0864ebfcf68fdc1e42da4c7a659d3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「Kingston」「USBメモリ 64GB」「DataTraveler Exodia M DTXM/64GB」とあり、ファイル保存向けの商品として識別できる。定番グループで紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「バッファロー USBメモリ 32GB」「RUF3-K32GA-BK/N」とあり、p1とは異なる商品として識別できる。定番グループで紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c",
+            "quote": "USB CとUSB Aデュアルポート搭載"
+          }
+        ],
+        "reason": "掲載タイトルの「USB CとUSB Aデュアルポート搭載」が指定グループへの適合を示す。128GBのUSBフラッシュドライブとして個別に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_a_c",
+            "quote": "USB Type-A、Type-Cコネクター搭載"
+          }
+        ],
+        "reason": "掲載タイトルに「Acer UT300 USBメモリ 64GB」とあり、p3とは異なる商品として識別できる。商品説明の「USB Type-A、Type-Cコネクター搭載」が指定グループへの適合を示す。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_body",
+            "quote": "パソコンやカーオーディオに挿し放しでもじゃまにならない小型設計"
+          }
+        ],
+        "reason": "掲載タイトルに「Jewel J06 SP064GBUF3J06V1D」とあり、個別の商品として識別できる。商品説明の「挿し放しでもじゃまにならない小型設計」が本体の小ささで選ぶグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_body",
+            "quote": "外形寸法：39.0 x 12.2 x 4.5 mm"
+          }
+        ],
+        "reason": "掲載タイトルに「KIOXIA TransMemory U366 薄型」とあり、p5とは異なる商品として識別できる。商品説明にも「外形寸法：39.0 x 12.2 x 4.5 mm」とあり、薄さで選ぶグループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもファイル保存向けのUSBメモリとして識別でき、型番・系列またはブランドと商品情報から相互に異なる商品と判断できる。各商品は指定された紹介グループに適合し、個別に紹介できる事実がある。記事本文がないため、記事のみを対象とする項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
