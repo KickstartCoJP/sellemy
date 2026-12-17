@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5bd08e92683d659a023770fa1c56b0ef078ebb53c6a407f1c50199f5e8934ff5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19975,
+    "member_binding_revision": 4,
+    "output_tokens": 1277,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 195,
+    "reused_product_qa": true,
+    "session_id": "01a27dee-1a16-7df0-9221-87e52a861d69",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "99a08e2a5b01da45bf09f58476459da4209d82280c3a7f150107834ff46c8abf",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ゼスター刃は細目。チーズはもちろん生姜やニンニクなど幅広く使える"
+          }
+        ],
+        "reason": "掲載名「マイクロプレイン…ゼスター グレーター プレミアムシリーズ…46020 MP-0611」で商品を識別できる。掲載文の「ゼスター刃は細目。チーズはもちろん生姜やニンニクなど幅広く使える」により、定番のおろし器として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "横幅わずか3.5㎝のスリムな形状"
+          }
+        ],
+        "reason": "掲載名「OROSSO おろし器 おろし金 チーズグレーター…ゼスターグレーター」でp1とは別ブランドの商品と識別できる。掲載文はハードチーズ、生姜、ニンニクなどへの用途とスリムな形状を示しており、個別に紹介できる。おろしやすさを示す宣伝文句は実証済みの性能として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_condiments",
+            "quote": "生姜などの薬味、にんにくのすりおろし、硬いチーズなどに便利"
+          }
+        ],
+        "reason": "掲載名「OXO…ジンジャー & ガーリック グレーター 薬味おろし ミニ」と掲載文の「生姜などの薬味、にんにくのすりおろし」により、少量の薬味向けのおろし器として識別・紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_condiments",
+            "quote": "京セラ おろし器 薬味おろし すりおろし セラミック…生姜 わさび にんにく 日本製 CY-10 Kyocera"
+          }
+        ],
+        "reason": "掲載名「京セラ…薬味おろし…CY-10」と掲載文の「材質:本体/陶磁器」により、p3とは異なる商品と識別できる。掲載名が生姜、わさび、にんにく向けと示しており、担当する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "daikon_with_tray",
+            "quote": "おろすと同時に水切りができる便利な水切りトレー付き"
+          }
+        ],
+        "reason": "掲載名「貝印 KAI おろし器 おろし専科 日本製 DA1204」で識別できる。掲載文の「おろすと同時に水切りができる便利な水切りトレー付き」により、受け皿を使う切り口で具体的に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "daikon_with_tray",
+            "quote": "商品サイズ　210x136x65mm　ビッグサイズ大容量受皿　滑り止めゴム"
+          }
+        ],
+        "reason": "掲載名「和田商店 プロおろしSPEEDY…大根おろし器…受け皿」でp5とは別商品と識別できる。掲載文の「ビッグサイズ大容量受皿」により、受け皿を使う切り口に合う。食洗機対応について掲載内に矛盾があるため、その点は確定した事実として使えない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はブランド・商品名・確認できる型番や形状から個別に識別でき、同一商品の色・包装違いを示す証拠はない。各商品は家庭用おろし器という企画と割り当てられた紹介切り口に合い、掲載情報に基づいて個別に紹介できる。記事未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
