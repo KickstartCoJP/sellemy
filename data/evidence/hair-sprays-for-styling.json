@@ -1,0 +1,380 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/hair-sprays-for-styling.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "super_hard",
+      "keywords": [
+        "スーパーハードタイプから選ぶ"
+      ],
+      "label": "スーパーハードタイプから選ぶ"
+    },
+    {
+      "id": "matte_finish",
+      "keywords": [
+        "マットな仕上がりから選ぶ"
+      ],
+      "label": "マットな仕上がりから選ぶ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/hair-sprays-for-styling/hair-sprays-for-styling.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "382035c014f418edebf543675c91042c7fa76b2487c1dac4c1bcab27a914bf7c",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 18918,
+      "member_binding_revision": 4,
+      "output_tokens": 1048,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 161,
+      "session_id": "01a2803b-451c-7063-991f-ac03fda9382a",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g"
+            }
+          ],
+          "reason": "掲載名でOCEAN TRICOのユニバーサルハードスプレーと識別できる。レビュー数2255件の定番候補として紹介でき、掲載情報にはマットな質感との記載もある。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "napla (ナプラ) N.ベースヘアスプレー1 160g"
+            }
+          ],
+          "reason": "掲載名でナプラのN.ベースヘアスプレー1と識別できる。レビュー数1432件の定番候補で、掲載情報のツヤ感に関する記載を踏まえた紹介が可能。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "super_hard",
+              "quote": "GATSBY(ギャツビー) セット&キープスプレー スーパーハード"
+            }
+          ],
+          "reason": "掲載名でGATSBYのセット&キープスプレー スーパーハードと識別できる。180gの3本組という販売形態は別商品の根拠にはしていない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "super_hard",
+              "quote": "MANDOM(マンダム) ロングキープスプレー スーパーハード 230g"
+            }
+          ],
+          "reason": "掲載名でMANDOMのロングキープスプレー スーパーハードと識別でき、指定グループに合う。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "matte_finish",
+              "quote": "バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード"
+            }
+          ],
+          "reason": "掲載名でOCEAN TRICOのバリカタスプレーと識別でき、マットの記載が指定グループに合う。p1とは異なる商品名で、同一商品の包装違いを示す根拠はない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "matte_finish",
+              "quote": "LIPPS (リップス) エアリー スタイル ヘアスプレー 150g メンズ レディース キープ マット"
+            }
+          ],
+          "reason": "掲載名でLIPPSのエアリー スタイル ヘアスプレーと識別でき、マットの記載が指定グループに合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれもヘアスプレーとして識別でき、指定された紹介切り口に沿って個別に紹介できる。p1とp5は同じブランドだが、掲載名はそれぞれユニバーサルハードスプレーとバリカタスプレーであり、同一商品の色・容量・包装違いとする積極的な根拠はない。商品ごとの性能や使用結果を掲載文言だけで確定する判断は含めない。記事未提出のため記事専用項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g オーシャントーキョー 美容室 サロン メンズ レディース マット キープ",
+      "asin": "B07VPGJR7Y",
+      "brand": "OCEAN TRICO",
+      "candidate_price_observed_at": "2026-12-16T18:59:15.029318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41DNo3O4QhL._AC_UL320_.jpg",
+      "observed_price": 1760,
+      "product_id": "AMZ-B07VPGJR7Y",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p1",
+      "review_count": 2255,
+      "search_key": "OCEAN TRICO (オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー",
+      "selection_reason": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g オーシャントーキョー 美容室 サロン メンズ レディース マット キープ",
+      "sources": [
+        {
+          "brand": "OCEAN TRICO",
+          "excerpt": "Ocean Trico Universal Hard Spray, 4.9 oz (140 g), Ocean Tokyo, Beauty Salon, Men's, Women's, Matte, Keep\nAbout this item\nOcean Trico: Hair Spray Produced by a Beauty Salon in Harajuku\nMatte texture with less glossiness, easy to use with any wax, and can be styled from light to hard freely\nUltra-fine particles create a fine, soft mist that can be evenly distributed, making uneven distribution less likely\nResistant to sweat, rain, and other moisture, easy to rinse with hot water\nAdopts the fragrance of RISINGWAVE Free Light Blue Eau De Toilette. A refreshing scent that you will want to use every day › See more product details\nProduct Benefits Shape & Hold\nHair Type All\nScent Rising Wave Free Light Blue\nLiquid Volume 4.9 Milliliters\nItem Form ヘアスプレー\nBrand OCEAN TRICO\nNumber of Items 1\nUnit Count 140.0 Grams\nItem Volume 1000 Milliliters\nManufacturer フィッツコーポレーション See more\nVisit the OCEAN TRICO(オーシャントリコ) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Ocean Trico Universal Hard Spray, 4.9 oz (140 g), Ocean Tokyo, Beauty Salon, Men's, Women's, Matte, Keep",
+          "url": "https://www.amazon.co.jp/dp/B07VPGJR7Y?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "napla (ナプラ) N.ベースヘアスプレー1 160g",
+      "asin": "B072C5K7S1",
+      "brand": "ナプラ",
+      "candidate_price_observed_at": "2026-12-16T18:59:16.175001+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31LGuPN6KtL._AC_UL320_.jpg",
+      "observed_price": 1500,
+      "product_id": "AMZ-B072C5K7S1",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p2",
+      "review_count": 1432,
+      "search_key": "ナプラ napla (ナプラ) N.ベースヘアスプレー1 160g",
+      "selection_reason": "napla (ナプラ) N.ベースヘアスプレー1 160g",
+      "sources": [
+        {
+          "brand": "ナプラ",
+          "excerpt": "napla (ナプラ) N.ベースヘアスプレー1 160g\nこの商品について\n髪に輝くようなうるおい・ツヤ感を表現します。 › もっと見る\n髪質 すべて, ノーマル\n香り 無香料\n液体容量 5.6 液量オンス\n商品の形状 エアゾール\nブランド ナプラ\n商品の個数 1\nユニット数 160.0 グラム\n対象ユーザー 女性用, 男性用\nメーカー ナプラ(napla)\n特徴 プロ・サロン用 表示を増やす\nブランド: ナプラ",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "napla (ナプラ) N.ベースヘアスプレー1 160g",
+          "url": "https://www.amazon.co.jp/dp/B072C5K7S1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "GATSBY(ギャツビー) セット&キープスプレー スーパーハード メンズ スタイリング剤 ヘアスプレー アテンションラベルレス仕様 単品 180グラム (x 3) 【Amazon.co.jp限定】",
+      "asin": "B07QPS9NGK",
+      "brand": "Gatsby",
+      "candidate_price_observed_at": "2026-12-16T18:59:15.029318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "super_hard",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61+1tPhHxFL._AC_UL320_.jpg",
+      "observed_price": 2447,
+      "product_id": "AMZ-B07QPS9NGK",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p3",
+      "review_count": 1142,
+      "search_key": "Gatsby (ギャツビー) セット&キープスプレー スーパーハード メンズ",
+      "selection_reason": "GATSBY(ギャツビー) セット&キープスプレー スーパーハード メンズ スタイリング剤 ヘアスプレー アテンションラベルレス仕様 単品 180グラム (x 3) 【Amazon.co.jp限定】",
+      "sources": [
+        {
+          "brand": "Gatsby",
+          "excerpt": "GATSBY (ギャツビー) Set & Keep Spray Super Hard Men's Styling Agent Hair Spray Attention Label-less Specification Single Item 180 Grams (x 3) [Amazon.co.jp Exclusive]\nAbout this item\nMade in Japan\nContent: 180g x 3 tubes\nHair Type: Suitable for all hair types\nSets quickly without being sticky\nLasting style › See more product details\nProduct Benefits Set\nHair Type All\nScent Citrus\nLiquid Volume 399 Milliliters\nItem Form Other\nBrand Gatsby\nNumber of Items 3\nUnit Count 540.0 Grams\nItem Volume 133 Milliliters\nManufacturer マンダム See more\nVisit the GATSBY(ギャツビー) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "GATSBY (ギャツビー) Set & Keep Spray Super Hard Men's Styling Agent Hair Spray Attention Label-less Specification Single Item 180 Grams (x 3) [Amazon.co.jp Exclusive]",
+          "url": "https://www.amazon.co.jp/dp/B07QPS9NGK",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "MANDOM(マンダム) ロングキープスプレー スーパーハード 230g",
+      "asin": "B000FQOOUG",
+      "brand": "Mandom",
+      "candidate_price_observed_at": "2026-12-16T18:59:15.029318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "super_hard",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51dJ9JOGflL._AC_UL320_.jpg",
+      "observed_price": 571,
+      "product_id": "AMZ-B000FQOOUG",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 861,
+      "search_key": "Mandom (マンダム) ロングキープスプレー スーパーハード 230g",
+      "selection_reason": "MANDOM(マンダム) ロングキープスプレー スーパーハード 230g",
+      "sources": [
+        {
+          "brand": "Mandom",
+          "excerpt": "MANDOM(マンダム) Long-Keep Spray Super Hard 230g\nAbout this item\nCountry of Origin: Japan\nContent: 230g (8.1 oz)\nProduct Size (W x D x H): 2.4 x 2.4 x 7.8 inches (60 x 60 x 197 mm)\nBrand Name: MANDOM\nManufacturer Name: Mandom › See more product details\nProduct Benefits Shape & Hold\nHair Type All\nScent Citrus\nItem Form Spray\nBrand Mandom\nNumber of Items 1\nUnit Count 230.0 Grams\nItem Volume 230 Milliliters\nManufacturer マンダム\nCountry/Region Of Origin Japan See more\nBrand: Mandom",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "MANDOM(マンダム) Long-Keep Spray Super Hard 230g",
+          "url": "https://www.amazon.co.jp/dp/B000FQOOUG",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース",
+      "asin": "B0B78GBFPB",
+      "brand": "OCEAN TRICO",
+      "candidate_price_observed_at": "2026-12-16T18:59:16.175001+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "matte_finish",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41UUNCE+BtL._AC_UL320_.jpg",
+      "observed_price": 1760,
+      "product_id": "AMZ-B0B78GBFPB",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p5",
+      "review_count": 395,
+      "search_key": "OCEAN TRICO (オーシャントリコ) ヘアスプレー バリカタスプレー 140g",
+      "selection_reason": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース",
+      "sources": [
+        {
+          "brand": "OCEAN TRICO",
+          "excerpt": "Ocean Trico Hair Spray, Barricatus Spray, 4.9 oz (140 g), Hair Spray, Bangs, Curly Hair, Matte, Hard Ocean Tokyo, Beauty Salon, Unisex,\nAbout this item\nBrand: OCEAN TRICO \"Hair Changes Your Life,\" produced by Harajuku No.1 Beauty Salon Salon Men's Hair Styling\nPoint 1: For those who don't want to break their bangs: This salon quality barber spray is designed for hardness. The hard resin has been selected from several ingredients, and the style locks in just 1 second spray. The iron wall guards against rippling and spreading caused by moisture, keeping it unbeatable on rainy days and sweaty situations. Set strength within the OCEAN TRICO series\nPoint 2: Hair spray produced by OCEAN TOKYO (Ocean Tokyo) Production: This professional-quality fine mist spray keeps it in a small amount of spray so that it does not have the feeling of hardening or blowing white powder\nRecommended for: You never want to ruin your hairstyle; Curls up and spreads easily; We want to maintain a haircut without overworking › See more product details\nHair Type All\nScent Barricatas Spray\nLiquid Volume 167 Milliliters\nItem Form ヘアスプレー\nBrand OCEAN TRICO\nNumber of Items 1\nUnit Count 140.0 Grams\nManufacturer フィッツコーポレーション See more\nVisit the OCEAN TRICO(オーシャントリコ) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Ocean Trico Hair Spray, Barricatus Spray, 4.9 oz (140 g), Hair Spray, Bangs, Curly Hair, Matte, Hard Ocean Tokyo, Beauty Salon, Unisex,",
+          "url": "https://www.amazon.co.jp/dp/B0B78GBFPB?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "LIPPS (リップス) エアリー スタイル ヘアスプレー 150g メンズ レディース キープ マット 白くならない アップルグリーンの香り",
+      "asin": "B0CHXY6GT7",
+      "brand": "LIPPS",
+      "candidate_price_observed_at": "2026-12-16T18:59:15.029318+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "matte_finish",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41LjAJ325DL._AC_UL320_.jpg",
+      "observed_price": 1760,
+      "product_id": "AMZ-B0CHXY6GT7",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p6",
+      "review_count": 123,
+      "search_key": "LIPPS (リップス) エアリー スタイル ヘアスプレー 150g メンズ",
+      "selection_reason": "LIPPS (リップス) エアリー スタイル ヘアスプレー 150g メンズ レディース キープ マット 白くならない アップルグリーンの香り",
+      "sources": [
+        {
+          "brand": "LIPPS",
+          "excerpt": "LIPPS (リップス) Airy Style Hairspray, 5.3 oz (150 g), Men's, Women's, Hold, Matte, Does Not Turn White, Apple Green Scent\nAbout this item\nThe mist is finely and evenly sprayed throughout Easy to use\nProvides a fluffy and airy volume at the roots for added fullness\nFormulated with moisturizing ingredients and UV protection ingredients that are gentle on your hair You can easily care for your hair by simply spraying it on\nApple green scent loved by men and women › See more product details\nHair Type All\nScent Green Apple\nLiquid Volume 92 Milliliters\nItem Form ヘアスプレー\nBrand LIPPS\nNumber of Items 1\nUnit Count 150.0 Grams\nManufacturer 株式会社リップス See more\nVisit the LIPPS(リップス) Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "LIPPS (リップス) Airy Style Hairspray, 5.3 oz (150 g), Men's, Women's, Hold, Matte, Does Not Turn White, Apple Green Scent",
+          "url": "https://www.amazon.co.jp/dp/B0CHXY6GT7?th=1",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07VPGJR7Y",
+            "reason": "OCEAN TRICO(オーシャントリコ) ヘアスプレー ユニバーサルハードスプレー 140g オーシャントーキョー 美容室 サロン メンズ レディース マット キープ"
+          },
+          {
+            "anchor": null,
+            "asin": "B072C5K7S1",
+            "reason": "napla (ナプラ) N.ベースヘアスプレー1 160g"
+          }
+        ]
+      },
+      {
+        "axis_id": "super_hard",
+        "products": [
+          {
+            "anchor": {
+              "quote": "GATSBY(ギャツビー) セット&キープスプレー スーパーハード メンズ スタイリング剤 ヘアスプレー アテンションラベルレス仕様 単品 180グラム (x 3) 【Amazon.co.jp限定】",
+              "source_url": "https://www.amazon.co.jp/dp/B07QPS9NGK"
+            },
+            "asin": "B07QPS9NGK",
+            "reason": "GATSBY(ギャツビー) セット&キープスプレー スーパーハード メンズ スタイリング剤 ヘアスプレー アテンションラベルレス仕様 単品 180グラム (x 3) 【Amazon.co.jp限定】"
+          },
+          {
+            "anchor": {
+              "quote": "MANDOM(マンダム) ロングキープスプレー スーパーハード 230g",
+              "source_url": "https://www.amazon.co.jp/dp/B000FQOOUG"
+            },
+            "asin": "B000FQOOUG",
+            "reason": "MANDOM(マンダム) ロングキープスプレー スーパーハード 230g"
+          }
+        ]
+      },
+      {
+        "axis_id": "matte_finish",
+        "products": [
+          {
+            "anchor": {
+              "quote": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース",
+              "source_url": "https://www.amazon.co.jp/dp/B0B78GBFPB"
+            },
+            "asin": "B0B78GBFPB",
+            "reason": "OCEAN TRICO(オーシャントリコ) ヘアスプレー バリカタスプレー 140g ヘアスプレー 前髪 巻き髪 キープ マット ハード オーシャントーキョー 美容室 サロン メンズ レディース"
+          },
+          {
+            "anchor": {
+              "quote": "LIPPS (リップス) エアリー スタイル ヘアスプレー 150g メンズ レディース キープ マット 白くならない アップルグリーンの香り",
+              "source_url": "https://www.amazon.co.jp/dp/B0CHXY6GT7"
+            },
+            "asin": "B0CHXY6GT7",
+            "reason": "LIPPS (リップス) エアリー スタイル ヘアスプレー 150g メンズ レディース キープ マット 白くならない アップルグリーンの香り"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 12,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "hair-sprays-for-styling"
+}
