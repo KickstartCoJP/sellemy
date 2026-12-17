@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1e803b117f355819c59e87d145d3efa27583c0d34be7fbd570bc237cc8606134",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23943,
+    "member_binding_revision": 4,
+    "output_tokens": 1323,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 274,
+    "reused_product_qa": true,
+    "session_id": "01a27d77-91a3-7dc2-9293-52d73c5d3ac4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5dba951b849381f88543ffcf9ed587d16eb8a22d6ed4647f76b501c4cfdd19e6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「UGREEN Revodok 105 USB C ハブ 5-IN-1」。掲載文にHDMI、USB 3.0×1、USB 2.0×2、PD充電ポートが示され、パソコンの端子を増やす商品として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「Aceele USB Cハブ10Gbps 4ポート拡張 USB 3.2 Gen 2 ハブ」。掲載文はUSB-Cデータポートの拡張を示し、パソコン向けハブとして紹介できる。映像出力やパソコンへの充電には対応しない旨も明記されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hdmi_lan",
+            "quote": "USB Type-Cポート1をHDMI（4K@60Hz）×1、USB3.0×2、USB PD対応Type-C×1、SD&マイクロSDカードスロット×1、ギガビットイーサネット×1に増設できる"
+          }
+        ],
+        "reason": "掲載名は「UGREEN Revodok 107 USB Cハブ 7-IN-1」。掲載文にHDMIとギガビットイーサネットが明記され、担当グループに合う。SD・microSDスロットも備える構成として識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hdmi_lan",
+            "quote": "USB Type-Cポート1をHDMI（4K@30Hz）×1、USB3.0×3、USB PD対応Type-C×1、ギガビットイーサネット×1に増設できる"
+          }
+        ],
+        "reason": "掲載名は「UGREEN 1061 Revodok USB-Cハブ」。掲載文にHDMIとギガビットイーサネットが明記され、担当グループに合う。USB 3.0×3を備える構成はp3と異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hdmi_card_reader",
+            "quote": "PD 100W 急速充電ポート、4K HDMIポート、USB-C および 2 つの USB-A3.0 データ ポート、SD MicroSDカードスロットが揃えています。"
+          }
+        ],
+        "reason": "掲載名は「UGREEN Revodok 1071 USB-Cハブ 7-IN-1」。掲載文にHDMIとSD・microSDカードスロットが明記され、担当グループに合う。USB-Cデータポートを含む構成として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hdmi_card_reader",
+            "quote": "BENFEI USB Type-Cハブ 4K/60Hz HDMI、100W充電、USB 3.0×2、SD/TFカードリーダー搭載"
+          }
+        ],
+        "reason": "掲載名は「BENFEI 7-in-1 USB-Cハブ」。掲載文にHDMIとSD/TFカードリーダーが明記され、担当グループに合う。ブランドと構成から、他の選定品とは別の商品として識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6商品はいずれもパソコン向けUSB-Cハブで、掲載情報からそれぞれの構成を識別できる。p2は映像出力のないデータポート拡張型だが、割り当て先の「人気・定番」にはHDMI要件がない。UGREEN各製品も型番やポート構成が異なり、同一商品の色・販売形態だけの違いを示す根拠はない。各商品の紹介と所属グループを支える情報がある。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
