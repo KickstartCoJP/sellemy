@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3f8b5fe6c19590ce171858350f92193efc0967f437974a498e2c942a2be59117",
+  "generated_at": "2026-12-17T23:09:28.613779+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4467ab128b903e1f22d5ed6be0adf3cdd2c91044058d505c9ad6ad06ebd9a25d",
+  "member_binding_revision": 147,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5fb8b3385ddaacbd905034a146fe6d86c0fa1f0831dd513517934eea43fd164f",
+  "public_asset": {
+    "bytes": 136976,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4467ab128b903e1f22d5ed6be0adf3cdd2c91044058d505c9ad6ad06ebd9a25d",
+    "public_sha256": "6532e73a4d41854ea4ce08d646e3bcecf4d08034134edf9dbe14b41d61ff1c61",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-49-45-01a28632-7da9-7aa1-bde1-bcfa1654e469.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 75,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T23:09:28.615285+00:00",
+  "summary": "自宅で体重計の表示を確認する場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a28632-7da9-7aa1-bde1-bcfa1654e469",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 131423,
+    "input_tokens": 137573,
+    "output_tokens": 818,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 138391,
+    "uncached_input_tokens": 6150
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "restrained home technology editorial",
+  "visual_qa": {
+    "image_sha256": "4467ab128b903e1f22d5ed6be0adf3cdd2c91044058d505c9ad6ad06ebd9a25d",
+    "model": "gpt-6-sol",
+    "reason": "体重計に乗る両足が自然に見え、明らかな解剖学的異常や物の形の破綻はありません。記事の主題にも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
