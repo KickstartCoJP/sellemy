@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5bd08e92683d659a023770fa1c56b0ef078ebb53c6a407f1c50199f5e8934ff5",
+  "generated_at": "2026-12-17T22:42:45.021742+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7a3127f3b046fe31ef5303a478c5b4a704940494c86844d81133ee0319d0cd1a",
+  "member_binding_revision": 146,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "99a08e2a5b01da45bf09f58476459da4209d82280c3a7f150107834ff46c8abf",
+  "public_asset": {
+    "bytes": 150910,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7a3127f3b046fe31ef5303a478c5b4a704940494c86844d81133ee0319d0cd1a",
+    "public_sha256": "df0255cd558301460cc15853eb040e8e8e49fea5628ba96288bf1633ca3a3784",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-19-28-01a28616-c467-7962-bdde-fc31ab96d4ab.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 67,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T22:42:45.023380+00:00",
+  "summary": "家庭のキッチンで食材をおろす場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a2862b-468f-7432-a986-ad8f7b5c07c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64146,
+    "input_tokens": 91913,
+    "output_tokens": 767,
+    "reasoning_output_tokens": 59,
+    "total_tokens": 92680,
+    "uncached_input_tokens": 27767
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "7a3127f3b046fe31ef5303a478c5b4a704940494c86844d81133ee0319d0cd1a",
+    "model": "gpt-6-sol",
+    "reason": "チーズ、大根、しょうがとおろし器が写っており、手指や器具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
