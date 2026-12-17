@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e2a2c4add7a25efa5e665f8a6aa2a1e5960cc28358daf9a22e8028908071a8e9",
+  "generated_at": "2026-12-17T23:02:02.196136+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "94ea67c1b03752405c7fd231a3856ced93a5251453ed12e5f2fc263b80e0548e",
+  "member_binding_revision": 147,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1ae3f8eec27cbe2b2574838e9859e36b2f21ca1e1027b4a1e3c0c6dc5245b6e9",
+  "public_asset": {
+    "bytes": 83584,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "94ea67c1b03752405c7fd231a3856ced93a5251453ed12e5f2fc263b80e0548e",
+    "public_sha256": "f4fca8cc8a97319aa55e515174b9816589f663d77418c596e629c5aa89562321",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-49-45-01a28632-7da9-7aa1-bde1-bcfa1654e469.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 92,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T23:02:02.197349+00:00",
+  "summary": "洗濯機横の棚から、残量が見える洗剤用ボトルを手に取る場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a28632-7da9-7aa1-bde1-bcfa1654e469",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 94512,
+    "input_tokens": 100692,
+    "output_tokens": 834,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 101526,
+    "uncached_input_tokens": 6180
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in laundry editorial",
+  "visual_qa": {
+    "image_sha256": "94ea67c1b03752405c7fd231a3856ced93a5251453ed12e5f2fc263b80e0548e",
+    "model": "gpt-6-sol",
+    "reason": "洗濯機のそばで洗剤容器を持つ手が自然に見え、明らかな形状の破綻もありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
