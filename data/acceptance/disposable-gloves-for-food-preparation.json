@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "bad3c61ad5f15f50345fe1623184a1ca47794deb2f1c867a7934719e9f4dc432",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20166,
+    "member_binding_revision": 4,
+    "output_tokens": 1282,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 278,
+    "reused_product_qa": true,
+    "session_id": "01a27c2d-63d9-7c82-9f34-c1c8363073c3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "266304b75e56a479c38c86f29631798f1461a8628a77cc441cb78f3f2d565891",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はマツヨシの粉なしニトリル手袋100枚入りと識別し、「食品衛生法適合商品のため、食品を使った作業や料理時の普段使いにも」と記載する。レビュー数5046件が「人気・定番」の紹介切り口を支える。出典：https://www.amazon.co.jp/dp/B08V214QW9",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はPROMEDIX PのMサイズ・50枚入りニトリル手袋と識別し、「食品衛生法に適合しているため料理用に最適なニトリル手袋」と記載する。レビュー数3517件が「人気・定番」の紹介切り口を支える。出典：https://www.amazon.co.jp/dp/B0CHRQ8G5T",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "polyethylene_embossed",
+            "quote": "材質 ポリエチレン／【食品衛生法適合】調理にもお使いいただけます。内側エンボス(凹凸)加工なので、ベタつきにくく、着脱がスムーズです。"
+          }
+        ],
+        "reason": "掲載情報はファミリーの調理向けポリエチレン手袋と識別でき、内側の凹凸加工が指定された切り口に合う。出典：https://www.amazon.co.jp/dp/B09MRD4ZQ8",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "polyethylene_embossed",
+            "quote": "素材:ポリエチレン／外面・内面に細かなエンボス(凹凸)加工を施しています"
+          }
+        ],
+        "reason": "掲載情報は宇都宮製作のクインプラス LPE0191WE-TBMと識別でき、ポリエチレン製で両面に凹凸加工がある。出典：https://www.amazon.co.jp/dp/B07P8L4YGY",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nitrile_fingertip_embossed",
+            "quote": "指先に滑り止め（凸凹）加工があり、素手感覚でご使用頂けます。"
+          }
+        ],
+        "reason": "掲載情報はファーストレイトのニトリルグローブSP3、型番FR-6602と識別でき、食品用途と指先の凹凸加工が記載されている。p6とは製品系列・型番が異なる。出典：https://www.amazon.co.jp/dp/B0BW8RX619",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nitrile_fingertip_embossed",
+            "quote": "指先にエンボス（凸凹）加工しております"
+          }
+        ],
+        "reason": "掲載情報はファーストレイトのニトリルグローブMB1、型番FR-6652と識別でき、食品用途と指先の凹凸加工が記載されている。p5のSP3・FR-6602とは異なる製品系列・型番として掲載されている。出典：https://www.amazon.co.jp/dp/B0BW8ST9ZM",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも食品調理に使える使い捨て手袋として掲載され、各紹介切り口に2商品ずつ収まる。p5とp6は同一ブランドだが、掲載情報では異なる製品系列・型番であり、色や包装だけが異なる同一商品と示す証拠はない。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

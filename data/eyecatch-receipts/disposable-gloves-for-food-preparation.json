@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "bad3c61ad5f15f50345fe1623184a1ca47794deb2f1c867a7934719e9f4dc432",
+  "generated_at": "2026-12-17T23:31:29.124650+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f15cb5e651ca884ed3768b527b6314b0a3db045df2e86620be247f4a8d570af3",
+  "member_binding_revision": 148,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7543dda42977ee46a9ffa16185445cf2d77276cf88b45ee45e13faf757617ec4",
+  "public_asset": {
+    "bytes": 145748,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f15cb5e651ca884ed3768b527b6314b0a3db045df2e86620be247f4a8d570af3",
+    "public_sha256": "ef563cfffbf3ec5ffd90bbfff8506197bc3ed2e85c2bceee3648c9cdf1bb3078",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T08-14-34-01a28649-35d3-7032-a6ed-1b8ce0cbb72e.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 32,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T23:31:29.125849+00:00",
+  "summary": "家庭の台所で使い捨て手袋を着け、野菜を調理する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28649-35d3-7032-a6ed-1b8ce0cbb72e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 139768,
+    "input_tokens": 146011,
+    "output_tokens": 884,
+    "reasoning_output_tokens": 32,
+    "total_tokens": 146895,
+    "uncached_input_tokens": 6243
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "daily goods kitchen lifestyle",
+  "visual_qa": {
+    "image_sha256": "f15cb5e651ca884ed3768b527b6314b0a3db045df2e86620be247f4a8d570af3",
+    "model": "gpt-6-sol",
+    "reason": "調理用の使い捨て手袋を着けた両手で野菜を扱っており、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
