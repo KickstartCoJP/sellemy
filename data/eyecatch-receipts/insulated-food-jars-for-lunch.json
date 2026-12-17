@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "48ca75bee30e819a064ad486497945e2ef9fefc70487d7aa46806465a735aa57",
+  "generated_at": "2026-12-17T23:40:59.460110+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "dfb1901e3a77f71ec85901c028ca6830350af6f41eed04ec6a4847a11f9bedbe",
+  "member_binding_revision": 149,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b3c0659cab531f676a7218dccddb950d8107a64c4f93a993678035f5810c22e8",
+  "public_asset": {
+    "bytes": 123540,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "dfb1901e3a77f71ec85901c028ca6830350af6f41eed04ec6a4847a11f9bedbe",
+    "public_sha256": "1f16cc5ef4cee713cc372c3969d53d5f02a71ce7569c6d0a8b593db3e31585d6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T08-14-34-01a28649-35d3-7032-a6ed-1b8ce0cbb72e.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T23:40:59.461485+00:00",
+  "summary": "昼食の準備中にフードジャーと洗ったふた・パッキンを配した生活場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2865f-f294-7332-ad78-7ff6b714bad9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 104985,
+    "input_tokens": 111074,
+    "output_tokens": 1821,
+    "reasoning_output_tokens": 330,
+    "total_tokens": 112895,
+    "uncached_input_tokens": 6089
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "dfb1901e3a77f71ec85901c028ca6830350af6f41eed04ec6a4847a11f9bedbe",
+    "model": "gpt-6-sol",
+    "reason": "保温フードジャーにご飯を詰める場面で、手や容器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
