@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "16c484d9d534a28953c49de27eca4d777d42157b3981ed93a28c452ef2488e59",
+  "generated_at": "2026-12-17T22:46:39.924698+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "472fb641c9c3495e1c74fa983acc4c4a76ba3513324a1c407a404beb6d7f60ee",
+  "member_binding_revision": 146,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1196f2bee1feb59409589ac8a400f62af6db3a09ccf0a4d703b6fd8edd0cf323",
+  "public_asset": {
+    "bytes": 122174,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "472fb641c9c3495e1c74fa983acc4c4a76ba3513324a1c407a404beb6d7f60ee",
+    "public_sha256": "3b0526d6284c7644832bef65b40dc0bb95d12a6e284db9e5a02282902b71b269",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-41-53-01a2862b-468f-7432-a986-ad8f7b5c07c6.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T22:46:39.925945+00:00",
+  "summary": "住まいの一角でハンガーラックに長い衣類を掛ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2862b-468f-7432-a986-ad8f7b5c07c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 136743,
+    "input_tokens": 140941,
+    "output_tokens": 727,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 141668,
+    "uncached_input_tokens": 4198
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_storage_lifestyle",
+  "visual_qa": {
+    "image_sha256": "472fb641c9c3495e1c74fa983acc4c4a76ba3513324a1c407a404beb6d7f60ee",
+    "model": "gpt-6-sol",
+    "reason": "衣類をハンガーラックに掛ける場面が記事内容に合っており、明らかな形状や人体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
