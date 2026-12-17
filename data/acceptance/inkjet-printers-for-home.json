@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "77c2366f33d68f2c0c64f2ea8dca200a237bea094c02456620b2423d1ded4406",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20739,
+    "member_binding_revision": 4,
+    "output_tokens": 962,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 145,
+    "reused_product_qa": true,
+    "session_id": "01a27fb2-9a24-7f40-966f-9ed12b55b547",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "85b0121a59ac1f7cac85be9a663c53b5d846631902a52dda77b225646fb9156c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「A4インクジェット複合機 PIXUS TS3330」、掲載本文に「プリント、コピー、スキャン」とある。家庭用プリンターとして紹介でき、他の5機種とは型番が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「A4インクジェット複合機 EW-M530F」とあり、ADF、FAX、自動両面印刷も明記されている。家庭用プリンターの選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "six_color_ink",
+            "quote": "6色インクで人物も風景も高画質なプリント。"
+          }
+        ],
+        "reason": "掲載タイトルで「EP-887AW」と識別できる。掲載本文の「6色インクで人物も風景も高画質なプリント」は6色インクの根拠になるが、画質の優位性を実証するものとしては扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "six_color_ink",
+            "quote": "エプソン プリンター A4インクジェット複合機 カラリオ EP-717A 6色 独立インク Wi-Fi 2024年モデル"
+          }
+        ],
+        "reason": "掲載タイトルに「EP-717A 6色 独立インク」とあり、p3とは異なる型番のA4インクジェット複合機として識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_ink_tank",
+            "quote": "さらに大容量インクタンク搭載で、気軽にジャンジャンプリントできます。"
+          }
+        ],
+        "reason": "掲載タイトルに「エコタンク搭載 A4カラーインクジェット複合機 EP-M476T」、掲載本文に「大容量インクタンク搭載」とある。インクタンク搭載機を探す読者に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_ink_tank",
+            "quote": "製品特徴：2.7型タッチパネル搭載、両面印刷が可能な特大容量インクタンクモデル"
+          }
+        ],
+        "reason": "掲載タイトルに「G3390 BLACK 特大容量 ギガタンク」、掲載本文に「特大容量インクタンクモデル」とある。p5とはブランドと型番が異なるインクタンク搭載機として識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は型番と掲載内容からそれぞれ識別でき、家庭用A4インクジェット複合機という企画に適合する。各商品を割り当て済みの紹介切り口で紹介できる。未提出の記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

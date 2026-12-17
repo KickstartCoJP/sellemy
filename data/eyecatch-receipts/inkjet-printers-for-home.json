@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "77c2366f33d68f2c0c64f2ea8dca200a237bea094c02456620b2423d1ded4406",
+  "generated_at": "2026-12-17T22:32:08.823419+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "51188f25855a5b9702f4dd988924cbb6fa8df4a1b062aec89a68ab486942407f",
+  "member_binding_revision": 145,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "85b0121a59ac1f7cac85be9a663c53b5d846631902a52dda77b225646fb9156c",
+  "public_asset": {
+    "bytes": 119068,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "51188f25855a5b9702f4dd988924cbb6fa8df4a1b062aec89a68ab486942407f",
+    "public_sha256": "267cc609a3887fdce5bbe63567f80fb360a206192d9d9c4ff25d7e4570edace9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-19-28-01a28616-c467-7962-bdde-fc31ab96d4ab.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 42,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T22:32:08.824657+00:00",
+  "summary": "家庭の作業机で書類と写真を扱うプリンターの使用場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a28616-c467-7962-bdde-fc31ab96d4ab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 118098,
+    "input_tokens": 124089,
+    "output_tokens": 771,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 124860,
+    "uncached_input_tokens": 5991
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home printing workspace",
+  "visual_qa": {
+    "image_sha256": "51188f25855a5b9702f4dd988924cbb6fa8df4a1b062aec89a68ab486942407f",
+    "model": "gpt-6-sol",
+    "reason": "家庭で書類と写真を印刷する場面が記事内容に合っており、手足や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
