@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f211786be0bbd8cff15bd14844c9471416a24f170cb4a11b7431da7601bef037",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20508,
+    "member_binding_revision": 4,
+    "output_tokens": 1039,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 226,
+    "reused_product_qa": true,
+    "session_id": "01a28105-50c7-73d2-a0a8-7459d5800c9d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9ee163082040dd01749f1f15c6bb2c7358805494df0e6e60cdeca961cfa15fa9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでアイリスオーヤマのE26口金、電球色のLED電球として識別できる。紹介に使える情報はあるが、抜粋内で60W形相当と100形相当が食い違うため、その明るさ区分は未確認として扱う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「SwitchBot LED Light Bulb」「Bulb Base E26」とあり、スマート操作に対応する家庭用LED電球として個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "e17_small",
+            "quote": "LED Bulbs, E17 Base, 60W Equivalent, Warm White, 2700K, 730lm, Mini Krypton/Mini Lamp-shaped Bulb"
+          }
+        ],
+        "reason": "掲載情報にE17口金、60W形相当、730lmの小形LED電球とあり、指定グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "e17_small",
+            "quote": "LED Bulb, E17 Base, 40W Equivalent, Mini-Krypton Shape, Warm White 2700K, 450lm"
+          }
+        ],
+        "reason": "掲載情報にE17口金、40W形、450lmの小形LED電球とあり、指定グループに適合する。p3とは掲載された明るさ区分と光束が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "e26_globe",
+            "quote": "Elpa LDG7L-G-G2104 LED Globe G95 Light Bulb E26 Base 60W Shape"
+          }
+        ],
+        "reason": "掲載情報でELPAの型番LDG7L-G-G2104、E26口金、G95ボール形のLED電球として識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "e26_globe",
+            "quote": "Ohm LDG13N-G AG51 06-3168 LED Ball Bulb E26 100 Equivalent Daylight White"
+          }
+        ],
+        "reason": "掲載情報でオームの型番LDG13N-G AG51、E26口金のボール形LED電球として識別できる。異常な寿命数値は紹介の根拠にしない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用LED電球で、指定された紹介グループに適合する。p3とp4は同じブランドのE17小形電球だが、掲載情報ではそれぞれ60W形相当・730lmと40W形・450lmであり、色やセット数だけが異なる重複とは示されていない。各商品には個別紹介に使える確認済み情報がある。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

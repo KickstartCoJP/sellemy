@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f211786be0bbd8cff15bd14844c9471416a24f170cb4a11b7431da7601bef037",
+  "generated_at": "2026-12-17T22:30:07.741786+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0bda1ec3b6d8f8c857f7145ff3eae84cfd3a21ff76eabeaa4fb56c4324f0805c",
+  "member_binding_revision": 145,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9ee163082040dd01749f1f15c6bb2c7358805494df0e6e60cdeca961cfa15fa9",
+  "public_asset": {
+    "bytes": 159546,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0bda1ec3b6d8f8c857f7145ff3eae84cfd3a21ff76eabeaa4fb56c4324f0805c",
+    "public_sha256": "e0c34dc51671dd0dc31cabdf0566153c38317df50876c8b4976d61b4d73fb1a4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-19-28-01a28616-c467-7962-bdde-fc31ab96d4ab.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 79,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T22:30:07.742970+00:00",
+  "summary": "消灯した照明の口金とLED電球を取り付け前に確認する場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a28616-c467-7962-bdde-fc31ab96d4ab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 100106,
+    "input_tokens": 106142,
+    "output_tokens": 772,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 106914,
+    "uncached_input_tokens": 6036
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home lighting preparation",
+  "visual_qa": {
+    "image_sha256": "0bda1ec3b6d8f8c857f7145ff3eae84cfd3a21ff76eabeaa4fb56c4324f0805c",
+    "model": "gpt-6-sol",
+    "reason": "電球を持つ手と照明器具に明らかな形状の破綻はなく、LED電球への交換という記事内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
