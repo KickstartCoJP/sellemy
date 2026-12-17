@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7ccb1f8cdd736bfa04f98a022eeaebd263a1328fbb44ee7bcc1d735ebf44f726",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20283,
+    "member_binding_revision": 4,
+    "output_tokens": 924,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 156,
+    "reused_product_qa": true,
+    "session_id": "01a27bf7-9004-7173-8cd1-199d7e4b9a8f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a103e772d838a21f69272b273ebe7578e3e75c62d99afc20bb58db598948161c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名で「キャンメイク クイックラッシュカーラー 3.4g クリア」と識別でき、「マスカラ下地 トップコート」と明記されている。定番の選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名で「メイベリン スカイハイ プライマー 01 ブラック」と識別でき、「マスカラ下地」と明記されている。p3とは商品系列が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "standalone_use",
+            "quote": "下地としても！1本使いでも"
+          }
+        ],
+        "reason": "掲載名で「ラッシュニスタ プライマー 01 ブラック」と識別でき、掲載本文の「下地としても！1本使いでも」が担当切り口を直接支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "standalone_use",
+            "quote": "マスカラ下地、マスカラ、トップコートの1品3役。"
+          }
+        ],
+        "reason": "掲載名で「カールキープマジック マスカラ クリアブラック」と識別でき、掲載本文に下地と単独使用の双方が示されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "comb_applicator",
+            "quote": "●根もとからガチッと持ち上がるコームタイプ"
+          }
+        ],
+        "reason": "掲載名で「ケープ フォーアクティブ カールロックマスカラ下地」と識別でき、コームタイプであることが明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "comb_applicator",
+            "quote": "【根もとからぐっと持ち上げるセパレートコーム】"
+          }
+        ],
+        "reason": "掲載名で「エテュセ マスカラベース 透明ブラック」と識別でき、掲載本文にセパレートコームの記載がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は商品名と系列で個別に識別でき、いずれもマスカラ下地を扱う企画に適合する。p2の「スカイハイ プライマー」とp3の「ラッシュニスタ プライマー」は異なる系列として掲載されており、同一商品の色・包装違いと示す証拠はない。各商品の紹介切り口を支える掲載情報があり、個別の商品紹介が成立する。記事本文がないため記事固有の項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
