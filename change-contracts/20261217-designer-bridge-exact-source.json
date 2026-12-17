@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-CODEX-ENV-ISOLATION-20261205",
+  "instruction_ref": "2026-12-17 CEO direct instruction to repair the shared Designer incident",
+  "instruction": "Restore the existing Core and Purpose image lanes via a reviewed exact independent-source pair, without resetting either business workflow.",
+  "implementer": "COO direct Mac Studio staging; no Codex development",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/491"
+  ],
+  "allowed_paths": [
+    "change-contracts/20261217-designer-bridge-exact-source.json",
+    "pipeline/designer_codex_environment.py",
+    "ops/purpose-designer-reviewed-independent-source.json",
+    "tests/test_designer_reviewed_source_20261217.py"
+  ],
+  "preserved_rules": [
+    "Preserve the previously approved rollback path and entire Designer isolation and authentication policy.",
+    "New source pair enters only through an exact CEO-reviewed Core release; reject missing manifest, symlinks and mismatch in either source file.",
+    "No edits to independent Purpose source, scheduler, queue, article approvals, image QA, credentials, or Job state. Do not replay approvals.",
+    "After exact review approval and deployment, read back an existing normal article passing image QA and the existing music feature advancing via its normal schedule."
+  ],
+  "acceptance_tests": [
+    "tests/test_designer_reviewed_source_20261217.py"
+  ]
+}
