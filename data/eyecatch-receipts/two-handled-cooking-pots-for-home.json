@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "278972c1ee4ea4dafff20e99bae8931a8a9e9ddeb8686453a49ffd651560bfab",
+  "generated_at": "2026-12-17T22:18:22.168971+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a0ca77e5898ac05a6ffbdaee29e6bb552bfcd9e652f65682fb1438127a0ce06e",
+  "member_binding_revision": 144,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "88a778f30614a545279b9f4c7ec641143bd14bfcbd717950fc33d1ba099cb8c5",
+  "public_asset": {
+    "bytes": 142076,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a0ca77e5898ac05a6ffbdaee29e6bb552bfcd9e652f65682fb1438127a0ce06e",
+    "public_sha256": "a47157bb3c5140c2c217f446f1342c8f08cce7f30c6efa4fd4dd0e99065cac97",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T07-15-05-01a28612-bf1c-74d2-9947-7a24fdf4b05c.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 62,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T22:18:22.170161+00:00",
+  "summary": "家庭のキッチンで両手鍋の煮込み具合を確かめる一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a28612-bf1c-74d2-9947-7a24fdf4b05c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 266340,
+    "input_tokens": 271542,
+    "output_tokens": 1650,
+    "reasoning_output_tokens": 169,
+    "total_tokens": 273192,
+    "uncached_input_tokens": 5202
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "a0ca77e5898ac05a6ffbdaee29e6bb552bfcd9e652f65682fb1438127a0ce06e",
+    "model": "gpt-6-sol",
+    "reason": "両手鍋で料理を煮込む家庭の台所が写っており、手や鍋に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
