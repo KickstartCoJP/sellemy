@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "423f6dc0d4ecb298269255386323c8bc54693d7bb03f71eab2faa823f9de461a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21720,
+    "member_binding_revision": 4,
+    "output_tokens": 1086,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 209,
+    "reused_product_qa": true,
+    "session_id": "01a27dd4-e343-7b83-b991-6a5e29cd5d13",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "59d63a0b585497b3808b20542be7f42fc76e8261cc5f4b542bcb1cd956b073ea",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「MANSPOT ボディシェーバー メンズ」「充電式」とあり、体毛を整える本体として識別できる。人気・定番の切り口にはレビュー数13184件の記録がある。出典：https://www.amazon.co.jp/dp/B0H5C26B2X",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「PRITECHの女性向け電動シェーバー」、モデル名「LD-8001-Pink Gold」とあり、本体として識別できる。人気・定番の切り口にはレビュー数8462件の記録がある。出典：https://www.amazon.co.jp/dp/B0D93NYST8",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "length_adjustment",
+            "quote": "【4段階】～6mmの長さ調整に対応"
+          }
+        ],
+        "reason": "掲載名に「ボディトリマー」「VIO対応」と型番「ER-GK60-W」があり、長さ調整について「【4段階】～6mmの長さ調整に対応」と記載されている。出典：https://www.amazon.co.jp/dp/B06XSD3N13",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "length_adjustment",
+            "quote": "10 段階長さ調節 3-12mm"
+          }
+        ],
+        "reason": "掲載名に「Vellope RS01」「VIO シェーバー」「10 段階長さ調節 3-12mm」とあり、担当する長さ調整の切り口に合う本体として識別できる。出典：https://www.amazon.co.jp/dp/B0BPH5GT67",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_powered",
+            "quote": "電源 乾電池式"
+          }
+        ],
+        "reason": "掲載名に「フィリップス ボディシェーバー 1000シリーズ」と型番「BG1024/17」があり、電源欄に「乾電池式」と記載されている。出典：https://www.amazon.co.jp/dp/B08ZNR3TPL",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_powered",
+            "quote": "乾電池式"
+          }
+        ],
+        "reason": "掲載名に「レディースシェーバー サラシェ」「全身用」と型番「ES-WL51-W」があり、「乾電池式」と記載されている。p3とは型番と製品系列が異なる。出典：https://www.amazon.co.jp/dp/B0F2DVR1CH",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠資料上、6商品はいずれも電動ボディシェーバーとして企画に適合し、各紹介切り口に2商品ずつ配置されている。p3とp6は同じメーカーだが、掲載名の型番と製品系列が異なり、同一商品を示す根拠はない。各商品の識別と簡潔な紹介に足る情報がある。記事は未提出のため、本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
