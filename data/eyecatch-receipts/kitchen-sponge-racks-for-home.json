@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "18858a6bdabe2b13231ac5b85b19cce685d59eefbdd886bc88ce96ac20fd20ef",
+  "generated_at": "2026-12-18T00:42:34.824116+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7601f3a3fe03991db482099d4aa42a3b71d583abd35ce6f2ce812ad2aa6a45a9",
+  "member_binding_revision": 151,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "21150cd1a9e46340c2266edd1dcad33328131973f45301bcda3b5d8dbec1c42b",
+  "public_asset": {
+    "bytes": 164114,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7601f3a3fe03991db482099d4aa42a3b71d583abd35ce6f2ce812ad2aa6a45a9",
+    "public_sha256": "a01a3887a53a8b803ddae14c41c1016ada42361f74872e0f2b54b9cbd08dc8f2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-34-13-01a28692-1f12-7761-a688-c04499228c9f.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T00:42:34.825463+00:00",
+  "summary": "Verified 1536x1024 PNG showing a sponge and soap bottle in one rack beside a kitchen sink.",
+  "thread_id": "01a28692-1f12-7761-a688-c04499228c9f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 76505,
+    "input_tokens": 83208,
+    "output_tokens": 1155,
+    "reasoning_output_tokens": 63,
+    "total_tokens": 84363,
+    "uncached_input_tokens": 6703
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "7601f3a3fe03991db482099d4aa42a3b71d583abd35ce6f2ce812ad2aa6a45a9",
+    "model": "gpt-6-sol",
+    "reason": "キッチンのシンク横にスポンジラックがあり、水切りの様子も見える。手指や物の形に明らかな破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
