@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "29f3519bfc0af65bd8196fa63fb66a49024a88fc69476ce19f599d81e58525b3",
+  "generated_at": "2026-12-18T02:59:40.963091+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "af2f368a59506db92b6fd408374ef6cd45bec8f9853da26ee1d346242d2833a6",
+  "member_binding_revision": 156,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "47000d7c7f0e817da3fedbf1c10f4ad077d2aba199de849687bae81e6f8a77c4",
+  "public_asset": {
+    "bytes": 102396,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "af2f368a59506db92b6fd408374ef6cd45bec8f9853da26ee1d346242d2833a6",
+    "public_sha256": "6e55b3328c36af9bb3b876f15637606b82b239eaa28585c3ff89adbf3c6c083f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-45-32-01a2870a-59de-7c33-8c12-1ec819aa2987.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:59:40.964982+00:00",
+  "summary": "調理中に鍋蓋をスタンドへ置く場面。スタンドと作業台の余白が分かる構図。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2870a-59de-7c33-8c12-1ec819aa2987",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 112219,
+    "input_tokens": 118362,
+    "output_tokens": 804,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 119166,
+    "uncached_input_tokens": 6143
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen scene",
+  "visual_qa": {
+    "image_sha256": "af2f368a59506db92b6fd408374ef6cd45bec8f9853da26ee1d346242d2833a6",
+    "model": "gpt-6-sol",
+    "reason": "鍋蓋がキッチンのスタンドに置かれており、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
