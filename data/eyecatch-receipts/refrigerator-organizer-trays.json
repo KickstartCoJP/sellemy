@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "dd161349b0208d1efcff8293195695c56e18badf5716ceb04e8d66efa3220277",
+  "generated_at": "2026-12-18T00:26:08.415584+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "35e7ffe66947682b27b1eb2ab1a30785522fa15a683f8e501a14ea864ce974ff",
+  "member_binding_revision": 150,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b752d88796f6a0ff33cd121a307937ec3971710d74ee93313beec0369e46cdf6",
+  "public_asset": {
+    "bytes": 97604,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "35e7ffe66947682b27b1eb2ab1a30785522fa15a683f8e501a14ea864ce974ff",
+    "public_sha256": "130edf0a75a61523a3e65a9c741ab855bc9340467ea84d6786115bb3837fb42f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-09-03-01a2867b-167a-7872-8628-be8b7fb87d38.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 65,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T00:26:08.416690+00:00",
+  "summary": "冷蔵庫の棚から収納トレーを引き出す場面を描いた、1536×1024 PNG。",
+  "thread_id": "01a2867b-167a-7872-8628-be8b7fb87d38",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 124997,
+    "input_tokens": 129172,
+    "output_tokens": 727,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 129899,
+    "uncached_input_tokens": 4175
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refrigerator_lifestyle",
+  "visual_qa": {
+    "image_sha256": "35e7ffe66947682b27b1eb2ab1a30785522fa15a683f8e501a14ea864ce974ff",
+    "model": "gpt-6-sol",
+    "reason": "冷蔵庫の収納トレーを引き出す場面で、手やトレーに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

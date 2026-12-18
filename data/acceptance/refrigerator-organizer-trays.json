@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "dd161349b0208d1efcff8293195695c56e18badf5716ceb04e8d66efa3220277",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20581,
+    "member_binding_revision": 4,
+    "output_tokens": 990,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 238,
+    "reused_product_qa": true,
+    "session_id": "01a2802d-6076-7121-808b-94a6f5a7bf48",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f30f2d433e8f0389a618985b17f6a952d118818d7ae2aed204741966da3af721",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は型番5762の仕切り付き冷蔵庫収納ケースを示す。食品を分けて収める商品として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は型番5764の卵ケースを示し、卵用トレーと収納数を記載している。p1とは収納対象と内部構造が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "drink_seasoning",
+            "quote": "Yamazaki 5766 Tower Refrigerator Can Stocker"
+          }
+        ],
+        "reason": "掲載資料は型番5766の缶ストッカーを示す。飲料を置く場所で選ぶグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "drink_seasoning",
+            "quote": "Yamazaki 1322 Rotating Tray in Refrigerator, Square"
+          }
+        ],
+        "reason": "掲載資料は型番1322の冷蔵庫用回転式トレーを示す。調味料を置く場所で選ぶグループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "general_organization",
+            "quote": "MUJI MDP24A3S Medium Translucent Refrigerator Organizer Tray"
+          }
+        ],
+        "reason": "掲載資料は型番MDP24A3Sの冷蔵庫内整理トレーを示す。食品をまとめるトレーの形で選ぶグループに合う。資料内の寸法表記には食い違いがあるため、寸法を記事で断定する根拠にはしない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "general_organization",
+            "quote": "Yamazaki 1475 Refrigerator Middle Storage Case S with Divider, White, W 14.8 x D 3.0 x H 3.2 inches (37.5 x 7.5 x 8.2 cm)"
+          }
+        ],
+        "reason": "掲載資料は型番1475の仕切り付き収納ケースSを示す。p1の型番5762とは幅が異なり、狭い幅のトレーとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は冷蔵庫内の整理に適した商品として識別できる。仕切り付きケース、卵ケース、缶ストッカー、回転式トレー、整理トレー、幅の狭い仕切り付きケースという形状や用途が確認でき、指定された各グループで個別に紹介できる。記事本文がないため、文章と記事中の主張は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
