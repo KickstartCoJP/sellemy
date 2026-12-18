@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3eece4c4b29a48612508cae3822c99f8fdef8bc52f39aa53e198fdcbf9eba721",
+  "generated_at": "2026-12-18T02:01:14.724549+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "126ef62cd5898b94c8c6eff0762080400776c2cb066b5a0ca747882dcad160cd",
+  "member_binding_revision": 153,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e755af6a32081ae15b05e4bda349f444443a25774e2c682c7e967f7f91ca4ec6",
+  "public_asset": {
+    "bytes": 93556,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "126ef62cd5898b94c8c6eff0762080400776c2cb066b5a0ca747882dcad160cd",
+    "public_sha256": "24be3ce6fa9d1ce73a28ba11a62ea5034080e61d3610c98471899188c5389c0f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-36-51-01a286cb-78a4-77c1-bacc-9ae9b566f4c4.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 77,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:01:14.725809+00:00",
+  "summary": "クローゼットでジャケットの肩に合うハンガーを掛ける場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a286cb-78a4-77c1-bacc-9ae9b566f4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 145309,
+    "input_tokens": 151318,
+    "output_tokens": 596,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 151914,
+    "uncached_input_tokens": 6009
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "closet garment care",
+  "visual_qa": {
+    "image_sha256": "126ef62cd5898b94c8c6eff0762080400776c2cb066b5a0ca747882dcad160cd",
+    "model": "gpt-6-sol",
+    "reason": "衣類用ハンガーとクローゼットが明瞭に写っており、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
