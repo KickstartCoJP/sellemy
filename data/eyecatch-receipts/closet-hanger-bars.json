@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6b83e61304b35159661df314ed10511abc17c9751ef692c574234e5f24ca8746",
+  "generated_at": "2026-12-18T02:35:50.662784+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8ea3eec5925e9ba01ab8451645dd7e264f92864e68de407a84b7b5829c3f2408",
+  "member_binding_revision": 155,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "72dcd92deb4d83f1ba0e7421d942ea833a55c016756836ff09ddbce2b77c5721",
+  "public_asset": {
+    "bytes": 79280,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "8ea3eec5925e9ba01ab8451645dd7e264f92864e68de407a84b7b5829c3f2408",
+    "public_sha256": "806d5e8a7864e2e2a8483029a37e5c8261fbb8b07503328cf385d500d2a455c2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-26-57-01a286f9-55aa-7b73-b589-275c03829aeb.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 42,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:35:50.664586+00:00",
+  "summary": "既存のパイプに吊るしたハンガーバーへ衣類を掛ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a286f9-55aa-7b73-b589-275c03829aeb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119377,
+    "input_tokens": 125526,
+    "output_tokens": 761,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 126287,
+    "uncached_input_tokens": 6149
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in closet editorial",
+  "visual_qa": {
+    "image_sha256": "8ea3eec5925e9ba01ab8451645dd7e264f92864e68de407a84b7b5829c3f2408",
+    "model": "gpt-6-sol",
+    "reason": "クローゼットのハンガーバーと衣類が明瞭に写っており、手指やバーに明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
