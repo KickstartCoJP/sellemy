@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1aa75a55db3b7fad8d3ed12c1bb53fbb3a238be49c7d4defaefb4c56b3a3911c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20205,
+    "member_binding_revision": 4,
+    "output_tokens": 1313,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 420,
+    "reused_product_qa": true,
+    "session_id": "01a283bd-7079-7533-998f-2ba298135239",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "123ec10a740f848cee62c1c126d90ed8cc3bff955605632decc0239199a404af",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「ヒロインメイク スピーディーマスカラリムーバー 6.6mL」が商品と用途を識別する。人気・定番の枠で、提示された評価・レビュー件数を参考情報として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「メイベリン MAYBELLINE スカイハイ リムーバー」が商品を識別する。抜粋には「アーチコームブラシ 毛足の長さが異なるコームブラシ」とあり、商品固有の紹介材料もある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "comb_applicator",
+            "quote": "コーム型が1本1本に均一になじみ"
+          }
+        ],
+        "reason": "掲載タイトル「カールキープマジック エッセンスリムーバー 5.5mL」が商品を識別する。抜粋の「コーム型が1本1本に均一になじみ」は、割り当てられたコームの切り口に沿う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "comb_applicator",
+            "quote": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅広コーム"
+          }
+        ],
+        "reason": "掲載タイトル「セザンヌ マスカラリムーバー 5.0g」が商品を識別し、「幅広コーム」がコームの切り口を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "listed_oil_ingredients",
+            "quote": "スクワラン、マカデミア種子油、ホホバ種子油、オリーブ果実油"
+          }
+        ],
+        "reason": "掲載タイトル「キャンメイク クイックラッシュカーラーリムーバー 4.6ml」が商品を識別する。抜粋の原材料表示に複数の植物由来の油が記載され、配合表示を読む切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "listed_oil_ingredients",
+            "quote": "アボカド油、オレンジ油、セテアリルアルコール、メドウフォーム油"
+          }
+        ],
+        "reason": "掲載タイトル「プライバシー マスカラリムーバー クリア 単品 6ミリリットル」が商品を識別する。抜粋の全成分表示は配合オイルの切り口を支える。掲載タイトルとブランド欄の表記は異なるため、記事でブランドの断定が必要なら扱いに注意する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。掲載タイトルと抜粋から、6件はいずれもマスカラリムーバーとして識別でき、異なる商品として扱える。各商品は割り当てられた紹介切り口に沿って紹介できる。商品の重複や用途の不一致を示す根拠はない。記事は未提出のため、本文に関する項目は判定対象外としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

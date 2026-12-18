@@ -1,0 +1,368 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/mascara-removers-for-daily-makeup.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "comb_applicator",
+      "keywords": [
+        "コームの形状を確認して選ぶ"
+      ],
+      "label": "コームの形状を確認して選ぶ"
+    },
+    {
+      "id": "listed_oil_ingredients",
+      "keywords": [
+        "配合オイルの表示を確認して選ぶ"
+      ],
+      "label": "配合オイルの表示を確認して選ぶ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/mascara-removers-for-daily-makeup/mascara-removers-for-daily-makeup.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "1aa75a55db3b7fad8d3ed12c1bb53fbb3a238be49c7d4defaefb4c56b3a3911c",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 20205,
+      "member_binding_revision": 4,
+      "output_tokens": 1313,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 420,
+      "session_id": "01a283bd-7079-7533-998f-2ba298135239",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載タイトル「ヒロインメイク スピーディーマスカラリムーバー 6.6mL」が商品と用途を識別する。人気・定番の枠で、提示された評価・レビュー件数を参考情報として紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載タイトル「メイベリン MAYBELLINE スカイハイ リムーバー」が商品を識別する。抜粋には「アーチコームブラシ 毛足の長さが異なるコームブラシ」とあり、商品固有の紹介材料もある。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "comb_applicator",
+              "quote": "コーム型が1本1本に均一になじみ"
+            }
+          ],
+          "reason": "掲載タイトル「カールキープマジック エッセンスリムーバー 5.5mL」が商品を識別する。抜粋の「コーム型が1本1本に均一になじみ」は、割り当てられたコームの切り口に沿う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "comb_applicator",
+              "quote": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅広コーム"
+            }
+          ],
+          "reason": "掲載タイトル「セザンヌ マスカラリムーバー 5.0g」が商品を識別し、「幅広コーム」がコームの切り口を支える。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "listed_oil_ingredients",
+              "quote": "スクワラン、マカデミア種子油、ホホバ種子油、オリーブ果実油"
+            }
+          ],
+          "reason": "掲載タイトル「キャンメイク クイックラッシュカーラーリムーバー 4.6ml」が商品を識別する。抜粋の原材料表示に複数の植物由来の油が記載され、配合表示を読む切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "listed_oil_ingredients",
+              "quote": "アボカド油、オレンジ油、セテアリルアルコール、メドウフォーム油"
+            }
+          ],
+          "reason": "掲載タイトル「プライバシー マスカラリムーバー クリア 単品 6ミリリットル」が商品を識別する。抜粋の全成分表示は配合オイルの切り口を支える。掲載タイトルとブランド欄の表記は異なるため、記事でブランドの断定が必要なら扱いに注意する。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。掲載タイトルと抜粋から、6件はいずれもマスカラリムーバーとして識別でき、異なる商品として扱える。各商品は割り当てられた紹介切り口に沿って紹介できる。商品の重複や用途の不一致を示す根拠はない。記事は未提出のため、本文に関する項目は判定対象外としてfalseにした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "ヒロインメイク スピーディーマスカラリムーバー 6.6mL マスカラ用リムーバー 目にしみにくい処方 塗りやすいコーム型",
+      "asin": "B06XKYRB6L",
+      "brand": "ヒロインメイク",
+      "candidate_price_observed_at": "2026-12-17T11:21:28.334324+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61LZS7IqIIL._AC_UL320_.jpg",
+      "observed_price": 1000,
+      "product_id": "AMZ-B06XKYRB6L",
+      "provisional": false,
+      "rating": 4.7,
+      "ref": "p1",
+      "review_count": 4914,
+      "search_key": "ヒロインメイク スピーディーマスカラリムーバー 6.6mL マスカラ用リムーバー",
+      "selection_reason": "ヒロインメイク スピーディーマスカラリムーバー 6.6mL マスカラ用リムーバー 目にしみにくい処方 塗りやすいコーム型",
+      "sources": [
+        {
+          "brand": "ヒロインメイク",
+          "excerpt": "ヒロインメイク スピーディーマスカラリムーバー 6.6mL マスカラ用リムーバー 目にしみにくい処方 塗りやすいコーム型\nこの商品について\n強力マスカラをすばやくこすらず落とす\n落ちにくいウォータープルーフマスカラも塗るだけですばやくなじみ、溶けるようにするんと落とします。ゴシゴシせずに落とせるので、まつ毛に負担をかけにくいリムーバーです。\nメイクをすっきり落としながら、傷みやすいまつ毛にうるおいを与えます。\n目にしみにくい処方\n無香料・無着色・イオン性界面活性剤フリー・アルコールフリー › もっと見る\n色 青ボトル\n商品特長 優しく栄養のある防水マスカラ除去で、清潔で健康的なまつ毛に。\n特徴 ‐\nブランド ヒロインメイク\n専門分野 無着色, 無香料\n商品の個数 1\nユニット数 1 本\n商品体積 0.22 液量オンス\nパッケージ情報 ボトル\n防水レベル 防水 表示を増やす\nヒロインメイクのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ヒロインメイク スピーディーマスカラリムーバー 6.6mL マスカラ用リムーバー 目にしみにくい処方 塗りやすいコーム型",
+          "url": "https://www.amazon.co.jp/dp/B06XKYRB6L",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "メイベリン MAYBELLINE スカイハイ リムーバー コームブラシ まつ毛",
+      "asin": "B0FNV5YFLN",
+      "brand": "メイベリン",
+      "candidate_price_observed_at": "2026-12-17T11:21:28.334324+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/513lHDn8blL._AC_UL320_.jpg",
+      "observed_price": 1230,
+      "product_id": "AMZ-B0FNV5YFLN",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 4822,
+      "search_key": "メイベリン MAYBELLINE スカイハイ リムーバー コームブラシ まつ",
+      "selection_reason": "メイベリン MAYBELLINE スカイハイ リムーバー コームブラシ まつ毛",
+      "sources": [
+        {
+          "brand": "メイベリン",
+          "excerpt": "メイベリン MAYBELLINE スカイハイ リムーバー コームブラシ まつ毛\nこの商品について\nNO.1ヒット*1マスカラ　スカイハイからリムーバーが新登場。\n一日中*2リフト*3マスカラも、瞬時*2に溶かして落とす強力ウォータープルーフ vs 強力リムーバー\nメルティフォーミュラ とかしながら塗って簡単OFF！マスカラ液が溶けるようになじんで落ちる。\nアーチコームブラシ 毛足の長さが異なるコームブラシで、まつ毛1本1本絡むように落とせる。\n*1 インテージSRI調べ。マスカラカテゴリーにおいて。2022年9月から2024年10月までのスーパー、ドラッグストア等の店舗（オンラインストア・バラエティショップを除く）における累計売上金額。*2 メイベリン ニューヨーク調べ。個人差があります。*3 メイクアップ効果による。 › もっと見る\n色 1)単品\nブランド メイベリン\n商品の形状 ジェル\n商品の個数 1\nユニット数 1.0 個\n防水レベル 非防水\nメーカー 日本ロレアルConsumer Products Div.\nメイベリンのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "メイベリン MAYBELLINE スカイハイ リムーバー コームブラシ まつ毛",
+          "url": "https://www.amazon.co.jp/dp/B0FNV5YFLN",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "コーセーコスメニエンス カールキープマジック エッセンスリムーバー 5.5mL マスカラリムーバー 美容液配合 コーム型 ムラなく塗布",
+      "asin": "B09N79BYGV",
+      "brand": "コーセーコスメニエンス",
+      "candidate_price_observed_at": "2026-12-17T11:21:28.334324+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "comb_applicator",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51kVa+BV3eL._AC_UL320_.jpg",
+      "observed_price": 880,
+      "product_id": "AMZ-B09N79BYGV",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p3",
+      "review_count": 2438,
+      "search_key": "コーセーコスメニエンス カールキープマジック エッセンスリムーバー 5.5mL マスカラ",
+      "selection_reason": "コーセーコスメニエンス カールキープマジック エッセンスリムーバー 5.5mL マスカラリムーバー 美容液配合 コーム型 ムラなく塗布",
+      "sources": [
+        {
+          "brand": "コーセーコスメニエンス",
+          "excerpt": "コーセーコスメニエンス カールキープマジック エッセンスリムーバー 5.5mL マスカラリムーバー 美容液配合 コーム型 ムラなく塗布\nこの商品について\nウォータープルーフマスカラもするんとやさしくオフするマスカラリムーバー\nコーム型が1本1本に均一になじみ、マスカラの落とし残しなくきれいにオフ。\nエモリエント効果の高いオイルを配合。目もとの乾燥感やツッパリ感のない使い心地。\n5種の無添加（無着色・アルコール（エチルアルコール）フリー・パラベンフリー・シリコーンフリー）。\n美容液86%配合（保湿・エモリエント成分）。\nお湯で落とすタイプのマスカラにもご使用いただけます。 › もっと見る\n色 2)エッセンスリムーバー\n商品特長 保湿する\n特徴 無香料\nブランド コーセーコスメニエンス\n商品の形状 液体\n専門分野 パラベンフリー, 無着色\n商品の個数 1\nユニット数 5.5 ミリリットル\n商品体積 5.5 ミリリットル\n防水レベル 非防水 表示を増やす\nコーセーコスメニエンスのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "コーセーコスメニエンス カールキープマジック エッセンスリムーバー 5.5mL マスカラリムーバー 美容液配合 コーム型 ムラなく塗布",
+          "url": "https://www.amazon.co.jp/dp/B09N79BYGV",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅広コーム",
+      "asin": "B0B9JZ9H29",
+      "brand": "セザンヌ",
+      "candidate_price_observed_at": "2026-12-17T11:21:28.334324+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "comb_applicator",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41WfVt-4DGL._AC_UL320_.jpg",
+      "observed_price": 528,
+      "product_id": "AMZ-B0B9JZ9H29",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 1050,
+      "search_key": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅",
+      "selection_reason": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅広コーム",
+      "sources": [
+        {
+          "brand": "セザンヌ",
+          "excerpt": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅広コーム\nこの商品について\n頑固なマスカラもするんと落とすマスカラリムーバー。 › もっと見る\n色 クリア\n特徴 防水\nブランド セザンヌ\n商品の形状 ジェル\n商品の個数 1\nユニット数 5.0 グラム\n防水レベル 防水\nメーカー セザンヌ化粧品 表示を増やす\nセザンヌのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅広コーム",
+          "url": "https://www.amazon.co.jp/dp/B0B9JZ9H29",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "キャンメイク クイックラッシュカーラーリムーバー 4.6ml クレンジング",
+      "asin": "B07Y2RTCG6",
+      "brand": "キャンメイク",
+      "discovery_axis_id": "listed_oil_ingredients",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51Tgdv18E7L._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B07Y2RTCG6",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 1434,
+      "search_key": "キャンメイク クイックラッシュカーラーリムーバー 4.6ml クレンジング",
+      "selection_reason": "原材料:水添ポリイソブテン、(C13-15)アルカン、ミネラルオイル、トリイソステアリン酸PEG-20グリセリル、イソステアリン酸PEG-20グリセリル、ジメチルシリル化シリカ、水、BG、オクチルドデカノール、スクワラン、マカデミア種子油、ホホバ種子油、オリーブ果実油、カニナバラ果実油、ヒアルロン酸Na、アルガニアスピノサ核油、ツバキ種子油、加水分解ケラチン(羊毛)、カミツレ花エキス、フェノキシエタノール、トコフェロール",
+      "sources": [
+        {
+          "brand": "キャンメイク",
+          "excerpt": "キャンメイク クイックラッシュカーラーリムーバー 4.6ml クレンジング\nこの商品について\nサイズ:4.6ml\n原産国:日本\n内容量:4.6ml\n原材料:水添ポリイソブテン、(C13-15)アルカン、ミネラルオイル、トリイソステアリン酸PEG-20グリセリル、イソステアリン酸PEG-20グリセリル、ジメチルシリル化シリカ、水、BG、オクチルドデカノール、スクワラン、マカデミア種子油、ホホバ種子油、オリーブ果実油、カニナバラ果実油、ヒアルロン酸Na、アルガニアスピノサ核油、ツバキ種子油、加水分解ケラチン(羊毛)、カミツレ花エキス、フェノキシエタノール、トコフェロール\nブラント名: キャンメイク › もっと見る\nブランド キャンメイク\n商品の重量 10 g\n商品寸法 (長さx幅x高さ) 12.4 x 3 x 1.5 cm\n香り オーキッド, ローズ, 無香\n対象年齢 大人\n肌タイプ 普通肌\n商品パッケージ数 1\n商品特長 洗浄\n特徴 ‐\n商品の形状 クレンジング 表示を増やす\nキャンメイクのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "キャンメイク クイックラッシュカーラーリムーバー 4.6ml クレンジング",
+          "url": "https://www.amazon.co.jp/dp/B07Y2RTCG6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "プライバシー マスカラリムーバー クリア 単品 6ミリリットル (x 1)",
+      "asin": "B004Q1WT2G",
+      "brand": "ハイピッチ",
+      "candidate_price_observed_at": "2026-12-17T11:21:28.334324+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "listed_oil_ingredients",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61juQfMReLL._AC_UL320_.jpg",
+      "observed_price": 681,
+      "product_id": "AMZ-B004Q1WT2G",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p6",
+      "review_count": 497,
+      "search_key": "ハイピッチ プライバシー マスカラリムーバー クリア 単品 6ミリリットル",
+      "selection_reason": "全成分 : イソドデカン、イソノナン酸イソノニル、ポリソルベート85、パルミチン酸エチルヘキシル、BG、ジステアルジモニウムヘクトライト、セスキオレイン酸ソルビタン、水、炭酸プロピレン、加水分解シルク、オタネニンジン根エキス、グリチルレチン酸ステアリル、アボカド油、オレンジ油、セテアリルアルコール、メドウフォーム油、セテアリルグルコシド、トコフェロール、フェノキシエタノール",
+      "sources": [
+        {
+          "brand": "ハイピッチ",
+          "excerpt": "プライバシー マスカラリムーバー クリア 単品 6ミリリットル (x 1)\nこの商品について\n全成分 : イソドデカン、イソノナン酸イソノニル、ポリソルベート85、パルミチン酸エチルヘキシル、BG、ジステアルジモニウムヘクトライト、セスキオレイン酸ソルビタン、水、炭酸プロピレン、加水分解シルク、オタネニンジン根エキス、グリチルレチン酸ステアリル、アボカド油、オレンジ油、セテアリルアルコール、メドウフォーム油、セテアリルグルコシド、トコフェロール、フェノキシエタノール › もっと見る\n色 クリア\nブランド ハイピッチ\n商品の形状 マスカラ\n商品の個数 1\nユニット数 1 本\n商品体積 6 ミリリットル\nパッケージ情報 ジェル\n防水レベル 防水\n梱包タイプ 単品\nUPC 885362395038 表示を増やす\nブランド: ハイピッチ",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "プライバシー マスカラリムーバー クリア 単品 6ミリリットル (x 1)",
+          "url": "https://www.amazon.co.jp/dp/B004Q1WT2G",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B06XKYRB6L",
+            "reason": "ヒロインメイク スピーディーマスカラリムーバー 6.6mL マスカラ用リムーバー 目にしみにくい処方 塗りやすいコーム型"
+          },
+          {
+            "anchor": null,
+            "asin": "B0FNV5YFLN",
+            "reason": "メイベリン MAYBELLINE スカイハイ リムーバー コームブラシ まつ毛"
+          }
+        ]
+      },
+      {
+        "axis_id": "comb_applicator",
+        "products": [
+          {
+            "anchor": {
+              "quote": "コーセーコスメニエンス カールキープマジック エッセンスリムーバー 5.5mL マスカラリムーバー 美容液配合 コーム型 ムラなく塗布",
+              "source_url": "https://www.amazon.co.jp/dp/B09N79BYGV"
+            },
+            "asin": "B09N79BYGV",
+            "reason": "コーセーコスメニエンス カールキープマジック エッセンスリムーバー 5.5mL マスカラリムーバー 美容液配合 コーム型 ムラなく塗布"
+          },
+          {
+            "anchor": {
+              "quote": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅広コーム",
+              "source_url": "https://www.amazon.co.jp/dp/B0B9JZ9H29"
+            },
+            "asin": "B0B9JZ9H29",
+            "reason": "セザンヌ マスカラリムーバー 5.0g 頑固なマスカラもするんと落とす 幅広コーム"
+          }
+        ]
+      },
+      {
+        "axis_id": "listed_oil_ingredients",
+        "products": [
+          {
+            "anchor": {
+              "quote": "原材料:水添ポリイソブテン、(C13-15)アルカン、ミネラルオイル、トリイソステアリン酸PEG-20グリセリル、イソステアリン酸PEG-20グリセリル、ジメチルシリル化シリカ、水、BG、オクチルドデカノール、スクワラン、マカデミア種子油、ホホバ種子油、オリーブ果実油、カニナバラ果実油、ヒアルロン酸Na、アルガニアスピノサ核油、ツバキ種子油、加水分解ケラチン(羊毛)、カミツレ花エキス、フェノキシエタノール、トコフェロール",
+              "source_url": "https://www.amazon.co.jp/dp/B07Y2RTCG6"
+            },
+            "asin": "B07Y2RTCG6",
+            "reason": "原材料:水添ポリイソブテン、(C13-15)アルカン、ミネラルオイル、トリイソステアリン酸PEG-20グリセリル、イソステアリン酸PEG-20グリセリル、ジメチルシリル化シリカ、水、BG、オクチルドデカノール、スクワラン、マカデミア種子油、ホホバ種子油、オリーブ果実油、カニナバラ果実油、ヒアルロン酸Na、アルガニアスピノサ核油、ツバキ種子油、加水分解ケラチン(羊毛)、カミツレ花エキス、フェノキシエタノール、トコフェロール"
+          },
+          {
+            "anchor": {
+              "quote": "全成分 : イソドデカン、イソノナン酸イソノニル、ポリソルベート85、パルミチン酸エチルヘキシル、BG、ジステアルジモニウムヘクトライト、セスキオレイン酸ソルビタン、水、炭酸プロピレン、加水分解シルク、オタネニンジン根エキス、グリチルレチン酸ステアリル、アボカド油、オレンジ油、セテアリルアルコール、メドウフォーム油、セテアリルグルコシド、トコフェロール、フェノキシエタノール",
+              "source_url": "https://www.amazon.co.jp/dp/B004Q1WT2G"
+            },
+            "asin": "B004Q1WT2G",
+            "reason": "全成分 : イソドデカン、イソノナン酸イソノニル、ポリソルベート85、パルミチン酸エチルヘキシル、BG、ジステアルジモニウムヘクトライト、セスキオレイン酸ソルビタン、水、炭酸プロピレン、加水分解シルク、オタネニンジン根エキス、グリチルレチン酸ステアリル、アボカド油、オレンジ油、セテアリルアルコール、メドウフォーム油、セテアリルグルコシド、トコフェロール、フェノキシエタノール"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 15,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "mascara-removers-for-daily-makeup"
+}
