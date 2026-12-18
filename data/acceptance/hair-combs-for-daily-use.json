@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2bbc8edfe2212a678337f5a352dccb14b4a279a8af1bbb098c4d601456b9d488",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20818,
+    "member_binding_revision": 4,
+    "output_tokens": 1032,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 258,
+    "reused_product_qa": true,
+    "session_id": "01a28628-baf9-7c01-aed2-bf27faa79ae5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "cd02139344ec2637134351b40cca963442445ac36e933a4a01ded3c40c8b0ef0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「リファハートコーム アイラ/ReFa HEART COMB Aira」からコームとして識別できる。掲載説明には前髪やサイドの髪を整える用途があり、日常使いの記事に適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「BABLO POMADE メッシュコーム」から識別できる。掲載説明の「ポマードでのスタイリングのお供」という用途に沿って紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tooth_spacing",
+            "quote": "細かい歯 粗い歯 2Way 両歯タイプ 9TG"
+          }
+        ],
+        "reason": "掲載名に「9TG」と「細かい歯 粗い歯 2Way 両歯タイプ」があり、指定グループへの適合が明確。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tooth_spacing",
+            "quote": "【日本製 粗目と細目で毛先まで浸透】"
+          }
+        ],
+        "reason": "掲載名「iMii トリートメントコーム」から識別でき、掲載説明は粗目と細目を使う用途を示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "お出掛け時の携帯用にもおすすめ。"
+          }
+        ],
+        "reason": "掲載名「LOVE CHROME PG TSUKI PREMIUM BLACK」から識別でき、外出時の携帯用途が明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable",
+            "quote": "お出かけ用に 美髪 コーム"
+          },
+          {
+            "axis_id": "portable",
+            "quote": "110 x 32 x 7 mm (閉じた状態)"
+          }
+        ],
+        "reason": "掲載名「PGバングスコーム プレミアムブラック」からp5とは別の形状のコームとして識別できる。掲載名は外出用途を示し、掲載情報には閉じた状態の寸法もある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもヘアコームで、掲載情報から個別に識別でき、指定された紹介グループに沿って紹介できる。p5は「PGツキ」、p6は「PGバングスコーム」で、掲載寸法もそれぞれ「W100 x H46 x D9 mm」と「210 x 27 x 7 mm (広げた状態), 110 x 32 x 7 mm (閉じた状態)」。同一商品の色・包装違いとする根拠はない。記事は未提出のため、本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
