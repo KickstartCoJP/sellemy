@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e2d61e01dfe01f5fdea70e44caf79d6b727a22a90d409563f5c536b51fc26796",
+  "generated_at": "2026-12-18T00:15:13.329785+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d2d23b95ff4d3e4aaba0da3515b1cb0c95e9e5702751e6747cfb3d617fcd29bd",
+  "member_binding_revision": 150,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "261af305260f43f83938a526f7406ca20ffcc5d65c27de5c305cf07c9babe946",
+  "public_asset": {
+    "bytes": 90888,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d2d23b95ff4d3e4aaba0da3515b1cb0c95e9e5702751e6747cfb3d617fcd29bd",
+    "public_sha256": "073d7fb5bda832a70ea287f92fa5f6f8411fe578f0d1cde4dfd883d812c878c8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-09-03-01a2867b-167a-7872-8628-be8b7fb87d38.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 42,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T00:15:13.331102+00:00",
+  "summary": "排水管を避けたラックと設置幅を測る手元を描いた、1536×1024 PNG。",
+  "thread_id": "01a2867b-167a-7872-8628-be8b7fb87d38",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 100150,
+    "input_tokens": 104288,
+    "output_tokens": 718,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 105006,
+    "uncached_input_tokens": 4138
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "under_sink_lifestyle",
+  "visual_qa": {
+    "image_sha256": "d2d23b95ff4d3e4aaba0da3515b1cb0c95e9e5702751e6747cfb3d617fcd29bd",
+    "model": "gpt-6-sol",
+    "reason": "シンク下の収納ラックを採寸している場面で、手足やラックに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
