@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "470986c71a65b16b685dac026c4c3cb936a897c04dc57fd79b57d5378ad01903",
+  "generated_at": "2026-12-18T02:55:53.574469+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e5f29996e74f309335c99335cc9d6f750db4c4a0318087b8bf028d960c080b16",
+  "member_binding_revision": 156,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4994be5afa93a33c33a209f0f8c6b5e7164007b05c91627a1a39242d0822d826",
+  "public_asset": {
+    "bytes": 131586,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e5f29996e74f309335c99335cc9d6f750db4c4a0318087b8bf028d960c080b16",
+    "public_sha256": "f218f30e5385feae71b54c8de0d474dcd0ae0af8cba09b7b9df032ce1451f243",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-45-32-01a2870a-59de-7c33-8c12-1ec819aa2987.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 53,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:55:53.575827+00:00",
+  "summary": "ビデオ通話前にウェブカメラの映り方と照明を整える生活シーン。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2870a-59de-7c33-8c12-1ec819aa2987",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 75306,
+    "input_tokens": 81413,
+    "output_tokens": 850,
+    "reasoning_output_tokens": 29,
+    "total_tokens": 82263,
+    "uncached_input_tokens": 6107
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home workspace",
+  "visual_qa": {
+    "image_sha256": "e5f29996e74f309335c99335cc9d6f750db4c4a0318087b8bf028d960c080b16",
+    "model": "gpt-6-sol",
+    "reason": "モニター上にウェブカメラがあり、パソコンでビデオ通話をする場面が記事の内容に合っている。明らかな身体や物の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
