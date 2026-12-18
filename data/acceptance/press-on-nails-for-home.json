@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7f01b40fa03ed71d8bc34d5f0d27eaeb19fe59b7af3c5078957d2174af9c5bf2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20953,
+    "member_binding_revision": 4,
+    "output_tokens": 1815,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 850,
+    "reused_product_qa": true,
+    "session_id": "01a28363-f8bb-7cc2-8152-ca6e45c77880",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fecee00ec755b43fa883e49101c4e4d8755aa254039408cbbf934fbd3d7d4aba",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでCOLORBIRD Silvellaのショート・オーバルSのクリアチップと識別できる。出典：https://www.amazon.co.jp/dp/B0B8XTSG1L",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでCOLORBIRD Silvellaのショート・ポイントM2のクリアチップと識別できる。p1とは形状表記が異なる。出典：https://www.amazon.co.jp/dp/B0B8XTZR4J",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_clear",
+            "quote": "COLORBIRD ネイルチップ Silvella ロング 0.1mm超薄 クリア サンディング加工済み つけ爪 (ポイントL, 240pcs)"
+          }
+        ],
+        "reason": "掲載タイトルに「Silvella ロング」「クリア」「ポイントL」とあり、長さのあるクリアチップの切り口に合う。材質は掲載情報内で記述が食い違うため、記事で断定できない。出典：https://www.amazon.co.jp/dp/B0BD6GK7KY",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_clear",
+            "quote": "LULUGEL ネイルチップ ロング ポイント（アーモンド風）つけ爪 長さ出し｜300枚入り【ポイントロング】"
+          }
+        ],
+        "reason": "掲載タイトルにロングのポイント型ネイルチップとあり、商品説明にも長さ出しへの用途が示されている。透明性は確認できないため、クリアチップという主張は避ける必要がある。出典：https://www.amazon.co.jp/dp/B0DW3VL8P3",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "finished_design",
+            "quote": "ネイルチップ 30枚 ショート スクエアオーバル グラデーション ミルクオレンジ 付け爪"
+          }
+        ],
+        "reason": "掲載タイトルにミルクオレンジのグラデーションとあり、色付きの完成デザインから選ぶ切り口に合う。出典：https://www.amazon.co.jp/dp/B0HKJ852NW",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "finished_design",
+            "quote": "ネイルチップ クリアミルクティーグラデーションキャッツアイ ミディアムバレリーナ プレップキット付き 24枚入"
+          }
+        ],
+        "reason": "掲載タイトルにミルクティーグラデーションとキャッツアイのデザインが明記され、完成デザインから選ぶ切り口に合う。長さは掲載情報内で食い違うため断定できない。出典：https://www.amazon.co.jp/dp/B0CS9DGJ44",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもネイルチップで、掲載タイトルと商品情報から各商品の形状、長さ、デザインまたはブランドを識別できる。p1とp2は同じSilvellaショートだが、掲載タイトルに「オーバルS」と「ポイントM2」という形状の違いが明記されており、色・数量だけが異なる重複とは確認できない。p4の透明性は未確認のため、クリア素材という具体的主張には使えないが、ロングチップをデザイン制作に用いる商品として紹介できる。記事は未提出のため、記事本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
