@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7ebafb4feb0c915373590b73afd7ba04e28b88df9cc9c8e45e646fa494b28ea1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21063,
+    "member_binding_revision": 4,
+    "output_tokens": 1056,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 148,
+    "reused_product_qa": true,
+    "session_id": "01a27db9-0325-7303-a8ab-ec9652d58a39",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "938cfff68ddb620689226360bc83b835ebdcc4da64f25fbfe795eafdbfc0b49d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "モデル名 SoloCast 2"
+          }
+        ],
+        "reason": "掲載情報は「モデル名 SoloCast 2」「接続技術 USB」「製品の推奨用途 ゲーミング, ストリーミング, ビデオ会議」と示す。卓上で使うパソコン用マイクとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "モデル名 AMZ-S6524A"
+          }
+        ],
+        "reason": "掲載情報は「モデル名 AMZ-S6524A」「接続技術 USB」「製品の推奨用途 ストリーミング、ゲーム、ポッドキャスティング。」と示す。p1とは別ブランド・別モデルのパソコン用マイクである。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clip_on",
+            "quote": "衣服などに気軽にはさめるクリップタイプのマイクです。"
+          }
+        ],
+        "reason": "掲載タイトルは「クリップ付」「HS-MC06BK」、掲載情報は「コネクタタイプ 3.5mm端子」と示す。衣服に留める用途に合い、USB-A接続のp4とは別型番・別接続方式である。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clip_on",
+            "quote": "動画撮影に適した衣服などに装着できるクリップ付きUSB-Aピンマイク。"
+          }
+        ],
+        "reason": "掲載タイトルは「クリップ付き」「USB-A」「HS-MC09UBK」と示す。衣服に留める用途に合い、3.5mm接続のp3とは別型番・別接続方式である。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "boom_arm_included",
+            "quote": "付属コンポーネント Type-Cアダプター付きUSBケーブル, ポップガード, 取扱説明書, 金属アーム"
+          }
+        ],
+        "reason": "掲載タイトルは「コンデンサー式」「アーム付き」「A6T」、掲載情報は「モデル名 AmpliGame A6T」「接続技術 USB」と示す。アーム付きマイクとして紹介でき、p6とは方式と接続構成が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "boom_arm_included",
+            "quote": "付属コンポーネント Type-Cアダプター付きUSBケーブル, マイクアーム, 取扱説明書"
+          }
+        ],
+        "reason": "掲載タイトルは「USB/XLRダイナミックマイク」「アーム付き」「K688CT」、掲載情報は「モデル名 AmpliTank K688CT」と示す。アーム付きマイクとして紹介でき、USBコンデンサー式のp5とは別製品である。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもパソコン用マイクとして企画と割り当て先に適合する。p3とp4は型番と接続方式が異なり、p5とp6は型番、マイク方式、接続方式が異なる。各商品の掲載情報には、個別に紹介できる用途や構成が示されている。記事本文がないため、記事のみを対象とする項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
