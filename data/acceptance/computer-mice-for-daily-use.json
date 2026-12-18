@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ac3e01cf37d7d2e30adecb8d9861a7a33918393d9a940afa393951e075c2a763",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18889,
+    "member_binding_revision": 4,
+    "output_tokens": 1045,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 216,
+    "reused_product_qa": true,
+    "session_id": "01a27e57-c0e2-7cd0-8619-7b61a01ff3b7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "324dadd90c793d788bd979d9f99cd67124a94de4d79bde222a078548bb625698",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Amazonベーシック マウス USB有線 ブラック」と商品説明「有線USB接続」から、有線接続を選びたい読者に紹介できる独立したマウスと判断できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの型番「BSMBW315BK」と商品説明「最大10mの操作距離を実現する2.4GHzワイヤレス」から、USBレシーバーを使うワイヤレスマウスとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bluetooth_connection",
+            "quote": "接続技術 Bluetooth"
+          }
+        ],
+        "reason": "掲載タイトルの型番「M-TM10BBBK/EC」と商品説明「接続技術 Bluetooth」「厚み28mmの薄型マウス」から、Bluetooth接続と持ち運びを重視する用途に沿って紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bluetooth_connection",
+            "quote": "■Bluetooth5.0採用"
+          }
+        ],
+        "reason": "掲載タイトルの型番「BSMBB305BK」と商品説明「Bluetooth5.0採用」「『戻る』『進む』ボタン」から、Bluetooth接続のマウスとして紹介できる。p2とは接続方式と型番が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quiet_click",
+            "quote": "左右ボタンとホイールボタンに加え、「進む」、「戻る」を含めた5ボタンにサイレントスイッチを採用"
+          }
+        ],
+        "reason": "掲載タイトルの型番「M-FBL01DBXSBK」と商品説明「5ボタンにサイレントスイッチを採用」から、クリック音が気になる場面向けに紹介できる。p3とは型番と接続方式が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quiet_click",
+            "quote": "ロジクール ワイヤレスマウス 静音 無線 M220OW オフホワイト"
+          }
+        ],
+        "reason": "掲載タイトル「ロジクール ワイヤレスマウス 静音 無線 M220OW」と商品説明「利き手を選ばない左右対称型」から、静音を重視する用途に沿って紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6件はいずれも日常用のマウスで、掲載タイトルと商品説明から個別に識別できる。p2とp4はそれぞれ2.4GHzワイヤレスとBluetooth 5.0、p3とp5は型番と接続方式が異なる。各商品は割り当てられた紹介グループに適合し、確認できた特徴に基づいて個別に紹介できる。記事本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
