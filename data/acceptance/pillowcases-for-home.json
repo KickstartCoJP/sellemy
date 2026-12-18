@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "078b3f631d6937c22fa6c12d1fdafea675b38cbdbd407eb8a01e9f40b3777e8f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21073,
+    "member_binding_revision": 4,
+    "output_tokens": 1093,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 170,
+    "reused_product_qa": true,
+    "session_id": "01a285c3-df08-7ad2-8531-8949cce122e6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4dcd4871ecb77ac771dc59c4e655f558ebb8ce2f8bc6c64b0590d4f9736ae6ec",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Merry Nightの市松柄の枕カバーとして識別できる。商品掲載情報に「Easy to remove, matching type (no zipper)」とあり、定番の枕カバーを探す読者に形状を説明できる。人気そのものを示す根拠はないため、その主張は避ける。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Deep Dreamの枕カバーとして識別できる。商品掲載情報に「Surface: Satin weave. Packaging: Envelope style」とあり、生地と形状を説明できる。抗菌・防ダニなどの効能は、この掲載文だけで実証されたものとは扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stretch_fit",
+            "quote": "Can be applied to pillows measuring 40x60 cm or 43x63 cm, as it stretches both vertically and horizontally"
+          }
+        ],
+        "reason": "Lemon Bearの伸びる枕カバーとして識別できる。商品掲載情報は縦横に伸び、40×60cmまたは43×63cmの枕に使えると記載する。一方、商品名の綿100％と本文の綿95％・ポリウレタン5％は食い違うため、組成を確定した事実として紹介しない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stretch_fit",
+            "quote": "The stretchy pillow cover body size: Approx. 16.5 x 24.4 inches (42 x 62 cm) Stretches vertically and horizontally to fit your pillow"
+          }
+        ],
+        "reason": "Maru Livingのタオル地の伸びる枕カバーとして識別できる。商品掲載情報に本体サイズ約42×62cmと縦横に伸びる旨があり、割り当てられた切り口に合う。抗菌・防ダニ効果は実証済みの性能として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "winter_fabric",
+            "quote": "Outer Material: Rabbit fur style, Lining: Flannel"
+          }
+        ],
+        "reason": "LUXZAの枕カバーとして識別できる。商品掲載情報は表面をラビットファー風、裏面をフランネルと記載しており、起毛生地を選びたい読者への紹介が成立する。天然毛皮とは説明しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "winter_fabric",
+            "quote": "ATOKAZO Warm Pillow Case 43x63cm Winter Microfiber Flannel"
+          }
+        ],
+        "reason": "ATOKAZOの冬用枕カバーとして識別できる。商品掲載情報にマイクロファイバーのポリエステル素材とあり、冬向けの生地という切り口に合う。保温性能の強さは掲載上の宣伝文句だけから断定しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも枕カバーで、異なるブランドの商品として識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。明白な重複や商品カテゴリの不一致はない。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
