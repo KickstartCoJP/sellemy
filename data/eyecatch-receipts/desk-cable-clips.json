@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7822438d8163a1ff462714811ab414f3c9fe6ca95b5f0c98bc2b6771b289ab66",
+  "generated_at": "2026-12-18T03:12:28.937086+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1b3cb51cd5744e816c0161d227333cb9c45544d2ceca3f2a1523eaaec3b23bd2",
+  "member_binding_revision": 157,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1eaad712f25d78f8292518aaacec88dee75cabd5f766cf55a76e2c14b45eff68",
+  "public_asset": {
+    "bytes": 116860,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1b3cb51cd5744e816c0161d227333cb9c45544d2ceca3f2a1523eaaec3b23bd2",
+    "public_sha256": "e60e884ef8728a76664dc57ecdbf6c490c3de58c798c9e77433ae163b0b377f8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-45-32-01a2870a-59de-7c33-8c12-1ec819aa2987.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T03:12:28.938775+00:00",
+  "summary": "デスクの端に取り付けたケーブルクリップからケーブルを取り出す場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28721-88fc-7413-b91d-627f932ff7c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 90379,
+    "input_tokens": 96684,
+    "output_tokens": 1417,
+    "reasoning_output_tokens": 129,
+    "total_tokens": 98101,
+    "uncached_input_tokens": 6305
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "1b3cb51cd5744e816c0161d227333cb9c45544d2ceca3f2a1523eaaec3b23bd2",
+    "model": "gpt-6-sol",
+    "reason": "手指やケーブルクリップに明らかな形状の破綻はなく、デスク周りのケーブルを留める記事内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
