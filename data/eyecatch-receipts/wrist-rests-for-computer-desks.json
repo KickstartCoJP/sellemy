@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6b2215b19afaf595d56d90596e18d2c6c54aa67ee7d9a2dc15620f5dee915ce0",
+  "generated_at": "2026-12-18T01:33:53.101314+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ca02d6384573307dda253a4c229bbc1e8b19a99b7ca48c2763ebb04406641cbf",
+  "member_binding_revision": 152,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f6258acad9cc5dd79ac575654ca8a23bf5c41e03748f6867dcb5c49e7ca2c25c",
+  "public_asset": {
+    "bytes": 98410,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ca02d6384573307dda253a4c229bbc1e8b19a99b7ca48c2763ebb04406641cbf",
+    "public_sha256": "1746734bdd31a5a9fe6dbb77a8845fd108a92e60cc784a44871c94a0abc7b59d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-18-01-01a286ba-3c7c-7e81-b299-4497350dcc9b.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 72,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:33:53.102433+00:00",
+  "summary": "A wrist rest in use before a keyboard, with the mouse and desk space visible. Verified PNG, 1536x1024.",
+  "thread_id": "01a286ba-3c7c-7e81-b299-4497350dcc9b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 138705,
+    "input_tokens": 144833,
+    "output_tokens": 780,
+    "reasoning_output_tokens": 15,
+    "total_tokens": 145613,
+    "uncached_input_tokens": 6128
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workspace detail",
+  "visual_qa": {
+    "image_sha256": "ca02d6384573307dda253a4c229bbc1e8b19a99b7ca48c2763ebb04406641cbf",
+    "model": "gpt-6-sol",
+    "reason": "キーボードの手前にリストレストが置かれ、手や周囲の物に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
