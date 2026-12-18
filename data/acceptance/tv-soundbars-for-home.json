@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5601f18a26ab11998f9a66a5ee5bead730efb300dcf4a8c82c122d31700877c4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20676,
+    "member_binding_revision": 4,
+    "output_tokens": 1229,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 184,
+    "reused_product_qa": true,
+    "session_id": "01a28838-9f65-7090-a7c6-c450376cd116",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7bcb147959b92a0eeaf566ca3d2dee7173c3c27663c166a6071ff2f00e14b113",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みのAmazon掲載情報はRIOWOISのテレビ用サウンドバーと明記し、壁掛けにも言及している。レビュー数2371件も提示されており、「人気・定番」の紹介枠で個別に扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みのAmazon掲載情報は「ヤマハ(YAMAHA) コンパクトサウンドバー SR-C20A」「横幅60cm」と明記している。レビュー数1720件も提示されており、「人気・定番」の紹介枠で個別に扱える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "integrated_subwoofer",
+            "quote": "ハイセンス 2.1ch サウンドバー スピーカー HS2000N サブウーファー内蔵"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載情報は「HS2000N サブウーファー内蔵」と明記しており、一体型の紹介枠に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "integrated_subwoofer",
+            "quote": "JBL CINEMA SB580 All-in-One サウンドバー/ドルビーアトモス対応/サブウーファー内蔵3.1ch"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載情報は「JBL CINEMA SB580 All-in-One」「サブウーファー内蔵3.1ch」と明記しており、一体型の紹介枠に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate_subwoofer",
+            "quote": "デノン サウンドバー 【DHT-S316 ARC】Bluetooth対応/ワイヤレスサブウーファー ブラック Denon DHT-S316K"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載情報は「DHT-S316K」と「ワイヤレスサブウーファー」を明記しており、別置き型の紹介枠に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate_subwoofer",
+            "quote": "デノン サウンドバー 【DHT-S517K ブラック】Dolby Atmosイネーブルドスピーカー内蔵 ワイヤレスサブウーハー付き 3.1.2ch"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載情報は「DHT-S517K」「ワイヤレスサブウーハー付き 3.1.2ch」と明記している。p5のDHT-S316Kとは型番と記載された構成が異なり、別置き型の紹介枠に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもテレビ用サウンドバーとして識別でき、各グループに適合する。p5とp6は同じDenon製だが、掲載情報に異なる型番と構成が明記されており、重複を示す根拠はない。各商品を個別に紹介できる根拠がある。記事は未提出のため、記事本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

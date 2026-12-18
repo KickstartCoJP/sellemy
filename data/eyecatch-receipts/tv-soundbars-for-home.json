@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5601f18a26ab11998f9a66a5ee5bead730efb300dcf4a8c82c122d31700877c4",
+  "generated_at": "2026-12-18T08:40:58.737641+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "07a7f32a14746894e748e37550437e7782720cf29047c113a071e70e003aa466",
+  "member_binding_revision": 160,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7bcb147959b92a0eeaf566ca3d2dee7173c3c27663c166a6071ff2f00e14b113",
+  "public_asset": {
+    "bytes": 161410,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "07a7f32a14746894e748e37550437e7782720cf29047c113a071e70e003aa466",
+    "public_sha256": "0bdc4f13f17b2d5269d9afd6ae9bd88404a7174c668466fde50d6afcc6ce1051",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 67.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T17-34-12-01a28849-92dd-7770-92f3-0f294562adae.jsonl",
+      "used_percent": 33.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 67.0,
+    "roll": 74,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T08:40:58.738979+00:00",
+  "summary": "テレビとの接続と設置スペースを確認する生活場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28849-92dd-7770-92f3-0f294562adae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 80073,
+    "input_tokens": 86734,
+    "output_tokens": 1099,
+    "reasoning_output_tokens": 102,
+    "total_tokens": 87833,
+    "uncached_input_tokens": 6661
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "07a7f32a14746894e748e37550437e7782720cf29047c113a071e70e003aa466",
+    "model": "gpt-6-sol",
+    "reason": "テレビの前にサウンドバーが置かれ、人物の手足や周囲の物に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
