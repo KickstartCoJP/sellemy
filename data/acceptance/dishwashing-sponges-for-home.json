@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7b6e868cbf8b43ade7160bc02acf7446552618a63e9314d0c3c20f675f34606d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20726,
+    "member_binding_revision": 4,
+    "output_tokens": 1059,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 208,
+    "reused_product_qa": true,
+    "session_id": "01a2808b-a2b5-73c0-8986-a7e18dfbc6b1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "cda7d151dced46fd7d5e39780fb23ae9e6a50a4aeee02199621cb464e56a7ec5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「スポンジ ハードタイプ 台所用 12個入り」。台所用スポンジとして識別でき、定番品を探す読者への紹介が可能。耐久性などの宣伝文句を実証済みの性能として扱う必要はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「【サンサンスポンジ】スポンジ 4個セット キッチンスポンジ」。食器洗い用として紹介でき、p1とはブランドと商品系列が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "net_sponge",
+            "quote": "2種類のネットが油汚れを拭き取り、こびりつき汚れをかき取るハイブリッドネットスポンジ。"
+          }
+        ],
+        "reason": "掲載名は「3M スコッチブライト ハイブリッド ネット スポンジ」。掲載文の「2種類のネット」がネットタイプへの適合とp4とは異なる構造を示す。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "net_sponge",
+            "quote": "ウレタンスポンジを包んだネットスポンジ。"
+          }
+        ],
+        "reason": "掲載名は「3M スコッチブライト 泡立ちゆたか ネット スポンジ」。掲載文はウレタンスポンジをネットで包む構造を明示し、p3とは別のモデル名WNTを記載している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "abrasive_layer",
+            "quote": "素材/ウレタンフォーム、ナイロン、不織布(研磨材入）、無機系抗菌剤"
+          }
+        ],
+        "reason": "掲載名は「ダスキン台所用スポンジ3個入り抗菌タイプS×2セット分」。素材欄に研磨材入り不織布の記載があり、担当する切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "abrasive_layer",
+            "quote": "素材：ナイロン（研磨粒子入不織布）、ポリウレタン"
+          }
+        ],
+        "reason": "掲載名は「キクロン キクロンA 抗菌 キッチンスポンジ」。素材欄に研磨粒子入り不織布の記載があり、p5とはブランドと商品系列が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも台所用スポンジで、各紹介切り口に2商品ずつ適合する。p3とp4は同じブランドのネットスポンジだが、掲載情報にはそれぞれ「2種類のネット」と「ウレタンスポンジを包んだネットスポンジ」とあり、モデル名もHBNTとWNTで異なる。色や入り数だけが異なる同一商品と判断する根拠はない。各商品について、掲載情報に基づく簡潔な紹介が可能。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
