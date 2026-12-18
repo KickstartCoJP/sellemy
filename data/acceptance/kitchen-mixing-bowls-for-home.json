@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "404af121613c66d1c8c33f91b70f9aa5fe178c3da1a14c50ba923922d83415ee",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18741,
+    "member_binding_revision": 4,
+    "output_tokens": 1161,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 132,
+    "reused_product_qa": true,
+    "session_id": "01a27e4a-a904-7e80-84c4-f7b7a83a7da9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "186341c56aaee9c6cdd26788fafc0f56ca046c83f12f901117922d2d836f80f3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "iwaki(イワキ) ボウル 耐熱ガラス 丸型 4点セット PST-BO-30N"
+          }
+        ],
+        "reason": "掲載情報は「iwaki(イワキ) ボウル 耐熱ガラス 丸型 4点セット PST-BO-30N」と明記し、4種類の容量と電子レンジ・オーブン対応を示す。評価4.5、レビュー3515件という候補データも「人気・定番」の発見切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ナガオ ボール 耐熱 クックボウル セット 17cm 19cm 21cm 24cm 日本製"
+          }
+        ],
+        "reason": "掲載情報は「ナガオ ボール 耐熱 クックボウル セット 17cm 19cm 21cm 24cm 日本製」と明記し、4サイズと材質を示す。p1とはブランドと材質が異なる。評価4.4、レビュー2566件という候補データも「人気・定番」の発見切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "microwave_bowls",
+            "quote": "ヨシカワ レンジボウル クリア 3pcs (17・19・21cm) 燕三条 日本製 SJ1229"
+          }
+        ],
+        "reason": "掲載タイトルは「ヨシカワ レンジボウル クリア 3pcs (17・19・21cm) 燕三条 日本製 SJ1229」。レンジボウルとして識別でき、3サイズと材質の情報が個別紹介を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "microwave_bowls",
+            "quote": "山崎実業(Yamazaki) 傾けて混ぜやすい 調理ボウル M 電子レンジ対応 ブラック W19.9×D19.9×H9.6cm タワー tower 食洗機対応 1388"
+          }
+        ],
+        "reason": "掲載タイトルは「山崎実業(Yamazaki) 傾けて混ぜやすい 調理ボウル M 電子レンジ対応 ブラック W19.9×D19.9×H9.6cm タワー tower 食洗機対応 1388」。電子レンジ対応の単品ボウルとして識別でき、p3の3点セットとは別商品である。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stainless_bowls",
+            "quote": "素材・材質:ステンレススチール"
+          }
+        ],
+        "reason": "掲載情報は「貝印 KAI 深型ボール NEW COOKDAY 目盛付 21㎝ DF5406」と識別し、「素材・材質:ステンレススチール」と明記する。深型・目盛付きという個別紹介の材料もある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stainless_bowls",
+            "quote": "材質:ステンレス鋼"
+          }
+        ],
+        "reason": "掲載情報は「和平フレイズ(Wahei freiz) ボール 27cm SUI-6016・6030とスタッキング可 SUIグート SUI-6045」と識別し、「材質:ステンレス鋼」と明記する。p5とはブランド・型番・サイズが異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載情報からそれぞれ異なる調理用ボウルとして識別でき、担当グループにも適合する。各商品の個別紹介に使える事実があり、明白な重複や対象外の商品はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

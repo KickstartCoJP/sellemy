@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "404af121613c66d1c8c33f91b70f9aa5fe178c3da1a14c50ba923922d83415ee",
+  "generated_at": "2026-12-17T23:42:49.777506+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cfd36fbcc5ea9ffc784a144e9e9f4d75f3c43e8a91afebdf72bfe706a0fe64d3",
+  "member_binding_revision": 149,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2e9ac55ee7a79c9d145910246bf10be7940914f4b398b16b3499469a23db31e3",
+  "public_asset": {
+    "bytes": 139894,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "cfd36fbcc5ea9ffc784a144e9e9f4d75f3c43e8a91afebdf72bfe706a0fe64d3",
+    "public_sha256": "4579695ab8e50ea058cb981ee2ef337e4ea4c4c1937368db59ed75a7746bac83",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T08-39-24-01a2865f-f294-7332-ad78-7ff6b714bad9.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 14,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T23:42:49.778855+00:00",
+  "summary": "家庭のキッチンでボウルを使って調理する場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2865f-f294-7332-ad78-7ff6b714bad9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59075,
+    "input_tokens": 63428,
+    "output_tokens": 795,
+    "reasoning_output_tokens": 24,
+    "total_tokens": 64223,
+    "uncached_input_tokens": 4353
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "cfd36fbcc5ea9ffc784a144e9e9f4d75f3c43e8a91afebdf72bfe706a0fe64d3",
+    "model": "gpt-6-sol",
+    "reason": "キッチンボウルで材料を混ぜる場面が写っており、手や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
