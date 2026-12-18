@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "44ba4bdecce50ead3338da18db7f5efb56db483492fb007f9eef195b42e6ca2d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20527,
+    "member_binding_revision": 4,
+    "output_tokens": 947,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 244,
+    "reused_product_qa": true,
+    "session_id": "01a27ff6-9279-7ba0-a0e9-35a5c45efd00",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4a50537c9159173cb64391a80a68c877190d2277db3f75261613c060ee4fed04",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルと商品説明から、PC対応の無線・有線コントローラーと識別できる。レビュー件数も提示されており、定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "TrnvcoのPC対応ワイヤレスコントローラーと識別できる。方向ボタンの配置変更やスマホホルダーなど、p1とは異なる掲載情報がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pc_customization",
+            "quote": "GameSir Connectソフトウェアに対応し、ボタンマッピング・マクロ設定・連射機能・デッドゾーン調整・4つのオンボードプロファイル保存など幅広いカスタマイズが可能。"
+          }
+        ],
+        "reason": "GameSir G7 Pro 8K Aimlabs PCと識別でき、PCでのボタン設定を紹介する根拠がある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pc_customization",
+            "quote": "Use GameSir Connect software to customize details such as button assignments, sensitivity adjustments, macro settings, RGB lighting and trigger settings"
+          }
+        ],
+        "reason": "GameSir Tarantula 8K PCと識別できる。p3とは異なる製品系列で、設定ソフトへの対応も掲載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pc_console_shared",
+            "quote": "Supported systems: PlayStation 5, PC/Mac, mobile devices"
+          }
+        ],
+        "reason": "型番CFI-ZCT2JのDualSenseコントローラーと識別でき、PlayStation 5とPCでの利用が掲載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pc_console_shared",
+            "quote": "This product works with Xbox Series X|S, Xbox One, Windows PC, Android, iOS"
+          }
+        ],
+        "reason": "Xboxワイヤレスコントローラーと識別でき、Xbox本体とWindows PCでの利用が掲載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもPCで使うゲームコントローラーとして識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。重複を示す積極的な根拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
