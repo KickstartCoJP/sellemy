@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f9dda6691e3f50180e84814405f40acd200071149cf352296347361d92bc0785",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19369,
+    "member_binding_revision": 4,
+    "output_tokens": 1113,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 162,
+    "reused_product_qa": true,
+    "session_id": "01a27d42-cb74-7b60-bf55-a226d7df9f2e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "15116e3f9498f0d79a0df3b25701e925f030eb67d5d70fcfcf1cb9d62b3bd321",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0B2WC1XCH）は「ルック 防カビくん煙剤 お風呂 せっけんの香り」と記載する。浴室用のくん煙剤として紹介でき、他の選定品と同一商品である根拠はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B07CCTXKL1）は「コジット パワーバイオ お風呂のカビきれい 防カビ・消臭」と記載する。浴室用の別商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "whole_bath_treatment",
+            "quote": "カンタン水を入れるだけ「お風呂用燻煙タイプ(スモークタイプ)」"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B08WQ3LXM3）は「らくハピ 防カビくん煙剤 お風呂 カビーヌ ローズの香り」と記載し、水を入れるくん煙タイプと説明する。p4とは使用形態が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "whole_bath_treatment",
+            "quote": "【品名】浴室用カビ防止剤(全量噴射式エアゾールタイプ)"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B07G2GJBSZ）は「らくハピ お風呂の防カビ剤 カチッとおすだけ」と記載し、全量噴射式エアゾールタイプと明記する。p3のくん煙剤とは異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "installed_prevention",
+            "quote": "お風呂の排水口に置くだけで、ヌメリ知らず。お風呂用の置き型防カビ剤。"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B01JRTHD9K）は「らくハピ お風呂の排水口用 ピンクヌメリ予防 防カビプラス」と記載する。排水口に置く商品で、p3・p4とは用途と使用形態が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "installed_prevention",
+            "quote": "吊り下げておくだけで浴室まるごと防カビ"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0B12K51GL）は「リベルタ カビダッシュ 【バイオバスター】 吊り下げておくだけ」と記載する。浴室に吊り下げる商品として、排水口用のp5と区別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は浴室のカビ予防という企画に適合し、掲載情報から異なる商品として識別できる。p3とp4は同じブランドだが、前者は水を入れるくん煙タイプ、後者は全量噴射式エアゾールタイプである。p5は排水口用、p6は吊り下げ型で、指定された紹介切り口にも合う。記事本文がないため、記事に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
