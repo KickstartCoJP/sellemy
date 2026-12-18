@@ -1,0 +1,113 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7822438d8163a1ff462714811ab414f3c9fe6ca95b5f0c98bc2b6771b289ab66",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20885,
+    "member_binding_revision": 4,
+    "output_tokens": 973,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 201,
+    "reused_product_qa": true,
+    "session_id": "01a28615-1696-79c0-b4cc-f8320d605c5b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1eaad712f25d78f8292518aaacec88dee75cabd5f766cf55a76e2c14b45eff68",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Customer Reviews 4.0 4.0 out of 5 stars (13,157)"
+          }
+        ],
+        "reason": "SOULWITのケーブルホルダー。掲載情報の「Comes with 3 holders (3/5/7 slots)」から、複数のケーブルを整理する商品として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Ankerのマグネット式ケーブルホルダー。掲載情報の「built-in magnet and dedicated magnetic clip」から、ケーブルを着脱して整理する商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spring_clip",
+            "quote": "5th generation spring loaded cable holder"
+          },
+          {
+            "axis_id": "spring_clip",
+            "quote": "Built-in Spring / One Hand Operation"
+          }
+        ],
+        "reason": "Lamicallの小型バネ式ケーブルホルダー。掲載情報は「5th generation spring loaded cable holder」と明示しており、p4の第4世代とは区別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spring_clip",
+            "quote": "fourth generation spring-type cable holder"
+          },
+          {
+            "axis_id": "spring_clip",
+            "quote": "Built-in Spring and One-Handed Operation"
+          }
+        ],
+        "reason": "Lamicallのバネ式ケーブルホルダー。掲載情報は「fourth generation spring-type cable holder」と明示しており、p3の第5世代とは区別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cable_access",
+            "quote": "Magnetic opening and easy to install"
+          }
+        ],
+        "reason": "Lamicallの磁石で開閉するケーブルホルダー。掲載情報の「The magnet is for cable fixation, not for fixing the main unit」から、開閉方式を正確に説明できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cable_access",
+            "quote": "simply pull out the cable when needed"
+          }
+        ],
+        "reason": "サンワダイレクトの200-CA026。掲載情報の「simply pull out the cable when needed」から、使うときのケーブルの引き出し方を紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもデスク周りのケーブルを留める商品で、指定された紹介グループに適合する。Lamicallのp3とp4は掲載情報でそれぞれ「5th generation」「fourth generation」と明示され、p5は「Magnetic opening」の別方式である。各商品の構造や使い方を根拠に個別紹介が可能。記事本文は未提出のため、記事に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
