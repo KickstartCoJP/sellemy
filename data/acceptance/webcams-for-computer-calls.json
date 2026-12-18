@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "470986c71a65b16b685dac026c4c3cb936a897c04dc57fd79b57d5378ad01903",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21146,
+    "member_binding_revision": 4,
+    "output_tokens": 1080,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 112,
+    "reused_product_qa": true,
+    "session_id": "01a28047-cf16-7fc3-96b2-3f00f914a6b6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7562965e2e9dc4f38bb64d90f99b1c688dec1bde879cebbeb2416ff9f8bfc7fa",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "EMEET Webcam C960, HD 1080P, 2 Megapixels, 90° Wide Angle"
+          }
+        ],
+        "reason": "出典の商品名「EMEET Webcam C960, HD 1080P, 2 Megapixels, 90° Wide Angle」からC960のウェブカメラと識別できる。固定焦点レンズと内蔵マイクの記載があり、定番の通話用カメラとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "A basic computer webcam/C270n/standard model"
+          }
+        ],
+        "reason": "出典に「C270n/standard model」とあり、C270nのウェブカメラと識別できる。720p映像と内蔵マイクの記載があり、定番の通話用カメラとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "built_in_lighting",
+            "quote": "6 LEVELS TOUCH LIGHT: This ring light camera has 6 levels of brightness and color temperature settings."
+          }
+        ],
+        "reason": "出典の商品名「UGREEN 4K Webcam Auto Focus 6 LED Ring Light」からウェブカメラと識別できる。リングライトの明るさ調整が明記され、照明内蔵の切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "built_in_lighting",
+            "quote": "【3色補光ライト・ワンタッチで光色切替】白色光・自然光・暖色光の3種類の光色を搭載。"
+          }
+        ],
+        "reason": "出典の商品名にAOC AC520と三色補光ライトが明記され、製品と照明内蔵の切り口を識別できる。光色を切り替えられる点を個別に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "automatic_framing",
+            "quote": "OBSBOT Meet SE features a built-in AI that recognizes the number of people and position of the subject in real time and automatically adjusts the composition."
+          }
+        ],
+        "reason": "出典の商品名「OBSBOT MEET SE 1080P 100FPS FHD Webcam」からMEET SEのウェブカメラと識別できる。被写体の位置などに応じて構図を自動調整する記載があり、自動フレーミングの切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "automatic_framing",
+            "quote": "自動フレーミング: Insta360 Link 2C は、1 人でもグループでも、全員をはっきりと映すために自動的にズームして調整します。"
+          }
+        ],
+        "reason": "出典の商品名にInsta360 Link 2Cと明記され、ウェブカメラとして識別できる。自動ズームによる構図調整の記載があり、自動フレーミングの切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも通話に使うウェブカメラで、提示資料上は異なるブランド・製品として識別できる。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる事実がある。同一商品を示す積極的な根拠はない。記事本文がないため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
