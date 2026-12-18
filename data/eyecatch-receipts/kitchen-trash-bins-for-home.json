@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9b987502641deb480d324f9112ac24cf26321bcd8196c322f797017ab777fe21",
+  "generated_at": "2026-12-18T00:24:17.491943+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5a86d69ae10906228f08177501e72f87c9671a6bf881971b717cc44c04bb4e97",
+  "member_binding_revision": 150,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6cc4238c555d142889316b160b0f71b687330e6d0c62d1575bbaa65f7d267056",
+  "public_asset": {
+    "bytes": 100116,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5a86d69ae10906228f08177501e72f87c9671a6bf881971b717cc44c04bb4e97",
+    "public_sha256": "765222a904519aebae2a2e5fcf2481f51ef181b957de99d60f9dfff38a0d4c64",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-09-03-01a2867b-167a-7872-8628-be8b7fb87d38.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T00:24:17.493193+00:00",
+  "summary": "棚下に置いたゴミ箱のふたを開ける場面を描いた、1536×1024 PNG。",
+  "thread_id": "01a2867b-167a-7872-8628-be8b7fb87d38",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 116704,
+    "input_tokens": 120839,
+    "output_tokens": 721,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 121560,
+    "uncached_input_tokens": 4135
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen_lifestyle",
+  "visual_qa": {
+    "image_sha256": "5a86d69ae10906228f08177501e72f87c9671a6bf881971b717cc44c04bb4e97",
+    "model": "gpt-6-sol",
+    "reason": "キッチンで分別用ゴミ箱を使う場面が写っており、手足やゴミ箱に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
