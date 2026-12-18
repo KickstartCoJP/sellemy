@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9ebcabb3460c698d21390107424dcc887391f8b16c45758282040c6b2437f04c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22130,
+    "member_binding_revision": 4,
+    "output_tokens": 1045,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 270,
+    "reused_product_qa": true,
+    "session_id": "01a2832e-bd12-7f02-a04c-82532b24826d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5402b3d12c861b0d0e15e3f54d64a5a2c3b645fdbfc89b6c894857e9b2ae81e6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「Datacolor Spyder 2024年版 モニターキャリブレーション ツール」「商品モデル番号 SP2024」とあり、定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「Calibrite Display Pro HL ディスプレイキャリブレーター」とあり、モニター測色器として識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_brightness",
+            "quote": "Calibrite Display Plus HL キャリブレーター 10000ニット対応 高輝度モニター校正"
+          }
+        ],
+        "reason": "掲載文の「Calibrite Display Plus HL」「最大10,000ニット対応」が高輝度モニターを重視する切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "high_brightness",
+            "quote": "12,000nits（cd/m²）までの高輝度ディスプレイに対応。"
+          }
+        ],
+        "reason": "掲載文に「Datacolor SpyderPro」「製品型番 SP2024PRO」とあり、高輝度対応も明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "display_compatibility",
+            "quote": "MacBook M4のmini-LEDに対応"
+          }
+        ],
+        "reason": "掲載文に「Spyder Express（SP2024EXP）」とあり、対応するディスプレイを軸に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "display_compatibility",
+            "quote": "EIZOのソフトウェアのみで動作いたします。EIZO以外のソフトウエアでの動作は保証いたしません。"
+          }
+        ],
+        "reason": "掲載文に「EIZO ColorEdge用 キャリブレーション測色センサー EX4」とあり、使用環境が限定される製品として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもモニター用の測色・キャリブレーション製品で、各紹介切り口に2商品ずつ適合する。Datacolorの3製品はSP2024、SP2024PRO、SP2024EXPとして識別でき、Calibriteの2製品はDisplay Pro HL（掲載文に最大3000nit）とDisplay Plus HL（掲載文に最大10000ニット）として識別できる。同一商品の色・包装違いを示す証拠はない。高輝度対応などの掲載文は紹介の根拠にはなるが、性能保証へ拡張してはならない。記事がないため本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
