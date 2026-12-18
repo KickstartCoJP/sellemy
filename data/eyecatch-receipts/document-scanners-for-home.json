@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a304d9328d9255f8b30451e9b43eff14f676bd57092a28a3b7df820da08005a8",
+  "generated_at": "2026-12-18T02:28:17.573198+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2e0d801f1b25de8a609494a15f9b0c0864bc0e56afe2f88f6837373044a6c020",
+  "member_binding_revision": 155,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "89a97c9e5adc44074ae089e10b957d2b4d49c7d0f8b7f572a1e50d41de877516",
+  "public_asset": {
+    "bytes": 96974,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2e0d801f1b25de8a609494a15f9b0c0864bc0e56afe2f88f6837373044a6c020",
+    "public_sha256": "a17a01cf61c84d6449a0112129619134f7e02be4b658e7aea92a4dc2106bd5ed",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-04-11-01a286e4-7f16-7110-b618-82df9db16028.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:28:17.574439+00:00",
+  "summary": "家庭の書類をスキャナーにセットする場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a286f9-55aa-7b73-b589-275c03829aeb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 73029,
+    "input_tokens": 80885,
+    "output_tokens": 1260,
+    "reasoning_output_tokens": 182,
+    "total_tokens": 82145,
+    "uncached_input_tokens": 7856
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workspace editorial",
+  "visual_qa": {
+    "image_sha256": "2e0d801f1b25de8a609494a15f9b0c0864bc0e56afe2f88f6837373044a6c020",
+    "model": "gpt-6-sol",
+    "reason": "手で書類をスキャナーに差し込む場面で、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
