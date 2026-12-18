@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a7adbfc8379729f20a726b24dc7310ecae76e19671dcbff55f2119e447ddaeb8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20736,
+    "member_binding_revision": 4,
+    "output_tokens": 1033,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 157,
+    "reused_product_qa": true,
+    "session_id": "01a28098-d91a-7e73-be4d-2bf0957638c1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6b51684246b7215121f949006f00b77e1f89d68d3347be522587e2ba178df8a2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ロジクール ヘッドセット H340r ノイズキャンセリング マイク付き ブラック 国内正規品 【Amazon.co.jp限定】"
+          }
+        ],
+        "reason": "掲載タイトルで「ロジクール ヘッドセット H340r」と識別でき、掲載文には「USB接続ヘッドセット」とある。USB接続の定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Jabra ヘッドセット Evolve 10 UC Stereo 有線 USB-A 両耳 マイク付 ノイズキャンセリング 軽量 会議用"
+          }
+        ],
+        "reason": "掲載タイトルで「Jabra ヘッドセット Evolve 10 UC Stereo 有線 USB-A」と識別でき、会議向けのUSBヘッドセットとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_compatible",
+            "quote": "Type-C 変換コードを付属していますので、幅広い機器に接続できます。"
+          }
+        ],
+        "reason": "「ATH-102USB」と識別でき、掲載文に「Type-C 変換コードを付属」とあるため、USB-C端子を使うグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_compatible",
+            "quote": "本体だけで、USB-CとUSB-Aの両方に接続できます。"
+          }
+        ],
+        "reason": "掲載タイトルで「Evolve 20 SE MS Stereo」と識別でき、掲載文はUSB-CとUSB-Aの両方に接続できると明記している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_and_35mm",
+            "quote": "3.5mmジャックで直接接続する場合は、まずデバイスからUSBアダプターを取り外します"
+          }
+        ],
+        "reason": "Amazonベーシックのオンイヤー有線コンピューターヘッドセットとして識別できる。掲載文はUSBアダプターを使う接続と3.5mmジャックでの直接接続を説明している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_and_35mm",
+            "quote": "FIFINE ゲーミングヘッドセット 3.5mm/USB有線接続 PC/スマホ/Switch/PS4/PS5に対応 配信/実況用 黒 H9"
+          }
+        ],
+        "reason": "掲載タイトルで「FIFINE」の「H9」と識別でき、PC向けの有線ヘッドセットで、3.5mmとUSBの接続が明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもヘッドセット本体で、掲載情報から個別に識別でき、担当グループに適合する。p2の「Evolve 10 UC Stereo」とp4の「Evolve 20 SE MS Stereo」は異なる系列名で示されており、同一商品の色・数量違いとする根拠はない。各商品の紹介に使える事実があり、記事は未提出のため本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
