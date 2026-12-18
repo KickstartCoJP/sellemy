@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "113140fd6958649635f7fab77eb86081a9ede0acbb42e84d366cdcc3bca88807",
+  "generated_at": "2026-12-18T01:39:36.442662+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f60353029e04d75071a264eb79d920fa5755fe1eae87e77dc5b49f7e1ea96d52",
+  "member_binding_revision": 153,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5542b1f02aa571af84380b974c81a6698813bc056fa929a4486428d55fabcd6a",
+  "public_asset": {
+    "bytes": 141590,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f60353029e04d75071a264eb79d920fa5755fe1eae87e77dc5b49f7e1ea96d52",
+    "public_sha256": "5461663e1f6756e6bebe709ac3195daca0ce873997c430629da330a9b85d1213",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-36-51-01a286cb-78a4-77c1-bacc-9ae9b566f4c4.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 93,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:39:36.444036+00:00",
+  "summary": "雨の日の玄関で、長傘とバッグへの収納を一つの生活場面に描いた。PNG、1536×1024を確認済み。",
+  "thread_id": "01a286cb-78a4-77c1-bacc-9ae9b566f4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 54799,
+    "input_tokens": 60942,
+    "output_tokens": 747,
+    "reasoning_output_tokens": 44,
+    "total_tokens": 61689,
+    "uncached_input_tokens": 6143
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "rainy-day home entryway",
+  "visual_qa": {
+    "image_sha256": "f60353029e04d75071a264eb79d920fa5755fe1eae87e77dc5b49f7e1ea96d52",
+    "model": "gpt-6-sol",
+    "reason": "雨の日の玄関で女性が傘を持つ場面で、手足や傘に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
