@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e1b1a5b5ff2ab011bdb60ac16ac3bdb342b6dd5bd18ab937e8832338da878ffe",
+  "generated_at": "2026-12-18T02:15:30.115547+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "12dcfc9f73d070620b284210d19c4e6f1d140576deaf9fa55d016c108b7387e9",
+  "member_binding_revision": 154,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "be61a2138d1e997b557f4db1851f1ffbf2df77fe13c32449893ba85d955b5f28",
+  "public_asset": {
+    "bytes": 128032,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "12dcfc9f73d070620b284210d19c4e6f1d140576deaf9fa55d016c108b7387e9",
+    "public_sha256": "799c893e6069e78ef8a0980963efbc1d33c19284ba8067d75167cdd6d3051b1e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-04-11-01a286e4-7f16-7110-b618-82df9db16028.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 2,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:15:30.117282+00:00",
+  "summary": "A person measures a window beside partly hung curtains. Verified PNG, 1536×1024.",
+  "thread_id": "01a286e4-7f16-7110-b618-82df9db16028",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 105259,
+    "input_tokens": 111475,
+    "output_tokens": 789,
+    "reasoning_output_tokens": 10,
+    "total_tokens": 112264,
+    "uncached_input_tokens": 6216
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home window editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "12dcfc9f73d070620b284210d19c4e6f1d140576deaf9fa55d016c108b7387e9",
+    "model": "gpt-6-sol",
+    "reason": "窓のカーテンを採寸している場面で、手足や窓周りに明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
