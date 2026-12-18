@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "07aed06e85861967c5468e8b663904170868c6bf30cce9f267a9765d641ab668",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20601,
+    "member_binding_revision": 4,
+    "output_tokens": 1141,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 126,
+    "reused_product_qa": true,
+    "session_id": "01a286de-7e16-7e23-a9f5-f9592d3139f0",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "572c74a82df915f2f9a7db9e8c3da2d871ab170fe485b087298530373561650e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.4; review_count: 11371"
+          }
+        ],
+        "reason": "INNERNEEDのシリコン製ボディブラシ。掲載情報に手持ち型の本体、ブラシ面、吊り下げ穴が記載され、入浴時に体を洗う商品として紹介できる。評価4.4、レビュー11,371件という提示データも「人気・定番」の切り口を支える。血流促進などの宣伝上の効果は評価根拠に含めない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.4; review_count: 2515"
+          }
+        ],
+        "reason": "Sndyiの柄なしシリコン製ボディブラシ。掲載情報に葉形の手持ち型と吊り下げ穴が記載され、p1とは異なるブランド・形状の商品として識別できる。評価4.4、レビュー2,515件という提示データが「人気・定番」の切り口を支える。抗菌性や耐久性などの宣伝上の効果は評価根拠に含めない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "back_handle",
+            "quote": "V-TOP シリコン バックブラシ ロングハンドル"
+          }
+        ],
+        "reason": "V-TOPのロングハンドル付きシリコン製バックブラシ。商品名と掲載寸法「37 x 8 x 5 cm」から、柄を使って背中を洗う切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "back_handle",
+            "quote": "「持ち手」部分を改良しました。程よいカーブ形状になっており"
+          }
+        ],
+        "reason": "Coneflakeの背中用ボディブラシ。掲載情報に曲線形の持ち手とレーヨン製の毛が記載され、柄付きで背中を洗う商品として紹介できる。肌トラブル改善を示唆する宣伝文句は評価根拠に含めない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "natural_bristles",
+            "quote": "素材・材質:本体/ひのき、ブラシ/馬毛、ひも/アクリル"
+          }
+        ],
+        "reason": "オーエの「品質主義」ボディブラシ。掲載情報にひのき製本体と馬毛のブラシが明記され、天然毛の切り口に適合する。p6とは毛材と商品系列が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "natural_bristles",
+            "quote": "材質：本体/ひのき、ブラシ/豚毛、ひも/アクリル"
+          }
+        ],
+        "reason": "オーエの「バスメイト」曲柄ハードのボディブラシ。掲載情報にひのき製本体、豚毛のブラシ、曲がった柄が明記され、天然毛の切り口に適合する。p5の馬毛製「品質主義」とは商品系列・毛材・柄の形状が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも入浴用ボディブラシとして識別でき、指定された各紹介切り口に2商品ずつ適合する。p5とp6は同一ブランドだが、掲載情報に異なる商品系列・毛材・柄の形状が明示されている。商品紹介に必要な基本情報があり、重複や商品カテゴリの不一致を示す根拠はない。記事本文は未提出のため、記事に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

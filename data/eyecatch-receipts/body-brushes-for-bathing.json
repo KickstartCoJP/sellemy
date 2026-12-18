@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "07aed06e85861967c5468e8b663904170868c6bf30cce9f267a9765d641ab668",
+  "generated_at": "2026-12-18T08:48:53.233633+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4ab6b62afc6c5719d1f47509cd48f196fbe579f5474852eec8433ecee5071d4f",
+  "member_binding_revision": 160,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "572c74a82df915f2f9a7db9e8c3da2d871ab170fe485b087298530373561650e",
+  "public_asset": {
+    "bytes": 94650,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4ab6b62afc6c5719d1f47509cd48f196fbe579f5474852eec8433ecee5071d4f",
+    "public_sha256": "405d60d72c6dfacfd89aeaa7b4a79c542f6f39a4eccd80dc36aaafdedc3f7971",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 66.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T17-34-12-01a28849-92dd-7770-92f3-0f294562adae.jsonl",
+      "used_percent": 34.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 66.0,
+    "roll": 94,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T08:48:53.234729+00:00",
+  "summary": "浴槽の縁に置いた柄付きボディブラシを描いた一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28849-92dd-7770-92f3-0f294562adae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 104475,
+    "input_tokens": 111132,
+    "output_tokens": 993,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 112125,
+    "uncached_input_tokens": 6657
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom_editorial",
+  "visual_qa": {
+    "image_sha256": "4ab6b62afc6c5719d1f47509cd48f196fbe579f5474852eec8433ecee5071d4f",
+    "model": "gpt-6-sol",
+    "reason": "浴槽の縁に木製のボディブラシが自然に置かれており、明らかな形状の破綻や記事との不一致は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
