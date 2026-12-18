@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5cf6c5820365a78db4de94fc0ba99fa57dbfaeeee016a07a9886398e99ed77bf",
+  "generated_at": "2026-12-18T03:42:54.428120+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d84aa52f404b6f35527cc4361016d95f55b8973ce705acf2fb30decb7bd7de62",
+  "member_binding_revision": 158,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2458d51e01f698b398ccba54c22834a804f6b98390006e7462e7fe7d4f3084c6",
+  "public_asset": {
+    "bytes": 167226,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d84aa52f404b6f35527cc4361016d95f55b8973ce705acf2fb30decb7bd7de62",
+    "public_sha256": "c7019ecffff10723e576357ef872d83a4c67cf4030974c170e62bf0ada768888",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T12-31-04-01a28734-0b40-7421-b519-e465fb506153.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 0,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T03:42:54.429327+00:00",
+  "summary": "A person adjusts a tablecloth’s overhang beside a measuring tape on a home dining table. Verified PNG at 1536x1024.",
+  "thread_id": "01a28734-0b40-7421-b519-e465fb506153",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 98178,
+    "input_tokens": 104242,
+    "output_tokens": 843,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 105085,
+    "uncached_input_tokens": 6064
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial dining scene",
+  "visual_qa": {
+    "image_sha256": "d84aa52f404b6f35527cc4361016d95f55b8973ce705acf2fb30decb7bd7de62",
+    "model": "gpt-6-sol",
+    "reason": "テーブルクロスを食卓に広げ、寸法を測っている場面で、手や家具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
