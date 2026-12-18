@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "42a9eac45e930785a3bc8d0eaf344bada1d00d31c810553046e2aaa3e3565467",
+  "generated_at": "2026-12-18T00:27:56.951703+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5c99895fcba695a75fa2d405a923c1c00e4eec92c0c72ec071c4b6012674e2ce",
+  "member_binding_revision": 150,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0bfa9154543f7ee082d20709a2cc634b72321bdbfce835a56beecab8097b5a90",
+  "public_asset": {
+    "bytes": 192746,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5c99895fcba695a75fa2d405a923c1c00e4eec92c0c72ec071c4b6012674e2ce",
+    "public_sha256": "8470e0645c1b12670e8af8c016a4a7340ff500b06272f58c3609a1f205ab1700",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-09-03-01a2867b-167a-7872-8628-be8b7fb87d38.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T00:27:56.953122+00:00",
+  "summary": "収納ボックスを棚に収める場面を描いた、1536×1024 PNG。",
+  "thread_id": "01a2867b-167a-7872-8628-be8b7fb87d38",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 133300,
+    "input_tokens": 137442,
+    "output_tokens": 722,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 138164,
+    "uncached_input_tokens": 4142
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_storage_lifestyle",
+  "visual_qa": {
+    "image_sha256": "5c99895fcba695a75fa2d405a923c1c00e4eec92c0c72ec071c4b6012674e2ce",
+    "model": "gpt-6-sol",
+    "reason": "収納ボックスを棚に収める場面で、明らかな人体や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

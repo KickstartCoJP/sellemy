@@ -1,0 +1,108 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "42a9eac45e930785a3bc8d0eaf344bada1d00d31c810553046e2aaa3e3565467",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19322,
+    "member_binding_revision": 4,
+    "output_tokens": 937,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 183,
+    "reused_product_qa": true,
+    "session_id": "01a27f62-1f90-7001-812c-9ae67abbd62f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f2f193d510e11a19f3942f4a925ba679ffba4c8c48f6a9a11bdd1e369d667dd5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はキャスター付きの折りたたみ式4段収納ケースを示す。家庭内の収納用途に合い、p2とは構造が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は山善の型番YTCF-3P(IV)の折りたたみ式収納ボックス3個セットを示す。家庭内の収納用途に合い、p1とは構造が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lidded_buckle_boxes",
+            "quote": "留め具タイプ バックル"
+          }
+        ],
+        "reason": "掲載情報は天馬ロックス530Lのフタ付き収納ケースを示し、留め具がバックルと明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lidded_buckle_boxes",
+            "quote": "Materials: Body, Lid, Buckle: Polypropylene; Wire: Stainless steel"
+          },
+          {
+            "axis_id": "lidded_buckle_boxes",
+            "quote": "Closure Type Buckle"
+          }
+        ],
+        "reason": "掲載情報はJEJアステージのNTボックス #25を示し、フタとバックルの材質およびバックル式の留め具を明記している。p3とはブランドと商品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_choices",
+            "quote": "Specifications/Mixing Ratio: Polyethylene"
+          }
+        ],
+        "reason": "掲載情報は無印良品のやわらかポリエチレンケース・中を示し、素材をポリエチレンと明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_choices",
+            "quote": "Muji 12047292 Rectangular Stacking Bamboo Wood Box, Storage Supplies, Large"
+          },
+          {
+            "axis_id": "material_choices",
+            "quote": "Special Feature Made from bamboo"
+          }
+        ],
+        "reason": "掲載情報は無印良品の重なる竹材長方形ボックス・大を示し、竹材製と明記している。p5とは素材と商品系列が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "商品掲載情報から、6件はそれぞれ収納ボックスとして識別でき、割り当てられた紹介切り口に合う。p5は「Soft Polyethylene Case, Medium」、p6は「Rectangular Stacking Bamboo Wood Box, Large」で、素材と商品系列が異なる。各商品の基本的な紹介に使える情報があり、重複や商品カテゴリの不適合を示す根拠はない。記事本文は未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
