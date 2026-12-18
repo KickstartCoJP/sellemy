@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "43fbb71891f795871025b9f2f3dc61258e7609a7b6b053c5e0c3ad602a650bfe",
+  "generated_at": "2026-12-18T01:37:43.460852+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c9c7f6ed1640b26530bd69f1f15b0d828a79de4b0d30c4bb5258dd7bb0f0393f",
+  "member_binding_revision": 153,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c61253fda25198b0a051462b2853f79df14f9baa9c9e665b35e0eaddfd4a72fd",
+  "public_asset": {
+    "bytes": 142632,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c9c7f6ed1640b26530bd69f1f15b0d828a79de4b0d30c4bb5258dd7bb0f0393f",
+    "public_sha256": "ab556664ec5e3dc3460f94ef1e2d5ad9270138a9ce9d3b08f280f22f99d53ad5",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-18-01-01a286ba-3c7c-7e81-b299-4497350dcc9b.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:37:43.462535+00:00",
+  "summary": "手持ちの鍋に蒸し器を合わせ、ふたをそばに置いた家庭の調理場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a286cb-78a4-77c1-bacc-9ae9b566f4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 56197,
+    "input_tokens": 60847,
+    "output_tokens": 1036,
+    "reasoning_output_tokens": 183,
+    "total_tokens": 61883,
+    "uncached_input_tokens": 4650
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "c9c7f6ed1640b26530bd69f1f15b0d828a79de4b0d30c4bb5258dd7bb0f0393f",
+    "model": "gpt-6-sol",
+    "reason": "鍋に蒸し器を重ねる場面で、見えている手指や調理器具に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
