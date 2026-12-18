@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b0d4a7a9f05585b7284eaaa1abe88e2a6aa18ac40c4ea6c5682f1e3b1c6cc3fd",
+  "generated_at": "2026-12-18T02:33:58.388190+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "eeebb231d773d82f8351d0f2fdc01dd1c77e6dea6abc57a529088e1d0a02267d",
+  "member_binding_revision": 155,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "944a813af248666cfc9554c3e989be435906f579b72c8733ee0e69195d239bdf",
+  "public_asset": {
+    "bytes": 109728,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "eeebb231d773d82f8351d0f2fdc01dd1c77e6dea6abc57a529088e1d0a02267d",
+    "public_sha256": "0c8b554ebd445b3580e069132dd2bc2f61a363a9dc66a137fb611ee8fe15800c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-26-57-01a286f9-55aa-7b73-b589-275c03829aeb.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:33:58.389773+00:00",
+  "summary": "自宅の洗面台でクレイパックを準備する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a286f9-55aa-7b73-b589-275c03829aeb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 100979,
+    "input_tokens": 107111,
+    "output_tokens": 751,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 107862,
+    "uncached_input_tokens": 6132
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom skincare editorial",
+  "visual_qa": {
+    "image_sha256": "eeebb231d773d82f8351d0f2fdc01dd1c77e6dea6abc57a529088e1d0a02267d",
+    "model": "gpt-6-sol",
+    "reason": "手や指に明らかな形の異常はなく、自宅でクレイパックを混ぜる場面が記事内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
