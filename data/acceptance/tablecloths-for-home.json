@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5cf6c5820365a78db4de94fc0ba99fa57dbfaeeee016a07a9886398e99ed77bf",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20977,
+    "member_binding_revision": 4,
+    "output_tokens": 1017,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 313,
+    "reused_product_qa": true,
+    "session_id": "01a286d2-db12-7472-a671-4d69d3a26f3d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2458d51e01f698b398ccba54c22834a804f6b98390006e7462e7fe7d4f3084c6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies a BALCONY & FALCON polyester tablecloth, approximately 120×120 cm and square. Its material, shape and size support an individual introduction; the popular group requires no comparative performance claim.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies a Forhomelife PVC tablecloth, approximately 140×180 cm. Its PVC construction distinguishes the described item from p4's polyester cloth despite the shared brand.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washable_fabric",
+            "quote": "拭き取り掃除、または冷水で洗濯機洗いが可能です。"
+          }
+        ],
+        "reason": "The verified listing identifies an IVAPUPU fabric tablecloth, 135×180 cm, and explicitly states that it can be washed in a machine with cold water.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washable_fabric",
+            "quote": "素材:約100％ポリエステル、特徴:厚手耐熱洗濯可速乾"
+          }
+        ],
+        "reason": "The verified listing identifies a red Forhomelife polyester tablecloth and explicitly states that it is washable. Its stated material differs from p2's PVC construction.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cuttable_pvc",
+            "quote": "生地が簡単に切れるから、好みの長さにカットして調節できるテーブルカバーです。"
+          }
+        ],
+        "reason": "The verified listing identifies a Neskatu PVC tablecloth, approximately 140×180 cm, and explicitly says its length can be adjusted by cutting the fabric.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cuttable_pvc",
+            "quote": "テーブルクロスの長さは90cmで、幅さは90cmですが、生地が簡単に切れるから、好みの長さにカットして調節できます。"
+          }
+        ],
+        "reason": "The verified listing identifies a NaturesHome PVC tablecloth in the selected 90×90 cm variant and explicitly says it can be cut to adjust its length. The listing gives multiple sizes, so any eventual size claim must refer to this variant.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. Six listings identify tablecloths that fit their assigned groups and support concise, fact-based introductions. No supplied evidence affirmatively establishes a duplicate. The submitted p2/p4 and p5/p6 pair statuses are UNKNOWN; neither is a reason to block. Article-only criteria cannot be assessed because article is null.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
