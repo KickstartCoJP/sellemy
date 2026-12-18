@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "880f3c92d7599cee6ae66fd380e27c0c314e03083850e6c82c5d65adeb9c605b",
+  "generated_at": "2026-12-18T00:57:09.010954+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9f5b584e8ba2ee2d6f66f48a61ae0d8517e7cd1d668754dd79dc3ad10c002d7b",
+  "member_binding_revision": 151,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "43c1de32247d620fd1e4027f90d3e1c8a5b1319293e49528b607b39dbca2517e",
+  "public_asset": {
+    "bytes": 156060,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9f5b584e8ba2ee2d6f66f48a61ae0d8517e7cd1d668754dd79dc3ad10c002d7b",
+    "public_sha256": "6d5222751eb00061c4f05ce91494ff8024bac05376ca714349018d4a43725810",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970003,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-34-13-01a28692-1f12-7761-a688-c04499228c9f.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 93,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T00:57:09.012295+00:00",
+  "summary": "Verified 1536x1024 PNG showing dough being rolled on a home kitchen counter.",
+  "thread_id": "01a28692-1f12-7761-a688-c04499228c9f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 70913,
+    "input_tokens": 77160,
+    "output_tokens": 745,
+    "reasoning_output_tokens": 29,
+    "total_tokens": 77905,
+    "uncached_input_tokens": 6247
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "9f5b584e8ba2ee2d6f66f48a61ae0d8517e7cd1d668754dd79dc3ad10c002d7b",
+    "model": "gpt-6-sol",
+    "reason": "両手でめん棒を持って生地を伸ばしており、明らかな手指の異常や物体の破綻は見られません。記事の内容にも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
