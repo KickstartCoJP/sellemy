@@ -1,0 +1,108 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1e3cf3f224b3c730efff3a560e4271750001ea3fd068b5dcb1f45d9d6bf8ee46",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21625,
+    "member_binding_revision": 4,
+    "output_tokens": 1204,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 238,
+    "reused_product_qa": true,
+    "session_id": "01a28201-fa69-7b92-bd1c-b68ddf5eaaf5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "deb5fe2cc395a99b3fe5bb5188bc48531b779d0ab6f2a1cae8f2a3edf70e6256",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "JAMJAKEのiPad用充電式ペン本体。掲載資料の「USB-C Rechargeable」と「palm rejection」を根拠に、iPadでメモや描画をする用途として紹介できる。人気・定番枠には、提供された評価件数117186件も対応する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "OASOの円盤型ペン先を持つタッチペン本体。掲載資料に「does not require a battery」とあり、充電を要しないタッチ操作用として紹介できる。人気・定番枠には、提供された評価件数22687件も対応する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_tip_no_charge",
+            "quote": "With both a rubber tip and a disc tip, it provides two different touch experiences."
+          },
+          {
+            "axis_id": "dual_tip_no_charge",
+            "quote": "requires no pairing or charging"
+          }
+        ],
+        "reason": "Bopomofoの円盤型とゴム製ペン先を備えた5本セット。掲載資料が両方のペン先と充電不要を明記しており、割り当てられた切り口に合う。5本は同一商品の販売単位として扱い、6商品の独立性の根拠には数えない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_tip_no_charge",
+            "quote": "combining both a disc tip and a silicone tip in one"
+          },
+          {
+            "axis_id": "dual_tip_no_charge",
+            "quote": "No Charging or Bluetooth Needed"
+          }
+        ],
+        "reason": "DIGIROOTの円盤型とシリコン製ペン先を備えたタッチペン本体。掲載資料に「disc tip and a silicone tip」「No Charging or Bluetooth Needed」とあり、担当する切り口に合う。p3とは異なるブランドとして掲載され、同一本体と示す証拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ipad_rechargeable",
+            "quote": "【Touch switch and fast charging】Touch the cap button to turn it on and use it Charge 13 minutes and use for 10 hours ▲Wireless charging is not supported"
+          }
+        ],
+        "reason": "HastraithのiPad向けスタイラスペン本体。掲載資料に充電操作と対応するiPad機種が記載され、充電式ペンの切り口に合う。充電時間や対応機種を記事で具体的に述べる場合は、対象モデルとの一致を維持する必要がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ipad_rechargeable",
+            "quote": "MYSTILUCK iPad 用スタイラスペンは USB-C 端子を採用"
+          }
+        ],
+        "reason": "MYSTILUCKのiPad向けスタイラスペン本体。掲載資料にUSB-C端子による充電とiPad向けの機種一覧が記載され、担当する切り口に合う。p5とは異なるブランドとして掲載され、同一本体と示す証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもタッチペン本体で、異なるブランドの商品として識別できる。同一本体の色・販売単位違いを示す積極的な根拠はない。各商品は割り当てられた紹介切り口に適合し、掲載情報に基づく個別紹介が可能。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
