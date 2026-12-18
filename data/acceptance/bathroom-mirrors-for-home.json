@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0e65c34029185bbd81a03ea87f8d954e51e4d93d4101e7a9698b4e8ac204d778",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20884,
+    "member_binding_revision": 4,
+    "output_tokens": 1201,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 242,
+    "reused_product_qa": true,
+    "session_id": "01a283fb-313a-7600-a5af-1bc3f22b2b2d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0ff2070164fd84882c5bf7c4983f7df5547bfe07dac8eb7c4f08b9fb24c8c5ad",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「浴室」とあり、30cm角のアクリルミラー4枚セットとして識別できる。人気・定番グループには提示された評価件数も利用できる。浴室での貼り付け先を無条件に広げる主張は避ける必要がある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「浴室鏡 マグネットタイプ」と型番「FAP-712」から識別できる。提示された評価件数も人気・定番グループの根拠になる。p4とは取付方法、材質、型番が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "installed_replacement",
+            "quote": "取り付けタイプ 取付金具、ネジ"
+          }
+        ],
+        "reason": "LIXILの防錆化粧鏡「KF-3045A」として識別でき、掲載情報の「取り付けタイプ 取付金具、ネジ」が既存の取付条件を考えて選ぶグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "installed_replacement",
+            "quote": "現在お使いの鏡との交換用の為、取付用金具は付属しておりません。"
+          }
+        ],
+        "reason": "東プレの交換用鏡「N-6」として識別できる。掲載文は既存の鏡との交換用で、取付用金具が付属しないと明記しており、割り当てられたグループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_mount",
+            "quote": "使用できない浴室の壁：タイル、ガラス、木等の壁面(鋼板を使用していない浴室壁面)、大きな凹凸のある壁面"
+          }
+        ],
+        "reason": "アスベルの「ラックスMG くもり止め樹脂ミラーM A5867」として識別できる。掲載情報は磁石で設置する浴室用ミラーと示し、使えない壁面も挙げている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_mount",
+            "quote": "YUXIKISのお風呂鏡の裏面には強力な磁力を持ったマグネットピースが搭載されており、浴室や冷蔵庫のスチール壁などの塗装された金属面に貼り付けることができます。"
+          }
+        ],
+        "reason": "YUXIKISの20×30cmの浴室用マグネットミラーとして識別できる。掲載情報は磁石による取付方法と、防曇機能がないことを明記しており、浴室での選び方に必要な説明ができる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも浴室で使う鏡として紹介でき、各グループに適合する。未判定のp2とp4は、掲載情報上、p2がマグネット式の樹脂製ミラー「FAP-712」、p4が交換用のガラス鏡「N-6」であり、同一商品の色や数量だけの違いを示す根拠はない。商品ごとの簡潔な紹介に必要な事実は揃っている。記事本文は未提出のため、記事に関する項目は判定していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
