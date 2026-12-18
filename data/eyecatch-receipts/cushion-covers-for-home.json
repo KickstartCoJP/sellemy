@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "16d71e18971972e6de7c5942f634c1ed893681a003b59bae8248937933a7b92e",
+  "generated_at": "2026-12-18T01:31:54.175679+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "18fd51b08ace32133cac46bca90495a912f799655995f3ba950d0b0144e81d0d",
+  "member_binding_revision": 152,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1035105bb9d77e042bc69471715c5dc289f2ed52c2eacb367e7797283de9b81f",
+  "public_asset": {
+    "bytes": 276592,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "18fd51b08ace32133cac46bca90495a912f799655995f3ba950d0b0144e81d0d",
+    "public_sha256": "6884e5102ef7deb9170d4c81acf5dde34935feba92d3890d1ee0a18c8f717230",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-18-01-01a286ba-3c7c-7e81-b299-4497350dcc9b.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:31:54.177164+00:00",
+  "summary": "A cushion insert being fitted into a textured cover on a sofa. Verified PNG, 1536x1024.",
+  "thread_id": "01a286ba-3c7c-7e81-b299-4497350dcc9b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 120275,
+    "input_tokens": 126441,
+    "output_tokens": 796,
+    "reasoning_output_tokens": 16,
+    "total_tokens": 127237,
+    "uncached_input_tokens": 6166
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "living room detail",
+  "visual_qa": {
+    "image_sha256": "18fd51b08ace32133cac46bca90495a912f799655995f3ba950d0b0144e81d0d",
+    "model": "gpt-6-sol",
+    "reason": "クッションカバーに中材を入れている場面で、手や腕、クッションの形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
