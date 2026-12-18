@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "887e70bad19fa30aba18373847ee5698e98a91e48b32ec64ff292453d7d17673",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22596,
+    "member_binding_revision": 4,
+    "output_tokens": 1402,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 260,
+    "reused_product_qa": true,
+    "session_id": "01a27da5-a4cc-7563-9e8a-68e0d1018b2e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2e899279c661eb61d01567949e0047d861cce0832887d11943eab00121817683",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Cheftick ソープディスペンサー ハンドソープ 自動 泡 吐出量4段階調節"
+          }
+        ],
+        "reason": "Cheftickの泡式自動ディスペンサーとして識別できる。掲載タイトルに「自動 泡 吐出量4段階調節」とあり、定番枠で紹介する具体的な特徴がある。評価4.3、レビュー3747件の候補記録もある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SANEI(サンエイ) ウォールソープディスペンサー 吸盤式 シャンプーや液体洗剤用 容量300ml 白 PW1710-W4"
+          }
+        ],
+        "reason": "SANEIの吸盤式・手押し式PW1710-W4として識別できる。掲載文に「片手で本体正面を押すだけ」「大きめの吸盤」とあり、壁面に設置する定番の手動タイプとして紹介できる。評価4.0、レビュー897件の候補記録もある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "automatic_dish_soap",
+            "quote": "このソープディスペンサーは泡ではなく液体のまま吐出されます。市販の食器洗い洗剤や液体ハンドソープ"
+          }
+        ],
+        "reason": "Dalugoの液体用自動ディスペンサーとして識別できる。掲載文は食器洗剤への対応と4段階の吐出量調整を明記しており、担当する切り口に合う。黒いスポンジにはセンサーが反応しないとの使用上の制限も記載されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "automatic_dish_soap",
+            "quote": "9 段階の吐出量調整機能を搭載"
+          },
+          {
+            "axis_id": "automatic_dish_soap",
+            "quote": "ハンドソープ、食器洗剤、ボディーソープ"
+          }
+        ],
+        "reason": "Dalugoの別の液体用自動ディスペンサーとして識別できる。掲載文は食器洗剤への対応と9段階の吐出量調整を明記しており、p3の4段階仕様とは異なる。黒い物体にはセンサーが反応しないとの制限も記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "countertop_placement",
+            "quote": "スリムな円筒形を組み合わせ、お好みに合わせて適した位置に置くことができます。"
+          }
+        ],
+        "reason": "GLUBEEの手押し式ボトルとして識別できる。掲載文に円筒形のボトルを「適した位置に置くことができます」とあり、台上設置の切り口に合う。酸性・アルカリ性の液体を避け、液体のみに使用するという記載は紹介時に保持すべき制限である。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "countertop_placement",
+            "quote": "置くことも壁掛けることもできるし、キッチンや洗面所や玄関など"
+          }
+        ],
+        "reason": "gogorelaxの液体用自動ディスペンサーとして識別できる。掲載文に「置くことも壁掛けることもできる」とあり、台上設置の切り口に合う。泡式のp1とは吐出するソープの形態が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6件はいずれも家庭用ソープディスペンサーとして識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。p3とp4は同一ブランドだが、掲載情報では吐出量の調整段階がそれぞれ4段階と9段階で異なる。p1とp6も泡式と液体式で異なる。色や販売単位だけが異なる同一商品の積極的な根拠はない。掲載文中の衛生・防水・耐久性などの宣伝表現を性能の実証とは扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
