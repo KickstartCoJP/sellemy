@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c10a9b2415bb1ca882852fff5456ad719d6d35bbc5a323308383fde99c3ba9aa",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18390,
+    "member_binding_revision": 4,
+    "output_tokens": 942,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 143,
+    "reused_product_qa": true,
+    "session_id": "01a2859c-2546-76b3-b5b4-54aac86ac4ca",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e2cb6562030ad4a048d96aece82fd1c49eb54b77f1a3c5cd0e47c6afe4197485",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「無印良品 ステンレス 茶こし 幅7.5×長さ17.5cm 82308693」から商品を識別できる。家庭用の定番的な茶こしとして紹介でき、他の5商品との同一品を示す情報はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「Desirable」「Deep Type Tea Infuser for Mugs, Cups, and Pots, Double Handle, with Lid」から、ふたと両側の持ち手がある深型茶こしとして識別できる。家庭で使う茶こしとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mesh_cone",
+            "quote": "長谷富製作所 アミ式ティーストレーナー 18-8ステンレス 日本 PTI11001"
+          }
+        ],
+        "reason": "掲載タイトルの「長谷富製作所 アミ式ティーストレーナー 18-8ステンレス 日本 PTI11001」が商品と網式の形を示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mesh_cone",
+            "quote": "髙儀(Takagi) 18-8ステンレス ラセン二重円錐茶こし 中"
+          }
+        ],
+        "reason": "掲載タイトルの「髙儀(Takagi) 18-8ステンレス ラセン二重円錐茶こし 中」が商品と二重円錐の形を示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick_german",
+            "quote": "Easyworkz ステンレス製 茶こし ティーインフューザースティック 耐熱中空ハンドル 細かいメッシュのティーストレーナー"
+          }
+        ],
+        "reason": "掲載タイトルの「Easyworkz ステンレス製 茶こし ティーインフューザースティック」が商品とスティック型の形を示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick_german",
+            "quote": "青芳 CASUAL PRODUCT ドイツ型ティーストレーナー ゴールド 010736"
+          }
+        ],
+        "reason": "掲載タイトルの「青芳 CASUAL PRODUCT ドイツ型ティーストレーナー ゴールド 010736」が商品とドイツ型の形を示している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも家庭用の茶こしで、掲載タイトルと商品情報から別の商品として識別できる。担当する紹介切り口にも合い、それぞれを具体的な形状や使い方から紹介できる。記事本文は未提出のため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

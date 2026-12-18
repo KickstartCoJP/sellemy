@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c10a9b2415bb1ca882852fff5456ad719d6d35bbc5a323308383fde99c3ba9aa",
+  "generated_at": "2026-12-18T01:54:25.301232+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cbbed7b67a7347c24faab84c44cc5482effb391171be12aeb39dae77e743e0aa",
+  "member_binding_revision": 153,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e2cb6562030ad4a048d96aece82fd1c49eb54b77f1a3c5cd0e47c6afe4197485",
+  "public_asset": {
+    "bytes": 191884,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "cbbed7b67a7347c24faab84c44cc5482effb391171be12aeb39dae77e743e0aa",
+    "public_sha256": "1e3e905eb6e5dcbd1d3b60806de49aa2ec2d1a32659d228f673349ccc8805e71",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-36-51-01a286cb-78a4-77c1-bacc-9ae9b566f4c4.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:54:25.302710+00:00",
+  "summary": "茶こしを湯のみの上に持ち、茶葉をこしながら注ぐ場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a286cb-78a4-77c1-bacc-9ae9b566f4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 127284,
+    "input_tokens": 133307,
+    "output_tokens": 607,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 133914,
+    "uncached_input_tokens": 6023
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home tea preparation",
+  "visual_qa": {
+    "image_sha256": "cbbed7b67a7347c24faab84c44cc5482effb391171be12aeb39dae77e743e0aa",
+    "model": "gpt-6-sol",
+    "reason": "茶こしでお茶をこす場面が写っており、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
