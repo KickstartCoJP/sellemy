@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ef9932ff1c381a0da93fb90d4b478eeb03b06e598c72625b07d6cd3670876cdc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20489,
+    "member_binding_revision": 4,
+    "output_tokens": 1105,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 220,
+    "reused_product_qa": true,
+    "session_id": "01a285dd-9976-7873-b0c8-8cdf71145f09",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "04cdf6d635015554d5dd1aeb018cfb17fde6dfe7b87785ec43c9b475cae28353",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「BESIGN LSX7 Laptop Stand 360 Degree Rotating Base」と明記する（https://www.amazon.co.jp/dp/B0BT9L688F?th=1）。回転・調節できるノートパソコンスタンドとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「Orionstar Laptop Stand」と明記し、「can be disassembled into three parts」と説明する（https://www.amazon.co.jp/dp/B0CCJ6HKBL?th=1）。p1とはブランドと構造の記述が異なる、企画に適したスタンドである。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foldable_portable",
+            "quote": "Foldable, Ultra-Lightweight Portable Type, Silver NPS-P"
+          }
+        ],
+        "reason": "掲載タイトルは「Foldable, Ultra-Lightweight Portable Type, Silver NPS-P」と明記する（https://www.amazon.co.jp/dp/B0B4JNNKRF?th=1）。折りたたんで持ち運べるグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foldable_portable",
+            "quote": "折りたたみ式デザインは、カバンにすっぽり収まり"
+          }
+        ],
+        "reason": "掲載情報はMOFTの非粘着式スタンドを「折りたたみ式デザイン」と説明する（https://www.amazon.co.jp/dp/B0DT9QFVVY）。携帯用途で紹介でき、p3と同一商品である証拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_desk",
+            "quote": "Adjustable and foldable design allows you to adjust the height and angle of your device"
+          }
+        ],
+        "reason": "掲載情報は「Native Union Desk Laptop Stand - Adjustable Height」と明記する（https://www.amazon.co.jp/dp/B0CW6B6DMG?th=1）。机上での高さ調節という紹介切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_desk",
+            "quote": "作業しやすい高さ・角度に無段階で調整できる、ノートパソコンスタンドです。"
+          }
+        ],
+        "reason": "掲載情報は型番PCAWLTSFMSVのエレコム製スタンドを「高さ・角度に無段階で調整できる」と説明する（https://www.amazon.co.jp/dp/B0DC6FTKRD）。机上での調節用途に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれもノートパソコンスタンドで、ブランド・商品名または型番と掲載情報から個別に識別できる。明白な重複はなく、各商品は割り当てられた紹介グループに適合する。掲載文中の姿勢改善や冷却などの効果は、この判定の根拠として採用していない。記事が未提出のため、記事固有の項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
