@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "08637135110f79e0218895795ddb234a6875c5fbbb3b8a9edd802257ba62381c",
+  "generated_at": "2026-12-18T03:22:42.138055+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3c1c797eb002c360aa685969d22a80d2615717c376afe66820fbc3876577d3d0",
+  "member_binding_revision": 157,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "10535e4eb9e9ea27cbc3bcb968682704494497b8b2dbc8c1ae698e6df62cb0bc",
+  "public_asset": {
+    "bytes": 121310,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3c1c797eb002c360aa685969d22a80d2615717c376afe66820fbc3876577d3d0",
+    "public_sha256": "e9df154f8278f9ed14980a625ff1673fa8a6f4ef19026ae44b7410c54fb33da6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T12-10-51-01a28721-88fc-7413-b91d-627f932ff7c6.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T03:22:42.139471+00:00",
+  "summary": "浴室の壁面ラックにボトルを置く場面。設置場所と周囲の余白が分かる構図。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28721-88fc-7413-b91d-627f932ff7c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 96672,
+    "input_tokens": 100802,
+    "output_tokens": 726,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 101528,
+    "uncached_input_tokens": 4130
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "3c1c797eb002c360aa685969d22a80d2615717c376afe66820fbc3876577d3d0",
+    "model": "gpt-6-sol",
+    "reason": "浴室のラックにボトルを置く場面で、明らかな身体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

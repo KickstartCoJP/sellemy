@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "08637135110f79e0218895795ddb234a6875c5fbbb3b8a9edd802257ba62381c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19183,
+    "member_binding_revision": 4,
+    "output_tokens": 1220,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 196,
+    "reused_product_qa": true,
+    "session_id": "01a2811d-3a03-7932-928a-713f34945fe7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "10535e4eb9e9ea27cbc3bcb968682704494497b8b2dbc8c1ae698e6df62cb0bc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Bathroom Rack with 5 Hooks ... Wall-mounted Shelf, 2-Tier"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0BMG341QW?th=1）は「Wall-mounted Shelf, 2-Tier」と記載する。壁面に設置する浴室収納ラックとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Mist 4237 Magnetic Bathroom Rack, Wide"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B07PY21DSB?th=1）は「Mist 4237 Magnetic Bathroom Rack, Wide」と記載する。磁石で設置する浴室ラックとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hanging_basket",
+            "quote": "Hanging Bath Basket Bath Rack with Towel Hanger/Accessory Hook Included"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0BVVMSDVL?th=1）は「Hanging Bath Basket」と記載する。吊り下げ式の浴室収納として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hanging_basket",
+            "quote": "Hang it on a laundry pipe to keep bath and cleaning supplies off the surface."
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0CBV47H9G?th=1）は「Hang it on a laundry pipe」と記載する。物干しバーに掛ける収納として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_corner",
+            "quote": "Asvel N/W Coat Corner Rack, 3 Tiers"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B00GSH5JF0?th=1）は「Asvel N/W Coat Corner Rack, 3 Tiers」と記載する。浴室の隅に置く多段ラックの候補として紹介できる。材質欄には食い違いがあるため、材質の断定には使えない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_corner",
+            "quote": "Wire Basket Rack Corner 2-Tier FB3002"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0D5R1PY68）は「Wire Basket Rack Corner 2-Tier FB3002」および「Mounting Type Floor Mount」と記載する。床置きのコーナーラックとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも浴室収納ラックとして識別でき、指定された紹介グループに適合する。p3とp4はともに吊り下げ式バスケットだが、同一商品と判断できる積極的な根拠はない。各商品には個別の紹介に使える事実がある。記事未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
