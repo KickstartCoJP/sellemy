@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e34a9a6cc4507a3156ee0fa902e86b1e3dffbe8cda8b7c01a2de70fe76d35d11",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19516,
+    "member_binding_revision": 4,
+    "output_tokens": 999,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 187,
+    "reused_product_qa": true,
+    "session_id": "01a28230-b7eb-78c3-b4df-ef0a07ea2a39",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "13071c90914c993c9662891ffc947fb4eff3f036145135282c6d46b83e283a61",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「Yamazaki Cable Box, Web, L, Brown」と型番「2708」から識別できる電源タップ収納用のケーブルボックス。定番品を探す切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「Muji 44596654 Steel Tap Storage Box, Flap」から識別できる、電源タップ用の収納箱。p1とはブランドと商品系列が異なり、定番品を探す切り口に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "router_and_power_strip",
+            "quote": "Store power strips and clean up messy cables to make the look neat and tidy. It can also store larger wireless routers"
+          }
+        ],
+        "reason": "掲載情報の型番「200-CB007LM2」で識別できる。抜粋には電源タップと大型の無線ルーターを収納できる旨が記載され、担当グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "router_and_power_strip",
+            "quote": "横長電源タップ、ルーター、ケーブル・配線類をおしゃれにスッキリ・キレイに収納。"
+          }
+        ],
+        "reason": "掲載タイトルの「DORIS ドリス ケーブルボックス 電源タップ＆ケーブル＆ルーター収納」と商品名「チュラスリム【17032】」から識別でき、担当グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "charging_access",
+            "quote": "The top of the box is equipped with a convenient cable hole for charging"
+          }
+        ],
+        "reason": "掲載情報の型番「BSTB01LBK」で識別できるケーブルボックス。上部の充電用ケーブル穴という記載が、充電時の使い方を考える切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "charging_access",
+            "quote": "Includes 2 outlets: The main unit has 2 outlets, so it can be conveniently used to charge smartphones and tablets"
+          }
+        ],
+        "reason": "掲載情報の型番「H9-KKB39WAL」で識別できるコンセント付きケーブル収納ボックス。本体に2口のコンセントがあるという記載が、充電時の使い方を考える切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用の配線収納商品で、掲載タイトルと取得済みの抜粋から個別に識別できる。色や販売単位だけが異なると示された組み合わせはなく、各商品は割り当てられた紹介切り口に沿って紹介できる。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
