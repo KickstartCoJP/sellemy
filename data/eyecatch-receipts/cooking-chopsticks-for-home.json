@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0ab96a06fdd384600bdcdfe6b3e4df71bc96dc95e8278da33fe83282563935f8",
+  "generated_at": "2026-12-18T01:06:36.394760+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fe1a87318d4af6403609e0eb680a3051837b3e4be2993fa87fcb0039fb97f4a9",
+  "member_binding_revision": 151,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f45834aa6699ac6fcd163fadc40bcf2a9fd93bad8967b96ef125ba5938993b29",
+  "public_asset": {
+    "bytes": 121434,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "fe1a87318d4af6403609e0eb680a3051837b3e4be2993fa87fcb0039fb97f4a9",
+    "public_sha256": "186493e4b7e3b7802cceb3b7949cc5fb64b6330cfde69121933e140ddd43d84a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-34-13-01a28692-1f12-7761-a688-c04499228c9f.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 80,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:06:36.395817+00:00",
+  "summary": "Verified 1536x1024 PNG showing cooking chopsticks turning vegetables in a pan.",
+  "thread_id": "01a28692-1f12-7761-a688-c04499228c9f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 95357,
+    "input_tokens": 101395,
+    "output_tokens": 724,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 102119,
+    "uncached_input_tokens": 6038
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home cooking editorial",
+  "visual_qa": {
+    "image_sha256": "fe1a87318d4af6403609e0eb680a3051837b3e4be2993fa87fcb0039fb97f4a9",
+    "model": "gpt-6-sol",
+    "reason": "菜箸で野菜を調理する場面が記事の題材に合っており、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
