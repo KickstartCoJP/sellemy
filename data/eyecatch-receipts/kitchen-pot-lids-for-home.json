@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "55da0c92a9d79691f917420a0960332f692ccda9f524781510ee9508a5819dc0",
+  "generated_at": "2026-12-18T03:14:15.474718+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "596f51ce102fd22733c92ea60e54374c9760425ca13ec3331aa7dd5f1605d05f",
+  "member_binding_revision": 157,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "08619bdca539c0b3321ee22c1b24ab166e78a600babb57024c8da0806491bc66",
+  "public_asset": {
+    "bytes": 133088,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "596f51ce102fd22733c92ea60e54374c9760425ca13ec3331aa7dd5f1605d05f",
+    "public_sha256": "edf9c8531d70b6b58924b2175939b4f96ac35d69603988bc6aa8f19aed473f33",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T12-10-51-01a28721-88fc-7413-b91d-627f932ff7c6.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T03:14:15.475998+00:00",
+  "summary": "手持ちの鍋に蓋を載せ、鍋の縁との合い方を確かめるキッチンの場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28721-88fc-7413-b91d-627f932ff7c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59626,
+    "input_tokens": 63786,
+    "output_tokens": 734,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 64520,
+    "uncached_input_tokens": 4160
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "596f51ce102fd22733c92ea60e54374c9760425ca13ec3331aa7dd5f1605d05f",
+    "model": "gpt-6-sol",
+    "reason": "手が自然に鍋蓋のつまみを持っており、鍋と蓋の形状に明らかな破綻はない。記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
