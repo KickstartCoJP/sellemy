@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0bd5b1dda73337605eb47c65ba34ce07e9351c308d217a0c10a512337d5b9e79",
+  "generated_at": "2026-12-18T02:05:44.293576+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0e60c00b248b60a37a75043b51dc03cc7fcef1931529d23c63120fc7d587a0a4",
+  "member_binding_revision": 154,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "64ca094bf78c86c683ef9af54fdd23175d7d21efa80eab448cf805ac8168d294",
+  "public_asset": {
+    "bytes": 118548,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0e60c00b248b60a37a75043b51dc03cc7fcef1931529d23c63120fc7d587a0a4",
+    "public_sha256": "117856d8780a4142d404c6ab6c8fc2d2ff90e5ab4ba8d299a4153068cdf5a9df",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-36-51-01a286cb-78a4-77c1-bacc-9ae9b566f4c4.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 0,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:05:44.294779+00:00",
+  "summary": "A lived-in laundry scene showing hands washing a shirt in one tub. Verified PNG, 1536×1024.",
+  "thread_id": "01a286e4-7f16-7110-b618-82df9db16028",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 132610,
+    "input_tokens": 141123,
+    "output_tokens": 1835,
+    "reasoning_output_tokens": 202,
+    "total_tokens": 142958,
+    "uncached_input_tokens": 8513
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "0e60c00b248b60a37a75043b51dc03cc7fcef1931529d23c63120fc7d587a0a4",
+    "model": "gpt-6-sol",
+    "reason": "洗濯用たらいで衣類を手洗いしている場面が写っており、手や腕、たらいに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
