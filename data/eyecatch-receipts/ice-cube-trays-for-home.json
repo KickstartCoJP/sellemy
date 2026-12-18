@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cadbd7c48a8491b29c545381a52bc98c56b319655e710d9cba80b9dff8529668",
+  "generated_at": "2026-12-18T01:04:40.567495+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "99c8d38ed0456dc05182569530a2f64994148806c7197cb5738d4b2564c85944",
+  "member_binding_revision": 151,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6d17c628668848a85402f93d5198f067bd2ba883748a09896319801ab561119b",
+  "public_asset": {
+    "bytes": 121938,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "99c8d38ed0456dc05182569530a2f64994148806c7197cb5738d4b2564c85944",
+    "public_sha256": "f6611091d0806a520fbcf72c5e57f77e7614cfe3e014493a2d0b0ab101284aae",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-34-13-01a28692-1f12-7761-a688-c04499228c9f.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 31,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:04:40.568763+00:00",
+  "summary": "Verified 1536x1024 PNG showing a large ice cube released from a tray into a glass.",
+  "thread_id": "01a28692-1f12-7761-a688-c04499228c9f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 83220,
+    "input_tokens": 89300,
+    "output_tokens": 754,
+    "reasoning_output_tokens": 24,
+    "total_tokens": 90054,
+    "uncached_input_tokens": 6080
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "99c8d38ed0456dc05182569530a2f64994148806c7197cb5738d4b2564c85944",
+    "model": "gpt-6-sol",
+    "reason": "製氷皿から角氷を取り出す場面で、手指や製氷皿に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
