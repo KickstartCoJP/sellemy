@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1aa75a55db3b7fad8d3ed12c1bb53fbb3a238be49c7d4defaefb4c56b3a3911c",
+  "generated_at": "2026-12-18T02:30:11.388992+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d92346903c6e54be21e82c050d561b85e7e37ce68867f1d3f240e9134327171c",
+  "member_binding_revision": 155,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "123ec10a740f848cee62c1c126d90ed8cc3bff955605632decc0239199a404af",
+  "public_asset": {
+    "bytes": 104390,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d92346903c6e54be21e82c050d561b85e7e37ce68867f1d3f240e9134327171c",
+    "public_sha256": "cc30045d5d917de7170d1ed8167d400c61f4da629129bc197d5ea8e9a9ec710a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-26-57-01a286f9-55aa-7b73-b589-275c03829aeb.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:30:11.390321+00:00",
+  "summary": "洗面台で目元用のコームを使う場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a286f9-55aa-7b73-b589-275c03829aeb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64369,
+    "input_tokens": 70510,
+    "output_tokens": 756,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 71266,
+    "uncached_input_tokens": 6141
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity editorial",
+  "visual_qa": {
+    "image_sha256": "d92346903c6e54be21e82c050d561b85e7e37ce68867f1d3f240e9134327171c",
+    "model": "gpt-6-sol",
+    "reason": "鏡を見ながらマスカラを塗る場面で、手指や道具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
