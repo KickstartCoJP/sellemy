@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "80352e785ee64617c25db755151f70d5eb2d98510c3c5c5063cbad8273ee87bb",
+  "generated_at": "2026-12-18T01:23:09.827638+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9aab3d1bac2d51f13206c14e87c3021dbf8aecac9ab9717d142558012c9debfd",
+  "member_binding_revision": 152,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "cd16ba1772336f8de46e7fa6206992c40f3eacca2c02adb11081febeedf02b12",
+  "public_asset": {
+    "bytes": 121432,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9aab3d1bac2d51f13206c14e87c3021dbf8aecac9ab9717d142558012c9debfd",
+    "public_sha256": "87de512c6cc205eef9301e1deae25bd0c91e7dced8accebbfb850055312b83bf",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-18-01-01a286ba-3c7c-7e81-b299-4497350dcc9b.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 90,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:23:09.828837+00:00",
+  "summary": "A seated person uses a footrest beneath a desk, with the available floor space visible. Verified PNG, 1536x1024.",
+  "thread_id": "01a286ba-3c7c-7e81-b299-4497350dcc9b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 83441,
+    "input_tokens": 89540,
+    "output_tokens": 780,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 90320,
+    "uncached_input_tokens": 6099
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workspace",
+  "visual_qa": {
+    "image_sha256": "9aab3d1bac2d51f13206c14e87c3021dbf8aecac9ab9717d142558012c9debfd",
+    "model": "gpt-6-sol",
+    "reason": "机で作業する人の足がフットレストに自然に置かれており、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
