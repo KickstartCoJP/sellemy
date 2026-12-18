@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "89272c9a9b9dabf8645eee5116186313c9909c5d4b6f9bcf84df8b32df76e3b5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19604,
+    "member_binding_revision": 4,
+    "output_tokens": 1102,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 140,
+    "reused_product_qa": true,
+    "session_id": "01a27c71-0c89-7a90-ad7a-b8cd8106bb20",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1f3bc4f354e18f42a84368a341d4b8d5e2defb4bc951aed331854fb0b988d21c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載抜粋に「Thermos JDG-352C SMT Vacuum Insulated Mug」と「Capacity: 350 ml」があり、日常使いの蓋付き真空断熱マグとして紹介できる。レビュー9503件も人気・定番という紹介切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載抜粋に「GRANDTIES 19 Colors Premium Vacuum Insulated Mug」「460 ml」「Easy-Open Slide Lid」とあり、p1とはブランドと構成が異なるマグとして紹介できる。レビュー5375件も人気・定番という紹介切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "microwave_safe_ceramic",
+            "quote": "素材:磁器\n電子レンジ:可"
+          }
+        ],
+        "reason": "掲載抜粋に「KINTO (キントー) SCS マグ 400ml」「素材:磁器」「電子レンジ:可」とあり、電子レンジで温め直せる陶磁器のマグに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "microwave_safe_ceramic",
+            "quote": "Microwave and Dishwasher Safe: Microwave and dishwasher safe, so you can easily use it on your daily dining table. (Cannot be used with oven or open flame)"
+          }
+        ],
+        "reason": "掲載抜粋に「DEAN & DELUCA ... Morning Mug Almond Beige」「Microwave and Dishwasher Safe」「Material Earthenware」とあり、電子レンジ対応の陶磁器製マグとして紹介できる。p3とはブランドと商品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe_insulated",
+            "quote": "サーモス 真空断熱マグカップ 350ml アイボリー 食洗機対応 保温保冷 丸みを帯びた可愛らしいデザイン JTDｰ350 IV"
+          }
+        ],
+        "reason": "掲載タイトルに「サーモス 真空断熱マグカップ 350ml アイボリー 食洗機対応 ... JTDｰ350 IV」とあり、食洗機対応の真空断熱マグに適合する。p1のJDG-352C、p6のJDS-451とは基本型番が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe_insulated",
+            "quote": "【食洗機対応モデル】 サーモス 真空断熱マグカップ 450ml ブラック JDS-451 BK"
+          }
+        ],
+        "reason": "掲載タイトルに「【食洗機対応モデル】 サーモス 真空断熱マグカップ 450ml ブラック JDS-451 BK」とあり、食洗機対応の真空断熱マグに適合する。p5とは基本型番と容量が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも日常使いのマグとして識別でき、割り当てられた紹介グループに適合する。サーモスの3商品は掲載情報に異なる基本型番（JDG-352C、JTD-350、JDS-451）が示され、色だけが異なる同一商品と判断する根拠はない。人気・定番グループのp1・p2にはそれぞれ9503件・5375件のレビューがあり、残る4商品も掲載タイトルと抜粋から各グループに沿って紹介できる。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
