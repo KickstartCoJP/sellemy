@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "532c4a90cb44726cdc2e877377570e0580b871ca2a064bb603eb895ab07b8389",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19740,
+    "member_binding_revision": 4,
+    "output_tokens": 1021,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 207,
+    "reused_product_qa": true,
+    "session_id": "01a27fe9-6bed-7ce0-a233-26da855eef67",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "06e200afed16c42c06dcf07c645af56590a2183660da6fe0d8ade0ff8a379701",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "トップ 【業務用 大容量】 クリアリキッド 抗菌 4kg 洗濯洗剤 詰め替え"
+          }
+        ],
+        "reason": "掲載情報は「トップ」「クリアリキッド 抗菌」「4kg」「液体」を示す。家庭用洗濯洗剤として紹介でき、レビュー数6136件も「人気・定番」の切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "NANOX one(ナノックスワン) プロ 詰替メガジャンボ1730g"
+          }
+        ],
+        "reason": "掲載情報は「NANOX one」「プロ」「1730g」「ジェル」を示す。p1とは異なる商品で、レビュー数4619件も「人気・定番」の切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "premeasured_forms",
+            "quote": "洗濯洗剤（ジェルボール）"
+          }
+        ],
+        "reason": "アリエールのジェルボール型洗濯洗剤と識別できる。形状が、計量せずに投入できる商品を探す読者の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "premeasured_forms",
+            "quote": "そのままポン！と計量いらず"
+          }
+        ],
+        "reason": "アタックZEROのスティック型洗濯洗剤と識別できる。掲載情報が計量不要と明示し、p3とは形状も商品系列も異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fabric_softener_included",
+            "quote": "ボールド 液体【大容量】1950g プレミアムブロッサムの香り 柔軟剤入り 洗濯洗剤 詰め替え"
+          }
+        ],
+        "reason": "ボールドの柔軟剤入り液体洗濯洗剤と識別でき、指定された切り口に直接合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fabric_softener_included",
+            "quote": "柔軟剤入りの衣料用液体洗剤です。衣類にやさしい中性タイプ。"
+          }
+        ],
+        "reason": "カネヨ石鹸の柔軟剤入り衣料用液体洗剤と識別できる。p5とはブランドと商品が異なり、指定された切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用の衣料用洗濯洗剤で、商品名と形状から別の商品として識別できる。各2商品が指定された3つの紹介切り口に収まり、個別に紹介できる事実がある。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

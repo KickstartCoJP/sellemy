@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "532c4a90cb44726cdc2e877377570e0580b871ca2a064bb603eb895ab07b8389",
+  "generated_at": "2026-12-17T23:58:22.558992+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "66e333b6f655076d90450ad3998d76cc5593a9f915f3330043420adbbf59c45f",
+  "member_binding_revision": 149,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9651eb0424c8d221c406fc51d51d726a4f3dba665577ca8d6545e083c1be82ea",
+  "public_asset": {
+    "bytes": 137086,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "66e333b6f655076d90450ad3998d76cc5593a9f915f3330043420adbbf59c45f",
+    "public_sha256": "9a1a1b7c19468a859c05f6bc8d7ef36b652d3e8ae64176c483115f9182a46459",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T08-39-24-01a2865f-f294-7332-ad78-7ff6b714bad9.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 98,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-17T23:58:22.560256+00:00",
+  "summary": "家庭の洗濯機のそばで液体洗剤を計量する一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2865f-f294-7332-ad78-7ff6b714bad9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 123556,
+    "input_tokens": 127930,
+    "output_tokens": 791,
+    "reasoning_output_tokens": 16,
+    "total_tokens": 128721,
+    "uncached_input_tokens": 4374
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "66e333b6f655076d90450ad3998d76cc5593a9f915f3330043420adbbf59c45f",
+    "model": "gpt-6-sol",
+    "reason": "洗濯機のそばで液体洗剤を計量している場面で、手や容器に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
