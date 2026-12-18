@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1e3cf3f224b3c730efff3a560e4271750001ea3fd068b5dcb1f45d9d6bf8ee46",
+  "generated_at": "2026-12-18T02:13:33.981726+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "44a47f9dac6469b257f74a1e50bf4518bccd57ab7ecb889d22622e11f9711837",
+  "member_binding_revision": 154,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "deb5fe2cc395a99b3fe5bb5188bc48531b779d0ab6f2a1cae8f2a3edf70e6256",
+  "public_asset": {
+    "bytes": 84658,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "44a47f9dac6469b257f74a1e50bf4518bccd57ab7ecb889d22622e11f9711837",
+    "public_sha256": "e0d9d8172b53816a80f57d0b2366bd8c1a0111fc646ec6897097a98df93f50e9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970003,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T11-04-11-01a286e4-7f16-7110-b618-82df9db16028.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T02:13:33.983020+00:00",
+  "summary": "A hand uses one stylus on a tablet at a home desk. Verified PNG, 1536×1024.",
+  "thread_id": "01a286e4-7f16-7110-b618-82df9db16028",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 86670,
+    "input_tokens": 92857,
+    "output_tokens": 789,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 93646,
+    "uncached_input_tokens": 6187
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "desk editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "44a47f9dac6469b257f74a1e50bf4518bccd57ab7ecb889d22622e11f9711837",
+    "model": "gpt-6-sol",
+    "reason": "手の形やペンとタブレットの位置関係に明らかな破綻はなく、記事のテーマにも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
