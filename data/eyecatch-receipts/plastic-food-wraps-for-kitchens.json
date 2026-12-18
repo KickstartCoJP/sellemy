@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1e640a4220221394cbfd2fba8313f57c87e3f401298625b6f58120200bed1176",
+  "generated_at": "2026-12-18T03:29:56.339901+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0a39bd774eaa69ed96a47f7c7c9a3e4c9d345dce5f8f2b428ee34c0950ab7286",
+  "member_binding_revision": 157,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "abdf8d1a202f9b234af487eb2f40c2c858ce80cd1d60b365559cf0e2d937e9fe",
+  "public_asset": {
+    "bytes": 143896,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0a39bd774eaa69ed96a47f7c7c9a3e4c9d345dce5f8f2b428ee34c0950ab7286",
+    "public_sha256": "57827d9c3e585216504f63510dab7401ac501e757de738885f32b1631684643f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T12-10-51-01a28721-88fc-7413-b91d-627f932ff7c6.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T03:29:56.341743+00:00",
+  "summary": "キッチンで一つのボウルにラップをかける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28721-88fc-7413-b91d-627f932ff7c6",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 146552,
+    "input_tokens": 150694,
+    "output_tokens": 716,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 151410,
+    "uncached_input_tokens": 4142
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "0a39bd774eaa69ed96a47f7c7c9a3e4c9d345dce5f8f2b428ee34c0950ab7286",
+    "model": "gpt-6-sol",
+    "reason": "キッチン用ラップを引き出して食品を覆う場面で、見える手や腕、ラップの形状に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
