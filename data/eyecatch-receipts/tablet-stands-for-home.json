@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "dbe184519febff0d21fb3a2028f6e7e1bef722ee2e06cad0ce4c3c9188e5f5f4",
+  "generated_at": "2026-12-18T01:19:33.091451+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "44489d10318a6c9676359d4c0d6f613c0087f219ff36776ece0544811ecc968b",
+  "member_binding_revision": 152,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ce05596d25c9b1143c5f305fbb0faa20edc58700449cccc017fa2ad2c793a334",
+  "public_asset": {
+    "bytes": 115564,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "44489d10318a6c9676359d4c0d6f613c0087f219ff36776ece0544811ecc968b",
+    "public_sha256": "28d7319fb8c6f30fbd7b7b5ec88c50e12933f858a5e2d920838effd6decd5db7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-34-13-01a28692-1f12-7761-a688-c04499228c9f.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 80,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:19:33.092747+00:00",
+  "summary": "A tablet stand in use in a calm home setting. Verified PNG, 1536x1024.",
+  "thread_id": "01a286ba-3c7c-7e81-b299-4497350dcc9b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 77334,
+    "input_tokens": 84837,
+    "output_tokens": 1463,
+    "reasoning_output_tokens": 210,
+    "total_tokens": 86300,
+    "uncached_input_tokens": 7503
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "44489d10318a6c9676359d4c0d6f613c0087f219ff36776ece0544811ecc968b",
+    "model": "gpt-6-sol",
+    "reason": "タブレットスタンドを使う場面が明確で、手やスタンドに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
