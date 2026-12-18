@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7a0afc0c4aef9d09dbf76af7686d802d336de3bc0911be6630bb2acefae52bee",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19637,
+    "member_binding_revision": 4,
+    "output_tokens": 1101,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 218,
+    "reused_product_qa": true,
+    "session_id": "01a285b5-cf53-7262-b25d-8503eb50364f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9f894c67283a07c51381c5f1ebca9d7a3921abe02b23a079d257fcd3fd2bc6ea",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はTP-Link UB500をPC・タブレット向けBluetooth USBアダプターと明記する。小型の定番候補として紹介できる。UB500 Plus/AやUB5Aとは掲載上の型番と構成が異なり、同一本体と示す根拠はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はUGREENのPC向けBluetooth 6.0 USBアダプターと明記し、Windows 11/10/8.1対応を記載する。人気・定番グループの候補として紹介できる。p3のアンテナ付きBluetooth 5.3製品とは掲載上の構成が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "external_antenna",
+            "quote": "The compact Bluetooth antenna can rotate 180°"
+          }
+        ],
+        "reason": "掲載資料はPC向けUGREEN Bluetooth 5.3 USBアダプターと明記し、アンテナを180度回転できると記載する。外部アンテナの向きを調整したい用途に合う。通信性能の宣伝文句を実証済みの効果として扱う必要はない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "external_antenna",
+            "quote": "[Flexible Multi-Directional Antenna] The direction of the antenna can be flexibly adjusted"
+          }
+        ],
+        "reason": "掲載資料はTP-Link UB500 Plus/Aをアンテナ付きBluetooth USBアダプターと明記し、アンテナの向きを調整できると記載する。p1のUB500とはアンテナの有無と掲載上の型番が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "windows_7",
+            "quote": "[Supported OS] Compatible with Windows 11/10/8.1/7"
+          }
+        ],
+        "reason": "掲載資料はTP-Link UB5AをBluetooth 5.0 USBアダプターと識別し、Windows 7対応を明記する。p1のUB500とは掲載上の型番が異なり、色や包装だけの違いを示す根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "windows_7",
+            "quote": "Compatible OS: Windows 10 / 8.1 / 7"
+          }
+        ],
+        "reason": "掲載資料はBUFFALO BSBT4D205BKをBluetooth 4.0 Class 2 USBアダプターと識別し、Windows 7対応を明記する。ほかの5商品とはブランド・型番または製品構成で区別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のEvidence審査。6商品はいずれもPC向けBluetooth USBアダプターとして識別でき、各紹介切り口に2商品ずつ適合する。提示資料に、色や包装だけが異なる同一本体だと示す積極的な根拠はない。各商品の紹介に使える事実があり、個別の発見・推薦が成立する。記事本文に関する判定項目は未評価のためfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
