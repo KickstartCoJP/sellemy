@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d615e166ce26a5a93a3c2435efdebc46d29dc9de8194f8c6e6ff91d435555d34",
+  "generated_at": "2026-12-18T04:48:30.174111+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0d68360fa03c4e63bbb18619f9e2b3ffdaa624baf72053e460cc9183a8cc277d",
+  "member_binding_revision": 159,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d8e4c2de75de6814a2a42ff77c4b9fd4ae17d492f56da63853677478e9d4bdf0",
+  "public_asset": {
+    "bytes": 133118,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0d68360fa03c4e63bbb18619f9e2b3ffdaa624baf72053e460cc9183a8cc277d",
+    "public_sha256": "da949915a43d99cabab6de4b1532241259f7d3440f65e23e0706682650ceb352",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T13-35-51-01a2876f-5b93-7bf1-98cd-8c52acbf0614.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T04:48:30.175694+00:00",
+  "summary": "スマホのそばで感熱プリンターから出る小さな用紙を手に取る場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2876f-5b93-7bf1-98cd-8c52acbf0614",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 84571,
+    "input_tokens": 90532,
+    "output_tokens": 713,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 91245,
+    "uncached_input_tokens": 5961
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial desk scene",
+  "visual_qa": {
+    "image_sha256": "0d68360fa03c4e63bbb18619f9e2b3ffdaa624baf72053e460cc9183a8cc277d",
+    "model": "gpt-6-sol",
+    "reason": "スマホと小型プリンターが写っており、手指や物体の形状に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
