@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "16d71e18971972e6de7c5942f634c1ed893681a003b59bae8248937933a7b92e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20163,
+    "member_binding_revision": 4,
+    "output_tokens": 1318,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 383,
+    "reused_product_qa": true,
+    "session_id": "01a2831a-e9f2-7c52-a3bb-c0dc3f584d0f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1035105bb9d77e042bc69471715c5dc289f2ed52c2eacb367e7797283de9b81f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Topfinel クッションカバー リネンっぽい 45×45cm 北欧 おしゃれ 綿麻 無地 ソファ背当て 装飾枕カバー 座布団カバー ネイビー 2枚セット（全10色）"
+          }
+        ],
+        "reason": "掲載情報に「45×45cm」「無地」「ネイビー 2枚セット」とあり、クッションカバーとして紹介できる。素材表記には食い違いがあるため、素材を特定した主張には使わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Topfinel クッションカバー 45 45 グレー 4枚セット コーデュロイ グラデーション クッションカバー装飾"
+          }
+        ],
+        "reason": "掲載情報に「45 45 グレー 4枚セット コーデュロイ グラデーション」とあり、p1とは異なる意匠のクッションカバーとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_50cm",
+            "quote": "サイズ：50cm×50cm（正方形）"
+          }
+        ],
+        "reason": "掲載情報に「サイズ：50cm×50cm（正方形）」と「クッションカバーのみの商品」とあり、50cm角の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_50cm",
+            "quote": "Otostar クッションカバー 50x50cm 1枚 無地 おしゃれ 可愛い コーデュロイ 4分割デザイン ストライプ"
+          }
+        ],
+        "reason": "掲載情報に「クッションカバー 50x50cm 1枚」とあり、50cm角の切り口に合う。4方向のストライプを組み合わせた意匠も記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_45cm",
+            "quote": "商品の寸法 45長さ x 45幅 cm"
+          }
+        ],
+        "reason": "掲載情報に「クッションカバー 45×45cm」および「商品の寸法 45長さ x 45幅 cm」とあり、45cm角の切り口に合う。柄の説明には食い違いがあるため、特定のモチーフを断定する根拠には使わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_45cm",
+            "quote": "PiccoCasa クッションカバー ソファ背当て 北欧おしゃれ シェニール 撥水 隠しジッパー 45*45cm 1枚 ブラック"
+          }
+        ],
+        "reason": "掲載情報に「クッションカバー」「45*45cm 1枚」とあり、45cm角の切り口に合う。撥水性能などの主張には別途慎重な確認が必要。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもクッションカバーで、指定された紹介切り口に合う。p1とp2は同じブランドだが、掲載情報にはそれぞれ「無地」と「コーデュロイ グラデーション」とあり、色や枚数だけが異なる同一商品と判断する根拠はない。各商品のサイズや意匠など、個別に紹介できる事実がある。記事本文は未提出のため、文章に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
