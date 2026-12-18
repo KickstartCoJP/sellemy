@@ -2,37 +2,39 @@
   "schema": "kickstart-change-contract/v1",
   "task_id": "TASK-BU002-VERIFIED-EVIDENCE-BEFORE-REVIEW-20261215",
   "instruction_ref": "BU-002 prepublication QA scope, 2026-12-18",
-  "instruction": "Apply exact product identity, variant, offer and image checks before ordinary article review, including revised submissions.",
+  "instruction": "Use existing article QA to verify each product link and any specific variant described; do not use availability or select alternative SKUs.",
   "implementer": "COO",
   "canonical_refs": [
-    "config/comparison-acceptance.md",
-    "pipeline/coo_direct_recovery.py",
-    "pipeline/product_image_audit.py"
+    "config/claim-qa.md",
+    "pipeline/claim_qa.py",
+    "pipeline/qa.py"
   ],
   "allowed_paths": [
     "change-contracts/bu002-exact-product-qa-20261218.json",
-    "pipeline/product_image_audit.py",
-    "pipeline/growth_role_business.py",
-    "pipeline/product_sources.py",
-    "tests/test_exact_product_variant_qa.py",
+    "pipeline/claim_qa.py",
+    "pipeline/qa.py",
+    "tests/test_article_product_link_qa.py",
     "pipeline/coo_direct_recovery.py",
-    "tests/test_coo_direct_recovery.py"
+    "pipeline/growth_role_business.py",
+    "pipeline/product_image_audit.py",
+    "pipeline/product_sources.py",
+    "tests/test_coo_direct_recovery.py",
+    "tests/test_exact_product_variant_qa.py"
   ],
   "preserved_rules": [
-    "Use the existing independent batch photo reviewer; do not add one call per product.",
-    "Distinguish primary-offer evidence from unknown alternative offers; do not claim general availability.",
-    "Do not alter article content, published records, approval authority, delivery settings, or production deployment.",
-    "Do not enable strict QA rollout through this code submission; turn on only after separate review and verification."
+    "Use the existing article QA calls and evidence; add no network lookups or review rounds.",
+    "No stock, purchase-button, or replacement SKU checks. Rakuten and Yahoo store-search links are checked as searches, never presented as exact product pages.",
+    "Do not alter articles, renderer output, published records, approval authority, or production deployment.",
+    "The only changes allowed to the previous candidate’s product/recovery files and variant fixtures are exact restoration of the pre-PR base, removing the superseded offer-based checks."
   ],
   "acceptance_tests": [
-    "tests/test_exact_product_variant_qa.py",
-    "tests/test_coo_direct_recovery.py"
+    "tests/test_article_product_link_qa.py"
   ],
   "regression_tests": [
-    "tests/test_product_image_audit.py",
-    "tests/test_product_sources.py",
-    "tests/test_product_review_return_20261201.py",
-    "tests/test_same_evidence_no_redundant_review.py"
+    "tests/test_qa.py",
+    "tests/test_claim_qa.py",
+    "tests/test_claim_qa_reuse_20261122.py",
+    "tests/test_qa_certification_gate.py"
   ],
   "scope_limit": "QA code, synthetic tests, and the required change contract only. Separate deployment review required."
 }

@@ -1,6 +1,8 @@
 from __future__ import annotations
 import re
 import os
+from collections import Counter
+from html.parser import HTMLParser
 from comparison_acceptance import acceptance_issues
 
 from affiliate_config import AMAZON_TRACKING_ID
@@ -128,6 +130,49 @@ QA_DIAGNOSTIC_FLAGS = frozenset((
     'lead_brand_free_pass', 'summary_brand_free_pass', 'conclusion_brand_free_pass',
 ))
 
+class _CardLinkReader(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self._divs = []
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'div':
+            if 'item-card' in (attrs.get('class') or '').split():
+                self._divs.append((attrs.get('data-asin'), attrs.get('data-product-id')))
+            else:
+                self._divs.append(self._divs[-1] if self._divs else None)
+        elif tag == 'a' and self._divs and self._divs[-1] is not None:
+            if 'link-button' in (attrs.get('class') or '').split():
+                self.links.append((*self._divs[-1], attrs.get('href')))
+
+    def handle_endtag(self, tag):
+        if tag == 'div' and self._divs:
+            self._divs.pop()
+
+
+def product_card_links_match(html, payload, evidence):
+    # Check the links in each card, not global counts: swapping two correct
+    # Amazon URLs previously passed. Rakuten and Yahoo are labeled shop searches,
+    # so compare their lookup strings, not the stores' first results.
+    from renderer import _affiliate_links, _external_search_key
+    by_ref = {row['ref']: row for row in evidence['products']}
+    expected = []
+    for article_product in payload['products']:
+        evidence_product = by_ref.get(article_product['ref'])
+        if evidence_product is None:
+            return False
+        asin = evidence_product['asin']
+        search_key = _external_search_key(article_product, evidence_product)
+        expected.extend((asin, evidence_product['product_id'], target) for target in
+                        _affiliate_links(search_key, asin, evidence.get('amazon_tag', '')))
+    reader = _CardLinkReader()
+    reader.feed(html)
+    reader.close()
+    return len(expected) == 18 and Counter(reader.links) == Counter(expected)
+
+
 def run_qa(html: str, payload: dict, evidence: dict, *, acceptance: dict | None = None, require_semantic_acceptance: bool = True, image_audit: dict | None = None, require_product_image_audit: bool | None = None) -> dict:
     issues = acceptance_issues(payload, evidence, acceptance) if require_semantic_acceptance else []
     results: dict = {'semantic_acceptance_pass': not issues, 'semantic_acceptance_issues': issues}
@@ -230,7 +275,8 @@ def run_qa(html: str, payload: dict, evidence: dict, *, acceptance: dict | None 
     results['affiliate_counts'] = {
         'amazon': amazon_link_count, 'rakuten': rakuten_link_count, 'yahoo': yahoo_link_count,
     }
-    results['affiliate_pass'] = amazon_link_count == 6 and rakuten_link_count == 6 and yahoo_link_count == 6
+    results['affiliate_pass'] = (amazon_link_count == 6 and rakuten_link_count == 6 and yahoo_link_count == 6
+                                 and product_card_links_match(html, payload, evidence))
 
     missing_images = [p['image_url'] for p in evidence['products'] if f'src="{p["image_url"]}"' not in html]
     results['missing_product_images'] = missing_images

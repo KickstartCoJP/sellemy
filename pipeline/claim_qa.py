@@ -56,6 +56,11 @@ def review_prompt(subject):
             'Evaluate decision-material factual claims (performance, compatibility, safety, durability, efficacy and precise specifications). Do not demand evidence merely for a subjective recommendation or ordinary use-case description with no testable factual assertion. For each material product-specific factual claim give product_ref, exact article_quote, '
             'verdict SUPPORTED/UNSUPPORTED/CONTRADICTED/NO_CLAIM, exact evidence_quote if supported, reason. '
             'Every quotation must be verbatim. Product listing titles can establish the identity, model, stated dimensions, item count and labeled specifications explicitly present in the title; they do NOT prove actual performance, efficacy, safety or durability. Distinguish an attributed listing specification from a verified real-world outcome. If a concrete claim lacks a matching same-product quote, mark UNSUPPORTED. If a product has no objective concrete claim, emit one NO_CLAIM finding with an exact quote from its description and empty evidence_quote. Do not invent a supporting claim to fill coverage. '
+            'Within this same review, match each product heading and description to the listing evidence for that ref. '
+            'For an explicit color, pattern, size, model, pack count or included accessory, use the selected item and do not borrow a sibling option. '
+            'Read title and details together: if they disagree on the variant described, return a product-specific CONTRADICTED finding anchored to the article wording, '
+            'and quote the conflicting source details in reason; do not silently choose the title or body. Do not invent a color or count when not claimed. '
+            'Do not inspect stock, purchase buttons, or alternative SKUs, and do not require a new listing lookup. '
             'Never infer a source.\nINPUT:\n'+json.dumps(subject,ensure_ascii=False))
 
 

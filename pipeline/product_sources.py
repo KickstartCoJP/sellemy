@@ -112,26 +112,6 @@ def _fetch_item_via_browser(url):
             return None
 
 
-def amazon_primary_offer(soup, asin):
-    """Read exact-SKU buy-box evidence without making any purchase action."""
-    candidates = soup.select('#buybox #add-to-cart-button,#buybox #buy-now-button')
-    for action in candidates:
-        if action.has_attr('disabled') or action.get('aria-disabled') == 'true':
-            continue
-        form = action.find_parent('form')
-        item = form.select_one('input[name=ASIN],input[name=asin]') if form else None
-        if item and item.get('value') == asin:
-            return {'asin': asin, 'status': 'PRIMARY_OFFER', 'basis': action['id']}
-    unavailable = soup.select_one('#availability, #outOfStock')
-    text = unavailable.get_text(' ', strip=True).casefold() if unavailable else ''
-    if any(marker in text for marker in ('現在在庫切れです', '現在お取り扱いできません',
-                                         'currently unavailable', 'temporarily out of stock')):
-        return {'asin': asin, 'status': 'UNAVAILABLE', 'basis': 'availability'}
-    if soup.select_one('#buybox #buybox-see-all-buying-choices'):
-        return {'asin': asin, 'status': 'OTHER_OFFERS_UNVERIFIED', 'basis': 'buying_choices'}
-    return {'asin': asin, 'status': 'UNKNOWN', 'basis': 'no_exact_primary_offer'}
-
-
 def fetch_amazon_item_source(asin, listing_title, *, review_status=False, include_image=False, include_price=False):
     """Return only text fetched from the matching HTTPS item page."""
     if not re.fullmatch(r'[A-Z0-9]{10}', asin or ''):
@@ -210,9 +190,6 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False, includ
     result = {'url': direct['url'], 'title': title, 'excerpt': excerpt,
               'source_type': 'marketplace_item', 'http_status': direct['status_code'],
               'verified': True, 'brand': brand}
-    import os
-    if os.environ.get('SELLEMY_REQUIRE_EXACT_PRODUCT_QA') == '1':
-        result['offer_check'] = amazon_primary_offer(soup, asin)
     if include_image:
         node = soup.select_one('#landingImage, #imgBlkFront')
         if node:
