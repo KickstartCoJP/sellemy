@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3b13b23d6323f6300d0957bb0cf1648ecbbed4faff2cc75a42df4d0014c80730",
+  "generated_at": "2026-12-18T01:52:36.012470+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "036837fa89142a4e18045bb745b0c7783429ab97908dfaf2eec68ebead8067e3",
+  "member_binding_revision": 153,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6be9554e5f98a0886737052f45905ab38a4bcdafe91f52a471537c6ae581cb7a",
+  "public_asset": {
+    "bytes": 126384,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "036837fa89142a4e18045bb745b0c7783429ab97908dfaf2eec68ebead8067e3",
+    "public_sha256": "58bc933d4da59af2d0243eb54757ff64066a526cf9eefcd7905c57328979d8b5",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-36-51-01a286cb-78a4-77c1-bacc-9ae9b566f4c4.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 11,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:52:36.014506+00:00",
+  "summary": "ソファ横のテーブルでソフトパックをティッシュケースに収める場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a286cb-78a4-77c1-bacc-9ae9b566f4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 109253,
+    "input_tokens": 115273,
+    "output_tokens": 601,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 115874,
+    "uncached_input_tokens": 6020
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "living room preparation scene",
+  "visual_qa": {
+    "image_sha256": "036837fa89142a4e18045bb745b0c7783429ab97908dfaf2eec68ebead8067e3",
+    "model": "gpt-6-sol",
+    "reason": "ティッシュケースにティッシュを収める場面で、見える手やケースの形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
