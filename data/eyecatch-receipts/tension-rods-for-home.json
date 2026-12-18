@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f1fd9904bccf5eb370e924f274f72b2694a12616e33d3032714fa3a96ae5f763",
+  "generated_at": "2026-12-18T08:33:04.776819+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3b445d742d806cf87b9b871d99b9981f08462295707e8b02c817e8ab6d6263da",
+  "member_binding_revision": 159,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6c97bec9576c86f4e72946e40f51338d70828bc14efa9a67e3bb6acf3651381a",
+  "public_asset": {
+    "bytes": 126296,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3b445d742d806cf87b9b871d99b9981f08462295707e8b02c817e8ab6d6263da",
+    "public_sha256": "20e0ee51ab0682d661d33ef717ee37acf9f253f664d16e60adf6eb22e80240e6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T13-35-51-01a2876f-5b93-7bf1-98cd-8c52acbf0614.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 51,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T08:33:04.777926+00:00",
+  "summary": "収納スペースの両壁に突っ張り棒を当て、長さを調整する場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2876f-5b93-7bf1-98cd-8c52acbf0614",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 156137,
+    "input_tokens": 162078,
+    "output_tokens": 683,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 162761,
+    "uncached_input_tokens": 5941
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home storage scene",
+  "visual_qa": {
+    "image_sha256": "3b445d742d806cf87b9b871d99b9981f08462295707e8b02c817e8ab6d6263da",
+    "model": "gpt-6-sol",
+    "reason": "突っ張り棒を設置する場面が記事内容と一致し、手や棒に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
