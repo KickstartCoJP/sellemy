@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b1d2a772993b3d637295b34a860579d32072a9638e0dcc5a28e1b1d325196944",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23867,
+    "member_binding_revision": 4,
+    "output_tokens": 1232,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 176,
+    "reused_product_qa": true,
+    "session_id": "01a28710-1a5c-79d1-9d58-9c0c8fcc8ea1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "31a1f44974856f8bb07a054cd6fe05b8c8eab09300cfec451ca7d01817d23e11",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "LiANGSTAR ノートパソコン冷却パッド ６つ冷却ファン"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載文でLiANGSTARのノートパソコン冷却パッドと識別できる。掲載文は6つのファンと風量調節を明記しており、定番の冷却台として紹介できる。人気の判断には提示された評価件数も利用できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Tuayoo新登場・強冷 冷却ファン』ノートパソコン冷却パッド 冷却台 6つ冷却ファン搭載 5段階高度調整"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載文でTuayooのノートパソコン冷却パッドと識別できる。6つのファンと5段階の角度調整が掲載されており、定番の冷却台として紹介できる。冷却効果や静音性の宣伝的な数値は採用しない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_laptop",
+            "quote": "15-19インチに対応 ノートPCクーラー ノートpc 冷却 オフィス/在宅勤務/出張などに適用 V12シリーズ"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載タイトルでllanoのV12シリーズ冷却台と識別できる。15～19インチ対応という掲載情報が、17インチ級向けの切り口を支える。急速冷却などの性能値は推薦の根拠としない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_laptop",
+            "quote": "17インチまで対応 シルバー SX-CL22LSV"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載タイトルにエレコムの型番SX-CL22LSVと17インチまで対応の記載があり、商品と切り口を識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_hub",
+            "quote": "内蔵USB-A/USB-Cハブにより周辺機器 (マウス、キーボードなど) の接続が可能です。"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載文でAmazonベーシックの冷却パッドと識別できる。内蔵USB-A/USB-Cハブによるマウスやキーボードの接続が明記され、担当する切り口に合う。掲載文は充電用ではないとも明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_hub",
+            "quote": "USB 2.0パススルー端子を3口搭載し、マウス・キーボード・ヘッドセットなどの周辺機器を接続可能です。 ※USBハブは充電非対応です。"
+          }
+        ],
+        "reason": "確認済みのAmazon掲載タイトルでllano V11PRO冷却台と識別できる。掲載文は周辺機器を接続できる3口のUSBハブと充電非対応を明記しており、担当する切り口に合う。p3のV12シリーズと同一本体である証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれもノートパソコン用冷却台で、割り当てられた紹介切り口に沿って個別に紹介できる。p3とp6は同じブランドだが、掲載タイトルはそれぞれV12シリーズとV11PROを示し、同一本体や色違いを示す証拠はない。冷却性能に関する掲載文の宣伝的な数値は、推薦の根拠として採用しない。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
