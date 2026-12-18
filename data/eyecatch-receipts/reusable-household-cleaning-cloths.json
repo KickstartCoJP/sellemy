@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6a699d636836ba577e05ee1934dde63b40477d84ea24aaab93ccb388e81f90cd",
+  "generated_at": "2026-12-18T01:35:42.418908+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "142b379a8b94e7ad20876de50351567be7f7c705808e3ae16e21649e5fbaf5c5",
+  "member_binding_revision": 152,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6d0a09552f17ab63e03359106ca2204bf6924f4413bd917ce0a5ca177af571db",
+  "public_asset": {
+    "bytes": 104448,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "142b379a8b94e7ad20876de50351567be7f7c705808e3ae16e21649e5fbaf5c5",
+    "public_sha256": "86a57b5afb9596294728d17617091214af7229726b53eabae5a86bd334e22dbb",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T10-18-01-01a286ba-3c7c-7e81-b299-4497350dcc9b.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 16,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:35:42.419923+00:00",
+  "summary": "A reusable cloth wiping a washbasin edge in a home washroom. Verified PNG, 1536x1024.",
+  "thread_id": "01a286ba-3c7c-7e81-b299-4497350dcc9b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 157179,
+    "input_tokens": 163375,
+    "output_tokens": 792,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 164167,
+    "uncached_input_tokens": 6196
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "washroom cleaning detail",
+  "visual_qa": {
+    "image_sha256": "142b379a8b94e7ad20876de50351567be7f7c705808e3ae16e21649e5fbaf5c5",
+    "model": "gpt-6-sol",
+    "reason": "洗面台をクロスで拭く場面で、手や腕、洗面台に明らかな形状の異常は見られず、記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
