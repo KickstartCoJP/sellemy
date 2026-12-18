@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0ab96a06fdd384600bdcdfe6b3e4df71bc96dc95e8278da33fe83282563935f8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18827,
+    "member_binding_revision": 4,
+    "output_tokens": 1008,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 117,
+    "reused_product_qa": true,
+    "session_id": "01a27e23-29ee-7380-b182-ff122801c571",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f45834aa6699ac6fcd163fadc40bcf2a9fd93bad8967b96ef125ba5938993b29",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「不二貿易 菜箸 4本セット 長さ33cm 北欧 10951」と明記し、竹製・ポリウレタン塗装とも記載する。家庭用の菜箸として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「貝印 KAI 菜ばし SELECT100 ステンレス 33㎝ 日本製 DH3104」と明記し、金属部の材質と持ち手の形状も記載する。p1とは異なる商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe",
+            "quote": "素材・材質:ポリプロピレン(食洗器使用可)"
+          }
+        ],
+        "reason": "掲載情報は「ナガオ 燕三条 菜箸 30cm ブラック 食洗機対応 日本製 PM-110」と明記する。食洗機対応グループへの所属も記載で裏付けられる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe",
+            "quote": "【食洗機対応・凹凸がなく洗いやすい形状】"
+          }
+        ],
+        "reason": "掲載情報はマーナの「つかみやすい 菜箸」と明記し、31cmの仕様、先端のシリコーンゴム、食洗機対応を記載する。p3とはブランドと構造が異なる菜箸として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uncoated_bamboo",
+            "quote": "素材・材質:国産天然竹\n生産国:日本\n秋から冬の間だけに採った竹を厳選\n無塗装のため素材を楽しみつつ、機能性を兼ね備えました"
+          }
+        ],
+        "reason": "掲載情報は「にちにち道具 菜ばし そろえ 角箸」と明記し、国産天然竹、全長30cm、無塗装と記載する。無塗装の竹製菜箸として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uncoated_bamboo",
+            "quote": "【材質】孟宗竹(炭化加工)【単品サイズ】約長33cm"
+          },
+          {
+            "axis_id": "uncoated_bamboo",
+            "quote": "漂白剤は使用せず、無塗装で仕上げました。"
+          }
+        ],
+        "reason": "掲載情報は「酒井産業 きほんの菜箸 （太め）3膳組」と明記し、炭化加工した竹、約33cm、無塗装と記載する。p5とはブランドと商品名が異なり、提示情報に同一商品の数量違いを示す証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用の菜箸で、提示された商品名と掲載情報から別の商品として識別できる。各商品は指定された紹介グループに適合し、個別に紹介するための事実がある。記事本文は未提出のため、本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
