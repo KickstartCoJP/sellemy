@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "06562c01d2e5ddd09f9ec10bb54a243b26b7d2a7fe840a5907abe3812a51dd9b",
+  "generated_at": "2026-12-18T03:40:56.790062+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fa492635232598777116280bad254f6244d6d016da85ec5d637ddbda6550da35",
+  "member_binding_revision": 158,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "da6aecd07f0ff60b0c0d19003c6f48897dc525c79d33271f5b1f3f76b2c8504a",
+  "public_asset": {
+    "bytes": 148694,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "fa492635232598777116280bad254f6244d6d016da85ec5d637ddbda6550da35",
+    "public_sha256": "8ec19f0a6f9cc0c7dd518327191aa1262a6d17315fa7bf73ee383b37b49e19f4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T12-31-04-01a28734-0b40-7421-b519-e465fb506153.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T03:40:56.791192+00:00",
+  "summary": "A person checks a bulb’s screw base against a table lamp socket in a home reading corner. Verified PNG at 1536x1024.",
+  "thread_id": "01a28734-0b40-7421-b519-e465fb506153",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 79956,
+    "input_tokens": 86022,
+    "output_tokens": 901,
+    "reasoning_output_tokens": 29,
+    "total_tokens": 86923,
+    "uncached_input_tokens": 6066
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home lighting",
+  "visual_qa": {
+    "image_sha256": "fa492635232598777116280bad254f6244d6d016da85ec5d637ddbda6550da35",
+    "model": "gpt-6-sol",
+    "reason": "女性が自宅の照明器具に電球を取り付けようとしており、明らかな形状の破綻や手指の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
