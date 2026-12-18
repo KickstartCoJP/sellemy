@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9fa267121a0eacf845faa6b29dae95ae94a1a391c1ceb95a588c6097182016e1",
+  "generated_at": "2026-12-18T04:34:42.546134+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ea5217412f32cfcc4a765968d95ddc417895286d4112c9100c7ca9eca120008c",
+  "member_binding_revision": 158,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "26b69e8d900a4d569b1c4a3934b5effa85de4dc8dbeee69627167543c30200ce",
+  "public_asset": {
+    "bytes": 133742,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ea5217412f32cfcc4a765968d95ddc417895286d4112c9100c7ca9eca120008c",
+    "public_sha256": "8ed66c42e40f0735063c07ebbc977a3ad2bf44083fb18b54c41dd5bc27de3686",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T12-31-04-01a28734-0b40-7421-b519-e465fb506153.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T04:34:42.547363+00:00",
+  "summary": "A person fits one toilet mat around the base, with its floor coverage and a measuring tape visible. Verified PNG at 1536x1024.",
+  "thread_id": "01a28734-0b40-7421-b519-e465fb506153",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152804,
+    "input_tokens": 158936,
+    "output_tokens": 873,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 159809,
+    "uncached_input_tokens": 6132
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home interior",
+  "visual_qa": {
+    "image_sha256": "ea5217412f32cfcc4a765968d95ddc417895286d4112c9100c7ca9eca120008c",
+    "model": "gpt-6-sol",
+    "reason": "トイレの前にマットを敷き、サイズを測る場面が見える。明らかな手足の異常や物体の破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

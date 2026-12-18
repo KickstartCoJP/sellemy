@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9fa267121a0eacf845faa6b29dae95ae94a1a391c1ceb95a588c6097182016e1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20250,
+    "member_binding_revision": 4,
+    "output_tokens": 1040,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 189,
+    "reused_product_qa": true,
+    "session_id": "01a28752-6ad2-7223-a964-80b34b3626aa",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "26b69e8d900a4d569b1c4a3934b5effa85de4dc8dbeee69627167543c30200ce",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「サンコー」「トイレマット」「55×60cm PF-104」で識別できる。掲載本文には「洗濯機可(乾燥機不可)」とあり、洗える定番タイプとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「ALICES トイレマット/洗える」「60×50cm (ネイビー)」とあり、p1とはブランドと構造が異なるトイレマットとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wipe_clean",
+            "quote": "【汚れたら拭くだけ！】耐久性がよく、汚れに強いクッションフロアタイプのトイレマットです。"
+          }
+        ],
+        "reason": "掲載タイトルに「拭ける」「55×43cm」「KV-15」とあり、本文にも「汚れた時は雑巾などで拭いてください」とある。p1とは手入れ方法が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wipe_clean",
+            "quote": "汚れても拭き取れる、お洗濯不要なトイレマットです。"
+          }
+        ],
+        "reason": "掲載タイトルの「オカトー(Okato) スキマにピタっ！拭けるPVCトイレマット(ドット)」で識別できる。拭いて手入れする切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_size",
+            "quote": "オカ(OKA) エトフ ロングトイレマット 約 75 cm× 63 cm ベージュ"
+          }
+        ],
+        "reason": "掲載タイトルに「オカ(OKA) エトフ ロングトイレマット 約 75 cm× 63 cm」とあり、ロングタイプとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_size",
+            "quote": "サイズ 60 x 90 cm (U字型)"
+          }
+        ],
+        "reason": "掲載タイトルに「トイレマット ロング 耳長」「60*90cm」とあり、p5とはブランドと掲載寸法が異なるロングタイプとして紹介できる。抗菌・防臭などの性能宣伝は、この情報だけで実証済みとは扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事のない根拠情報のみの審査。6点はいずれもトイレマットで、各紹介切り口に2点ずつ適合する。p1とp3は同ブランドだが、掲載情報にはそれぞれ「PF-104」「KV-15」とあり、洗濯できる布製タイプと拭いて手入れする樹脂製タイプとして識別できる。重複を示す積極的な根拠はない。性能・安全性に関する宣伝文句は、記事で事実として採用する際に別途検証が必要。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
