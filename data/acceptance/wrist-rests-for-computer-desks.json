@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6b2215b19afaf595d56d90596e18d2c6c54aa67ee7d9a2dc15620f5dee915ce0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19927,
+    "member_binding_revision": 4,
+    "output_tokens": 1184,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 201,
+    "reused_product_qa": true,
+    "session_id": "01a28377-bdae-7391-bfd6-327c70f4fcff",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f6258acad9cc5dd79ac575654ca8a23bf5c41e03748f6867dcb5c49e7ca2c25c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「エレコム マウスパッド リストレスト一体型 ワイド COMFY…MP-ACF001WBK」から、手首を置く部分を備えたマウスパッドと識別できる。机上でのマウス操作向けとして紹介可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「エレコム…リストレスト…COMFY ショート…MOH-013BK」と「寸法: 幅110×奥行68×高さ26mm」から、独立した短いリストレストと識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "keyboard_front",
+            "quote": "サイズ テンキーレスキーボード"
+          }
+        ],
+        "reason": "掲載タイトル「HyperX Wrist Rest リストレスト テンキーレス…4Z7X1AA」とサイズ欄「テンキーレスキーボード」が、キーボード前に置くグループへの適合を示す。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "keyboard_front",
+            "quote": "サンワダイレクト リストレスト キーボード用 テンキーレス・ノートPC用 ポリエステル ブラック 200-TOK008"
+          }
+        ],
+        "reason": "掲載タイトル「サンワダイレクト リストレスト キーボード用 テンキーレス・ノートPC用…200-TOK008」から、キーボード前に置く用途とp3とは異なる商品を識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mouse_side",
+            "quote": "マウスやテンキーなどの操作による疲れを緩和する3つの処方を備えた、疲労軽減リストレスト“FITTIO(フィッティオ)”です。"
+          }
+        ],
+        "reason": "掲載タイトル「エレコム リストレスト FITTIO ゲル素材…ショート…MOH-FTRWH」と、掲載文のマウスやテンキー向けという記述から、小型の操作用リストレストとして紹介できる。p2とは商品系列と型番が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mouse_side",
+            "quote": "商品寸法 ：13cm*7cm*1.65~2.2cm。"
+          },
+          {
+            "axis_id": "mouse_side",
+            "quote": "マウスのリストパッド"
+          }
+        ],
+        "reason": "掲載タイトル「UnivoColors リストレスト…WR69」と掲載文の「商品寸法 ：13cm*7cm*1.65~2.2cm」「マウスのリストパッド」から、マウス側で使う小型の商品として識別できる。痛みの緩和や耐久性などの宣伝上の効果は確認済みの事実として採用しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。6商品はいずれも机上で使うリストレスト関連商品で、掲載情報から各商品の形状や用途を区別できる。p1はマウスパッド一体型、p2はCOMFYのショート型、p5はFITTIOのショート型であり、同一商品の色・数量違いを示す証拠はない。各商品を割り当てられた紹介切り口で個別に紹介できる。疲労軽減や痛みの予防などの効果は、この判定で実証されたものとして扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
