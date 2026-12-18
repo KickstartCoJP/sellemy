@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "55968bfc28f0f8ab8560c8db3e8b602ab2b3911aff0d320ceeef2271afd54393",
+  "generated_at": "2026-12-18T04:37:39.855782+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fe84d9f9391f0b9cfbae85418ff0d3bf47e128570f1c6d7c5f3e483007c6b680",
+  "member_binding_revision": 159,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "01e8a9d6fd9d9f4494a8f870b33d5ddfb925896e2e3ac4a31b1e7fa1c322c198",
+  "public_asset": {
+    "bytes": 95668,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "fe84d9f9391f0b9cfbae85418ff0d3bf47e128570f1c6d7c5f3e483007c6b680",
+    "public_sha256": "f8e9bc4352b0a78515fa83594a06ab6aa97ebd1c2ec58907164865d7ec32fd7d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T12-31-04-01a28734-0b40-7421-b519-e465fb506153.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 50,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T04:37:39.857819+00:00",
+  "summary": "鏡の前で眉メイクの仕上げにアイブロウコートを塗る場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2876f-5b93-7bf1-98cd-8c52acbf0614",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 125922,
+    "input_tokens": 133929,
+    "output_tokens": 1691,
+    "reasoning_output_tokens": 202,
+    "total_tokens": 135620,
+    "uncached_input_tokens": 8007
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity scene",
+  "visual_qa": {
+    "image_sha256": "fe84d9f9391f0b9cfbae85418ff0d3bf47e128570f1c6d7c5f3e483007c6b680",
+    "model": "gpt-6-sol",
+    "reason": "鏡を見ながら眉にブラシを使う場面で、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
