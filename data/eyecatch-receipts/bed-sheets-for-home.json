@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e20cf36698f31024ffbabf1bf13cd2ecb06a282417aa7c6a69faa40c713d9252",
+  "generated_at": "2026-12-18T01:08:25.617430+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d7e2046999db38dfa0301dcc4c08497934880d3c401c0a11fcb80189ed780875",
+  "member_binding_revision": 151,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8b5b8cd01c33d6296590fb8f0d57e96d86101628f83514f10e5be84de886e2e8",
+  "public_asset": {
+    "bytes": 128896,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d7e2046999db38dfa0301dcc4c08497934880d3c401c0a11fcb80189ed780875",
+    "public_sha256": "31f4fd58f59716764cb81738fb5878d6f671839723ced2378fea43f1a30e49ea",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-34-13-01a28692-1f12-7761-a688-c04499228c9f.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T01:08:25.618547+00:00",
+  "summary": "Verified 1536x1024 PNG showing a fitted sheet being pulled around a thick mattress corner.",
+  "thread_id": "01a28692-1f12-7761-a688-c04499228c9f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 107410,
+    "input_tokens": 113457,
+    "output_tokens": 744,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 114201,
+    "uncached_input_tokens": 6047
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in bedroom editorial",
+  "visual_qa": {
+    "image_sha256": "d7e2046999db38dfa0301dcc4c08497934880d3c401c0a11fcb80189ed780875",
+    "model": "gpt-6-sol",
+    "reason": "ベッドにシーツを掛ける場面で、見える手足や寝具に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
