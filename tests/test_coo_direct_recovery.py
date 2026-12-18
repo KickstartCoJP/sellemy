@@ -151,6 +151,21 @@ def test_normal_return_moves_only_certified_coo_draft_to_a_fresh_review(job,monk
     req={**req,'job_revision':now['updated_at'],'published_commit':None,'returned_review_id':rid}
     with pytest.raises(ValueError,match='returned review ID'):
         coo.stage(slug,{**req,'returned_review_id':'unified:wrong'})
+    with pytest.raises(ValueError,match='exact product image QA absent or stale'):
+        coo.stage(slug,req)
+    from product_image_audit import canonical_image_url, image_manifest, valid_image_receipt
+    products=req['evidence']['products']
+    images=[
+        dict(ref=x['ref'], asin=x['asin'], url=canonical_image_url(x['image_url']),
+             sha256=f'{n+1:064x}', dhash=255 << (8*n))
+        for n,x in enumerate(products)
+    ]
+    cert=dict(status='PASS',manifest_sha256=image_manifest(products),issues=[],
+              hard_fail_pairs=[],suspect_pairs=[],visual_checks=[],images=images,
+              identity_checks=[dict(ref=x['ref'],sha256=x['sha256'],verdict='PASS',reason='fixture')
+                               for x in images])
+    assert valid_image_receipt(cert,products)
+    g.write_artifact(slug,'product-image-audit.json',cert)
     coo.stage(slug,req)
     assert g.load_job(slug)==now
     assert not old_file.exists()
@@ -208,3 +223,48 @@ def test_return_does_not_inject_operating_text_or_route_to_writer(monkeypatch):
     state['current_stage']='STATE_HOLD'
     assert u.apply_result(rid)['already_applied']
     assert len(calls)==1
+
+
+def test_changed_normal_recovery_seals_and_reads_back_new_image_proof(job, monkeypatch):
+    monkeypatch.setenv('SELLEMY_REQUIRE_EXACT_PRODUCT_QA','1')
+    import copy
+    from types import SimpleNamespace
+    import product_image_audit
+    slug,state,request,old_file=job
+    old_file.unlink()
+    rid='unified:BU002-writer-original-revision'
+    now=g._save_state({**state,'source':'runtime','current_stage':'STATE_HOLD','status':'ACTIVE',
+                       'published_commit':None,'review_id':rid},event='FIXTURE')
+    registry=SimpleNamespace(
+        read_one=lambda root,review_id:{'scope':'BU-002','producer_kind':'sellemy-prepublish','slug':slug},
+        status=lambda root,review_id:{'decision':'差戻し','reviewer_role':'coo','archived':False})
+    monkeypatch.setattr('unified_article_review._registry',lambda:(registry,None))
+    request=copy.deepcopy(request)
+    request.update(job_revision=now['updated_at'], published_commit=None, returned_review_id=rid)
+    request['evidence']['products'][0]['image_url']='https://m.media-amazon.com/images/I/fixture-new.jpg'
+    request['evidence_sha256']=digest(evidence_content(request['evidence']))
+    request['plan']['evidence_hash']=request['evidence_sha256']
+    proof={'status':'PASS','test_signature':'new-evidence-only'}
+    monkeypatch.setattr(product_image_audit,'valid_image_receipt',
+        lambda v,products,*,require_variant=False: v==proof and require_variant and products==request['evidence']['products'])
+    monkeypatch.setattr(product_image_audit,'missing_exact_offer_refs',lambda products:[])
+    with pytest.raises(ValueError,match='new recovery evidence requires exact'):
+        coo.stage(slug,request)
+    request['product_image_audit']=proof
+    monkeypatch.setattr(coo,'require_receipts',lambda *a:None)
+    monkeypatch.setattr(coo,'certify',lambda *a:None)
+    monkeypatch.setattr(coo,'validate_receipt',lambda *a:[])
+    coo.stage(slug,request)
+    assert g.read_artifact(slug,'product-image-audit.json') is None
+    writes=[]
+    def submit(s, **kwargs):
+        assert g.read_artifact(s,'product-image-audit.json')==proof
+        assert g.read_artifact(s,'evidence.json')==request['evidence']
+        assert kwargs['coo_return_review_id']==rid
+        writes.append(s)
+        return {'review_id':'unified:fresh-verified-revision'}
+    monkeypatch.setattr(g,'save_writer_result',submit)
+    result=coo._consume(slug)
+    assert result['status']=='submitted'
+    assert coo._consume(slug) is None
+    assert writes==[slug]

@@ -68,6 +68,18 @@ def _check(slug, request, *, resuming=False):
             or (current_hash != request.get('baseline_evidence_sha256') and not (resuming and current_hash == target_hash))
             or digest(payload) != request.get('payload_sha256')):
         raise ValueError('legacy evidence or draft changed')
+    if manual:
+        from product_image_audit import valid_image_receipt, missing_exact_offer_refs
+        # The recovery handoff itself owns the new image proof. On a resumed
+        # run, compare against the sealed original evidence, not partly applied state.
+        if request['baseline_evidence_sha256'] != target_hash:
+            strict=os.environ.get('SELLEMY_REQUIRE_EXACT_PRODUCT_QA')=='1'
+            proof=request.get('product_image_audit')
+            if (not valid_image_receipt(proof,evidence.get('products',[]),require_variant=strict)
+                    or (strict and missing_exact_offer_refs(evidence.get('products',[])))):
+                raise ValueError('new recovery evidence requires exact six-SKU offer and independent image QA')
+        elif not valid_image_receipt(jobs.read_artifact(slug,'product-image-audit.json'), evidence.get('products',[])):
+            raise ValueError('exact product image QA absent or stale on unchanged recovery evidence')
     validate_payload(payload)
     match_refs(payload, evidence)
     require_receipts(payload, evidence, request['acceptance'], request['independent_receipts'])
@@ -102,8 +114,15 @@ def _consume(slug):
             return None
         applying = previous.get('input_sha256') == transfer and previous.get('status') == 'applying'
         if applying and state.get('current_stage') == 'COO_REVIEW_PENDING':
+            from product_image_audit import valid_image_receipt
+            e=jobs.read_artifact(slug,'evidence.json')
+            new_evidence=request['baseline_evidence_sha256']!=request['evidence_sha256']
             if (digest(jobs.read_artifact(slug, 'payload.json')) != request['payload_sha256']
-                    or not state.get('review_id')):
+                    or not state.get('review_id')
+                    or digest(evidence_content(e))!=request['evidence_sha256']
+                    or (state.get('source')=='runtime' and not valid_image_receipt(
+                        jobs.read_artifact(slug,'product-image-audit.json'),
+                        e.get('products',[]), require_variant=new_evidence and os.environ.get('SELLEMY_REQUIRE_EXACT_PRODUCT_QA')=='1'))):
                 raise ValueError('review version changed after interruption')
             finished = {'status': 'submitted', 'input_sha256': transfer, 'review_id': state['review_id']}
         else:
@@ -117,6 +136,13 @@ def _consume(slug):
                 return {'slug': slug, **failed}
             jobs.write_artifact(slug, RESULT, {'status': 'applying', 'input_sha256': transfer})
             e = request['evidence']
+            # Write the verified proof before the evidence and before submitting
+            # the review. A restart repeats the same sealed input under the claim.
+            if state.get('source')=='runtime' and request['baseline_evidence_sha256']!=request['evidence_sha256']:
+                proof=request['product_image_audit']
+                jobs.write_artifact(slug,'product-image-audit.json',proof)
+                if digest(jobs.read_artifact(slug,'product-image-audit.json'))!=digest(proof):
+                    raise ValueError('recovery image QA could not be read back')
             for filename, data in (
                 ('evidence.json', e), ('selection.json', e['selection']),
                 ('editorial-plan.json', request['plan']), ('editorial-plan-review.json', request['plan_review']),

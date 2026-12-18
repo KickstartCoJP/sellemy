@@ -656,10 +656,18 @@ def product_image_audit_required(slug):
             os.environ.get('SELLEMY_REQUIRE_PRODUCT_IMAGE_AUDIT')=='1')
 
 
+def exact_product_qa_required():
+    # Separately controlled rollout: no requirement change on code delivery.
+    return os.environ.get('SELLEMY_REQUIRE_EXACT_PRODUCT_QA') == '1'
+
+
 def saved_product_image_audit(slug, evidence):
-    from product_image_audit import valid_image_receipt
+    from product_image_audit import valid_image_receipt, missing_exact_offer_refs
     receipt=read_artifact(slug,'product-image-audit.json',{}) or {}
-    return receipt if valid_image_receipt(receipt,evidence.get('products',[])) else None
+    products=evidence.get('products',[])
+    strict=exact_product_qa_required()
+    valid=valid_image_receipt(receipt,products,require_variant=True) if strict else valid_image_receipt(receipt,products)
+    return receipt if valid and (not strict or not missing_exact_offer_refs(products)) else None
 
 
 from growth_recovery import ordinary_role_boundary
@@ -667,7 +675,7 @@ from growth_recovery import ordinary_role_boundary
 @ordinary_role_boundary('product')
 def ensure_product_images(slug):
     """Existing Product role verifies / repairs the six image dependencies before Writer."""
-    from product_image_audit import audit_remote_product_images, valid_image_receipt
+    from product_image_audit import audit_remote_product_images, valid_image_receipt, missing_exact_offer_refs
     from growth_recovery import (defer_provider, hold_product_review_conflict,
                                  record_review_product_rejection, request_product_verification)
     from comparison_acceptance import digest, evidence_content
@@ -676,6 +684,14 @@ def ensure_product_images(slug):
     if not product_image_audit_required(slug) or saved_product_image_audit(slug,evidence):
         return
     issues=product_issues(evidence)
+    strict=exact_product_qa_required()
+    qa_options={'require_variant':True} if strict else {}
+    if strict and not issues:
+        missing_offer_refs=missing_exact_offer_refs(products)
+        if missing_offer_refs:
+            request_product_verification(slug,evidence,missing_offer_refs,
+                'exact_offer_recheck: marketplace primary offer not confirmed for these SKUs',integrity=True)
+            raise GrowthRuntimeError('Exact SKU offer must be confirmed before Writer')
     # Missing/duplicate image URLs are themselves evidence-validation errors.
     # Repair those here, before asking Product QA to judge the repaired manifest.
     image_defect=any('image_url' in issue or 'content-duplicate image' in issue for issue in issues)
@@ -683,7 +699,7 @@ def ensure_product_images(slug):
         request_product_verification(slug,evidence,[],'; '.join(issues),integrity=True)
         raise GrowthRuntimeError('Product evidence integrity must be repaired before image audit')
     try:
-        receipt=audit_remote_product_images(products,resolve_similar=True)
+        receipt=audit_remote_product_images(products,resolve_similar=True,**qa_options)
         write_artifact(slug,'product-image-audit.json',receipt)
         if valid_image_receipt(receipt,products):
             if issues:
@@ -691,6 +707,33 @@ def ensure_product_images(slug):
                 raise GrowthRuntimeError('Product evidence integrity must be repaired before Writer')
             set_stage(slug,'WRITER_PENDING',event='PRODUCT_IMAGE_AUDIT_PASSED')
             return
+        if receipt.get('brand_header_conflicts'):
+            reasons = [
+                f"{row['ref']}: listing brand {row['listing_brand']} vs. source header {row['other_header']}"
+                for row in receipt['brand_header_conflicts']
+            ]
+            hold_product_review_conflict(slug,reasons=reasons,pinned_asins=[p['asin'] for p in products])
+            raise GrowthRuntimeError('Exact SKU brand attribution needs reconciliation before Writer')
+        variant_issues = [
+            (check['ref'], row['field'], row['reason'])
+            for check in receipt.get('identity_checks', [])
+            for row in check.get('variant_checks', [])
+            if row['status'] in ('CONFLICT', 'UNKNOWN')
+        ]
+        if variant_issues:
+            reason='; '.join(f'{ref}/{field}: {detail}' for ref, field, detail in variant_issues)
+            conflicts=sorted({
+                check['ref'] for check in receipt.get('identity_checks', [])
+                if any(row['status']=='CONFLICT' for row in check['variant_checks'])
+            })
+            if conflicts:
+                record_review_product_rejection(slug,evidence,conflicts,reason,
+                                                quality_failure='PRODUCT_VARIANT_CONFLICT')
+                return
+            # A second text-only verdict cannot supply absent exact evidence.
+            # Hold the existing job for evidence correction instead of replay.
+            hold_product_review_conflict(slug,reasons=[reason],pinned_asins=[p['asin'] for p in products])
+            raise GrowthRuntimeError('Exact SKU evidence must be corrected before Writer')
         refs={str(issue).split(':',1)[0] for issue in receipt.get('issues',[])}
         refs.update(c['ref'] for c in receipt.get('identity_checks',[]) if c.get('verdict')!='PASS')
         for pair in receipt.get('hard_fail_pairs',[]):
@@ -715,7 +758,7 @@ def ensure_product_images(slug):
             candidate.pop('product_acceptance',None)
             candidate['product_acceptance']=independent_review(candidate)
             if not product_issues(candidate):
-                receipt=audit_remote_product_images(refreshed,resolve_similar=True)
+                receipt=audit_remote_product_images(refreshed,resolve_similar=True,**qa_options)
                 write_artifact(slug,'product-image-audit.json',receipt)
                 if valid_image_receipt(receipt,refreshed):
                     # URLs only changed, keep the complete draft and all unchanged product facts.
@@ -1163,6 +1206,9 @@ def _verify_writer_product_return(slug: str, request: dict) -> bool:
         # Repair only exact, attributable source-record faults, never fabricate missing facts.
         repair_refs={m.group(1) for issue in problems
                      if (m:=re.match(r'(p[1-6]): (?:malformed source evidence|verified source lacks https URL|no attributable product facts)',issue))}
+        offer_recheck=any(str(issue).startswith('exact_offer_recheck:') for issue in (request.get('issues') or []))
+        if offer_recheck:
+            repair_refs |= refs
         if repair_refs:
             repaired=[]
             for p in evidence.get('products',[]):
@@ -1172,9 +1218,21 @@ def _verify_writer_product_return(slug: str, request: dict) -> bool:
                 if not source or source.get('verified') is not True or not str(source.get('excerpt') or '').strip():
                     defer_provider(slug,role='product',reason='exact source unavailable for '+p['asin'])
                     raise GrowthRuntimeError('Product source repair unavailable for '+slug)
+                from urllib.parse import urlsplit
                 retained=[x for x in p.get('sources',[]) if isinstance(x,dict) and
-                          (x.get('verified') is not True or str(x.get('url') or '').startswith('https://'))]
+                          (x.get('verified') is not True or str(x.get('url') or '').startswith('https://'))
+                          and not (offer_recheck and x.get('source_type')=='marketplace_item'
+                                   and urlsplit(str(x.get('url') or '')).hostname=='www.amazon.co.jp')]
                 repaired.append({**p,'sources':retained+[source]})
+            if offer_recheck:
+                from product_image_audit import missing_exact_offer_refs
+                missing=missing_exact_offer_refs(repaired)
+                if missing:
+                    from growth_recovery import hold_product_review_conflict
+                    hold_product_review_conflict(
+                        slug,reasons=['Exact SKU primary offer remains unconfirmed: '+', '.join(missing)],
+                        pinned_asins=[p['asin'] for p in repaired])
+                    raise GrowthRuntimeError('exact SKU offer unresolved after current-source readback')
             evidence={**evidence,'products':repaired}
             by_ref={p['ref']:p for p in repaired}
             write_artifact(slug,'evidence.json',evidence)
