@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5127617dccee75f2e3c4f1a69deec9b9fe4b55e9df66a203cbbe05c9421c254b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19741,
+    "member_binding_revision": 4,
+    "output_tokens": 916,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 177,
+    "reused_product_qa": true,
+    "session_id": "01a27c04-1840-7bc0-908d-d5e736530e19",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c352d82f73c499a7b1c57b8df39d2d6761e5ce157759cd37022113cd16e8c390",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「SanDisk Ultra SDHC UHS-I card」、32GB、U1を示す。SDHCカードを探す読者に紹介できる独立した製品で、「人気・定番」のグループにも適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「SanDisk Extreme SD UHS-I Card」、64GBのSDXCカードを示す。p1とは製品系列とカード規格が異なり、「人気・定番」のグループで紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sdhc_32gb_u1",
+            "quote": "コダック 32GB Class 10 UHS-I U1 SDHC メモリーカード"
+          }
+        ],
+        "reason": "掲載タイトルが32GB、UHS-I、U1、SDHCを明示しており、担当グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sdhc_32gb_u1",
+            "quote": "モデル名 MMOMENT SDHC Card 32GB"
+          }
+        ],
+        "reason": "掲載情報に32GB、U1、SDHCの記載があり、担当グループに適合する。p3とはブランドが異なる製品として識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uhsii_v60",
+            "quote": "ProGrade Digital SDXC UHS-II V60 GOLD 128GB メモリーカード"
+          }
+        ],
+        "reason": "掲載タイトルがSDXC、UHS-II、V60、128GBを明示しており、担当グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uhsii_v60",
+            "quote": "Nextorage 日本メーカー UHS-II V60 SDXC SDカード 128GB 4K録画 F2SE"
+          }
+        ],
+        "reason": "掲載タイトルがUHS-II、V60、SDXC、128GBおよびF2SEを明示しており、担当グループに適合する。p5とはブランドと製品系列が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもSDメモリーカードで、各商品の掲載情報から識別と担当グループへの適合を確認できる。p1とp2は同一ブランドだが、Ultra SDHC 32GBとExtreme SDXC 64GBという異なる製品系列であり、重複を示す根拠はない。記事本文は未提出のため、記事に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
