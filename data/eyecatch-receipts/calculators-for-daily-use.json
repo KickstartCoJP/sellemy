@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1e61785a77d2121dc433d5a5cb5969ceaca9d58cb123ecdaf30605d07921618b",
+  "generated_at": "2026-12-18T00:09:40.824519+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5e2a8dbbc8d618f8af322ac2ffd35c99d5f5c4efdd0e789ac7d9c3fad735189a",
+  "member_binding_revision": 150,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "dab2efcab4979c378b1187d177c9248e1efc544d1357026f57c6a869fda0ffc5",
+  "public_asset": {
+    "bytes": 92346,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5e2a8dbbc8d618f8af322ac2ffd35c99d5f5c4efdd0e789ac7d9c3fad735189a",
+    "public_sha256": "ff1975839cc86132f6bab97888bc5eee4ce593e35dfe82de69787f68674aecf4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T08-39-24-01a2865f-f294-7332-ad78-7ff6b714bad9.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 99,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T00:09:40.825703+00:00",
+  "summary": "日常の計算をする手元と電卓を、落ち着いた現代の机上に描いた1536×1024 PNG。",
+  "thread_id": "01a2867b-167a-7872-8628-be8b7fb87d38",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 25540,
+    "input_tokens": 54501,
+    "output_tokens": 563,
+    "reasoning_output_tokens": 100,
+    "total_tokens": 55064,
+    "uncached_input_tokens": 28961
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "5e2a8dbbc8d618f8af322ac2ffd35c99d5f5c4efdd0e789ac7d9c3fad735189a",
+    "model": "gpt-6-sol",
+    "reason": "電卓を使う自然な場面で、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
