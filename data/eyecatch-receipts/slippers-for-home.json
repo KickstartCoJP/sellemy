@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "03bb401485e8db406e6e682e2738f25dd0815bed8a7d6f689d6ceee7ea7bd212",
+  "generated_at": "2026-12-18T00:49:25.372022+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3dfc5284156c5ccff4b4d777c4a3293b306a4cbffe3be33133c03214b2cbb733",
+  "member_binding_revision": 151,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d69125ca1ca06acc0f9ffd8ce0cdd960ca38d564849b690ddd8062fd27a6e077",
+  "public_asset": {
+    "bytes": 151396,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3dfc5284156c5ccff4b4d777c4a3293b306a4cbffe3be33133c03214b2cbb733",
+    "public_sha256": "4cd763ad86b97fa6462937271c712ff53ab127af4ee8de54ddb3ed4c48af547e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T09-34-13-01a28692-1f12-7761-a688-c04499228c9f.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 73,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T00:49:25.373300+00:00",
+  "summary": "Verified 1536x1024 PNG showing someone putting on house slippers in a natural home setting.",
+  "thread_id": "01a28692-1f12-7761-a688-c04499228c9f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 74810,
+    "input_tokens": 80947,
+    "output_tokens": 777,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 81724,
+    "uncached_input_tokens": 6137
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "3dfc5284156c5ccff4b4d777c4a3293b306a4cbffe3be33133c03214b2cbb733",
+    "model": "gpt-6-sol",
+    "reason": "女性が室内でスリッパを履いている場面で、明らかな指や手足の異常、物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "03bb401485e8db406e6e682e2738f25dd0815bed8a7d6f689d6ceee7ea7bd212",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 17885,
+    "member_binding_revision": 4,
+    "output_tokens": 1344,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 406,
+    "reused_product_qa": true,
+    "session_id": "01a27d85-0c05-7613-a8b4-0f2d52402ac7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d69125ca1ca06acc0f9ffd8ce0cdd960ca38d564849b690ddd8062fd27a6e077",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの掲載文「ルームシューズ あったかスリッパ ボアスリッパ」から室内履きと識別できる。提示されたレビュー件数1922件は「人気・定番」で紹介する根拠になる。暖かさの性能は掲載文だけで実証されたとは扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの掲載文「スリッパ ルームシューズ メンズ レディース 部屋 室内履き」から対象商品と識別できる。提示されたレビュー件数339件は「人気・定番」で紹介する根拠になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "care_options",
+            "quote": "[クリンデイズ] 清潔 洗濯機で洗える 履き心地 歩きやすい [ニッポンスリッパ]"
+          }
+        ],
+        "reason": "確認済みの掲載文に「洗濯機で洗える」とあり、お手入れ方法を切り口に紹介できる。クリンデイズのスリッパとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "care_options",
+            "quote": "TOKYO SLIPPER【水拭きOK・抗菌】ビニールスリッパ 5足セット 室内用"
+          }
+        ],
+        "reason": "確認済みの掲載文に「水拭きOK」とあり、お手入れ方法を切り口に紹介できる。5足セットのビニールスリッパとして識別でき、他の選定商品との重複は示されていない。抗菌性能は掲載文だけで実証されたとは扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shape_options",
+            "quote": "Scurtain ルームシューズ 室内履き レディース メンズ かかと付き"
+          }
+        ],
+        "reason": "確認済みの掲載文に「かかと付き」とあり、かかとの形状を切り口に紹介できる室内履きと識別できる。「脱げにくい」などの性能は掲載文だけで実証されたとは扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shape_options",
+            "quote": "冬用スリッパ 室内 【70g超軽量 静音 暖かい】もこもこスリッパ ボア レディースルームシューズ 滑り止め 厚底 丸洗いOK"
+          }
+        ],
+        "reason": "確認済みの掲載文に「厚底」とあり、底の形状を切り口に紹介できる冬用スリッパと識別できる。軽さや静音性などの性能は掲載文だけで実証されたとは扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも室内履きで、異なるブランドと掲載内容から識別できる。明白な重複や対象外の商品はなく、指定された各切り口に2商品ずつ紹介できる。人気・定番の2商品は提示されたレビュー件数、お手入れと形状の4商品は掲載文の記述が所属の根拠となる。性能をうたう掲載文は実証済みの性能として扱わない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
