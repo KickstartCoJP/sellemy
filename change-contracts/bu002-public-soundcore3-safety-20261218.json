@@ -1,0 +1,33 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "WATCHDOG-SELLEMY-SOUNDCORE3-RECALL-20261218-001 / b1284c05e08db9d6",
+  "instruction": "A3117の推薦と3社購入導線を記事・商品一覧・商品データから除去。対象期間とシリアル限定のメーカー注意を残し、同一URLの5商品に整合する。",
+  "implementer": "sellemy-ops direct",
+  "canonical_refs": [
+    "共通正本",
+    "Sellemy 30 Content Production Pipeline",
+    "Sellemy 55 Growth通常運用｜品質設計・改修受入契約"
+  ],
+  "allowed_paths": [
+    "article/gadget/topics/av.html",
+    "article/gadget/wireless-speakers-6-picks.html",
+    "articles.html",
+    "data/evidence/wireless-speakers-6-picks.json",
+    "data/payloads/wireless-speakers-6-picks.json",
+    "data/sellemy.db",
+    "json/articles.json",
+    "json/products.json",
+    "products.html",
+    "change-contracts/bu002-public-soundcore3-safety-20261218.json",
+    "tests/test_public_soundcore3_safety_20261218.py"
+  ],
+  "preserved_rules": [
+    "既存URL・画像・残る5商品と3社リンクを維持",
+    "通常6商品基準や他の制作・公開を変更しない。既刊の個別安全修正のみ。",
+    "CEO承認前は本番変更なし。公開後3面と音楽特集関連を確認。"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_soundcore3_safety_20261218.py"
+  ]
+}
