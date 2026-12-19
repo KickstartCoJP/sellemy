@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "12af94ffd1a65c5da7be9057f83b70a6a3832b78635cde5e7ed5403d29018ba9",
+  "generated_at": "2026-12-18T09:03:35.410688+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a7046aa3c371709a88d372639839a22823141c0189d5ca36e51cca253c130c38",
+  "member_binding_revision": 160,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "53684057e8509bb72d6603a6f89b69680e32c507f3c947c27e8baeb28dd5f35f",
+  "public_asset": {
+    "bytes": 104504,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a7046aa3c371709a88d372639839a22823141c0189d5ca36e51cca253c130c38",
+    "public_sha256": "70ac63c1bfee8b8fb68296b3993fda071171f5f83865224952dc4c95fe0415f2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 66.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T17-34-12-01a28849-92dd-7770-92f3-0f294562adae.jsonl",
+      "used_percent": 34.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 66.0,
+    "roll": 3,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-18T09:03:35.411763+00:00",
+  "summary": "便器の形状、ラバーカップ、収納場所が分かる生活場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28849-92dd-7770-92f3-0f294562adae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115986,
+    "input_tokens": 122189,
+    "output_tokens": 728,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 122917,
+    "uncached_input_tokens": 6203
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_bathroom_editorial",
+  "visual_qa": {
+    "image_sha256": "a7046aa3c371709a88d372639839a22823141c0189d5ca36e51cca253c130c38",
+    "model": "gpt-6-sol",
+    "reason": "トイレの横にラバーカップが置かれており、記事の内容と一致する。明らかな形状の破綻や物体の融合は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
