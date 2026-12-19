@@ -1,0 +1,112 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "376e05e29f1f235d77ccdb01f245634e470c1c85d813e6c26f0f6c3be318312c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22763,
+    "member_binding_revision": 4,
+    "output_tokens": 1328,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 247,
+    "reused_product_qa": true,
+    "session_id": "01a28737-7048-7a20-b19c-2b48819935bb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e65fac3c8afd8eecdb8d02fbf9690ea3258963e5265fa8b51231ad6ef87af45e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Waterpikのコードレスパール WF-13として識別できる口腔洗浄器本体。掲載タイトルに充電式・ポータブル型とあり、評価4.3、レビュー5,293件の掲載データから「人気・定番」の紹介枠に置ける。洗浄効果の数値やADAに関する宣伝文句は、この審査では効果の実証とみなさない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "パナソニックのジェットウォッシャー ドルツ EW-DJ55-Wとして識別できる口腔洗浄器本体。評価4.3、レビュー1,741件の掲載データがあり、「人気・定番」の紹介枠に適合する。健康効果の主張は掲載文だけで確定しない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_portable",
+            "quote": "使用しないときは、ノズルをタンク内に収納できる"
+          },
+          {
+            "axis_id": "compact_portable",
+            "quote": "専用の収納袋があり、バッグやスーツケースに入れるのも便利"
+          }
+        ],
+        "reason": "JTFの携帯型コードレス口腔洗浄器本体として識別できる。タンク内へのノズル収納と収納ポーチの記載が、収納・持ち運びの切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_portable",
+            "quote": "新生活の通勤・通学カバンにすっぽり収まる超コンパクト設計"
+          },
+          {
+            "axis_id": "compact_portable",
+            "quote": "専用収納ポーチ付き"
+          }
+        ],
+        "reason": "IGYLARの2026モデルのミニ口腔洗浄器本体として識別できる。小型設計と収納ポーチの掲載記載が担当する切り口に合う。寸法比較や耐久性・洗浄性能の宣伝表現は検証済みの性能として採用しない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nozzle_options",
+            "quote": "ノズル2本付でお好みの使用感が選べる。"
+          }
+        ],
+        "reason": "フィリップス ソニッケアー コードレスパワーフロッサー3000 HX3826/23として識別できる口腔洗浄器本体。ノズル2本の掲載記載が、付属ノズルを確認する紹介枠を支える。歯垢除去率の宣伝表現は実証済みの効果として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nozzle_options",
+            "quote": "【2種類のノズル】（プレミアムノズル）"
+          },
+          {
+            "axis_id": "nozzle_options",
+            "quote": "（矯正用ノズル）矯正器具の周りに届きやすい形状。"
+          }
+        ],
+        "reason": "AromaNovaのコードレス口腔洗浄器本体として識別できる。掲載文にプレミアムノズルと矯正用ノズルの2種類が明記され、担当する切り口に適合する。充電方法に関する掲載上の制限は、記事で使用方法に触れる際に保持する必要がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも口腔洗浄器本体で、ブランドや商品系列から個別に識別でき、担当する紹介切り口にも適合する。明白な重複や商品カテゴリの不一致はない。商品ごとの紹介に使える事実は確認できるが、掲載文中の性能・効果の宣伝表現を検証済みの効果として扱ってはならない。記事本文は未提出のため、記事に関する判定項目は評価対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

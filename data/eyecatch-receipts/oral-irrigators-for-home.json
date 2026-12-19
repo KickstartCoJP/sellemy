@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "376e05e29f1f235d77ccdb01f245634e470c1c85d813e6c26f0f6c3be318312c",
+  "generated_at": "2026-12-19T11:35:47.891720+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fd0a8ae4f19d874e2cf89ba89f49d360787b4270a18356162361f98f1acd2abc",
+  "member_binding_revision": 161,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e65fac3c8afd8eecdb8d02fbf9690ea3258963e5265fa8b51231ad6ef87af45e",
+  "public_asset": {
+    "bytes": 93802,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "fd0a8ae4f19d874e2cf89ba89f49d360787b4270a18356162361f98f1acd2abc",
+    "public_sha256": "810199774414b4f69da179aceeff19aab105daa7724cc4df2b642704e91da2ca",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 64.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T18-54-52-01a28db9-c5d5-7193-b297-0995a420be58.jsonl",
+      "used_percent": 36.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 64.0,
+    "roll": 14,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T11:35:47.892925+00:00",
+  "summary": "洗面台で口腔洗浄器のタンクに給水する場面。PNG形式、1536×1024、保存先を確認済み。",
+  "thread_id": "01a28db9-c5d5-7193-b297-0995a420be58",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 150801,
+    "input_tokens": 156958,
+    "output_tokens": 782,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 157740,
+    "uncached_input_tokens": 6157
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined_bathroom",
+  "visual_qa": {
+    "image_sha256": "fd0a8ae4f19d874e2cf89ba89f49d360787b4270a18356162361f98f1acd2abc",
+    "model": "gpt-6-sol",
+    "reason": "口腔洗浄器の本体とノズル、透明なタンクが見え、手指や物の形に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
