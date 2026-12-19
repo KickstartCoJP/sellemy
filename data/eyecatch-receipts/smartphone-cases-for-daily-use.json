@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "acecbfee4ab2759d25e7e5b36cc4b74f8deada4c0f00ef1a6e109a9323bbb97a",
+  "generated_at": "2026-12-19T11:42:31.896136+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "48b8a547473b091d5989514c3d789b489fe54afca4d179042bb98c2f840ae749",
+  "member_binding_revision": 162,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f535c4c56bad3e0261e90d8cc5318c3f9a9884a5616fa19bedaac065cf6f73c9",
+  "public_asset": {
+    "bytes": 152212,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "48b8a547473b091d5989514c3d789b489fe54afca4d179042bb98c2f840ae749",
+    "public_sha256": "21cbedc21184071eaa0f8754951627f2eb7b926603cf83135e5c63e21f4c8dc2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 64.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T20-39-38-01a28e19-b252-7420-be67-86456eae829c.jsonl",
+      "used_percent": 36.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 64.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T11:42:31.897637+00:00",
+  "summary": "スタンド付きケースを日常の机で使う一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28e19-b252-7420-be67-86456eae829c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 61567,
+    "input_tokens": 67730,
+    "output_tokens": 826,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 68556,
+    "uncached_input_tokens": 6163
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living editorial",
+  "visual_qa": {
+    "image_sha256": "48b8a547473b091d5989514c3d789b489fe54afca4d179042bb98c2f840ae749",
+    "model": "gpt-6-sol",
+    "reason": "iPhoneケースと背面の回転リングが見え、手指や腕、物体の形状に明らかな異常はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
