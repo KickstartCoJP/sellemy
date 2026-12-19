@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "50943324de9704a779bb597fe703007d697e0e4c9e1d969809ca9e94dac86b7e",
+  "generated_at": "2026-12-19T14:35:55.349965+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "31f0b0097d077e783d3e711b92ed031a4a5866d9d0225479988bc7e0daa13ad2",
+  "member_binding_revision": 164,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4ed7de6aeb1c56ad371c3b13a02faa18f8ba4af269efed618e6f8434ff702146",
+  "public_asset": {
+    "bytes": 115210,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "31f0b0097d077e783d3e711b92ed031a4a5866d9d0225479988bc7e0daa13ad2",
+    "public_sha256": "1ab2b9f7f45907b013742c8cf420995247033080a9dde3c2b36ac07f55b73ea2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T22-51-19-01a28e92-3f7b-76e0-a819-1415c8b32585.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 6,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T14:35:55.351234+00:00",
+  "summary": "A person reaches for one pair of headphones in an everyday listening space. Verified PNG at 1536x1024.",
+  "thread_id": "01a28e92-3f7b-76e0-a819-1415c8b32585",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 151237,
+    "input_tokens": 155547,
+    "output_tokens": 787,
+    "reasoning_output_tokens": 57,
+    "total_tokens": 156334,
+    "uncached_input_tokens": 4310
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial living room",
+  "visual_qa": {
+    "image_sha256": "31f0b0097d077e783d3e711b92ed031a4a5866d9d0225479988bc7e0daa13ad2",
+    "model": "gpt-6-sol",
+    "reason": "ヘッドホンを手に取る人物が自然に描かれており、手指や物の形に明らかな破綻は見えません。記事の内容にも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
