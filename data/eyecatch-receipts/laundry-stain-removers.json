@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2141cd0f95211f80601af7ab7f658d9aa4a39d42263344dceabb075f8d282ed1",
+  "generated_at": "2026-12-19T16:52:31.064508+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "618eccfb0eb603548222d85a074da192150e068523617f598ad0460fb0ee5e3b",
+  "member_binding_revision": 167,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c6a802b9db025af10fbafcfef2ff5fcbb6bbe74c0eba3aa0173bd2f7f595f261",
+  "public_asset": {
+    "bytes": 102416,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "618eccfb0eb603548222d85a074da192150e068523617f598ad0460fb0ee5e3b",
+    "public_sha256": "50cdfa93705817363a1231eadd3a01b0592335cba75936af3a0834b7369cfff9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 60.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T01-08-16-01a28f0f-a332-7ba3-8ad7-feb866c8cbdd.jsonl",
+      "used_percent": 40.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 60.0,
+    "roll": 62,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T16:52:31.065753+00:00",
+  "summary": "洗濯前にワイシャツのエリへ部分洗い剤を塗る一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a28f0f-a332-7ba3-8ad7-feb866c8cbdd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 114496,
+    "input_tokens": 118678,
+    "output_tokens": 756,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 119434,
+    "uncached_input_tokens": 4182
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home laundry",
+  "visual_qa": {
+    "image_sha256": "618eccfb0eb603548222d85a074da192150e068523617f598ad0460fb0ee5e3b",
+    "model": "gpt-6-sol",
+    "reason": "ワイシャツの襟に洗剤を直接塗る場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

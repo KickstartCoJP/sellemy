@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2141cd0f95211f80601af7ab7f658d9aa4a39d42263344dceabb075f8d282ed1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21989,
+    "member_binding_revision": 4,
+    "output_tokens": 1308,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 333,
+    "reused_product_qa": true,
+    "session_id": "01a28f0b-c356-7dd1-943b-d975ed9b034d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c6a802b9db025af10fbafcfef2ff5fcbb6bbe74c0eba3aa0173bd2f7f595f261",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Tide To Go Instant Stain Remover Liquid Pen」から携帯型のシミ取りペンと識別できる。人気・定番枠には提示された評価4.6、レビュー40067件が判断材料になる。洗濯前処理用とは断定しない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「オキシクリーン 1500g 粉末」「つけ置き」「シミ取り」とあり、粉末を使う衣類のシミ対策として紹介できる。人気・定番枠には提示された評価4.4、レビュー10746件が判断材料になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "collar_cuff_direct_application",
+            "quote": "【使用方法】汚れ部分に直接塗布（3穴アプリケーターで簡単）、5分程度置く、他の洗濯物と一緒に洗濯機へ。"
+          }
+        ],
+        "reason": "掲載タイトルの「エリそで洗剤」「スティック型」と、商品説明の「汚れ部分に直接塗布」が指定グループに合う。洗浄効果を数値で保証する掲載文言は推薦理由に使わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "collar_cuff_direct_application",
+            "quote": "洗濯前に、汚れに直接本製品をつけ、先端のブラシでゴシゴシこすりながら十分にしみ込ませる。"
+          }
+        ],
+        "reason": "掲載タイトルでドクターベックマンのエリそで洗剤と識別でき、使用方法にも汚れへ直接つけて先端のブラシを使う旨がある。p3とはブランドと塗布部の説明が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "prewash_spray",
+            "quote": "カーペットや衣類のシミや汚れに直接スプレーして、やさしくもみ込んでください。"
+          }
+        ],
+        "reason": "掲載タイトルの「マックスフォース スプレー 354ml」と、使用方法の「衣類のシミや汚れに直接スプレー」「通常通り洗濯機で洗濯」が洗濯前の部分汚れ向けという切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "prewash_spray",
+            "quote": "花王(Kao) KAO ワイドハイター PRO 衣料用漂白剤 ポイント漂白 ラク泡スプレー 本体 300ml"
+          }
+        ],
+        "reason": "掲載タイトルの「衣料用漂白剤 ポイント漂白 ラク泡スプレー 本体 300ml」と、説明の「食べこぼしのシミもシャツの汗ジミも」が衣類の部分汚れ向けスプレーとしての紹介を支える。洗濯までの放置時間など、記載のない使い方は主張しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも衣類のシミ対策というテーマに合い、指定された紹介切り口で個別に紹介できる。p2は「1500g 粉末」、p5は「マックスフォース スプレー 354ml」で、同一ブランドだが異なる製品として識別できる。記事本文がないため、記事に関する判定項目はfalseとする。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
