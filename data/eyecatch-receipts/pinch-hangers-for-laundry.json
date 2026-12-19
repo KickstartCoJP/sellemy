@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7f9e71386b30b5df1958be44756681899d6a94ca8aa53d478a559d12255156a9",
+  "generated_at": "2026-12-19T13:43:05.166098+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8aa8902143a618a8124c4a898173bbccfb73938a23e2799df5f372097a34c295",
+  "member_binding_revision": 163,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e9b99a790cad7abf03688110434e9e86b33e86569764ed43efc1b6dd7aa4978b",
+  "public_asset": {
+    "bytes": 192652,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "8aa8902143a618a8124c4a898173bbccfb73938a23e2799df5f372097a34c295",
+    "public_sha256": "a4fcab2f8d84b590c79613fbe9022792969d1493298dbeaaef21ee0237ee8778",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T21-52-51-01a28e5c-bb96-7300-a208-2c7d1cc84434.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T13:43:05.167728+00:00",
+  "summary": "ピンチハンガーの外側にタオルを掛け、内側の小物を見えにくくする場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a28e5c-bb96-7300-a208-2c7d1cc84434",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 186051,
+    "input_tokens": 192223,
+    "output_tokens": 773,
+    "reasoning_output_tokens": 39,
+    "total_tokens": 192996,
+    "uncached_input_tokens": 6172
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived_in_laundry",
+  "visual_qa": {
+    "image_sha256": "8aa8902143a618a8124c4a898173bbccfb73938a23e2799df5f372097a34c295",
+    "model": "gpt-6-sol",
+    "reason": "タオルをピンチハンガーに掛ける場面で、手指やハンガーに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
