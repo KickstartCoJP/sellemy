@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "dccf41d935e8716bfe60a63bdd35af3c496e4b9b90fe32faeeefbd28ea95110e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19954,
+    "member_binding_revision": 4,
+    "output_tokens": 1386,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 327,
+    "reused_product_qa": true,
+    "session_id": "01a29073-6cb7-7462-92d6-c60fd2889195",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "eb9c5f339bf6c81ad6dd2bfb19ab05309e7d934f36f393fedd0b922c8f650719",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【内容】髪ゴム / 万能リングゴム\n🔶【サイズ】太さ：約4mm　外径：約5cm\n🔶【入り数】50本"
+          }
+        ],
+        "reason": "PETIT AMOREの黒いリングゴム。確認済みの商品掲載文に「【サイズ】太さ：約4mm　外径：約5cm」「【入り数】50本」とあり、定番のヘアゴムをまとめて用意したい読者に紹介できる。切れにくさや販売実績は推薦の根拠にしない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ヘアゴムの定番「ヘップリング」のお得な4本入り"
+          }
+        ],
+        "reason": "KAIのKQ0015として識別できるヘップリング。確認済みの商品掲載文に「ヘアゴムの定番『ヘップリング』の、お得な4本入り」とあり、人気・定番の切り口に合う。p1とはブランドと商品名が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "silk_scrunchies",
+            "quote": "材質 シルク\n商品の形状 シュシュ\nブランド SEAWIND"
+          }
+        ],
+        "reason": "SEAWINDのシルク素材のシュシュとして識別できる。確認済みの商品掲載情報に「材質 シルク」「商品の形状 シュシュ」とあり、指定グループに適合する。髪への効果や結び跡に関する宣伝文句は実証済みの性能として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "silk_scrunchies",
+            "quote": "材質 ゴム, シルク\n商品の形状 シュシュ\nブランド LA CORDIA"
+          }
+        ],
+        "reason": "LA CORDIAのシルク素材のシュシュとして識別できる。確認済みの商品掲載情報に「材質 ゴム, シルク」「商品の形状 シュシュ」とあり、指定グループに適合する。p3とはブランドが異なる。切れ毛防止などの性能主張は推薦の根拠にしない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ring_gum_thickness",
+            "quote": "内径約5cm、太さ2.5mmの細めタイプ"
+          }
+        ],
+        "reason": "Craft Shop CLANの細めのリングゴム。確認済みの商品掲載文に「太さ2.5mmの細めタイプ」とあり、太さで選ぶグループの細めの選択肢として紹介できる。耐久性や安全性に関する宣伝文句は根拠としない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ring_gum_thickness",
+            "quote": "内径が約4.8cmで太さが4.3mmの、しっかり縛れ耐久性のある日本製の黒色リングゴム6点セットです。"
+          }
+        ],
+        "reason": "Craft Shop CLANの太めのリングゴム。確認済みの商品掲載文に「太さが4.3mm」とあり、p5の2.5mmとは異なる太さの選択肢として紹介できる。強度や安全性に関する宣伝文句は根拠としない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもヘアゴムで、指定された紹介切り口に適合する。p5とp6は同一ブランドだが、掲載情報はそれぞれ細めの2.5mmと太めの4.3mmを示しており、太さで選ぶ切り口に意味のある選択肢となる。商品同一性を示す積極的な根拠はない。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
