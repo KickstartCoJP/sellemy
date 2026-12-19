@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d92b420a87a151bdede46428b0ea952e701f832168da723d7fd41e11f2a133d7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23198,
+    "member_binding_revision": 4,
+    "output_tokens": 1054,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 142,
+    "reused_product_qa": true,
+    "session_id": "01a27d35-d9f5-7852-b884-ae75d62f6061",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a53aebc53b0e2901039aff02c6bb38b93a0c50f6c76edc0a2e0a7d8e671a06c8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「Anker PowerPort 2 Elite (USB充電器 24W 2ポート)」から本体と2ポート構成を識別できる。家庭用充電器として定番の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「Anker PowerPort mini 2個セット ホワイト」からPowerPort miniのセットと識別できる。p1とは製品名が異なり、掲載文にも2台同時充電時の案内として「Anker PowerPort 2 Elite」を別製品として挙げている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_pd",
+            "quote": "UGREEN 30W充電器には2*USB-C+1*USB-Aポートを搭載"
+          },
+          {
+            "axis_id": "usb_c_pd",
+            "quote": "USB-C PD3.0の充電規格と互換性があり"
+          }
+        ],
+        "reason": "掲載情報に「2*USB-C+1*USB-Aポート」「USB-C PD3.0」とあり、USB-C端子でPD充電を選ぶ切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_pd",
+            "quote": "USB PD対応の最大20W出力"
+          }
+        ],
+        "reason": "掲載名に「Anker Nano Charger (20W)」「USB-C/Type-C×1」とあり、掲載文に「USB PD対応の最大20W出力」とある。USB-C端子でPD充電を選ぶ切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_usb_a",
+            "quote": "QC3.0ポート1口（最大18W）とスマート充電ポート3口（各5V/3.1A Max）を備えた4ポート USB充電器"
+          }
+        ],
+        "reason": "掲載情報にUSB Type Aの4ポート充電器とあり、USB-A機器を複数つなぐ切り口に合う。安全性や幅広い機器への対応をうたう記述は、この判定の根拠にしていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_usb_a",
+            "quote": "6つのUSBポートを搭載し、スマートフォンやタブレットのほかさまざまなUSB機器をこれ一つで急速充電できるAC充電器です。"
+          }
+        ],
+        "reason": "掲載名に「USB-A×6」「EC-ACD01WH」とあり、6ポートの充電器として識別できる。USB-A機器を複数つなぐ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも家庭用USB AC充電器で、掲載情報から別の商品として識別できる。p1とp2は同じAnker製だが、掲載名はそれぞれ「PowerPort 2 Elite」「PowerPort mini」であり、セット数の違いだけを根拠に別商品と判断したものではない。各商品の端子構成や用途に沿って、指定された3つの紹介切り口で紹介できる。記事本文は未提出のため、記事のみを対象とする項目は評価していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
