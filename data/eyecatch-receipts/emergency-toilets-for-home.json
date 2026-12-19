@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "38d45b5d77fdb0874662cc143b334bd5f32345d47f4357b74e5a1c2601bb2472",
+  "generated_at": "2026-12-19T10:02:19.015782+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3442e80227dd54dbf118ccef905c120428f5c24707a39049a3ba2aac99199cb9",
+  "member_binding_revision": 161,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "32b2f6df37dd6c309b5a9235468c36198da24219a6f4c48c440a888007af9241",
+  "public_asset": {
+    "bytes": 127286,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3442e80227dd54dbf118ccef905c120428f5c24707a39049a3ba2aac99199cb9",
+    "public_sha256": "4a388a49afbbe7596e2387111ab2021a3c7d500471b6cd648dc60720afd70efa",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 65.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T18-54-52-01a28db9-c5d5-7193-b297-0995a420be58.jsonl",
+      "used_percent": 35.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 65.0,
+    "roll": 56,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T10:02:19.017684+00:00",
+  "summary": "自宅の便座に非常用の袋をセットする、落ち着いた生活シーン。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a28db9-c5d5-7193-b297-0995a420be58",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 76783,
+    "input_tokens": 83885,
+    "output_tokens": 1562,
+    "reasoning_output_tokens": 314,
+    "total_tokens": 85447,
+    "uncached_input_tokens": 7102
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "3442e80227dd54dbf118ccef905c120428f5c24707a39049a3ba2aac99199cb9",
+    "model": "gpt-6-sol",
+    "reason": "自宅の便座に黒い袋を取り付けている場面で、手足や便器に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
