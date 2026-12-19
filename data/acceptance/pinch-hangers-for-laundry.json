@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7f9e71386b30b5df1958be44756681899d6a94ca8aa53d478a559d12255156a9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19900,
+    "member_binding_revision": 4,
+    "output_tokens": 932,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 92,
+    "reused_product_qa": true,
+    "session_id": "01a2828d-6db0-7c41-906e-7b8425911d87",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e9b99a790cad7abf03688110434e9e86b33e86569764ed43efc1b6dd7aa4978b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Daiya FLaundry 058110」「40 Pins」「3 Types of Clothespins」とあり、ピンチ付き角ハンガーとして識別できる。人気・定番グループで紹介できる候補。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Mujin Ryohin Aluminum Straight Hanger Width 35cm with 6 Pinches 02191283」とあり、6ピンチの直線型ハンガーとして識別できる。p1とは形状と商品系列が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "concealed_drying",
+            "quote": "With a double frame, you can cleverly hang clothes inside to hide items like underwear"
+          }
+        ],
+        "reason": "掲載情報に「Hidden Drying, Double Layered Frame」とあり、二重フレームで洗濯物を内側に干す構造が指定グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "concealed_drying",
+            "quote": "A laundry hanger that allows towels to be spread around the hanger and dried, hiding laundry from view by drying towels around it"
+          }
+        ],
+        "reason": "掲載情報に「東和産業 LST タオルで隠し干しハンガー 52ピンチ」「24853」とあり、周囲に干すタオルで洗濯物を隠す構造が指定グループに合う。p3とはブランドと隠し干しの構造が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "metal_construction",
+            "quote": "Main frame: Steel plate (super daima), Pinch: Steel plate (super daima) (tip polypropylene)"
+          }
+        ],
+        "reason": "掲載情報に「Nishida MJ-30 208374 Square Hanger」とあり、本体フレームの鋼板製という記載が金属製グループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "metal_construction",
+            "quote": "TITIROBA Pinch Hanger, 30 Pinch Hanger, Square Hanger, Just Pull, All Stainless Steel"
+          }
+        ],
+        "reason": "掲載情報に「TITIROBA Pinch Hanger, 30 Pinch Hanger」「All Stainless Steel」とあり、金属製グループに合う。p5とはブランド、構造、記載された金属素材が異なる。耐久性や乾燥能力を示す宣伝文句は、この判定の根拠にしていない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された商品掲載情報では、6商品はいずれも洗濯用のピンチ付きハンガーで、ブランド、型番、形状または構造から別の商品として識別できる。指定された各紹介グループにも適合し、個別の紹介に必要な事実がある。記事本文は未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
