@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "bee8e0423d002a2a991078be8695bf14e3d8b4377749fcde6046f286de59b6be",
+  "generated_at": "2026-12-19T11:40:33.911359+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a77825dd338fb86c4564731ab2a8695b0f7f11898cac3c806f9ac30f02a6ab7a",
+  "member_binding_revision": 162,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7b50a426c727933c433518b294a6c99f458fdbdf22c5b121fd00ad6ea9b43204",
+  "public_asset": {
+    "bytes": 151202,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a77825dd338fb86c4564731ab2a8695b0f7f11898cac3c806f9ac30f02a6ab7a",
+    "public_sha256": "d3a70ac05365b1a1e5b3b8a6838962c66e8e4a3a236d1a0946f7b7268ba21263",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 64.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T18-54-52-01a28db9-c5d5-7193-b297-0995a420be58.jsonl",
+      "used_percent": 36.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 64.0,
+    "roll": 65,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T11:40:33.912860+00:00",
+  "summary": "入浴前にシャワーキャップを着ける洗面所の一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28e19-b252-7420-be67-86456eae829c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59429,
+    "input_tokens": 65755,
+    "output_tokens": 1084,
+    "reasoning_output_tokens": 95,
+    "total_tokens": 66839,
+    "uncached_input_tokens": 6326
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty bathroom lifestyle",
+  "visual_qa": {
+    "image_sha256": "a77825dd338fb86c4564731ab2a8695b0f7f11898cac3c806f9ac30f02a6ab7a",
+    "model": "gpt-6-sol",
+    "reason": "入浴用シャワーキャップを着用している場面で、明らかな解剖学的異常や物の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
