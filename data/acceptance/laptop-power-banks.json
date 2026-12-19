@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ea0e3c963704adcdb70cf0475ca2e34da7d4070ff79fb62b4705cd40976f9bcb",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24544,
+    "member_binding_revision": 4,
+    "output_tokens": 1222,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 179,
+    "reused_product_qa": true,
+    "session_id": "01a28e34-60e3-7e32-a3d1-679bf7a0ac3b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fb6b47915c7cd5173889aad868082016c82e716c51d54ad397058a066b421229",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "USB-Cポート×2とUSB-Aポート×1の3ポート構成で、合計最大145Wの高出力を実現。"
+          }
+        ],
+        "reason": "掲載タイトルはUGREENの145W・25000mAhのモバイルバッテリーを示し、本文にはUSB-C×2とUSB-A×1の3ポート構成が記載されている。ノートPC用の定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "USB-C1は最大100Wの高出力に対応し、MacBook ProなどのノートPCにも急速充電が可能です。"
+          }
+        ],
+        "reason": "掲載タイトルはUGREENの100W・20000mAhのモバイルバッテリーを示す。p1とは記載された容量と出力が異なり、ノートPC向けの別候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "built_in_usb_c_cable",
+            "quote": "約65cmの長さで、7段階に長さを調節できるUSB Type-C巻取り式ケーブルを内蔵したモバイルバッテリー。"
+          }
+        ],
+        "reason": "掲載情報はUGREENの20000mAhモデルで、巻取り式USB-Cケーブルの内蔵を明記している。ケーブルを本体に収納できる候補として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "built_in_usb_c_cable",
+            "quote": "巻取り式ケーブルと一体型ケーブルの合計2本を搭載"
+          }
+        ],
+        "reason": "掲載タイトルはAnkerの25000mAhモデルと巻取り式USB-Cケーブルを示し、本文には一体型ケーブルも記載されている。指定グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_laptops",
+            "quote": "USB-Cケーブル2本を内蔵し、合計165W（100W＋65W）の高出力を実現したモバイルバッテリー。USB-Cポート×3とUSB-Aポート×1の4ポート構成で、4ポート同時使用時でもUSB-C1とUSB-C2は各65Wの高出力を維持。ノートPC2台を同時に急速充電できるハイパワーモデルです。"
+          }
+        ],
+        "reason": "掲載情報はUGREENの25000mAhモデルで、USB-Cケーブル2本の内蔵とノートPC2台への同時給電を明記している。p3とは容量とケーブル数が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_laptops",
+            "quote": "合計95Wまでの高出力で、65W出力対応ノートPC+スマホの充電や、45W出力対応ノートPCを2台同時充電まで可能。"
+          }
+        ],
+        "reason": "掲載タイトルはCIO SMARTCOBY Pro CABLE 100W 20Kを識別し、本文には条件付きで45W対応ノートPC2台への同時給電が可能と記載されている。指定グループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもノートPC向けモバイルバッテリーで、掲載情報から用途と各グループへの適合を説明できる。UGREENのp3とp5はともに165Wだが、掲載タイトルと本文に容量、内蔵ケーブル数、ポート構成の違いが明記されており、同一商品の色・包装違いとする根拠はない。記事本文がないため、記事に関する判定項目は評価対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
