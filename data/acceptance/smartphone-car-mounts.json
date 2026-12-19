@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "131ced3277fa29711ec1454fdcf47416515b302ee7a95849033512e9d23fea10",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 28280,
+    "member_binding_revision": 4,
+    "output_tokens": 1146,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 235,
+    "reused_product_qa": true,
+    "session_id": "01a282d2-9461-7903-85d1-f15a2c2643b5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f298845bcf697a930305e816a29634497cb4710d222e9f207f455f69028378a3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Andobilの吹き出し口取付型。掲載情報の「取り付けタイプ 吹き出し口」と「噛み込み式クリップ」から、車載ホルダーとして個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Miracaseのダッシュボード取付型マグネットホルダー。掲載情報に「取り付けタイプ ダッシュボード」とあり、p1とは取付方式も保持方式も異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "suction_and_vent",
+            "quote": "吹き出し口式だけではなく、ゲル吸盤式ホルダーとしてダッシュボード、フロントガラスに装着"
+          }
+        ],
+        "reason": "Andobilの吸盤・吹き出し口兼用型。掲載情報の「吹き出し口式だけではなく、ゲル吸盤式ホルダーとしてダッシュボード、フロントガラスに装着」から、割り当てられた切り口に適合し、吹き出し口取付型のp1とも区別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "suction_and_vent",
+            "quote": "エアコン吹き出し口＆超強力真空吸盤兼用2in1"
+          }
+        ],
+        "reason": "ACMEZINGの吸盤・吹き出し口兼用型。掲載タイトルの「エアコン吹き出し口＆超強力真空吸盤兼用2in1」が切り口を裏付ける。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_vent",
+            "quote": "UGREEN 車載ホルダー magsafe式 エアコン吹き出し口"
+          }
+        ],
+        "reason": "UGREENの吹き出し口取付型マグネットホルダー。掲載タイトルに「magsafe式 エアコン吹き出し口」とあり、切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_vent",
+            "quote": "車 スマホスタンド フックの内部は航空金属素材を使用し、三角形の構造を採用し、上下ルーバーとの接点の3つの固定接触ポイントがあり"
+          }
+        ],
+        "reason": "ACMEZINGの吹き出し口取付型マグネットホルダー。掲載情報の「車用スマホホルダー マグネット」と「吹き出し口ブレード」が切り口を裏付ける。吸盤・クリップ兼用でスマホをアームで挟むp4とは保持方式が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも車載スマホホルダーで、割り当てられた紹介切り口に適合する。各商品の取付方式や保持方式を示す掲載情報があり、個別に紹介できる。p1とp3、p4とp6は同じブランドの組だが、それぞれ取付方式または保持方式に明確な違いがあり、色やセット内容だけが異なる重複とは認められない。記事本文は未提出のため、本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
