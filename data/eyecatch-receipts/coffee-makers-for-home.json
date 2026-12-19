@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "74fc0388dbfb20ab501cad840f7c6ed35c4347fa54a41493f1f4d7ba87198f2b",
+  "generated_at": "2026-12-19T14:17:52.317539+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c3d53b8bb71fd744546dc87b90efae9dd9f6e648ebb3789fd45ac875c2eb6ea3",
+  "member_binding_revision": 164,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a04813dc2eeb28fa628f3ff456a54565f0a4fcff181673538b00805e16b78bbb",
+  "public_asset": {
+    "bytes": 105976,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c3d53b8bb71fd744546dc87b90efae9dd9f6e648ebb3789fd45ac875c2eb6ea3",
+    "public_sha256": "3085211efe514df0614b3eda9f276e051a02018dc3f5ca1d2cc49ecd03306104",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T22-51-19-01a28e92-3f7b-76e0-a819-1415c8b32585.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 70,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T14:17:52.319162+00:00",
+  "summary": "A hand prepares the filter of a home coffee maker, with its carafe and cup in view. Verified PNG at 1536x1024.",
+  "thread_id": "01a28e92-3f7b-76e0-a819-1415c8b32585",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 112233,
+    "input_tokens": 116518,
+    "output_tokens": 748,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 117266,
+    "uncached_input_tokens": 4285
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen preparation",
+  "visual_qa": {
+    "image_sha256": "c3d53b8bb71fd744546dc87b90efae9dd9f6e648ebb3789fd45ac875c2eb6ea3",
+    "model": "gpt-6-sol",
+    "reason": "コーヒーメーカーにフィルターを入れる場面が写っており、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
