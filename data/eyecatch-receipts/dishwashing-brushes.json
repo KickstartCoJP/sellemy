@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "efac7430f5937f0010b084c6320420646dea7bbe217ef76e2cf08e6a4d333dfd",
+  "generated_at": "2026-12-19T16:07:06.862891+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "60277eee56561eb2f2160bc84827f4caa1be2a525625e2bbfc47b577e1599274",
+  "member_binding_revision": 166,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4c517e29917755a289e22b75507d0a0689cab92422913e7d4babea5cc9ad08f6",
+  "public_asset": {
+    "bytes": 127608,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "60277eee56561eb2f2160bc84827f4caa1be2a525625e2bbfc47b577e1599274",
+    "public_sha256": "255c8b9de9ca91271bbcb654823e637e0aa4e3a6a0338e4d1bbd2e43436a3ce8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T00-27-05-01a28ee9-ee41-7773-b25a-f1d7b349f3fd.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T16:07:06.864255+00:00",
+  "summary": "家庭のシンクで長柄ブラシを使って水筒を洗う場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28ee9-ee41-7773-b25a-f1d7b349f3fd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 156476,
+    "input_tokens": 162509,
+    "output_tokens": 746,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 163255,
+    "uncached_input_tokens": 6033
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_kitchen_activity",
+  "visual_qa": {
+    "image_sha256": "60277eee56561eb2f2160bc84827f4caa1be2a525625e2bbfc47b577e1599274",
+    "model": "gpt-6-sol",
+    "reason": "シンクでボトル用ブラシを使っており、手指や道具に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

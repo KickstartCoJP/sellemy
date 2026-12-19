@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "efac7430f5937f0010b084c6320420646dea7bbe217ef76e2cf08e6a4d333dfd",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20371,
+    "member_binding_revision": 4,
+    "output_tokens": 1125,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 186,
+    "reused_product_qa": true,
+    "session_id": "01a28ecc-06af-7d52-9c00-10672534224b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4c517e29917755a289e22b75507d0a0689cab92422913e7d4babea5cc9ad08f6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "OXO オクソー ワンプッシュ パーム ブラシ 洗剤がで出てくる キッチンブラシ 鍋 フライパン洗い 食器洗い"
+          }
+        ],
+        "reason": "掲載資料に「ワンプッシュ パーム ブラシ」「鍋 フライパン洗い 食器洗い」とあり、食器洗い向けのパーム型ブラシとして紹介できる。レビュー数17760件も提示されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "MR.SIGA 長柄ボトルブラシ ブラック 水筒・ロンググラス・マグボトル洗浄 2本入り"
+          }
+        ],
+        "reason": "掲載資料に「長柄ボトルブラシ」「水筒・ロンググラス・マグボトル洗浄」とあり、細長い食器・容器を洗う用途で紹介できる。レビュー数11703件も提示されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scraper_handle",
+            "quote": "MR.SIGA バンブー キッチン ハンドルパームブラシ スクレーパー付き 2個入り"
+          }
+        ],
+        "reason": "掲載資料に「バンブー キッチン ハンドルパームブラシ スクレーパー付き」とあり、こびりつきに使う切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scraper_handle",
+            "quote": "MR.SIGA キッチンブラシ、鍋、フライパン、食器洗いに適用、スクレーパー付き、多机能長柄ブラシ（2個入り）"
+          }
+        ],
+        "reason": "掲載資料に「鍋、フライパン、食器洗いに適用、スクレーパー付き、多机能長柄ブラシ」とあり、指定された切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detergent_handle",
+            "quote": "ワンプッシュで洗剤を出せ、すべりにくく快適に握れるハンドル付きブラシ"
+          }
+        ],
+        "reason": "掲載資料に「洗剤が入る柄付きブラシ 12361700」「ワンプッシュで洗剤を出せ」とあり、柄に洗剤を入れるタイプとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "detergent_handle",
+            "quote": "ハンドル部分には、お好きな食器用洗剤（70ml）を入れることができます。"
+          }
+        ],
+        "reason": "掲載資料に「ワンプッシュキッチンブラシ（本体）」とあり、交換用ヘッドではなく本体と識別できる。「ハンドル部分には、お好きな食器用洗剤（70ml）を入れることができます」とあり、指定された切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "証拠のみの審査。6商品は、形状・用途・構造の記載からそれぞれ識別でき、指定された3つの紹介切り口に沿って紹介できる。p1とp5はパーム型と柄付き、p3とp4は竹製ハンドルとプラスチック製の長柄として区別でき、同一商品の色・セット数違いを示す証拠はない。記事が未提出のため、記事本文に関する判定はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
