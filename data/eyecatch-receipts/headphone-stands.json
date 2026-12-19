@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e4c085b76706b255b6b5b6f4516114887aa8e586eb137f3e0639d98a99e4a421",
+  "generated_at": "2026-12-19T23:47:45.075515+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7bc5841bc36ee15fa9edc1c441632777bec6ff46ac82f97b2aab9a6adcdc5a24",
+  "member_binding_revision": 169,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6c077180b85bf94260a7e2e2692026a2120b337a310f12823b3cb357419da163",
+  "public_asset": {
+    "bytes": 93046,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7bc5841bc36ee15fa9edc1c441632777bec6ff46ac82f97b2aab9a6adcdc5a24",
+    "public_sha256": "3185f3b67f79ab404ccfd361ddfd25c4b6eb417487b9e96d21b3f235cd2941cb",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T08-01-08-01a29089-a16b-7672-a7f3-a6799fa6a151.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T23:47:45.077715+00:00",
+  "summary": "デスクでヘッドホンをスタンドに掛ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29089-a16b-7672-a7f3-a6799fa6a151",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 61535,
+    "input_tokens": 67601,
+    "output_tokens": 741,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 68342,
+    "uncached_input_tokens": 6066
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "7bc5841bc36ee15fa9edc1c441632777bec6ff46ac82f97b2aab9a6adcdc5a24",
+    "model": "gpt-6-sol",
+    "reason": "卓上ヘッドホンスタンドにヘッドホンを置く場面で、手や製品に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
