@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4e6f3811e29245294eb1fd5ce89a32e96a601ed992ed16a6fd6111c5eac4b008",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21215,
+    "member_binding_revision": 4,
+    "output_tokens": 1054,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 94,
+    "reused_product_qa": true,
+    "session_id": "01a28dfc-f455-7b60-ac22-4eda3bce8621",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "feb8598e2df20dcd24c64ed0f87a838422f24394b902fa85ff54edd6b8fbd327",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "エレコム ワイヤレスマウス Bluetooth Slint M-TM10BBWH/EC 薄型 静音 4ボタン"
+          }
+        ],
+        "reason": "掲載タイトルでSlint M-TM10BBWH/ECのBluetoothマウスと識別できる。掲載情報には薄型・静音という紹介材料もある。p6とは型番と接続方式が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650MGR"
+          }
+        ],
+        "reason": "掲載タイトルでSignature M650MGRと識別できる。掲載情報の静音性とSmartWheelを用いて紹介できる。M550、M750とは掲載された機能が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_connection",
+            "quote": "Bluetoothまたはロジクール独自の「Logi Bolt」で接続 ※「Logi Bolt」はUSBを使ってのワイヤレス接続方式となり本製品にこのUSBは同梱されています。"
+          }
+        ],
+        "reason": "Signature M550MBKsと識別でき、掲載情報はBluetoothと付属Logi Bolt USBレシーバーの両接続を明示している。M650からサイドボタンを除いたモデルとも記され、単なる色違いではない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_connection",
+            "quote": "Bluetooth5.4&無線2.4GHzタイプ」「レシーバーは超小型タイプを採用し、マウス本体への収納も可能"
+          }
+        ],
+        "reason": "UGREENのBluetooth・2.4GHz対応マウスと識別できる。掲載情報にレシーバーを使わない接続と収納可能なレシーバーが記され、担当する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "device_switching",
+            "quote": "M750／標準モデルSignature M650の機能に加えて3台までの接続デバイスをボタンのみで切り替えられるEasy-switchとカーソル速度が調整可能なDPI切り替えスイッチを搭載したアップグレードモデル。"
+          }
+        ],
+        "reason": "Signature M750MGRと識別できる。掲載情報は3台までの接続先をボタンで切り替える機能を明示し、M650との機能差も示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "device_switching",
+            "quote": "USB無線2.4GHz×1、Bluetooth(R)接続×2の最大3台まで接続可能なマルチペアリング機能を搭載しています。"
+          }
+        ],
+        "reason": "Slint M-TM25MBMSABKと識別できる。掲載情報は最大3台への接続と接続先の切り替えを明示している。p1とは型番に加え、接続方式と充電方式が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠資料のみの審査。6商品はいずれもBluetoothマウスとして企画に適合し、型番または明示された機能から別商品として識別できる。各商品を割り当てられた切り口で紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
