@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e41b0e754d90c999175aa944deff1012c53c2130d213b93382b7a7d33c97365f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19535,
+    "member_binding_revision": 4,
+    "output_tokens": 1004,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 208,
+    "reused_product_qa": true,
+    "session_id": "01a282bb-e323-7991-84cf-da27c4c2ff12",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "78219454056616a78f7b6c4ec3d828bef8072191fa106a895d74ac3eae0a9f63",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「Laser Range Finder GLM40」と明記し、距離・面積などの測定モードを記載している。家庭で寸法を測る記事の定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はレーザー距離計と巻尺を組み合わせた商品と明記している。部屋の寸法測定に関係する候補であり、人気・定番の切り口に配置できる。掲載資料内で重量や精度の数値に食い違いがあるため、その数値を確定した仕様として扱う根拠はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "simple_room_measurement",
+            "quote": "Easy operation with just one button!"
+          }
+        ],
+        "reason": "掲載資料は「L-Measure BK 20」と識別し、ボタン一つで操作できると記載している。簡単な操作で部屋の寸法を測る切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "simple_room_measurement",
+            "quote": "Easily measure distance and area instantly with just one button Continuous measurement is also possible"
+          }
+        ],
+        "reason": "掲載資料は「EasyDistance 25」と識別し、ボタン一つで距離と面積を測れると記載している。簡単な操作で部屋の寸法を測る切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "measurement_records",
+            "quote": "Transfer of measurement results via Bluetooth"
+          }
+        ],
+        "reason": "掲載資料は「GLM50-27CG」と識別し、測定結果をBluetoothで転送できると記載している。結果を転送する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "measurement_records",
+            "quote": "【Convenient Features】Automatic memory count: 15, LCD backlight, soft rubber, measurement unit setting (cm/m)"
+          }
+        ],
+        "reason": "掲載資料は「GLM400」と識別し、15件の自動メモリー機能を記載している。測定結果を記録する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもレーザー距離計として識別でき、担当する紹介切り口に沿って個別に紹介できる。GLM40、EasyDistance 25、GLM50-27CG、GLM400は掲載資料上で異なる型番・系列として示され、同一本体の色や梱包だけを変えた重複を示す証拠はない。記事本文がないため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
