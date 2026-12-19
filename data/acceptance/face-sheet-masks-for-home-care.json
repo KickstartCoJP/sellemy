@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2c5838bbc010171ce5fd46eab5f1eae7cfd26a47bf93e93ac30d51c77963d795",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18840,
+    "member_binding_revision": 4,
+    "output_tokens": 1089,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 142,
+    "reused_product_qa": true,
+    "session_id": "01a28056-62bc-77c0-9374-81f4398afc01",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "aa6a42e045e8c60cf55e73fae68fef152ef6b245a88115c05f4fae14290b641e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "VTCOSMETICS Face Mask, Skin Care, Single Item (1.CICA Daily Soothing Mask)"
+          }
+        ],
+        "reason": "掲載名「1.CICA デイリースージングマスク」で顔用シートマスクと識別できる。掲載情報には評価4.4、レビュー17,316件があり、人気・定番の紹介に使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "WHITH White Liquid Face Whitening Pack, Quasi-Drug, Face Moisturizer"
+          }
+        ],
+        "reason": "掲載名「WHITH WHITE フィス ホワイト 医薬部外品 美白 パック 顔 保湿 30枚入」で顔用シートマスクと識別できる。掲載情報には評価4.4、レビュー2,318件があり、人気・定番の紹介に使える。効能の具体的な記述には別途、主張に見合う根拠が必要。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_pack",
+            "quote": "クリアターン KOSE CICA モイスト マスク フェイスパック 低刺激 敏感肌 大容量 40枚入 おまけ付 フェイスマスク 保湿"
+          }
+        ],
+        "reason": "掲載名「クリアターン KOSE CICA モイスト マスク」は顔用シートマスクを示し、「40枚入」が枚数の多いパックという切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_pack",
+            "quote": "内容量:50枚"
+          }
+        ],
+        "reason": "掲載名「進製作所 プレミアムフェイスマスク プラチナ」で顔用シートマスクと識別でき、商品資料の「内容量:50枚」が枚数の多いパックという切り口を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scent",
+            "quote": "Scent Fruity Floral"
+          }
+        ],
+        "reason": "掲載名「4.シカ コラーゲンマスク」でp1とは別の商品として識別できる。商品資料の香り表示が、このグループでの紹介を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scent",
+            "quote": "Scent Unscented"
+          }
+        ],
+        "reason": "掲載名「MDSKIN LABO CICAプレミアムケアマスク モイスチャライジング 30枚入」で顔用シートマスクと識別できる。商品資料の香り表示が、このグループでの紹介を支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも顔用シートマスクで、掲載名から別の商品として識別できる。p1とp5は同じブランドだが、掲載名はそれぞれ「CICA デイリースージングマスク」「シカ コラーゲンマスク」であり、同一商品の色・包装違いを示す根拠はない。大容量グループはp3の「40枚入」とp4の「50枚」、香りグループはp5の「Scent Fruity Floral」とp6の「Scent Unscented」で成立する。人気・定番グループのp1とp2にも掲載情報と評価件数があり、各商品を個別に紹介できる。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
