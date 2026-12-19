@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "08c5af98607e255922ae35d6ee3c1e3025385f636d8f100cff119bf1ab427172",
+  "generated_at": "2026-12-19T12:54:30.725810+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "aa3abafaf64a11666e3ef1bf68700a930010b966ea34468146cd238e055c9016",
+  "member_binding_revision": 163,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a81f50cc140bba11bd97adc6e7ab94ef5124fe8dc93a95ff43fa2a1868c7096b",
+  "public_asset": {
+    "bytes": 119442,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "aa3abafaf64a11666e3ef1bf68700a930010b966ea34468146cd238e055c9016",
+    "public_sha256": "3d2fa6bb0b37eaf0d628fb1f003ff2574d9e4544a8f530eb85fac1054fd7921b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T20-39-38-01a28e19-b252-7420-be67-86456eae829c.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 77,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T12:54:30.728374+00:00",
+  "summary": "外出先の休憩スペースで、電源につないだ電熱弁当箱に内容器を収める場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a28e5c-bb96-7300-a208-2c7d1cc84434",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 90889,
+    "input_tokens": 99222,
+    "output_tokens": 1515,
+    "reasoning_output_tokens": 182,
+    "total_tokens": 100737,
+    "uncached_input_tokens": 8333
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "aa3abafaf64a11666e3ef1bf68700a930010b966ea34468146cd238e055c9016",
+    "model": "gpt-6-sol",
+    "reason": "弁当容器を持つ手や電熱弁当箱に、明らかな形状の破綻は見られない。外出先で使用する記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
