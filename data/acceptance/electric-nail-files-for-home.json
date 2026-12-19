@@ -1,0 +1,112 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c615e87016de0af9b35d61b2beeee72b9286ef2fdb33b24daf7c5c6d1cbdce4d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22487,
+    "member_binding_revision": 4,
+    "output_tokens": 1158,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 228,
+    "reused_product_qa": true,
+    "session_id": "01a28465-8cca-7791-8862-2a9ed600f2a7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6583676b9497a9e171358b66bb50c67f5a3a5fada882d8f62b9e3280d070e63e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「HALMAI HMC320」「コードレス充電式」の電動ネイルドリルとあり、商品を識別できる。レビュー数4207件という提示データも「人気・定番」グループでの発見に役立つ。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「NAILGIRLS 電動ネイルマシン 11個のビット」とあり、電動ネイルマシンとして紹介できる。提示されたレビュー数は847件。p5の卓上式とは掲載上の構造が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_pen",
+            "quote": "【USB給電式・正逆回転対応】"
+          },
+          {
+            "axis_id": "usb_pen",
+            "quote": "市販の小型ネイルマシンより一回り小さく、スリムな形"
+          }
+        ],
+        "reason": "掲載情報に「ブランド VRLINA」「モデル名 ENA0527-7 Plus」とあり、商品を識別できる。掲載文の「USB給電式・正逆回転対応」とスリムな本体の説明が担当グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_pen",
+            "quote": "【USB給電式&持ち運びやすい】"
+          },
+          {
+            "axis_id": "usb_pen",
+            "quote": "ペン型デザインネイルマシンの本体"
+          }
+        ],
+        "reason": "掲載タイトルに「PEACECOLOR ネイルマシン」「7PCネイルビット付き」とあり、p3とは異なるブランドの商品として識別できる。掲載文にUSB給電式のペン型と明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate_control",
+            "quote": "【フットペダルつきで、足元でも操作可能な卓上式】"
+          }
+        ],
+        "reason": "掲載タイトルに「NAILGIRLS」「卓上式」とあり、掲載文はフットペダルによる操作を明記する。p2と同じブランドでも、USB式ペン型とは異なる構造の電動ネイルマシンとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "separate_control",
+            "quote": "【長時間駆動バッテリー】"
+          },
+          {
+            "axis_id": "separate_control",
+            "quote": "【虹色LED回転盤デザイン】"
+          }
+        ],
+        "reason": "掲載タイトルに「L'UGX ネイルマシン」とあり、掲載文の「長時間駆動バッテリー」「虹色LED回転盤デザイン」が充電式・操作部で選ぶグループに合う。耐久性や静音性などの宣伝上の性能値を推薦根拠には用いていない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも電動ネイルマシンで、掲載タイトルと商品情報から各紹介グループへの適合を確認できる。p2とp5は同じNAILGIRLS製だが、掲載情報はそれぞれ「USB給電」のペン型と「卓上式」「フットペダルつき」を示しており、同一本体の色・セット違いを示す根拠はない。記事未提出のため、本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

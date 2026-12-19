@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c615e87016de0af9b35d61b2beeee72b9286ef2fdb33b24daf7c5c6d1cbdce4d",
+  "generated_at": "2026-12-19T10:51:00.581724+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c0803c01c3f490f143f3de0e367ab89501d54118d23783cbd8e0de2f99f6dec7",
+  "member_binding_revision": 161,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6583676b9497a9e171358b66bb50c67f5a3a5fada882d8f62b9e3280d070e63e",
+  "public_asset": {
+    "bytes": 99342,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c0803c01c3f490f143f3de0e367ab89501d54118d23783cbd8e0de2f99f6dec7",
+    "public_sha256": "6394d7f3c8f69daeac439fd91d52d77be30d7f6caca6fea06a4740fa2a51e61e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 65.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T18-54-52-01a28db9-c5d5-7193-b297-0995a420be58.jsonl",
+      "used_percent": 35.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 65.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T10:51:00.584175+00:00",
+  "summary": "自宅の化粧台で電動ネイルマシンを使う前の場面。PNG形式、1536×1024、保存先を確認済み。",
+  "thread_id": "01a28db9-c5d5-7193-b297-0995a420be58",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 76892,
+    "input_tokens": 83079,
+    "output_tokens": 826,
+    "reasoning_output_tokens": 14,
+    "total_tokens": 83905,
+    "uncached_input_tokens": 6187
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined_vanity",
+  "visual_qa": {
+    "image_sha256": "c0803c01c3f490f143f3de0e367ab89501d54118d23783cbd8e0de2f99f6dec7",
+    "model": "gpt-6-sol",
+    "reason": "電動ネイルマシンで爪をケアする場面が写っており、手指や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
