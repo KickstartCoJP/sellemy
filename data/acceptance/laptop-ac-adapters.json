@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a99b47e6c60855a0f8c222e7ebc10ce390de0998f763bf5c4a878f45478bb98c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23144,
+    "member_binding_revision": 4,
+    "output_tokens": 1184,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 188,
+    "reused_product_qa": true,
+    "session_id": "01a287ea-81f8-7192-a42f-dbc30eada28a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7bf4410613b43771d401cdde556196286dd534b951e5402b46a7a36e803faa3f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Anker Nano II 65W ブラック - 最大65W出力の急速充電器（USB-C/Type-C×1）"
+          }
+        ],
+        "reason": "Anker Nano II 65Wという識別可能なUSB-C充電器。掲載情報にノートPC向けの用途と1ポート構成があり、人気・定番の切り口には提示された評価4.6、レビュー18,426件も使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "UGREEN Nexode 65W Rapid Charger, Max 65W Output, 2 USB-C and 1 USB-A"
+          }
+        ],
+        "reason": "UGREEN Nexode 65Wという識別可能な充電器。掲載情報にUSB-C 2口とUSB-A 1口の構成があり、人気・定番の切り口には提示された評価4.3、レビュー11,771件も使える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dc_plug_size",
+            "quote": "Connector Type 0.2*0.1 in, Blue 4.5*3.0mm"
+          }
+        ],
+        "reason": "UCANUUPブランドのHPノートPC向け丸型DCアダプター。掲載情報に青い先端の4.5×3.0mmプラグが明記され、寸法で選ぶ切り口に合う。HP純正品との断定や個別機種への適合保証はできない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dc_plug_size",
+            "quote": "【DC Plug】: 4.0*1.7mm black tip."
+          }
+        ],
+        "reason": "UCANUUPブランドのLenovoノートPC向け丸型DCアダプター。掲載情報に4.0×1.7mmの黒い先端が明記され、p3とは異なる寸法の製品として紹介できる。個別機種への適合保証はできない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_cable",
+            "quote": "Elecom EC-AC12565BK 65W Charger, Type-C Cable, 4.9 ft (1.5 m)"
+          },
+          {
+            "axis_id": "usb_c_cable",
+            "quote": "Included Components Cable"
+          }
+        ],
+        "reason": "エレコム EC-AC12565BK。掲載情報にUSB-Cポートと付属ケーブルがあり、ケーブル付属の切り口に合う。p6とは型番とケーブル構成が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_cable",
+            "quote": "Black EC-AC8665BK"
+          },
+          {
+            "axis_id": "usb_c_cable",
+            "quote": "With a USB cable integrated and a length of about 2 meters"
+          }
+        ],
+        "reason": "エレコム EC-AC8665BK。掲載情報に約2mのUSB-Cケーブル一体型とあり、ケーブル一体型の切り口に合う。p5とは型番とケーブル構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。6商品はいずれもノートPC向けの充電器またはACアダプターとして紹介できる。p3とp4は掲載情報上のDCプラグ寸法が異なり、p5とp6は型番とケーブル構成が異なる。各商品を割り当て済みの切り口で紹介するための事実がある。掲載情報だけでは個別PCとの適合や充電性能を広く保証できないため、記事で具体的に主張する場合は別途確認が必要。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
