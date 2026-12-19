@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "555dbe7873877fb313c21a8bcde7f97614bc125111abd6182a47b279ea5f7537",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19256,
+    "member_binding_revision": 4,
+    "output_tokens": 1065,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 205,
+    "reused_product_qa": true,
+    "session_id": "01a28e38-86c6-7150-bed0-cd37ae6c5719",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "52605007592923b925bf58c4aee641231045f0210b4e787f4c283edb728ae7de",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "デカラクサイズ アタック抗菌EX 部屋干し用 洗濯洗剤 液体"
+          }
+        ],
+        "reason": "掲載名「アタック抗菌EX 部屋干し用 洗濯洗剤 液体」とレビュー件数12611件から、人気・定番枠の液体洗剤として紹介できる。消臭性能の断定は掲載名だけでは裏付けられない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "トップ 【業務用 大容量】 クリアリキッド 抗菌 4kg 洗濯洗剤"
+          }
+        ],
+        "reason": "掲載名「トップ 【業務用 大容量】 クリアリキッド 抗菌 4kg 洗濯洗剤」とレビュー件数6146件から、人気・定番枠の別の液体洗剤として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gel_balls",
+            "quote": "アリエール ジェルボール【大容量】80個 部屋干し＆スポーツ"
+          }
+        ],
+        "reason": "掲載名がアリエールのジェルボール洗濯洗剤を示し、ジェルボールタイプに適合する。p1とはブランドと剤形が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gel_balls",
+            "quote": "ボールド ジェルボール 柔軟剤入り【大容量】100個 プレミアムブロッサムの香り 洗濯洗剤"
+          }
+        ],
+        "reason": "掲載名がボールドの柔軟剤入りジェルボール洗濯洗剤を示し、ジェルボールタイプに適合する。p3とはブランドと商品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unscented",
+            "quote": "【大容量】カネヨ石鹸 抗菌・無香料 衣料用洗剤 液体 業務用 5kg コック付き"
+          }
+        ],
+        "reason": "掲載名と商品情報がカネヨ石鹸の無香料の液体衣料用洗剤を示し、無香料タイプに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unscented",
+            "quote": "商品の形状 粉末\n香り 無香料"
+          }
+        ],
+        "reason": "商品情報に「商品の形状 粉末」「香り 無香料」とあり、無香料タイプに適合する。p5とはブランドと剤形が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は洗濯洗剤として識別でき、各2商品が指定された3つの紹介切り口に合う。商品掲載情報は各商品の形状や香りなど、簡潔な紹介に必要な事実を示している。p1とp3も掲載名とブランドが異なり、同一商品とする根拠はない。記事は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
