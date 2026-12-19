@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6ab2a4e6ff274ddb4d1654ba93a46b00bc153b7aff660d5c8d52694ef531139c",
+  "generated_at": "2026-12-19T16:50:38.160379+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a6126a96992d454641be5e3eb88fa3eb38b23dfd77eb2f61bc90d33d115acddf",
+  "member_binding_revision": 167,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f4a179ab18f4548ebab35660555ff621f92f505c3a20bbb467210d124705d50e",
+  "public_asset": {
+    "bytes": 99802,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a6126a96992d454641be5e3eb88fa3eb38b23dfd77eb2f61bc90d33d115acddf",
+    "public_sha256": "be8e8bc358ff27de00f8f900cd17025b6cab1824379b8ebe0c237b7037fcf244",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 60.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T01-08-16-01a28f0f-a332-7ba3-8ad7-feb866c8cbdd.jsonl",
+      "used_percent": 40.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 60.0,
+    "roll": 20,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T16:50:38.161415+00:00",
+  "summary": "洗面台でBBクリームの容器を確認し、洗顔を準備する一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a28f0f-a332-7ba3-8ad7-feb866c8cbdd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 161265,
+    "input_tokens": 165541,
+    "output_tokens": 816,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 166357,
+    "uncached_input_tokens": 4276
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial evening skincare",
+  "visual_qa": {
+    "image_sha256": "a6126a96992d454641be5e3eb88fa3eb38b23dfd77eb2f61bc90d33d115acddf",
+    "model": "gpt-6-sol",
+    "reason": "洗面台で女性がチューブを手に取る様子が写っており、手指や物の形に明らかな破綻はなく、BBクリームの使用・洗い落としに関する記事内容とも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
