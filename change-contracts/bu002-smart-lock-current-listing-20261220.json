@@ -1,0 +1,30 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "既刊スマートロック記事の掲載商品表記の訂正",
+  "instruction": "同一掲載でSESAME 5からSESAME 6に変わった表示を、記事・商品一覧で一致させる。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://www.sellemy.jp/article/gadget/smart-locks-6-picks.html",
+    "https://www.amazon.co.jp/dp/B0CJCG4Q4J",
+    "https://jp.candyhouse.co/products/sesame5"
+  ],
+  "allowed_paths": [
+    "article/gadget/smart-locks-6-picks.html",
+    "articles.html",
+    "change-contracts/bu002-smart-lock-current-listing-20261220.json",
+    "data/evidence/smart-locks-6-picks.json",
+    "data/payloads/smart-locks-6-picks.json",
+    "json/articles.json",
+    "json/products.json",
+    "products.html",
+    "tests/test_smart_lock_current_listing_20261220.py"
+  ],
+  "preserved_rules": [
+    "公開URL・ASIN・Amazonリンク・画像・他記事は不変",
+    "既存承認を転用せず正式レビュー後にのみ反映。"
+  ],
+  "acceptance_tests": [
+    "tests/test_smart_lock_current_listing_20261220.py"
+  ]
+}
