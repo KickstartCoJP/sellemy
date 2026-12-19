@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b73bd2104fb27c36d2021c1ad2aa2aa1de1f5f8fdcee8644f1b07c1461d8e651",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20066,
+    "member_binding_revision": 4,
+    "output_tokens": 1062,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 179,
+    "reused_product_qa": true,
+    "session_id": "01a282fa-f1b2-7892-9b63-59003fc3b987",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7c454ffc33c2d2f3bb95ea1b42e4bf84e03251f71421535de9b3a0380c9d1fa9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ピジョン 薬用ベビーパウダー ブルー缶 150g [医薬部外品]"
+          }
+        ],
+        "reason": "掲載タイトルでピジョンの薬用ベビーパウダーと識別できる。レビュー2954件の定番候補として紹介可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ベビーベビーパウダー(プレスド) 50g 【医薬部外品】"
+          }
+        ],
+        "reason": "掲載情報でShiseidoのプレスドタイプのベビーパウダーと識別できる。レビュー1739件の定番候補として紹介可能。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "deodorant",
+            "quote": "【医薬部外品】 デオナチュレ さらさらデオドラントパウダー 1個 ボディ用 制汗パウダー 制汗剤 デオドラント 汗対策 殺菌 防臭 ゼラニウムの香り"
+          }
+        ],
+        "reason": "掲載タイトルでデオナチュレのボディ用制汗パウダーと識別でき、汗やにおいのケアという切り口に合う。持続時間などの宣伝文句は推薦の根拠に含めない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "deodorant",
+            "quote": "ウィル クレンズ 薬用 デオドラント ボディパウダー 【 パウダーでサラサラ 】 手汗対策 制汗剤 脇汗 わきのにおい防止 ワキガ 1本"
+          }
+        ],
+        "reason": "掲載タイトルでウィル クレンズの薬用デオドラントボディパウダーと識別でき、担当する切り口に合う。掲載文には粉末とスティックタイプの記述が混在するため、形状や塗り方を断定する根拠には使えない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scent",
+            "quote": "香り リラックスアロマ、ナチュラルカームの香り"
+          }
+        ],
+        "reason": "掲載タイトルでジョンソンベビーのすやすやタイムナチュラルベビーパウダーと識別でき、掲載された香りを軸に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scent",
+            "quote": "ニールズヤード レメディーズ ラベンダー＆ティートリー ボディパウダー 75g タルクフリー"
+          }
+        ],
+        "reason": "掲載タイトルでニールズヤード レメディーズのボディパウダーと識別でき、ラベンダー＆ティートリーの香りを軸に紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "掲載情報から6商品をそれぞれ識別でき、同一商品の色・容量・包装違いと示す根拠はない。各商品は担当する紹介切り口に沿って紹介できる。記事本文がないため、記事に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
