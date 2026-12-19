@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e287793e28316f2e0e09bdf0a878b850874400d2f09e0b58b6d2c162d7d6b201",
+  "generated_at": "2026-12-19T12:51:43.295003+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a8b27eac577c60024d567d3fb6f11f6586d6635ef873009cafb46fabd4ed6b42",
+  "member_binding_revision": 162,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8703eab409be8c3ba8539b38835d560ab364720f4488dd1824f4ff03b9133b49",
+  "public_asset": {
+    "bytes": 146456,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a8b27eac577c60024d567d3fb6f11f6586d6635ef873009cafb46fabd4ed6b42",
+    "public_sha256": "c902e9479e743d6a7bf79e7745f3eeb023ad96c032fcc94f583c2c9753863fa0",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 64.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T20-39-38-01a28e19-b252-7420-be67-86456eae829c.jsonl",
+      "used_percent": 36.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 64.0,
+    "roll": 98,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T12:51:43.296973+00:00",
+  "summary": "家庭のキッチンで電動ハンドミキサーのビーターを生地に入れて使う一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28e19-b252-7420-be67-86456eae829c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 153558,
+    "input_tokens": 159716,
+    "output_tokens": 812,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 160528,
+    "uncached_input_tokens": 6158
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home baking editorial",
+  "visual_qa": {
+    "image_sha256": "a8b27eac577c60024d567d3fb6f11f6586d6635ef873009cafb46fabd4ed6b42",
+    "model": "gpt-6-sol",
+    "reason": "電動ハンドミキサーで生地を混ぜる場面で、手や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
