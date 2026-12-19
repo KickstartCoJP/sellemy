@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a52ba587e896da095ce3d174fcf9f0a9a719d64e220db49b3b486685fbde033e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20582,
+    "member_binding_revision": 4,
+    "output_tokens": 1269,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 317,
+    "reused_product_qa": true,
+    "session_id": "01a283e4-f7cb-7382-9bd8-9fcf64cfa63a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e63e36a42aa32c460601d9b06f8a22154b26a6136506824d127f30daab7901be",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「カール事務器 ブックエンド 大 LB-55-E ダークグレー」で識別できるL型ブックエンド。掲載文には「机や棚の幅いっぱいに本や資料・情報誌などを並べることができるL型タイプ」とある。定番のブックエンドを探す読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「カール事務器 伸縮ブックエンド ブックスタンド 高さ20.5cm ブラック ALB-55-K」で識別できる。掲載文の「『アコーディオン』のように伸縮するブックエンド」はp1のL型とは異なる構造を示す。人気・定番グループ内で伸縮式の選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_width",
+            "quote": "ALIOBC 本立て自由に伸縮可能、幅は10~48cmまで調整できます。"
+          }
+        ],
+        "reason": "ALIOBCの伸縮式ブックエンド。掲載文に「幅は10~48cmまで調整できます」とあり、本の量に合わせて幅を変えられるグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_width",
+            "quote": "本品は最小10cmから最大50cmまで伸縮できる便利なデザイン。"
+          }
+        ],
+        "reason": "ZPOWの伸縮式ブックエンド。掲載文に「最小10cmから最大50cmまで伸縮できる」とあり、指定グループで紹介できる。p3とはブランドと掲載された寸法が異なり、同一品を示す積極的な根拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wooden_bookends",
+            "quote": "Muso Wood 本立て 木製ほんたて ブックエンド ブックスタンド 18x12x10.8cm (ウォールナット １ペア)"
+          }
+        ],
+        "reason": "Muso Woodの木製ブックエンド。掲載名に「木製ほんたて」、掲載文に「L字型」の鉄製ベースとあり、p6の三角形の本立てとは構造が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wooden_bookends",
+            "quote": "美しいアカシアの木の本立、ユニークな木目"
+          },
+          {
+            "axis_id": "wooden_bookends",
+            "quote": "この本立ては三角形のデザイン"
+          }
+        ],
+        "reason": "Muso Woodのアカシア材を用いた木製ブックエンド。掲載文の「この本立ては三角形のデザイン」はp5のL字型ベースとの構造上の違いを示す。重い本を支える性能までは、この掲載文だけで確証としない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしの根拠情報審査。6商品はいずれも家庭用ブックエンドとして紹介でき、指定された各グループに適合する。p1とp2はL型と伸縮式、p5とp6はL字型ベースと三角形の構造という違いが資料に示されている。実際の安定性など、掲載文の宣伝的な性能表現は立証済みとして扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
