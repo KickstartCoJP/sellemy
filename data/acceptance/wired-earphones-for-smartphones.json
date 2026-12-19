@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5c19ef53cbe3abcb1107fbfe25245425ef7ab2082a142f6cfe16f1b834b5f4a6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21305,
+    "member_binding_revision": 4,
+    "output_tokens": 1067,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 206,
+    "reused_product_qa": true,
+    "session_id": "01a28f91-5c68-7e31-a7d8-b3a5b772a912",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "31a5eab5834a4b24f9d6b90cf1a14f4eeeadd1ce1f9bcdb0c0d6f78f9c350536",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「final(ファイナル) E500 BLACK」。商品説明に3.5mmのTRSプラグとマイク非搭載が明記されており、音声再生用の有線イヤホンとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はAntoolの有線イヤホンと示し、「ケーブルにはリモコンとマイクを搭載」「3.5mmヘッドホン＋マイクの４極端子」と記載する。p1とはブランドと機能が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c",
+            "quote": "Galaxy TYPE-C EARPHONES (Sound by AKG) ｜ブラック｜USB-C有線イヤホン｜Samsung純正 国内正規品｜ EO-IC100BBEGKR"
+          }
+        ],
+        "reason": "掲載名に「Galaxy TYPE-C EARPHONES」「USB-C有線イヤホン」「EO-IC100BBEGKR」とあり、USB Type-Cグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c",
+            "quote": "操作性：タイプC対応、リモコン操作で使い勝手の良いイヤホン"
+          }
+        ],
+        "reason": "掲載名にソニー「IER-EX15C」と「Type-C」「有線」があり、商品説明も「タイプC対応」と記載する。p3とは別ブランド・別型番の商品。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_point_five_mm_mic",
+            "quote": "【最新改良2.0】有線イヤホン 3.5mmジャック オープンイヤー イヤホン 有線 ヘッドホン 耳掛け マイク付き タイプC変換アダプター&収納ポーチ"
+          }
+        ],
+        "reason": "掲載名に「3.5mmジャック」「オープンイヤー」「マイク付き」とあり、担当グループに適合する。Type-C変換アダプターは付属品で、比較対象はイヤホン本体。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_point_five_mm_mic",
+            "quote": "【2026改良型】イヤホン 有線 マイク付き HIFI音質 3.5mmジャック リモコン付き 騒音低減 通話対応 カナル型 イヤフォン（ピンク）"
+          }
+        ],
+        "reason": "掲載名に「3.5mmジャック」「マイク付き」「カナル型」とあり、担当グループに適合する。p5のオープンイヤー型とは形状とブランドが異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも有線イヤホンで、掲載情報から各商品の識別と担当グループへの適合を確認できる。異なる商品の重複を示す証拠はなく、それぞれ接続端子や形状など、読者に紹介できる事実がある。記事は未提出のため、本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
