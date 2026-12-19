@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "98eb9ce9df385e6ee502bccc6bbff672c57f523657e215be4aebc24ab5ec699d",
+  "generated_at": "2026-12-19T09:53:44.314054+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "454652455875bd717a965e8f85b75b04c63c8a5c75b045249e6fdc370846306d",
+  "member_binding_revision": 160,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ce9691d1cb6c43f81f5bf0d9ea2845edbbbceeddadd65838e30abeb1de95fec0",
+  "public_asset": {
+    "bytes": 84986,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "454652455875bd717a965e8f85b75b04c63c8a5c75b045249e6fdc370846306d",
+    "public_sha256": "a7aa3ef7930570259f37d43601b94aaa6729c4ad857e180b0bd15cfd847382e9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 65.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T17-34-12-01a28849-92dd-7770-92f3-0f294562adae.jsonl",
+      "used_percent": 35.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 65.0,
+    "roll": 53,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T09:53:44.315314+00:00",
+  "summary": "帰宅後にボディシートで腕を拭く生活場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28849-92dd-7770-92f3-0f294562adae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 163790,
+    "input_tokens": 169978,
+    "output_tokens": 739,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 170717,
+    "uncached_input_tokens": 6188
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "everyday_beauty_editorial",
+  "visual_qa": {
+    "image_sha256": "454652455875bd717a965e8f85b75b04c63c8a5c75b045249e6fdc370846306d",
+    "model": "gpt-6-sol",
+    "reason": "腕をボディシートで拭く場面が記事の内容に合っており、手足や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
