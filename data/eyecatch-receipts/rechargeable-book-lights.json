@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "497dbd7d813737a80be126b2201152bf598463d11cb4a2780969fc31448589f9",
+  "generated_at": "2026-12-19T14:14:02.863738+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d8cf277c2f1a5967482b05c0b9a14a64b1d4eff00c2ce9ac0d8903cb93c48447",
+  "member_binding_revision": 164,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "451320a161a9403ba6606ae4c6839c033117d5c64883eb02d3eb0a276f2c5c3c",
+  "public_asset": {
+    "bytes": 108034,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d8cf277c2f1a5967482b05c0b9a14a64b1d4eff00c2ce9ac0d8903cb93c48447",
+    "public_sha256": "dc1c92470fa2da944bfcb5f8eecfca80faa31c294a934240d09e46172dea72b0",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T22-51-19-01a28e92-3f7b-76e0-a819-1415c8b32585.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T14:14:02.864782+00:00",
+  "summary": "One rechargeable book light illuminates an open book beside a travel bag and charging cable. Verified PNG at 1536x1024.",
+  "thread_id": "01a28e92-3f7b-76e0-a819-1415c8b32585",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 86252,
+    "input_tokens": 90546,
+    "output_tokens": 737,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 91283,
+    "uncached_input_tokens": 4294
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "travel reading editorial",
+  "visual_qa": {
+    "image_sha256": "d8cf277c2f1a5967482b05c0b9a14a64b1d4eff00c2ce9ac0d8903cb93c48447",
+    "model": "gpt-6-sol",
+    "reason": "手とブックライトの形状に明らかな破綻はなく、持ち歩ける充電式ブックライトという記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
