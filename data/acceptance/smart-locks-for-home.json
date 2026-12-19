@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "62228baa9662bf76d0ec3751c404a646fbd0d6659ce241ab6dcfaef9161363e8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24280,
+    "member_binding_revision": 4,
+    "output_tokens": 1338,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 179,
+    "reused_product_qa": true,
+    "session_id": "01a2879e-4ec4-7110-b924-2b8167756f57",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d0d1081958b6a6b295553f30704d9f3493b5964371f3f63d1b3875e68cb2c88e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はSmart Lock本体とキーパッドのセットを示し、玄関で暗証番号などを使いたい読者に紹介できる。出典：https://www.amazon.co.jp/dp/B0B1ZJJPGH「スマートロックとキーパッドを設置すれば」「スマホで解錠、パスワードで解錠、カードキーで解錠」。人気順位はこの資料から断定しない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Lock Liteと指紋認証パッドのセットとして識別でき、p1のSmart Lockとは本体名が異なる。出典：https://www.amazon.co.jp/dp/B0D3QT5RP2「SwitchBot スマートロック Lite 指紋認証パッド 暗証番号」。指紋や暗証番号を使う選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fingerprint_passcode",
+            "quote": "指紋認証・カードリーダー・暗証番号、3つの開錠方法が使用可能。"
+          }
+        ],
+        "reason": "セサミ6とセサミタッチ2Proのセットで、指紋・暗証番号による解錠という切り口に合う。出典：https://www.amazon.co.jp/dp/B0CJCG4Q4J「セサミ6+セサミタッチ2Pro スマートロック」「指紋認証・カードリーダー・暗証番号、3つの開錠方法が使用可能」。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fingerprint_passcode",
+            "quote": "SwitchBot スマートロック プロ 指紋認証パッド 暗証番号"
+          }
+        ],
+        "reason": "Lock Proと指紋認証パッドのセットとして識別でき、指紋・暗証番号の切り口に合う。出典：https://www.amazon.co.jp/dp/B0DSPXV3M3「SwitchBot スマートロック プロ 指紋認証パッド 暗証番号」。p2のLite、p5のUltraとは本体系列名が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hands_free_unlock",
+            "quote": "SwitchBot スマートロック Ultra 顔認証パッド 指紋認証"
+          }
+        ],
+        "reason": "Lock Ultraと顔認証パッドのセットとして識別でき、手を使わない顔認証解錠に関心がある読者へ紹介できる。出典：https://www.amazon.co.jp/dp/B0DTKK3W58「SwitchBot スマートロック Ultra 顔認証パッド」「荷物で手が塞がっている時や、雨水や汗などで指が濡れている時にも便利」。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hands_free_unlock",
+            "quote": "ポケットにスマートフォンが入っているだけで、ドアに近づくと自動的にカギを解錠します。"
+          }
+        ],
+        "reason": "Qrio Lock本体で、スマートフォンを携帯してドアに近づく解錠方法が切り口に合う。出典：https://www.amazon.co.jp/dp/B09HRKNGCN「Qrio Lockは、ドアのサムターンに取り付けることにより、スマートフォンでカギの解錠/施錠を行うことができるデバイスです」「ポケットにスマートフォンが入っているだけで、ドアに近づくと自動的にカギを解錠します」。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも後付けスマートロックを含む商品で、掲載タイトルからSmart Lock、Lock Lite、セサミ6、Lock Pro、Lock Ultra、Qrio Lockという異なる本体・系列を識別できる。指紋・暗証番号のセットと、顔認証またはスマートフォン接近によるハンズフリー解錠の切り口も、各商品の掲載情報に対応する。色やセット内容だけによる重複を示す積極的な根拠はない。人気・定番の配置は人気順位や性能上の優位を証明するものとしては扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
