@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7bbcb788412874a5c45439e726e9cbf19acf112fa82306330e60ae522baa06a9",
+  "generated_at": "2026-12-19T15:14:30.998233+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "84dcd717d5ef3fb817ad91bb1c21b04521cf6b57a437ce9b1d436c20dd0928ae",
+  "member_binding_revision": 165,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9b9f50e6603cc160c20ed339dd3b5dbadfa35642c0da376ae9fe131ad4ffea3a",
+  "public_asset": {
+    "bytes": 95022,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "84dcd717d5ef3fb817ad91bb1c21b04521cf6b57a437ce9b1d436c20dd0928ae",
+    "public_sha256": "8d593d9ce7bf14f366ec82964621e85cd5120afd3cf10fbd7b1843a95404beab",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T00-07-00-01a28ed7-8382-7af2-b5ec-33fb33d05510.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 0,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T15:14:30.999307+00:00",
+  "summary": "普段のメイクの仕上げに顔へミストを吹きかける一場面。保存済みPNGの寸法は1536×1024。",
+  "thread_id": "01a28ed7-8382-7af2-b5ec-33fb33d05510",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 103337,
+    "input_tokens": 109773,
+    "output_tokens": 954,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 110727,
+    "uncached_input_tokens": 6436
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty vanity portrait",
+  "visual_qa": {
+    "image_sha256": "84dcd717d5ef3fb817ad91bb1c21b04521cf6b57a437ce9b1d436c20dd0928ae",
+    "model": "gpt-6-sol",
+    "reason": "女性が顔にミストを吹きかけており、手指や腕に明らかな異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
