@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "876f35b0952e4f1f33f4ab19f39c7335f5fb5b1c91dcb3b02ecf130f8ca3a17d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21445,
+    "member_binding_revision": 4,
+    "output_tokens": 1164,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 209,
+    "reused_product_qa": true,
+    "session_id": "01a28324-7710-7f02-a3d5-a88c70dee93c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a2fbdde87ccee278a50b84949acf86d492f19be9ac452c3880c2df92acb31622",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「VOICE (ヴォイス) 電動ドライバー RAQUL (ラクル)」から商品を識別できる。電動・手動兼用という記載があり、家庭用電動ドライバーとして紹介できる。人気・定番の切り口には、提示された評価4.2・レビュー5766件が対応する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「ベッセル(VESSEL)」「電ドラボールプラス 220USB-P1」から識別できる。掲載情報には「3つの回転・トルクモードを搭載」とあり、用途に応じた紹介が可能。人気・定番の切り口には、提示された評価4.4・レビュー3600件が対応する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "electric_and_manual",
+            "quote": "ネジ締め作業範囲:小ネジM3(電動時)、小ネジM6(手締め時)"
+          }
+        ],
+        "reason": "掲載タイトルの「パナソニック(Panasonic)」「EZ7412S-B」から識別できる。掲載情報が電動時と手締め時の作業範囲を分けて示しており、担当する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "electric_and_manual",
+            "quote": "アイリスオーヤマ ボールグリップドライバー 3.6V ホワイト 電動ドライバー ペン型 小型 手動兼用 ビット1本付 充電ケーブル付 JMD8BG-W"
+          }
+        ],
+        "reason": "掲載タイトルの「アイリスオーヤマ」「JMD8BG-W」から識別でき、「手動兼用」と明記されている。電動と手締めを使い分ける切り口で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bit_sets",
+            "quote": "マグネット式の一体型収納ケースででビットの取り出しもスムーズ。中に、長い5本＋短い15本の計20本ビット"
+          }
+        ],
+        "reason": "掲載タイトルの「Fanttik S2 Pro」から識別できる。掲載情報に収納ケースと計20本のビットが明記され、担当する切り口で紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bit_sets",
+            "quote": "Xiaomi 電動ドライバー 充電式ドライバーセット コードレス トルク5Nm 大容量 12本ビット Type-C充電 LEDライト 家具の組み立て Mijia 収納ケース付き"
+          }
+        ],
+        "reason": "掲載タイトルの「Xiaomi」「Mijia」から電動ドライバーセットとして識別できる。同タイトルに12本のビットと収納ケースが明記され、担当する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6件はいずれも家庭向け電動ドライバーとして識別でき、ブランド・商品系列または型番が異なる。各商品の掲載情報は割り当てられた紹介切り口への適合と、簡潔で事実に基づく紹介を支える。重複や商品カテゴリの不一致を示す証拠はない。記事本文がないため、記事に関する項目は評価対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
