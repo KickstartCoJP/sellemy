@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6ab2a4e6ff274ddb4d1654ba93a46b00bc153b7aff660d5c8d52694ef531139c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19474,
+    "member_binding_revision": 4,
+    "output_tokens": 1060,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 234,
+    "reused_product_qa": true,
+    "session_id": "01a28eef-0a21-7e50-afc3-aecf4e2a6d4c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f4a179ab18f4548ebab35660555ff621f92f505c3a20bbb467210d124705d50e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「ミシャ BBクリーム UV No21 SPF42 PA+++ 50ml」で商品を識別できる。レビュー件数12282件が記録されており、人気・定番の紹介枠で扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「NULL BBクリーム メンズ 青ひげ ニキビ跡 毛穴 日焼け止め SPF30 PA++ オークル」で商品を識別できる。レビュー件数6391件が記録されており、人気・定番の紹介枠で扱える。カバー性能の宣伝文句を実証結果とは扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uv_label",
+            "quote": "カラー：02 ライトベージュ　/　SPF50＋ PA++++"
+          }
+        ],
+        "reason": "掲載タイトルに「エアリーステイ BB ティント UV 02 ライトベージュ」と「SPF50+/PA++++」があり、商品と担当グループへの適合を確認できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "uv_label",
+            "quote": "ナチュラルカラー。SPF50＋、PA++++"
+          }
+        ],
+        "reason": "掲載タイトルに「オバジC デイセラムBB ナチュラル」と「SPF50+・PA++++」があり、商品と担当グループへの適合を確認できる。スキンケア効果の実証はこの判断に用いていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "soap_removal",
+            "quote": "洗い流し:石鹸で落ちる"
+          }
+        ],
+        "reason": "掲載タイトル「UVイデア XL プロテクション BB01 BBクリーム」で商品を識別でき、掲載情報に石けんで落ちる旨の表示がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "soap_removal",
+            "quote": "石鹸で落とせる※ハイカバー美容液BBクリーム。 ※単品使用の場合"
+          }
+        ],
+        "reason": "掲載タイトル「セザンヌ ミネラルカバーＢＢクリームN 10 明るいオークル系」で商品を識別できる。石けんで落とせる表示には単品使用時という条件が付く。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6商品は掲載タイトルからそれぞれ異なるBBクリームとして識別でき、担当する紹介グループにも適合する。人気・定番の2商品にはレビュー件数の記録があり、残る4商品にはグループへの所属を示す掲載文がある。性能や効能に関する宣伝文句を実証済みの事実として扱う必要はない。記事は未提出のため、記事本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
