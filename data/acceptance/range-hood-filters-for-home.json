@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b2a0b4469eb1bc7c1fb3b966ae65da6b8451455021c0667a76b2fd8b72ad15fa",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19359,
+    "member_binding_revision": 4,
+    "output_tokens": 1165,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 278,
+    "reused_product_qa": true,
+    "session_id": "01a2882c-a6b2-7242-a0e5-dbf1063e6e0b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "87a65c4a78a8d4b9a656fece73762c2610c0094522fcf59423287560500ca6de",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は東洋アルミのS3074を整流板付きレンジフード用の貼り付け型フィルターと示す。型番と構造から他の選定品と識別でき、定番の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は東洋アルミの型番2712を60cm幅用フィルターと示し、3枚入りと記載する。p1のS3074とは型番と対象形状が異なり、定番の切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cut_to_length",
+            "quote": "With perforations at 15 cm intervals, it is a hand-cut type that can be easily cut by hand!"
+          }
+        ],
+        "reason": "掲載資料は三菱アルミニウムの型番AFH、46cm×1.8mのフィルターと示す。15cm間隔のミシン目で手切りできるとの記載があり、長さを調整する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cut_to_length",
+            "quote": "Alphamic Range Hood Filter, Perforated Roll Type, White, 10m with Cuts Every 15cm"
+          }
+        ],
+        "reason": "掲載資料はAlphamicの10mロール型レンジフードフィルターと示す。15cmごとの切れ目があり、長さを調整する切り口に合う。p3とはブランドと掲載された長さが異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shallow_hood",
+            "quote": "Toyo Aluminum 2515 Shallow Range Hood Cover"
+          }
+        ],
+        "reason": "掲載資料は東洋アルミの型番2515を浅型レンジフード用カバーと示し、アルミ枠と難燃性不織布フィルターの構成を記載する。浅型向けの切り口に合い、同ブランドのp1・p2とも識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shallow_hood",
+            "quote": "For deep and boot-style range hoods, please separately use the 'Half Cover Filter' designed for deep models"
+          }
+        ],
+        "reason": "掲載資料はビーワンショップの型番fullcover-filterを整流板・浅型レンジフード向けフィルターと示す。浅型向けの切り口に合う。取付用マグネットについては本文の注意書きと付属品欄に食い違いがあり、その点を確定した商品説明には使えない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はレンジフード用フィルターとして識別でき、各紹介切り口への所属と個別の紹介に必要な事実がある。明白な重複や対象外商品は確認されない。p6の取付用マグネットに関する掲載情報には食い違いがあるため、取付方法を記事で具体的に述べる際は追加確認が必要。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
