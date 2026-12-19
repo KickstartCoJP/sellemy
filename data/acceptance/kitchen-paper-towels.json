@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1f9f4da10f536c289fa8ee2c30da29e0e85428ae4cfd21d2f2a8fc7184f8996f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19031,
+    "member_binding_revision": 4,
+    "output_tokens": 1010,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 162,
+    "reused_product_qa": true,
+    "session_id": "01a29081-b279-7831-bd7d-193021354368",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "54d0c84ac088a43546f9c5ba24b5ee75f5c600be1825a15cbcbe994e739a87d2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "キッチンペーパー 洗って使えるペーパータオル 70カット 6ロール 無地 洗える スコッティ"
+          }
+        ],
+        "reason": "スコッティの洗って使えるペーパータオル。掲載情報に「繰り返し洗って使えるペーパータオル」とあり、定番商品を探す読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "KIRKLAND カークランド シグネチャー ロールタオル(ペーパータオル) 2枚重ね 160カット12ロール"
+          }
+        ],
+        "reason": "KIRKLANDのロールタオル。掲載タイトルに「2枚重ね 160カット12ロール」とあり、p1とは異なるブランドと商品である。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cooking_roll",
+            "quote": "シェフ キッチンペーパー たっぷり吸収M ホワイト 100枚×2ロール"
+          }
+        ],
+        "reason": "花王プロシリーズのロール型クッキングペーパー。掲載情報に「水・油・ドリップをたっぷり吸収する不繊維タイプのクッキングペーパー」とあり、調理用途で紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cooking_roll",
+            "quote": "エリエール キッチンペーパー 超吸収 キッチンタオル 100カット×16ロール"
+          }
+        ],
+        "reason": "エリエールのロール型キッチンタオル。掲載タイトルに「100カット×16ロール」とあり、調理に使うロール型の選択肢として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "easy_access_packs",
+            "quote": "吊り下げても・置いても使える2WAY仕様"
+          }
+        ],
+        "reason": "アイリスプラザのパック型キッチンペーパー。掲載情報が吊り下げと置き使用の両方を明示しており、置き方を選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "easy_access_packs",
+            "quote": "濡れた手でも一枚づつ片手でとれるポップアップタイプ"
+          }
+        ],
+        "reason": "マスコー製紙のSOFIA TACH pure。掲載情報が片手で取り出せるポップアップタイプと明示しており、取り出し方を選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は掲載タイトルと取得済みの商品情報からそれぞれ識別でき、キッチンペーパーというテーマと割り当てられた紹介切り口に合う。各商品を事実に基づいて個別に紹介できる。記事本文は未提出のため、本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
