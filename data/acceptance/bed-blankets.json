@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "782eb5a648e14942d6880ee4bc1812ff8f8f7700223c12dc387a24af408e6ed8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22967,
+    "member_binding_revision": 4,
+    "output_tokens": 1134,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 205,
+    "reused_product_qa": true,
+    "session_id": "01a29019-8469-7683-abe3-a491623832e2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d02b2926f2249fb0c6ee01f5329484bb053442336b0933700efa899a64a0052e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Bedsure 毛布 シングル ブランケット フランネル 洗える ワイドサイズ【定番より+10cmワイド】150×200cm グレー"
+          }
+        ],
+        "reason": "Bedsureの150×200cmのフランネル毛布。掲載タイトルに「毛布 シングル」「洗える」とあり、定番品を探す読者にサイズと手入れの観点から紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Hansleep 毛布 シングル 茶色 ブランケット 無地 通気 柔らかく肌触り 洗える 静電防止 (140x200,ブラウン)"
+          }
+        ],
+        "reason": "Hansleepの140×200cmの毛布。掲載タイトルに洗えることと静電防止が記され、日常使いの選択肢として紹介できる。p1とはブランドも掲載された寸法も異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "layered_blankets",
+            "quote": "当社定番の2枚合わせマイヤー毛布"
+          }
+        ],
+        "reason": "昭和西川の2枚合わせ・衿付きマイヤー毛布。掲載タイトルと説明が構造を明示しており、重ねた生地の毛布を探す用途に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "layered_blankets",
+            "quote": "上層と下層はなめらかな肌触りのフランネル毛布で、その間にシンサレート綿と吸湿発熱中綿を挟んでいる。"
+          }
+        ],
+        "reason": "Matdecoの2枚合わせで中綿を挟む毛布。構造の説明があり、p3とはブランドと掲載された構造上の特徴が異なる。保温性能の宣伝文句を実証値として扱う必要はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_surface_fabrics",
+            "quote": "表地：ラビットファー調、裏地：フランネル"
+          }
+        ],
+        "reason": "クモリの毛布。商品情報に表地がラビットファー調、裏地がフランネルと明記され、表裏の生地を切り口に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_surface_fabrics",
+            "quote": "【素材】表地：なめらかなフランネル生地。裏地：柔らかいシープ調ボア生地。"
+          }
+        ],
+        "reason": "Housecoverの毛布。商品情報に表地がフランネル、裏地がシープ調ボアと明記され、同じ紹介グループに適合する。p5とはブランドと掲載された生地の組み合わせが異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6件はいずれも毛布で、掲載タイトルと商品説明から各紹介グループへの適合が確認できる。異なるブランド・構造・生地の記載があり、同一本体の色違いや数量違いと断定できる組み合わせはない。各商品を個別に紹介できる情報がある。記事は未提出のため、記事に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
