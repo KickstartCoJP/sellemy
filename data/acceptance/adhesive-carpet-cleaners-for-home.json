@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4fb3d1c045d690f9713234598f6df8163b14bf51ec579f2451840243fc8b8465",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20102,
+    "member_binding_revision": 4,
+    "output_tokens": 1023,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 137,
+    "reused_product_qa": true,
+    "session_id": "01a2860f-f92c-7c42-ad1a-d74d47ee09c5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "65a40ec02ff72f95df85b0cc75838a62b87e5b8854dd309fd10c081a5e110960",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載説明に「粘着クリーナー1個と交換の詰め替え5個」とあり、本体を含むセットと識別できる。「家具、衣類、カーペットの毛やホコリを取り除くことができる」と記載され、家庭用カーペット掃除というテーマにも合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「本体 ロング」「フローリング・カーペット対応」「C4822」とあり、対象カテゴリと商品の識別を確認できる。収納トレイ付きのロング型として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "case_storage",
+            "quote": "ポケットタイプの収納ケースで気づいたときにサッとおそうじできる"
+          }
+        ],
+        "reason": "掲載タイトルに「本体 スタンダードSC コンパクト」「カーペット対応」「C4606」とあり、収納ケースについても説明がある。掲載説明の「床などの平滑面には使わないでください」は記事制作時に守るべき使用制限である。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "case_storage",
+            "quote": "収納時に便利な自立式です。カバーの両側から収納できます。"
+          }
+        ],
+        "reason": "掲載タイトルで無印良品のカーペットクリーナー 44831892と識別でき、説明にケースと収納方法が記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handheld",
+            "quote": "ニトムズ コロコロ カーペット用 強接着 本体 ハンディ ハイグレード SC 収納ケース付(全長29.5cm)"
+          }
+        ],
+        "reason": "掲載タイトルに「カーペット用」「本体 ハンディ」「C4315」とあり、手持ち型の本体として識別できる。掲載説明の「床などの平滑面には使わないでください」は記事制作時に守るべき使用制限である。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handheld",
+            "quote": "お子様でもにぎりやすいグリップ"
+          }
+        ],
+        "reason": "掲載タイトルに「レック アンパンマン カーペットクリーナー (Sサイズ) 本体」とあり、交換テープではなく対象の本体と識別できる。説明に握りやすいグリップが記載され、手持ちグループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のため根拠情報のみを審査した。6商品はいずれも粘着式の掃除用本体で、掲載タイトルと商品説明から各グループへの適合を確認できる。ニトムズの3商品は、ロング型 C4822、コンパクト型 C4606、ハンディ型 C4315として識別でき、同一本体の色・数量違いを示す根拠はない。各商品を個別に紹介できる事実があり、商品再選定を要する欠陥は認められない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
