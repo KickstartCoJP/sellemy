@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c56a9d5084e74a357d02a8445d038a1a43a5cf32734786d5bcc418674fddfc77",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19795,
+    "member_binding_revision": 4,
+    "output_tokens": 1110,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 203,
+    "reused_product_qa": true,
+    "session_id": "01a28150-d23b-78c3-8877-3ff09842f3ae",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "475782d71b7213f0bca236cb261387309b419cf928ecb470c1a2b25770bad5e4",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「シンガー(SINGER) 電動ミシン Amity SN20A, ホワイト」から電動ミシンと型番を識別できる。掲載情報には本体寸法、重量、付属品もある。人気・定番の枠で紹介可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「SINGER (シンガー) SINGER シンガー 電動ミシン フットコントローラー標準装備 SN773K 黒」と掲載本文の「品番・型番：SN773K」から識別できる。p1とは型番が異なり、人気・定番の枠で紹介可能。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "speed_adjustment",
+            "quote": "ミシン 初心者向け 電動ミシン 12種類の縫い目 返し縫い機能 2way給電 スピード調整可能"
+          }
+        ],
+        "reason": "掲載タイトルは初心者向け電動ミシンであることと「スピード調整可能」を明記している。型番は確認できないが、掲載された商品と割当先の用途は識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "speed_adjustment",
+            "quote": "下糸ラクスルー、自動針穴糸通し、LEDライト、ボタンホール、無段階スピード調節、返しぬいレバー"
+          }
+        ],
+        "reason": "掲載タイトル「シンガー SINGER 電動ミシン Dorothy SN-1BK」から型番を識別でき、掲載本文には速度調整の記載がある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "installation_space",
+            "quote": "商品の寸法 15奥行き x 38.5幅 x 28.2高さ cm"
+          }
+        ],
+        "reason": "掲載タイトル「JANOME ジャノメ 電動ミシン 『両手が使えるフットコントローラータイプ』 PJ-100 赤」から商品を識別でき、設置場所を考えるための本体寸法が掲載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "installation_space",
+            "quote": "サイズ：幅401×高さ301×奥行き182mm"
+          }
+        ],
+        "reason": "掲載タイトル「HZL-290-S JUKI（ジューキ）電動ミシン」と本文の「型番：HZL-290-S」から商品を識別でき、設置場所を考えるための本体寸法が掲載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用電動ミシンとして識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。Singerの3商品は掲載情報上の型番がそれぞれAmity SN20A、SN773K、Dorothy SN-1BKであり、同一本体の色・包装違いとする積極的な根拠はない。速度調整と本体寸法の切り口には、各商品の掲載情報に直接の記載がある。記事本文は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c56a9d5084e74a357d02a8445d038a1a43a5cf32734786d5bcc418674fddfc77",
+  "generated_at": "2026-12-19T14:27:26.398141+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2f7f9c0bc01fea76f9f05b88d28e5bc51eb6b2540a8805cc0e1f51d6acf50cbe",
+  "member_binding_revision": 164,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "475782d71b7213f0bca236cb261387309b419cf928ecb470c1a2b25770bad5e4",
+  "public_asset": {
+    "bytes": 177086,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2f7f9c0bc01fea76f9f05b88d28e5bc51eb6b2540a8805cc0e1f51d6acf50cbe",
+    "public_sha256": "24d5b5ab9f79ba3952334a4a560af82fd293673bf9fa619a2870dd7e87f1472c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T22-51-19-01a28e92-3f7b-76e0-a819-1415c8b32585.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 76,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T14:27:26.400060+00:00",
+  "summary": "A sewing machine on a compact desk with fabric space and a foot controller below. Verified PNG at 1536x1024.",
+  "thread_id": "01a28e92-3f7b-76e0-a819-1415c8b32585",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 125121,
+    "input_tokens": 129446,
+    "output_tokens": 765,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 130211,
+    "uncached_input_tokens": 4325
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home workspace",
+  "visual_qa": {
+    "image_sha256": "2f7f9c0bc01fea76f9f05b88d28e5bc51eb6b2540a8805cc0e1f51d6acf50cbe",
+    "model": "gpt-6-sol",
+    "reason": "狭い作業机で家庭用ミシンを使う場面が写っており、手足やミシンに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
