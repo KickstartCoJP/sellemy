@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0fceaa63846c5333d95a7ee5957f8ab4b9efec21da54ae3f4e568368d7338850",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19600,
+    "member_binding_revision": 4,
+    "output_tokens": 1150,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 125,
+    "reused_product_qa": true,
+    "session_id": "01a28e09-ad68-7503-ab89-248860a51615",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5c28a9a991639e7ee957ac470b19228e1709b205bc6d7c136c0494e6c85f45bc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "OXO オクソー お風呂 掃除 グラウト ブラシ オレンジ 目地 隙間 タイル 握りやすい"
+          }
+        ],
+        "reason": "商品掲載文に「お風呂 掃除 グラウト ブラシ」「目地 隙間 タイル」とあり、浴室の目地を掃除するブラシとして紹介できる。評価4.6、レビュー6067件という supplied data も定番枠の判断材料になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ご家庭のお掃除に使える目地磨きブラシセットです。"
+          }
+        ],
+        "reason": "掲載文は「V字型グラウトエッジブラシ1本、深層清掃ブラシ1本、細部清掃用ブラシ…1本」と明記し、目地掃除に使う3本セットとして識別できる。評価4.5、レビュー1830件という supplied data も定番枠の判断材料になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "abrasive_grout",
+            "quote": "レック(LEC) 激落ち 黒カビくん お風呂の 目地 研磨ブラシ (研磨材入ブラシ&ソフトブラシ) S00116"
+          }
+        ],
+        "reason": "「お風呂の 目地 研磨ブラシ (研磨材入ブラシ&ソフトブラシ) S00116」と明記され、研磨材入りブラシの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "abrasive_grout",
+            "quote": "子ブラシは研磨剤入りの斜めカットで目地の掃除に適しています。"
+          }
+        ],
+        "reason": "掲載文に「親ブラシ＋はずせる子ブラシ」と「子ブラシは研磨剤入りの斜めカットで目地の掃除に適しています」とあり、p3とは構造が異なる浴室用ブラシとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_grout",
+            "quote": "スリムなヘッド幅で、溝や狭いすき間もお掃除できます。"
+          }
+        ],
+        "reason": "「浴室スミズミブラシ」「タイル目地」と記載され、掲載文も「スリムなヘッド幅で、溝や狭いすき間もお掃除できます」と説明している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_grout",
+            "quote": "目地、排水口、蛇口周り、お風呂のドア、すきまの汚れに使用できる、すきまにフィットする形状。"
+          }
+        ],
+        "reason": "「3M お風呂掃除 ブラシ 隙間…B-511J」と識別でき、掲載文に目地や浴室のドア周りの隙間への使用が明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも浴室の目地や隙間の掃除に使えるブラシとして識別でき、割り当てられた紹介切り口にも合う。p3は「研磨材入ブラシ&ソフトブラシ」の目地ブラシ、p4は「親ブラシ＋はずせる子ブラシ」の3WAYブラシで、同一商品の色・包装違いを示す証拠はない。商品ごとの紹介に使える事実があり、商品選定を妨げる重複や用途違いは確認されない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
