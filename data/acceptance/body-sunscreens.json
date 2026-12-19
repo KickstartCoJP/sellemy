@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "61bed07d9ffb6c840755e4e151ac744f40ade6e5199833062e147ef84f96634e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19965,
+    "member_binding_revision": 4,
+    "output_tokens": 1374,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 301,
+    "reused_product_qa": true,
+    "session_id": "01a28e9e-37b5-7960-9f3b-d6ee7accdd20",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6f284c2ff8876a07645a65cad6b0bdbfb4d570acf2e515bab5927afc1ada64d3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「NIVEA ニベアサン プロテクトウォータージェル SPF50/PA+++ ポンプ 140g」と本文の「日やけ止め(顔・からだ用)」から、体に使う日焼け止めとして識別できる。提示された評価件数は3746件で、人気・定番の切り口に沿って紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「スキンアクア(SKIN AQUA) 50+ スーパーモイスチャージェル ポンプ 140g」と本文の「全身にのばしやすいジェルタイプ」から、対象商品として識別できる。提示された評価件数は3245件で、人気・定番の切り口に沿って紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_capacity",
+            "quote": "大容量ポンプタイプ 250ｇ"
+          }
+        ],
+        "reason": "掲載タイトル「by Amazon 日焼け止めジェル 250g (SPF50+/PA++++/ウォータープルーフ/大容量ポンプ)」と本文の「大容量ポンプタイプ 250ｇ」「顔からだ用」から、大容量の体用日焼け止めとして紹介できる。掲載情報には別名称の商品が発送される可能性も記されているため、記事で商品名を断定する際はその記載との整合に注意を要するが、対象外商品や重複が実証されたわけではない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_capacity",
+            "quote": "紫外線予報 さらさらUVジェルF 日焼け止め ジェル 酸化亜鉛フリー SPF45 PA+++ 体・顔用 大容量 260g"
+          }
+        ],
+        "reason": "掲載タイトル「紫外線予報 さらさらUVジェルF 日焼け止め ジェル 酸化亜鉛フリー SPF45 PA+++ 体・顔用 大容量 260g」と本文の「顔・体用」から対象商品として識別できる。260gという容量が担当する切り口を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_resistant",
+            "quote": "顔・からだ用 ウォータープルーフ ANESSA"
+          }
+        ],
+        "reason": "掲載タイトル「アネッサ 日焼け止め パーフェクトUV スキンケアミルク NA 60mL SPF50+ PA++++ 顔・からだ用 ウォータープルーフ ANESSA」から、体にも使える独立した日焼け止めとして識別でき、担当する切り口に合う。掲載文の強い効果表現を性能の実証として扱う必要はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_resistant",
+            "quote": "ミノンUVマイルドミルクは汗・水につよく、全身に使えるウォータープルーフ。"
+          }
+        ],
+        "reason": "掲載タイトル「ミノンUVマイルドミルク 本体 80mL 日焼け止め」と本文の「汗・水につよく、全身に使えるウォータープルーフ」から、体に使う独立した日焼け止めとして識別でき、担当する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は商品名と掲載情報からそれぞれ識別でき、いずれも体用の日焼け止めとして企画と割り当て先の切り口に適合する。明白な重複や対象外の商品はない。人気・定番の2商品には提示された評価件数、大容量の2商品には容量、汗や水を想定した2商品には耐水性の記載がある。記事は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
