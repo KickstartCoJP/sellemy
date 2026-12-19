@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2f3fb10f0f713d4aa7c00f50a29601327eb32db8b6424c7f48191e5ce1e00b9e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20470,
+    "member_binding_revision": 4,
+    "output_tokens": 1449,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 418,
+    "reused_product_qa": true,
+    "session_id": "01a28e2b-5ceb-7831-a58c-0b5ea48b6453",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c7a954f4c360fda089f74089f6352e4e144dca2021c096e405c8c812e17db862",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "おすすめ度 4.3 5つ星のうち4.3 (2,039)"
+          }
+        ],
+        "reason": "Amazon掲載情報には「Vacplus 強力乾燥剤」「吊り下げ型」とあり、衣類収納の湿気対策に使う除湿パックとして紹介できる。掲載情報の「クローゼットや厨房などに掛けるだけ」という記述も用途を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "おすすめ度 4.3 5つ星のうち4.3 (889)"
+          }
+        ],
+        "reason": "Amazon掲載情報には「Vacplus 除湿剤 活性炭入り除湿パック」「吊り下げ型 クローゼット・下駄箱・部屋用」とあり、p1とは活性炭入りの選択肢として区別できる。消臭性能の程度までは、この資料だけで断定しない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "closet_sheets",
+            "quote": "除湿剤 シートタイプ クローゼット用 2枚入×2個 衣類 吊り下げ"
+          }
+        ],
+        "reason": "Amazon掲載情報に「ドライペット」「シートタイプ クローゼット用 2枚入×2個」と明記され、クローゼット用シート型の除湿剤として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "closet_sheets",
+            "quote": "クローゼット用 2シート 除湿剤 無香 消臭 湿気取り"
+          }
+        ],
+        "reason": "Amazon掲載情報に「ドライ&ドライUP クローゼット用 2シート」「無香」「吊り下げ」とあり、無香のクローゼット用シートとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented_sheets",
+            "quote": "クローゼット・洋服タンス用 金木犀の香り 4シート入"
+          },
+          {
+            "axis_id": "scented_sheets",
+            "quote": "商品の形状 吊り下げ式ペーパー"
+          }
+        ],
+        "reason": "Amazon掲載情報に「クローゼット・洋服タンス用 金木犀の香り 4シート入」と「商品の形状 吊り下げ式ペーパー」があり、香り付きの吊り下げ型として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented_sheets",
+            "quote": "クローゼット・洋服ダンス用 紫陽花の香り アジサイ 除湿剤 消臭 湿気取り"
+          },
+          {
+            "axis_id": "scented_sheets",
+            "quote": "【香り】紫陽花の香り 【内容量】4シート"
+          }
+        ],
+        "reason": "Amazon掲載情報に「クローゼット・洋服ダンス用 紫陽花の香り」と「商品の形状 シート」があり、香り付きの収納用除湿シートとして紹介できる。p5とは香りの選択肢が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしのEvidence審査。6商品はいずれも衣類収納まわりの除湿剤で、各紹介切り口に2商品ずつ適合する。p1とp2は活性炭入りという機能上の違い、p4と香り付きのp5・p6は香りの有無という違いがある。p5とp6は香りの選択肢として紹介でき、同一本体の色・包装・数量だけを変えた重複を示す積極的な根拠はない。各商品の基本的な紹介には検証済みの商品掲載情報がある。記事本文に関する項目は未評価のためfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
