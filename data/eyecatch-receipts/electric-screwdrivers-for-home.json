@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "876f35b0952e4f1f33f4ab19f39c7335f5fb5b1c91dcb3b02ecf130f8ca3a17d",
+  "generated_at": "2026-12-19T15:29:16.987466+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e45dc1a73ee780d3a76f838bb4c2c0a7d82dfbe8bea0c75440f624139073e2fd",
+  "member_binding_revision": 166,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a2fbdde87ccee278a50b84949acf86d492f19be9ac452c3880c2df92acb31622",
+  "public_asset": {
+    "bytes": 138740,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e45dc1a73ee780d3a76f838bb4c2c0a7d82dfbe8bea0c75440f624139073e2fd",
+    "public_sha256": "4b2b49d12727dc1d0db00134fa4076aa4817dc3afa5d9c397f14ed0391babe01",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T00-07-00-01a28ed7-8382-7af2-b5ec-33fb33d05510.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 53,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T15:29:16.988808+00:00",
+  "summary": "家庭で棚を組み立てる場面。電動ドライバーとビット、手締め用ドライバーを描いた1536x1024 PNG。",
+  "thread_id": "01a28ee9-ee41-7773-b25a-f1d7b349f3fd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 128086,
+    "input_tokens": 136437,
+    "output_tokens": 1727,
+    "reasoning_output_tokens": 193,
+    "total_tokens": 138164,
+    "uncached_input_tokens": 8351
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "e45dc1a73ee780d3a76f838bb4c2c0a7d82dfbe8bea0c75440f624139073e2fd",
+    "model": "gpt-6-sol",
+    "reason": "電動ドライバーで木製家具を組み立てる場面が写っており、手指や道具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
