@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e41b0e754d90c999175aa944deff1012c53c2130d213b93382b7a7d33c97365f",
+  "generated_at": "2026-12-19T09:51:48.753906+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ddfaa19cc034e7b326185139ba59b92a61109615a9a5bc809934aef73c29ab84",
+  "member_binding_revision": 160,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "78219454056616a78f7b6c4ec3d828bef8072191fa106a895d74ac3eae0a9f63",
+  "public_asset": {
+    "bytes": 124184,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ddfaa19cc034e7b326185139ba59b92a61109615a9a5bc809934aef73c29ab84",
+    "public_sha256": "f7d52c1edb57572ed3d3376d32e6fbcd0917332bd2debd83d711830dd86365e3",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 66.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/18/rollout-2026-12-18T17-34-12-01a28849-92dd-7770-92f3-0f294562adae.jsonl",
+      "used_percent": 34.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 66.0,
+    "roll": 19,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T09:51:48.755150+00:00",
+  "summary": "室内でレーザー距離計を壁に向ける場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28849-92dd-7770-92f3-0f294562adae",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 99815,
+    "input_tokens": 151397,
+    "output_tokens": 718,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 152115,
+    "uncached_input_tokens": 51582
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "room_measurement_editorial",
+  "visual_qa": {
+    "image_sha256": "ddfaa19cc034e7b326185139ba59b92a61109615a9a5bc809934aef73c29ab84",
+    "model": "gpt-6-sol",
+    "reason": "手の形や部屋の形状に明らかな破綻はなく、レーザー距離計で部屋を測る場面が記事の内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
