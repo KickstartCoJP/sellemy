@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "25e0a22bef3a408657826cabc8d3c99ed956dd5a6ed6e7638e2f9bcd5a42ac5d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20433,
+    "member_binding_revision": 4,
+    "output_tokens": 1516,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 478,
+    "reused_product_qa": true,
+    "session_id": "01a28e3c-bf20-7141-9b13-216db855cc47",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8b260ecfe83317552450fc556cbaca3ca66f820f857408a8f36314ed7572e20a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「蛇口に引っ掛けて使うシンクキャディー」「スポンジやブラシを収納」とあり、用途が明確。人気・定番グループへの配置も、提示された評価件数で説明できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「スポンジホルダーとソープディスペンサーが一体化」とあり、洗剤を置く機能とともに紹介できる。提示された評価件数は人気・定番グループの根拠になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "faucet_hanging",
+            "quote": "蛇口にかける スポンジホルダー ブラック 約W6×D14.5×H12.5cm タワー tower スポンジ置き キッチン収納 4389"
+          }
+        ],
+        "reason": "掲載タイトルでタワー4389の蛇口に掛けるスポンジホルダーと識別できる。掲載情報には蛇口やシンクの対応寸法もある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "faucet_hanging",
+            "quote": "蛇口にかける スポンジホルダー 3連 ホワイト 約W12.5×D16.5×H13.5cm プレート Plate スポンジ置き キッチン収納 4399"
+          }
+        ],
+        "reason": "掲載タイトルでプレート4399の3連型と識別でき、p3とは収納構造と型番が異なる。蛇口に掛ける用途も明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "countertop_drain",
+            "quote": "山崎実業 タワー（tower） 水が流れるスポンジ＆ボトルホルダー 5016 ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルで水が流れるスポンジ＆ボトルホルダー5016と識別でき、掲載情報には平らな設置場所の条件もある。排水先をシンクと断定する記述は提示資料にはないため、その点は未確認。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "countertop_drain",
+            "quote": "濡れたアイテムを置くと、水は傾斜したトレーに沿ってシンクへ流れます。"
+          }
+        ],
+        "reason": "掲載タイトルでKitsureの自動排水型スポンジラックと識別できる。掲載情報は傾斜トレーからシンクへ水を流す構造を説明しているが、排水性能や耐久性の宣伝文句は検証済みの性能として扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもスポンジホルダーとして識別でき、担当グループに沿って紹介できる。p3はタワー4389、p4はプレート4399の3連型で、色だけが違う同一商品とは認められない。記事本文は未提出のため、文章に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
