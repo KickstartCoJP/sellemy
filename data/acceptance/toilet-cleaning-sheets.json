@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c8fc89d08ef00e5ddc6fed1310618724b3a488133abaaef990e7634b0775f442",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19261,
+    "member_binding_revision": 4,
+    "output_tokens": 966,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 117,
+    "reused_product_qa": true,
+    "session_id": "01a28f5a-b3f4-7f71-9b63-8eb8e2fc8322",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "46d7ac18f8db63f500d01252aa604227d65da94b6321fa37c1e2cfb44b417886",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「クイックル 【まとめ買い】 トイレ つめかえ用 ジャンボパック ミント」がトイレ用シートの詰め替え品を示す。取得済み情報には香りと推奨使用場所がある。p4の「トイレクイックルストロング」とは系列名が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「エリエール キレキラ ! トイレクリーナー」が商品系列を示す。取得済み情報にはシトラスミントの香りとトイレ掃除への用途があり、p5の「ミチガエル」と区別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "toilet_seat_area",
+            "quote": "これ１枚で便器・便座・タンクから壁・床まで"
+          }
+        ],
+        "reason": "大一紙工のトイレクリーナーとして識別できる。取得済みの商品説明が便座を拭く用途を明示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "toilet_seat_area",
+            "quote": "便座裏のハネ汚れも一気にラク落ち!"
+          }
+        ],
+        "reason": "掲載タイトルの「トイレクイックルストロング」と便座裏への言及から、商品系列と担当する用途を識別できる。汚れ落ちの性能表現を検証済みの効果として扱わなくても紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "toilet_bowl",
+            "quote": "推奨使用場所 便器"
+          }
+        ],
+        "reason": "掲載タイトル「エリエール ミチガエル トイレクリーナー」が商品系列を示し、取得済み情報は便器を推奨使用場所としている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "toilet_bowl",
+            "quote": "推奨使用場所 便器"
+          }
+        ],
+        "reason": "掲載タイトル「レック(LEC) 激落ちくん 流せる 除菌99.9% トイレクリーナー」から商品を識別でき、取得済み情報は便器を推奨使用場所としている。除菌率を実証済みの効果として扱わなくても紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもトイレ掃除用シートで、掲載タイトルと取得済みの商品情報からそれぞれの系列を識別できる。p1とp4、p2とp5は同じブランドを含むが、各組の掲載タイトルは異なる商品系列を示しており、同一商品だと示す積極的な根拠はない。各商品は割り当てられた紹介切り口に沿って、確認済みの情報で簡潔に紹介できる。記事は未提出のため、記事本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
