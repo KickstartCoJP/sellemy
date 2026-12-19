@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a52ba587e896da095ce3d174fcf9f0a9a719d64e220db49b3b486685fbde033e",
+  "generated_at": "2026-12-19T13:25:36.830217+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4db8a799a62864adafe7071b914493ef07332f398d3f4a0742b398d84ed992bb",
+  "member_binding_revision": 163,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e63e36a42aa32c460601d9b06f8a22154b26a6136506824d127f30daab7901be",
+  "public_asset": {
+    "bytes": 129458,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4db8a799a62864adafe7071b914493ef07332f398d3f4a0742b398d84ed992bb",
+    "public_sha256": "4b8a596018cc11fe6c4e2877a8ec50946dd6d7717d175ff86ac10aa4806f74d2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T21-52-51-01a28e5c-bb96-7300-a208-2c7d1cc84434.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 97,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T13:25:36.831297+00:00",
+  "summary": "自宅の机で、高さの異なる本に木製ブックエンドを添える場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a28e5c-bb96-7300-a208-2c7d1cc84434",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 102538,
+    "input_tokens": 108665,
+    "output_tokens": 769,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 109434,
+    "uncached_input_tokens": 6127
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived_in_study",
+  "visual_qa": {
+    "image_sha256": "4db8a799a62864adafe7071b914493ef07332f398d3f4a0742b398d84ed992bb",
+    "model": "gpt-6-sol",
+    "reason": "A hand holds a wooden bookend beside books on a desk; no clear anatomical or geometric defect is visible.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
