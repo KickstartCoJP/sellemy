@@ -1,0 +1,380 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/household-rechargeable-batteries.html",
+  "category": "gadget",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "aa_capacity",
+      "keywords": [
+        "単3形で容量を重視する"
+      ],
+      "label": "単3形で容量を重視する"
+    },
+    {
+      "id": "lithium_charger_set",
+      "keywords": [
+        "専用充電器付きの1.5Vリチウム充電池"
+      ],
+      "label": "専用充電器付きの1.5Vリチウム充電池"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/household-rechargeable-batteries/household-rechargeable-batteries.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "06c4b2669664047ff8e5372c4c74e9239805b53b30b76413bd3ef58e174ac609",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 22567,
+      "member_binding_revision": 4,
+      "output_tokens": 1285,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 197,
+      "session_id": "01a28df7-4ad0-7e03-9f5f-a5b0e5842c0a",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "充電式単4型ニッケル水素電池8個（800mAh）。"
+            }
+          ],
+          "reason": "Amazon掲載情報でAmazonベーシックの単4形ニッケル水素充電池8本と識別できる。評価4.2、レビュー226190件という提供データも「人気・定番」の紹介に使える。掲載内で充電回数が食い違うため、その数値は根拠として使わない。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "4-pack of AA rechargeable NiMH batteries (2,000 mAh)"
+            }
+          ],
+          "reason": "Amazon掲載情報でAmazonベーシックの単3形ニッケル水素充電池4本、2000mAhと識別できる。評価4.1、レビュー168713件という提供データも「人気・定番」の紹介に使える。掲載内で充電回数が食い違うため、その数値は根拠として使わない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "aa_capacity",
+              "quote": "Amazon Basics 8個入り充電式単三ニッケル水素大容量電池、2400 mAh、1.2V、最大400回充電、プリチャージ済み"
+            }
+          ],
+          "reason": "Amazon掲載情報でAmazonベーシックの単3形ニッケル水素充電池8本、2400mAhと識別できる。p2の掲載容量2000mAhとは異なり、指定された容量重視のグループに合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "aa_capacity",
+              "quote": "本商品「エネループ プロ」は最小容量2,500mAh・約150回（現行JIS）／約500回（旧JIS）"
+            }
+          ],
+          "reason": "Amazon掲載情報でパナソニックの単3形エネループ プロ、型番BK-3HCD/4HAと識別できる。最小容量2500mAhの記載が容量重視のグループを支える。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "lithium_charger_set",
+              "quote": "imuto 充電式単3リチウム電池 × 4本、 imuto 充電式単4リチウム電池 × 4本、スマート充電ケース × 1台"
+            }
+          ],
+          "reason": "Amazon掲載情報でimutoの1.5Vリチウム充電池と専用充電ケースのセットと識別できる。単3形と単4形を各4本含む構成で、指定されたグループに合う。充電速度や寿命の宣伝表現は推薦根拠としない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "lithium_charger_set",
+              "quote": "8*sanpima単3形1.5V充電式リチウム電池、1*スマート充電ケース"
+            }
+          ],
+          "reason": "Amazon掲載情報でsanpimaの単3形1.5Vリチウム充電池8本と充電ケースのセットと識別できる。p5とはブランドと電池サイズの構成が異なり、指定されたグループに合う。掲載内で容量表記が食い違うため、その数値は推薦根拠としない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "記事本文のないEvidence-only審査。6商品はいずれも家庭用充電池という企画に適合し、指定された紹介グループで個別に紹介できる。p1とp2は単4形と単3形、p2とp3は掲載上の容量が2000mAhと2400mAhで異なる。肯定的な重複証拠はない。充電回数など掲載内で食い違う数値や、裏付けのない性能表現は記事の事実として採用しない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "Amazonベーシック 充電池 単4形 ニッケル水素電池 8本 800mAh 1.2V くり返し最大500回 充電済",
+      "asin": "B00CWNMXQW",
+      "brand": "Amazonベーシック(Amazon Basics)",
+      "candidate_price_observed_at": "2026-12-19T11:00:24.336840+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81vifLdg+UL._AC_UL320_.jpg",
+      "observed_price": 1132,
+      "product_id": "AMZ-B00CWNMXQW",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 226190,
+      "search_key": "Amazonベーシック(Amazon Basics) Amazonベーシック 充電池 単4形 ニ",
+      "selection_reason": "Amazonベーシック 充電池 単4形 ニッケル水素電池 8本 800mAh 1.2V くり返し最大500回 充電済",
+      "sources": [
+        {
+          "brand": "Amazonベーシック(Amazon Basics)",
+          "excerpt": "Amazonベーシック 充電池 単4形 ニッケル水素電池 8本 800mAh 1.2V くり返し最大500回 充電済\nこの商品について\n信頼の性能： 充電式単4型ニッケル水素電池8個（800mAh）。\n用途： デジタルカメラ、リモコン、おもちゃなどに適しています。\n長寿命： 電力損失を抑えながら、最高1,000回充電できます。\n低放電： 80%の容量を2年間維持します。\n使いやすく、収納が簡単： 開けやすいパッケージ。\nご注意： 同じ商品・新しい外観：発送されるバッテリーの外観は異なる場合があります。\nご注意： バッテリーへのダメージや、急速な放電を避けるために、充電式バッテリーと通常のバッテリー、充電残量が低～中のバッテリーとフル充電のバッテリー、新旧のバッテリー、mAh容量が異なるバッテリー、異なるブランドのバッテリーを混ぜて使うことはしないでください。 › もっと見る\n電池の個数 8 単4形 電池\nブランド Amazonベーシック(Amazon Basics)\n電池の種類 ニッケル水素\nバッテリー容量 800 不明な修飾子\n製品の推奨用途 found_in_image\nAmazonベーシック(Amazon Basics)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Amazonベーシック 充電池 単4形 ニッケル水素電池 8本 800mAh 1.2V くり返し最大500回 充電済",
+          "url": "https://www.amazon.co.jp/dp/B00CWNMXQW",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Amazonベーシック 充電池 単3形 ニッケル水素電池 4本 大容量バッテリー 2000mAh 1.2V くり返し最大500回 充電済",
+      "asin": "B00CWNMR5Y",
+      "brand": "Amazonベーシック(Amazon Basics)",
+      "candidate_price_observed_at": "2026-12-19T11:00:23.166882+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61Iarkew5GL._AC_UL320_.jpg",
+      "observed_price": 887,
+      "product_id": "AMZ-B00CWNMR5Y",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p2",
+      "review_count": 168713,
+      "search_key": "Amazonベーシック(Amazon Basics) Amazonベーシック 充電池 単3形 ニ",
+      "selection_reason": "Amazonベーシック 充電池 単3形 ニッケル水素電池 4本 大容量バッテリー 2000mAh 1.2V くり返し最大500回 充電済",
+      "sources": [
+        {
+          "brand": "Amazonベーシック(Amazon Basics)",
+          "excerpt": "Amazonベーシック 充電池 単3形 ニッケル水素電池 4本 大容量バッテリー 2000mAh 1.2V くり返し最大500回 充電済\nこの商品について\nRELIABLE PERFORMANCE: 4-pack of AA rechargeable NiMH batteries (2,000 mAh)\nDEVICE COMPATIBLE: Ideal for remote controls, flashlights, clocks, and more\nLONG LASTING: Can be recharged up to 1000 times with minimal power loss\nLOW SELF DISCHARGE: Maintains 80% capacity for 2 years\nEASY USE & STORAGE: Has a shelf-life up to 5 years for everyday or emergency use; arrives pre-charged and ready to use\nNOTE: To avoid damage or undesired rapid discharge of the batteries, DO NOT MIX: non-rechargeable with rechargeable batteries; fully-charged with mid- to low-charged batteries; new with old batteries; different mAh capacities; different brands. › もっと見る\n電池の個数 4 単3形 電池\nブランド Amazonベーシック(Amazon Basics)\n電池の種類 ニッケル水素\nバッテリー容量 2000 不明な修飾子\n製品の推奨用途 found_in_image\nAmazonベーシック(Amazon Basics)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Amazonベーシック 充電池 単3形 ニッケル水素電池 4本 大容量バッテリー 2000mAh 1.2V くり返し最大500回 充電済",
+          "url": "https://www.amazon.co.jp/dp/B00CWNMR5Y",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Amazon Basics 8個入り充電式単三ニッケル水素大容量電池、2400 mAh、1.2V、最大400回充電、プリチャージ済み",
+      "asin": "B00HZV9WTM",
+      "brand": "Amazonベーシック(Amazon Basics)",
+      "candidate_price_observed_at": "2026-12-19T11:00:23.166882+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "aa_capacity",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61XRiMZ9oNL._AC_UL320_.jpg",
+      "observed_price": 1999,
+      "product_id": "AMZ-B00HZV9WTM",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 150041,
+      "search_key": "Amazonベーシック(Amazon Basics) Amazon Basics 8個入り充電式",
+      "selection_reason": "Amazon Basics 8個入り充電式単三ニッケル水素大容量電池、2400 mAh、1.2V、最大400回充電、プリチャージ済み",
+      "sources": [
+        {
+          "brand": "Amazonベーシック(Amazon Basics)",
+          "excerpt": "Amazon Basics 8個入り充電式単三ニッケル水素大容量電池、2400 mAh、1.2V、最大400回充電、プリチャージ済み\nこの商品について\n生産国: 中国\n一回の充電で長時間使える高容量タイプ\n1年後も80%の容量を維持(保管温度による)し、3年保存後でもすぐ使える。\n商品サイズ (高さ×奥行×幅): 1.45 x 1.45 x 5.05 cm (LxWxH)\n注:電池の損傷や望ましくない急激な放電を避けるため、次の組み合わせは避けてください: 充電式電池と充電式でない電池、完全に充電された電池と充電残量が中程度から低い電池、新しい電池と古い電池、mAh容量が異なる電池、異なるブランドの電池。\nニッケル水素電池のヒント:1.2Vニッケル水素電池との機器の互換性を確認してください。動作時間は、1.5Vアルカリ電池よりも短くなる場合があります。ニッケル水素電池は、IEC規格に準拠するため、アルカリ電池よりも若干大きいため、正しく装着されていることを確認してください。すべての電池を同時に交換し、特定の要件については、機器のマニュアルをご確認ください。\n充電器のヒント:過充電や充電不足を防ぐため、独立した充電チャンネルと電圧監視機能を備えたニッケル水素電池専用充電器のみを使用してください。タイマーのみの充電器は使用しないでください。また、他の種類の電池 (ニッケル亜鉛電池やリチウムイオン電池など) 用に設計された充電器は絶対に使用しないでください。損傷や液漏れを引き起こすおそれがあります。\n注: 電池の損傷や予期せぬ急激な放電を防ぐため、以下の組み合わせで併用しないでください。乾電池 (充電不可) と充電式電池、満充電の電池と残量の少ない電池、新しい電池と古い電池、容量 (mAh) の異なる電池、異なるブランドの電池。 › もっと見る\n電池の個数 8 単3形 電池\nブランド Amazonベーシック(Amazon Basics)\n電池の種類 ニッケル水素\nバッテリー容量 2400 不明な修飾子\n製品の推奨用途 時計\nAmazonベーシック(Amazon Basics)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Amazon Basics 8個入り充電式単三ニッケル水素大容量電池、2400 mAh、1.2V、最大400回充電、プリチャージ済み",
+          "url": "https://www.amazon.co.jp/dp/B00HZV9WTM",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "パナソニック(Panasonic) 【Amazon.co.jp限定】 パナソニック エネループ プロハイエンドモデル(大容量モデル) [最小容量2500mAh/くり返し回数150回] 単3形 充電池 4本パック eneloop pro BK-3HCD/4HA",
+      "asin": "B0BY8RM38Z",
+      "brand": "パナソニック(Panasonic)",
+      "candidate_price_observed_at": "2026-12-19T11:00:23.166882+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "aa_capacity",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61EW86Zo90L._AC_UL320_.jpg",
+      "observed_price": 2640,
+      "product_id": "AMZ-B0BY8RM38Z",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 1298,
+      "search_key": "パナソニック(Panasonic) パナソニック エネループ プロハイエンドモデル(大容量モデル",
+      "selection_reason": "パナソニック(Panasonic) 【Amazon.co.jp限定】 パナソニック エネループ プロハイエンドモデル(大容量モデル) [最小容量2500mAh/くり返し回数150回] 単3形 充電池 4本パック eneloop pro BK-3HCD/4HA",
+      "sources": [
+        {
+          "brand": "パナソニック(Panasonic)",
+          "excerpt": "パナソニック(Panasonic) 【Amazon.co.jp限定】 パナソニック エネループ プロハイエンドモデル(大容量モデル) [最小容量2500mAh/くり返し回数150回] 単3形 充電池 4本パック eneloop pro BK-3HCD/4HA\nこの商品について\n購入後すぐ使える充電済み出荷,充電式電池,最小容量2,500mAh,約150回くり返し使用,マイナス20℃～50℃対応,ストロボ,デジタルカメラ,アウトドア,単3\n用途：ストロボ・デジタルカメラ・ゲームコントローラー・ラジコンカー・携帯電話用電池式充電器・LEDライト・ペンライト・トランシーバーなど、消費電力の大きい機器に対応。さらに、動作温度範囲はマイナス20℃～プラス50℃と幅広く、スキー場や雪山での使用、屋外撮影時のストロボ・デジタルカメラの電源としても使えます。寒冷地や冬の屋外アクティビティはもちろん、安定した電圧で長時間使える設計により、撮影や業務など高い信頼性が求められる、失敗できないプロの仕事の現場にもおすすめです。\nくり返し使える：充電してくり返し使えるため、使い切り乾電池の購入・交換・廃棄の手間を減らせます。充電済みの状態で届くので、購入後すぐに使用可能。環境に配慮した紙パッケージを採用しています。\nハイパワー・大容量：最小容量2,500mAhのハイエンドモデル。ストロボ、デジタルカメラなど消費電力の大きい機器で、交換頻度を抑えながらしっかり使えます。動作温度範囲はマイナス20℃～プラス50℃です。\nシリーズで選べる：本商品「エネループ プロ」は最小容量2,500mAh・約150回（現行JIS）／約500回（旧JIS）（※1）。ストロボやデジタルカメラなど、大きなパワーが必要な機器に適しています。公称電圧1.2V。充電器（別売）と組み合わせてお使いください。\n※1：くり返し回数はJIS C8708 2019（7.5.1.4）およびJIS C8708 2013（7.5.1.3）の試験条件に基づく電池寿命の目安です。機器および使用条件により、実際の回数は異なります。\nエネループ プロ ハイエンド 大容量 単3形 充電池 ニッケル水素 4本 2,500mAh 防災 備蓄 ストック アウトドア eneloop rechargeable battery BK-3HCD/4HA › もっと見る\n電池の個数 4 単3形 電池(付属)\nブランド パナソニック(Panasonic)\n電池の種類 ニッケル水素\n製品の推奨用途 カメラ, カメラフラッシュ\nユニット数 4.0 本",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "パナソニック(Panasonic) 【Amazon.co.jp限定】 パナソニック エネループ プロハイエンドモデル(大容量モデル) [最小容量2500mAh/くり返し回数150回] 単3形 充電池 4本パック eneloop pro BK-3HCD/4HA",
+          "url": "https://www.amazon.co.jp/dp/B0BY8RM38Z",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "imuto 充電電池 単三充電池（3000mWh*4） 単四充電池（1300mWh*4） リチウム充電池 1.5V 急速充電 1600回循環使用可能",
+      "asin": "B0DZHN8XFH",
+      "brand": "imuto",
+      "candidate_price_observed_at": "2026-12-19T11:00:23.166882+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "lithium_charger_set",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/614gXKmmm5L._AC_UL320_.jpg",
+      "observed_price": 3280,
+      "product_id": "AMZ-B0DZHN8XFH",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p5",
+      "review_count": 1333,
+      "search_key": "imuto 充電電池 単三充電池（3000mWh*4） 単四充電池（1300",
+      "selection_reason": "[パッケージ内容] imuto 充電式単3リチウム電池 × 4本、 imuto 充電式単4リチウム電池 × 4本、スマート充電ケース × 1台、 Type-C to Type-C ケーブル × 1本、日本語取扱説明書 、1年間製品保証。充電ケースはType-Cポートを採用。ノートPC、車載充電器、モバイルバッテリー、ACアダプター（推奨：5V/2A。5V/1Aでは充電が遅くなります）など、多様な電源から柔軟に充電可能です。 › もっと見る",
+      "sources": [
+        {
+          "brand": "imuto",
+          "excerpt": "imuto 充電電池 単三充電池（3000mWh*4） 単四充電池（1300mWh*4） リチウム充電池 1.5V 急速充電 1600回循環使用可能\nこの商品について\n「1.5V高電圧出力 ・2.5時間急速充電」imutoの充電式単3/単4リチウム電池は、放電サイクル全体を通じて1.5V電圧を出力します。専用スマート充電ケースは急速充電に対応し、わずか2.5時間で8本の電池を満充電にします。各種安全保護機能を備えているため、充電中の安全性も安心です。\n「1600回以上の充電サイクル & 長寿命設計」imutoは先進的なリチウムイオン技術を採用。大容量の単3電池（3000mWh×4本）と単4電池（1300mWh×4本）は、合計1600回以上の充電が可能です。これは使い捨て乾電池約1800本分に相当し、長期的にご使用いただけます。自然放電が少なく、最大12年の長寿命設計。ビデオドアベル、防犯カメラ、狩猟カメラ、煙探知機、スマートロック、ソーラーライトなど、様々な機器に最適なエコで経済的な選択です。\n「充電 & 収納 一体化デザイン」最新の充電ケースは、急速充電機能に加え、1本から8本までの柔軟な充電に対応。各充電スロットは独立して動作するため、任意の本数を同時に充電でき、互いに影響を与えません。従来の充電器とは異なり、電池を保護する収納ケースとしても機能。電池の露出による損傷や汚れを防ぎ、効率と安全性を保ちます。LEDインジケーターにより、充電状況と本数が一目で確認でき、保管時も電池の紛失を防止します。\n「自動診断機能 & 多層安全保護」充電器は自動異常検出機能を搭載。入力電圧が規定範囲（4.5V-5.5V）を超えると充電を自動停止し、正常化後に再開します。過充電防止、過電流防止、短絡防止などの多層保護回路により、電池の寿命を延長し、安全を確保。LEDインジケーターは充電状態を視覚的に表示：点滅緑（充電中）、点灯緑（満充電）、赤（異常/電池不良）でお知らせします。\n[パッケージ内容] imuto 充電式単3リチウム電池 × 4本、 imuto 充電式単4リチウム電池 × 4本、スマート充電ケース × 1台、 Type-C to Type-C ケーブル × 1本、日本語取扱説明書 、1年間製品保証。充電ケースはType-Cポートを採用。ノートPC、車載充電器、モバイルバッテリー、ACアダプター（推奨：5V/2A。5V/1Aでは充電が遅くなります）など、多様な電源から柔軟に充電可能です。 › もっと見る\n電池の個数 4 単3形 電池\nブランド imuto\n電池の種類 リチウムイオン\nバッテリー容量 2000 ミリアンペア時間\n製品の推奨用途 ホームセキュリティ、アウトドアアクティビティ、一般電子機器\nimutoのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "imuto 充電電池 単三充電池（3000mWh*4） 単四充電池（1300mWh*4） リチウム充電池 1.5V 急速充電 1600回循環使用可能",
+          "url": "https://www.amazon.co.jp/dp/B0DZHN8XFH",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "単3形リチウム充電池8本 1.5V 大容量3000mWh/2000mAh 急速充電器付き",
+      "asin": "B0DNFN6ZSL",
+      "brand": "sanpima",
+      "candidate_price_observed_at": "2026-12-19T11:00:24.336840+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "lithium_charger_set",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61CCa0mTQ8L._AC_UL320_.jpg",
+      "observed_price": 2980,
+      "product_id": "AMZ-B0DNFN6ZSL",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p6",
+      "review_count": 441,
+      "search_key": "sanpima 単3形リチウム充電池8本 1.5V 大容量3000mWh/200",
+      "selection_reason": "単3形リチウム充電池8本 1.5V 大容量3000mWh/2000mAh 急速充電器付き",
+      "sources": [
+        {
+          "brand": "sanpima",
+          "excerpt": "単3形リチウム充電池8本 1.5V 大容量3000mWh/2000mAh 急速充電器付き\nこの商品について\n【大容容量と1.5ボルト電圧出力】SANPIMA充電式のAAリチウム電池は、3000mAhの大容量と高いエネルギー密度を持ち、多くの充電・放電サイクルを行っても長持ちします。電力が完全になくなるまで、1.5ボルトの定常出力を保ち、常に機器を最適な状態に保ちます。\n【1600回の長寿命サイクル】メモリ効果がなく、非常に低い自己放電率を持ち、充電式のAAリチウム電池は1600回以上の充電サイクルを持ち、大量のコストを節約できます。要するに、充電式のAAリチウム電池は、日常使いのために信頼性のある長持ちのエネルギー供給源です。\n【集積充電と保存】リチウム電池充電器はマグネティックデザインを採用し、8つの独立した充電スロットを持ち、充電と保存を一体化させ、電池の保存と持ち運びをより便利にし、自由に1つ～8つの組み合わせでAAリチウム電池を充電するとサポートします。\n【2.5時間の高速充電技術】1～8個のAAリチウム電池に対して2.5時間で高速充電を行い、待ち時間を短縮します。Type-C充電ポートは、さまざまなインターフェース入力に対応しており、ノートパソコン、車載充電器、モバイルバッテリー、アダプターなどを使用してバッテリーを充電できます。これにより、充電がより弾力性を持ちます。（推奨：5V/3A）\n【携帯型電子機器の人気選択】充電器機能付きのSANPIMA充電式のリチウム電池は、3000mAhと1.5Vの定常電圧出力を持ち、ゲーム機、VRグリップ、ドアベル、カメラ、フラッシュ、ドアロック、マイク、ラジオ、子供のおもちゃ、目覚まし時計、スケール、血圧計、モニターなどの高消費電力の機器に最適です。\n「パッケージ内容＆保証」パッケージ内容：8*sanpima単3形1.5V充電式リチウム電池、1*スマート充電ケース、1* USB to Type Cケーブル、1*取扱説明書、１年間保証。ご使用中に充電池と充電ケースに関するご質問がある場合は、お気軽に当社にご連絡ください。初期不良などのトラブルの場合、交換・再送。 › もっと見る\n電池の個数 8 単3形 電池\nブランド sanpima\n電池の種類 リチウムイオン\nバッテリー容量 2000 ミリアンペア時間\n製品の推奨用途 ベビーモニター, ラジオ, テレビリモコン, 電動工具, 時計, ゲームコントローラー, カメラ, リモートコントロール車両\nsanpimaのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "単3形リチウム充電池8本 1.5V 大容量3000mWh/2000mAh 急速充電器付き",
+          "url": "https://www.amazon.co.jp/dp/B0DNFN6ZSL",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B00CWNMXQW",
+            "reason": "Amazonベーシック 充電池 単4形 ニッケル水素電池 8本 800mAh 1.2V くり返し最大500回 充電済"
+          },
+          {
+            "anchor": null,
+            "asin": "B00CWNMR5Y",
+            "reason": "Amazonベーシック 充電池 単3形 ニッケル水素電池 4本 大容量バッテリー 2000mAh 1.2V くり返し最大500回 充電済"
+          }
+        ]
+      },
+      {
+        "axis_id": "aa_capacity",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Amazon Basics 8個入り充電式単三ニッケル水素大容量電池、2400 mAh、1.2V、最大400回充電、プリチャージ済み",
+              "source_url": "https://www.amazon.co.jp/dp/B00HZV9WTM"
+            },
+            "asin": "B00HZV9WTM",
+            "reason": "Amazon Basics 8個入り充電式単三ニッケル水素大容量電池、2400 mAh、1.2V、最大400回充電、プリチャージ済み"
+          },
+          {
+            "anchor": {
+              "quote": "パナソニック(Panasonic) 【Amazon.co.jp限定】 パナソニック エネループ プロハイエンドモデル(大容量モデル) [最小容量2500mAh/くり返し回数150回] 単3形 充電池 4本パック eneloop pro BK-3HCD/4HA",
+              "source_url": "https://www.amazon.co.jp/dp/B0BY8RM38Z"
+            },
+            "asin": "B0BY8RM38Z",
+            "reason": "パナソニック(Panasonic) 【Amazon.co.jp限定】 パナソニック エネループ プロハイエンドモデル(大容量モデル) [最小容量2500mAh/くり返し回数150回] 単3形 充電池 4本パック eneloop pro BK-3HCD/4HA"
+          }
+        ]
+      },
+      {
+        "axis_id": "lithium_charger_set",
+        "products": [
+          {
+            "anchor": {
+              "quote": "[パッケージ内容] imuto 充電式単3リチウム電池 × 4本、 imuto 充電式単4リチウム電池 × 4本、スマート充電ケース × 1台、 Type-C to Type-C ケーブル × 1本、日本語取扱説明書 、1年間製品保証。充電ケースはType-Cポートを採用。ノートPC、車載充電器、モバイルバッテリー、ACアダプター（推奨：5V/2A。5V/1Aでは充電が遅くなります）など、多様な電源から柔軟に充電可能です。 › もっと見る",
+              "source_url": "https://www.amazon.co.jp/dp/B0DZHN8XFH"
+            },
+            "asin": "B0DZHN8XFH",
+            "reason": "[パッケージ内容] imuto 充電式単3リチウム電池 × 4本、 imuto 充電式単4リチウム電池 × 4本、スマート充電ケース × 1台、 Type-C to Type-C ケーブル × 1本、日本語取扱説明書 、1年間製品保証。充電ケースはType-Cポートを採用。ノートPC、車載充電器、モバイルバッテリー、ACアダプター（推奨：5V/2A。5V/1Aでは充電が遅くなります）など、多様な電源から柔軟に充電可能です。 › もっと見る"
+          },
+          {
+            "anchor": {
+              "quote": "単3形リチウム充電池8本 1.5V 大容量3000mWh/2000mAh 急速充電器付き",
+              "source_url": "https://www.amazon.co.jp/dp/B0DNFN6ZSL"
+            },
+            "asin": "B0DNFN6ZSL",
+            "reason": "単3形リチウム充電池8本 1.5V 大容量3000mWh/2000mAh 急速充電器付き"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 30,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "household-rechargeable-batteries"
+}
