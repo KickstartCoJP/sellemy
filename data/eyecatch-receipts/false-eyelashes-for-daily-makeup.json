@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5ac8ad69af05d8a97cd85bf9a0fcdf725608d5aa20bf51ffd4763cf94b4731de",
+  "generated_at": "2026-12-19T15:38:56.840175+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f02b5523c83622653c9276652f726d2ad91e6278d8c7804456c214e11f542480",
+  "member_binding_revision": 166,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1d6163dba9bb0cf2ad34eafd25edd010b47675f9530ac50d6b2b593170d8e8b2",
+  "public_asset": {
+    "bytes": 125774,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f02b5523c83622653c9276652f726d2ad91e6278d8c7804456c214e11f542480",
+    "public_sha256": "ace202d9074bc1f8b8a1450f20c3ad9bde0b17d2bc8db420cfe1727657a3f858",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T00-27-05-01a28ee9-ee41-7773-b25a-f1d7b349f3fd.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 58,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T15:38:56.841233+00:00",
+  "summary": "鏡の前で目尻に部分つけまつげを付ける日常のメイク場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a28ee9-ee41-7773-b25a-f1d7b349f3fd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 83952,
+    "input_tokens": 90024,
+    "output_tokens": 768,
+    "reasoning_output_tokens": 25,
+    "total_tokens": 90792,
+    "uncached_input_tokens": 6072
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty_vanity",
+  "visual_qa": {
+    "image_sha256": "f02b5523c83622653c9276652f726d2ad91e6278d8c7804456c214e11f542480",
+    "model": "gpt-6-sol",
+    "reason": "つけまつげを目元に当てて鏡を見ている場面で、手指や道具に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

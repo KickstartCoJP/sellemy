@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5ac8ad69af05d8a97cd85bf9a0fcdf725608d5aa20bf51ffd4763cf94b4731de",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21072,
+    "member_binding_revision": 4,
+    "output_tokens": 1021,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 202,
+    "reused_product_qa": true,
+    "session_id": "01a283d1-ac62-7400-b564-9fa0431ae0b4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1d6163dba9bb0cf2ad34eafd25edd010b47675f9530ac50d6b2b593170d8e8b2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「LASHVIEW アップグレード次世代つけまつげ」「5 ペア」「(321)」とあり、レビュー数は1555件。日常メイク向けのつけまつげとして紹介できる。掲載文中の密着時間や軽さなどの性能表現は、ここでは実証済みの事実として扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルと説明に「下まつげ用」「部分つけまつげ」とあり、レビュー数は1217件。下まつげに取り入れる選択肢として紹介でき、p1とは対象部位と商品表示が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "self_adhesive_partial",
+            "quote": "接着剤を使わずに装着できる、1束ずつの部分用つけまつげ。"
+          }
+        ],
+        "reason": "掲載情報はLumieyesの部分用つけまつげを示し、接着剤を別途用意しない使い方と1束ずつの形状を明記している。割り当てられた切り口で紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "self_adhesive_partial",
+            "quote": "つけまつげ のり不要 部分つけまつげ ナチュラル"
+          }
+        ],
+        "reason": "herbeelの掲載タイトルに「のり不要 部分つけまつげ」とあり、p3とはブランドと商品表示が異なる。割り当てられた切り口で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "outer_corner",
+            "quote": "目尻タイプ"
+          }
+        ],
+        "reason": "「ディーアップ エアリーカールラッシュ 01」と識別でき、掲載説明に目尻タイプと明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "outer_corner",
+            "quote": "ドーリーウインク サロンアイラッシュ No.4 目尻があざといネコ 2ペア"
+          }
+        ],
+        "reason": "「ドーリーウインク サロンアイラッシュ No.4」と識別でき、商品名が目尻を意識したデザインを示す。p5とは別の商品系列である。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は掲載タイトルと商品情報からそれぞれ識別でき、つけまつげという企画に適合する。人気・定番の2商品にはレビュー実績があり、残る4商品も割り当てられた紹介切り口に合う。各商品を事実に基づいて個別に紹介できる。記事は未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
