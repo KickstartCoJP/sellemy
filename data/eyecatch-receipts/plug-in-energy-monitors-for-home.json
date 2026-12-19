@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f71d8182333cd2b0d7f468b0af5103ef5f68bda840d51dd4084d8fb0df00fcd9",
+  "generated_at": "2026-12-19T15:23:51.651236+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "135bac8d0c96d002a955a9eb509153f240fe87f9aa54624720df3a85e518adaa",
+  "member_binding_revision": 165,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a0f70ed05dba608c465433de3534cefb63001e4d855aea91dbfb547b71008dbe",
+  "public_asset": {
+    "bytes": 119910,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "135bac8d0c96d002a955a9eb509153f240fe87f9aa54624720df3a85e518adaa",
+    "public_sha256": "38e5e5a678920a56b88a98a589ffe98531048d2c854f1eb12719fd4e6fa94a67",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T00-07-00-01a28ed7-8382-7af2-b5ec-33fb33d05510.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T15:23:51.652318+00:00",
+  "summary": "扇風機を接続した家庭用消費電力チェッカーの表示を確認する一場面。保存済みPNGの寸法は1536×1024。",
+  "thread_id": "01a28ed7-8382-7af2-b5ec-33fb33d05510",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 142108,
+    "input_tokens": 148709,
+    "output_tokens": 1052,
+    "reasoning_output_tokens": 69,
+    "total_tokens": 149761,
+    "uncached_input_tokens": 6601
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living detail",
+  "visual_qa": {
+    "image_sha256": "135bac8d0c96d002a955a9eb509153f240fe87f9aa54624720df3a85e518adaa",
+    "model": "gpt-6-sol",
+    "reason": "人物の手や機器の形状に明らかな破綻はなく、家庭用消費電力チェッカーと扇風機が記事の内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
