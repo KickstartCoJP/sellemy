@@ -1,0 +1,165 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "08c5af98607e255922ae35d6ee3c1e3025385f636d8f100cff119bf1ab427172",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23409,
+    "member_binding_revision": 4,
+    "output_tokens": 2274,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 923,
+    "reused_product_qa": true,
+    "session_id": "01a28ddd-1abd-7df3-a22a-41ea0ae30880",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a81f50cc140bba11bd97adc6e7ab94ef5124fe8dc93a95ff43fa2a1868c7096b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": true,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [
+      {
+        "is_duplicate": false,
+        "items": [
+          {
+            "item": "same_product_body",
+            "left_quote": "商品の寸法 26奥行き x 12幅 x 7高さ cm",
+            "reason": "寸法は一致するが、同一筐体と確定できる資料はない。",
+            "right_quote": "商品の寸法 26奥行き x 12幅 x 7高さ cm",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "color_design_only",
+            "left_quote": "色 グレー",
+            "reason": "色は一致するが、色や外観だけが相違点かは不明。",
+            "right_quote": "色 グレー",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "sales_packaging_only",
+            "left_quote": "ブランド Cociliye",
+            "reason": "販売形態や包装のみが異なるという資料はない。",
+            "right_quote": "ブランド Caividom",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "size_capacity_difference",
+            "left_quote": "700ML大容量",
+            "reason": "掲載タイトル上の容量に差は示されていない。",
+            "right_quote": "700ml大容量",
+            "status": "FAIL"
+          },
+          {
+            "item": "function_structure_difference",
+            "left_quote": "【無水加熱】お弁当箱 保温 無水加熱方式を採用",
+            "reason": "共通する機能はあるが、構造上の差異または同一性は確認できない。",
+            "right_quote": "【注水不要で手軽な無水加熱方式】",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "series_generation_difference",
+            "left_quote": "ブランド Cociliye",
+            "reason": "共通の商品系列や世代を示す資料はない。",
+            "right_quote": "ブランド Caividom",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "manufacturer_brand_relation",
+            "left_quote": "ブランド Cociliye",
+            "reason": "ブランドは異なる。製造元の関係は不明。",
+            "right_quote": "ブランド Caividom",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "independent_comparison_value",
+            "left_quote": "定格電力40ワット",
+            "reason": "主要な掲載値も一致するため、独立した製品上の差は確認できない。",
+            "right_quote": "40Wの定格出力",
+            "status": "UNKNOWN"
+          }
+        ],
+        "left_ref": "p1",
+        "reason": "両商品のAmazon掲載情報には容量表記、寸法、40Wという定格出力、無水加熱などの一致がある。ただし、同一筐体または包装違いのみの商品と断定する根拠はない。",
+        "right_ref": "p5"
+      }
+    ],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Cociliyeの加熱式弁当箱として掲載され、給電と充電の両用、無水加熱、タイマーが明記されている。少数のレビューや評価から「人気」は実証できない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Aseechの電熱弁当箱として掲載され、温度・時間設定と内釜の情報がある。掲載文には複数の容量・電池容量が併記されるため、紹介時は選択中の仕様を混同しない必要がある。少数のレビューから「人気」は実証できない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "removable_divider",
+            "quote": "内胆には取り外し可能な仕切板を採用しており、1つの内胆を2つの区画に分けて使用可能。"
+          }
+        ],
+        "reason": "VIGOUROUSの充電式電熱弁当箱。掲載情報に取り外し可能な仕切り板と、ご飯・おかずを分ける用途が明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "removable_divider",
+            "quote": "取り外し可能な仕切り板付きで、ご飯とおかずを分けて入れられる"
+          }
+        ],
+        "reason": "JYCXGの充電式電熱弁当箱。掲載情報に取り外し可能な仕切り板と、ご飯・おかずを分ける用途が明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "power_source",
+            "quote": "100V〜240Vの幅広い電圧規格に対応している"
+          }
+        ],
+        "reason": "Caividomの加熱式弁当箱として掲載され、給電・充電両用と100V～240Vへの対応が記載されている。p1との同一性は未確定。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "power_source",
+            "quote": "12V24V電源ケーブルを使用して、車/トラックで食べ物を差し込んで加熱する"
+          }
+        ],
+        "reason": "JuKLifeの車載用加熱式弁当箱として掲載され、DC12V/24V電源ケーブルを用いる車内での用途が明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも加熱式弁当箱として識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。p1とp5には寸法や機能の一致があり同一筐体の可能性は残るが、提示資料だけでは同一商品と確定できない。人気度、加熱性能、安全性など、掲載情報だけで実証できない主張は記事で事実として扱えない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
