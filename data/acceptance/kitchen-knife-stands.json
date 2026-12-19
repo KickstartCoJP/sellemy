@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8a2b55849b60846f2987970a42f031cdc8465ca72dfb4a1c868a0d73cebfa292",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18941,
+    "member_binding_revision": 4,
+    "output_tokens": 934,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 235,
+    "reused_product_qa": true,
+    "session_id": "01a28f55-65ba-7ec0-8567-9649b025eb29",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2d4b4f77d84011537840181852dcd52a739c5cd937c4512da1d73ecc858f2de9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「マグネット式包丁スタンド」とあり、包丁を磁石で収納する商品として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「シンク下 包丁差し」とあり、シンク下で包丁を収納する商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cutting_board_storage",
+            "quote": "tower カッティングボード&ナイフスタンド タワー ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルに、まな板と包丁を収納するスタンドであることが明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cutting_board_storage",
+            "quote": "パール金属 シンプルストレージ 包丁・まな板 スタンド ホワイト HB-312"
+          }
+        ],
+        "reason": "掲載タイトルに、包丁とまな板を収納するスタンドであることが明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wooden_knife_blocks",
+            "quote": "貝印 KAI ナイフブロック Kai House Select 木製 AP5321"
+          }
+        ],
+        "reason": "掲載タイトルで木製ナイフブロックと識別でき、掲載文には包丁3本とキッチンばさみの収納が記載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wooden_knife_blocks",
+            "quote": "ヘンケルス HI ナイフブロック 5本用 包丁スタンド 包丁収納 料理バサミ収納 木製 11300-100"
+          }
+        ],
+        "reason": "掲載タイトルで木製ナイフブロックと識別でき、掲載文には包丁5本と料理ばさみ1本の収納が記載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも包丁収納用品で、掲載情報から個別に識別できる。p2は「シンク下 包丁差し」、p3は「カッティングボード&ナイフスタンド」であり、同一商品の色違いなどを示す根拠はない。各商品は割り当てられた紹介切り口に沿って紹介できる。記事は未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
