@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "555dbe7873877fb313c21a8bcde7f97614bc125111abd6182a47b279ea5f7537",
+  "generated_at": "2026-12-19T12:34:52.155718+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6344cfa5c5b566092a6ca41e31a7859e3ed9923b0a518f1914f93fd64c3ab6f4",
+  "member_binding_revision": 162,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "52605007592923b925bf58c4aee641231045f0210b4e787f4c283edb728ae7de",
+  "public_asset": {
+    "bytes": 101954,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6344cfa5c5b566092a6ca41e31a7859e3ed9923b0a518f1914f93fd64c3ab6f4",
+    "public_sha256": "cd259e21eaa8f1157cd91485cba27e4a7260583b7ba9359e0eb6d563eb7a3867",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 64.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T20-39-38-01a28e19-b252-7420-be67-86456eae829c.jsonl",
+      "used_percent": 36.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 64.0,
+    "roll": 58,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T12:34:52.156859+00:00",
+  "summary": "洗濯前に液体洗剤を計量して投入する一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28e19-b252-7420-be67-86456eae829c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 116780,
+    "input_tokens": 122993,
+    "output_tokens": 825,
+    "reasoning_output_tokens": 35,
+    "total_tokens": 123818,
+    "uncached_input_tokens": 6213
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in laundry preparation",
+  "visual_qa": {
+    "image_sha256": "6344cfa5c5b566092a6ca41e31a7859e3ed9923b0a518f1914f93fd64c3ab6f4",
+    "model": "gpt-6-sol",
+    "reason": "洗濯機の洗剤投入口に液体を注ぐ場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
