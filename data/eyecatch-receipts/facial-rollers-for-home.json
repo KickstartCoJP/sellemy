@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "116a791ec9e154412f56e823e46953b63a55e8286e26b778a1ec52f06acd6208",
+  "generated_at": "2026-12-19T12:36:45.638026+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9d9ab610e56fe0908d70bf78cf87f54f3e3d3b507ac87c79a1f5748d0da6a5a6",
+  "member_binding_revision": 162,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5a9d97eac8fcc367deceffed8b53234dbb49405fc5ecb182997151947fb10df8",
+  "public_asset": {
+    "bytes": 105976,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9d9ab610e56fe0908d70bf78cf87f54f3e3d3b507ac87c79a1f5748d0da6a5a6",
+    "public_sha256": "7402c60c66972965bdbb47a95e61a72c78673718a941c5b1df41b963f7d18b67",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 64.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/19/rollout-2026-12-19T20-39-38-01a28e19-b252-7420-be67-86456eae829c.jsonl",
+      "used_percent": 36.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 64.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T12:36:45.639725+00:00",
+  "summary": "自宅の鏡前で美顔ローラーを頬に当てる一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a28e19-b252-7420-be67-86456eae829c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 135201,
+    "input_tokens": 141292,
+    "output_tokens": 779,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 142071,
+    "uncached_input_tokens": 6091
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home vanity editorial",
+  "visual_qa": {
+    "image_sha256": "9d9ab610e56fe0908d70bf78cf87f54f3e3d3b507ac87c79a1f5748d0da6a5a6",
+    "model": "gpt-6-sol",
+    "reason": "女性が自宅で美顔ローラーをフェイスラインに当てており、手やローラーに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
