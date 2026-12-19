@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c15f07a379ff263f781a1172a7d6f883000c1d0c183e0fbe3268818af30636a9",
+  "generated_at": "2026-12-19T16:27:21.013264+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "900bdebc6766e9e8a875370e3437ef89a8a802467ed0341130ac1785a2abfe9c",
+  "member_binding_revision": 167,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "75c28958d9ba904075f3db905f7f5687ce00f75199e1f35d44219ddd6db634ce",
+  "public_asset": {
+    "bytes": 139094,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "900bdebc6766e9e8a875370e3437ef89a8a802467ed0341130ac1785a2abfe9c",
+    "public_sha256": "b5ed0de6180e9ffebc06cc6434950ee1be723ed31f2314068fff52335ab8d4db",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 60.0,
+      "resets_at": 1797970002,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T01-08-16-01a28f0f-a332-7ba3-8ad7-feb866c8cbdd.jsonl",
+      "used_percent": 40.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 60.0,
+    "roll": 43,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-19T16:27:21.014546+00:00",
+  "summary": "卓上IHのそばで手持ちの鍋底を測る、調理前の一場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a28f0f-a332-7ba3-8ad7-feb866c8cbdd",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 97544,
+    "input_tokens": 101765,
+    "output_tokens": 784,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 102549,
+    "uncached_input_tokens": 4221
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen preparation",
+  "visual_qa": {
+    "image_sha256": "900bdebc6766e9e8a875370e3437ef89a8a802467ed0341130ac1785a2abfe9c",
+    "model": "gpt-6-sol",
+    "reason": "鍋底の直径を測る手と卓上IHが自然に描かれており、明らかな形状や人体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
