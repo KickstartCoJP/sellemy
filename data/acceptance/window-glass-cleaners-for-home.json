@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d446099e1aceeb1549b8db165bb2c8b06c07e56337b36d622fb5000e949d810b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18596,
+    "member_binding_revision": 4,
+    "output_tokens": 1031,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 183,
+    "reused_product_qa": true,
+    "session_id": "01a2885f-4e5b-7a13-834a-3cba3b441623",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6ea5f99c42e005fa1689dd2331d3890a44f02dfb8e9828ed1547e95e702c682b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「Karcher Window Vacuum Cleaner Dedicated Cleaning Agent RM50301」と「Surface Recommendation Window」から、窓用バキュームクリーナー向けの専用洗浄剤として識別できる。専用品である点を明示すれば紹介可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「Liquid Glass Cleaner, Aerosol Type」とあり、資料には「Specific Uses For Product Mirror, Window」「Contents: Main unit: 16.2 fl oz (480 ml) x 5 bottles + vinyl gloves included」とある。窓・鏡向けのエアゾール型セットとして紹介可能。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "home_and_car_glass",
+            "quote": "Uses: Cleaning automobile, household mirror, glass"
+          }
+        ],
+        "reason": "掲載資料に「Uses: Cleaning automobile, household mirror, glass」とあり、自宅のガラスと車のガラスを兼用するグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "home_and_car_glass",
+            "quote": "For Car and Residential Windows, Glass Mirrors"
+          }
+        ],
+        "reason": "掲載名「Soft99 Glaco 04111 Water Repellent Garaco De Cleaner, 13.5 fl oz (400 ml), For Car and Residential Windows, Glass Mirrors, Water Repellent」から、車と住宅の窓ガラス向けの商品として識別できる。撥水性能の実効性は、この資料だけでは断定しない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bottle_and_refill_sets",
+            "quote": "Contents: Main unit 16.9 fl oz (500 ml) + refill 13.5 fl oz (400 ml) x 2"
+          }
+        ],
+        "reason": "掲載資料の「Contents: Main unit 16.9 fl oz (500 ml) + refill 13.5 fl oz (400 ml) x 2」から、窓・鏡向け洗浄剤の本体と詰め替えのセットとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bottle_and_refill_sets",
+            "quote": "Glass Magic Clean Glass Cleaner Spray Type Main Unit + Refill"
+          }
+        ],
+        "reason": "掲載名「[Bulk Purchase] Glass Magic Clean Glass Cleaner Spray Type Main Unit + Refill」と「Specific Uses For Product Glass, Windows, Mirrors」から、窓・鏡向け洗浄剤の本体と詰め替えのセットとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも窓ガラス清掃に関係し、指定された紹介グループに収まる。p2はエアゾール型、p5は液体の本体・詰め替えセットとして掲載されており、同一商品との積極的な根拠はない。各商品は掲載情報に基づき、用途やセット内容を限定して紹介できる。記事本文は未提出のため、記事に関する項目は判定対象外とする。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
