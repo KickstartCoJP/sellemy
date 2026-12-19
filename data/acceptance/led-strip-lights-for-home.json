@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "99568ed4df1c56b07579982717604d84a5b6bd59f9c4829e7112637481fe523a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23410,
+    "member_binding_revision": 4,
+    "output_tokens": 1232,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 207,
+    "reused_product_qa": true,
+    "session_id": "01a2871d-89c7-7e20-a902-a7d8791a5fe9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "89f4c44668765669aae862c24acb79416eb923c9ce4d8653759eb5b14398b41e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Lepro LEDテープライト 5m RGB テープ ライト 明るい 高輝度 SMD5050 ledテープ 12v 室内 間接照明"
+          }
+        ],
+        "reason": "LeproのRGBテープライトとして識別でき、室内の間接照明というテーマに合う。レビュー件数も提示されており、定番商品を探す切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SwitchBot LED テープライト Alexa RGB - 調光調色 マルチカラー 1600万色 ledテープ ライト 5m"
+          }
+        ],
+        "reason": "SwitchBotのRGBテープライトとして識別できる。掲載文にアプリ、コントローラー、リモコンによる操作が記され、レビュー件数も提示されているため、定番商品を探す読者に具体的に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_white",
+            "quote": "【リモコンで調光調色（電球色・昼白色・昼光色）】幅広く細やかな色温度3000k～6500kまで調整が行えます。"
+          }
+        ],
+        "reason": "Leproの白色系を調色できるテープライトとして識別でき、担当する切り口に直接合う。RGB製品のp1とは掲載された発光方式と用途上の選び方が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_white",
+            "quote": "色 4色（電球色、昼白色、昼光色、温白色、）"
+          }
+        ],
+        "reason": "Gudlukyの白色系を調色できるテープライトとして識別でき、部屋の用途に合わせて光を切り替える切り口に合う。性能を示す宣伝文句を採用せずとも紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cob_strip",
+            "quote": "Lamomo COB LEDテープライト5M、高輝度電球色ネオンチューブ、屋外防水てーぷらいと、調光可能、リモコン付き"
+          }
+        ],
+        "reason": "LamomoのCOB LEDテープライトとして識別できる。掲載文は寝室やリビングなど室内の間接照明用途を挙げており、担当する切り口に合う。防水性や安全性の強い宣伝文句は、この判定では性能の証明として扱っていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cob_strip",
+            "quote": "AXMOTUT COB LEDテープライト5m 24V 電球色 2700K"
+          },
+          {
+            "axis_id": "cob_strip",
+            "quote": "【多用途】家庭用間接照明、部屋、庭、壁、天井、階段、玄関に応用出来ます。"
+          }
+        ],
+        "reason": "AXMOTUTのCOB LEDテープライトとして識別できる。掲載文に家庭用間接照明と室内での用途が示され、担当する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用LEDテープライトとして識別でき、指定された3つの紹介切り口に各2商品が適合する。掲載情報には各商品の紹介に使える具体的事実がある。p1とp3は同じLeproの5m製品だが、掲載文ではそれぞれRGB・5050SMDと白色系の調色・2835SMDとして機能が区別される。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
