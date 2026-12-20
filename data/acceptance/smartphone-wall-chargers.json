@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c24d13692d28295a61e94339cffac9c068002934c022c396431d7fd433afe8f7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23103,
+    "member_binding_revision": 4,
+    "output_tokens": 999,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 184,
+    "reused_product_qa": true,
+    "session_id": "01a290e9-24c9-7743-9e23-11faeb9fb6f9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "17516c81a1b62d11b81c03d3422a2b3f1fa9338d6c35407e6007818cab13a7c6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「Anker PowerPort 2 Elite (USB充電器 24W 2ポート)」。USB充電器として識別でき、定番枠で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「Anker Nano II 65W ブラック - 最大65W出力の急速充電器（USB-C/Type-C×1）」。p1とは製品系列とポート構成が異なり、定番枠で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "integrated_usb_c_cable",
+            "quote": "USB Type-Cケーブル一体型なので、そのまま接続するだけで手軽に充電可能です。"
+          }
+        ],
+        "reason": "掲載タイトルに「Type-Cケーブル一体型」「MPA-ACC01WF」とあり、割り当てられた切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "integrated_usb_c_cable",
+            "quote": "USB Type-Cポートを搭載する機器に挿すだけで充電できるケーブル一体型です。"
+          }
+        ],
+        "reason": "掲載タイトルに「ケーブル一体型」「EC-AC6920WH」とあり、p3とは型番と記載された充電方式が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_and_a_multiport",
+            "quote": "USB-Cポート×2（最 大65W/65W）とUSB-Aポート×1（最 大22.5W）を搭載。"
+          }
+        ],
+        "reason": "掲載タイトルに「UGREEN Nexode 65W」「USB-C *2とUSB-A*1」とあり、複数ポートの切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_and_a_multiport",
+            "quote": "UGREEN 30W充電器には2*USB-C+1*USB-Aポートを搭載し、Cポートだけで最大30Wの出力電力を出力することができ"
+          }
+        ],
+        "reason": "掲載タイトルに「30W 2*USB-C+1*USB-A」とあり、複数ポートの切り口に合う。p5とは掲載上の最大出力が異なり、同一商品の色・包装違いを示す証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。6商品はいずれもスマートフォン向けAC充電器で、各紹介切り口に2商品ずつ適合する。掲載情報から商品ごとの構成や型番を識別でき、同一商品の色・包装違いと示す証拠はない。各商品を簡潔に紹介する根拠は足りている。記事本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
