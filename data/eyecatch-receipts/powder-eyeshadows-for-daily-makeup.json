@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "56045ac3862874a77edb37f35e8b58a412fe1287123b71c31eb29314cd3f7596",
+  "generated_at": "2026-12-20T03:35:20.301516+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3997a11877c7bad4b9b7dc2433aaa5e2b3f57e99fec48f261f276cb8f9ea92f0",
+  "member_binding_revision": 169,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "de0664ca94d314ddd251343568813a339698952d64943b5072bd11db836b86b6",
+  "public_asset": {
+    "bytes": 98246,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3997a11877c7bad4b9b7dc2433aaa5e2b3f57e99fec48f261f276cb8f9ea92f0",
+    "public_sha256": "0b2a6d529e9805b1bda52520ae7c1e6644e26631c5321c5a2e2734d308205024",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T08-01-08-01a29089-a16b-7672-a7f3-a6799fa6a151.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 83,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T03:35:20.302827+00:00",
+  "summary": "鏡台で普段使いのパウダーアイシャドウを塗る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29089-a16b-7672-a7f3-a6799fa6a151",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 98311,
+    "input_tokens": 104354,
+    "output_tokens": 771,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 105125,
+    "uncached_input_tokens": 6043
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity editorial",
+  "visual_qa": {
+    "image_sha256": "3997a11877c7bad4b9b7dc2433aaa5e2b3f57e99fec48f261f276cb8f9ea92f0",
+    "model": "gpt-6-sol",
+    "reason": "女性が鏡を見ながらブラシでアイシャドウを塗っており、手指や道具に明らかな形の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
