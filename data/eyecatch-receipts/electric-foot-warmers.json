@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5f457a84b0f48e188e8247b650908208dd2ec3bfbe053142769580c01e8bd226",
+  "generated_at": "2026-12-20T17:08:24.231643+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ecf4ad357c6e1d3545c3af7b1294b8c0e209b327e019eace14303561551049ff",
+  "member_binding_revision": 175,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "24034d42f84e41854849bd471002757603d2386758a42f4e385b947c812af166",
+  "public_asset": {
+    "bytes": 125004,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ecf4ad357c6e1d3545c3af7b1294b8c0e209b327e019eace14303561551049ff",
+    "public_sha256": "dfc811e43b86b9d1ace727c0dd804bde0658ef42696eb5b365407b6ed3a202f7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T01-48-41-01a2945a-fe76-75e3-bff4-75b1b043f918.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T17:08:24.233172+00:00",
+  "summary": "Verified 1536x1024 PNG showing a warming pouch being placed beneath bedding before sleep.",
+  "thread_id": "01a2946b-e69d-7c63-9957-2939e4928fb0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 56876,
+    "input_tokens": 63660,
+    "output_tokens": 980,
+    "reasoning_output_tokens": 179,
+    "total_tokens": 64640,
+    "uncached_input_tokens": 6784
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "ecf4ad357c6e1d3545c3af7b1294b8c0e209b327e019eace14303561551049ff",
+    "model": "gpt-6-sol",
+    "reason": "手や腕に明らかな形状の異常はなく、寝る前に布団を温めるという記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
