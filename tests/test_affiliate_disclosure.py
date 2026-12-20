@@ -1,5 +1,7 @@
 from pathlib import Path
 import unittest
+import json
+import re
 from fixtures import valid_payload, valid_evidence
 from renderer import render_article
 from qa import main_text_length
@@ -15,7 +17,9 @@ class AffiliateDisclosureTests(unittest.TestCase):
         self.assertEqual(page.count(AMAZON),0)
         self.assertTrue(page.index('class="breadcrumb"') < page.index(COPY) < page.index('<h1>'))
     def test_all_existing_articles(self):
-        pages=[p for p in (ROOT/'article').rglob('*.html') if 'class="breadcrumb"' in p.read_text()]
+        # Topic indexes have breadcrumbs too, but they are not product articles.
+        pages=[p for p in (ROOT/'article').rglob('*.html')
+               if re.search(r'<body\b[^>]*class="[^"]*\barticle-detail\b', p.read_text())]
         self.assertGreaterEqual(len(pages),390)
         for p in pages:
             s=p.read_text()
@@ -48,3 +52,29 @@ class AffiliateDisclosureTests(unittest.TestCase):
         style=(ROOT/'css/style.css').read_text()
         self.assertIn('.article-detail .affiliate-disclosure',style)
         self.assertIn('font-size: 14px',style)
+
+
+def test_top_affiliate_notice_survives_article_and_purpose_publication(tmp_path, monkeypatch):
+    import publish_payload
+    import purpose_feature_runtime
+
+    top = tmp_path / 'index.html'
+    top.write_bytes((ROOT / 'index.html').read_bytes())
+    articles = tmp_path / 'articles.json'
+    articles.write_text(json.dumps([{
+        'slug': 'new-example', 'category': 'gadget', 'title': 'New', 'summary': 'Example',
+    }]))
+    monkeypatch.setattr(publish_payload, 'TOP', top)
+    monkeypatch.setattr(publish_payload, 'ARTICLES', articles)
+    monkeypatch.setattr(purpose_feature_runtime, 'TOP', top)
+
+    original = re.search(r'<footer>.*?</footer>', top.read_text(), re.S)[0]
+    notice = 'Amazonのアソシエイトとして、Sellemyは適格販売により収入を得ています。'
+    assert original.count(notice) == 1
+    for update in (publish_payload._update_top, purpose_feature_runtime._ensure_top_link,
+                   publish_payload._update_top):
+        update()
+        current = top.read_text()
+        assert current.count(notice) == 1
+        assert re.search(r'<footer>.*?</footer>', current, re.S)[0] == original
+        assert '/article/gadget/new-example.html' in current

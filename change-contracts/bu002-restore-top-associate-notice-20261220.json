@@ -1,0 +1,32 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-CEO-PUBLISH-AFFILIATE-DISCLOSURE-20261115",
+  "instruction_ref": "2026-12-20 COO DM Sentinel_8027078bcfb08191ac7e78aad760e817",
+  "instruction": "欠落したAmazonアソシエイト表記をTOPに1回だけ復旧し、既存の広告リンク付き記事7本に承認済みの共通広告表記とスタイルを戻す。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://www.sellemy.jp/",
+    "https://affiliate.amazon.co.jp/help/node/topic/GPXFHVYZMTGPUMPE",
+    "https://github.com/KickstartCoJP/sellemy/pull/84"
+  ],
+  "allowed_paths": [
+    "index.html",
+    "css/style.css",
+    "change-contracts/bu002-restore-top-associate-notice-20261220.json",
+    "tests/test_affiliate_disclosure.py",
+    "article/beauty/autumn-hair-dryers-6-picks.html",
+    "article/beauty/autumn-perfumes-6-picks.html",
+    "article/beauty/deodorant-antiperspirants-6-picks.html",
+    "article/beauty/hair-brushes-for-frizz-6-picks.html",
+    "article/beauty/rinse-out-hair-masks-6-picks.html",
+    "article/gadget/electric-toothbrushes-6-picks.html",
+    "article/gadget/water-flossers-6-picks.html"
+  ],
+  "preserved_rules": [
+    "Amazon固有の表記はTOPにのみ1回。対象記事は共通広告表記のみを戻し、広告リンク、本文、一覧、記事及び商品データは変更しない。",
+    "現行のトップの特集・新着・リンク、公開工程および本番承認の分離を維持する。"
+  ],
+  "acceptance_tests": [
+    "tests/test_affiliate_disclosure.py"
+  ]
+}
