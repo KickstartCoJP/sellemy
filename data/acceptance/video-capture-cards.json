@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "407b01494452a8c3d8fc076e7cff835fe4bcbcdc46e21d880f9cd0aa74c998af",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21575,
+    "member_binding_revision": 4,
+    "output_tokens": 1154,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 242,
+    "reused_product_qa": true,
+    "session_id": "01a292d7-d408-7171-bbf2-dd1498415ca9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "98f0ebe6fd3f179bf7614513f1d98d683a1e67a8c0f63a005633807fd1603119",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「GV-USB2」とあり、掲載本文に「AV入力端子×1、 Sビデオ入力端子(ミニDIN 4ピン)×1、USB 2.0×1」とある。アナログ映像の取り込み用として識別し紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「GUERMOK キャプチャーボード USB3.0 HDMI to USB-A/C」とあり、掲載本文もHDMI入力とUSB接続による録画を説明している。HDMI映像の取り込み用として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "analog_video",
+            "quote": "ビデオ入力：Sビデオ、RCAコンポジット。 音声入力：R / L音声コネクタ入力。"
+          }
+        ],
+        "reason": "Yaizkの掲載本文に「ビデオ入力：Sビデオ、RCAコンポジット。 音声入力：R / L音声コネクタ入力。」とあり、アナログ映像を取り込む切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "analog_video",
+            "quote": "本製品はRCA（コンポジット）入力とS-Video入力に対応し、USB2.0または付属のType-C変換アダプターで接続できます。"
+          }
+        ],
+        "reason": "avedio linksの掲載本文に「本製品はRCA（コンポジット）入力とS-Video入力に対応し、USB2.0または付属のType-C変換アダプターで接続できます。」とあり、アナログ映像を取り込む切り口に合う。p3と同一商品と判断できる証拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hdmi_passthrough",
+            "quote": "4K@30Hz (4:4:4)入力と4K@30Hzループアウトをサポートしています。"
+          }
+        ],
+        "reason": "UGREENの掲載本文に「4K@30Hz (4:4:4)入力と4K@30Hzループアウトをサポートしています。」とあり、PCへの取り込みと外部出力を扱う切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hdmi_passthrough",
+            "quote": "テレビやモニターでは高画質のままプレイしながら、PC側でゲーム録画、ライブ配信、動画保存が可能です。"
+          }
+        ],
+        "reason": "Cotsocoの掲載本文に「テレビやモニターでは高画質のままプレイしながら、PC側でゲーム録画、ライブ配信、動画保存が可能です。」とあり、PCへの取り込みと外部出力を扱う切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも映像をPCに取り込む機器で、割り当てられた紹介切り口に沿って個別に紹介できる。異なる商品であることを否定する積極的な証拠はない。記事未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
