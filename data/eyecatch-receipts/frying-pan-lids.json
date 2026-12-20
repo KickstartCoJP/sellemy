@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "71ffd8da4b8c3025474d7897d718018aa77bfafa378f1631ea87e8e627e01431",
+  "generated_at": "2026-12-20T20:51:21.790043+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b268ac3d1eb30b10439b44cf186432be400810200c8447928ee58facddf474d5",
+  "member_binding_revision": 175,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7732eb892ffe58db758904e75345ac7eb64505e3568e1d2cfbb5abf5839d2f04",
+  "public_asset": {
+    "bytes": 143412,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b268ac3d1eb30b10439b44cf186432be400810200c8447928ee58facddf474d5",
+    "public_sha256": "ae4d1970b25ec2d5b0ae6315785b7cf0d1954b612f783ec26d9e79ad5cebcd35",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T02-07-09-01a2946b-e69d-7c63-9957-2939e4928fb0.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 25,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T20:51:21.791958+00:00",
+  "summary": "Verified 1536x1024 PNG showing one lid being aligned with a frying pan in a home kitchen.",
+  "thread_id": "01a2946b-e69d-7c63-9957-2939e4928fb0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 151672,
+    "input_tokens": 157726,
+    "output_tokens": 742,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 158468,
+    "uncached_input_tokens": 6054
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "cooking preparation scene",
+  "visual_qa": {
+    "image_sha256": "b268ac3d1eb30b10439b44cf186432be400810200c8447928ee58facddf474d5",
+    "model": "gpt-6-sol",
+    "reason": "手が自然にふたのつまみを持っており、フライパンとふたに明らかな形状の破綻はありません。記事の内容とも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
