@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "79566a2cd887debebf9da7dfe0bb238f1df69f28f35607dae381d5ba2e25f392",
+  "generated_at": "2026-12-20T08:53:25.914428+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "bb165c365faf9d9d84dba72a4166ec2a820049ddfafea9c5709825b37e16b4e3",
+  "member_binding_revision": 170,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fc03764dd4b5a4a2387797f3ccc92a5d2877a0da6f1a8fee7c53fab5d38a5123",
+  "public_asset": {
+    "bytes": 74216,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "bb165c365faf9d9d84dba72a4166ec2a820049ddfafea9c5709825b37e16b4e3",
+    "public_sha256": "5938a9dcc34b4b9bcee349f47d7e2dabf4cfa10e2a098650ac197cb82000b17d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T16-46-25-01a2926a-8a3e-7291-9ced-13bf9774802e.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 27,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T08:53:25.915802+00:00",
+  "summary": "A hand replaces a toilet paper roll in a lived-in bathroom. Verified PNG, 1536×1024.",
+  "thread_id": "01a2926a-8a3e-7291-9ced-13bf9774802e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 101222,
+    "input_tokens": 107548,
+    "output_tokens": 761,
+    "reasoning_output_tokens": 26,
+    "total_tokens": 108309,
+    "uncached_input_tokens": 6326
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home bathroom",
+  "visual_qa": {
+    "image_sha256": "bb165c365faf9d9d84dba72a4166ec2a820049ddfafea9c5709825b37e16b4e3",
+    "model": "gpt-6-sol",
+    "reason": "A hand naturally pulls toilet paper from a wall-mounted roll, matching the article topic; no clear anatomical or geometric defect is visible.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
