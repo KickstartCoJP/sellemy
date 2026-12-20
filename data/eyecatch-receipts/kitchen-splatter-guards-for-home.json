@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "bda8b5f870ae3fb2583f987a2b206ae6ac6e1374fb7622c9e1e3ca47eec4b2b2",
+  "generated_at": "2026-12-20T16:24:27.300290+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "da307692b6dc5b8f90c7d1c7aafe3a4cd6669cf3090ac7d1584dfe7b5083faf4",
+  "member_binding_revision": 172,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7f6fe344eb2103f79fcb31bace80fb0a8a2c4ca76d80d44990669b8ac62d74d9",
+  "public_asset": {
+    "bytes": 98890,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "da307692b6dc5b8f90c7d1c7aafe3a4cd6669cf3090ac7d1584dfe7b5083faf4",
+    "public_sha256": "e08b54c970c59a7c7a923735e16de0753b7d980a6b9832dcad914a37dea8fa35",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T01-08-39-01a29436-5a9e-7442-ba61-858e476d5303.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T16:24:27.301615+00:00",
+  "summary": "調理前のコンロ周囲に油はねガードを置く場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a29436-5a9e-7442-ba61-858e476d5303",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 147940,
+    "input_tokens": 153936,
+    "output_tokens": 682,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 154618,
+    "uncached_input_tokens": 5996
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home kitchen",
+  "visual_qa": {
+    "image_sha256": "da307692b6dc5b8f90c7d1c7aafe3a4cd6669cf3090ac7d1584dfe7b5083faf4",
+    "model": "gpt-6-sol",
+    "reason": "コンロの周囲に油はねガードを設置している場面で、手指やガードに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "bda8b5f870ae3fb2583f987a2b206ae6ac6e1374fb7622c9e1e3ca47eec4b2b2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20044,
+    "member_binding_revision": 4,
+    "output_tokens": 1239,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 155,
+    "reused_product_qa": true,
+    "session_id": "01a287b7-042b-7ff0-ba19-3326beec0d4e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7f6fe344eb2103f79fcb31bace80fb0a8a2c4ca76d80d44990669b8ac62d74d9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "高木金属工業 レンジガード 5面タイプ 日本製 フッ素コート ガス・IH対応 幅最大800mm 高さ310mm 折りたたみ式 BC-CP"
+          }
+        ],
+        "reason": "掲載資料に「高木金属工業 レンジガード 5面タイプ」「BC-CP」とあり、折りたたみ式の5面ガードとして識別できる。油はね対策の定番型を紹介する候補に適している。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "オダジマ レンジガード 使うときだけ! コンロガード IH・ビルドイン専用 ホワイト 3面 1510208"
+          }
+        ],
+        "reason": "掲載資料に「オダジマ レンジガード」「3面 1510208」とあり、p1の5面タイプとは異なる商品として識別できる。平らな天板の機器向けという使用条件も記載されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_panels",
+            "quote": "東洋アルミ レンジガード 38cm×120~150cm 磁石簡単取付 ピンク 油はね防止 そでがのびる レンジパネル S5616"
+          }
+        ],
+        "reason": "掲載資料に「東洋アルミ」「磁石簡単取付」「レンジパネル S5616」とあり、磁石で設置するパネルとして紹介できる。p4とはメーカー、型番、パネルの構成が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_panels",
+            "quote": "シリコーンパネル4枚をマグネットで簡単取り付け。使い方に合わせて囲み方を自由に調整できるレンジガードです。"
+          }
+        ],
+        "reason": "掲載資料に「山崎実業」「マグネット レンジガード 4枚パネル」「1457」とあり、磁石で設置する4枚組のパネルとして識別できる。資料にはIH専用でガスコンロ不可とも明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pan_covering_nets",
+            "quote": "下村企販 油ハネ防止ガード 径24cm 【日本製】 食洗機対応 片手でサッと持てる はね返りを防ぐ すき間収納 フックに引っ掛けられる 揚げ物 天ぷら ネット 網 オイルスクリーン ステンレス ママクック 燕三条 36615"
+          }
+        ],
+        "reason": "掲載資料に「下村企販 油ハネ防止ガード 径24cm」「36615」とあり、鍋やフライパンにかぶせるネット型として識別できる。p6とはメーカーと商品系列が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pan_covering_nets",
+            "quote": "揚げ物をするときに鍋やフライパンの上に被せるだけで、油がハネるのを防いでくれる「copan(コパン)調理具合がよく見える油はねガードネット」"
+          }
+        ],
+        "reason": "掲載資料に「シービージャパン 油はねガードネット 25cm」「copan」とあり、鍋やフライパンにかぶせるネット型として識別できる。p5と同じ商品であることを示す資料はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠資料のみの審査。6商品はいずれも台所の油はね対策に適した実在の商品で、掲載情報から商品形態と担当グループを識別できる。明白な重複はなく、各商品を個別に紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
