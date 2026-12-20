@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5a01fc4d5cfc99577f79b7006d6501794814de11e28539393b71678f72dc7085",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22210,
+    "member_binding_revision": 4,
+    "output_tokens": 1045,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 191,
+    "reused_product_qa": true,
+    "session_id": "01a293bd-7058-7342-87e5-11d576f22c14",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "cd8c53d94550d6552ef6e47171905768dc555e5c8f2fadeb9a11ab8061e2126e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはNB ERGONOMICのA5シングルモニターアームと明示する。掲載本文にはメカニカルスプリング機構とクランプ式・グロメット式への対応が記され、位置調整を重視する選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはErgotron LXの型番45-241-224を明示する。掲載本文にはメカニカルスプリング式と位置・角度・高さの調整が記され、調整方法を踏まえて紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gas_spring",
+            "quote": "ガススプリング機構により、指一本で軽やかに高さ調整が可能。"
+          }
+        ],
+        "reason": "掲載タイトルはBONTECのシングルモニターアームをガススプリング式と明示する。掲載本文もガススプリングによる高さ調整を記しており、担当グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gas_spring",
+            "quote": "ガススプリング式なので少ない力で画面の上下前後調整をスムーズに行うことができます。"
+          }
+        ],
+        "reason": "掲載タイトルはエレコムのDPA-SS02BKをガス式シングルアームと明示する。掲載本文にも画面の上下前後調整が記され、担当グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pole_height_adjustment",
+            "quote": "【高さ・前後・角度を自在に調整】高さは最大約57cmまで対応。"
+          }
+        ],
+        "reason": "掲載タイトルはNB ERGONOMICのポール型H100-Gを明示する。掲載本文にはポールを使う構造と高さ調整が記され、A5とは異なる識別可能な選択肢として担当グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pole_height_adjustment",
+            "quote": "①アーム：ポールの接続部分移動で高さ調節（406mm）"
+          }
+        ],
+        "reason": "掲載タイトルはBracwiserのMD7421を明示する。掲載本文にはポールの接続部分を移動して高さを調整する方法が記され、担当グループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもモニターアームで、掲載タイトルに示されたブランド・型番または構造から個別に識別でき、割り当てられた紹介グループに適合する。p1のA5とp5のH100-Gを同一本体と示す根拠はない。各商品を具体的な特徴に沿って紹介できる。記事本文がないため、記事に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
