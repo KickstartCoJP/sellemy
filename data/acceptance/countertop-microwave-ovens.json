@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1b4418eb51c4c3dd4e25870a4bac5c65465975639adde70d86513a14c10b3afc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21139,
+    "member_binding_revision": 4,
+    "output_tokens": 1086,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 151,
+    "reused_product_qa": true,
+    "session_id": "01a29536-6064-7f12-9df2-6fe0132a183c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b1874b198b273ada16967c24acb72a8754201928a88d70ab6f81879f66421411",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「電子レンジ 17L ターンテーブル」「IMB-T178-W」を示す。温め用の単機能レンジとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「電子レンジ 17L 単機能」「YRM-HF171(W)」を示し、掲載本文は「ごはん」と「飲み物」のオートメニューを明記する。p1とは異なる型番の商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flat_single_function",
+            "quote": "アイリスオーヤマ 電子レンジ 18L 単機能 フラットテーブル ヘルツフリー 全国対応 KMB-F186/IMB-F186/PMB-F186 ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルは「電子レンジ 18L 単機能 フラットテーブル」を示す。掲載本文によるとKMB-F186、IMB-F186、PMB-F186のいずれかが届くため、この掲載内の型番違いを別商品として数えず、1商品として扱う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flat_single_function",
+            "quote": "アイリスオーヤマ 電子レンジ 22L 単機能 フラットテーブル ヘルツフリー 全国対応 シンプル操作 IMB-F2202-W ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルは「電子レンジ 22L 単機能 フラットテーブル」「IMB-F2202-W」を示す。p3とは型番と容量が異なり、フラット庫内の単機能レンジとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "oven_cooking",
+            "quote": "[山善] スチームオーブンレンジ 25L 一人暮らし 二人暮らし フラットテーブル スチーム調理 自動メニュー19種搭載 角皿付き ホワイト MRK-F250TSV(W)"
+          }
+        ],
+        "reason": "掲載タイトルは「スチームオーブンレンジ 25L」「MRK-F250TSV(W)」を示し、掲載本文はオーブン機能を明記する。p2の単機能レンジとは異なる商品として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "oven_cooking",
+            "quote": "アイリスオーヤマ オーブンレンジ 15L ヘルツフリー 全国対応 レンジ~600W オーブン~200℃ 自動メニュー8種 トースト 1年メーカー保証 アッシュ AMO-T1502-B 【Amazon.co.jp限定】"
+          }
+        ],
+        "reason": "掲載タイトルは「オーブンレンジ 15L」「AMO-T1502-B」を示し、掲載本文はレンジ・グリル・オーブン機能を明記する。p5とは型番と容量が異なる商品として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも電子レンジ本体で、掲載タイトルと型番から個別に識別できる。各商品は割り当てられた紹介グループに適合し、確認済みの特徴を使って個別に紹介できる。記事本文がないため、記事に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
