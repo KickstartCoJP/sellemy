@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "90db9d33b44351830da22bb1b25f2be7ac5b1cbd50a7a5e263154c03e2eb859c",
+  "generated_at": "2026-12-20T12:31:39.302166+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e1fe01fd4578ad30b903c31fa87358661ddd07937c7753ec3c47f6d12cfb32fd",
+  "member_binding_revision": 171,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ec833f48f9c80162950b816ac2df062bbb6687fa37b711a6ac4d3736d21f58d0",
+  "public_asset": {
+    "bytes": 108142,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e1fe01fd4578ad30b903c31fa87358661ddd07937c7753ec3c47f6d12cfb32fd",
+    "public_sha256": "f24e05c566d3fa11f3227bbb373cf5309c9837d2733ca6b010c012eb08afea07",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 94.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T20-50-49-01a2934a-49c4-7fb3-90b4-b8160d696a58.jsonl",
+      "used_percent": 6.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 94.0,
+    "roll": 45,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T12:31:39.303528+00:00",
+  "summary": "室内空気質モニターを置いた部屋で窓を開ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2934a-49c4-7fb3-90b4-b8160d696a58",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 78059,
+    "input_tokens": 84219,
+    "output_tokens": 821,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 85040,
+    "uncached_input_tokens": 6160
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern home ventilation scene",
+  "visual_qa": {
+    "image_sha256": "e1fe01fd4578ad30b903c31fa87358661ddd07937c7753ec3c47f6d12cfb32fd",
+    "model": "gpt-6-sol",
+    "reason": "窓を開ける人物の手や腕に明らかな形状異常はなく、室内の空気質モニターも記事の内容に合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

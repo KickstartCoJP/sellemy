@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "90db9d33b44351830da22bb1b25f2be7ac5b1cbd50a7a5e263154c03e2eb859c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23814,
+    "member_binding_revision": 4,
+    "output_tokens": 1241,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 195,
+    "reused_product_qa": true,
+    "session_id": "01a29368-4d4d-76a1-b622-87a92363045e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ec833f48f9c80162950b816ac2df062bbb6687fa37b711a6ac4d3736d21f58d0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SwitchBotのCO2センサーとして識別できる。確認済みの掲載文には「CO2濃度、温湿度、快適度、天気予報※、日時をひと目で確認できます」とあり、室内環境を確認する用途で紹介できる。レビュー件数も人気・定番の切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "TemtopのCO2モニターで、掲載文の「スタイル C1 (CO2、T&H)」から識別できる。「CO2濃度（400-5000ppm対応）に加え、温度・湿度を同時に測定」と記され、室内環境を確認する用途に合う。レビュー件数も人気・定番の切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pm25_temperature_humidity",
+            "quote": "PM2.5、AQI、温度・湿度をリアルタイムで測定します。"
+          }
+        ],
+        "reason": "Temtop S1+として識別でき、掲載文に「PM2.5、AQI、温度・湿度をリアルタイムで測定します」とある。担当する紹介切り口と室内空気質モニターのテーマに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pm25_temperature_humidity",
+            "quote": "温度・湿度・AQI・PM2.5をひと目で確認できるクリアなディスプレイを搭載。"
+          }
+        ],
+        "reason": "Temtop S1-UPとして識別でき、掲載文に「温度・湿度・AQI・PM2.5をひと目で確認できる」とある。S1+とは異なる型番で、同一商品の色や数量だけを変えたという証拠はない。表題と本文で電池寿命の記載が食い違うため、その数値は紹介の根拠に使えない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pm25_pm10",
+            "quote": "CO2、PM2.5、PM1.0、PM10、HCHO、TVOC、温度、湿度、AQI"
+          }
+        ],
+        "reason": "YNAKの7インチ画面を備えた空気質モニターとして識別できる。掲載文には「CO2、PM2.5、PM1.0、PM10、HCHO、TVOC、温度、湿度、AQI」とあり、担当するPM2.5・PM10の切り口に合う。精度や健康効果を示す宣伝表現は検証済みの性能として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pm25_pm10",
+            "quote": "本製品は高精度レーザーセンサーでPM2.5・PM10をリアルタイム検知。"
+          }
+        ],
+        "reason": "Temtop P600として識別でき、掲載文に「PM2.5・PM10をリアルタイム検知」とある。担当する切り口に合い、室内で粒子状物質を確認する機器として紹介できる。健康被害の防止や測定精度をうたう宣伝表現は検証済みの性能として扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも室内の空気環境を確認する機器で、割り当てられた紹介切り口に適合する。掲載情報には各商品の測定対象や型番を識別できる記述があり、同一商品との積極的な証拠はない。確認できた事実に限れば、各商品を個別に紹介できる。記事は未提出のため、記事本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
