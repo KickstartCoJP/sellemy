@@ -44,7 +44,8 @@ def issue_receipts(payload,evidence,acceptance,judge=None,*,prior_claim_snapshot
         require_acceptance(payload,evidence,acceptance)
     except QualityGateError:raise
     except Exception as exc:raise QualityGateError('product',str(exc)) from exc
-    es=editorial_input(payload)
+    try:es=editorial_input(payload,evidence=evidence)
+    except Exception as exc:raise QualityGateError('editorial',str(exc)) from exc
     try:er=editorial_receipt(judge(editorial_prompt(es)),es)
     except QualityGateError:raise
     except Exception as exc:raise QualityGateError('reviewer_runtime',str(exc)) from exc
@@ -121,7 +122,7 @@ def require_receipts(payload,evidence,acceptance,receipts):
     if not isinstance(receipts,dict):raise QualityGateError('receipts','missing independent quality receipts')
     if not receipts.get('editorial') or not receipts.get('claim') or not receipts.get('safety'):
         raise QualityGateError('receipts','missing independent editorial, claim or safety receipt')
-    try:es=editorial_input(payload)
+    try:es=editorial_input(payload,evidence=evidence)
     except Exception as exc:raise QualityGateError('editorial',str(exc)) from exc
     er=receipts.get('editorial')
     problems=validate_verdict(er,es)
