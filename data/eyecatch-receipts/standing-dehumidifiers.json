@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c89705c72cbe9a3da31038b6c40ca7179e1cd2f1c792b24078261bb0ce92bbc5",
+  "generated_at": "2026-12-20T11:52:20.602195+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ea681be06b28e6cc655a36f5275f90726f655351447ebc12421530a85c2efa8f",
+  "member_binding_revision": 171,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a74c3d5c7000221501f972554bcea288fa77d1e8562de705b6de0273da8d89e4",
+  "public_asset": {
+    "bytes": 107762,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ea681be06b28e6cc655a36f5275f90726f655351447ebc12421530a85c2efa8f",
+    "public_sha256": "2e5cd4387669cad0a621d433fb6c3e3b6f5428fc354047ce5e47c95420b730a0",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T16-46-25-01a2926a-8a3e-7291-9ced-13bf9774802e.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 41,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T11:52:20.603629+00:00",
+  "summary": "置き型除湿剤を収納棚に設置する生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2934a-49c4-7fb3-90b4-b8160d696a58",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 105627,
+    "input_tokens": 111928,
+    "output_tokens": 1664,
+    "reasoning_output_tokens": 249,
+    "total_tokens": 113592,
+    "uncached_input_tokens": 6301
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home storage scene",
+  "visual_qa": {
+    "image_sha256": "ea681be06b28e6cc655a36f5275f90726f655351447ebc12421530a85c2efa8f",
+    "model": "gpt-6-sol",
+    "reason": "クローゼットの棚に置き型除湿剤を設置する場面で、手や容器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
