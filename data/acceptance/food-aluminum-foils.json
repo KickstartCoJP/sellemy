@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1db05b39dc814da2db2627132fdc5a6d51da20833d9e8234dff619e315144efa",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18774,
+    "member_binding_revision": 4,
+    "output_tokens": 1112,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 143,
+    "reused_product_qa": true,
+    "session_id": "01a29211-8703-7692-878c-4c107292abd6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "38397763866c347cae33e516d75bb394143148e5105570d852d1cf28ebb9d6eb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "クックパー フライパン用ホイル 25cm×20m"
+          }
+        ],
+        "reason": "商品掲載資料の「クックパー フライパン用ホイル 25cm×20m」で識別できる。評価4.6、レビュー1212件という提示データが「人気・定番」への配置を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "アルファミック(Alphamic) くろ~いホイル 厚手 アルミホイル 幅25cm×長さ5m 厚み0.015mm BBQ 焼き芋 調理用"
+          }
+        ],
+        "reason": "商品掲載資料の「くろ~いホイル 厚手 アルミホイル 幅25cm×長さ5m」で識別できる。評価4.2、レビュー848件という提示データが「人気・定番」への配置を支える。加熱時間短縮という掲載上の宣伝文句は、実証された性能として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "coated_cooking",
+            "quote": "材質:アルミニウム箔、シリコーン樹脂"
+          }
+        ],
+        "reason": "商品掲載資料に「フライパン用アルミホイル 25cm×10m ×4本セット」「材質:アルミニウム箔、シリコーン樹脂」とあり、加工ホイルの切り口に適合する。4本セットは販売単位として扱う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "coated_cooking",
+            "quote": "素材・原材料:アルミニウムはく・シリコーン樹脂"
+          }
+        ],
+        "reason": "商品掲載資料の「アルファミック アルミホイル くっつかないホイル 25cm×10m」と「素材・原材料:アルミニウムはく・シリコーン樹脂」から、加工ホイルとして紹介できる。食材によってはくっつく場合があるという掲載上の制限も維持する必要がある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_long_roll",
+            "quote": "三菱アルミニウム アルミホイル ニッパクホイル 30cm×50m 1個入"
+          }
+        ],
+        "reason": "商品掲載資料の「ニッパクホイル 30cm×50m 1個入」で識別でき、幅30cmの長巻ホイルに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_long_roll",
+            "quote": "アルファミック アルミホイル 業務用 30cm×100m"
+          }
+        ],
+        "reason": "商品掲載資料の「アルファミック アルミホイル 業務用 30cm×100m」で識別でき、幅30cmの長巻ホイルに適合する。p2、p4とは掲載上の用途・加工・寸法が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも食品用アルミホイルとして識別でき、割り当てられた3つの紹介切り口に各2商品が適合する。提示資料に、同一商品の色・包装・販売単位だけを変えた重複を示す証拠はない。各商品を個別に紹介するための事実もある。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
