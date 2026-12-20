@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1b4418eb51c4c3dd4e25870a4bac5c65465975639adde70d86513a14c10b3afc",
+  "generated_at": "2026-12-20T21:07:07.025524+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e3483c8876558ce9c35337464a9ba371983085e7f542c26ccc28f548b65a0d38",
+  "member_binding_revision": 176,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b1874b198b273ada16967c24acb72a8754201928a88d70ab6f81879f66421411",
+  "public_asset": {
+    "bytes": 164670,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e3483c8876558ce9c35337464a9ba371983085e7f542c26ccc28f548b65a0d38",
+    "public_sha256": "06cbef0f6681b7ad3fa214e73d2a9fbfc4861bae469abdb12986bc39f6d3a30b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T02-07-09-01a2946b-e69d-7c63-9957-2939e4928fb0.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 5,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T21:07:07.026903+00:00",
+  "summary": "温める器と焼き調理用の耐熱皿を一つのキッチン場面で示した。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a29546-bc14-70d2-8b61-80c941738929",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 56639,
+    "input_tokens": 63232,
+    "output_tokens": 1046,
+    "reasoning_output_tokens": 149,
+    "total_tokens": 64278,
+    "uncached_input_tokens": 6593
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle kitchen",
+  "visual_qa": {
+    "image_sha256": "e3483c8876558ce9c35337464a9ba371983085e7f542c26ccc28f548b65a0d38",
+    "model": "gpt-6-sol",
+    "reason": "電子レンジに料理を入れる場面で記事の話題に合っており、手や腕、電子レンジの形状に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
