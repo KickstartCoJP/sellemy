@@ -1,0 +1,21 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-SEARCH-DEMAND-PLANNING-20261209",
+  "instruction_ref": "通常記事の企画候補の選定・受け渡しで発生する停滞を解消する",
+  "instruction": "新規企画が既存の公開URL名規約に沿うようにし、形式不正の候補だけを除外して、有効な同時候補を残す。",
+  "implementer": "COO",
+  "canonical_refs": ["https://github.com/KickstartCoJP/sellemy/pull/1129"],
+  "allowed_paths": [
+    "pipeline/planning_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_planner_admission_refill_20261208.py",
+    "tests/test_fresh_planning_url_name_20261220.py",
+    "change-contracts/bu002-planning-url-validation-20261220.json"
+  ],
+  "preserved_rules": [
+    "既刊のURL、固定再企画の商品目的・URL、既存の公開規約、記事本文、リンクを変更しない。",
+    "不正な候補は企画段階だけで除外し、補充を最大1回にする。商品探索・独立QA・承認・本番反映の権限は変更しない。",
+    "検索需要台帳への候補選定切替や購入目的の重複判定は別変更とする。"
+  ],
+  "acceptance_tests": ["tests/test_fresh_planning_url_name_20261220.py", "tests/test_planner_admission_refill_20261208.py"]
+}
