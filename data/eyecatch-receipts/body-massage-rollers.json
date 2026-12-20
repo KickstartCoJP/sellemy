@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "081e4f2ce6553d1c6c36660cee1e970c4d8598ef12d5bb9e4627d7d3cfc27584",
+  "generated_at": "2026-12-20T20:21:35.194427+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "95a7c6245cdf55b4bb8f3c2d71ef400ffb8b2580e329cadcb4b94cc084eb254d",
+  "member_binding_revision": 175,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9033b469f8778b91e8d459ec6da80cbf072b476c3bd7a4f0603dc80f2f2aad13",
+  "public_asset": {
+    "bytes": 116026,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "95a7c6245cdf55b4bb8f3c2d71ef400ffb8b2580e329cadcb4b94cc084eb254d",
+    "public_sha256": "437d3729c0736ed15e0b74367a7e276bcadb3cccf1696c935450c7a48c1dc053",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T02-07-09-01a2946b-e69d-7c63-9957-2939e4928fb0.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 16,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T20:21:35.196592+00:00",
+  "summary": "Verified 1536x1024 PNG showing one hand-held body roller in use on the lower leg.",
+  "thread_id": "01a2946b-e69d-7c63-9957-2939e4928fb0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115542,
+    "input_tokens": 121551,
+    "output_tokens": 750,
+    "reasoning_output_tokens": 16,
+    "total_tokens": 122301,
+    "uncached_input_tokens": 6009
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home self-care scene",
+  "visual_qa": {
+    "image_sha256": "95a7c6245cdf55b4bb8f3c2d71ef400ffb8b2580e329cadcb4b94cc084eb254d",
+    "model": "gpt-6-sol",
+    "reason": "手持ち型のマッサージローラーを脚に使う場面で、手足やローラーに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
