@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "407b01494452a8c3d8fc076e7cff835fe4bcbcdc46e21d880f9cd0aa74c998af",
+  "generated_at": "2026-12-20T16:55:04.440660+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ceabcf1d8c844929d494d616788f798bd62eb49592918c0f5fafdd03e524cf42",
+  "member_binding_revision": 174,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "98f0ebe6fd3f179bf7614513f1d98d683a1e67a8c0f63a005633807fd1603119",
+  "public_asset": {
+    "bytes": 163684,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ceabcf1d8c844929d494d616788f798bd62eb49592918c0f5fafdd03e524cf42",
+    "public_sha256": "d79e707cea967ee5cb5bd0c4950a36cdbdb21003e01022a691bd4e675e0bc1f8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T01-48-41-01a2945a-fe76-75e3-bff4-75b1b043f918.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 34,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T16:55:04.442801+00:00",
+  "summary": "VHS再生機の映像・音声出力端子を確認し、PCへつなぐ場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2945a-fe76-75e3-bff4-75b1b043f918",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 93200,
+    "input_tokens": 97315,
+    "output_tokens": 698,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 98013,
+    "uncached_input_tokens": 4115
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "ceabcf1d8c844929d494d616788f798bd62eb49592918c0f5fafdd03e524cf42",
+    "model": "gpt-6-sol",
+    "reason": "VHSテープを入れた再生機から映像・音声ケーブルをPCにつなぐ場面で、手指や機器に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
