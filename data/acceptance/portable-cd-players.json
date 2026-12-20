@@ -1,0 +1,122 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9d6d16f0b6884feaf924c25adbfe45e799ba2afd9c16e3358d7b2659bb8d4e33",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24162,
+    "member_binding_revision": 4,
+    "output_tokens": 1023,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 130,
+    "reused_product_qa": true,
+    "session_id": "01a292a4-56d2-7d53-bd62-a8fb7065207c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "212711ddfbdaf0288ece6c4f5c080a5dbdeb4763978bb8d342fb552054f91de2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Gueray CDプレーヤー Bluetooth5.0送受信 充電式 ポータブル 無線自由 ステレオスピーカー内蔵"
+          }
+        ],
+        "reason": "Guerayの充電式ポータブルCDプレーヤー。掲載情報にBluetooth送受信と本体スピーカーが明記され、CDを室内で聴く選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "モデル名 H-01SLV"
+          }
+        ],
+        "reason": "GuerayのH-01SLV。乾電池とType-C給電に対応する、スピーカーを内蔵しないCDプレーヤーとして識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_headphone",
+            "quote": "単3形乾電池2本とUSB Type-C給電の2通りに対応したポータブルCDプレーヤー。"
+          },
+          {
+            "axis_id": "battery_headphone",
+            "quote": "3.5mmステレオイヤホンが付属"
+          }
+        ],
+        "reason": "GuerayのZL2401。乾電池とUSB Type-C給電に対応し、イヤホンが付属する。p2とは掲載された型番が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_headphone",
+            "quote": "ヘッドフォン ジャック、DC または 単３乾電池駆動 (クリア)"
+          }
+        ],
+        "reason": "BYRONSTATICSのPCD220B。単3乾電池駆動とイヤホンジャックが掲載され、担当グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_speaker",
+            "quote": "【スピーカー内蔵CDプレーヤー】"
+          },
+          {
+            "axis_id": "rechargeable_speaker",
+            "quote": "1400mAhのリチウムイオン充電池を内蔵"
+          }
+        ],
+        "reason": "ArafunaのCD5189S。充電池と本体スピーカーが掲載され、イヤホンなしでも聴ける型として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_speaker",
+            "quote": "デュアルスピーカーを搭載し、 本体から直接に音声を出すこと ができます 。"
+          },
+          {
+            "axis_id": "rechargeable_speaker",
+            "quote": "2,000mAhの充電式バッテリーを内蔵しています。"
+          }
+        ],
+        "reason": "ArafunaのCD525B。充電池と本体スピーカーが掲載される。p5とは掲載された型番と機能構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもポータブルCDプレーヤーで、掲載情報から各商品の識別と担当グループへの適合を確認できる。近い商品同士にも型番または機能構成の違いが示されており、重複を示す積極的な根拠はない。各商品を事実に沿って簡潔に紹介できる。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
