@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "44d906107b6ff788cbbd61b39f8fb5cc7f8791074260b2ae02dc567d11a8e1d2",
+  "generated_at": "2026-12-20T06:16:48.918971+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4a4da478583965facc4e24fa42385455d03ddc17c04c0f7b9dfe5f9e05a62434",
+  "member_binding_revision": 169,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "28e8bdd961d9fa2157d376d73679f603f97a9935bd0785dee2bce0f9928a2fc0",
+  "public_asset": {
+    "bytes": 115956,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4a4da478583965facc4e24fa42385455d03ddc17c04c0f7b9dfe5f9e05a62434",
+    "public_sha256": "278d8cbe8fedc6149ee0a39d9b6c762c23e217726587c5de969f809ae0935b70",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T08-01-08-01a29089-a16b-7672-a7f3-a6799fa6a151.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 68,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T06:16:48.920075+00:00",
+  "summary": "鏡台で頬にシェーディングをなじませる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29089-a16b-7672-a7f3-a6799fa6a151",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 135132,
+    "input_tokens": 141364,
+    "output_tokens": 814,
+    "reasoning_output_tokens": 26,
+    "total_tokens": 142178,
+    "uncached_input_tokens": 6232
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity editorial",
+  "visual_qa": {
+    "image_sha256": "4a4da478583965facc4e24fa42385455d03ddc17c04c0f7b9dfe5f9e05a62434",
+    "model": "gpt-6-sol",
+    "reason": "頬にブラシでメイクをしている場面で、明らかな指や手足の異常、物体の破綻、記事テーマとの不一致は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
