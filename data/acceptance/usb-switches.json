@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "36e0da1eb25acf90504058aceeb765e46ef9b6f9b2a5b24f4a686358a12f65e0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23046,
+    "member_binding_revision": 4,
+    "output_tokens": 1128,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 100,
+    "reused_product_qa": true,
+    "session_id": "01a29284-80fa-7802-8d13-65dbb565d561",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b758207250dea0a7f6bed4ef6800305c7d224534636549cf9d8004fe8d6ae080",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は型番「KM-A22BBK」のキーボード・マウス用切替器を示し、「2台のパソコンで、1セットのキーボード・マウスなどのUSB機器を共有できる」と記載する。手元スイッチ付きという紹介内容もある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はUGREENのUSB切替器を示し、「1つのUSB Cポートと3つのUSB Aポート」および「リモコンとボタンの2つの切り替えモード」を記載する。USB機器を2台のPCで共有する選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "four_usb_devices",
+            "quote": "BENFEI 2 in 4 out USB 3.0 kvmスイッチは、2台のコンピュータでキーボード、マウス、Uディスク、プリンタ、スキャナ、USBカメラ、ヘッドフォンなどの4つのUSBデバイスを共有することをサポートしています。"
+          }
+        ],
+        "reason": "掲載資料はBENFEIの切替器を「パソコン2：機器4」と識別し、「4つのUSBデバイスを共有することをサポート」と記載する。4台のUSB機器を共有したいグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "four_usb_devices",
+            "quote": "USB3.0切替器は4入力4出力、USBデバイスが4台のコンピューター間で共有します。"
+          }
+        ],
+        "reason": "掲載資料はKCEVEの「4入力4出力」のUSB切替器を示し、「4台のコンピューター間で」USBデバイスを共有すると記載する。4つの出力を持つ商品として担当グループに適合し、PC側も4台に対応する点を個別に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_devices",
+            "quote": "3つのUSB 3.0と1つのUSB-Cデバイスを2台のコンピューターで共有できます。"
+          }
+        ],
+        "reason": "掲載資料はBENFEIのUSB-C・USB-A機器用切替器を示し、「3つのUSB 3.0と1つのUSB-Cデバイスを2台のコンピューターで共有できます」と記載する。USB-C機器を共有したいグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_devices",
+            "quote": "USB3.2スイッチは、出力で1つのUSB Cポートと3つのUSB Aポートを備え、さまざまなデバイスを接続できます。"
+          }
+        ],
+        "reason": "掲載資料はUGREENのUSB-C切替器を示し、「出力で1つのUSB Cポートと3つのUSB Aポート」を備えると記載する。USB-C機器を共有したいグループに適合する。映像出力には対応しない旨も明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもUSB機器の切替器としてテーマに適合する。各商品の掲載情報から担当グループへの適合と個別の紹介内容を確認できる。同一ブランドのp2・p6およびp3・p5には接続構成の違いが記載されており、同一商品の色・セット違いとする積極的な根拠はない。記事本文は未提出のため、記事に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
