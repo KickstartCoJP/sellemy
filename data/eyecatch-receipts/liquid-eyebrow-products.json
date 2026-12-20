@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4b610f9daf436d212a0c9a7b69b364da6e834c00a4a6dd3c2f65034c10ac7eef",
+  "generated_at": "2026-12-20T09:16:32.084539+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "69dcc1cc2f7c94eed9c675dae8f5e16ef42bfefb0bb56b25dcb57cb721199355",
+  "member_binding_revision": 170,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0259e7082bbaeb7d3211cacf24d7e201a63fe7310600834db00d56c5bf2ee921",
+  "public_asset": {
+    "bytes": 111560,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "69dcc1cc2f7c94eed9c675dae8f5e16ef42bfefb0bb56b25dcb57cb721199355",
+    "public_sha256": "656b45b18e7502ae8d4198d6827c1765528cb0ceb50d51edab25898fa5de8ff9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T16-46-25-01a2926a-8a3e-7291-9ced-13bf9774802e.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 67,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T09:16:32.085634+00:00",
+  "summary": "A woman applies a liquid eyebrow pen at her vanity. Verified PNG, 1536×1024.",
+  "thread_id": "01a2926a-8a3e-7291-9ced-13bf9774802e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 139297,
+    "input_tokens": 145668,
+    "output_tokens": 752,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 146420,
+    "uncached_input_tokens": 6371
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity",
+  "visual_qa": {
+    "image_sha256": "69dcc1cc2f7c94eed9c675dae8f5e16ef42bfefb0bb56b25dcb57cb721199355",
+    "model": "gpt-6-sol",
+    "reason": "眉にリキッドアイブロウを当てている場面で、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
