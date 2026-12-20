@@ -12,6 +12,7 @@ from comparison_acceptance import digest, evidence_content
 from editorial_plan_review import validate_receipt
 from independent_quality_gate import require_receipts
 from payload_schema import match_refs, validate_payload
+from product_image_audit import valid_image_receipt
 from qa_certification import certify
 
 INPUT = 'coo-direct-recovery-input.json'
@@ -68,6 +69,16 @@ def _check(slug, request, *, resuming=False):
             or (current_hash != request.get('baseline_evidence_sha256') and not (resuming and current_hash == target_hash))
             or digest(payload) != request.get('payload_sha256')):
         raise ValueError('legacy evidence or draft changed')
+    # Runtime image proof is tied to the exact six evidence objects, not
+    # merely their URLs. Validate again on consume before writing anything.
+    image_audit = request.get('product_image_audit')
+    if manual and target_hash != request.get('baseline_evidence_sha256') and image_audit is None:
+        raise ValueError('changed evidence requires fresh product image QA')
+    if image_audit is not None and (
+            not manual or not valid_image_receipt(image_audit, evidence.get('products', []))
+            or request['qa'].get('product_image_audit_pass') is not True
+            or request['qa'].get('product_image_audit') != image_audit):
+        raise ValueError('product image QA does not match recovery evidence')
     validate_payload(payload)
     match_refs(payload, evidence)
     require_receipts(payload, evidence, request['acceptance'], request['independent_receipts'])
@@ -103,6 +114,9 @@ def _consume(slug):
         applying = previous.get('input_sha256') == transfer and previous.get('status') == 'applying'
         if applying and state.get('current_stage') == 'COO_REVIEW_PENDING':
             if (digest(jobs.read_artifact(slug, 'payload.json')) != request['payload_sha256']
+                    or digest(evidence_content(jobs.read_artifact(slug, 'evidence.json') or {})) != request['evidence_sha256']
+                    or (request.get('product_image_audit') is not None
+                        and jobs.read_artifact(slug, 'product-image-audit.json') != request['product_image_audit'])
                     or not state.get('review_id')):
                 raise ValueError('review version changed after interruption')
             finished = {'status': 'submitted', 'input_sha256': transfer, 'review_id': state['review_id']}
@@ -125,6 +139,8 @@ def _consume(slug):
                 ('product-blocker.json', {}), ('product-qa-remediation.json', {}),
             ):
                 jobs.write_artifact(slug, filename, data)
+            if request.get('product_image_audit') is not None:
+                jobs.write_artifact(slug, 'product-image-audit.json', request['product_image_audit'])
             applied = jobs.save_writer_result(
                 slug, payload=request['payload'], qa=request['qa'], findings=[],
                 feedback={'semantic_review': request['acceptance']['review']}, metadata={},

@@ -1,0 +1,15 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "Sellemy通常公開前レビューの差戻し修正をCOOが完了まで担当する",
+  "instruction": "根拠が変わる差戻し修正版に、同じ6商品の根拠に対応する独立画像QA証跡も添えて、既存の正式再レビューへ戻せるようにする。",
+  "implementer": "COO",
+  "canonical_refs": ["change-contracts/bu002-coo-review-intake-fastpath-20261215.json", "change-contracts/bu002-coo-manual-rework-20261208.json"],
+  "allowed_paths": ["change-contracts/bu002-coo-recovery-image-proof-20261220.json", "pipeline/coo_direct_recovery.py", "tests/test_coo_direct_recovery.py"],
+  "preserved_rules": [
+    "案件・公開URL・差戻しID・独立QAを維持し、同じ復旧受付から新しい正規レビューへ戻す。この記事の承認や公開は自動化しない。",
+    "画像QAの検証を省略しない。変更前の根拠にひも付く画像証跡、原稿QAと異なる画像証跡、未提出の証跡は拒否。",
+    "既刊復旧、企画数、権限、デプロイ、購入リンクの設定は変更しない。"
+  ],
+  "acceptance_tests": ["tests/test_coo_direct_recovery.py"]
+}

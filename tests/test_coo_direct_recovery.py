@@ -208,3 +208,78 @@ def test_return_does_not_inject_operating_text_or_route_to_writer(monkeypatch):
     state['current_stage']='STATE_HOLD'
     assert u.apply_result(rid)['already_applied']
     assert len(calls)==1
+
+
+def product_image_fixture(products):
+    """Synthetic validator fixture; never used as a production receipt."""
+    from product_image_audit import canonical_image_url, image_manifest
+    patterns = (0, 0xffff, 0xffff0000, 0xffff00000000, 0xffff000000000000, 2**64-1)
+    images = [dict(ref=p['ref'], asin=p['asin'], url=canonical_image_url(p['image_url']),
+                   sha256=f'{i+1:064x}', dhash=patterns[i]) for i,p in enumerate(products)]
+    return dict(status='PASS', manifest_sha256=image_manifest(products), images=images,
+                issues=[], hard_fail_pairs=[], suspect_pairs=[], visual_checks=[],
+                identity_checks=[dict(ref=i['ref'], sha256=i['sha256'], verdict='PASS',
+                                      reason='synthetic fixture') for i in images])
+
+
+@pytest.mark.parametrize('proof', ['missing', 'stale', 'qa-mismatch', 'current', 'retry'])
+def test_returned_source_edit_requires_current_image_manifest(job,monkeypatch,proof):
+    from types import SimpleNamespace
+    from product_image_audit import valid_image_receipt
+    slug,state,req,live_file=job
+    live_file.unlink()
+    rid='unified:BU002-writer-source-edit-old'
+    now=g._save_state({**state,'source':'runtime','current_stage':'STATE_HOLD',
+                       'published_commit':None,'review_id':rid},event='FIXTURE')
+    reg=SimpleNamespace(
+        read_one=lambda root,i:{'scope':'BU-002','producer_kind':'sellemy-prepublish','slug':slug},
+        status=lambda root,i:{'decision':'差戻し','reviewer_role':'coo','archived':False})
+    monkeypatch.setattr('unified_article_review._registry',lambda:(reg,None))
+    before=req['evidence']
+    old_audit=product_image_fixture(before['products'])
+    assert valid_image_receipt(old_audit,before['products'])
+    g.write_artifact(slug,'product-image-audit.json',old_audit)
+    after=deepcopy(before)
+    after['products'][3]['sources']=[{'verified':True,'excerpt':'Synthetic manufacturer correction'}]
+    sha=digest(evidence_content(after))
+    req={**req,'job_revision':now['updated_at'],'published_commit':None,'returned_review_id':rid,
+         'evidence':after,'evidence_sha256':sha,'plan':{'evidence_hash':sha}}
+    assert not valid_image_receipt(old_audit,after['products'])
+    if proof=='missing':
+        with pytest.raises(ValueError,match='requires fresh product image'):
+            coo.stage(slug,req)
+    elif proof=='stale':
+        with pytest.raises(ValueError,match='does not match recovery evidence'):
+            coo.stage(slug,{**req,'product_image_audit':old_audit})
+    elif proof=='qa-mismatch':
+        audit=product_image_fixture(after['products'])
+        with pytest.raises(ValueError,match='does not match recovery evidence'):
+            coo.stage(slug,{**req,'product_image_audit':audit,
+                            'qa':{**req['qa'],'product_image_audit_pass':True,'product_image_audit':old_audit}})
+    else:
+        audit=product_image_fixture(after['products'])
+        assert valid_image_receipt(audit,after['products'])
+        coo.stage(slug,{**req,'product_image_audit':audit,
+                        'qa':{**req['qa'],'product_image_audit_pass':True,'product_image_audit':audit}})
+        assert g.read_artifact(slug,'product-image-audit.json')==old_audit
+        if proof=='retry':
+            original=g.write_artifact
+            def interrupted(s,name,data):
+                if name=='product-image-audit.json':
+                    raise OSError('synthetic interruption before storing image receipt')
+                return original(s,name,data)
+            with patch.object(g,'write_artifact',side_effect=interrupted):
+                rows,excluded=coo.consume_pending()
+            assert rows[0]['status']=='retry' and excluded=={slug}
+            assert g.load_job(slug)['review_id']==rid
+        rows,excluded=coo.consume_pending()
+        assert rows[0]['status']=='submitted' and not excluded
+        assert g.read_artifact(slug,'product-image-audit.json')==audit
+        reloaded=g.load_job(slug)
+        assert reloaded['review_id']==rows[0]['review_id']!=rid
+        assert reloaded['current_stage']=='COO_REVIEW_PENDING'
+        assert not live_file.exists()
+        assert coo.consume_pending()==([],set())
+        return
+    assert g.load_job(slug)==now and g.read_artifact(slug,coo.INPUT) is None
+    assert g.read_artifact(slug,'product-image-audit.json')==old_audit
