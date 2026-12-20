@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5a01fc4d5cfc99577f79b7006d6501794814de11e28539393b71678f72dc7085",
+  "generated_at": "2026-12-20T16:07:32.002360+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "dd8119a1610c351b7db8bcf11f6be847b147ecfe73da9f5cf979ebfa3eadf7a1",
+  "member_binding_revision": 171,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "cd8c53d94550d6552ef6e47171905768dc555e5c8f2fadeb9a11ab8061e2126e",
+  "public_asset": {
+    "bytes": 111576,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "dd8119a1610c351b7db8bcf11f6be847b147ecfe73da9f5cf979ebfa3eadf7a1",
+    "public_sha256": "0923184b5c869a050772d526a65921aa6010be5d30cd420af1d0bc3b5be1bc51",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T20-50-49-01a2934a-49c4-7fb3-90b4-b8160d696a58.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 28,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T16:07:32.003722+00:00",
+  "summary": "机に固定したアームでモニターの高さを調整し、画面下の空間を確認する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2934a-49c4-7fb3-90b4-b8160d696a58",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152537,
+    "input_tokens": 158749,
+    "output_tokens": 825,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 159574,
+    "uncached_input_tokens": 6212
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern home workstation",
+  "visual_qa": {
+    "image_sha256": "dd8119a1610c351b7db8bcf11f6be847b147ecfe73da9f5cf979ebfa3eadf7a1",
+    "model": "gpt-6-sol",
+    "reason": "モニターアームで画面の高さを調整する場面で、手や腕、機器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
