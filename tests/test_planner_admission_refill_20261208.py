@@ -90,3 +90,37 @@ def test_provider_error_does_not_become_rejection(setup):
             rs._plan(provided=None,exclude=[])
     assert provider.call_count==1
     assert all(json.loads(l)['status']!='PLANNING_REJECTED' for l in (gr.STATE_ROOT/'fresh-topic-attempts.jsonl').read_text().splitlines())
+
+
+def test_bad_url_rows_do_not_discard_valid_refill_sibling(setup):
+    bad=topic('../bad-url','空気圧計')
+    good=topic('eligible-new','ベランダ用サンダル')
+    busy=topic('another-existing','既存案件の商品')
+    replies=iter([[bad],[bad,busy,good]])
+    calls=[]
+    def route(role,schema,prompt,local):
+        calls.append(schema['properties']['candidates']['maxItems'])
+        return {'candidates':next(replies)},{}
+    rows=[product(i,'features '+str(i),100*i) for i in range(1,13)]
+    with patch.object(pr,'route',side_effect=route),patch.object(b,'_git',return_value='fixture'),patch.object(b,'discover_products',return_value=rows),patch.object(b,'_verified_product',side_effect=lambda row,**kw:row),patch.object(pr,'plan_candidate_groups',return_value=({'mode':'standard','groups':[]},{})),patch('product_candidate_registry.is_ng',return_value=False),patch('safety_recall.unsafe_products',return_value=([],[])),patch.object(b,'independent_review',side_effect=independent),patch.object(b,'select_viable_topic',wraps=b.select_viable_topic) as select:
+        planned=rs._plan(provided=None,exclude=[])
+        assert planned['candidate_slugs']==[good['slug']]
+        admission={'allowed':True,'slot':'10:17','receipt':{'admission_id':'2026-12-08::10:17','admitted_at':gr.utcnow().isoformat()}}
+        result=rs._create_job(cache_only=False,candidates=planned['candidates'],provider=planned['provider'],admission=admission)
+        assert result['slug']==good['slug'] and not result.get('deferred')
+        rs._commit_planning(result['slug'],provider=None,admission=admission)
+        assert select.call_count==1
+        assert [r['slug'] for r in select.call_args.args[0]]==[good['slug']]
+    assert calls==[1,3]
+    events=[json.loads(l) for l in (gr.STATE_ROOT/'fresh-topic-attempts.jsonl').read_text().splitlines()]
+    assert [e['candidate_index'] for e in events if e['status']=='PLANNING_INVALID_INPUT']==[0,0]
+    assert set(x['slug'] for x in gr.all_jobs())=={'existing-job','eligible-new'}
+    assert gr.read_artifact('eligible-new','scheduled-admission.json')['slot']=='10:17'
+
+
+def test_all_malformed_rows_get_only_one_refill(setup):
+    t=topic('../bad-url','空気圧計')
+    with patch.object(pr,'route',return_value=({'candidates':[t]},{})) as provider:
+        with pytest.raises(gr.NoFreshTheme):
+            rs._plan(provided=None,exclude=[])
+    assert provider.call_count==2

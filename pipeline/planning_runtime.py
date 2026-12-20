@@ -91,14 +91,18 @@ def propose_replacement_axis(topic: dict, failed_axis: dict, *, tried_axis_ids: 
     return {k: axis[k] for k in ('id', 'label', 'keywords')}
 
 
+_PLANNING_SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)+')
+
+
 class PlanningError(RuntimeError):
     pass
 
 
 class CandidateBatch(list):
-    def __init__(self, candidates: list[dict], metadata: dict):
+    def __init__(self, candidates: list[dict], metadata: dict, *, invalid_slug_positions=()):
         super().__init__(candidates)
         self.provider_metadata = metadata
+        self.invalid_slug_positions = tuple(invalid_slug_positions)
 
 
 def _normalize(value: str) -> str:
@@ -243,6 +247,15 @@ def _invoke_planning(kind: str, command: list[str], model: str, prompt: str, tim
     return value
 
 
+def _fresh_url_name(row: dict) -> dict:
+    # Use the existing multi-token public slug format. Normalize only a safe
+    # single ASCII token from a new proposal; retain identity on fixed replans.
+    slug = row.get('slug')
+    if isinstance(slug, str) and re.fullmatch(r'[a-z0-9]+', slug):
+        return {**row, 'slug': slug + '-comparison'}
+    return row
+
+
 def discover_candidates(*, candidate_first=False, fixed=None, excluded_slugs=(), rejected_themes=(), replenish=False) -> list[dict]:
     if candidate_first:
         from copy import deepcopy
@@ -270,17 +283,23 @@ def discover_candidates(*, candidate_first=False, fixed=None, excluded_slugs=(),
                 context['rejected_product_themes']=sorted(set(rejected_themes))
                 context['amazon_search_recovery_themes']=[slug for slug in context['amazon_search_recovery_themes'] if slug not in set(excluded_slugs)]
                 prompt+=' excluded_slugs と rejected_product_themes は再提案しない。候補補充では異なる商品カテゴリを選ぶ。'
-            prompt+=' 既出の商品カテゴリは除外する。\n'+json.dumps(context,ensure_ascii=False)
+            prompt+=' slugは小文字ASCII英数字の2語以上をハイフンでつなぐ。既出の商品カテゴリは除外する。\n'+json.dumps(context,ensure_ascii=False)
         def local():
             batch=_discover_local_candidates(prompt,schema=schema)
             return {'candidates':list(batch)},batch.provider_metadata
         value,metadata=route('planner',schema,prompt,local)
-        rows=[{**r,'comparison_axes':[dict(POPULAR_AXIS)],'candidate_first':True} for r in value['candidates']]
-        for row in rows:
+        rows=[{**(r if fixed else _fresh_url_name(r)), 'comparison_axes':[dict(POPULAR_AXIS)], 'candidate_first':True} for r in value['candidates']]
+        accepted, invalid_slug_positions = [], []
+        for index, row in enumerate(rows):
             if fixed and any(row.get(k)!=v for k,v in fixed.items()):
                 raise PlanningError('candidate-first replan changed article identity')
+            slug = row.get('slug')
+            if not fixed and (not isinstance(slug, str) or not _PLANNING_SLUG.fullmatch(slug)):
+                invalid_slug_positions.append(index)
+                continue
             validate_candidate(row)
-        return CandidateBatch(rows,metadata)
+            accepted.append(row)
+        return CandidateBatch(accepted, metadata, invalid_slug_positions=invalid_slug_positions)
     prompt = CONTRACT + '\n' + (
         "企画候補は、商品選定・根拠情報の審査に合格するまで暫定的なものとして扱ってください。\n"
         "各候補には、具体的な想定読者、事前知識、購入目的、適切な説明の深さを含む `reader_persona` を設定してください。\n"
@@ -299,7 +318,7 @@ def discover_candidates(*, candidate_first=False, fixed=None, excluded_slugs=(),
         batch = _discover_local_candidates(prompt)
         return {'candidates': list(batch)}, batch.provider_metadata
     value, metadata = route('planner', PLANNING_SCHEMA, prompt, local)
-    return CandidateBatch([_with_popular_axis(row) for row in value['candidates']], metadata)
+    return CandidateBatch([_with_popular_axis(_fresh_url_name(row)) for row in value['candidates']], metadata)
 
 
 def plan_candidate_groups(topic: dict, pool: list[dict]) -> tuple[dict, dict]:
@@ -474,7 +493,7 @@ def validate_candidate(candidate: dict) -> None:
         if axis['id'] in axis_ids:
             raise PlanningError(f'duplicate comparison axis id: {axis["id"]}')
         axis_ids.add(axis['id'])
-    if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)+', candidate['slug']):
+    if not isinstance(candidate['slug'], str) or not _PLANNING_SLUG.fullmatch(candidate['slug']):
         raise PlanningError(f'invalid candidate slug: {candidate["slug"]}')
 
 
