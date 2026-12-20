@@ -193,10 +193,19 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
     # Replenish only after all proposals were excluded, and only while the
     # provider produces new themes. Existing role timeout remains the bound.
     # One selected theme still owns exactly one scheduled job.
+    malformed_refill_used=False
     while True:
         source=provided if provided is not None else discover_candidates(
             candidate_first=True,excluded_slugs=rejected_slugs,
-            rejected_themes=rejected_themes,replenish=bool(seen_slugs))
+            rejected_themes=rejected_themes,replenish=bool(seen_slugs or malformed_refill_used))
+        invalid_positions=getattr(source,'invalid_slug_positions',())
+        for position in invalid_positions:
+            _append_jsonl(STATE_ROOT/'fresh-topic-attempts.jsonl',{
+                'at':utcnow().isoformat(),'status':'PLANNING_INVALID_INPUT',
+                'reason':'invalid_slug_format','candidate_index':position})
+        if provided is None and invalid_positions and not source and not malformed_refill_used:
+            malformed_refill_used=True
+            continue
         rejections=[]
         ranked=rank_candidates(source,feedback,rejections=rejections)
         candidates=[]
