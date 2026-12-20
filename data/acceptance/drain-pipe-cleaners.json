@@ -1,0 +1,113 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e8b76be0e00d8ba93b0fcab91007e24a0c0e11bc71f63b5b8e5b3a8992601af0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19531,
+    "member_binding_revision": 4,
+    "output_tokens": 1071,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 130,
+    "reused_product_qa": true,
+    "session_id": "01a29257-1a2c-7361-bd93-9304a5a8d0da",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f30444d2198ad746298691282563398abf75e21e231aab2c0b8fa90499ec737e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「ピーピースルーF 業務用排水管洗浄剤」、掲載文は「性状:アルカリ性顆粒状」。排水管用の顆粒製品として識別でき、定番の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 10857"
+          }
+        ],
+        "reason": "掲載名の「パイプユニッシュ プロ」「濃縮タイプ」と掲載文の「本体 400g×5本」から商品を識別できる。レビュー数10857件も人気・定番の切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pourable_liquid",
+            "quote": "パイプユニッシュ パイプクリーナー 液体 800g×5本"
+          },
+          {
+            "axis_id": "pourable_liquid",
+            "quote": "高粘度ジェルが汚れにしっかり密着"
+          }
+        ],
+        "reason": "掲載名に「パイプユニッシュ パイプクリーナー 液体 800g×5本」、掲載文に「高粘度ジェル」とあり、液体・ジェルの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pourable_liquid",
+            "quote": "性状:アルカリ性(液体)"
+          },
+          {
+            "axis_id": "pourable_liquid",
+            "quote": "排水口へ注ぎ込み、反応時間をとるだけで排水管の汚れに作用する"
+          }
+        ],
+        "reason": "掲載名は「ピーピースカット 1kg」、掲載文は「性状:アルカリ性(液体)」「排水口へ注ぎ込み」と記載。液体を注ぐ切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "powder",
+            "quote": "リンレイ ウルトラハードクリーナーパイプ用 500g 粉末 パイプクリーナー"
+          }
+        ],
+        "reason": "掲載名の「リンレイ ウルトラハードクリーナーパイプ用 500g 粉末 パイプクリーナー」から、排水パイプ用の粉末製品として識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "powder",
+            "quote": "商品の形状 粉末"
+          }
+        ],
+        "reason": "掲載名の「アズマジック排水パイプ洗浄剤」「CH850」と掲載文の「商品の形状 粉末」から商品を識別でき、粉末の切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のないEvidenceのみの審査。6商品はいずれも排水パイプ用洗浄剤で、掲載情報から各商品の識別と割り当てられた切り口への適合を確認できる。p1とp4は「ピーピースルーF」と「ピーピースカット」で形状も顆粒状と液体、p2とp3は「プロ 濃縮タイプ」と通常の「パイプユニッシュ 液体」として掲載されている。色や販売単位だけが異なる同一商品の組み合わせを示す証拠はない。性能や安全性について掲載文の宣伝表現を裏付け済みの事実とは扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
