@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "92273f5c8a99ab2f2562ceb01f0b6d860f380824c7e159fd4e65a2e6dcd2eaea",
+  "generated_at": "2026-12-20T07:47:20.981604+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7022ba8eca411a22a6175abd62cc187910a2117873d357a50f119286ca793cbb",
+  "member_binding_revision": 170,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "981bd591fbf03bb2a1e91ba0a04429e73b300cc1116295e86d7ff41c809ba5b2",
+  "public_asset": {
+    "bytes": 121314,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7022ba8eca411a22a6175abd62cc187910a2117873d357a50f119286ca793cbb",
+    "public_sha256": "4ae58739ad1bf35642d3d2d5980a315217af2bdcad6f5ca4f644d534a707ae32",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T08-01-08-01a29089-a16b-7672-a7f3-a6799fa6a151.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T07:47:20.982849+00:00",
+  "summary": "Hands fit cooking parchment to a baking tray in a lived-in kitchen. Verified PNG, 1536×1024.",
+  "thread_id": "01a2926a-8a3e-7291-9ced-13bf9774802e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 59619,
+    "input_tokens": 66049,
+    "output_tokens": 1125,
+    "reasoning_output_tokens": 127,
+    "total_tokens": 67174,
+    "uncached_input_tokens": 6430
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home kitchen",
+  "visual_qa": {
+    "image_sha256": "7022ba8eca411a22a6175abd62cc187910a2117873d357a50f119286ca793cbb",
+    "model": "gpt-6-sol",
+    "reason": "クッキングシートを天板に敷く場面で、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
