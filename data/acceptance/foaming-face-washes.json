@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a9bca46d1df2d24571689cd641c5b1af26875a999306eee70317cbe6d174ca06",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19657,
+    "member_binding_revision": 4,
+    "output_tokens": 1229,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 353,
+    "reused_product_qa": true,
+    "session_id": "01a293ad-58f8-7b72-a120-8cb7af5d5a86",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2349dcba9612f6ff17637c09ff49ae8b20d73140bb69ddce7a5794f00d9f2385",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "キュレル 泡洗顔料 150ml 医薬部外品"
+          }
+        ],
+        "reason": "掲載タイトル「キュレル 泡洗顔料 150ml 医薬部外品」で泡洗顔料と識別できる。提示された評価4.4、レビュー4271件も「人気・定番」の紹介材料になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "泡洗顔料 - 10位"
+          }
+        ],
+        "reason": "掲載タイトルでアネラホワイトの炭酸泡洗顔料と識別できる。商品ページにはレビュー2128件と「泡洗顔料 - 10位」の記載があり、「人気・定番」に沿う。宣伝文句を洗浄性能の実証として扱う必要はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mens_daily",
+            "quote": "Dove クリーンコンフォート メンズ 泡洗顔 ポンプ 130ml + 詰め替え用 110ml×2個"
+          }
+        ],
+        "reason": "掲載タイトルに「Dove クリーンコンフォート メンズ 泡洗顔 ポンプ 130ml + 詰め替え用 110ml×2個」とあり、男性向け泡洗顔料の本体を含むセットと識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mens_daily",
+            "quote": "メンズビオレ 泡タイプ薬用アクネケア洗顔 本体 150ml"
+          }
+        ],
+        "reason": "掲載タイトル「メンズビオレ 泡タイプ薬用アクネケア洗顔 本体 150ml」から、男性向け泡洗顔料の本体と識別できる。p3とはブランドと商品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fragrance_free",
+            "quote": "合成界面活性剤、香料、着色料、防腐剤、すべて無添加。"
+          }
+        ],
+        "reason": "掲載タイトルでMIYOSHIの泡の洗顔せっけん本体と識別できる。商品ページに香料無添加が明記され、担当グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fragrance_free",
+            "quote": "着色料・香料・防腐剤・品質安定剤・鉱物油・アルコールが無添加。"
+          }
+        ],
+        "reason": "掲載タイトルでカウブランド無添加のポンプ付き泡洗顔料と識別できる。商品ページに香料無添加が明記され、担当グループに適合する。p5とはブランドと商品系列が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも泡洗顔料として識別でき、割り当てられた紹介グループに適合する。ブランドと商品名から相互の重複を示す根拠はなく、各商品を事実に沿って紹介できる。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
