@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a07f495a8bcfba7f7a1506d95ed6bfdb55cc3d6e254ea87383f87066c72f49cc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20330,
+    "member_binding_revision": 4,
+    "output_tokens": 1209,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 185,
+    "reused_product_qa": true,
+    "session_id": "01a29431-c855-7200-b235-09d4a7894786",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0a40055be318c0d6e19c93869ef31abde1ff3d5cbd55fda460bd905ae5e5c83e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "シークリスタルス エプソムソルト オリジナル 2.2kg 約14回分 入浴剤 無香料"
+          }
+        ],
+        "reason": "掲載タイトルの「シークリスタルス エプソムソルト オリジナル」「入浴剤 無香料」で商品と用途を識別できる。提示された評価4.3、レビュー14,822件は人気・定番の切り口にも沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "入浴剤 バスソルト マグネシウム 保湿 (国産 天然成分) 無香料 EPSOPIA エプソピア"
+          }
+        ],
+        "reason": "掲載タイトルの「EPSOPIA エプソピア」「入浴剤 バスソルト」「無香料」で、p1とは異なる商品と入浴用途を識別できる。提示された評価4.4、レビュー7,669件は人気・定番の切り口にも沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented",
+            "quote": "バスソルト グーテナハト ホップ&バレリアンの香り 850g リラックス 入浴料"
+          }
+        ],
+        "reason": "掲載タイトルがクナイプの入浴料とホップ＆バレリアンの香りを明示し、香りを楽しむグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scented",
+            "quote": "アーユルタイム リフレッシュデイ バスソルト レモングラス&ベルガモットの香り 本体 ボトル 520g"
+          }
+        ],
+        "reason": "掲載タイトルがアーユルタイムの入浴剤とレモングラス＆ベルガモットの香りを明示する。p3とはブランドと商品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnesium_chloride",
+            "quote": "全身から 塩化マグネシウム を補給することで"
+          }
+        ],
+        "reason": "掲載タイトルでAQUA GIFTの入浴剤と識別でき、掲載文に「塩化マグネシウム」とあるため担当グループに適合する。肌への効果や体内への補給という宣伝文句は裏付けられた性能として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnesium_chloride",
+            "quote": "塩化マグネシウム 計量スプーン付き 純度99％以上 クロライドエプソムソルト (2kg, フレーク)"
+          }
+        ],
+        "reason": "掲載タイトルがBASSPAの塩化マグネシウム製品を示し、掲載文の「お湯180Lに付属のスプーン(30CC)1杯～2杯(15～50g)を入れ、よく混ぜて入浴してください」が入浴用途を示す。p5とはブランドと掲載された商品が異なる。純度や保湿性能は追加の裏付けなしに主張しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は掲載情報からそれぞれ識別でき、いずれも入浴用の商品として企画に適合する。香りの2商品と塩化マグネシウムを使った2商品は、掲載文言で各グループへの所属を確認できる。人気・定番の2商品には提示された評価・レビュー数がある。性能や効能を示す宣伝文句は推薦の根拠に含めない。記事がないため記事固有の項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
