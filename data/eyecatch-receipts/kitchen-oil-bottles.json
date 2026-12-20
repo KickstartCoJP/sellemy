@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "af8dc090fceaa486dfe5765dce1a24ad7ec150498e23874831a6e4dff74e3095",
+  "generated_at": "2026-12-20T15:51:00.806995+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "97cd78ed8bb79ad508fd81dce42f80cc326c722e30d20e9a6633cdeed5c24852",
+  "member_binding_revision": 171,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "86cb26167ca5ab2b41f0d80ca67b5c82c8adf8cef32d604f25b6444797c5722d",
+  "public_asset": {
+    "bytes": 131416,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "97cd78ed8bb79ad508fd81dce42f80cc326c722e30d20e9a6633cdeed5c24852",
+    "public_sha256": "fe5125499ab8c08197c1c3dd83466b851f4248048d1a2e5a03baafe85020605c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 92.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T20-50-49-01a2934a-49c4-7fb3-90b4-b8160d696a58.jsonl",
+      "used_percent": 8.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 92.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T15:51:00.808699+00:00",
+  "summary": "調理中にオイルボトルからフライパンへ油を注ぐ場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2934a-49c4-7fb3-90b4-b8160d696a58",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 133944,
+    "input_tokens": 140134,
+    "output_tokens": 814,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 140948,
+    "uncached_input_tokens": 6190
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen cooking scene",
+  "visual_qa": {
+    "image_sha256": "97cd78ed8bb79ad508fd81dce42f80cc326c722e30d20e9a6633cdeed5c24852",
+    "model": "gpt-6-sol",
+    "reason": "料理用オイルボトルからフライパンに油を注ぐ場面で、手やボトルに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
