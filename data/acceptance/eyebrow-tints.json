@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a3f479565bac3309e7fcf128e0578c9859d5fa99a8d1ca25b3afadb7fb674c02",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20385,
+    "member_binding_revision": 4,
+    "output_tokens": 1055,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 255,
+    "reused_product_qa": true,
+    "session_id": "01a2955f-188c-7770-900d-2bd3b0ebbca4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "907ef6840d6c3657ca0cbf74b66a20bded4cece18ea339045c494f33b2bdc02d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Fujiko(フジコ) 眉ティントSVR 02モカブラウン"
+          }
+        ],
+        "reason": "掲載名の「眉ティントSVR」が商品を識別し、5274件のレビューが「人気・定番」の紹介切り口を支える。色番号は同じ掲載情報内で食い違う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "メークソリューション アイブロウティント ダークブラウン"
+          }
+        ],
+        "reason": "掲載名の「メークソリューション アイブロウティント ダークブラウン」で商品を識別できる。594件のレビューがあり、指定グループで紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light_brown",
+            "quote": "Fujiko(フジコ) 眉ティントADV (03ライトブラウン)"
+          }
+        ],
+        "reason": "掲載名と色欄が「眉ティントADV」の03ライトブラウンを示し、指定グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light_brown",
+            "quote": "セブンデイズ アートアイブロウ 【新色 ライトブラウン】"
+          }
+        ],
+        "reason": "掲載名がセブンデイズ アートアイブロウのライトブラウンを示し、指定グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "draw_lines",
+            "quote": "ポップベリー ビーマユ ティントペン チャコール 3ml アイブロウ 眉ティント"
+          }
+        ],
+        "reason": "掲載名と形状欄から、眉を描くためのティントペンとして識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "draw_lines",
+            "quote": "直径1ミリにも満たない極細筆で、テクニック要らずで簡単に繊細な線を描けます。"
+          }
+        ],
+        "reason": "掲載名はリムーバー付きの眉用リキッドを示しており、交換部品だけの商品ではない。掲載文には細筆で線を描ける旨が明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のため根拠情報のみを審査した。6商品はいずれも眉ティントとして識別でき、指定された紹介グループに沿って紹介できる。p1とp3は掲載名で「眉ティントSVR」と「眉ティントADV」という異なる系列として示されており、同一商品の色違いと断定する根拠はない。p1の色番号は掲載情報内で食い違うため、記事で具体的な色番号を述べる際は確認が必要。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
