@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "21e0fd3ae1892c0be981de7816a31613f15e7fd72309358a37c8cbdf478581fe",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20598,
+    "member_binding_revision": 4,
+    "output_tokens": 1130,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 179,
+    "reused_product_qa": true,
+    "session_id": "01a290f7-5604-71a0-a6ad-64debbc973aa",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "55a8754b524946a9839ea1bb7c71776bb95e994b05fdaab52fb5c7d073356eb0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「エレコム 有線キーボード メンブレン ブラック TK-FFCM01BK」。テンキー付きの有線キーボードとして紹介でき、p3・p5とは型番とキー方式または配列が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「ロジクール 有線 キーボード 耐水 K120 USB接続 日本語配列 テンキー 薄型 有線キーボード 国内正規品」。K120として識別できる有線キーボードで、定番の選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tenkeyless_compact",
+            "quote": "デスク周りのスペースを有効に使えるテンキーレスのコンパクトタイプです。"
+          }
+        ],
+        "reason": "掲載タイトルは「エレコム(ELECOM) キーボード 有線 メンブレン コンパクトキーボード ブラック TK-FCM103XBK」。掲載文にテンキーレスと明記され、割り当てられた切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tenkeyless_compact",
+            "quote": "テンキーを省いた幅約30.6cmの有線キーボードです。"
+          }
+        ],
+        "reason": "掲載タイトルは「サンワサプライ 有線キーボード テンキーレス 日本語86キー USB・PS/2対応 幅30.6cm ブラック SKB-KG3BKN2」。テンキーレスであることと幅が掲載文に示され、机の幅を意識した紹介ができる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pantograph",
+            "quote": "キータイプには、ノートパソコンのキーボードと同じ、軽い力で打鍵できる「パンタグラフ方式」を採用しています。"
+          }
+        ],
+        "reason": "掲載タイトルは「エレコム キーボード 有線 パンタグラフ コンパクトキーボード ブラック TK-FCP097BK」。パンタグラフ方式が明示され、同じエレコムのp1・p3とも型番およびキー方式が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pantograph",
+            "quote": "ノートパソコンと同じパンタグラフキー方式を採用しています。"
+          }
+        ],
+        "reason": "掲載タイトルは「サンワサプライ 有線キーボード USB Type-C接続 (Windows・Mac・Android・iPad OS対応) 薄型スリムタイプ テンキー付き パンタグラフ ブラック SKB-SL31CBK」。パンタグラフ方式が明示され、同じサンワサプライのp4とは型番、キー方式、テンキーの有無が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも有線キーボードで、掲載タイトルに示されたブランド・型番と方式・接続方式などから個別に識別できる。各商品は割り当てられた紹介切り口に適合し、確認できた事実に基づく簡潔な紹介が可能。重複を示す積極的な証拠はない。記事は未提出のため記事専用項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
