@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "21e0fd3ae1892c0be981de7816a31613f15e7fd72309358a37c8cbdf478581fe",
+  "generated_at": "2026-12-20T01:19:24.072344+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9336e517007254459098d55a57b06a758bfa27763b31e83da7ef0e2bc3d86ae3",
+  "member_binding_revision": 169,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "55a8754b524946a9839ea1bb7c71776bb95e994b05fdaab52fb5c7d073356eb0",
+  "public_asset": {
+    "bytes": 161724,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9336e517007254459098d55a57b06a758bfa27763b31e83da7ef0e2bc3d86ae3",
+    "public_sha256": "016ec39d8c85e4ea39fde390f7667bdac2dd65f274ee83539499a1712bd5f2fc",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T08-01-08-01a29089-a16b-7672-a7f3-a6799fa6a151.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T01:19:24.073684+00:00",
+  "summary": "接続ケーブルとテンキー、机上の配置が分かる有線キーボードの使用場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29089-a16b-7672-a7f3-a6799fa6a151",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 107018,
+    "input_tokens": 113222,
+    "output_tokens": 802,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 114024,
+    "uncached_input_tokens": 6204
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "9336e517007254459098d55a57b06a758bfa27763b31e83da7ef0e2bc3d86ae3",
+    "model": "gpt-6-sol",
+    "reason": "有線キーボードを設置している場面で、手や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
