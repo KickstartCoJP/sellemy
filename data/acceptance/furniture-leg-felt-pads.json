@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "95301b91220630c48d866ab14971f0dd374385cdc7b7726a748f3f72e0dc0808",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21021,
+    "member_binding_revision": 4,
+    "output_tokens": 1043,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 150,
+    "reused_product_qa": true,
+    "session_id": "01a293dd-ee0c-7bf3-b171-c5734916d67d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "851ac947a3673a22cff5d9644beea68b59f2950041691c227e8cc6d9c9e109ba",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「丸型フェルト家具パッド48枚入り」「直径2.5cmの家具脚用保護パッド」とあり、家具脚向けの既成丸型パッドとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「15 x 11cm ベージュカーボンフェルト 8枚セット」「必要なサイズや形状に簡単にカット可能」とあり、家具脚向けのカット可能なシートとして紹介できる。p1の丸型パッドとは形態が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mixed_shapes",
+            "quote": "120 x 150 mm(2個)、直径25mm(24個)、直径 30 mm(16個)、直径40mm(12個)"
+          }
+        ],
+        "reason": "掲載文に「120 x 150 mm(2個)、直径25mm(24個)、直径 30 mm(16個)、直径40mm(12個)」とあり、角形のシートと複数サイズの丸形を含む。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mixed_shapes",
+            "quote": "寸法18 x 18 mm(32個)、25 x 25 mm(18個)、24 x 40 mm(12個)、40 x 40 mm(8個)、170 x 85 mm(1個)、直径20mm(32個)、直径 25 mm(18個)、直径40mm(8個)"
+          }
+        ],
+        "reason": "掲載文は角形と丸形の寸法をそれぞれ列挙しており、両方を使い分ける切り口に合う。p3とはブランドと掲載された構成が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cut_to_fit",
+            "quote": "裏面粘着式なので、別途接着剤を用意せず、必要な長さと形に切って貼るだけ。"
+          }
+        ],
+        "reason": "掲載文に「幅3cm」「1mの帯状フェルトシート」「必要な長さと形に切って貼る」とあり、家具脚に合わせて切る用途が明確。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cut_to_fit",
+            "quote": "取り付け場所に合わせて自由にカットできる。"
+          }
+        ],
+        "reason": "「レック ホームフェルト フリー 70 O-288」と識別でき、掲載文に「取り付け場所に合わせて自由にカットできる」とある。家具への使用も「床・家具のキズや音を防止する」と記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家具用フェルトパッドまたは切って使うフェルト材で、各紹介切り口に沿って個別に紹介できる。p1とp2は同じブランドだが、掲載情報は丸型48枚とカット可能な長方形8枚という異なる形態を示しており、同一商品の色・包装違いと判断する根拠はない。記事本文がないため、記事に関する項目は未評価とする。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

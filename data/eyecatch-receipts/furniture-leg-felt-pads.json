@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "95301b91220630c48d866ab14971f0dd374385cdc7b7726a748f3f72e0dc0808",
+  "generated_at": "2026-12-20T14:47:50.796984+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7061f50bd38dc920d472217255bb83efb89f872291be25ecf07af41033f1beaa",
+  "member_binding_revision": 171,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "851ac947a3673a22cff5d9644beea68b59f2950041691c227e8cc6d9c9e109ba",
+  "public_asset": {
+    "bytes": 150646,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7061f50bd38dc920d472217255bb83efb89f872291be25ecf07af41033f1beaa",
+    "public_sha256": "cb744828582d06bce71bf70db4bafb73fef8931790c2f895f136d5b6fb83591b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 92.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/20/rollout-2026-12-20T20-50-49-01a2934a-49c4-7fb3-90b4-b8160d696a58.jsonl",
+      "used_percent": 8.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 92.0,
+    "roll": 12,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T14:47:50.798316+00:00",
+  "summary": "椅子の脚底面にフェルトを合わせる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2934a-49c4-7fb3-90b4-b8160d696a58",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115265,
+    "input_tokens": 121331,
+    "output_tokens": 812,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 122143,
+    "uncached_input_tokens": 6066
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home floor-level scene",
+  "visual_qa": {
+    "image_sha256": "7061f50bd38dc920d472217255bb83efb89f872291be25ecf07af41033f1beaa",
+    "model": "gpt-6-sol",
+    "reason": "家具の脚の先端に傷防止フェルトを貼ろうとしている場面で、手指や家具に明らかな視覚的破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
