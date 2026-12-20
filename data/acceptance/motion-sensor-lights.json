@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2d70338211ad042130f6934ef048e9d80fc28060fa46f4e2efcd145936cb2104",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23615,
+    "member_binding_revision": 4,
+    "output_tokens": 1166,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 227,
+    "reused_product_qa": true,
+    "session_id": "01a2938d-399d-74a0-b767-c54098dfa244",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4a424f480e70e2f180a148f5dec58ad85286997959e2167126d026ac44591e3b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「センサーライト 屋外 ソーラーライト 人感センサー付き」。屋外の玄関先などを対象とするライトとして紹介できる。出典：https://www.amazon.co.jp/dp/B0HJBV48JS",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「人感＆明暗センサーライト」「室内照明」「電池式」と明記する。p1とは設置場所と給電方式が異なる室内灯として紹介できる。出典：https://www.amazon.co.jp/dp/B09W5J1BTT",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "plug_in_footlights",
+            "quote": "Lyridz センサーライト 室内 足元灯 コンセント 常夜灯 人感センサー 明暗センサー LEDフットライト 電球色"
+          }
+        ],
+        "reason": "掲載情報は室内用のコンセント式足元灯と明記する。人感・明暗センサーの使い分けを紹介できる。出典：https://www.amazon.co.jp/dp/B0CD7V8HXJ",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "plug_in_footlights",
+            "quote": "明るさ調節(10段階)・点灯時間設定可能/足元灯 コンセント式"
+          }
+        ],
+        "reason": "掲載情報は室内用のコンセント式足元灯と明記する。掲載された明るさ・点灯時間の設定を用途に沿って紹介できる。出典：https://www.amazon.co.jp/dp/B0FHF1CK39",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_magnetic_lights",
+            "quote": "人感センサーライト 室内 LED バー ライト 充電式 キャビネットライト 2200mAh 40cm 昼白色 超薄型設計 手元灯 マグネット LEDライト 足元灯"
+          }
+        ],
+        "reason": "掲載タイトルは室内用の充電式バーライトと磁石による設置を示す。棚や廊下で使うライトとして紹介できる。出典：https://www.amazon.co.jp/dp/B09LV6P9VT",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_magnetic_lights",
+            "quote": "ヨルテラス 人感 センサーライト 室内 足元灯 フットライト TypeC充電式 マグネット着脱式 じんわり光る 明るさ調節機能付き CHO-JU (昼白色20cm)"
+          }
+        ],
+        "reason": "掲載タイトルは室内用のType-C充電式・マグネット着脱式足元灯と明記する。p5とは別ブランドの別商品として識別できる。出典：https://www.amazon.co.jp/dp/B0CB88ZDGF",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも人感センサーライトで、各掲載情報から商品形態と割当グループへの適合を確認できる。屋外ソーラー式、室内電池式、コンセント式2商品、充電・磁石着脱式2商品として識別でき、同一本体の色・数量違いを示す証拠はない。各商品を用途に沿って紹介できる。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

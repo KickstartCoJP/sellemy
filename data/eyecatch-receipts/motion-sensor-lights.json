@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2d70338211ad042130f6934ef048e9d80fc28060fa46f4e2efcd145936cb2104",
+  "generated_at": "2026-12-20T16:34:36.391855+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ddb9f1e78688199228cb0a2b7f0f66262bd89470725ea2c79e87f708e7d8ff84",
+  "member_binding_revision": 173,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4a424f480e70e2f180a148f5dec58ad85286997959e2167126d026ac44591e3b",
+  "public_asset": {
+    "bytes": 71282,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ddb9f1e78688199228cb0a2b7f0f66262bd89470725ea2c79e87f708e7d8ff84",
+    "public_sha256": "4045b25f570850180a4874095d227a734aa4f8efaaaf707f2c0f089aa3c45927",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T01-08-39-01a29436-5a9e-7442-ba61-858e476d5303.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 53,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-20T16:34:36.394223+00:00",
+  "summary": "夜の玄関へ続く廊下で、コンセント式の足元灯が歩く人の足元を照らす一場面。PNG、1536x1024を確認済み。",
+  "thread_id": "01a2944d-7cc8-7dc3-9d95-2909674c4a55",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 65616,
+    "input_tokens": 96604,
+    "output_tokens": 648,
+    "reasoning_output_tokens": 71,
+    "total_tokens": 97252,
+    "uncached_input_tokens": 30988
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "ddb9f1e78688199228cb0a2b7f0f66262bd89470725ea2c79e87f708e7d8ff84",
+    "model": "gpt-6-sol",
+    "reason": "玄関のコンセントに足元灯があり、廊下を歩く人物の脚や履物にも明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
