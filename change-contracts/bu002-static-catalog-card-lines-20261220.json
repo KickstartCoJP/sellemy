@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-LEGACY-436-CONTINUOUS-RECOVERY-20261115",
+  "instruction_ref": "既刊スマートロック訂正と通常記事公開の生成HTML競合を分離",
+  "instruction": "静的カタログの生成HTMLをカード1件につき1行にし、別カードの訂正と通常公開の追加が同じ行を更新しないようにする。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1114",
+    "https://github.com/KickstartCoJP/sellemy/pull/1115"
+  ],
+  "allowed_paths": [
+    "pipeline/listing_static.py",
+    "tests/test_seo_catalog_snapshots.py",
+    "change-contracts/bu002-static-catalog-card-lines-20261220.json"
+  ],
+  "preserved_rules": [
+    "記事・商品・画像・リンク・カード順・公開データは変えない。",
+    "公開済みHTMLはこのPRで一括書き換えない。正式承認後の通常生成で改行が入る。",
+    "公開手順や承認権限は不変。別ファイルの競合や同じカードの修正は対象外。"
+  ],
+  "acceptance_tests": [
+    "tests/test_seo_catalog_snapshots.py"
+  ]
+}

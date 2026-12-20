@@ -47,7 +47,12 @@ def update(page: Path, rows: list[dict], *, kind: str) -> int:
     before, tail = text.split(START, 1)
     _, after = tail.split(END, 1)
     item = article_card if kind == 'article' else product_card
-    cards = ''.join(item(row) for row in rows)
+    # Keep unrelated card edits on separate diff lines. Character references
+    # preserve any line breaks from catalog text without splitting a card.
+    cards = '\n'.join(
+        item(row).replace('\r', '&#13;').replace('\n', '&#10;')
+        for row in rows
+    )
     output = before + START + '\n' + cards + '\n' + END + after
     if text != output:
         page.write_text(output, encoding='utf-8')

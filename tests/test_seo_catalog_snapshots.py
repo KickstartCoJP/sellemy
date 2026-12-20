@@ -75,3 +75,62 @@ def test_publication_gate_exact_paths_updated():
     paths = publication_paths('x', 'beauty')
     assert {'articles.html', 'products.html'} <= paths
     assert 'pipeline/listing_static.py' not in paths
+
+
+def test_each_card_is_a_line_without_changing_links_or_text(tmp_path):
+    for kind in ('article', 'product'):
+        path = tmp_path / f'{kind}.html'
+        path.write_text('before' + listing_static.START + listing_static.END + 'after')
+        rows = [
+            {'category': 'gadget', 'slug': s, 'articleSlug': s, 'title': 'two\nlines',
+             'summary': 'CR\rLF\n & < >', 'name': 'display\nname',
+             'imageUrl': '/img/cover.png', 'articleTitle': 'title\nwith line break'}
+            for s in ('old', 'new')
+        ]
+        render = listing_static.article_card if kind == 'article' else listing_static.product_card
+        listing_static.update(path, rows, kind=kind)
+        block = path.read_text().split(listing_static.START)[1].split(listing_static.END)[0]
+        lines = block.strip('\n').split('\n')
+        assert len(lines) == len(rows)
+        assert [line.replace('&#13;', '\r').replace('&#10;', '\n') for line in lines] == [
+            render(row) for row in rows
+        ]
+        parser = Links()
+        parser.feed(block)
+        assert parser.hrefs == ['/article/gadget/old.html', '/article/gadget/new.html']
+        assert path.read_text().startswith('before' + listing_static.START)
+        assert path.read_text().endswith(listing_static.END + 'after')
+
+
+def test_unrelated_correction_and_append_merge(tmp_path):
+    import subprocess
+
+    path = tmp_path / 'articles.html'
+    rows = [
+        {'category': 'gadget', 'slug': slug, 'title': title, 'summary': summary}
+        for slug, title, summary in [
+            ('smart-locks', 'Smart locks', 'Original summary'),
+            ('unrelated', 'Unrelated', 'Keep this card'),
+            ('last', 'Last prior article', 'Keep order'),
+        ]
+    ]
+    fixed = [dict(rows[0], summary='Corrected summary'), *rows[1:]]
+    keyboard = dict(rows[-1], slug='wired-keyboards', title='Wired keyboards', summary='Added')
+    for name, selected in [('base', rows), ('fix', fixed), ('publish', [*rows, keyboard])]:
+        path = tmp_path / name
+        path.write_text(listing_static.START + listing_static.END)
+        listing_static.update(path, selected, kind='article')
+    result = subprocess.run(
+        ['git', 'merge-file', '-p', 'fix', 'base', 'publish'],
+        cwd=tmp_path, check=True, capture_output=True, text=True,
+    )
+    assert result.stdout.count('Corrected summary') == 1
+    assert 'Original summary' not in result.stdout
+    parser = Links()
+    parser.feed(result.stdout)
+    assert parser.hrefs == [
+        '/article/gadget/smart-locks.html',
+        '/article/gadget/unrelated.html',
+        '/article/gadget/last.html',
+        '/article/gadget/wired-keyboards.html',
+    ]
