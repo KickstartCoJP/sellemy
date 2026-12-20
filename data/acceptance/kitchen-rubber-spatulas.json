@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8c833d40a9d64de432208f1b4f6dffa12f6110a4fb50ef766b0f130a2f4dec16",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18348,
+    "member_binding_revision": 4,
+    "output_tokens": 1282,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 451,
+    "reused_product_qa": true,
+    "session_id": "01a2951a-22c6-71f2-9e7b-e285c812795e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f5261c7d71188ae39379b6a84ccc22591e4e34e97786aa732868cc0c4e6879a7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「シリコンゴムベラ 小」「1611」とあり、抜粋に「サイズ:30×257×12mm」とある。小型のゴムベラとして識別し紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「シリコーンゴムヘラ 大 黒 №3530」とあり、抜粋に「ヘラ部：約5.7×1.1×7.5cm」とある。p1とは型番と寸法が異なる大型品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "one_piece",
+            "quote": "素材・材質:シリコンゴム(完全一体成型) 中子:ステンレス"
+          }
+        ],
+        "reason": "掲載タイトルはナガオのゴムヘラ大・小2本セットを示し、抜粋に「素材・材質:シリコンゴム(完全一体成型) 中子:ステンレス」とある。一体成型の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "one_piece",
+            "quote": "トラモンティーナ ソフッタ 耐熱 シリコン スパチュラ 固め ゴムベラ 一体成型 へら 食洗機対応 耐熱210度 25855/160"
+          }
+        ],
+        "reason": "掲載タイトルに「トラモンティーナ ソフッタ」「一体成型」「25855/160」とあり、一体成型のスパチュラとして識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_head",
+            "quote": "サイズ ‎26 x 4.5 x 1 cm"
+          }
+        ],
+        "reason": "掲載タイトルはRÖSLEのスパチュラ「12436」を示し、抜粋には幅4.5cmと幅5cmの表記がある。小さめのヘラ先という切り口で紹介できるが、本文で正確な幅を断定する際は表記の食い違いに注意が必要。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_head",
+            "quote": "サイズ:222×30×8mm"
+          }
+        ],
+        "reason": "掲載タイトルに「貝印 KAI スリム シリコーン ヘラ SELECT100 DH3142」とあり、抜粋に「サイズ:222×30×8mm」とある。細めのヘラとして切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもゴムベラ・スパチュラで、掲載情報から各グループに沿って紹介できる。p1とp2は同一ブランドだが、型番と寸法が異なり、同一商品を色だけ変えたものと示す根拠はない。記事は未提出のため、本文に関する項目は判定しない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
