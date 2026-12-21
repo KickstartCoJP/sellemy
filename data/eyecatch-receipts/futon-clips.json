@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "aee9fe8e0b33222ef1085688106980e5a80a28c249f62e5d4530fbdf3382db98",
+  "generated_at": "2026-12-21T21:02:31.815363+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c01a27df7bdb40dcb85a1f7919fea4d96ba599e263e360fc2542f034f3e5630d",
+  "member_binding_revision": 181,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "948973d37dd30a86c917fa9cfbb6478aebd4e8180e89418c045039c1e50ec38a",
+  "public_asset": {
+    "bytes": 105050,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c01a27df7bdb40dcb85a1f7919fea4d96ba599e263e360fc2542f034f3e5630d",
+    "public_sha256": "0baa52fe66dce56b83876b2173ac0cf720eae2c6c03b559091984cbb47e4b172",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T03-33-10-01a299e1-0190-7fb1-9a81-a98aa4912c1f.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T21:02:31.816419+00:00",
+  "summary": "ベランダの手すりに掛けた布団を、布団ばさみで留める一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a299e1-0190-7fb1-9a81-a98aa4912c1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 107028,
+    "input_tokens": 111225,
+    "output_tokens": 677,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 111902,
+    "uncached_input_tokens": 4197
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lived-in Balcony Editorial",
+  "visual_qa": {
+    "image_sha256": "c01a27df7bdb40dcb85a1f7919fea4d96ba599e263e360fc2542f034f3e5630d",
+    "model": "gpt-6-sol",
+    "reason": "布団ばさみがベランダの手すりに掛けた布団を挟んでおり、手や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
