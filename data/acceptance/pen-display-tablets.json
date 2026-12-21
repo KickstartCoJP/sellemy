@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1249de29c6dbed105fde00bf5ebcc4ee8963685ab97fa18f08b8c045afbfe847",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20718,
+    "member_binding_revision": 4,
+    "output_tokens": 1022,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 213,
+    "reused_product_qa": true,
+    "session_id": "01a297e5-fbd6-70a3-b622-1bdd2922ac30",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3f31e9ad6f5286dd4be393beeb2416e538f341a3243b748da1847f3f067fefb0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「Wacom Cintiq 16 FHD」「Model Name DTK1660K1D」「15.6 inch Full HD LCD」とあり、液晶ペンタブレットとして識別できる。レビュー数1899件も提示されており、定番の候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「Wacom One LCD Pen Tablet 13 (Gen.1)」とあり、p1とは異なる製品系列の液晶ペンタブレットと分かる。レビュー数1555件が提示され、定番の候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_display",
+            "quote": "Artist 12 second is equipped with an 11.9-inch LCD panel"
+          }
+        ],
+        "reason": "掲載資料に「Artist 12 second is equipped with an 11.9-inch LCD panel」とあり、約12インチの液晶ペンタブレットとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_display",
+            "quote": "Kamvas 12, Deluxe Edition, 11.6-Inch"
+          }
+        ],
+        "reason": "掲載資料に「Kamvas 12, Deluxe Edition, 11.6-Inch」とあり、p3とは異なる系列の約12インチの液晶ペンタブレットとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_display",
+            "quote": "GAOMON LCD Tablet PD2200 - 21.5 Inch"
+          }
+        ],
+        "reason": "掲載資料に「GAOMON LCD Tablet PD2200 - 21.5 Inch」とあり、21.5インチの液晶ペンタブレットとして紹介できる。資料内で保証期間の記載が食い違うため、その期間は未確認として扱う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_display",
+            "quote": "The Artist 22 Second features a 21.5-inch large display"
+          }
+        ],
+        "reason": "掲載資料に「The Artist 22 Second features a 21.5-inch large display」とあり、p3とは異なるArtist 22セカンドの21.5インチ製品として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルと取得済み資料から、それぞれ異なる液晶ペンタブレットとして識別できる。p1とp2はCintiq 16とWacom One 13、p3とp6はArtist 12セカンドとArtist 22セカンドであり、未判定ペアにも同一本体を示す積極的な根拠はない。各商品は割り当てられた紹介切り口に適合し、確認済みの事実に基づいて個別に紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
