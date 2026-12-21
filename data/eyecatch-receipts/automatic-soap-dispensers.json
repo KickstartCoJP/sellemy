@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2ccfb59302fc54b743306cd44ee2bea383858afb0f3f458f1120040ea2ea0d76",
+  "generated_at": "2026-12-21T05:50:50.396592+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "92a47400eac3fd67ddf9b3484a067b9e8e78afedfecb9b4c856e99c996a15ac4",
+  "member_binding_revision": 177,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "59004dcfbd418cd82f283b58057da780c152d99aa572aa5136a09c288b7bee41",
+  "public_asset": {
+    "bytes": 133416,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "92a47400eac3fd67ddf9b3484a067b9e8e78afedfecb9b4c856e99c996a15ac4",
+    "public_sha256": "e5b139ab70f8cf817ef4673358c00c2e3c8ada5545e0e84cf6eeda53214e913b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 87.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T11-17-25-01a29663-accc-7822-abf0-ebe5ce6af02e.jsonl",
+      "used_percent": 13.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 87.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T05:50:50.398374+00:00",
+  "summary": "家庭の洗面台で自動ディスペンサーから手に泡を受ける場面。設置場所と本体の大きさが分かる構図。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29663-accc-7822-abf0-ebe5ce6af02e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 139134,
+    "input_tokens": 145458,
+    "output_tokens": 798,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 146256,
+    "uncached_input_tokens": 6324
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom lifestyle",
+  "visual_qa": {
+    "image_sha256": "92a47400eac3fd67ddf9b3484a067b9e8e78afedfecb9b4c856e99c996a15ac4",
+    "model": "gpt-6-sol",
+    "reason": "洗面台で手のひらに泡を受ける場面で、手やディスペンサーに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
