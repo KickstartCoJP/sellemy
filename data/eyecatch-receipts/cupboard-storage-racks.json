@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "82b205b51d46f5ddb01e153b142fc9c20faac7819884e0784c5a07d498c45e8f",
+  "generated_at": "2026-12-21T10:48:53.530250+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "22ccf3ab9365755079785a06b62672ac3c14b06ec0593652cea8d05c41e3eae8",
+  "member_binding_revision": 179,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c2ab02523f419d9664bc6a27fb37772513d5f7403328d6d6ce5de9355c6f3058",
+  "public_asset": {
+    "bytes": 98362,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "22ccf3ab9365755079785a06b62672ac3c14b06ec0593652cea8d05c41e3eae8",
+    "public_sha256": "4e80940f509577a70caf28baf1fa41046a5883a3f3262e775519024c0235f94c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T19-37-02-01a2982d-1b07-7eb1-9fc4-d6584e57122e.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T10:48:53.531814+00:00",
+  "summary": "食器棚のラックに収めた食器を取り出す場面。棚内の高さと出し入れの余裕が伝わる構図。PNG、1536x1024を確認済み。",
+  "thread_id": "01a2982d-1b07-7eb1-9fc4-d6584e57122e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 225683,
+    "input_tokens": 232086,
+    "output_tokens": 1142,
+    "reasoning_output_tokens": 67,
+    "total_tokens": 233228,
+    "uncached_input_tokens": 6403
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen storage",
+  "visual_qa": {
+    "image_sha256": "22ccf3ab9365755079785a06b62672ac3c14b06ec0593652cea8d05c41e3eae8",
+    "model": "gpt-6-sol",
+    "reason": "食器棚内の収納ラックと食器が写っており、手やラックに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

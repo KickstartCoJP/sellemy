@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "82b205b51d46f5ddb01e153b142fc9c20faac7819884e0784c5a07d498c45e8f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19252,
+    "member_binding_revision": 4,
+    "output_tokens": 1140,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 175,
+    "reused_product_qa": true,
+    "session_id": "01a2982a-e193-7cb0-8350-7db976d40e25",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c2ab02523f419d9664bc6a27fb37772513d5f7403328d6d6ce5de9355c6f3058",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Set of 2 wire racks for kitchen organization"
+          }
+        ],
+        "reason": "掲載資料の「Set of 2 wire racks for kitchen organization」「Useful for storing dishes, cups, cans, etc」から、食器棚で使えるキッチンラックとして紹介できる。評価4.2、レビュー13,096件という提供データも「人気・定番」の切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "MUJI 15919840 Acrylic Divider, Large"
+          }
+        ],
+        "reason": "掲載資料の「MUJI 15919840 Acrylic Divider, Large」と寸法記載から、p1とは異なる仕切棚として識別できる。評価4.4、レビュー1,628件という提供データは「人気・定番」の切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_width",
+            "quote": "S (Width 15.0 - 24.0 x Depth 5.1 x Height 7.3 inches (38.3 - 61 x 13 x 18.5 cm))"
+          }
+        ],
+        "reason": "掲載資料に「Telescopic Rack」とあり、幅を約38.3～61cmに調整できるSサイズのラックとして識別できる。食器棚での使用も掲載資料に記載されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_width",
+            "quote": "Yamazaki 5399 Extendable Storage Rack, 2-Tier, White, Approx. W: 10.6 to 17.7 x D: 7.9 x H: 6 inches (27 to 45 x 20 x 15.2 cm)"
+          }
+        ],
+        "reason": "掲載資料の「Yamazaki 5399 Extendable Storage Rack, 2-Tier」と幅27～45cmの記載から、伸縮式の2段収納ラックとして識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "plate_storage",
+            "quote": "アーネスト 【日本製】 ディッシュラック (2個組) 頑丈 (耐荷重5kg) 吊せる/置ける (プレートラック) 大手飲食店愛用ブランド A-75058"
+          }
+        ],
+        "reason": "掲載資料の「ディッシュラック (2個組)」「吊せる/置ける (プレートラック)」から、皿の収納を対象とするラックとして識別できる。2個組は販売数量であり、別商品として数えていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "plate_storage",
+            "quote": "Yamazaki 5641 Tower Dish Rack, 2-Tier, White, Approx. W 11.8 x D 5.9 x H 3.9 inches (30 x 15 x 10 cm), Plate Storage"
+          }
+        ],
+        "reason": "掲載資料の「Yamazaki 5641 Tower Dish Rack, 2-Tier」と「Plate Storage」から、長皿向けの収納ラックとして識別できる。p4とは型番、商品名、用途が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は食器棚で使う収納ラック・仕切棚として識別でき、各紹介切り口に2商品ずつ適合する。p4とp6は同じブランドだが、掲載タイトル上は型番と用途が異なり、同一商品の証拠はない。記事が未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
