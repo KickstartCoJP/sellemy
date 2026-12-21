@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1448e9b46e24efe00c6e7d7f2a98375ee4c548ce6589e1314678cd396b83ae20",
+  "generated_at": "2026-12-21T19:18:52.667169+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b421530006b0a398469ccf4177940d1cfe37b1628d6ff333b68cf10b82589ecb",
+  "member_binding_revision": 181,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a9f28df461eb4f053a0de3fa7d17f3bec18c990ae6538241467429f75101e326",
+  "public_asset": {
+    "bytes": 198400,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b421530006b0a398469ccf4177940d1cfe37b1628d6ff333b68cf10b82589ecb",
+    "public_sha256": "1408011b43578eb2f2f161c5482e58f56694b5a06336418e16ce0bf350d7728e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T03-33-10-01a299e1-0190-7fb1-9a81-a98aa4912c1f.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 43,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T19:18:52.668775+00:00",
+  "summary": "デスクマットを机に敷き、範囲を確かめるワークスペースの一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a299e1-0190-7fb1-9a81-a98aa4912c1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 56672,
+    "input_tokens": 60885,
+    "output_tokens": 712,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 61597,
+    "uncached_input_tokens": 4213
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial Home Workspace",
+  "visual_qa": {
+    "image_sha256": "b421530006b0a398469ccf4177940d1cfe37b1628d6ff333b68cf10b82589ecb",
+    "model": "gpt-6-sol",
+    "reason": "机の上にデスクマットが明確に写っており、見える手や物の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
