@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d04609f2e4404d7fef5a7c639c4272fddc153eb0a74b6d839de9614ef36baea3",
+  "generated_at": "2026-12-21T11:46:54.654266+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4508b4d058ff109cbb65ab501bec7a41dc6ff55f5ac1fd8830ea61fcce9c2f8a",
+  "member_binding_revision": 180,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "20137d4db3d3e0c701d8677adfac334aa942eef86b0ec8b09b5383d84fe9b9f0",
+  "public_asset": {
+    "bytes": 102218,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4508b4d058ff109cbb65ab501bec7a41dc6ff55f5ac1fd8830ea61fcce9c2f8a",
+    "public_sha256": "4ad9cfdcb3b26edf2e73ff4dd01dfc73bb191e115c91216b62aafba65d16ac71",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T20-21-11-01a29855-8585-7bb2-aa2e-7f07e6a8dc03.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T11:46:54.655545+00:00",
+  "summary": "鏡の前で眉をブラシで描き、コームも手元に置いた場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29855-8585-7bb2-aa2e-7f07e6a8dc03",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 40277,
+    "input_tokens": 46273,
+    "output_tokens": 659,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 46932,
+    "uncached_input_tokens": 5996
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "refined vanity",
+  "visual_qa": {
+    "image_sha256": "4508b4d058ff109cbb65ab501bec7a41dc6ff55f5ac1fd8830ea61fcce9c2f8a",
+    "model": "gpt-6-sol",
+    "reason": "眉にブラシを当てる場面が記事のテーマに合っており、手指や物体に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
