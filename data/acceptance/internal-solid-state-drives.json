@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ce3d43ad10ab7e5d3d69224aa5c144f30625fd34ce28f8cb1701676a83f3a6e7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20907,
+    "member_binding_revision": 4,
+    "output_tokens": 1191,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 135,
+    "reused_product_qa": true,
+    "session_id": "01a2983f-207e-77f1-a6a1-dff82ee28c5a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "18f92f55dc66b857a0f0153cb56ed89fd030069e6588ff9237dfa53aaf61e1dc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Fanxiang SSD 256GB【Boasting Durable TCL】 S101 SATA 2.5\" 7mm 3D NAND TLC SATAⅢ 6Gb/s Internal SSD 256"
+          }
+        ],
+        "reason": "掲載情報はfanxiang S101の256GB・2.5インチSATA内蔵SSDと示す。レビュー件数も示されており、「人気・定番」の切り口で紹介できる。出典：https://www.amazon.co.jp/dp/B09XDJWWG7?th=1",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Crucial CT1000 GB MX500 SSD 1000 GB Internal 2.5 inch 7 mm MX500"
+          }
+        ],
+        "reason": "掲載情報はCrucial MX500の1TB・2.5インチSATA内蔵SSDと示す。レビュー件数も示されており、「人気・定番」の切り口で紹介できる。出典：https://www.amazon.co.jp/dp/B077PSMJZS?th=1",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pcie_gen3_nvme",
+            "quote": "Silicon Power SP001TBP34A60M28 SSD 1TB 3D NAND M.2 2280 PCIe 3.0x4 NVMe 1.3 P34A60 Series"
+          }
+        ],
+        "reason": "掲載情報はSilicon Power P34A60の1TB・M.2 2280 PCIe Gen3x4 NVMe内蔵SSDと示し、担当グループに合う。出典：https://www.amazon.co.jp/dp/B0812Y64G9?th=1",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pcie_gen3_nvme",
+            "quote": "Interface: M.2 2280 (PCIe Gen 3 x 4, NVMe 1.4). You can choose a capacity of 512 GB, 1 TB, or 2 TB"
+          }
+        ],
+        "reason": "掲載情報はfanxiang S501Qの512GB・M.2 2280 PCIe Gen3x4 NVMe内蔵SSDと示す。p1とは接続方式と製品系列が異なる。出典：https://www.amazon.co.jp/dp/B0CNSV1M47?th=1",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pcie_gen4_nvme",
+            "quote": "Hanye HE70 1TB PCIe Gen4x4 SSD"
+          },
+          {
+            "axis_id": "pcie_gen4_nvme",
+            "quote": "Hanye's PCIe NVMe M.2 2280 built-in SSD adopts a PCI Express 4.0 x 4 interface"
+          }
+        ],
+        "reason": "掲載情報はHanye HE70の1TB・M.2 2280 PCIe Gen4x4 NVMe内蔵SSDと示し、担当グループに合う。出典：https://www.amazon.co.jp/dp/B0BY292WLX?th=1",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pcie_gen4_nvme",
+            "quote": "Acer Predator M.2 SSD 1TB GM7 NVMe2.0 2280 PCIe Gen4x4"
+          }
+        ],
+        "reason": "掲載情報はAcer Predator GM7の1TB・M.2 2280 PCIe Gen4x4 NVMe内蔵SSDと示す。p5とはブランドと製品系列が異なり、担当グループに合う。出典：https://www.amazon.co.jp/dp/B0CB2BMQZJ?th=1",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも内蔵SSDで、掲載情報から異なる製品として識別できる。各商品は割り当てられた紹介切り口に合い、容量・接続方式など確認できる事実を使って個別に紹介できる。記事は未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
