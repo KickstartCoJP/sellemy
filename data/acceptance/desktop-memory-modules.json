@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "eeed2f4b57acbf693b7aa0443f8bea0d1e76b0edcd4128030d7351512ee6da8a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19579,
+    "member_binding_revision": 4,
+    "output_tokens": 1165,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 210,
+    "reused_product_qa": true,
+    "session_id": "01a29815-60c4-7a71-ae0a-3aacb2665d26",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9d3a05a4f858eff27b95cdefda8e34030b49e637904096edf6ea60be80a86394",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報にCorsair VENGEANCE LPX、型番CMK32GX4M2E3200C16、DDR4、32GB（16GB×2）、デスクトップ用とある。人気・定番の切り口には掲載評価4.6、レビュー20,461件が対応する。3200MHzでの動作にはBIOS設定等が必要と掲載情報に明記されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報にCorsair VENGEANCE LPX、型番CMK16GX4M2A2666C16、DDR4-2666、16GB（8GB×2）、デスクトップ用とある。人気・定番の切り口には掲載評価4.5、レビュー5,678件が対応する。p1とは型番、容量、記載速度が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ddr4_3200_jedec",
+            "quote": "Standard: DDR4 for desktop; Operating voltage: 1.2 v; JEDEC compliant product (not equipped with XMP2.0)"
+          }
+        ],
+        "reason": "掲載情報にTEAMGROUP ELITE PLUS、型番TPRD416G3200HC22DC01、デスクトップ用DDR4-3200、16GB（8GB×2）、JEDEC準拠とある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ddr4_3200_jedec",
+            "quote": "2x 16GB DDR4-3200 (PC4-25600) / CL22 Desktop Memory (32GB)\n1.2V Low Power Consumption / Meets JEDEC Standards"
+          }
+        ],
+        "reason": "掲載情報にSilicon Power、型番SP032GBLFU320F22、デスクトップ用DDR4-3200、32GB（16GB×2）、JEDEC規格準拠とある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ddr3_1600_240pin",
+            "quote": "CFD Sales CFD Sales Desktop PC Memory DDR3-1600 (PC3-12800) 8GB x 2 (16GB) Compatibility Guaranteed Unlimited Warranty 240-pin Panram W3U1600PS-8G"
+          }
+        ],
+        "reason": "掲載情報にCFD Panram、型番W3U1600PS-8G、デスクトップ用DDR3-1600、16GB（8GB×2）、240ピンとある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ddr3_1600_240pin",
+            "quote": "Silicon Power DDR3 1600 PC3-12800 2x 8GB (16GB) 240Pin 1.5V CL11 Mac Memory SP016GBLTU160N22"
+          }
+        ],
+        "reason": "掲載情報にSilicon Power、型番SP016GBLTU160N22、デスクトップ用DDR3-1600、16GB（8GB×2）、240ピンとある。p4とはDDRの世代と型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもデスクトップPC用メモリとして識別でき、指定された紹介切り口に合う。p1とp2は同系列だが型番、容量、記載速度が異なり、p4とp6はDDRの世代と型番が異なる。各商品の紹介に使える事実が掲載情報にあり、商品選定と紹介の成立性を認める。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
