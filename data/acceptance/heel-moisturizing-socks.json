@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "79dc29cc898d34f381d39642647e87f162e9fc453299a5fd7c49aaa81d9e41a9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21244,
+    "member_binding_revision": 4,
+    "output_tokens": 1249,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 248,
+    "reused_product_qa": true,
+    "session_id": "01a29aa3-7897-7763-916f-cbc3f4d838eb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fb9a67a311ef76b90e613bf99f5f02b83693a20295b6cd38fcf927bab7849a30",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "かかとちゃん 【小林製薬】 角質化したガサガサがはくだけでしっとり 寝るときの集中ケア M-Lサイズ 1足分"
+          }
+        ],
+        "reason": "「かかとちゃん 【小林製薬】」の就寝時向けかかとケア用品として識別できる。人気・定番枠で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "[YUMISS]【3足組】かかとケア靴下 かかと保湿ソックス"
+          }
+        ],
+        "reason": "YUMISSのかかとケア靴下として識別でき、p1とはブランドと掲載商品が異なる。保湿用の靴下を探す読者に紹介できる。掲載文中の「3倍保湿効果」などの性能表現を実証済みの効果として扱う必要はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "apply_before_wearing",
+            "quote": "お風呂上がりやおやすみ前に保湿クリームをたっぷり塗ってから着用してください。"
+          }
+        ],
+        "reason": "ユースキン ヒールガードとして識別でき、クリームを塗ってから履く使い方が掲載情報に明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "apply_before_wearing",
+            "quote": "お風呂上がり、かかとにジェルを塗り、就寝時にご着用頂くことをおすすめします。"
+          }
+        ],
+        "reason": "DFsuccesのかかとケア靴下として識別でき、ジェルを塗ってから着用する使い方が掲載情報に明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wear_without_applying",
+            "quote": "山忠独自の保湿シートを二重構造の生地に挟み込んだ設計。"
+          },
+          {
+            "axis_id": "wear_without_applying",
+            "quote": "保湿クリームなどを使わずに着用できるサポータータイプ。"
+          }
+        ],
+        "reason": "温むすび「足うら美人 おやすみサポーター」として識別できる。保湿シートを備え、クリームを使わずに履く切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wear_without_applying",
+            "quote": "太陽ニット かかとツルツル靴下 レディース かかと保湿 かかとケア 毛混 あったか 二重編み 保湿シート付き 乾燥対策 日本製 23-25cm ブラック 710"
+          },
+          {
+            "axis_id": "wear_without_applying",
+            "quote": "【削らない・塗らない、手軽なお手入れ】 いつもの靴下のように履くだけで、毎日のかかとケアに。"
+          }
+        ],
+        "reason": "太陽ニットの品番710のかかとケア靴下として識別できる。保湿シート付きで、塗らずに履く切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもかかとケア用の靴下・サポーターで、掲載情報から別のブランドまたは商品系列として識別できる。各商品は割り当てられた紹介切り口に沿って紹介でき、明白な重複や対象外の商品はない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
