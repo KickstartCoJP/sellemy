@@ -1,0 +1,380 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/dailygoods/dining-placemats.html",
+  "category": "dailygoods",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "double_layer_fabric",
+      "keywords": [
+        "布製の二層仕立て"
+      ],
+      "label": "布製の二層仕立て"
+    },
+    {
+      "id": "wipe_clean_pu",
+      "keywords": [
+        "拭いて手入れできるPU製"
+      ],
+      "label": "拭いて手入れできるPU製"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/dining-placemats/dining-placemats.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "268ea05e2ccb8055039f7271741abb95b549a1a499a09640e83f16b1044bfb71",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 20979,
+      "member_binding_revision": 4,
+      "output_tokens": 1119,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 228,
+      "session_id": "01a297dc-a96d-7a50-bf63-bdb88ec41758",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "rating: 4.4; review_count: 739"
+            }
+          ],
+          "reason": "掲載情報に「PVC Placemats x 6 Home Use (Brown)」とあり、食卓用マットとして識別できる。評価4.4、739件のレビューという提供データも「人気・定番」の紹介に使える。耐熱性能などの宣伝文句を実証済みの性能として扱う必要はない。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "rating: 4.0; review_count: 396"
+            }
+          ],
+          "reason": "掲載情報に「Set of 5 Placemats」「Made of PVC」とあり、p1とは別ブランド・別構成の食卓用マットとして紹介できる。評価4.0、396件のレビューという提供データがある。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "double_layer_fabric",
+              "quote": "By sewing together two layers of fabric"
+            }
+          ],
+          "reason": "掲載情報の「By sewing together two layers of fabric」が二層仕立てを示す。素材の詳細欄は「100% polyester」で、商品名の綿・麻という表現を素材の確定事実として使わなければ個別紹介が可能。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "double_layer_fabric",
+              "quote": "【Double-layered fabric・Thick】A thick placemat with a handwoven fabric feel"
+            }
+          ],
+          "reason": "掲載情報に「Double-layered fabric」と「By sewing together two layers of fabric」があり、指定グループに合う布製ランチョンマットとして紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wipe_clean_pu",
+              "quote": "PU leather is water-repellent and mildew-proof, making it easy to handle, stains can be quickly wiped off"
+            }
+          ],
+          "reason": "掲載情報はポリウレタンレザー製と記し、「stains can be quickly wiped off」と手入れ方法を明示している。拭いて手入れするPU製の紹介に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wipe_clean_pu",
+              "quote": "Easy to clean, just wash in water or wipe with a cloth to keep it clean"
+            }
+          ],
+          "reason": "商品名に「PUレーザ」、掲載本文に「Material: Leather, Synthetic leather」と「wipe with a cloth」があり、拭いて手入れする合成皮革製マットとして紹介できる。本文には「silicone placemat」ともあるため、シリコン製という断定は避ける必要がある。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6点はいずれも食卓用ランチョンマットで、指定された各紹介グループに収まる。p4とp6は同じブランドだが、掲載情報ではp4が二層縫製の布製、p6が拭き取り可能な合成皮革製とされ、同一商品の色・セット違いと判断する根拠はない。各商品の個別紹介に必要な情報があり、記事本文は未提出のため本文に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "excovip Placemats Nordic Style Selection Oil Resistant Non-Slip Insulation Washable Rectangle Woven Faux Linen PVC Placemats x 6 Home Use (Brown)",
+      "asin": "B07RYJW7NJ",
+      "brand": "excovip",
+      "candidate_price_observed_at": "2026-12-21T09:07:33.080814+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81lJf1IKPpL._AC_UL320_.jpg",
+      "observed_price": 1499,
+      "product_id": "AMZ-B07RYJW7NJ",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p1",
+      "review_count": 739,
+      "search_key": "excovip Placemats Nordic Style Selection",
+      "selection_reason": "excovip Placemats Nordic Style Selection Oil Resistant Non-Slip Insulation Washable Rectangle Woven Faux Linen PVC Placemats x 6 Home Use (Brown)",
+      "sources": [
+        {
+          "brand": "excovip",
+          "excerpt": "excovip Placemats Nordic Style Selection Oil Resistant Non-Slip Insulation Washable Rectangle Woven Faux Linen PVC Placemats x 6 Home Use (Brown)\nAbout this item\nSize: Approx. 17.7 x 11.8 inches (45 x 30 cm); Quantity: Set of 6; Material: PVC (polyvinyl chloride), environmentally friendly material, with anti-slip and insulating properties\n【High-quality material】Made from (PVC), so it is soft and light, with elasticity and durability. It has high heat resistance (up to a maximum temperature of 200°C), is resistant to friction, can be used to lay in the kitchen cabinet to prevent dishes from slipping, and is made from PVC (Polyvinyl Chloride), an environmentally friendly material, providing anti-slip and insulation\nEasy to Clean: With good water repellency, stains can be wiped off easily, it can be washed thoroughly, and it can also be water washed in a dishwasher. Compared to fabric, PVC does not grow mold, does not get oily, and always looks new\n【Protect your desktop】It has excellent breathability and insulation properties, so it prevents damage to the surface of the table\nWidely Used: Can be used not only for everyday dining tables, but also for kitchens, rooms, and other places. It goes well with restaurants and dining rooms. The elegant glossy material adds a glamorous atmosphere › See more product details\nColor Braun\nMaterial Polyvinyl Chloride\nSize 45*30CM\nBrand excovip\nOccasion Anniversary\nVisit the excovip Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "excovip Placemats Nordic Style Selection Oil Resistant Non-Slip Insulation Washable Rectangle Woven Faux Linen PVC Placemats x 6 Home Use (Brown)",
+          "url": "https://www.amazon.co.jp/dp/B07RYJW7NJ?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Set of 5 Placemats, Placemats, Table Mats, Stylish, Scandinavian, Water Repellent, Stain Resistant, Washable, Easy to Care, Anti-Slip, Abrasion Resistant, Heat Insulation, Decoration, Dining Table, Gorgeous Atmosphere, Made of PVC, For Home and Restaurants (5 Colors)",
+      "asin": "B09P7HHGPJ",
+      "brand": "Ｙヤクニタツ",
+      "candidate_price_observed_at": "2026-12-21T09:07:33.080814+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81X8AyYMmpL._AC_UL320_.jpg",
+      "observed_price": 750,
+      "product_id": "AMZ-B09P7HHGPJ",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 396,
+      "search_key": "Ｙヤクニタツ Set of 5 Placemats, Placemats, T",
+      "selection_reason": "Set of 5 Placemats, Placemats, Table Mats, Stylish, Scandinavian, Water Repellent, Stain Resistant, Washable, Easy to Care, Anti-Slip, Abrasion Resistant, Heat Insulation, Decoration, Dining Table, Gorgeous Atmosphere, Made of PVC, For Home and Restaurants (5 Colors)",
+      "sources": [
+        {
+          "brand": "Ｙヤクニタツ",
+          "excerpt": "Set of 5 Placemats, Placemats, Table Mats, Stylish, Scandinavian, Water Repellent, Stain Resistant, Washable, Easy to Care, Anti-Slip, Abrasion Resistant, Heat Insulation, Decoration, Dining Table, Gorgeous Atmosphere, Made of PVC, For Home and Restaurants (5 Colors)\nAbout this item\nMat Specifications: Size: 11.8 x 17.7 inches (30 x 45 cm) Weight: Approx. 80g/piece Material: PVC (passed European SGS Quality Inspection Certification) Color: 5 pieces of multicolor Package: Table mats * 5 pieces 【Improved design】This table mat is precisely woven, heat-pressed, and has no rough self-edges, allowing it to be freely cut or bent Heat resistant and non-slip, providing an effective thermal barrier to protect your table\n✅✅✅✅✅【Wide Compatibility】Not only for dining tables, but it can also be used in kitchens, rooms, offices, and other places Not only does it protect the desk, but it also makes it look clean 【Enhance the dining atmosphere】Decorate your dining table beautifully with a gorgeous placemat, elevating the dining atmosphere Simple meals become attractive, recommended for both family and single living\n✅✅✅✅✅【Easy to Clean】- Withstands temperatures from -40℃ to 220℃, does not stain or damage the table Machine washable Resistant to friction, it can be placed inside a kitchen cabinet to prevent dishes from slipping Eco-friendly PVC Material: Made with high quality PVC and fine workmanship, this food spill mat is durable and fade resistant Made of PVC material, it remains mold-free, oil-resistant, and always looks as new\n✅✅✅✅✅【PVC Material】: Environmentally friendly material, non-slip, heat-resistant (withstands up to a maximum temperature of 220℃), abrasion-resistant, and waterproof Special material: PVC (Polyvinyl Chloride), eco-friendly material, soft, lightweight, flexible, durable, easy to clean, heat-resistant, sturdy, stain-resistant Eco-friendly, non-toxic, and safe for all food items to be placed directly on it. 【Water-repellent and stain-resistant】: Even if it gets dirty, it can be quickly wiped clean and washed by hand or machine, maintaining cleanliness Very easy to clean and convenient\n✅✅✅✅✅【Nordic Design】: Bright Nordic placemats add a touch of elegance to your everyday dining table Suitable for various occasions such as holidays, family gatherings, home parties, everyday meals, Western restaurants, cafes, etc The elegant, glossy material creates a luxurious atmosphere Compared to cloth fabric, PVC does not develop mold, does not get oily, and is easy to clean It always looks new › See more product details\nColor A-Set of 5, Multicolor\nMaterial Plastic\nSize 30*45CM\nBrand Ｙヤクニタツ\nOccasion Office\nVisit the Ｙヤクニタツ Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Set of 5 Placemats, Placemats, Table Mats, Stylish, Scandinavian, Water Repellent, Stain Resistant, Washable, Easy to Care, Anti-Slip, Abrasion Resistant, Heat Insulation, Decoration, Dining Table, Gorgeous Atmosphere, Made of PVC, For Home and Restaurants (5 Colors)",
+          "url": "https://www.amazon.co.jp/dp/B09P7HHGPJ?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Demetex Placemat, Cotton, Linen Mat, Double Layer Sewing, Solid Color, Japanese Style, Flexible, Thick, Insulated, Anti-Slip, Easy Care, Washable, Kitchen, Decoration, Home Use, Restaurant, Room",
+      "asin": "B0DRRBVWPC",
+      "brand": "Demetex",
+      "candidate_price_observed_at": "2026-12-21T09:07:33.080814+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "double_layer_fabric",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/91qXDdOQXBL._AC_UL320_.jpg",
+      "observed_price": 1899,
+      "product_id": "AMZ-B0DRRBVWPC",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p3",
+      "review_count": 264,
+      "search_key": "Demetex Placemat, Cotton, Linen Mat, Dou",
+      "selection_reason": "Demetex Placemat, Cotton, Linen Mat, Double Layer Sewing, Solid Color, Japanese Style, Flexible, Thick, Insulated, Anti-Slip, Easy Care, Washable, Kitchen, Decoration, Home Use, Restaurant, Room",
+      "sources": [
+        {
+          "brand": "Demetex",
+          "excerpt": "Demetex Placemat, Cotton, Linen Mat, Double Layer Sewing, Solid Color, Japanese Style, Flexible, Thick, Insulated, Anti-Slip, Easy Care, Washable, Kitchen, Decoration, Home Use, Restaurant, Room\nAbout this item\nSize: about 48cm x 33cm After comparing several commercially available placemats, we ultimately decided that a size of 18.9 x 13.0 inches (48 x 33 cm) was the most optimal This size is larger than typical placemats, allowing for more dishes and filled with a sense of dining ritual\nMaterial: 100% polyester As it is a fabric product, there may be a slight error of a few millimeters. Please understand\nFeatures: A thick placemat with a handwoven fabric feel, finished very gently By sewing together two layers of fabric, it is designed to be durable and long-lasting for your enjoyment Because it is soft, it can be folded or rolled up when not in use, allowing for compact storage Eco-friendly, highly heat-resistant, and insulated, it can protect the table effectively without causing any damage\nWhere to Use: Not only can you use it for everyday dining tables, but it can also be used in kitchens, hotels, kindergartens, and homes The elegant, glossy material adds a sophisticated atmosphere Beautifully stylish placemats that fit perfectly on dining tables add fun to kitchen tables, restaurants, clubs, and more You can choose from a variety of colors\nCleaning: Fully machine washable › See more product details\nColor flax\nMaterial Polyester\nSize 33 cm x 48 cm, 4 pcs\nBrand Demetex\nShape Rectangular\nBrand: Demetex",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Demetex Placemat, Cotton, Linen Mat, Double Layer Sewing, Solid Color, Japanese Style, Flexible, Thick, Insulated, Anti-Slip, Easy Care, Washable, Kitchen, Decoration, Home Use, Restaurant, Room",
+          "url": "https://www.amazon.co.jp/dp/B0DRRBVWPC?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Senteria ランチョンマット布製 綿麻 マット 二層生地縫製 無地 和風 柔軟性 断熱 滑り止め お手入れ簡単 丸洗い キッチン 家庭用 レストラン用 ４枚セット(ブラウン)",
+      "asin": "B0CCN7RCGH",
+      "brand": "Senteria",
+      "candidate_price_observed_at": "2026-12-21T09:04:29.342484+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "double_layer_fabric",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/91AyNWPkXbL._AC_UL320_.jpg",
+      "observed_price": 1799,
+      "product_id": "AMZ-B0CCN7RCGH",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 216,
+      "search_key": "Senteria ランチョンマット布製 綿麻 マット 二層生地縫製 無地 和風 柔",
+      "selection_reason": "Senteria ランチョンマット布製 綿麻 マット 二層生地縫製 無地 和風 柔軟性 断熱 滑り止め お手入れ簡単 丸洗い キッチン 家庭用 レストラン用 ４枚セット(ブラウン)",
+      "sources": [
+        {
+          "brand": "Senteria",
+          "excerpt": "Senteria Placemat Cloth Cotton Linen Mat, Double Layer Sewing, Solid Color, Japanese Style, Flexible, Heat Insulation, Anti-Slip, Easy Care, Washable, For Kitchen, Home, Restaurant Use, Set of 4\nAbout this item\nSize & Color: Size: Approx. 18.1 x 11.8 inches (46 x 30 cm), Color: Brown (Set of 4), Weight: 71.7 g/piece, Material: 50% cotton linen & 50% polyester As this is a fabric product, there may be a slight error of a few millimeters. Please understand\n【Japanese-style Placemat】Elegant placemat to beautifully decorate your daily dining table The plain-dyed ikat pattern in a chic and calm atmosphere is perfect for daily meals, parties, and tea time Make a tasteful statement while entertaining The rustic kasuri-dyed uneven yarn offers a uniquely profound and elegant texture that you won't find anywhere else A solid-colored placemat that can be used for both Japanese and Western styles, exuding a Japanese warmth Additionally, with a wide variety of color variations, you can use it according to the season or your preference The rich color tones that go well with Japanese tableware enhance the dishes and create a chic dining table Try out a higher-level table coordination that highlights your dishes and tableware\n【Double-layered fabric・Thick】A thick placemat with a handwoven fabric feel, finished very gently By sewing together two layers of fabric, it is designed to be durable and long-lasting for your enjoyment Because it is soft, it can be folded or rolled up when not in use, allowing for compact storage Environmentally friendly, highly heat-resistant, and insulated, it can protect the table without causing any damage\n【Useful in Various Places】The placemats can be used not only in restaurants, but also in the kitchen, room, dining hall, hotel, kindergarten, home dining mat, etc Please note: Due to shipping reasons, the placemat will be delivered in a folded state This may cause creases, but they will disappear over time If you are concerned, it is more effective to iron at a low temperature\n【After Sale Service】To deliver safe and secure products to our customers, we conduct quality inspections on all items If you have any problem with the item you received, please contact us by email If there are any damaged parts, please send us a picture for confirmation, and we will replace or refund the item ※Actual color may differ slightly from the displayed color due to monitor settings Please understand in advance › See more product details\nColor Braun\nMaterial Cotton, Polyester\nSize 約46cmx30cm\nBrand Senteria\nShape Rectangular\nBrand: Senteria",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Senteria Placemat Cloth Cotton Linen Mat, Double Layer Sewing, Solid Color, Japanese Style, Flexible, Heat Insulation, Anti-Slip, Easy Care, Washable, For Kitchen, Home, Restaurant Use, Set of 4",
+          "url": "https://www.amazon.co.jp/dp/B0CCN7RCGH?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Univo Colors ランチョンマット 高質PUレザー 北欧 撥水 防汚 断熱 滑り止め 丸洗いOK 清潔しやすい 華やか 飾り 家庭用 レストラン用（43cm×30cm,2枚セット,グリーン）",
+      "asin": "B0BP28XXP3",
+      "brand": "univo colors",
+      "candidate_price_observed_at": "2026-12-21T09:04:29.342484+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "wipe_clean_pu",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71AE5yUm6qL._AC_SL1500_.jpg",
+      "observed_price": 2198,
+      "product_id": "AMZ-B0BP28XXP3",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 215,
+      "search_key": "univo colors ランチョンマット 高質PUレザー 北欧 撥水 防汚 断熱 滑り止",
+      "selection_reason": "【Care Instructions】Cannot be washed in a washing machine or sterilized in a microwave. PU leather is water-repellent and mildew-proof, making it easy to handle, stains can be quickly wiped off, and it can be cleaned with a soft, damp cloth or sponge. It is very convenient as it can be washed thoroughly!",
+      "sources": [
+        {
+          "brand": "univo colors",
+          "excerpt": "Univo Colors Placemat, High Quality PU Leather, Nordic Water Repellent, Stain Resistant, Insulated, Non-slip, Washable, Easy to Clean, Gorgeous Decoration, For Home Use, Restaurant Use, 16.9 x 11.8 inches (43 x 30 cm), Set of 2, Green)\nAbout this item\nSize & Color: 16.9 inch x 11.8 inch, surface green + reverse green 2-piece set. Slight measurement variances (about 0.2~0.6 inches) may occur. This luxurious placemat enhances your dishes and tableware, adding elegance to your table\n【Material】Made with high-quality polyurethane leather, fade-resistant, durable and long-lasting, does not curl, and can be used for a long period of time. Non-toxic, safe, and fade-resistant. The heat resistance temperature reaches 80°C, providing solid protection without scratching the table\n【Care Instructions】Cannot be washed in a washing machine or sterilized in a microwave. PU leather is water-repellent and mildew-proof, making it easy to handle, stains can be quickly wiped off, and it can be cleaned with a soft, damp cloth or sponge. It is very convenient as it can be washed thoroughly!\nSimple Design: The simple design and luxurious color combination are characteristic of Scandinavian style. It brings an elegant and refreshing feeling to your life. The simple and modern look is suitable for any furniture or setting\n【Notice】 ※Please note that there may be individual differences in the perception of smell for this product, but if you are concerned about the smell of PU leather, leaving it in a well-ventilated area for several hours to a few days will reduce the smell. ※The actual color may differ slightly from the monitor display. Please understand in advance. ※If there is any problem with the product, it can be exchanged free of charge within 20 months. If there is any issue within the warranty period, please feel free to contact the seller › See more product details\nColor green\nMaterial Faux Leather\nSize 43×30cm\nBrand univo colors\nShape Rectangular\nVisit the univo colors Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Univo Colors Placemat, High Quality PU Leather, Nordic Water Repellent, Stain Resistant, Insulated, Non-slip, Washable, Easy to Clean, Gorgeous Decoration, For Home Use, Restaurant Use, 16.9 x 11.8 inches (43 x 30 cm), Set of 2, Green)",
+          "url": "https://www.amazon.co.jp/dp/B0BP28XXP3?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "[Senteria]ランチョンマット キッチンマット おしゃれ 無地 PUレーザ 北欧 両面 方型 防水 滑り止め 汚れ防止 断熱 保護 お手入れ簡単 拭き取り可能 調理台 食卓 ４枚セット「45*30cm」(グレー×グリーン)",
+      "asin": "B0C1MH882Q",
+      "brand": "Senteria",
+      "candidate_price_observed_at": "2026-12-21T09:04:29.342484+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "wipe_clean_pu",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61uPWeHqG3L._AC_UL320_.jpg",
+      "observed_price": 2280,
+      "product_id": "AMZ-B0C1MH882Q",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p6",
+      "review_count": 90,
+      "search_key": "Senteria ランチョンマット キッチンマット おしゃれ 無地 PUレーザ 北",
+      "selection_reason": "[Senteria]ランチョンマット キッチンマット おしゃれ 無地 PUレーザ 北欧 両面 方型 防水 滑り止め 汚れ防止 断熱 保護 お手入れ簡単 拭き取り可能 調理台 食卓 ４枚セット「45*30cm」(グレー×グリーン)",
+      "sources": [
+        {
+          "brand": "Senteria",
+          "excerpt": "Senteria Placemat, Kitchen Mat, Stylish, Plain, PU Laser, Nordic, Double-Sided, Square Type, Waterproof, Anti-Slip, Stain Resistant, Heat Insulation, Protection, Easy to Clean, Wipe Off, Countertop, Dining Table, Set of 4, 17.7 x 11.8 inches (45 x 30 cm) (Gray x Green)\nAbout this item\n【Product Specifications】Size: Approx. 17.7 x 11.8 inches (45 x 30 cm), Thickness: Approx. 0.07 inches (1.8 mm), Weight: Approx. 4.2 oz (120 g) (per piece), Set: 4-piece set, Heat resistance: Approx. 212°F (100°C), Pattern type: Gray x Green, Material: Leather, Synthetic leather, Double-sided use Durable, non-slip and odorless\n【Water and Stain Repellent】Both sides have waterproof and oil-repellent treatment Easy to clean, just wash in water or wipe with a cloth to keep it clean The material does not fade, so it always looks new It has high heat resistance, excellent waterproofing, and is also resistant to friction Significantly reduces cleaning time\n【Double-Sided Usable Type】The silicone placemat has an elegant, glossy, and luxurious feel, making your dining table look vibrant The plain Nordic-style and stylish placemats make every meal enjoyable\n【Easy Storage】: Made from soft material, it can be rolled up compactly when not in use and stored in small spaces easily You can also cut it into your favorite shape\nUses: Not only can it be used for dining tables, but it can also be used in kitchens, rooms, hotels, kindergartens, etc Perfect for holidays, home parties, family gatherings, everyday meals, restaurants, coffee shops, and more! › See more product details\nColor 4 x Green\nMaterial Made of leather and synthetic leather\nSize 43 cm x 30 cm\nBrand Senteria\nOccasion party\nBrand: Senteria",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Senteria Placemat, Kitchen Mat, Stylish, Plain, PU Laser, Nordic, Double-Sided, Square Type, Waterproof, Anti-Slip, Stain Resistant, Heat Insulation, Protection, Easy to Clean, Wipe Off, Countertop, Dining Table, Set of 4, 17.7 x 11.8 inches (45 x 30 cm) (Gray x Green)",
+          "url": "https://www.amazon.co.jp/dp/B0C1MH882Q?th=1",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07RYJW7NJ",
+            "reason": "excovip Placemats Nordic Style Selection Oil Resistant Non-Slip Insulation Washable Rectangle Woven Faux Linen PVC Placemats x 6 Home Use (Brown)"
+          },
+          {
+            "anchor": null,
+            "asin": "B09P7HHGPJ",
+            "reason": "Set of 5 Placemats, Placemats, Table Mats, Stylish, Scandinavian, Water Repellent, Stain Resistant, Washable, Easy to Care, Anti-Slip, Abrasion Resistant, Heat Insulation, Decoration, Dining Table, Gorgeous Atmosphere, Made of PVC, For Home and Restaurants (5 Colors)"
+          }
+        ]
+      },
+      {
+        "axis_id": "double_layer_fabric",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Demetex Placemat, Cotton, Linen Mat, Double Layer Sewing, Solid Color, Japanese Style, Flexible, Thick, Insulated, Anti-Slip, Easy Care, Washable, Kitchen, Decoration, Home Use, Restaurant, Room",
+              "source_url": "https://www.amazon.co.jp/dp/B0DRRBVWPC"
+            },
+            "asin": "B0DRRBVWPC",
+            "reason": "Demetex Placemat, Cotton, Linen Mat, Double Layer Sewing, Solid Color, Japanese Style, Flexible, Thick, Insulated, Anti-Slip, Easy Care, Washable, Kitchen, Decoration, Home Use, Restaurant, Room"
+          },
+          {
+            "anchor": {
+              "quote": "Senteria ランチョンマット布製 綿麻 マット 二層生地縫製 無地 和風 柔軟性 断熱 滑り止め お手入れ簡単 丸洗い キッチン 家庭用 レストラン用 ４枚セット(ブラウン)",
+              "source_url": "https://www.amazon.co.jp/dp/B0CCN7RCGH"
+            },
+            "asin": "B0CCN7RCGH",
+            "reason": "Senteria ランチョンマット布製 綿麻 マット 二層生地縫製 無地 和風 柔軟性 断熱 滑り止め お手入れ簡単 丸洗い キッチン 家庭用 レストラン用 ４枚セット(ブラウン)"
+          }
+        ]
+      },
+      {
+        "axis_id": "wipe_clean_pu",
+        "products": [
+          {
+            "anchor": {
+              "quote": "【Care Instructions】Cannot be washed in a washing machine or sterilized in a microwave. PU leather is water-repellent and mildew-proof, making it easy to handle, stains can be quickly wiped off, and it can be cleaned with a soft, damp cloth or sponge. It is very convenient as it can be washed thoroughly!",
+              "source_url": "https://www.amazon.co.jp/dp/B0BP28XXP3?th=1"
+            },
+            "asin": "B0BP28XXP3",
+            "reason": "【Care Instructions】Cannot be washed in a washing machine or sterilized in a microwave. PU leather is water-repellent and mildew-proof, making it easy to handle, stains can be quickly wiped off, and it can be cleaned with a soft, damp cloth or sponge. It is very convenient as it can be washed thoroughly!"
+          },
+          {
+            "anchor": {
+              "quote": "[Senteria]ランチョンマット キッチンマット おしゃれ 無地 PUレーザ 北欧 両面 方型 防水 滑り止め 汚れ防止 断熱 保護 お手入れ簡単 拭き取り可能 調理台 食卓 ４枚セット「45*30cm」(グレー×グリーン)",
+              "source_url": "https://www.amazon.co.jp/dp/B0C1MH882Q"
+            },
+            "asin": "B0C1MH882Q",
+            "reason": "[Senteria]ランチョンマット キッチンマット おしゃれ 無地 PUレーザ 北欧 両面 方型 防水 滑り止め 汚れ防止 断熱 保護 お手入れ簡単 拭き取り可能 調理台 食卓 ４枚セット「45*30cm」(グレー×グリーン)"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 13,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "dining-placemats"
+}
