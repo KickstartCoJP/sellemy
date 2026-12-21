@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d8168cab280d13a186f9d198174b0603d5478dbfaefb53459cee0f9078273d44",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21761,
+    "member_binding_revision": 4,
+    "output_tokens": 1057,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 204,
+    "reused_product_qa": true,
+    "session_id": "01a29984-f8b6-73b2-b75c-5e48e0bb60bb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4fed3ccce7903a26ba81cd36986ac9e2a61be670015939a76a415901bbb358ce",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報は、iHouse allの海外用変換プラグで、A/O/BF/C形状とUSB端子2口を備えると示す。レビュー件数も多く、「人気・定番」の紹介候補として成立する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報は、MOMAXの海外用変換プラグで、C/BF/O/A形状と複数のUSB端子を備えると示す。p1とはブランドと端子構成が異なり、「人気・定番」の紹介候補として成立する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_charging",
+            "quote": "UGREEN【6-in-1／PD45W Type-C口／O／C／BF／Aタイププラグ】薄型 変換アダプター 旅行・出張 海外用 全世界対応 S534"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は、UGREEN S534をUSB-C端子付きの海外用変換アダプターと示しており、担当する紹介切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_charging",
+            "quote": "Anker Nano トラベルアダプタ (5-in-1, 20W) ホワイト - トラベルアダプタ AC×1 USB-C×2 USB-A×2"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は、Anker NanoをUSB-C端子2口付きのトラベルアダプターと示しており、担当する紹介切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "selectable_plug_parts",
+            "quote": "簡単に組み合わせて世界のプラグ形状に変幻自在！"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は、カシムラのサスケ NTI-13を、部品を組み合わせて渡航先のプラグ形状に合わせる海外用変換プラグと示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "selectable_plug_parts",
+            "quote": "エレコム 海外用 電源変換プラグ 4種セット(SE/C/O/BF) 二重安全設計 T-HPSETWH ホワイト"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は、エレコム T-HPSETWHをSE/C/O/BFの4種セットと示している。渡航先に合わせてプラグを選ぶ切り口に合い、p5の組み合わせ式とは別の商品である。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも海外用変換プラグとして識別でき、互いに異なる。各商品は割り当てられた紹介切り口に適合し、掲載情報から個別に紹介できる。記事は未提出のため、記事本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
