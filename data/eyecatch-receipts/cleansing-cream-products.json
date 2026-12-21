@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ae07f40f02f516bb861163fb43dd90b91c013d213406366ee8cfaebd6d6dccb7",
+  "generated_at": "2026-12-21T20:31:59.179500+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c5198ebbe848c91a2c4f22909a2668ebeb95339fb7fcd63f451059da3a44cbf1",
+  "member_binding_revision": 181,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "669d833a51148469b92edba0ea4b854fb66b294ce8b8fa100fd6a7a8e804d957",
+  "public_asset": {
+    "bytes": 93326,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c5198ebbe848c91a2c4f22909a2668ebeb95339fb7fcd63f451059da3a44cbf1",
+    "public_sha256": "736223086435f6c050a63edc9eb96a2579acc1c3140347f8d25508c9d591f5da",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T03-33-10-01a299e1-0190-7fb1-9a81-a98aa4912c1f.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 40,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T20:31:59.180959+00:00",
+  "summary": "洗面台でクレンジングクリームを使う直前の一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a299e1-0190-7fb1-9a81-a98aa4912c1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 81888,
+    "input_tokens": 86111,
+    "output_tokens": 696,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 86807,
+    "uncached_input_tokens": 4223
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial Skincare Ritual",
+  "visual_qa": {
+    "image_sha256": "c5198ebbe848c91a2c4f22909a2668ebeb95339fb7fcd63f451059da3a44cbf1",
+    "model": "gpt-6-sol",
+    "reason": "頬にクリームを塗る手や顔に明らかな形の異常はなく、クレンジングクリームの記事内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
