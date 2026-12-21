@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3c09850ecd0158b9aa905e49fbc7d1e52c1eb3b15b91783987f6a9f68fff0e69",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22195,
+    "member_binding_revision": 4,
+    "output_tokens": 1119,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 285,
+    "reused_product_qa": true,
+    "session_id": "01a29907-750c-7690-8458-9f42124db3d8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3640f3e7359b6fe8aefddc2799041aec2ab5c779486aa79942e24ec5d619db37",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "DUcareのフラットトップ型ファンデーションブラシ。商品掲載情報で単品のフェイスブラシと識別でき、定番の選択肢として紹介できる。「人気」の評価を掲載文の宣伝表現だけから断定する必要はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "DUcareのファンデーションブラシとコンシーラーブラシの2本セット。セット構成に沿った紹介ができる。p1と同一本体の数量違いであることは、提供資料から確認されていない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flat_for_liquid",
+            "quote": "ファンデーションブラシ 丸平型 リキッドファンデ最適"
+          }
+        ],
+        "reason": "DUcareのV08として掲載された丸平型のファンデーションブラシ。リキッドファンデーション向けの平型ブラシというグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flat_for_liquid",
+            "quote": "リキッドファンデーション専用に設計された平型ブラシ。"
+          }
+        ],
+        "reason": "docolorの平型ファンデーションブラシ。掲載情報がリキッドファンデーション用と明記しており、担当グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "with_storage",
+            "quote": "SHISEIDO(資生堂) ファンデーション ブラシ 131 (専用ケース付き)"
+          }
+        ],
+        "reason": "資生堂のファンデーションブラシ131。専用ケース付きと確認でき、収納に着目したグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "with_storage",
+            "quote": "【キャップ付き 】ブラシの毛先をしっかりと保護するキャップが付いており、衛生的に使用できます。【収納方法 】 化粧ブラシの中筒をブラシよりも上にスライドし、キャップを上から差し込んでください。"
+          }
+        ],
+        "reason": "DUcareのスライド式ブラシDS024。キャップ付きで収納方法も掲載されており、収納に着目したグループに合う。p1やp3とは異なるスライド式の構造が確認できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提供された商品情報では、6点はいずれもファンデーション用ブラシを含み、各紹介グループに適合する。p1とp2は同ブランドだが、同一本体を数量やセット内容だけ変えて販売しているという積極的な根拠はない。各商品を、確認できた形状、セット構成、ケース・キャップなどに沿って簡潔に紹介できる。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
