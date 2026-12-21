@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a2116eccea6978c71b7b9660e3d62d7753361c6abd01b245a52babc6865533d4",
+  "generated_at": "2026-12-21T18:21:52.418903+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1e8b10d5403e263b1e704918b07f4a05b062ec10f965d353dbda97c703a0e5e9",
+  "member_binding_revision": 180,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b4b8380ff1319e0123ac46341c7babdc275de578265df0b5a477c538554e598c",
+  "public_asset": {
+    "bytes": 117714,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1e8b10d5403e263b1e704918b07f4a05b062ec10f965d353dbda97c703a0e5e9",
+    "public_sha256": "2ba4edf0bf9ec1549b58e9a6345cad6539b956300a021b2c0a52450da5fd2829",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T20-21-11-01a29855-8585-7bb2-aa2e-7f07e6a8dc03.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T18:21:52.420230+00:00",
+  "summary": "洗面所の壁に取り付けたタオルバーへタオルを掛ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29855-8585-7bb2-aa2e-7f07e6a8dc03",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 145151,
+    "input_tokens": 150979,
+    "output_tokens": 684,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 151663,
+    "uncached_input_tokens": 5828
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in washroom",
+  "visual_qa": {
+    "image_sha256": "1e8b10d5403e263b1e704918b07f4a05b062ec10f965d353dbda97c703a0e5e9",
+    "model": "gpt-6-sol",
+    "reason": "洗面所のタオル掛けにタオルを掛ける場面で、手や設備に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
