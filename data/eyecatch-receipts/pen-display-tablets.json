@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1249de29c6dbed105fde00bf5ebcc4ee8963685ab97fa18f08b8c045afbfe847",
+  "generated_at": "2026-12-21T09:34:56.713316+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f9ff7a3d931532fc84b3abab2877f127c2914df1c95719f998bd3582a0bb6953",
+  "member_binding_revision": 178,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3f31e9ad6f5286dd4be393beeb2416e538f341a3243b748da1847f3f067fefb0",
+  "public_asset": {
+    "bytes": 113946,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f9ff7a3d931532fc84b3abab2877f127c2914df1c95719f998bd3582a0bb6953",
+    "public_sha256": "8436adcf9c2b8a39ef68ba2f57a176dd033ff7a0cc0e421c087f12cc59cd04da",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T16-49-20-01a29793-9178-7980-806a-da95b8b1ae01.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 61,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T09:34:56.714538+00:00",
+  "summary": "パソコンに接続した液晶ペンタブレットで描く一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29793-9178-7980-806a-da95b8b1ae01",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 113535,
+    "input_tokens": 119547,
+    "output_tokens": 703,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 120250,
+    "uncached_input_tokens": 6012
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "creative workspace",
+  "visual_qa": {
+    "image_sha256": "f9ff7a3d931532fc84b3abab2877f127c2914df1c95719f998bd3582a0bb6953",
+    "model": "gpt-6-sol",
+    "reason": "液晶ペンタブレットで描画する場面で、手指や機器に明らかな視覚的欠陥は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
