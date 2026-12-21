@@ -123,3 +123,56 @@ def test_replenishment_recognizes_repeat_even_with_changed_slug(monkeypatch, pla
     monkeypatch.setattr(pr, "discover_candidates", lambda **_: next(candidates))
     with pytest.raises(gr.NoFreshTheme, match="repeated excluded themes"):
         rs._plan(provided=None, exclude=[])
+
+# Production recurrences observed 12/21-22. Check older published rows,
+# in-flight jobs, and distinguish genuine neighboring purchase decisions.
+CONFIRMED_DEC22 = [
+    ("sink-drain-nets", "排水口用水切りネット", "kitchen-sink-drain-nets", "キッチン用排水口ネット"),
+    ("sink-drain-nets", "排水口用水切りネット", "drain-filter-nets", "排水口ネット"),
+    ("home-dehumidifiers", "家庭用除湿機", "home-dehumidifiers-6-picks", "除湿機"),
+    ("smartphone-in-car-holders", "車載スマートフォンホルダー", "smartphone-car-mounts", "車載スマホホルダー"),
+    ("electric-scalp-brushes", "電動頭皮ブラシ", "electric-scalp-massagers-for-home", "電動頭皮マッサージ器"),
+]
+
+
+@pytest.mark.parametrize("new_slug,new_theme,old_slug,old_theme", CONFIRMED_DEC22)
+def test_dec22_confirmed_public_and_inflight_intents(monkeypatch, planning_sources, new_slug, new_theme, old_slug, old_theme):
+    old = topic(old_slug, old_theme)
+    candidate = topic(new_slug, new_theme)
+    suffix = [topic(f"unrelated-{i}", f"別の商品分類{i}") for i in range(30)]
+    planning_sources.write_text(json.dumps([old, *suffix], ensure_ascii=False))
+    blocked = []
+    assert pr.rank_candidates([candidate], FEEDBACK, rejections=blocked) == []
+    assert blocked[0]["reasons"] == ["published_product_theme"]
+    planning_sources.write_text(json.dumps(suffix, ensure_ascii=False))
+    monkeypatch.setattr(pr, "_active_topic_intents", lambda: [old])
+    blocked.clear()
+    assert pr.rank_candidates([candidate], FEEDBACK, rejections=blocked) == []
+    assert blocked[0]["reasons"] == ["existing_job_purchase_intent"]
+
+
+@pytest.mark.parametrize("different,existing", [
+    ("浴室用排水口ヘアキャッチャー", "排水口用水切りネット"),
+    ("キッチン排水口のゴミ受け", "キッチン用排水口ネット"),
+    ("車載スマートフォン充電器", "車載スマホホルダー"),
+    ("手動シャンプーブラシ", "電動頭皮マッサージ器"),
+    ("置き型除湿剤", "家庭用除湿機"),
+])
+def test_dec22_neighbors_not_suppressed(planning_sources, different, existing):
+    planning_sources.write_text(json.dumps([topic("existing-topic", existing)], ensure_ascii=False))
+    assert [x["slug"] for x in pr.rank_candidates([topic("separate-topic", different)], FEEDBACK)] == ["separate-topic"]
+
+
+def test_dec22_normal_planner_refills_rejected_sink_net_without_creating_it(monkeypatch, planning_sources):
+    planning_sources.write_text(json.dumps([topic("kitchen-sink-drain-nets", "キッチン用排水口ネット")], ensure_ascii=False))
+    calls = []
+    def discover(**kwargs):
+        calls.append(kwargs)
+        return ([topic("sink-drain-nets", "排水口用水切りネット")] if len(calls) == 1
+                else [topic("bathroom-hair-catchers", "浴室用排水口ヘアキャッチャー")])
+    monkeypatch.setattr(pr, "discover_candidates", discover)
+    assert rs._plan(provided=None, exclude=[])["candidate_slugs"] == ["bathroom-hair-catchers"]
+    assert calls[1]["replenish"] is True
+    assert "sink-drain-nets" in calls[1]["excluded_slugs"]
+    assert "排水口用水切りネット" in calls[1]["rejected_themes"]
+    assert not list(planning_sources.parent.glob("*/state.json"))
