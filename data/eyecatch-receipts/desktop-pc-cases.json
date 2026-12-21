@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "572adceea47e0e6e6d17e79384770325b0dfc523a5c603399e6a45d3fc2ef424",
+  "generated_at": "2026-12-21T13:23:50.297048+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d050de2ac29f0833328c553dab2a3f5e6f49d6018abc736bd466936343ca675a",
+  "member_binding_revision": 180,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "97945b2897075bfbb1565735a0bd2566831d60ce75853a408e5aebe1c95bc556",
+  "public_asset": {
+    "bytes": 148308,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d050de2ac29f0833328c553dab2a3f5e6f49d6018abc736bd466936343ca675a",
+    "public_sha256": "eaecfe0bfa81a6398d8c772fe8280a635524fb5435456d543856a9101a0200bc",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1798322567,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T20-21-11-01a29855-8585-7bb2-aa2e-7f07e6a8dc03.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T13:23:50.298303+00:00",
+  "summary": "開いたPCケースにマザーボードを当て、収容スペースを確かめる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29855-8585-7bb2-aa2e-7f07e6a8dc03",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 63795,
+    "input_tokens": 69425,
+    "output_tokens": 689,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 70114,
+    "uncached_input_tokens": 5630
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial workspace",
+  "visual_qa": {
+    "image_sha256": "d050de2ac29f0833328c553dab2a3f5e6f49d6018abc736bd466936343ca675a",
+    "model": "gpt-6-sol",
+    "reason": "人物がマザーボードをPCケースに合わせている場面で、手指や機材に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

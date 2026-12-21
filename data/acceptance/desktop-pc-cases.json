@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "572adceea47e0e6e6d17e79384770325b0dfc523a5c603399e6a45d3fc2ef424",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18797,
+    "member_binding_revision": 4,
+    "output_tokens": 1316,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 393,
+    "reused_product_qa": true,
+    "session_id": "01a298b1-0d70-7a92-af8e-4aa91009cd57",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "97945b2897075bfbb1565735a0bd2566831d60ce75853a408e5aebe1c95bc556",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Thermaltake Versa H26 Black/w casefan Middle Tower PC Case [Black Model] CS7070 CA-1J5-00M1WN-01"
+          }
+        ],
+        "reason": "掲載資料に「Thermaltake Versa H26」「Middle Tower PC Case」とあり、PCケースとして識別できる。評価4.2、レビュー4101件という候補データが「人気・定番」の発見切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Thermaltake Aluminum Black Versa H17 Mini Tower PC Case CS7096 CA-1J1-00S1NN-00"
+          }
+        ],
+        "reason": "掲載資料に「Thermaltake ... Versa H17 Mini Tower PC Case」とあり、p1のH26とは異なる型番のPCケースである。評価4.4、レビュー1686件という候補データが「人気・定番」の発見切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "drive_bay",
+            "quote": "Equipped with a 5.25-inch optical drive bay, you can add a DVD drive and various accessories"
+          }
+        ],
+        "reason": "掲載資料に「ZALMAN T6 ... PC Case」と「Equipped with a 5.25-inch optical drive bay」とあり、PCケースとしての識別と担当グループへの適合を確認できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "drive_bay",
+            "quote": "Equipped with 1 x 5 inch bay"
+          }
+        ],
+        "reason": "掲載資料に「ZALMAN T8 ... PC Case with 5-Inch Bay」とあり、p3のT6とは異なる型番のベイ付きPCケースとして識別できる。ただし資料の表記は「5 inch」であり、5.25インチという厳密な寸法を断定する根拠にはならない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "four_included_fans",
+            "quote": "Standard Micro-ATX compatible middle tower PC case with 4 fans included"
+          }
+        ],
+        "reason": "掲載資料に「Okinos Cypress 3 Wood ... PC case with 4 fans included」とあり、PCケースとしての識別とファン4基付属の切り口への適合を確認できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "four_included_fans",
+            "quote": "MAG FORGE 130A AIRFLOW comes pre-installed with three Auto-ARGB fans in the front and one in the rear"
+          }
+        ],
+        "reason": "掲載資料に「MSI MAG FORGE 130A AIRFLOW PC Case」とあり、p5とは異なる製品として識別できる。「three Auto-ARGB fans in the front and one in the rear」がファン4基付属の切り口を支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルで異なる型番・系列として識別でき、いずれもデスクトップPCケースである。各グループに2商品ずつ割り当てられ、確認済みの掲載情報から個別に紹介できる。p4の資料は「5 inch bay」と記載しており、5.25インチという厳密な寸法は未確認のまま扱う。記事は未提出のため、記事本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
