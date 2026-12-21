@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "82a1d81eb779900949fb773416e63690811e839df084be30f541e0813b7c7d7c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19301,
+    "member_binding_revision": 4,
+    "output_tokens": 1031,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 244,
+    "reused_product_qa": true,
+    "session_id": "01a29896-b252-7b83-899d-4144a7bc7324",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1251442a93a58151d3758da39e0cda5ea66df53b4e53d269be7a771cd341f3a4",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はASRock B550M Pro4をSocket AM4対応のMicro ATXマザーボードとして識別できる。観測された評価4.4、レビュー1073件も「人気・定番」で紹介する手掛かりになる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はASRock B550M-HDVをSocket AM4対応のMicro ATXマザーボードとして識別できる。p1とは基本型番が異なり、観測された評価4.4、レビュー795件も「人気・定番」で紹介する手掛かりになる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "am5_ryzen",
+            "quote": "CPU Socket Socket AM5"
+          }
+        ],
+        "reason": "掲載資料はMSI B850 Gaming Plus WIFI6Eとして識別でき、CPUソケットの記載からAM5向けグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "am5_ryzen",
+            "quote": "ASRock B650 Steel Legend WiFi AMD Ryzen (AM5) 対応 DDR5 ATX マザーボード 【正規代理店品】"
+          }
+        ],
+        "reason": "掲載資料はASRock B650 Steel Legend WiFiとして識別でき、製品名とソケットの記載からAM5向けグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lga1700_ddr4",
+            "quote": "CPU Socket LGA 1700\nCompatible Devices Personal Computer\nRAM Memory Technology DDR4"
+          }
+        ],
+        "reason": "掲載資料はMSI PRO B760M-A DDR4 IIとして識別でき、LGA1700とDDR4の記載から割り当てられたグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lga1700_ddr4",
+            "quote": "CPU Socket LGA 1700\nCompatible Devices Personal Computer\nRAM Memory Technology DDR4"
+          }
+        ],
+        "reason": "掲載資料はASUS PRIME H610M-A D4として識別でき、LGA1700とDDR4の記載から割り当てられたグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠資料には、型番・製品名で識別できるデスクトップ用マザーボードが6製品あり、各製品は割り当てられた紹介グループに適合する。人気・定番の2製品には評価・レビュー件数の観測値があり、残る4製品には各グループに対応するソケットとメモリ規格の記載がある。記事本文がないため、文章に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
