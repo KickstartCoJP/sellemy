@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "193b8bf2c462895e6224cc9f463d12721b330a1899a79df1534befa96fdd6276",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19837,
+    "member_binding_revision": 4,
+    "output_tokens": 1071,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 171,
+    "reused_product_qa": true,
+    "session_id": "01a29760-c6d4-7681-9258-9a3246a30d0f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e40fa50d3d453f43607579492f9e98330a114e4fc5d4222702b330e3e0fa7c85",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「650W ATX 電源」「KRPW-BK650W/85+」から対象カテゴリと型番を識別できる。p2とは型番が異なる。定番枠で650Wの電源として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「650W ATX電源ユニット KRPW-BR650W/85+」から対象カテゴリと型番を識別できる。p1との同一本体を示す根拠はなく、定番枠で個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "atx31_pcie51",
+            "quote": "MSI MAG A850GL PCIE5 PC電源ユニット 850W ATX3.1/PCIe 5.1対応"
+          }
+        ],
+        "reason": "掲載タイトルに製品名「MAG A850GL PCIE5」と850W、ATX3.1、PCIe 5.1対応が明記され、担当グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "atx31_pcie51",
+            "quote": "CORSAIR RM850x PC電源ユニット 850W ATX3.1 PCIe5.1対応 フルモジュラー – CP-9020270-JP"
+          }
+        ],
+        "reason": "掲載タイトルに製品名「RM850x」、型番「CP-9020270-JP」と850W、ATX3.1、PCIe5.1対応が明記され、担当グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "750w_atx",
+            "quote": "玄人志向 電源ユニット 750W ATX 電源 80 PLUS ゴールド PC電源 フルプラグイン セミファンレス KRPW-GA750W/90+"
+          }
+        ],
+        "reason": "掲載タイトルの「750W ATX 電源」「KRPW-GA750W/90+」から対象カテゴリと型番を識別できる。p6とは型番と掲載上の認証・ケーブル構造が異なり、個別に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "750w_atx",
+            "quote": "玄人志向 電源ユニット 750W ATX 電源 80 PLUS シルバー PC電源 静音ファン KRPW-AK750W/88+"
+          }
+        ],
+        "reason": "掲載タイトルの「750W ATX 電源」「KRPW-AK750W/88+」から対象カテゴリと型番を識別できる。p5とは異なる型番の750W電源として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもデスクトップPC向けATX電源で、掲載タイトルに異なる型番または製品名が示されている。各商品は割り当てられた紹介グループに適合し、確認済みの出力容量や構造などを使って個別に紹介できる。明白な同一商品や対象外の商品はない。記事は未提出のため、記事本文に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
