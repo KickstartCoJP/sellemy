@@ -1,0 +1,73 @@
+{
+  "category": "gadget",
+  "comparison_groups": [
+    {
+      "angle": "既存のCPUやメモリを生かす部品交換では、先に対応規格を確認すると候補を絞れます。AM4対応の基板でも、使用するCPUの世代や必要なBIOSについては個別の対応表で確認が必要です。",
+      "id": "popular",
+      "product_refs": [
+        "p1",
+        "p2"
+      ],
+      "title": "人気・定番の構成から考える"
+    },
+    {
+      "angle": "Socket AM5のCPUを使う構成では、CPUの対応表に加え、メモリ規格とPCケースに収まる基板サイズを確認します。ストレージや拡張カードを増設する予定があれば、必要な接続箇所も数えておくとよいでしょう。",
+      "id": "am5_ryzen",
+      "product_refs": [
+        "p3",
+        "p4"
+      ],
+      "title": "Socket AM5のRyzenで組む"
+    },
+    {
+      "angle": "LGA1700のCPUとDDR4メモリを使う構成では、両方への対応を確認します。CPUの世代によってBIOSの条件が変わる場合もあるため、購入前に使用予定のCPUが対応表に載っているか確かめてください。",
+      "id": "lga1700_ddr4",
+      "product_refs": [
+        "p5",
+        "p6"
+      ],
+      "title": "LGA1700とDDR4を組み合わせる"
+    }
+  ],
+  "conclusion": "部品交換では、現在使っているメモリを流用できるかに加え、新しい基板がPCケースに収まり、電源やストレージを接続できるかも確認が必要です。CPUはソケットが同じでも、世代やBIOSの条件まで一致するとは限りません。型番ごとのCPU対応表を確認し、必要な更新がある場合は、組み立て前に対応方法も把握しておきましょう。",
+  "h1": "デスクトップPC用マザーボードの選び方｜CPU・メモリとの適合を確認",
+  "how_to_choose": "",
+  "lead": "デスクトップPC用マザーボードは、CPUやメモリ、ストレージなどを接続する基板です。自作や部品交換では、まず使用するCPUのソケットと対応世代を確認し、次にメモリ規格、PCケースに収まる基板サイズを照合します。同じソケットでも対応CPUは製品やBIOSの状態によって異なるため、ソケット名だけで購入を決めることはできません。必要な拡張スロットやストレージ端子、背面の接続端子も、使う部品と周辺機器に合わせて確認すると、組み立て時の行き違いを減らせます。",
+  "needs_product_reselection": false,
+  "products": [
+    {
+      "description": "Ryzen 5000シリーズ向けのSocket AM4に対応する、B550チップセット搭載のMicro ATXマザーボードです。AM4対応CPUを使うデスクトップPCの自作や部品交換で検討できます。",
+      "h3": "ASRock B550M Pro4",
+      "ref": "p1"
+    },
+    {
+      "description": "B550チップセットを搭載した、Ryzen 5000シリーズ向けSocket AM4対応のMicro ATXマザーボードです。AM4のCPUを使う構成で、PCケースの対応サイズと合わせて検討できます。",
+      "h3": "ASRock B550M-HDV",
+      "ref": "p2"
+    },
+    {
+      "description": "Socket AM5に対応するATXマザーボードです。AM5のCPUを使うデスクトップPCを組む際に、ケースのATX対応と使用予定のCPUの対応表を確認して検討できます。",
+      "h3": "MSI B850 GAMING PLUS WIFI6E",
+      "ref": "p3"
+    },
+    {
+      "description": "Socket AM5のRyzenとDDR5メモリに対応するATXマザーボードです。AM5とDDR5を組み合わせる構成で、ATX基板が収まるPCケースを使う場合の候補です。",
+      "h3": "ASRock B650 Steel Legend WiFi",
+      "ref": "p4"
+    },
+    {
+      "description": "LGA1700の第12・13世代Intel CPUとDDR4メモリに対応する、B760チップセット搭載のマザーボードです。使用するCPUの世代については、購入時に対応状況と必要なBIOSを確認してください。",
+      "h3": "MSI PRO B760M-A DDR4 II",
+      "ref": "p5"
+    },
+    {
+      "description": "LGA1700の第12世代Intel CPUとDDR4メモリに対応する、H610チップセット搭載のMicro ATXマザーボードです。第12世代CPUとDDR4メモリを使う構成で検討できます。",
+      "h3": "ASUS PRIME H610M-A D4",
+      "ref": "p6"
+    }
+  ],
+  "reasons": [],
+  "slug": "desktop-motherboards",
+  "status": "READY",
+  "summary": "マザーボード選びは、使用するCPUの対応表を確認するところから始めます。そのうえでメモリ規格、基板サイズ、必要な端子を照合してください。"
+}
