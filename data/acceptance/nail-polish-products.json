@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "eefa6416d1dd95a8d2e866761f069859c4e98b35b214cd34bd27033365d7c962",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19210,
+    "member_binding_revision": 4,
+    "output_tokens": 1021,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 150,
+    "reused_product_qa": true,
+    "session_id": "01a298e2-2584-7e70-a22e-3f32e54c4c43",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "40f78f9a27354d542690e88e852c466480a779bcfe6e5ae85242380cdbb51dda",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "キャンメイク カラフルネイルズ N82として識別できる。掲載情報は「N82 クラウドレススカイ…クリアな青空をイメージしたシアーブルー」と記載する。評価4.4、レビュー2653件の候補データがあり、人気・定番の紹介枠に適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "NAIL HOLIC BK010として識別できる。掲載情報に「Color: BK010」「Finish Type: Glossy」とある。評価4.2、レビュー2435件の候補データがあり、人気・定番の紹介枠に適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light_cured_gel",
+            "quote": "UVライトで60秒間硬化させます。"
+          }
+        ],
+        "reason": "GAOYの2331シャイニングヌードのマグネットジェル単品として識別できる。掲載情報は「UVライトで60秒間硬化させます」と記載し、ライト硬化ジェルの枠に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light_cured_gel",
+            "quote": "UV・LEDライトを60秒間照射させて、ジェルを硬化させます。"
+          }
+        ],
+        "reason": "GAOYのシアーカラージェル6色セットとして識別できる。掲載情報に「カラージェル*6本」「UV・LEDライトを60秒間照射させて、ジェルを硬化させます」とあり、p3のマグネットジェル単品とは内容と機能が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quick_drying_polish",
+            "quote": "With its fast-drying formula, you can apply layer after layer"
+          }
+        ],
+        "reason": "MIKAGAMIのシアーダークピンクのネイルポリッシュとして識別できる。掲載情報の「fast-drying formula」が速乾タイプの枠を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quick_drying_polish",
+            "quote": "【伸びがいい速乾タイプ】なめらかにのびてムラになりにくい、速乾性が高いネイルポリッシュです。"
+          }
+        ],
+        "reason": "ちふれ ネイルエナメル 614 ベージュ系として識別できる。掲載情報に「伸びがいい速乾タイプ」とあり、速乾タイプの枠に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもネイルカラーとして企画に適合する。p3はマグネットジェル単品、p4はシアーカラージェル6色セットで、掲載情報に機能と内容の違いがあり、同一商品の色・包装違いを示す証拠はない。各商品の識別と担当グループへの適合は、提示された商品掲載情報で確認できる。記事本文がないため、記事に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
