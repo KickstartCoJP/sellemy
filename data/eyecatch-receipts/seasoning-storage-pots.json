@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a0d72f8dc814eccad2abb02f6a15000d1a9019ff46a1c9fc9e361a45061d640a",
+  "generated_at": "2026-12-21T03:06:27.729700+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0838609d55d6431d67aca8a565b5e23aa33ea9ef5c3ee4297f3a61613ff4a8f0",
+  "member_binding_revision": 177,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "54ae0701f4e0a21008af77f5284bdb898d547322e1512878116ee6d98a8e5834",
+  "public_asset": {
+    "bytes": 142300,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0838609d55d6431d67aca8a565b5e23aa33ea9ef5c3ee4297f3a61613ff4a8f0",
+    "public_sha256": "14c5db9fe69c783db7c88f3cb3840d5e346073614b45701ee275c5c61696c20d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 88.0,
+      "resets_at": 1798322567,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T11-17-25-01a29663-accc-7822-abf0-ebe5ce6af02e.jsonl",
+      "used_percent": 12.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 88.0,
+    "roll": 28,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T03:06:27.730862+00:00",
+  "summary": "家庭のキッチンで調味料ポットのふたを開け、スプーンで塩を取る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29663-accc-7822-abf0-ebe5ce6af02e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64312,
+    "input_tokens": 70456,
+    "output_tokens": 757,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 71213,
+    "uncached_input_tokens": 6144
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "0838609d55d6431d67aca8a565b5e23aa33ea9ef5c3ee4297f3a61613ff4a8f0",
+    "model": "gpt-6-sol",
+    "reason": "Both hands and the seasoning pot appear visually coherent, and the image matches the article topic.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
