@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1edbad287e6d1e1178378ad52252bf7cad9d1dfe9491f347c26523b01d3014fc",
+  "generated_at": "2026-12-21T04:21:30.511738+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0cbf2bd3ed86f600da6ded61319c970056f74a403138b44c5b9d3b3afa4ac5d6",
+  "member_binding_revision": 177,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "30f5dc1be67b4771649e24ee93f07d09818a2f6eb022113bea2bb7bb21960b54",
+  "public_asset": {
+    "bytes": 104838,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0cbf2bd3ed86f600da6ded61319c970056f74a403138b44c5b9d3b3afa4ac5d6",
+    "public_sha256": "9ed0566f2bf35c5058fcffaa59fdcab4b0bbe935f060b48e218437c5bba1d663",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 87.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T11-17-25-01a29663-accc-7822-abf0-ebe5ce6af02e.jsonl",
+      "used_percent": 13.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 87.0,
+    "roll": 74,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T04:21:30.513017+00:00",
+  "summary": "洗面台の小さなスペースで、3本の歯ブラシをスタンドに分けて置く場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29663-accc-7822-abf0-ebe5ce6af02e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 120481,
+    "input_tokens": 126685,
+    "output_tokens": 770,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 127455,
+    "uncached_input_tokens": 6204
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom lifestyle",
+  "visual_qa": {
+    "image_sha256": "0cbf2bd3ed86f600da6ded61319c970056f74a403138b44c5b9d3b3afa4ac5d6",
+    "model": "gpt-6-sol",
+    "reason": "洗面台の歯ブラシスタンドと歯ブラシが明瞭に写り、手指や物の形に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

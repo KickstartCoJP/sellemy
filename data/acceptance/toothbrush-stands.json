@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1edbad287e6d1e1178378ad52252bf7cad9d1dfe9491f347c26523b01d3014fc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19306,
+    "member_binding_revision": 4,
+    "output_tokens": 1043,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 247,
+    "reused_product_qa": true,
+    "session_id": "01a296c4-566b-7b90-90d5-4c61cdefd2f4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "30f5dc1be67b4771649e24ee93f07d09818a2f6eb022113bea2bb7bb21960b54",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでJoseph Josephのイージーストア 70530と識別できる。収納と手入れについて掲載情報があり、定番候補として個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでLuxspireの置き型6仕切りスタンドと識別できる。仕切り構成について掲載情報があり、定番候補として個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_brushes",
+            "quote": "山崎実業(Yamazaki) 歯ブラシスタンド 5連 ホワイト 約W12.5XD5XH18.5cm タワー 歯ブラシ立て ホルダー 4698"
+          }
+        ],
+        "reason": "掲載タイトルに「5連」と型番4698があり、複数の歯ブラシを分けて置く用途に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_brushes",
+            "quote": "ダルトン(Dulton) 4ホール トゥースブラシホルダー サテン仕上げ 歯ブラシを清潔に維持する 歯ブラシ立て スタンド ステンレス 高さ120mm 直径70mm CH03-H92ST"
+          }
+        ],
+        "reason": "掲載タイトルに「4ホール」と型番CH03-H92STがあり、複数の歯ブラシを分けて置く用途に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_countertop",
+            "quote": "サイズ:約直径4×高さ3cm"
+          }
+        ],
+        "reason": "掲載タイトルで無印良品の1本用スタンドMBB22A2Sと識別できる。掲載情報の直径約4cmがコンパクト型という切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_countertop",
+            "quote": "商品の寸法 5.6長さ x 5.6幅 x 8.9高さ cm"
+          }
+        ],
+        "reason": "掲載タイトルで山崎実業のスリム型2821と識別できる。掲載寸法も小さな洗面台に置く切り口を支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも歯ブラシスタンドで、各グループに2点ずつ適合する。p3は「5連」4698、p6は「スリム」2821で、掲載された形状・寸法も異なり、同一商品の色違いなどと示す証拠はない。各商品を個別に紹介できる根拠がある。記事は未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
