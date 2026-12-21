@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "aa99ad38520d1abd9039c8f6357fea00806a6b4a2195383b1596acf69671a5c4",
+  "generated_at": "2026-12-21T21:16:27.604377+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "741b2be5b3a81bbecaf6c89a14998b329de3d0601ece91540312a161a23a0495",
+  "member_binding_revision": 181,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6c49f1285af7a9dd8d24fd3f9e2b86e1c82ec322785675cd525bc51dfb3604a6",
+  "public_asset": {
+    "bytes": 100238,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "741b2be5b3a81bbecaf6c89a14998b329de3d0601ece91540312a161a23a0495",
+    "public_sha256": "54f3aa68ba05d85cfea44f0f3afd683e39f52a82e3b25a1bd34cb2ade6006f79",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T03-33-10-01a299e1-0190-7fb1-9a81-a98aa4912c1f.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 47,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T21:16:27.605401+00:00",
+  "summary": "パソコンにつないだリーダーにICカードをかざす机上の一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a299e1-0190-7fb1-9a81-a98aa4912c1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119520,
+    "input_tokens": 123688,
+    "output_tokens": 680,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 124368,
+    "uncached_input_tokens": 4168
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial Connected Desk",
+  "visual_qa": {
+    "image_sha256": "741b2be5b3a81bbecaf6c89a14998b329de3d0601ece91540312a161a23a0495",
+    "model": "gpt-6-sol",
+    "reason": "手に明らかな解剖学的異常や物体の破綻は見られず、パソコンに接続したICカードリーダーとカードが記事内容に合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

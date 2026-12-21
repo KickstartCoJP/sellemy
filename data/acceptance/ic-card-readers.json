@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "aa99ad38520d1abd9039c8f6357fea00806a6b4a2195383b1596acf69671a5c4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20988,
+    "member_binding_revision": 4,
+    "output_tokens": 1116,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 238,
+    "reused_product_qa": true,
+    "session_id": "01a29a62-c987-7b02-b65e-620c31a5c0dd",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6c49f1285af7a9dd8d24fd3f9e2b86e1c82ec322785675cd525bc51dfb3604a6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ソニー 非接触ICカードリーダー/ライター usb PaSoRi RC-S380"
+          }
+        ],
+        "reason": "掲載情報は「PaSoRi RC-S380」を非接触式ICカードリーダーと明記する。レビュー8133件という実績があり、人気・定番の紹介枠に適する。RC-S300とは型番が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ソニー 非接触ICカードリーダー/ライター PaSoRi RC-S300"
+          }
+        ],
+        "reason": "掲載情報は「PaSoRi RC-S300」を非接触式ICカードリーダーと明記する。レビュー2510件という実績があり、人気・定番の紹介枠に適する。RC-S380とは型番が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "contact",
+            "quote": "本商品にマイナンバーカードを挿し込むことでカード情報を読み取り"
+          }
+        ],
+        "reason": "掲載タイトルでUSB-ICCRW2という製品を識別でき、説明文はカードを差し込む接触型と明記する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "contact",
+            "quote": "ICチップ付きのICカードに対応した接触式タイプです。"
+          }
+        ],
+        "reason": "掲載タイトルでMR-ICD102BKという製品を識別でき、説明文は接触式と明記する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "contactless",
+            "quote": "非接触型ICカードの読み取りが可能なICカードリーダライタです。"
+          }
+        ],
+        "reason": "掲載タイトルでMR-ICA001BKという製品を識別でき、説明文は非接触型カードの読み取りを明記する。接触式のMR-ICD102BKとは方式も異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "contactless",
+            "quote": "IODATA ICカードリーダーライター 非接触型 マイナンバー対応 Windows/mac対応 USB-NFC4/E"
+          }
+        ],
+        "reason": "掲載タイトルでUSB-NFC4/Eを非接触型ICカードリーダーとして識別できる。接触型USB-ICCRW2とは方式が異なる。説明文中の「USB-NFC4S」に結び付く自動インストールの記述は、この商品の裏付けに使えない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルで異なる型番または製品名として識別でき、いずれもICカードリーダーである。接触式・非接触式の割当ては各掲載情報に一致する。人気・定番の2商品にはレビュー実績があり、各商品を用途に沿って紹介できる。p6の説明文には別型番「USB-NFC4S」が混在するため、その型番に結び付いた自動インストールの記述はp6の事実として採用しない。記事は未提出のため、記事本文に関する判定項目はfalseとする。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
