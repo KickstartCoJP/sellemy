@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6226523ee829936ec993b292f3c58f4d89e25d75762a347b6f900f78186ac4fe",
+  "generated_at": "2026-12-21T00:37:05.998343+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "47ca7ebc7de098b146ae060a654d2124f40588e584200d3f50bf101a9835bd03",
+  "member_binding_revision": 176,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "88fc86ed1efb0eaee8a46d98f54684ac216ea45b6d4a83ecad68fb1b2591e1b9",
+  "public_asset": {
+    "bytes": 178998,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "47ca7ebc7de098b146ae060a654d2124f40588e584200d3f50bf101a9835bd03",
+    "public_sha256": "aba514933eb30d1dc14de21d8bfdcb3ff28d68ab8ca8485147dff6b37b5d4fe3",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 88.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T06-06-11-01a29546-bc14-70d2-8b61-80c941738929.jsonl",
+      "used_percent": 12.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 88.0,
+    "roll": 77,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T00:37:05.999619+00:00",
+  "summary": "キーボードとリストレストの幅・高さ・手首の位置関係を作業机の一場面で示した。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a29546-bc14-70d2-8b61-80c941738929",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 96506,
+    "input_tokens": 102455,
+    "output_tokens": 823,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 103278,
+    "uncached_input_tokens": 5949
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern desk editorial",
+  "visual_qa": {
+    "image_sha256": "47ca7ebc7de098b146ae060a654d2124f40588e584200d3f50bf101a9835bd03",
+    "model": "gpt-6-sol",
+    "reason": "キーボードの手前にリストレストがあり、見えている手や物の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
