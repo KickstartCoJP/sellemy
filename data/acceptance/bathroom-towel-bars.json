@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a2116eccea6978c71b7b9660e3d62d7753361c6abd01b245a52babc6865533d4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19950,
+    "member_binding_revision": 4,
+    "output_tokens": 1094,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 233,
+    "reused_product_qa": true,
+    "session_id": "01a299c5-058f-7113-a139-4d4a25a49818",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b4b8380ff1319e0123ac46341c7babdc275de578265df0b5a477c538554e598c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「TOTO タオルリング YT410」で商品を識別できる。タオルリングとして紹介でき、提示された評価・レビュー件数は「人気・定番」の候補とする根拠になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「マグネット バスルーム タオルハンガー」「フック付き4231」で商品を識別できる。浴室向けのタオル掛けとして紹介でき、提示された評価・レビュー件数は「人気・定番」の候補とする根拠になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washstand_door",
+            "quote": "※本製品は屋内の一般的な平面の流し台や洗面台などの扉を対象にしています。"
+          }
+        ],
+        "reason": "掲載情報の型番1590と、洗面台の扉を対象とする記載から、扉に掛けるタオルハンガーとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "washstand_door",
+            "quote": "キッチン・洗面所・トイレの扉などにシンプルでスタイリッシュなデザインのタオル掛けです。"
+          }
+        ],
+        "reason": "掲載情報の型番4748と「キッチン・洗面所・トイレの扉などに」という記載から、扉用として紹介できる。p3とは型番に加え、記載された高さと形状が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wall_mount",
+            "quote": "山崎実業(Yamazaki) 【 石こうボードピンセット・木ネジ 付属 】 石こうボード壁対応 タオルハンガー Ｗ36 ホワイト 約W36×D5×H6cm プレート Plate タオル掛け 石こうピン付き 簡単取付 3061"
+          }
+        ],
+        "reason": "掲載情報の型番3061と「石こうボード壁対応」「石こうボードピンセット・木ネジ 付属」から、壁に取り付けるタオルハンガーとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wall_mount",
+            "quote": "取付方法:木ネジ+アンカー"
+          }
+        ],
+        "reason": "掲載情報の「レック ストロング オープン タオルリング」と木ネジ・アンカーによる取付方法から、壁に取り付けるタオル掛けとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6商品はいずれもタオル掛けとして識別でき、割り当てられた紹介グループに適合する。扉用のp3とp4も型番と構造が異なり、同一商品の色・包装違いを示す根拠はない。各商品の用途を根拠に沿って紹介できる。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
