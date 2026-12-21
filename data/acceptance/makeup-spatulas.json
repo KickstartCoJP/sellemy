@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1191a8e08d16b5368575d57ba1039ffcc8320b34a5e2b5aaf3026a8cec935441",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19611,
+    "member_binding_revision": 4,
+    "output_tokens": 1179,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 233,
+    "reused_product_qa": true,
+    "session_id": "01a29611-a337-7c40-80e8-bf79077b09c2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b3536c3a9cf2af6570fb3262ac84cfd259761a96d7d7631f6839787e40ce6ec1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Customer rating 4.3; review_count 503"
+          }
+        ],
+        "reason": "House of Roseのスパチュラとして識別できる。掲載文には「remove lipstick and cream from the container」「Both sides of the stick have spatulas of different sizes」とあり、容器入り化粧品をすくう用途を紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Customer Reviews 4.6 out of 5 stars (189)"
+          }
+        ],
+        "reason": "AMONAのスパチュラとして識別できる。掲載文はクリーム、バーム、ファンデーションをすくう用途と収納ケースを示しており、化粧用スパチュラとして紹介できる。殺菌性や肌への効果などの宣伝文句は裏付け済みの性能として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "base_makeup",
+            "quote": "Perfect tool for blending foundation, lipstick, concealer, paint and more."
+          }
+        ],
+        "reason": "LIKENNYの化粧用スパチュラとして識別できる。掲載文に「Perfect tool for blending foundation, lipstick, concealer」とあり、ベースメイク用の切り口に合う。先端形状には掲載文内で食い違いがあるため、具体的な形状は未確認として扱う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "base_makeup",
+            "quote": "A stainless steel spatula designed specifically for base makeup"
+          }
+        ],
+        "reason": "EUSTACEの化粧用スパチュラとして識別できる。掲載文に「designed specifically for base makeup」とあり、ファンデーション・コンシーラーに使う切り口に合う。仕上がりや使用量に関する宣伝文句は実証された効果として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cream_scooping",
+            "quote": "Value Set of 2 (Spoon and Crescent Shape)"
+          }
+        ],
+        "reason": "WBwayの小型スパチュラ2形状セットとして識別できる。掲載文に「convenient when using jar-type cosmetics」とあり、容器入りクリームをすくう切り口に合う。2本組という数量だけを独立商品の根拠にはしていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cream_scooping",
+            "quote": "Features: Perfect for removing various creams from the container without leaving cream on your nails."
+          }
+        ],
+        "reason": "Wopanxyeの化粧品用スパチュラ60本セットとして識別できる。掲載文に「removing various creams from the container」とあり、容器入りクリームをすくう切り口に合う。使い捨てと再使用の記述は食い違うため、使用方法の断定には用いない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも化粧用スパチュラとして企画に適合し、各紹介切り口に2商品ずつ属する。掲載情報から用途を説明でき、同一商品の色・包装・数量違いだけであると示す根拠はない。未確認の性能や衛生上の効果は推薦理由に用いない。記事本文がないため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
