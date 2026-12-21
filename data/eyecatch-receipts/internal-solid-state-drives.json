@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ce3d43ad10ab7e5d3d69224aa5c144f30625fd34ce28f8cb1701676a83f3a6e7",
+  "generated_at": "2026-12-21T11:23:02.419477+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "190795cc6804f30a7980bb0c1e1847c9bf59d78040f6e8d37bd125f6929318d4",
+  "member_binding_revision": 180,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "18f92f55dc66b857a0f0153cb56ed89fd030069e6588ff9237dfa53aaf61e1dc",
+  "public_asset": {
+    "bytes": 132008,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "190795cc6804f30a7980bb0c1e1847c9bf59d78040f6e8d37bd125f6929318d4",
+    "public_sha256": "64caaf915ef6d13ed8bedaef7955764d4135f6243f375192ba034b7a47b88c61",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T19-37-02-01a2982d-1b07-7eb1-9fc4-d6584e57122e.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 65,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T11:23:02.420794+00:00",
+  "summary": "内蔵SSDの取り付け前に、パソコンの空きスロットを確認する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29855-8585-7bb2-aa2e-7f07e6a8dc03",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 72412,
+    "input_tokens": 79709,
+    "output_tokens": 1409,
+    "reasoning_output_tokens": 201,
+    "total_tokens": 81118,
+    "uncached_input_tokens": 7297
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "190795cc6804f30a7980bb0c1e1847c9bf59d78040f6e8d37bd125f6929318d4",
+    "model": "gpt-6-sol",
+    "reason": "開いたパソコンケース内でM.2 SSDを取り付けようとしている場面で、手指や機器に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
