@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1fa4b8080cac67c199cb2c2207979607eb8ff5628b1feb63d2d3b624edb61e70",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21054,
+    "member_binding_revision": 4,
+    "output_tokens": 1275,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 258,
+    "reused_product_qa": true,
+    "session_id": "01a299d3-00e9-7a03-b96b-faed4061f57f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1e8b3fc160c08074884248335bbbe0a7f9cd73e1395b596ff246f38d5cf423e9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Modelones 強力ネイルグルー 12ml 速乾 つけ爪・ネイルチップ用接着剤 UV/LED ライト不要 ネイルパーツ接着 セルフネイル初心者プロ両用 長時間密着"
+          }
+        ],
+        "reason": "掲載タイトルに「つけ爪・ネイルチップ用接着剤」とあり、対象商品と用途を識別できる。レビュー件数も提示されており、「人気・定番」の紹介枠に置ける。接着持続期間などの宣伝上の性能は、この判定では裏付け済みの事実として扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【ネイリスト監修】SoraraBeauty ネイルチップ用接着シール ネイルチップ 接着剤 超強力 600枚 ピンク 0.3mm極薄 付け爪 両面テープ"
+          }
+        ],
+        "reason": "掲載タイトルでSoraraBeautyのネイルチップ用接着シールと識別でき、レビュー件数も提示されている。p5との同一商品性は、提示資料からは確定しない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_on",
+            "quote": "ibd ブラッシュオンネイルグルー[5SECOND Brush-On Nail Glue] ◆"
+          }
+        ],
+        "reason": "掲載タイトルの「ibd ブラッシュオンネイルグルー」により、ブラシで塗るタイプとして紹介できる。ブランド欄のURMARKとタイトルのibdの関係は未確認として扱う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_on",
+            "quote": "Natural Field ブラッシュオングルー 6g 低粘度ネイルグルー"
+          }
+        ],
+        "reason": "掲載タイトルにNatural Fieldのブラッシュオングルーとあり、指定グループへの適合とp3とは異なる商品の識別ができる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "non_brush",
+            "quote": "SoraraBeauty 超強力 ネイルチップ専用接着シール ネイル接着剤 付け爪 つけ爪 両面テープ ネイル つけづめ 爪用 接着剤 テープ グルー 0.2mm 極薄 透明 防水 粘着 600枚入"
+          }
+        ],
+        "reason": "掲載タイトルでSoraraBeautyのネイルチップ用接着シールと識別でき、ブラシを使わない装着方法に適合する。p2との同一商品性は、提示資料からは確定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "non_brush",
+            "quote": "Sorara Beauty ネイルチップ接着剤 ネイルグルー 接着ジェル 固形ジェル 15g ライト不要 強力密着 速乾 約5秒固定 透明 クリア つけ爪 付け爪用 初心者 セルフネイル スピードフィットジェル"
+          }
+        ],
+        "reason": "掲載タイトルにネイルチップ用の固形接着ジェルとあり、シールであるp2・p5とは商品形態が異なる。指定グループで個別に紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもネイルチップ用接着剤・接着シールで、指定された紹介グループに適合する。p2とp5は同ブランドの600枚入り接着シールだが、提示資料だけでは同一商品の色・包装違いとは証明されない。記事本文がないため、記事固有の判定項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

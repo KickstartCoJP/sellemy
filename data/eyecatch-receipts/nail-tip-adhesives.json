@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1fa4b8080cac67c199cb2c2207979607eb8ff5628b1feb63d2d3b624edb61e70",
+  "generated_at": "2026-12-21T18:34:38.156961+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8900d47a9a75c169434f864d5c698cd550a027e4028ee0445edcbb4626fac48e",
+  "member_binding_revision": 181,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1e8b3fc160c08074884248335bbbe0a7f9cd73e1395b596ff246f38d5cf423e9",
+  "public_asset": {
+    "bytes": 111652,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "8900d47a9a75c169434f864d5c698cd550a027e4028ee0445edcbb4626fac48e",
+    "public_sha256": "7178427663f90244ba6fc4ed95e0d8f57318b56197bc789be3039cb9b71628a8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T20-21-11-01a29855-8585-7bb2-aa2e-7f07e6a8dc03.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 13,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T18:34:38.158635+00:00",
+  "summary": "ネイルチップを装着する前の手元を描いた、落ち着いたドレッサーの一場面。PNG形式、1536×1024ピクセルを確認済み。",
+  "thread_id": "01a299e1-0190-7fb1-9a81-a98aa4912c1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 73365,
+    "input_tokens": 78681,
+    "output_tokens": 1132,
+    "reasoning_output_tokens": 107,
+    "total_tokens": 79813,
+    "uncached_input_tokens": 5316
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial Beauty Vanity",
+  "visual_qa": {
+    "image_sha256": "8900d47a9a75c169434f864d5c698cd550a027e4028ee0445edcbb4626fac48e",
+    "model": "gpt-6-sol",
+    "reason": "ネイルチップを指に当てている場面で、手指の形や本数、物の配置に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
