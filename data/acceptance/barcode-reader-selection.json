@@ -1,0 +1,112 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "47ba6c8276c83fd774318d67ad4ef893de255e54e773998af80d8f2e888cd9a7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22558,
+    "member_binding_revision": 4,
+    "output_tokens": 1223,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 248,
+    "reused_product_qa": true,
+    "session_id": "01a29aef-0d2f-7bf3-af87-56b34a57f4ae",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e4f1745345ea336ab75ab38dc9018b4b176320e750962698762341d6c5779061",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「NETUM NT-1228BC」と識別し、一次元コード専用でBluetooth、2.4G無線、USB有線に対応すると記載している。定番候補として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はEyoyoの「小型クリップ式」リーダーと識別し、1D、2D、QRコードおよび無線・USB接続への対応を記載している。一般的なハンディ型とは異なる形状を含めて紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wireless_1d",
+            "quote": "NETUM C740 ミニバーコードスキャナー Bluetooth 2.4G/USB 有線・無線対応 CCDイメージリーダー"
+          },
+          {
+            "axis_id": "wireless_1d",
+            "quote": "さまざまな1Dバーコードをサポート"
+          }
+        ],
+        "reason": "掲載タイトルで「NETUM C740 ミニバーコードスキャナー」と識別でき、資料に無線接続と1Dコード対応の記載がある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wireless_1d",
+            "quote": "NETUM NT-1698W バーコードリーダー 2.4G USB 有線・無線対応 1D バーコードスキャナー"
+          },
+          {
+            "axis_id": "wireless_1d",
+            "quote": "このモデルはレーザースキャナーで、1D 紙のバーコードのみをスキャンできます。"
+          }
+        ],
+        "reason": "掲載タイトルで「NETUM NT-1698W」と識別でき、資料は2.4GHz無線接続と紙の1Dバーコード専用という用途上重要な制限を明記している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_2d",
+            "quote": "1次元バーコードだけでなく、QR コード、2次元コード、日本語コード、液晶コードのスキャンにも対応できる QR コードリーダーです。"
+          },
+          {
+            "axis_id": "wired_2d",
+            "quote": "バーコードリーダーには接続用の USB ケーブルが付属しており"
+          }
+        ],
+        "reason": "掲載資料はEyoyoのQR・2次元対応リーダーと識別し、USBケーブル接続とUSB給電を記載している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_2d",
+            "quote": "Inateck バーコードリーダー 無線アダプター Bluetooth USB有線接続 𝐐𝐑コード 𝟐次元 𝟏次元 BCST-23"
+          }
+        ],
+        "reason": "掲載タイトルで「Inateck BCST-23」と識別でき、QR・2次元コードとUSB有線接続への対応が記載されている。無線接続にも対応するが、担当グループのUSB有線用途に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもバーコードリーダーで、掲載タイトルと商品資料から異なる製品として識別できる。NETUM各製品にはNT-1228BC、C740、NT-1698Wの異なる型番があり、Eyoyoの2件もクリップ式の無線対応機とUSB給電の有線機として区別できる。担当グループへの適合を示す記載があり、各製品を事実に基づいて紹介できる。記事本文は未提出のため、文章に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

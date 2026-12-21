@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "47ba6c8276c83fd774318d67ad4ef893de255e54e773998af80d8f2e888cd9a7",
+  "generated_at": "2026-12-21T23:46:32.607110+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f589b660b62f8481a40b858ff1bb5edd707511b47ffb5657ef1d72a42c91b83b",
+  "member_binding_revision": 182,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e4f1745345ea336ab75ab38dc9018b4b176320e750962698762341d6c5779061",
+  "public_asset": {
+    "bytes": 169574,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f589b660b62f8481a40b858ff1bb5edd707511b47ffb5657ef1d72a42c91b83b",
+    "public_sha256": "d923283f74994ca1fd896520d70f36e24249378c8978b4b2b0ca1d9d2dccef7e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 81.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T03-33-10-01a299e1-0190-7fb1-9a81-a98aa4912c1f.jsonl",
+      "used_percent": 19.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 81.0,
+    "roll": 34,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T23:46:32.608789+00:00",
+  "summary": "紙のバーコードを読み取る作業場面に、画面上のQRコードとUSB接続を添えたアイキャッチ。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a29aff-2beb-71b1-853a-865330504de2",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 40809,
+    "input_tokens": 47262,
+    "output_tokens": 927,
+    "reasoning_output_tokens": 107,
+    "total_tokens": 48189,
+    "uncached_input_tokens": 6453
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle scene",
+  "visual_qa": {
+    "image_sha256": "f589b660b62f8481a40b858ff1bb5edd707511b47ffb5657ef1d72a42c91b83b",
+    "model": "gpt-6-sol",
+    "reason": "箱のバーコードをリーダーで読み取る場面が記事内容に合っており、明らかな手指や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
