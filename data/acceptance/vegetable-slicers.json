@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "159c555f1015e44e7cc0b1170f589ab76a2ae0858df74b75e79a4e9993e81330",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20407,
+    "member_binding_revision": 4,
+    "output_tokens": 1188,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 208,
+    "reused_product_qa": true,
+    "session_id": "01a2963a-3e67-7ea2-b7d2-80d60ffc2c0a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f3f7bf9f361a382198a65fe90c92d015fd5e29cd7b57971b3c39a6bd72e3523e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Geedelの野菜スライサーセットとして識別できる。掲載タイトルに「3 つの交換可能なブレード付き」とあり、野菜の切り方を使い分けたい読者へ紹介できる（https://www.amazon.co.jp/dp/B09NKZFTXS）。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "KEOUKEの回転式野菜スライサーとして識別できる。掲載情報に「スライス刃、千切り刃、おろし刃」とあり、複数の下ごしらえに使う選択肢として紹介できる（https://www.amazon.co.jp/dp/B0HPNF1BG2）。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_thickness",
+            "quote": "3段階(0.5mm・1.3mm・2.0mm)の厚みに調節が可能。"
+          }
+        ],
+        "reason": "京セラの型番CSN-182WHPのスライサーとして識別できる。厚みを変えて薄切りしたい用途に合う（https://www.amazon.co.jp/dp/B001QW3YSQ）。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjustable_thickness",
+            "quote": "スライスの厚みを約1.0mm〜2.5mmまでの5段階に細かく調整可能。"
+          }
+        ],
+        "reason": "貝印の型番000DH5700の厚み調整機能付きスライサーとして識別できる。厚みを変えて薄切りしたい用途に合う（https://www.amazon.co.jp/dp/B001TM6FYI）。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_cutting_styles",
+            "quote": "千切り・ツマ切り・スライス・おろし・皮引き・安全ホルダー 計6点セット"
+          }
+        ],
+        "reason": "貝印の型番DZ-0746の調理器セットとして識別できる。掲載情報に「千切り・ツマ切り・スライス・おろし・皮引き・安全ホルダー」とあり、切り方を使い分ける用途に合う（https://www.amazon.co.jp/dp/B002GKB4I4）。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_cutting_styles",
+            "quote": "愛工業(Aikogyo) 野菜調理器セット おろし 薄切り 千六本 細千切り プロテクター 受け器 スタンド"
+          }
+        ],
+        "reason": "愛工業の野菜調理器セットとして識別できる。掲載タイトルに「おろし 薄切り 千六本 細千切り」とあり、切り方を使い分ける用途に合う（https://www.amazon.co.jp/dp/B005EOOA8A）。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠資料上、6商品はいずれも野菜スライサーまたは野菜調理器セットとして識別でき、割り当てられた紹介グループに合う。p4とp5は同じ貝印だが、掲載タイトルがそれぞれ「スライサー(厚み調整機能付) 000DH5700」と「デリコ 調理器セット DZ-0746」を示し、同一商品の色・包装違いとする根拠はない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
