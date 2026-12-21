@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "470f482f5ea360dae54f31ef2e4e2fb9599daf0da99f9704f3ee62d5232affc9",
+  "generated_at": "2026-12-21T10:03:22.838058+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2e18d3ae1de606e6273a76bbeaef6ea62d9850a53792c9e1565c1597d2378be3",
+  "member_binding_revision": 178,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "475de2e2f5342e201bce1f34836b390f262ea17c2eef21eeaf05624783159553",
+  "public_asset": {
+    "bytes": 138570,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2e18d3ae1de606e6273a76bbeaef6ea62d9850a53792c9e1565c1597d2378be3",
+    "public_sha256": "bc8a8a3d7bc1c2ab3b0994b780460e21ce767206e7c02c100775e410849727fa",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T16-49-20-01a29793-9178-7980-806a-da95b8b1ae01.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 37,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T10:03:22.839190+00:00",
+  "summary": "キッチンの作業台に沿ってマットを整える一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29793-9178-7980-806a-da95b8b1ae01",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 149549,
+    "input_tokens": 155592,
+    "output_tokens": 701,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 156293,
+    "uncached_input_tokens": 6043
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen scene",
+  "visual_qa": {
+    "image_sha256": "2e18d3ae1de606e6273a76bbeaef6ea62d9850a53792c9e1565c1597d2378be3",
+    "model": "gpt-6-sol",
+    "reason": "キッチンの床に長いマットが敷かれており、手足や周囲の物に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
