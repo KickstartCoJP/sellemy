@@ -332,9 +332,19 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                 extra['parallel_product_recovery'] = batch
             commit = _execute_job(slug, result, cache_only=cache_only, lane=lane, **extra)
         except GrowthRuntimeError as exc:
-            if result.get('recovery_mode') and load_job(slug).get('provider_retry'):
-                result['status'] = 'provider_deferred'
-                return result
+            if result.get('recovery_mode'):
+                current = load_job(slug)
+                if current.get('current_stage') == 'PRODUCT_HOLD' and current.get('last_failure_code') == 'PLANNER_GROUPING_NOT_READY':
+                    result.update(status='product_research_hold',held_slug=slug,blocker=str(exc))
+                    return result
+                if current.get('provider_retry'):
+                    # The previous retry state alone does not explain the
+                    # present invocation. Retain its actual exception and
+                    # checkpoint movement in the normal run journal.
+                    result.update(status='provider_deferred',provider_retry_error=str(exc),
+                                  provider_retry_at=current.get('next_retry_at'),
+                                  provider_retry_checkpoint_advanced=(current.get('updated_at') != (result.get('recovery_state') or {}).get('updated_at')))
+                    return result
             if result.get('recovery_mode') and str(exc).startswith('planning_restart_required'):
                 # Existing article remains held for QA; no Runtime termination.
                 result['status'] = 'product_research_hold'
