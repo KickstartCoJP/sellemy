@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ed03c296a3b4400d1c6b2141d0f390da813aa4e7a79e6e9b6ad43cc70ef1f3f6",
+  "generated_at": "2026-12-21T20:02:14.859030+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "990d332864bac467e25c7fc2f0f0d361d42f57d429bf1ac2b9711e5914e0820a",
+  "member_binding_revision": 181,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2600ce5cc4f72f6fdc9b9a39d269dcecd5e3609cf6dc203431396f8807045020",
+  "public_asset": {
+    "bytes": 137268,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "990d332864bac467e25c7fc2f0f0d361d42f57d429bf1ac2b9711e5914e0820a",
+    "public_sha256": "bc12948a471043dcd136683117b3753af1f909c63aa9436c038390dd65dd5a42",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 82.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T03-33-10-01a299e1-0190-7fb1-9a81-a98aa4912c1f.jsonl",
+      "used_percent": 18.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 82.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T20:02:14.861011+00:00",
+  "summary": "朝の食卓でタンブラーのフタを扱う一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a299e1-0190-7fb1-9a81-a98aa4912c1f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 69315,
+    "input_tokens": 73494,
+    "output_tokens": 671,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 74165,
+    "uncached_input_tokens": 4179
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lived-in Home Editorial",
+  "visual_qa": {
+    "image_sha256": "990d332864bac467e25c7fc2f0f0d361d42f57d429bf1ac2b9711e5914e0820a",
+    "model": "gpt-6-sol",
+    "reason": "女性がフタ付きのタンブラーを手にしており、手指や物の形に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
