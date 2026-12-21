@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f6ecbb41fcfd9ec699f9137831012b06a7be28fa096d624405262f797b0817ee",
+  "generated_at": "2026-12-21T03:36:50.244222+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "763b3f7852d6b16071578114eab76051be19eace35f0e8462a3594f13bd4d249",
+  "member_binding_revision": 177,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "cada2d01c243c9a2b0afdd6e979e9992f89a669e46fd596b4f01f30350e6bee1",
+  "public_asset": {
+    "bytes": 188550,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "763b3f7852d6b16071578114eab76051be19eace35f0e8462a3594f13bd4d249",
+    "public_sha256": "bea077d7c9456434f483897b6f5cfbcc0f57f78a07290eee7be57f21cdab81a7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 87.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T11-17-25-01a29663-accc-7822-abf0-ebe5ce6af02e.jsonl",
+      "used_percent": 13.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 87.0,
+    "roll": 54,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T03:36:50.245947+00:00",
+  "summary": "自宅の作業机に椅子を収める場面で、肘掛けと机の高さ、周囲の設置スペースを見せた。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29663-accc-7822-abf0-ebe5ce6af02e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82871,
+    "input_tokens": 89099,
+    "output_tokens": 780,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 89879,
+    "uncached_input_tokens": 6228
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "763b3f7852d6b16071578114eab76051be19eace35f0e8462a3594f13bd4d249",
+    "model": "gpt-6-sol",
+    "reason": "自宅の作業机とデスクチェアが写っており、手足や椅子に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
