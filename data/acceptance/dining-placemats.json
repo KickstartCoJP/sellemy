@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "268ea05e2ccb8055039f7271741abb95b549a1a499a09640e83f16b1044bfb71",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20979,
+    "member_binding_revision": 4,
+    "output_tokens": 1119,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 228,
+    "reused_product_qa": true,
+    "session_id": "01a297dc-a96d-7a50-bf63-bdb88ec41758",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "496be39a20477da96926aedd7720e021c948c030b55e5bf2183254f10674c8a5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.4; review_count: 739"
+          }
+        ],
+        "reason": "掲載情報に「PVC Placemats x 6 Home Use (Brown)」とあり、食卓用マットとして識別できる。評価4.4、739件のレビューという提供データも「人気・定番」の紹介に使える。耐熱性能などの宣伝文句を実証済みの性能として扱う必要はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.0; review_count: 396"
+          }
+        ],
+        "reason": "掲載情報に「Set of 5 Placemats」「Made of PVC」とあり、p1とは別ブランド・別構成の食卓用マットとして紹介できる。評価4.0、396件のレビューという提供データがある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "double_layer_fabric",
+            "quote": "By sewing together two layers of fabric"
+          }
+        ],
+        "reason": "掲載情報の「By sewing together two layers of fabric」が二層仕立てを示す。素材の詳細欄は「100% polyester」で、商品名の綿・麻という表現を素材の確定事実として使わなければ個別紹介が可能。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "double_layer_fabric",
+            "quote": "【Double-layered fabric・Thick】A thick placemat with a handwoven fabric feel"
+          }
+        ],
+        "reason": "掲載情報に「Double-layered fabric」と「By sewing together two layers of fabric」があり、指定グループに合う布製ランチョンマットとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wipe_clean_pu",
+            "quote": "PU leather is water-repellent and mildew-proof, making it easy to handle, stains can be quickly wiped off"
+          }
+        ],
+        "reason": "掲載情報はポリウレタンレザー製と記し、「stains can be quickly wiped off」と手入れ方法を明示している。拭いて手入れするPU製の紹介に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wipe_clean_pu",
+            "quote": "Easy to clean, just wash in water or wipe with a cloth to keep it clean"
+          }
+        ],
+        "reason": "商品名に「PUレーザ」、掲載本文に「Material: Leather, Synthetic leather」と「wipe with a cloth」があり、拭いて手入れする合成皮革製マットとして紹介できる。本文には「silicone placemat」ともあるため、シリコン製という断定は避ける必要がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも食卓用ランチョンマットで、指定された各紹介グループに収まる。p4とp6は同じブランドだが、掲載情報ではp4が二層縫製の布製、p6が拭き取り可能な合成皮革製とされ、同一商品の色・セット違いと判断する根拠はない。各商品の個別紹介に必要な情報があり、記事本文は未提出のため本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
