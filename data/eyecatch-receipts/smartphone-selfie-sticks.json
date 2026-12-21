@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d4cd538a623fed6dbc36222342a9b8ea6ff436f52e401a7f3171315651c77ab1",
+  "generated_at": "2026-12-21T10:01:32.057253+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b71c92fa1400c8de7abb54c2ff641e9e7001a9c3319370bef69ae2b99bb67257",
+  "member_binding_revision": 178,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4dcdebd53c68993920017c2701c5c2433a4e685e292ad269031e2e6546025707",
+  "public_asset": {
+    "bytes": 153620,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b71c92fa1400c8de7abb54c2ff641e9e7001a9c3319370bef69ae2b99bb67257",
+    "public_sha256": "60a135d18714846c384dd7438aae09dc00c26befa76a3ef5b75c1cbf9aa46d55",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 85.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T16-49-20-01a29793-9178-7980-806a-da95b8b1ae01.jsonl",
+      "used_percent": 15.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 85.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T10:01:32.059368+00:00",
+  "summary": "公園でスマートフォンを自撮り棒に固定して使う一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29793-9178-7980-806a-da95b8b1ae01",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 131522,
+    "input_tokens": 137512,
+    "output_tokens": 685,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 138197,
+    "uncached_input_tokens": 5990
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "outdoor everyday use",
+  "visual_qa": {
+    "image_sha256": "b71c92fa1400c8de7abb54c2ff641e9e7001a9c3319370bef69ae2b99bb67257",
+    "model": "gpt-6-sol",
+    "reason": "スマートフォンを自撮り棒に取り付けて使用している様子が明確で、手指や機材に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
