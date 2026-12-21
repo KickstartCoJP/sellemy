@@ -1,0 +1,370 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/facial-cleansing-gels.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "morning_wash",
+      "keywords": [
+        "朝の洗顔習慣に合わせて選ぶ"
+      ],
+      "label": "朝の洗顔習慣に合わせて選ぶ"
+    },
+    {
+      "id": "dryness_care",
+      "keywords": [
+        "乾燥を意識した洗顔料を選ぶ"
+      ],
+      "label": "乾燥を意識した洗顔料を選ぶ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/facial-cleansing-gels/facial-cleansing-gels.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "f01985ab6ae32a3afd5550f00cf405e54f538d7572efb9ffabc786b39934d313",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 20377,
+      "member_binding_revision": 4,
+      "output_tokens": 1032,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 154,
+      "session_id": "01a29a7b-7451-7c01-b052-9c7d6cc1aea8",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載文言「ビオレ おうちdeエステ 洗顔ジェル なめらか」と「泡立たないジェルタイプの洗顔料」から商品と洗顔用途を識別できる。毛穴汚れが気になる読者向けという紹介も掲載文言の範囲で可能。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載文言「ファンケル FANCL 泥ジェル洗顔」と「泡立て不要で、毎日簡単毛穴ケアできるジェル洗顔」から、独立した洗顔料として紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "morning_wash",
+              "quote": "Bioré ビオレ 朝用ジュレ洗顔料 アクアフローラルの香り 100ml"
+            }
+          ],
+          "reason": "掲載文言「ビオレ 朝用ジュレ洗顔料」と「泡立たないタイプ」が朝の洗顔習慣という切り口に合う。p1、p5とは商品名と洗顔料の種類が異なる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "morning_wash",
+              "quote": "朝専用のジェルタイプ洗顔料"
+            }
+          ],
+          "reason": "掲載文言「ラゴム ジェルトゥウォーター クレンザー」と「朝専用のジェルタイプ洗顔料」から、朝の洗顔用途に沿って紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "dryness_care",
+              "quote": "タイプ:高保湿タイプ"
+            }
+          ],
+          "reason": "掲載文言「ビオレ おうちdeエステ 洗顔ジェル やわらか」「タイプ:高保湿タイプ」が乾燥を意識した切り口に合う。p1の「なめらか」とは異なる商品タイプとして記載されている。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "dryness_care",
+              "quote": "乾燥肌・敏感肌向けジェル洗顔料"
+            }
+          ],
+          "reason": "掲載文言「セタフィル ジェントルスキンクレンザー ジェル 洗顔料」と「乾燥肌・敏感肌向けジェル洗顔料」から、商品と乾燥を意識した用途を識別できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも洗顔料で、掲載文言から個別の商品として識別でき、割り当てられた紹介切り口に適合する。ビオレのp1は「おうちdeエステ 洗顔ジェル なめらか」、p5は「おうちdeエステ 洗顔ジェル やわらか」「高保湿タイプ」であり、色や容量だけを変えた同一商品の証拠はない。p3は別の「朝用ジュレ洗顔料」。各商品の基本的な紹介と用途に沿った推薦は、提示された商品情報の範囲で成立する。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "Bioré ビオレ おうちdeエステ 洗顔ジェル なめらか 気分すっきりリラックスアロマの香り 240グラム (x 1) 【Amazon.co.jp限定】",
+      "asin": "B07XSWXJX2",
+      "brand": "Bioré",
+      "candidate_price_observed_at": "2026-12-21T21:20:45.239655+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51ixMa0TKOL._AC_UL320_.jpg",
+      "observed_price": 1082,
+      "product_id": "AMZ-B07XSWXJX2",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p1",
+      "review_count": 7437,
+      "search_key": "Bioré ビオレ おうちdeエステ 洗顔ジェル なめらか 気分すっきりリラ",
+      "selection_reason": "Bioré ビオレ おうちdeエステ 洗顔ジェル なめらか 気分すっきりリラックスアロマの香り 240グラム (x 1) 【Amazon.co.jp限定】",
+      "sources": [
+        {
+          "brand": "Bioré",
+          "excerpt": "Bioré ビオレ おうちdeエステ 洗顔ジェル なめらか 気分すっきりリラックスアロマの香り 240グラム (x 1) 【Amazon.co.jp限定】\nこの商品について\n内容量:240g(80回分)【通常サイズの1.6倍】\n商品サイズ(幅×奥行×高さ):75×49×209\n香り:気分すっきりリラックスアロマの香り\n毛穴汚れが気になる方へ。角栓を分解して落とす「角栓クリア処方」\nブラント名: ビオレ\n使用方法:泡立たないジェルタイプの洗顔料です。顔を軽くぬらし、適量(直径3cm程度)を顔全体にじっくりなじませます。特に毛穴汚れが気になる部分には、ジェルを濃いめにして、くるくると円を描くようにしっかりとなじませてください。その後はよく洗い流します › もっと見る\nブランド Bioré\n商品の重量 240 g\n商品寸法 (長さx幅x高さ) 50 x 40 x 180 mm\n香り オーキッド\n対象年齢 大人\n肌タイプ 全肌質\n商品パッケージ数 1\n商品特長 毛穴ケア\n特徴 大容量, 毛穴ケア\n商品の形状 洗顔 表示を増やす\nBioréのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bioré ビオレ おうちdeエステ 洗顔ジェル なめらか 気分すっきりリラックスアロマの香り 240グラム (x 1) 【Amazon.co.jp限定】",
+          "url": "https://www.amazon.co.jp/dp/B07XSWXJX2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【公式】 ファンケル FANCL 泥ジェル洗顔 120g×1本 約60回分 洗顔 洗顔ジェル 毛穴 黒ずみ 角栓 いちご鼻 泥洗顔 泥パック クレイ",
+      "asin": "B09RQK3VBM",
+      "brand": "ファンケル(FANCL)",
+      "candidate_price_observed_at": "2026-12-21T21:20:45.239655+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51wkT8m7EEL._AC_UL320_.jpg",
+      "observed_price": 1320,
+      "product_id": "AMZ-B09RQK3VBM",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 2275,
+      "search_key": "ファンケル(FANCL) ファンケル FANCL 泥ジェル洗顔 120g×1本 約60回分",
+      "selection_reason": "【公式】 ファンケル FANCL 泥ジェル洗顔 120g×1本 約60回分 洗顔 洗顔ジェル 毛穴 黒ずみ 角栓 いちご鼻 泥洗顔 泥パック クレイ",
+      "sources": [
+        {
+          "brand": "ファンケル(FANCL)",
+          "excerpt": "【公式】 ファンケル FANCL 泥ジェル洗顔 120g×1本 約60回分 洗顔 洗顔ジェル 毛穴 黒ずみ 角栓 いちご鼻 泥洗顔 泥パック クレイ\nこの商品について\n【泡立て不要で、毎日簡単毛穴ケアできるジェル洗顔】厳選配合された3つのクレイが気になる毛穴汚れを吸着オフ。使い続けることで、毛穴汚れを落として蓄積を防ぎ、ヨーグルトエキス、コメ由来乳酸菌がうるおい環境を整えます。日々の洗顔で、触れたくなるようなみずみずしいつるすべ肌へ。肌状態に合わせて、パックやマッサージにも。\n【使用順序】クレンジング　⇒　泥ジェル洗顔　⇒　化粧液　⇒　乳液【使用量の目安】3cm程度【使用回数】約60回分（朝晩使用で約30日）\n【使用方法】（1）顔や手を軽くぬらし適量（3cm程度）を両手に軽く伸ばしてから、顔全体になじませてください。※特に毛穴汚れが気になる場合にはくるくると円を描くようにしっかりとなじませてください。（2）汚れがジェルになじみ白っぽくなったら、十分にすすいでください。※白くならない場合は、少量の水を足し、さらになじませてからすすいでください。マッサージ・パックとしてお使いいただくとより効果的です。【フレッシュ期間】開封後：120日以内　 未開封：3年以内 防腐剤・香料・合成色素・石油系界面活性剤・紫外線吸収剤を一切使っていません。※弱酸性、製造年月日入。\n【全成分】水、グリセリン、ベンナイト、BG、ソルビトール、ココイルグルタミン酸Na、イソマルト、ペンチレングリコール、海シルト、カオリン、アロエベラ葉エキス、ヨーグルト液（牛乳）、乳酸桿菌、グリチルリチン酸2K、ローズマリー葉エキス、ラベンダー油、ローズマリー葉油、シリカ、カルボマーNa、マルトデキストリン › もっと見る\nブランド ファンケル(FANCL)\n商品の重量 120 g\n商品寸法 (長さx幅x高さ) 45 x 45 x 180 mm\n香り アロエベラ, ラベンダー, ローズマリー\n対象年齢 大人\n肌タイプ 敏感肌\n商品パッケージ数 1\n商品特長 【毛穴に感動体験。】黒の毛穴徹底メンテ\n特徴 毛穴に感動体験。\n商品の形状 ジェル 表示を増やす\nファンケル(FANCL)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【公式】 ファンケル FANCL 泥ジェル洗顔 120g×1本 約60回分 洗顔 洗顔ジェル 毛穴 黒ずみ 角栓 いちご鼻 泥洗顔 泥パック クレイ",
+          "url": "https://www.amazon.co.jp/dp/B09RQK3VBM",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Bioré ビオレ 朝用ジュレ洗顔料 アクアフローラルの香り 100ml",
+      "asin": "B084313KWK",
+      "brand": "Bioré",
+      "candidate_price_observed_at": "2026-12-21T21:20:45.239655+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "morning_wash",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71pfKsKr54L._AC_UL320_.jpg",
+      "observed_price": 1450,
+      "product_id": "AMZ-B084313KWK",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p3",
+      "review_count": 1560,
+      "search_key": "Bioré ビオレ 朝用ジュレ洗顔料 アクアフローラルの香り 100ml",
+      "selection_reason": "Bioré ビオレ 朝用ジュレ洗顔料 アクアフローラルの香り 100ml",
+      "sources": [
+        {
+          "brand": "Bioré",
+          "excerpt": "Bioré ビオレ 朝用ジュレ洗顔料 アクアフローラルの香り 100ml\nこの商品について\n【肌保水UP】水だけ洗顔より肌保水ＵＰする朝用ジュレ洗顔料\n【朝用ジュレ洗顔】忙しい朝の洗顔に、朝のメイクのりUP\n肌になじませるだけで、ジュレが皮脂を包み込み自然に落とす\nアニオン活性剤フリー\n泡立たないタイプ\nアクアフローラルの香り › もっと見る\nブランド Bioré\n商品の重量 160 g\n香り ゼリー\n対象年齢 大人\n肌タイプ 全肌質\n商品パッケージ数 1\n商品特長 洗浄\n特徴 うるおい・保湿\n有効成分 サリチル酸、ウィッチヘーゼル\n商品の形状 洗顔 表示を増やす\nBioréのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bioré ビオレ 朝用ジュレ洗顔料 アクアフローラルの香り 100ml",
+          "url": "https://www.amazon.co.jp/dp/B084313KWK",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "LAGOM(ラゴム) ラゴム ジェルトゥウォーター クレンザー 220ml (朝用洗顔料)",
+      "asin": "B07PJ52QSB",
+      "brand": "LAGOM",
+      "candidate_price_observed_at": "2026-12-21T21:20:45.239655+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "morning_wash",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51Hai5C0P2L._AC_UL320_.jpg",
+      "observed_price": 2420,
+      "product_id": "AMZ-B07PJ52QSB",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p4",
+      "review_count": 1222,
+      "search_key": "LAGOM (ラゴム) ラゴム ジェルトゥウォーター クレンザー 220ml",
+      "selection_reason": "LAGOM(ラゴム) ラゴム ジェルトゥウォーター クレンザー 220ml (朝用洗顔料)",
+      "sources": [
+        {
+          "brand": "LAGOM",
+          "excerpt": "LAGOM(ラゴム) ラゴム ジェルトゥウォーター クレンザー 220ml (朝用洗顔料)\nこの商品について\n朝専用のジェルタイプ洗顔料 夜のあいだに浮き出た皮脂や角質をやさしくオフ。\nジェルが水のように変化 ぷるんとしたジェルが肌の上で水状に変わり、みずみずしく洗い上げます。\n泡立て不要で時短ケア 乾いた肌にのばして洗い流すだけ。忙しい朝にぴったりのシンプルステップ。\n敏感肌にもやさしい処方 天然由来の界面活性剤、水系ベースでやさしく洗顔。\nうるおい成分「アクアリシア」配合 洗顔後もつっぱらず、しっとりとした肌へ導きます。\n使用方法 乾いた顔に適量をのばしてマッサージ → ぬるま湯で洗い流す。 › もっと見る\nブランド LAGOM\n商品の重量 211 g\n商品寸法 (長さx幅x高さ) 7.7 x 4.9 x 18.4 cm\n香り フローラル\n対象年齢 大人\n肌タイプ 乾燥肌, 敏感肌, 普通肌, 混合肌, 脂性肌\n商品パッケージ数 1\n商品特長 デトックス\n特徴 【敏感な肌もみずみずしく洗う】水系のベース+天然由来の界面活性剤の採用で、敏感な肌もやさしく洗顔できます。さらに、保湿成分「アクアリシア(AQUALICIA)*」が健康な肌へと導き、肌を乾燥させるクレンジングの悪循環をストップします。 *加水分解野菜タンパク、マルトデキストリン/共に保湿成分 表示を増やす\n有効成分 AQUALICIA 表示を増やす\nLAGOMのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "LAGOM(ラゴム) ラゴム ジェルトゥウォーター クレンザー 220ml (朝用洗顔料)",
+          "url": "https://www.amazon.co.jp/dp/B07PJ52QSB",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Bioré ビオレ おうちdeエステ 洗顔ジェル やわらか 単品 240グラム (x 1) 【Amazon.co.jp限定】",
+      "asin": "B07XVCG5WJ",
+      "brand": "Bioré",
+      "candidate_price_observed_at": "2026-12-21T21:20:45.239655+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "dryness_care",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51r6P64BYiL._AC_UL320_.jpg",
+      "observed_price": 1056,
+      "product_id": "AMZ-B07XVCG5WJ",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p5",
+      "review_count": 1486,
+      "search_key": "Bioré ビオレ おうちdeエステ 洗顔ジェル やわらか 単品 240グラ",
+      "selection_reason": "タイプ:高保湿タイプ",
+      "sources": [
+        {
+          "brand": "Bioré",
+          "excerpt": "Bioré ビオレ おうちdeエステ 洗顔ジェル やわらか 単品 240グラム (x 1) 【Amazon.co.jp限定】\nこの商品について\n内容量:240g(80回分)\nタイプ:高保湿タイプ\n香り:気分がほぐされるリラックスアロマの香り\n汚れを落とすだけでなく乾燥によるごわつきにうるおいを与え、やわらかくほぐします。\nカテゴリ:洗顔ジェル\n原産国:日本 › もっと見る\nブランド Bioré\n商品の重量 240 g\n商品寸法 (長さx幅x高さ) 25 x 5 x 5 cm\n香り リラックスアロマ\n対象年齢 大人\n肌タイプ 全肌質\n商品パッケージ数 1\n特徴 うるおい・保湿, 大容量\n商品の形状 洗顔\n素材の特徴 ナチュラル 表示を増やす\nBioréのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bioré ビオレ おうちdeエステ 洗顔ジェル やわらか 単品 240グラム (x 1) 【Amazon.co.jp限定】",
+          "url": "https://www.amazon.co.jp/dp/B07XVCG5WJ",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "セタフィル ジェントルスキンクレンザー ジェル 洗顔料 591ml",
+      "asin": "B09T28SYFG",
+      "brand": "Cetaphil",
+      "candidate_price_observed_at": "2026-12-21T21:20:45.239655+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "dryness_care",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61NGVGbqDyL._AC_UL320_.jpg",
+      "observed_price": 1980,
+      "product_id": "AMZ-B09T28SYFG",
+      "provisional": false,
+      "rating": 4.6,
+      "ref": "p6",
+      "review_count": 1424,
+      "search_key": "Cetaphil セタフィル ジェントルスキンクレンザー ジェル 洗顔料 591m",
+      "selection_reason": "乾燥肌・敏感肌向けジェル洗顔料",
+      "sources": [
+        {
+          "brand": "Cetaphil",
+          "excerpt": "セタフィル ジェントルスキンクレンザー ジェル 洗顔料 591ml\nこの商品について\n乾燥肌・敏感肌向けジェル洗顔料 洗いながらうるおし、しっとり洗い上げます ナイアシンアミド*1、パンテノール*1、グリセリン*2配合。 泡立てないジェルで花粉や汚れ、毛穴に詰まった不純物など吸着。 肌をうるおしながらしっとり洗い上げます。 無香料、低刺激性。 日本の敏感肌の方でパッチテスト*3、スティンギングテスト済。*4 *1皮膚コンディショニング成分 *2保湿成分 *3: すべての方に皮膚トラブルがおきないわけではありません。 *4: ピリピリ、ヒリヒリといった使用直後の刺激感を確かめるテストです やわらかで、とろみのある乾燥肌・敏感肌向けジェルタイプの洗顔料。 ナイアシンアミド*1、パンテノール*1、グリセリン*2配合。 泡立てないジェルで花粉や汚れ、毛穴に詰まった不純物など吸着し、肌をうるおしながらしっとり洗い上げます。ボディにも安心してご利用いただけます。 　*1皮膚コンディショニング成分 *2保湿成分\n成分：水、グリセリン、セテアリルアルコール、パンテノール、ナイアシンアミド、パントラクトン、キサンタンガム、ココイルイセチオン酸Ｎａ、安息香酸Ｎａ、クエン酸\nギフト対応可（ 出産祝い プレゼント 春のギフト 父の日 ） › もっと見る\nブランド Cetaphil\n商品の重量 670 g\n香り 無香\n対象年齢 大人\n肌タイプ 普通肌\n商品特長 ジェル洗顔料(洗浄料)\n特徴 うるおいを奪わない, ニキビ(または吹き出物)予防, 低刺激性, 汚れの除去\n商品の形状 ジェル\n素材の特徴 低刺激性\n素材タイプフリー パラベンフリー 表示を増やす\nCetaphilのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "セタフィル ジェントルスキンクレンザー ジェル 洗顔料 591ml",
+          "url": "https://www.amazon.co.jp/dp/B09T28SYFG",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07XSWXJX2",
+            "reason": "Bioré ビオレ おうちdeエステ 洗顔ジェル なめらか 気分すっきりリラックスアロマの香り 240グラム (x 1) 【Amazon.co.jp限定】"
+          },
+          {
+            "anchor": null,
+            "asin": "B09RQK3VBM",
+            "reason": "【公式】 ファンケル FANCL 泥ジェル洗顔 120g×1本 約60回分 洗顔 洗顔ジェル 毛穴 黒ずみ 角栓 いちご鼻 泥洗顔 泥パック クレイ"
+          }
+        ]
+      },
+      {
+        "axis_id": "morning_wash",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Bioré ビオレ 朝用ジュレ洗顔料 アクアフローラルの香り 100ml",
+              "source_url": "https://www.amazon.co.jp/dp/B084313KWK"
+            },
+            "asin": "B084313KWK",
+            "reason": "Bioré ビオレ 朝用ジュレ洗顔料 アクアフローラルの香り 100ml"
+          },
+          {
+            "anchor": {
+              "quote": "LAGOM(ラゴム) ラゴム ジェルトゥウォーター クレンザー 220ml (朝用洗顔料)",
+              "source_url": "https://www.amazon.co.jp/dp/B07PJ52QSB"
+            },
+            "asin": "B07PJ52QSB",
+            "reason": "LAGOM(ラゴム) ラゴム ジェルトゥウォーター クレンザー 220ml (朝用洗顔料)"
+          }
+        ]
+      },
+      {
+        "axis_id": "dryness_care",
+        "products": [
+          {
+            "anchor": {
+              "quote": "タイプ:高保湿タイプ",
+              "source_url": "https://www.amazon.co.jp/dp/B07XVCG5WJ"
+            },
+            "asin": "B07XVCG5WJ",
+            "reason": "タイプ:高保湿タイプ"
+          },
+          {
+            "anchor": {
+              "quote": "乾燥肌・敏感肌向けジェル洗顔料",
+              "source_url": "https://www.amazon.co.jp/dp/B09T28SYFG"
+            },
+            "asin": "B09T28SYFG",
+            "reason": "乾燥肌・敏感肌向けジェル洗顔料"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 20,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "facial-cleansing-gels"
+}
