@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9128ea49031c83014e6e837bf6aa4298a7ac331b8e52767dd431e52ec9b513f2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20343,
+    "member_binding_revision": 4,
+    "output_tokens": 1121,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 396,
+    "reused_product_qa": true,
+    "session_id": "01a2962c-6b98-7e30-a8af-428a0b3c603b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e8c4646c3692739d69fa189d73fe97a884a266b26fdf5525c0e0bf9290d4ec23",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はKHD410812-GCをオイルヒーターと明記し、約8～10畳向けと記載。提示データには評価862件があり、定番商品を探す読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はRHJ35M0812-DGをオイルヒーターと明記し、8～10畳向けと記載。提示データには評価521件があり、人気・定番の枠で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_rooms",
+            "quote": "Applicable Room Size: Up to 3 tatami mats (53.4 sq ft)"
+          }
+        ],
+        "reason": "掲載資料はNJ0505Eを小部屋向けオイルヒーターとして識別し、適用範囲を最大3畳と記載している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_rooms",
+            "quote": "Applicable number of tatami mats: approx. 1 - 3 tatami"
+          }
+        ],
+        "reason": "掲載資料はRHJ01A0505-DWをミニオイルヒーターとして識別し、約1～3畳向けと記載している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "larger_rooms",
+            "quote": "Wide Approximate size (tatami mat) 10-13 tatami mats."
+          }
+        ],
+        "reason": "掲載資料はRHJ65L0915をオイルヒーターとして識別し、10～13畳向けと記載している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "larger_rooms",
+            "quote": "Approximate width (approx.): 10 - 13 tatami mats"
+          }
+        ],
+        "reason": "掲載資料はRHJ21F1015-BRをオイルヒーターとして識別し、10～13畳向けと記載している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもオイルヒーターで、掲載資料に異なる型番が示されている。p3とp4は寸法・重量・消費電力が同じだが、同一本体の色違いと断定できる根拠はない。各商品の所属先も、掲載情報の適用畳数、または提示された評価件数から説明できる。記事は未提出のため、本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

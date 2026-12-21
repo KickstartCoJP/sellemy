@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9128ea49031c83014e6e837bf6aa4298a7ac331b8e52767dd431e52ec9b513f2",
+  "generated_at": "2026-12-21T01:35:28.032318+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "420eaaf72e96ee6874fea3c5a2f921b38d1a4d5b734a719d8bec3e5622033fc2",
+  "member_binding_revision": 176,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e8c4646c3692739d69fa189d73fe97a884a266b26fdf5525c0e0bf9290d4ec23",
+  "public_asset": {
+    "bytes": 166636,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "420eaaf72e96ee6874fea3c5a2f921b38d1a4d5b734a719d8bec3e5622033fc2",
+    "public_sha256": "928f1339d20c2b4daa7d8b2d6f36225520d461042143c221882ecaea1ad63f0c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 88.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T06-06-11-01a29546-bc14-70d2-8b61-80c941738929.jsonl",
+      "used_percent": 12.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 88.0,
+    "roll": 45,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T01:35:28.033560+00:00",
+  "summary": "部屋の広さ、ヒーター周囲の余白、電源位置が見える冬の生活場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a29546-bc14-70d2-8b61-80c941738929",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 132236,
+    "input_tokens": 138227,
+    "output_tokens": 844,
+    "reasoning_output_tokens": 19,
+    "total_tokens": 139071,
+    "uncached_input_tokens": 5991
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living room editorial",
+  "visual_qa": {
+    "image_sha256": "420eaaf72e96ee6874fea3c5a2f921b38d1a4d5b734a719d8bec3e5622033fc2",
+    "model": "gpt-6-sol",
+    "reason": "女性の手足、ソファ、オイルヒーターに明らかな形状の破綻はなく、記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
