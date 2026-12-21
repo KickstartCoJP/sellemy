@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "193b8bf2c462895e6224cc9f463d12721b330a1899a79df1534befa96fdd6276",
+  "generated_at": "2026-12-21T07:01:32.644742+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "48d1e27eb09c051f21412e3bfd6691227d7b8ff9eca3025963569352f8e50e42",
+  "member_binding_revision": 177,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e40fa50d3d453f43607579492f9e98330a114e4fc5d4222702b330e3e0fa7c85",
+  "public_asset": {
+    "bytes": 185668,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "48d1e27eb09c051f21412e3bfd6691227d7b8ff9eca3025963569352f8e50e42",
+    "public_sha256": "6f7fb0486d3dfb76f4aa13123d3aa4bc472e857cbb76f06c679c689621c01c11",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 86.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/21/rollout-2026-12-21T11-17-25-01a29663-accc-7822-abf0-ebe5ce6af02e.jsonl",
+      "used_percent": 14.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 86.0,
+    "roll": 19,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-21T07:01:32.646660+00:00",
+  "summary": "PCケースの電源ユニット設置部に本体を合わせ、付属ケーブルの端子を確認する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29663-accc-7822-abf0-ebe5ce6af02e",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 158035,
+    "input_tokens": 164217,
+    "output_tokens": 808,
+    "reasoning_output_tokens": 19,
+    "total_tokens": 165025,
+    "uncached_input_tokens": 6182
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial workspace",
+  "visual_qa": {
+    "image_sha256": "48d1e27eb09c051f21412e3bfd6691227d7b8ff9eca3025963569352f8e50e42",
+    "model": "gpt-6-sol",
+    "reason": "デスクトップPCの電源ユニットをケースに取り付ける場面で、手や物体に明らかな視覚的欠陥は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
