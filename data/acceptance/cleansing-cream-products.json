@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ae07f40f02f516bb861163fb43dd90b91c013d213406366ee8cfaebd6d6dccb7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21233,
+    "member_binding_revision": 4,
+    "output_tokens": 1010,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 211,
+    "reused_product_qa": true,
+    "session_id": "01a29a48-29f0-7c93-ac61-0c2eba1b2b43",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "669d833a51148469b92edba0ea4b854fb66b294ce8b8fa100fd6a7a8e804d957",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「ちふれ ウォッシャブルコールドクリーム クレンジング」。商品説明には「クレンジングとマッサージの両方に使える」とあり、定番の選択肢として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「オルビス(ORBIS) ORBIS クレンジング オフクリーム」。商品説明の「厚みとコクのあるリッチなテクスチャー」を使って個別に紹介でき、p1とは別の商品である。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dry_skin",
+            "quote": "【敏感肌 乾燥肌】メイク落とし 毛穴汚れ クリームタイプ"
+          }
+        ],
+        "reason": "掲載タイトルに「ミノン アミノモイスト モイストミルキィ クレンジング」と「敏感肌 乾燥肌」が明記され、乾燥肌を意識したグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dry_skin",
+            "quote": "ソフィーナ 乾燥肌のための美容液メイク落とし クリーム 200g"
+          }
+        ],
+        "reason": "掲載タイトル「ソフィーナ 乾燥肌のための美容液メイク落とし クリーム 200g」が商品とグループへの適合を示す。p3とはブランドと商品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unscented",
+            "quote": "クレメ クレンジング クリーム N (150g) CREME 無香料 メイク落とし"
+          }
+        ],
+        "reason": "掲載タイトルは「クレメ クレンジング クリーム N」で「無香料」と明記されている。無香料で選ぶグループの商品として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "unscented",
+            "quote": "【内容量】110g 【原産国】日本 【スキンタイプ】全肌質　●低刺激性　●無香料　●無着色"
+          }
+        ],
+        "reason": "掲載タイトルは「トランシーノ 薬用クリアクレンジングEX」。商品説明に「なめらかクリーム」と「無香料」があり、p5とは異なる商品として無香料のグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された6商品は、掲載タイトルと商品説明からそれぞれ異なるクレンジングクリームとして識別でき、担当グループにも適合する。各商品を事実に沿って紹介できる。記事は未提出のため、記事本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
