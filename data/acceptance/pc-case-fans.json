@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c5b3ac8df63d479b99b687cdec40b4f38002b37082d44339b587659fe1b2c199",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20248,
+    "member_binding_revision": 4,
+    "output_tokens": 1080,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 172,
+    "reused_product_qa": true,
+    "session_id": "01a298c2-c82a-7ce1-9890-2ab557c7001a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c3aeee758b8c162222179ca58fbf0b95eed0325006c0415e541a1357e7379ee0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「NZXT F120 RGB CORE [Black] PCケースファン RF-C12SF-B1 FN1919」。ケースファンとして識別でき、提示された評価4.5・レビュー2985件が人気・定番の切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「CORSAIR RS120 ARGB PWM 120mm ファン トリプルパック – ホワイト – CO-9050185-WW」。3個組のケースファンとして識別でき、提示された評価4.5・レビュー1690件が人気・定番の切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_140mm",
+            "quote": "Powerful Premium Fan 140mm PWM Fan"
+          }
+        ],
+        "reason": "掲載名と商品情報の寸法「14L x 14W x 2.7H cm」から140mmファンとして紹介できる。回転数は掲載名の2500 RPMと商品説明の3000 RPMが食い違うため、その数値は確定事実として扱えない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_140mm",
+            "quote": "Case Fan PURE WINGS 3 140mm PWM High-Speed 1800rpm White"
+          }
+        ],
+        "reason": "掲載名は「be quiet! Case Fan PURE WINGS 3 140mm PWM High-Speed 1800rpm White」で、商品情報にも寸法「14L x 14W x 2.5H cm」がある。140mmの取付スペースという切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "linked_wiring",
+            "quote": "Model: DAWN Pro-Black-R Quantity: 3pcs Size:120*120*2.5 Reverse (Inhalation) Daisy Chain Fan"
+          }
+        ],
+        "reason": "掲載情報は「Model: DAWN Pro-Black-R」「Quantity: 3pcs」「Reverse (Inhalation) Daisy Chain Fan」と記し、3個組の連結式ケースファンとして識別できる。寿命は掲載文内で5000時間超と50,000時間が食い違うため、数値の主張には使えない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "linked_wiring",
+            "quote": "The PC case fan with a connected cable design transmits power from the end of each cooling fan through a daisy chain"
+          }
+        ],
+        "reason": "掲載名は「Novonest PC Case Fan 120mm Fan Interlocking Case Fan ... 3pcs Set Black \"U3K3\"」。商品説明には連結したファンの端から給電する配線方式が記され、配線方法の切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は名称・系列からそれぞれ識別でき、ケースファンというテーマと割り当てられた紹介切り口に適合する。人気・定番の2商品には提示された評価・レビュー件数があり、140mmの2商品と配線方法で選ぶ2商品には掲載情報で切り口を裏付ける記述がある。性能や寿命の数値には掲載文中の不一致もあるため、記事で用いる際は個別に確認する必要がある。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
