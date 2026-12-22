@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "02039355ed5fefcb5b34cc0d9c2ec5d83a878b6eb054172f6b72f40d53ace4b6",
+  "generated_at": "2026-12-22T00:51:17.315748+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f21843302e2fadef047775f14acd74e59683392786b67bc32fd72a9d41e155d8",
+  "member_binding_revision": 182,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2b4cbf20fc02f384e39476f4bbfa33753800de7f84b5689d22d0b1d180d48cb4",
+  "public_asset": {
+    "bytes": 174208,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f21843302e2fadef047775f14acd74e59683392786b67bc32fd72a9d41e155d8",
+    "public_sha256": "2880c8609446530cba6868613ae01babd2b27162d66ca0ced620860b179300c4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T08-45-44-01a29aff-2beb-71b1-853a-865330504de2.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 99,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T00:51:17.317497+00:00",
+  "summary": "ベランダで物干し竿を竿受けに合わせて調整する場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a29aff-2beb-71b1-853a-865330504de2",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 96378,
+    "input_tokens": 102454,
+    "output_tokens": 788,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 103242,
+    "uncached_input_tokens": 6076
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "balcony laundry editorial",
+  "visual_qa": {
+    "image_sha256": "f21843302e2fadef047775f14acd74e59683392786b67bc32fd72a9d41e155d8",
+    "model": "gpt-6-sol",
+    "reason": "ベランダで物干し竿を設置している場面で、手足や竿に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
