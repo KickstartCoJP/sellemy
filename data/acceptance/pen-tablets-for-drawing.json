@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cc76d5cc23a0368898998a4da31e0ec2d04f86d9edd0f0baad5625ae0ca3881b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21145,
+    "member_binding_revision": 4,
+    "output_tokens": 1567,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 566,
+    "reused_product_qa": true,
+    "session_id": "01a29d88-af5a-76d2-9773-e72892eb4ccb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0da5c579f536e84dac99c9b2d9fbd16f8a481b9632b05602a1ddb724b729c69f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "HS64 connects to Android 6.0 or later with OTG. Phone-mode working area: 102 x 63.8mm."
+          }
+        ],
+        "reason": "HUION HS64。メーカー資料はAndroid 6.0以降でのOTG接続とスマートフォン使用時の作業領域を示す。初めてUSB接続する切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Android端末とはOTGアダプターを介してUSBケーブルで接続。"
+          }
+        ],
+        "reason": "XPPen Deco 01 V2。メーカー資料はAndroid端末へのOTGアダプターとUSBケーブルによる接続を示す。初めてUSB接続する切り口に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wireless_connection",
+            "quote": "Android端末との接続には動作が確認されているOTGアダプタ（別売）が必要と案内。"
+          }
+        ],
+        "reason": "Wacom Intuos Small Wireless CTL-4100WL/K0。無線モデルだが、メーカー資料はAndroid端末との接続に別売のOTGアダプターが必要と案内する。Androidでの無線利用を保証せず、接続条件を見極める切り口で紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wireless_connection",
+            "quote": "説明書のBluetooth接続対象とAndroid有線手順は別。"
+          }
+        ],
+        "reason": "XPPen Deco MW。確認済みの商品掲載情報はBluetoothによるスマートフォン接続を述べる一方、メーカー説明書はAndroidの有線接続手順とBluetooth接続対象を別に扱う。Androidでの無線接続を断定せず、接続条件を説明する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rotary_controls",
+            "quote": "Working Area (Phone Mode): 161.54*100.5mm. Working Area (PC Mode): 258.47*161.54mm."
+          }
+        ],
+        "reason": "Artisul M0610 Pro。メーカー資料はAndroid 6.0以降への対応とスマートフォン使用時の作業領域を示す。描画範囲を扱う切り口で紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rotary_controls",
+            "quote": "Workspace(phone mode): 158.8 x 99.2mm. Android 6.0+ and USB OTG are required."
+          }
+        ],
+        "reason": "HUION HS610。メーカー資料はAndroid 6.0以降とUSB OTGを接続条件とし、スマートフォン使用時の作業領域を示す。描画範囲を扱う切り口で紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は型番・系列で識別でき、Android対応ペンタブレットという企画に適合する。HS64とHS610、Deco 01 V2とDeco MWにはそれぞれ異なる型番と構成を示す資料があり、色や販売形態だけの重複を示す根拠はない。各紹介切り口で商品を紹介できる。ただし無線接続の切り口では、Wacom Intuos Smallのメーカー資料はAndroid接続にOTGアダプターを必要とし、Deco MWの説明書はAndroid有線接続とBluetooth接続を別に案内している。Androidでの無線接続を確認済みの機能として推薦してはならない。記事は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

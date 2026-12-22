@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cc76d5cc23a0368898998a4da31e0ec2d04f86d9edd0f0baad5625ae0ca3881b",
+  "generated_at": "2026-12-22T11:42:00.847763+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "077a4209383d9e600b7af01ae5e3706211af36ef369aad66aecb252f07e4ccaa",
+  "member_binding_revision": 191,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0da5c579f536e84dac99c9b2d9fbd16f8a481b9632b05602a1ddb724b729c69f",
+  "public_asset": {
+    "bytes": 113976,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "077a4209383d9e600b7af01ae5e3706211af36ef369aad66aecb252f07e4ccaa",
+    "public_sha256": "cdaa68835a77d0a5df76bb623d07c6f0e936975aba5fcd49a5e76ca8c957a4f8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 74.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T20-25-21-01a29d7f-b046-73f2-9f46-9a65cbde8f3f.jsonl",
+      "used_percent": 26.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 74.0,
+    "roll": 60,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T11:42:00.848796+00:00",
+  "summary": "Verified 1536x1024 PNG showing a pen tablet connected to a smartphone during drawing.",
+  "thread_id": "01a29d7f-b046-73f2-9f46-9a65cbde8f3f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 66316,
+    "input_tokens": 72484,
+    "output_tokens": 799,
+    "reasoning_output_tokens": 12,
+    "total_tokens": 73283,
+    "uncached_input_tokens": 6168
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial desk lifestyle",
+  "visual_qa": {
+    "image_sha256": "077a4209383d9e600b7af01ae5e3706211af36ef369aad66aecb252f07e4ccaa",
+    "model": "gpt-6-sol",
+    "reason": "スマートフォンに接続した板タブをペンで操作する場面が写っており、手や機器に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
