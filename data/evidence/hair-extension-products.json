@@ -1,0 +1,370 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/hair-extension-products.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "wrap_rope",
+      "keywords": [
+        "まとめ髪に巻き付けるロープタイプ"
+      ],
+      "label": "まとめ髪に巻き付けるロープタイプ"
+    },
+    {
+      "id": "tied_hair",
+      "keywords": [
+        "結んだ髪に取り付けるタイプ"
+      ],
+      "label": "結んだ髪に取り付けるタイプ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/hair-extension-products/hair-extension-products.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "e00ba71504fb18d18e8a036530002e5f13571718f36994194afc8655aa890cd1",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 20466,
+      "member_binding_revision": 4,
+      "output_tokens": 1113,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 218,
+      "session_id": "01a29cff-f7ee-7503-bd54-8b9ffcf182aa",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載情報に「ワンタッチメッシュエクステ」「取り外し簡単パッチンピンタイプ」とあり、色のアクセントに使うエクステとして紹介できる。出典：https://www.amazon.co.jp/dp/B09DSPBQ1W",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載情報に「ゴム付き」「ブレイズエクステ」「三つ編み」とあり、p1のパッチンピン式とは構造が異なる。出典：https://www.amazon.co.jp/dp/B0C2YYX4TM",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wrap_rope",
+              "quote": "カールロープウィッグ お団子ポイントウィッグ エクステ 巻き付け"
+            }
+          ],
+          "reason": "掲載タイトルの「カールロープウィッグ」「エクステ 巻き付け」から、巻き付けるタイプのつけ毛として識別できる。出典：https://www.amazon.co.jp/dp/B076BRBFZX",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "wrap_rope",
+              "quote": "ボリュームが欲しい部分に巻きつけて、ピンで留めるだけ。"
+            }
+          ],
+          "reason": "掲載情報に「ロープウィッグ」と「ボリュームが欲しい部分に巻きつけて、ピンで留める」とあり、担当グループに合う。出典：https://www.amazon.co.jp/dp/B0CTCM6NVC",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "tied_hair",
+              "quote": "地毛をまとめて、コームとリボンで固定するだけ"
+            }
+          ],
+          "reason": "掲載情報に「ポイントウィッグ」「コーム式」および「地毛をまとめて、コームとリボンで固定」とあり、結んだ髪に取り付ける用途に合う。出典：https://www.amazon.co.jp/dp/B0CR3VDFHR",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "tied_hair",
+              "quote": "ゴムで簡単に装着できるエクステ4本セット"
+            }
+          ],
+          "reason": "掲載情報に「ゴム付き」のエクステと「ゴムで簡単に装着できるエクステ4本セット」とあり、結んだ髪に取り付ける選択肢として紹介できる。出典：https://www.amazon.co.jp/dp/B0GQGHFTQH",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれもヘアエクステ・つけ毛として識別でき、担当する紹介グループに適合する。p1はパッチンピン式、p2はゴム付きの三つ編み、p3・p4はロープウィッグ、p5はコーム式、p6はゴム付きの毛束で、それぞれ紹介に使える事実がある。p1とp2は同じブランドだが、掲載情報に異なる構造が明記されており、同一商品の色・包装違いを示す証拠はない。記事本文がないため、文章と記事内の主張は評価対象外。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "[クラッセ] ワンタッチメッシュエクステ 6本セット 単色 グラデーション ぱっちん 簡単 エクステ ピンクD",
+      "asin": "B09DSPBQ1W",
+      "brand": "CLASSE(クラッセ)",
+      "candidate_price_observed_at": "2026-12-22T09:05:28.998515+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71FdOlLFQIL._AC_UL320_.jpg",
+      "observed_price": 640,
+      "product_id": "AMZ-B09DSPBQ1W",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p1",
+      "review_count": 990,
+      "search_key": "CLASSE(クラッセ) ワンタッチメッシュエクステ 6本セット 単色 グラデーション ぱ",
+      "selection_reason": "[クラッセ] ワンタッチメッシュエクステ 6本セット 単色 グラデーション ぱっちん 簡単 エクステ ピンクD",
+      "sources": [
+        {
+          "brand": "CLASSE(クラッセ)",
+          "excerpt": "[クラッセ] ワンタッチメッシュエクステ 6本セット 単色 グラデーション ぱっちん 簡単 エクステ ピンクD\nこの商品について\n取り外し簡単パッチンピンタイプ\n選べる豊富なカラー\n巻き髪アレンジもできる\nロングの方も使える\nヘアカラーのアクセントに › もっと見る\nブランド CLASSE(クラッセ)\n色 ピンクD\n材質 人工毛\n延長長さ 55 センチメートル\nスタイル パッチンピン\n髪質 ストレート\n素材の特徴 カットや巻髪でアレンジOK\nヘアタイプ ストレート\nメーカー 株式会社クラッセ\nユニット数 6.00 本 表示を増やす\nCLASSE(クラッセ)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[クラッセ] ワンタッチメッシュエクステ 6本セット 単色 グラデーション ぱっちん 簡単 エクステ ピンクD",
+          "url": "https://www.amazon.co.jp/dp/B09DSPBQ1W",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "クラッセ ウィッグ専門店制作 ゴム付き 簡単 ブレイズエクステ キッズ 子どもから大人まで 動画あり グラデ 三つ編み カットで長さ調整可能 ダンス お祭り イベント ●● 黒×茶×ブリーチ●●",
+      "asin": "B0C2YYX4TM",
+      "brand": "CLASSE(クラッセ)",
+      "candidate_price_observed_at": "2026-12-22T09:01:03.173534+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61hi0q7fERL._AC_UL320_.jpg",
+      "observed_price": 990,
+      "product_id": "AMZ-B0C2YYX4TM",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 139,
+      "search_key": "CLASSE(クラッセ) クラッセ ウィッグ専門店制作 ゴム付き 簡単 ブレイズエクステ",
+      "selection_reason": "クラッセ ウィッグ専門店制作 ゴム付き 簡単 ブレイズエクステ キッズ 子どもから大人まで 動画あり グラデ 三つ編み カットで長さ調整可能 ダンス お祭り イベント ●● 黒×茶×ブリーチ●●",
+      "sources": [
+        {
+          "brand": "CLASSE(クラッセ)",
+          "excerpt": "クラッセ ウィッグ専門店制作 ゴム付き 簡単 ブレイズエクステ キッズ 子どもから大人まで 動画あり グラデ 三つ編み カットで長さ調整可能 ダンス お祭り イベント ●● 黒×茶×ブリーチ●●\nこの商品について\n【結ぶだけ簡単】そのまま装着するだけで華やかなブレイズヘアに。キッズ　子どもにおすすめ。取り外しも簡単！\n【加工やカット可】ゴムを切ってピン止めしたり、三つ編みをほどいてストレートにしたり、ゴムの位置を上げて短くカットしてお好みの長さに加工できます。\n【ウィッグ専門店で安心】コスプレウィッグ専門店が検品した商品をお届けします。\n【商品詳細】長さ:約62cm(1束11～12本) 　素材：人工毛（PET素材）重さ：約55g。\n【アレンジ自在】お団子ヘアやツインテールのアレンジにも。カットやアレンジ方法は商品画像の動画をご参考ください。\n多彩な用途：ダンス、お祭り、イベント、発表会などの様々なシーンで活躍します。地毛を染めずにグラデーションカラーを楽しめます。 › もっと見る\n色 黒×茶×ブリーチ\n材質 人工毛\n髪質 ストレート\nスタイル 編み込み\n特徴 絡み防止\nブランド CLASSE(クラッセ)\nユニット数 1.00 個\n延長長さ 62 センチメートル\nカラーコード #000000×#8B4513×#F5F5DC\nメーカー 株式会社クラッセ 表示を増やす\nCLASSE(クラッセ)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "クラッセ ウィッグ専門店制作 ゴム付き 簡単 ブレイズエクステ キッズ 子どもから大人まで 動画あり グラデ 三つ編み カットで長さ調整可能 ダンス お祭り イベント ●● 黒×茶×ブリーチ●●",
+          "url": "https://www.amazon.co.jp/dp/B0C2YYX4TM",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "[YJINCO] 七五三髪飾り ウィッグ カールロープウィッグ お団子ポイントウィッグ エクステ 巻き付け 部分ウィッグ つけ毛 耐熱 YJWO001",
+      "asin": "B076BRBFZX",
+      "brand": "YJINCO",
+      "candidate_price_observed_at": "2026-12-22T09:01:04.149049+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "wrap_rope",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61HtBHSlqpL._AC_UL320_.jpg",
+      "observed_price": 1390,
+      "product_id": "AMZ-B076BRBFZX",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p3",
+      "review_count": 100,
+      "search_key": "YJINCO 七五三髪飾り ウィッグ カールロープウィッグ お団子ポイントウィ",
+      "selection_reason": "[YJINCO] 七五三髪飾り ウィッグ カールロープウィッグ お団子ポイントウィッグ エクステ 巻き付け 部分ウィッグ つけ毛 耐熱 YJWO001",
+      "sources": [
+        {
+          "brand": "YJINCO",
+          "excerpt": "[YJINCO] 七五三髪飾り ウィッグ カールロープウィッグ お団子ポイントウィッグ エクステ 巻き付け 部分ウィッグ つけ毛 耐熱 YJWO001\nブランド: YJINCO",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[YJINCO] 七五三髪飾り ウィッグ カールロープウィッグ お団子ポイントウィッグ エクステ 巻き付け 部分ウィッグ つけ毛 耐熱 YJWO001",
+          "url": "https://www.amazon.co.jp/dp/B076BRBFZX",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ウィッグ つけ毛 自然 和装 ロープウィッグ カール レディース 子供 女性用 七五三髪飾り アレンジ自在ダークブラウン ナチュラル",
+      "asin": "B0CTCM6NVC",
+      "brand": "FORCUTEU",
+      "candidate_price_observed_at": "2026-12-22T09:01:04.149049+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "wrap_rope",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81lk5zPaNYL._AC_UL320_.jpg",
+      "observed_price": 1290,
+      "product_id": "AMZ-B0CTCM6NVC",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p4",
+      "review_count": 29,
+      "search_key": "FORCUTEU ウィッグ つけ毛 自然 和装 ロープウィッグ カール レディース",
+      "selection_reason": "簡単装着で誰でも使える：使い方はとても簡単。ボリュームが欲しい部分に巻きつけて、ピンで留めるだけ。ロープウィッグなら、誰でも簡単に完成度の高いヘアアレンジが楽しめます。地毛でのアレンジが苦手な方でも、ふんわり華やかなまとめ髪やお団子スタイルが一瞬で完成します。",
+      "sources": [
+        {
+          "brand": "FORCUTEU",
+          "excerpt": "ウィッグ つけ毛 自然 和装 ロープウィッグ カール レディース 子供 女性用 七五三髪飾り アレンジ自在ダークブラウン ナチュラル\nこの商品について\n高品質な耐熱ファイバー素材：不自然なテカリを抑え、地毛になじみやすく、ふんわりとしたボリューム感のある華やかな仕上がりを実現します。パーマやカラーリングなど、地毛に負担をかける必要はありません。化学薬品を使わずに、簡単に憧れのロングスタイルへ。コテ・アイロン・ドライヤーは160℃まで使用可能（おすすめ温度：120〜130℃）。\nたっぷりの長さ約60cm：垂直の自然長さは約60cmです。手軽に憧れのふんわりボリュームをプラスできます。七五三や発表会など、特別な日の存在感あるアレンジに使用できます。必要に応じてトリミングも可能です。\n豊富な4色展開：ナチュラルブラック、ブラックブラウン、ダークブラウン、ライトブラウンの全4色をご用意しました。こだわり抜いた配合により、まるで地毛のような自然な髪質とカラーを実現。自分の髪色に近い色をお選びいただけます。ご商品写真はできる限り実物の色に近づけるよう加工しておりますが、お客様がご使用するモニター設定や部屋の照明により実際の商品とは色味が異なる場合があります。\n簡単装着で誰でも使える：使い方はとても簡単。ボリュームが欲しい部分に巻きつけて、ピンで留めるだけ。ロープウィッグなら、誰でも簡単に完成度の高いヘアアレンジが楽しめます。地毛でのアレンジが苦手な方でも、ふんわり華やかなまとめ髪やお団子スタイルが一瞬で完成します。\n様々なシーンで活躍：普段使いはもちろん、着物・浴衣・袴などの和装にも美しく映えます。お出かけから、結婚式・披露宴・二次会・成人式・卒業式・七五三などのフォーマルなシーンまで、幅広いヘアスタイルづくりにお使いいただけます。\n使用上のご注意事項：モニター環境により、実物と色味が若干異なる場合がございます。製造工程上、毛量やカール感に個体差が生じる場合がございます。あらかじめご了承ください。使用後は軽く整えて、直射日光や高温多湿を避け、風通しの良い場所で保管してください。 › もっと見る\n色 ダークブラウン\n材質 耐熱ファイバー\n髪質 カーリー\nスタイル 巻き髪\n特徴 耐熱\nブランド FORCUTEU\n素材の特徴 ナチュラル, 耐熱性\nユニット数 1.00 個\n商品のハイライト 簡単装着 アレンジ自由 七五三髪飾り つけ毛 和装 耐熱 結婚式 成人式 卒業式 浴衣 普段使い\n延長長さ 140 センチメートル 表示を増やす\nFORCUTEUのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ウィッグ つけ毛 自然 和装 ロープウィッグ カール レディース 子供 女性用 七五三髪飾り アレンジ自在ダークブラウン ナチュラル",
+          "url": "https://www.amazon.co.jp/dp/B0CTCM6NVC",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ウィッグ ロング ストレート ポイントウィッグ 自然 まるで地毛 馴染む つけ毛 エクステ 長い ストレート ヘア コーム式 簡単 付け毛 4色展開 パーティー 同窓会 忘年会 変身 2次会 コスプレ ヘアウィッグ [Angel's Closet] (ナチュラルブラック, 50cm)",
+      "asin": "B0CR3VDFHR",
+      "brand": "Angel's Closet",
+      "candidate_price_observed_at": "2026-12-22T09:01:04.149049+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "tied_hair",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61ZFFEjFTJL._AC_UL320_.jpg",
+      "observed_price": 1430,
+      "product_id": "AMZ-B0CR3VDFHR",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 46,
+      "search_key": "Angel's Closet ウィッグ ロング ストレート ポイントウィッグ 自然 まるで地毛",
+      "selection_reason": "秒で変身！憧れのサラっサラ ロングストレート♪地毛をまとめて、コームとリボンで固定するだけ！あっというまのサラサラロングヘアの出来上がり♪",
+      "sources": [
+        {
+          "brand": "Angel's Closet",
+          "excerpt": "ウィッグ ロング ストレート ポイントウィッグ 自然 まるで地毛 馴染む つけ毛 エクステ 長い ストレート ヘア コーム式 簡単 付け毛 4色展開 パーティー 同窓会 忘年会 変身 2次会 コスプレ ヘアウィッグ [Angel's Closet] (ナチュラルブラック, 50cm)\nこの商品について\n秒で変身！憧れのサラっサラ ロングストレート♪地毛をまとめて、コームとリボンで固定するだけ！あっというまのサラサラロングヘアの出来上がり♪\n短めヘアスタイルでも手軽にロングスタイルを楽しめるポイントウィッグです。まるで人毛のように自然な髪質で地毛に馴染みやすいので、自然な雰囲気が楽しめます。\nウィッグの根本に整形用の布張りがしてあり、型崩れしにくく地毛とウィッグの境目が見えないので、突然 髪が伸びたような仕上がりに♪\nサイズ展開：約40cm、約50cm、約60cm※+3～5cm程度の毛先があります。　コームの長さ：約2cm(全サイズ共通)　整形布の幅：約11cm(全サイズ共通) リボン右端から左端までの長さ：約55～60cm※製造時期により異なります › もっと見る\n色 ナチュラルブラック\n材質 耐熱ファイバー\n髪質 ストレート\nスタイル ストレート\n特徴 ナチュラル、耐熱\nブランド Angel's Closet\n素材の特徴 ナチュラル, 耐熱性\nユニット数 1 個\n延長長さ 50 センチメートル\nカラーコード 全４色 表示を増やす\nAngel's Closetのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ウィッグ ロング ストレート ポイントウィッグ 自然 まるで地毛 馴染む つけ毛 エクステ 長い ストレート ヘア コーム式 簡単 付け毛 4色展開 パーティー 同窓会 忘年会 変身 2次会 コスプレ ヘアウィッグ [Angel's Closet] (ナチュラルブラック, 50cm)",
+          "url": "https://www.amazon.co.jp/dp/B0CR3VDFHR",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "[LODI] エクステ 4束セット ヘアエクステ キッズ レディース カラーエクステ アイロン可能 毛束 ポニーテール ロング カール 巻き髪 耐熱 ゴム付き 三つ編み お団子 ダンス ピンク",
+      "asin": "B0GQGHFTQH",
+      "brand": "LODI",
+      "candidate_price_observed_at": "2026-12-22T09:01:03.173534+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "tied_hair",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71oiEOqnB6L._AC_UL320_.jpg",
+      "observed_price": 990,
+      "product_id": "AMZ-B0GQGHFTQH",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p6",
+      "review_count": 37,
+      "search_key": "LODI エクステ 4束セット ヘアエクステ キッズ レディース カラーエ",
+      "selection_reason": "ゴムで簡単に装着できるエクステ4本セット",
+      "sources": [
+        {
+          "brand": "LODI",
+          "excerpt": "[LODI] エクステ 4束セット ヘアエクステ キッズ レディース カラーエクステ アイロン可能 毛束 ポニーテール ロング カール 巻き髪 耐熱 ゴム付き 三つ編み お団子 ダンス ピンク\nこの商品について\nゴムで簡単に装着できるエクステ4本セット\n長さ約45cm、重量約40g。軽量で自然に髪に馴染みます。\n耐熱人工毛だからヘアアイロンやコテを使ってのセットも可能。\n髪を染めることができないお子様や学生の方、その日だけ髪色を変えたい方にも。\nダンス、イベント、発表会、ハロウィン、コスプレ、パーティー、文化祭など幅広い場面に › もっと見る\nブランド LODI\n色 ピンク\n材質 人工毛\n延長長さ 45 センチメートル\nスタイル ポニーテール\n髪質 オールタイプ\nメーカー 株式会社アクシア\nユニット数 4.0 本 表示を増やす\nブランド: LODI",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[LODI] エクステ 4束セット ヘアエクステ キッズ レディース カラーエクステ アイロン可能 毛束 ポニーテール ロング カール 巻き髪 耐熱 ゴム付き 三つ編み お団子 ダンス ピンク",
+          "url": "https://www.amazon.co.jp/dp/B0GQGHFTQH",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09DSPBQ1W",
+            "reason": "[クラッセ] ワンタッチメッシュエクステ 6本セット 単色 グラデーション ぱっちん 簡単 エクステ ピンクD"
+          },
+          {
+            "anchor": null,
+            "asin": "B0C2YYX4TM",
+            "reason": "クラッセ ウィッグ専門店制作 ゴム付き 簡単 ブレイズエクステ キッズ 子どもから大人まで 動画あり グラデ 三つ編み カットで長さ調整可能 ダンス お祭り イベント ●● 黒×茶×ブリーチ●●"
+          }
+        ]
+      },
+      {
+        "axis_id": "wrap_rope",
+        "products": [
+          {
+            "anchor": {
+              "quote": "[YJINCO] 七五三髪飾り ウィッグ カールロープウィッグ お団子ポイントウィッグ エクステ 巻き付け 部分ウィッグ つけ毛 耐熱 YJWO001",
+              "source_url": "https://www.amazon.co.jp/dp/B076BRBFZX"
+            },
+            "asin": "B076BRBFZX",
+            "reason": "[YJINCO] 七五三髪飾り ウィッグ カールロープウィッグ お団子ポイントウィッグ エクステ 巻き付け 部分ウィッグ つけ毛 耐熱 YJWO001"
+          },
+          {
+            "anchor": {
+              "quote": "簡単装着で誰でも使える：使い方はとても簡単。ボリュームが欲しい部分に巻きつけて、ピンで留めるだけ。ロープウィッグなら、誰でも簡単に完成度の高いヘアアレンジが楽しめます。地毛でのアレンジが苦手な方でも、ふんわり華やかなまとめ髪やお団子スタイルが一瞬で完成します。",
+              "source_url": "https://www.amazon.co.jp/dp/B0CTCM6NVC"
+            },
+            "asin": "B0CTCM6NVC",
+            "reason": "簡単装着で誰でも使える：使い方はとても簡単。ボリュームが欲しい部分に巻きつけて、ピンで留めるだけ。ロープウィッグなら、誰でも簡単に完成度の高いヘアアレンジが楽しめます。地毛でのアレンジが苦手な方でも、ふんわり華やかなまとめ髪やお団子スタイルが一瞬で完成します。"
+          }
+        ]
+      },
+      {
+        "axis_id": "tied_hair",
+        "products": [
+          {
+            "anchor": {
+              "quote": "秒で変身！憧れのサラっサラ ロングストレート♪地毛をまとめて、コームとリボンで固定するだけ！あっというまのサラサラロングヘアの出来上がり♪",
+              "source_url": "https://www.amazon.co.jp/dp/B0CR3VDFHR"
+            },
+            "asin": "B0CR3VDFHR",
+            "reason": "秒で変身！憧れのサラっサラ ロングストレート♪地毛をまとめて、コームとリボンで固定するだけ！あっというまのサラサラロングヘアの出来上がり♪"
+          },
+          {
+            "anchor": {
+              "quote": "ゴムで簡単に装着できるエクステ4本セット",
+              "source_url": "https://www.amazon.co.jp/dp/B0GQGHFTQH"
+            },
+            "asin": "B0GQGHFTQH",
+            "reason": "ゴムで簡単に装着できるエクステ4本セット"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 6,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "hair-extension-products"
+}
