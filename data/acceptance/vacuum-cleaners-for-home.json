@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fe41a383816d1f1342d81a84cc955958d7fd719a87f706c602906a782948d9b4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 18304,
+    "input_tokens": 18436,
+    "member_binding_revision": 4,
+    "output_tokens": 1123,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 145,
+    "reused_product_qa": true,
+    "session_id": "01a29d51-af62-7a92-a0c6-96a0dd83b653",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3eb0b3af317bdde2d6dce2f21eca30bd9fc49069bc5d28a0fc6291af8b7dd4b0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CV-SF80A。サイクロン式。集じん容積0.4L。パワフルエアーヘッド。"
+          }
+        ],
+        "reason": "日立のCV-SF80Aは、メーカー資料に「サイクロン式。集じん容積0.4L。パワフルエアーヘッド」とあり、サイクロン式の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CV-SP300M。サイクロン式、自走式ヘッド、本体質量2.5kg。"
+          }
+        ],
+        "reason": "日立のCV-SP300Mは、メーカー資料に「サイクロン式、自走式ヘッド、本体質量2.5kg」とあり、サイクロン式の切り口で紹介できる。p1とは型番が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stand_dock_cordless",
+            "quote": "MC-PJ23G。紙パック式。親子のノズルを備えたパワーノズル。"
+          }
+        ],
+        "reason": "パナソニックのMC-PJ23Gは、メーカー資料に紙パック式と親子のノズルを備えたパワーノズルが記載され、床用ノズルの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stand_dock_cordless",
+            "quote": "MC-PJ24A。紙パック式。エアロノズル。本体2.7kg、標準質量4.0kg。"
+          }
+        ],
+        "reason": "パナソニックのMC-PJ24Aは、メーカー資料に紙パック式とエアロノズルが記載され、床用ノズルの切り口に合う。p3とは型番と記載されたノズルが異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "paper_bag_canister",
+            "quote": "VC-PH65A。紙パック式、本体2.3kg、本体・ホース・延長管・ヘッドの合計3.6kg。"
+          }
+        ],
+        "reason": "東芝のVC-PH65Aは、販売代理店の資料に紙パック式と本体質量2.3kgが記載され、本体の持ち運びという切り口で紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "paper_bag_canister",
+            "quote": "【Amazon.co.jp Exclusive】VERSOS Vacuum Cleaner Paper Pack Type Corded Compact Canister Black with Stand Storage VIR-001TK"
+          }
+        ],
+        "reason": "ベルソスのVIR-001TKは、確認済みの商品掲載資料で紙パック式のコード付きキャニスター掃除機と識別でき、スタンド収納が明記されている。収納という切り口で紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用掃除機で、提示された型番はそれぞれ異なる。p3とp4は紙パック式という共通点があるが、メーカー資料にはMC-PJ23Gの「親子のノズルを備えたパワーノズル」とMC-PJ24Aの「エアロノズル」が記載され、同一本体の色違いと判断する根拠はない。各商品は割り当てられた紹介切り口に合い、資料に記載された事実を使って個別に紹介できる。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
