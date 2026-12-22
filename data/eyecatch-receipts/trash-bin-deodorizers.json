@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2b8dd893b59994e3ff425dd41c1cc8d35d8dabc65ed029e3db273fde6ce6a5a7",
+  "generated_at": "2026-12-22T07:02:44.364264+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c43eb8c7861375cceb5a082ed27c22eb57c891ff2e05db1dce9a9f28c9a23079",
+  "member_binding_revision": 184,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "20068dd2110f0d77342f2850e2c6004c8a7f9d9d2fd10a3dc194105156fe5fca",
+  "public_asset": {
+    "bytes": 130752,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c43eb8c7861375cceb5a082ed27c22eb57c891ff2e05db1dce9a9f28c9a23079",
+    "public_sha256": "ac8591ff11593a05ea21f7737324756908496f85383ac36a78f9b184a7325a92",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 77.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T14-43-24-01a29c46-9f93-7133-9b5f-301ce33c219b.jsonl",
+      "used_percent": 23.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 77.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T07:02:44.365878+00:00",
+  "summary": "A deodorizing pad being placed inside a kitchen bin lid. Verified PNG, 1536x1024.",
+  "thread_id": "01a29c46-9f93-7133-9b5f-301ce33c219b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 141393,
+    "input_tokens": 147667,
+    "output_tokens": 722,
+    "reasoning_output_tokens": 23,
+    "total_tokens": 148389,
+    "uncached_input_tokens": 6274
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "c43eb8c7861375cceb5a082ed27c22eb57c891ff2e05db1dce9a9f28c9a23079",
+    "model": "gpt-6-sol",
+    "reason": "ゴミ箱のふたに消臭シートを貼っている場面で、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
