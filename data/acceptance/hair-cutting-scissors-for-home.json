@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "75da35776f86ae053eabfa4dd1d6af57d0cad4931a828850056e1737b2fe660f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19480,
+    "member_binding_revision": 4,
+    "output_tokens": 1050,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 160,
+    "reused_product_qa": true,
+    "session_id": "01a29d2b-6a1b-74f3-b566-ffb67aef6ba6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f5b53f319f0a52a1e089930384470c9aa206068b0a01297ed6b03bbed0b5bc28",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "カットバサミ、ケース、コーム、調節器具、清掃用の布、説明書"
+          }
+        ],
+        "reason": "KnightRiseの散髪用はさみとして識別できる。掲載資料に「カットバサミ、ケース、コーム、調節器具、清掃用の布、説明書」とあり、付属物から紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "図解付きでわかりやすい前髪カット等の基本マニュアル付き"
+          }
+        ],
+        "reason": "マペペのヘアカットはさみとして識別できる。メーカー資料の「図解付きでわかりやすい前髪カット等の基本マニュアル付き」が紹介切り口に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cut_only",
+            "quote": "刃は約2.4インチ/6 cm"
+          }
+        ],
+        "reason": "Essoyのカットはさみとして識別できる。掲載資料に「刃は約2.4インチ/6 cm」とあり、刃の長さを示して紹介できる。耐久性や切れ味の宣伝文句は実証された性能として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cut_only",
+            "quote": "刃が4センチのショート刃"
+          }
+        ],
+        "reason": "貝印KQ3200として識別できる。掲載資料の「刃が4センチのショート刃」とメーカー資料の「カットする長さを調整しやすいショート刃」が、刃の長さによる紹介を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_thinning_set",
+            "quote": "立体的なハンドルで指の負担を軽減"
+          }
+        ],
+        "reason": "anbieelの散髪はさみとして識別できる。掲載資料に「立体的なハンドル」とあり、持ち手の形から紹介できる。疲労軽減や失敗防止は実証された効果として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_thinning_set",
+            "quote": "指置きがあり、握りやすいハンドル設計"
+          }
+        ],
+        "reason": "貝印KQ3206として識別できる。掲載資料に「指置きがあり、握りやすいハンドル設計」とあり、持ち手の切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用ヘアカットはさみとして識別でき、割り当てられた紹介切り口を資料が支えている。p4とp6は同じブランドだが、型番がKQ3200とKQ3206で異なり、資料上も前者は「ショート刃」、後者は「指置きがあり」「セレーション加工」と構造が異なる。同一商品の色・包装違いとする根拠はない。記事未提出のため本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
