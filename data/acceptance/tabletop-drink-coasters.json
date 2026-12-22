@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9fc55ea1f4b65eb9e46061fc627b24e6dfc2c06868261fb8b17fd9129d8782f9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19822,
+    "member_binding_revision": 4,
+    "output_tokens": 1049,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 141,
+    "reused_product_qa": true,
+    "session_id": "01a29d0f-7bbe-7ad3-872e-ccdd0188eb19",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "044c6dc91daa65a7449965bf17f6aee271e769bf8baf5382d891aa2df7ffa3bd",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "山崎実業(Yamazaki) 立体 コースター 丸型 ブラック 約W10×D10×H0.9cm タワー シリコン 2539"
+          }
+        ],
+        "reason": "掲載タイトルで山崎実業のタワー 2539と識別でき、商品説明はシリコーン製の立体型コースターと記載する。評価4.4、レビュー1846件という提供データも「人気・定番」の紹介に使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "専用の収納ケースが付属しているため、使用しないときにはコンパクトにまとめておける"
+          }
+        ],
+        "reason": "SaintGraalの立体型コースターとして識別できる。掲載情報には縁のある構造と専用収納ケースが記され、評価4.2、レビュー137件という提供データもある。p1と同一商品である証拠はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "absorbent_materials",
+            "quote": "素材・材質:パルプ"
+          }
+        ],
+        "reason": "掲載タイトルの型番3362317で識別できる紙製コースター。商品説明のパルプ素材と使い捨てという記載が、指定された紙・コルクのグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "absorbent_materials",
+            "quote": "コースター コルク 12点セット"
+          }
+        ],
+        "reason": "Roseelfのコルク製丸型コースターとして識別できる。掲載情報のコルク素材と12点セットという記載が、指定された紙・コルクのグループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "textile_materials",
+            "quote": "この吸水コースターは、天然の綿素材を使用しており、手編みで丁寧に仕上げられています。"
+          }
+        ],
+        "reason": "掲載タイトルのHINH綿製手編みコースターとして識別できる。商品説明にも綿素材と手編みの記載があり、指定された綿・フェルトのグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "textile_materials",
+            "quote": "TOSSOW コースター 吸水コースター フェルトコースター 方型 断熱パッド 収納ケース付き 8枚セット"
+          }
+        ],
+        "reason": "TOSSOWの四角いフェルト製コースターとして識別できる。掲載タイトルと商品説明のフェルト素材、収納ケース付きという記載が個別紹介を支え、指定された綿・フェルトのグループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも飲み物用コースターとして識別でき、指定された3つの紹介グループに各2商品が適合する。掲載情報から素材や形状など、各商品を個別に紹介するための事実が得られている。明白な重複や無関係な商品はない。記事本文がないため、記事に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

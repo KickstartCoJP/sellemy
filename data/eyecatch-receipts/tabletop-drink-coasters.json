@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9fc55ea1f4b65eb9e46061fc627b24e6dfc2c06868261fb8b17fd9129d8782f9",
+  "generated_at": "2026-12-22T09:38:47.993133+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1155dcead86e33b3ea449a0527b5ed77c5b2f7be24ca8d72cc400a158c6e5571",
+  "member_binding_revision": 189,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "044c6dc91daa65a7449965bf17f6aee271e769bf8baf5382d891aa2df7ffa3bd",
+  "public_asset": {
+    "bytes": 123056,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1155dcead86e33b3ea449a0527b5ed77c5b2f7be24ca8d72cc400a158c6e5571",
+    "public_sha256": "e081aa2b0c0c3d88a4f2b8c4a6ecc207185c4f4a07a38cf6aea9dd62abb44b9b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T18-21-46-01a29d0e-8c52-7cb2-94b9-a13757572d9e.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 6,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T09:38:47.994343+00:00",
+  "summary": "A glass fits on a single coaster beside a cloth wiping a water ring. Verified PNG at 1536x1024.",
+  "thread_id": "01a29d1d-5a0b-7682-a26c-293e47929ecf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 71255,
+    "input_tokens": 78091,
+    "output_tokens": 1144,
+    "reasoning_output_tokens": 100,
+    "total_tokens": 79235,
+    "uncached_input_tokens": 6836
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in tabletop scene",
+  "visual_qa": {
+    "image_sha256": "1155dcead86e33b3ea449a0527b5ed77c5b2f7be24ca8d72cc400a158c6e5571",
+    "model": "gpt-6-sol",
+    "reason": "グラスがコースターに載り、手や物の形に明らかな破綻は見られません。記事の内容にも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
