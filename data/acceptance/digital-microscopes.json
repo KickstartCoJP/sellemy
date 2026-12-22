@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0cdcaf6313c97640ca17bc4788c31a0faf69cc86e863570f1dcd32af873f617f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24870,
+    "member_binding_revision": 4,
+    "output_tokens": 1138,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 243,
+    "reused_product_qa": true,
+    "session_id": "01a29ce4-c245-7ed2-a280-77a67937ab5f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7d6f73847ba8ce40560b81c2e0179b3179610fb572a4e0cf4ce59fb0d182f169",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はElikliv EP20を「2インチモニター付きのEP20デジタル顕微鏡」と記載。手持ちで観察できる製品として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はSKYBASICのWi-Fi対応デジタル顕微鏡で、「アプリをダウンロードして、スマホと簡単接続」と記載。本体画面を使う製品とは異なる観察方法を紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable_screen",
+            "quote": "2.0インチ画面 充電式 ミニポケットデジタル顕微鏡"
+          }
+        ],
+        "reason": "掲載情報はBEBANG PM1000を「ポータブルポケット顕微鏡」と記載。商品名にも「2.0インチ画面」とあり、携帯して本体画面で観察する切り口に合う。重量は掲載情報内で数値が食い違うため、紹介時に断定しない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable_screen",
+            "quote": "2インチIPSカラースクリーンを搭載"
+          }
+        ],
+        "reason": "掲載情報はTemoduの「充電式ミニポータブル デジタル顕微鏡」で、「2インチIPSカラースクリーンを搭載」と記載。携帯して本体画面で観察する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "desktop_screen",
+            "quote": "モニター付きTOMLOV Tril 110顕微鏡は10.1インチIPSスクリーン"
+          }
+        ],
+        "reason": "掲載情報はTOMLOV TriL110を「3レンズHDMIデジタル顕微鏡」と識別し、「10.1インチIPSスクリーン」を記載。机上で大きな本体画面を使う切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "desktop_screen",
+            "quote": "DM9 Proコインデジタル顕微鏡は長さ8.5インチ(21.6cm)の金属ブラケットを備え"
+          }
+        ],
+        "reason": "掲載情報はTOMLOV DM9 Proをコインデジタル顕微鏡と識別し、「7インチIPSパネル」と金属ブラケットを記載。机上で本体画面を使う切り口に合い、p5とはモデルと構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれもデジタル顕微鏡で、割り当てられた紹介切り口に沿って紹介できる。p5は掲載情報に「TriL110 3レンズ」、p6は「DM9 Pro」「7インチIPSパネル」とあり、同一ブランドでも別製品と判断できる。商品同士が重複する積極的な根拠はない。記事が未提出のため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
