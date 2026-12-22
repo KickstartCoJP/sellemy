@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "314810025aa37689f7e1ac268f2902f70e0e7124d94c9e2b6d2cfed2b19cd2e1",
+  "generated_at": "2026-12-22T10:48:47.771258+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c92f621e6b6c0b72b49ef79deec375d97841bd30a3dcff77ce0f4a0ed39f517a",
+  "member_binding_revision": 190,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "cd442ba046d53fac1c3ac0ea59a1b4f8c5f4aa4f709cc1eabb8eda6232401f36",
+  "public_asset": {
+    "bytes": 154696,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c92f621e6b6c0b72b49ef79deec375d97841bd30a3dcff77ce0f4a0ed39f517a",
+    "public_sha256": "2cf095f27789dd29fd8eeb96e8a4c67212d22e62c998c5ac63717aee826014fe",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 75.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T19-16-48-01a29d40-f0c2-7c62-9904-296355698796.jsonl",
+      "used_percent": 25.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 75.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T10:48:47.772466+00:00",
+  "summary": "A cat drinks from a water dispenser beside a small part set out for cleaning. Verified PNG, 1536×1024.",
+  "thread_id": "01a29d40-f0c2-7c62-9904-296355698796",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 121698,
+    "input_tokens": 127781,
+    "output_tokens": 693,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 128474,
+    "uncached_input_tokens": 6083
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial pet care scene",
+  "visual_qa": {
+    "image_sha256": "c92f621e6b6c0b72b49ef79deec375d97841bd30a3dcff77ce0f4a0ed39f517a",
+    "model": "gpt-6-sol",
+    "reason": "猫が給水器から水を飲み、そばの人が部品を手にしている。明らかな解剖学的異常や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,380 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/dailygoods/pet-water-fountains.html",
+  "category": "dailygoods",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "circulating_water",
+      "keywords": [
+        "水を循環させるタイプ"
+      ],
+      "label": "水を循環させるタイプ"
+    },
+    {
+      "id": "bottle_dish",
+      "keywords": [
+        "ペットボトルを使う皿型"
+      ],
+      "label": "ペットボトルを使う皿型"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/pet-water-fountains/pet-water-fountains.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "314810025aa37689f7e1ac268f2902f70e0e7124d94c9e2b6d2cfed2b19cd2e1",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 21825,
+      "member_binding_revision": 4,
+      "output_tokens": 1051,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 171,
+      "session_id": "01a29d45-bc69-7380-aa4b-6169572cc71d",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "rating: 4.2、review_count: 3575"
+            }
+          ],
+          "reason": "Angelpetの重力式給水器。掲載情報に「2.8L大容量」「重力設計 自動補水 電気不要」とあり、給水方式を示して紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "rating: 4.1、review_count: 1684"
+            }
+          ],
+          "reason": "Gardner Petの重力式給水器。掲載情報に「3.85L 大容量」「ステンレス製ボウル」「特徴 重力式自動補給」とあり、p1とはブランド、容量、構成が異なる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "circulating_water",
+              "quote": "ペット用自動給水器 循環式 ワイヤレスポンプ 2L"
+            }
+          ],
+          "reason": "HomeRunPetの循環式給水器。掲載タイトルに「循環式 ワイヤレスポンプ 2L」とある。本文には「本体の電源はコンセントに接続する必要があります」とあり、完全ワイヤレスとは紹介できない。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "circulating_water",
+              "quote": "PETKIT ペット用 みずのみ器 自動給水器 循環式 犬 猫 静音ポンプ 自動パワーオフ 1.8L大容量 (ホワイト) P4103S"
+            }
+          ],
+          "reason": "PETKITのP4103S。掲載タイトルに「自動給水器 循環式」「1.8L大容量」「P4103S」とあり、p3とはブランドと商品識別情報が異なる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "bottle_dish",
+              "quote": "※市販の500mLペットボトルを利用してください。"
+            }
+          ],
+          "reason": "リッチェルのドッグウォーターディッシュ S。掲載情報に「貯水容量/110mL」「市販の500mLペットボトルを利用してください」とあり、指定された皿型の切り口に合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "bottle_dish",
+              "quote": "ボウル容量：約130mL　ペットボトルは、600mL以下のものをご使用ください。"
+            }
+          ],
+          "reason": "GEX ピュアクリスタルのドリンクディッシュ D。掲載情報に「サークル・ケージに取り付け」「ボウル容量：約130mL　ペットボトルは、600mL以下」とあり、p5とはブランド、商品名、取り付け用途が異なる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれもペット用の給水器・水飲み器で、指定された各紹介切り口に沿って個別に紹介できる。掲載情報から確認できる商品識別と用途に基づく判定であり、性能を実証したとの判断ではない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "水飲み器 自動給水器 みずのみ 2.8L大容量 猫 中小型犬 フィルター付き 重力設計 自動補水 電気不要 お留守番対応 Angelpet(グレー, フィルター3枚入り)",
+      "asin": "B0897RKZ6K",
+      "brand": "Angelpet",
+      "candidate_price_observed_at": "2026-12-22T10:20:33.416825+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51VBBgtS0wL._AC_UL320_.jpg",
+      "observed_price": 2679,
+      "product_id": "AMZ-B0897RKZ6K",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 3575,
+      "search_key": "Angelpet 水飲み器 自動給水器 みずのみ 2.8L大容量 猫 中小型犬 フ",
+      "selection_reason": "水飲み器 自動給水器 みずのみ 2.8L大容量 猫 中小型犬 フィルター付き 重力設計 自動補水 電気不要 お留守番対応 Angelpet(グレー, フィルター3枚入り)",
+      "sources": [
+        {
+          "brand": "Angelpet",
+          "excerpt": "水飲み器 自動給水器 みずのみ 2.8L大容量 猫 中小型犬 フィルター付き 重力設計 自動補水 電気不要 お留守番対応 Angelpet(グレー, フィルター3枚入り)\nこの商品について\n【カタツムリ形の猫水飲み器&2.8L大容量】この猫水飲み器が可愛いカタツムリの形に設計され、猫ちやんや犬ちゃんに水飲みの好みを呼び起こします。 この水飲み器は2.8Lの容量で「サイズ:30*20*15センチ」、貯水量が十分なので、頻繁に水を補給する必要はありません。 猫、犬などペットの水飲みに対応でき、長時間外出してもお水が切れる心配する必要もありません。 安定とした楕円形の台座で、猫や犬に転倒する恐れがありません。\n【重力自動給水の犬みずのみ器】水位差による水圧が形成される原理を利用し、水を自動的に補充します。電源も不要なので安心して利用いただけ、省エネにも達します。\n【水質浄化機能を備える水飲み器】カタツムリ殻の貯水筒が密閉設計で、外部からホコリ等の汚れを防ぎます。貯水筒から水を自動的に補給する時、フィルター付きの犬用みずのみ器は、水道水を軟水化し、皮毛、ほこり等汚れを濾過して、水を新鮮な状態に保つことができます。愛犬、愛猫に最も美味しい水を提供します。※この給水器はフィルター3枚付きです。ご注意:付属フィルターの内1枚は、事前に水飲みトレイの下にセッティングされております。\n【食品グレード素材＆使用簡単】食品グレードの高品質なPETとABS樹脂で作られる自動給水器は安全無毒でペットが舐めても心配要りません。使用後の洗浄は水の流れで濯ぐまたはきれいな雑巾で拭き取るだけで簡単に完成します。インストールも簡単にできます。水量が確認できる透明な貯水ボルトから残る水量が見えますので、タイムリー的に水を補充することができます。\n【使用方法】 Step1 給水タンクの底部の両側で手を置き、回せずに給水タンクを直接に上に引き抜けます。或いは、水飲みトレイを片手で押しながら、給水タンクを片手で片側を浮かして引いて外します。（給水タンクを回転しないでください） Step2　給水タンクの蓋を開けて水を入れた後、蓋を締めます。 Step3　給水タンクを台座へ押して「カチャ」と音が聞こえれば組立完了です。\n【フィルター交換目安】猫水飲み器専用のフィルターエレメントの交換頻度は1ヶ月くらいになります。【パッケージについて】商品は日本へ到着した際に弊店が再度検品し開封させていただき、透明テープで二回目シールされることになります。すべての商品が新品ですのでご安心ください。 › もっと見る\n色 グレー\nブランド Angelpet\n商品の重量 660 g\n商品の寸法 30長さ x 15幅 x 20高さ cm\n容量 2.8 リットル\nAngelpetのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "水飲み器 自動給水器 みずのみ 2.8L大容量 猫 中小型犬 フィルター付き 重力設計 自動補水 電気不要 お留守番対応 Angelpet(グレー, フィルター3枚入り)",
+          "url": "https://www.amazon.co.jp/dp/B0897RKZ6K",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Gardner Pet 犬猫用 自動給水器 3.85L 大容量【ステンレス製ボウル + 交換不要フィルター】 ペットウォーターディスペンサー 小型犬 大型犬 子犬 猫用 宝石カットのクリアデザインで上品 水飲みボウル 給水器 BPAフリー おしゃれデザイン (グレー, 3.85l)",
+      "asin": "B0FGJD8P1G",
+      "brand": "Gardner Pet",
+      "candidate_price_observed_at": "2026-12-22T10:20:33.416825+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61t4w0SdOdL._AC_UL320_.jpg",
+      "observed_price": 2558,
+      "product_id": "AMZ-B0FGJD8P1G",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p2",
+      "review_count": 1684,
+      "search_key": "Gardner Pet 犬猫用 自動給水器 3.85L 大容量 ペットウォーターディスペ",
+      "selection_reason": "Gardner Pet 犬猫用 自動給水器 3.85L 大容量【ステンレス製ボウル + 交換不要フィルター】 ペットウォーターディスペンサー 小型犬 大型犬 子犬 猫用 宝石カットのクリアデザインで上品 水飲みボウル 給水器 BPAフリー おしゃれデザイン (グレー, 3.85l)",
+      "sources": [
+        {
+          "brand": "Gardner Pet",
+          "excerpt": "Gardner Pet 犬猫用 自動給水器 3.85L 大容量【ステンレス製ボウル + 交換不要フィルター】 ペットウォーターディスペンサー 小型犬 大型犬 子犬 猫用 宝石カットのクリアデザインで上品 水飲みボウル 給水器 BPAフリー おしゃれデザイン (グレー, 3.85l)\nこの商品について\n【透明カットデザイン・宝石のように輝く高見え】透明な切削デザインで、宝石のようにキラキラ。インテリアとしても美しく、ペット用品でありながらお部屋の高級感を演出します。\n【3.85L大容量・多頭飼いにも最適】約4L（500mlペットボトル8本分）の大容量タンクで、小型犬・中型犬・大型犬、子犬や猫まで幅広く対応。1回の給水で7〜14日間たっぷり使えるため、留守番や旅行中も安心。忙しい日常でも水切れの心配がなく、ペットとの暮らしをより快適にサポートします。\n【ステンレス製ボウル＋交換不要のフィルター装置】高品質304ステンレス製の水飲みボウルは取り外し可能で清掃が簡単。さらにタンク内には交換不要のフィルター装置を搭載し、毛やホコリを軽減して常に清潔な水をキープ。衛生的で耐久性が高く、長期間安心して使用可能。ペットの健康を守り、きれいな水を提供します。\n【安定設計＆おしゃれな外観】台形タンク構造で低重心・広い接地面を実現。底部の滑り止めパッドにより転倒を防止し、安定感抜群。さらにシンプルでスタイリッシュなデザインは、インテリアにも馴染みやすく、ペット用品でありながらお部屋を美しく保ちます。\n【重力式自動給水・ペット飼育をもっと快適に】自動給水で水補充の手間を軽減し、毎日のお世話がぐっと楽に。留守番・休日・旅行など様々なシーンで活躍。犬用給水器・猫用給水器として多用途に使え、飼い主にもペットにも快適な生活を提供します。\n【海外販売実績／日本語説明書付き】 ドイツ、アメリカ、イタリア、英国で人気を集め、このたび日本市場に初登場。先進国基準のペット給水器。米・英・欧 世界で培われた上質感を、日本のお客様にもお届けします。 › もっと見る\nターゲット種 犬, 猫\nブランド Gardner Pet\n製品の推奨用途 インドア, アウトドア, 留守番, 旅行中, 複数のペット\n特徴 重力式自動補給\n色 グレー\nブランド: Gardner Pet",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Gardner Pet 犬猫用 自動給水器 3.85L 大容量【ステンレス製ボウル + 交換不要フィルター】 ペットウォーターディスペンサー 小型犬 大型犬 子犬 猫用 宝石カットのクリアデザインで上品 水飲みボウル 給水器 BPAフリー おしゃれデザイン (グレー, 3.85l)",
+          "url": "https://www.amazon.co.jp/dp/B0FGJD8P1G",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Homerunpet  猫 水飲み器 みずのみ 給水器 犬 ペット用自動給水器 循環式 ワイヤレスポンプ 2L 組み立て簡単 お手入れ簡単",
+      "asin": "B0BCDHH35Q",
+      "brand": "HomeRunPet",
+      "candidate_price_observed_at": "2026-12-22T10:20:33.416825+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "circulating_water",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61SDw9o5iIL._AC_UL320_.jpg",
+      "observed_price": 5980,
+      "product_id": "AMZ-B0BCDHH35Q",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 990,
+      "search_key": "HomeRunPet 猫 水飲み器 みずのみ 給水器 犬 ペット用自動給水器 循環式",
+      "selection_reason": "Homerunpet  猫 水飲み器 みずのみ 給水器 犬 ペット用自動給水器 循環式 ワイヤレスポンプ 2L 組み立て簡単 お手入れ簡単",
+      "sources": [
+        {
+          "brand": "HomeRunPet",
+          "excerpt": "Homerunpet 猫 水飲み器 みずのみ 給水器 犬 ペット用自動給水器 循環式 ワイヤレスポンプ 2L 組み立て簡単 お手入れ簡単\nこの商品について\n特許取得のコードレスポンプ採用：従来のペット用自動給水器のポンプについていた水中のコードを特許技術によって取り除き、猫や犬がより安全に水を飲むことができるようにしました。また、動作音は20dB以下で、木の葉が触れ合う音程度の静かなレベルです。※ご注意：本製品の給水システムはコードレスポンプを採用していますが、【本体の電源はコンセントに接続する必要があります。】完全ワイヤレス製品ではございませんので、あらかじめご了承ください\n分解簡単でお手入れ楽チン：コードレスポンプは手間なく分解してお手入れできます。長いコードが邪魔になったり、隅や隙間がしっかり洗えなかったりすることがありません。また、内部タンクも外部タンクから簡単に取り外せますので、洗浄は30秒で完了、水の交換も楽チンです。\n三層フィルターで水いつも清潔：自然の湧き水のように流れるので、猫や犬が興味を持って水を飲んでくれます。フィルターユニットはヤシ殻活性炭の層を高密度マイクロ綿で挟んだ三層構造で、水の変質を防ぎ、口当たりの良さを保つのと同時に、ペットの抜け毛や埃を濾過します。また、ポンプのフィルタースポンジが毛やごみからポンプを守り、寿命を長く保ちます。\n睡眠を妨げない静音設計： 20個の穴から水が流れる設計で、動作音を20dB以下に抑えました。あなたとご家族の睡眠を妨げないだけでなく、いつでも清潔な流れる水を飲むことができますので、大切な猫や犬もきっと気に入ってくれることでしょう。\nたっぷり大容量2L： 2リットルは猫や犬にとって理想的な水量です。1～2匹の猫に1週間清潔な水を与えることができますので、留守がちな飼い主様にぴったり。特許取得のコードレスポンプは水量200mlまで動作を続けて、水をムダなく使うことが可能です。水位は透明窓から確認でき、ポンプが動作を停止するとLEDライトが赤く点灯してお知らせします。BPAフリーで、長期間ご使用いただけます。\n簡単な設置/清掃：簡単な説明書で数分で組み立てます。ワイヤレスのろ過ポンプと取り外し可能な水タンクで、配線やその他の清掃が難しい箇所を排除します。ペット用噴水を最良の状態に保つために、ワイヤレスのポンプを2週間に1度、徹底的に分解して清掃してください。この定期メンテナンスは故障の予防、正常なポンプの動作の確保、ポンプおよびペット用噴水全体の寿命を延ばす効果があります。\n一年間の保証（一年半まで延長可能）と国内サポート：この水飲み器はご購入後一年間（一年半まで延長可能）の保証となります。また、日本国内のスタッフがサポートいたしますので、万が一のトラブルが発生した場合、お気楽にお問い合わせください。すばやく対応させていただきます。\nポンプの使用について：ポンプの寿命を延ばすために、週に１回のポンプ掃除お勧めします。ご不明な点がありましたら、お気楽にお問い合わせください。\n使用地域について：各国で電圧などの規格が異なるため、本製品は日本国内のみでご使用いただけます。 表示件数を増やす › もっと見る\n色 ホワイト\n材質 アクリロニトリルブタジエンスチレン (ABS)\nブランド HomeRunPet\n商品の重量 1.4 Kilograms\n商品の寸法 19.3長さ x 19.3幅 x 14.9高さ cm\nHomeRunPetのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Homerunpet 猫 水飲み器 みずのみ 給水器 犬 ペット用自動給水器 循環式 ワイヤレスポンプ 2L 組み立て簡単 お手入れ簡単",
+          "url": "https://www.amazon.co.jp/dp/B0BCDHH35Q",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "PETKIT ペット用 みずのみ器 自動給水器 循環式 犬 猫 静音ポンプ 自動パワーオフ 1.8L大容量 (ホワイト) P4103S",
+      "asin": "B0BN5JZLY5",
+      "brand": "PETKIT（ペットキット）",
+      "candidate_price_observed_at": "2026-12-22T10:20:33.416825+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "circulating_water",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51pM6ecw9DL._AC_UL320_.jpg",
+      "observed_price": 4410,
+      "product_id": "AMZ-B0BN5JZLY5",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p4",
+      "review_count": 919,
+      "search_key": "PETKIT（ペットキット） PETKIT ペット用 みずのみ器 自動給水器 循環式 犬 猫",
+      "selection_reason": "PETKIT ペット用 みずのみ器 自動給水器 循環式 犬 猫 静音ポンプ 自動パワーオフ 1.8L大容量 (ホワイト) P4103S",
+      "sources": [
+        {
+          "brand": "PETKIT（ペットキット）",
+          "excerpt": "PETKIT ペット用 みずのみ器 自動給水器 循環式 犬 猫 静音ポンプ 自動パワーオフ 1.8L大容量 (ホワイト) P4103S\nこの商品について\n【自動循環】自動循環機能を搭載し、水をいつも新鮮で美味しい状態に保ち、ペットの健康に安全で有益な水を提供します\n【自動パワーオフ】水がなくなった場合、自動的に電源を切ることができ、過熱による火事などの心配は要りません。付属USBケーブルがつき、給電が簡単ですが、環境保護のために、プラグは付属しておりませんので、予めご了承ください。\n【超静音ポンプ】静音にこだわったポンプを採用し、声を40dB以下に抑えられ、静かな給水を実現します。40cm以外に水の音がほぼ聞こえませんので、睡眠やお休みにも安心です\n【省エネ】内蔵の光センサーにより光を感知でき、水の湧き出る頻度を自動的に調整できます。フィルターの交換頻度を抑え、省エネで電気代もご節約いただけます\n【フィルタリングシステム】不純物フィルター、活性炭フィルター、軟水化フィルター(イオン交換樹脂)という三重濾過システムにより、埃、髪の毛、匂い、カルシウムなどを有効的に防ぎ、安心して綺麗な水を大切なペットにご提供いただけます。ご注意：もしご質問がございましたら、予めご連絡をお願いいた します › もっと見る\n色 その他\n材質 樹脂\nブランド PETKIT（ペットキット）\n商品の重量 1.04 Kilograms\n商品の寸法 16長さ x 16幅 x 15.5高さ cm\nPETKIT（ペットキット）のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "PETKIT ペット用 みずのみ器 自動給水器 循環式 犬 猫 静音ポンプ 自動パワーオフ 1.8L大容量 (ホワイト) P4103S",
+          "url": "https://www.amazon.co.jp/dp/B0BN5JZLY5",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "リッチェル(Richell) ドッグウォーターディッシュ S ダークブラウン ペット 犬 給水 ボトル 水飲み 器 取り付け 可能",
+      "asin": "B0C4L3TRM6",
+      "brand": "リッチェル(Richell)",
+      "candidate_price_observed_at": "2026-12-22T10:20:33.416825+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "bottle_dish",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41S0TZz0vxL._AC_UL320_.jpg",
+      "observed_price": 1145,
+      "product_id": "AMZ-B0C4L3TRM6",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p5",
+      "review_count": 890,
+      "search_key": "リッチェル(Richell) ドッグウォーターディッシュ S ダークブラウン ペット 犬 給水",
+      "selection_reason": "※市販の500mLペットボトルを利用してください。 › もっと見る",
+      "sources": [
+        {
+          "brand": "リッチェル(Richell)",
+          "excerpt": "リッチェル(Richell) ドッグウォーターディッシュ S ダークブラウン ペット 犬 給水 ボトル 水飲み 器 取り付け 可能\nこの商品について\n犬用\nサイズ/11.9×17.5×9.6H(cm)\n貯水容量/110mL\n材質/ポリプロピレン、ABS樹脂、他\n※市販の500mLペットボトルを利用してください。 › もっと見る\n色 ダークブラウン\n材質 ABS樹脂、ポリプロピレン、他\nブランド リッチェル(Richell)\n商品の重量 130 g\n商品の寸法 17.5長さ x 11.9幅 x 9.6高さ cm\nリッチェル(Richell)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リッチェル(Richell) ドッグウォーターディッシュ S ダークブラウン ペット 犬 給水 ボトル 水飲み 器 取り付け 可能",
+          "url": "https://www.amazon.co.jp/dp/B0C4L3TRM6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "GEX ピュアクリスタル ピュアクリスタル ドリンクディッシュ D サークル・ケージに取り付け 飲みやすい浅皿形状 お手入れ簡単 たれ耳 長毛 犬猫用",
+      "asin": "B0BW7Z3625",
+      "brand": "ピュアクリスタル",
+      "candidate_price_observed_at": "2026-12-22T10:20:33.416825+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "bottle_dish",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81M-bgffsPL._AC_UL320_.jpg",
+      "observed_price": 884,
+      "product_id": "AMZ-B0BW7Z3625",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p6",
+      "review_count": 413,
+      "search_key": "ピュアクリスタル GEX ピュアクリスタル ピュアクリスタル ドリンクディッシュ",
+      "selection_reason": "ボウル容量：約130mL　ペットボトルは、600mL以下のものをご使用ください。",
+      "sources": [
+        {
+          "brand": "ピュアクリスタル",
+          "excerpt": "GEX ピュアクリスタル ピュアクリスタル ドリンクディッシュ D サークル・ケージに取り付け 飲みやすい浅皿形状 お手入れ簡単 たれ耳 長毛 犬猫用\nこの商品について\nスリムなお皿で顔回りの毛が濡れにくいサークル・ケージ用ドリンクディッシュ！ ノズルよりたっぷり飲める！ 飲水量25%UP！※第三者機関調べ 獣医師推奨・・・自然な姿勢なのでノズル式より飲みやすく、飲水量アップに貢献します。※弊社顧問獣医師推奨となります。\nたれ耳・長毛の子に！ スリムなお皿なので顔回りの毛やたれ耳がお皿に入りにくく、ぬれにくい。片手でボトルとお皿が取り外せるので、水の交換やお手入れラクラク！ノズルタイプが苦手なワンちゃん・ネコちゃんにも安心なディッシュタイプ。●犬猫用\nサークル・ケージまたはドリンク専用スタンドに取り付けてご使用ください。 【適合ケージ】ワイヤーの間隔：30mm以上 ワイヤーの組み厚：5mm以下\nボウル容量：約130mL　ペットボトルは、600mL以下のものをご使用ください。\n●本体サイズ：幅9.0×奥行17.7×高さ10.5cm●材質：ABS、AS › もっと見る\n色 マルチカラー\nブランド ピュアクリスタル\n商品の重量 250 g\n商品の寸法 17.7長さ x 9幅 x 10.5高さ cm\n容量 600 ミリリットル\nピュアクリスタルのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "GEX ピュアクリスタル ピュアクリスタル ドリンクディッシュ D サークル・ケージに取り付け 飲みやすい浅皿形状 お手入れ簡単 たれ耳 長毛 犬猫用",
+          "url": "https://www.amazon.co.jp/dp/B0BW7Z3625",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0897RKZ6K",
+            "reason": "水飲み器 自動給水器 みずのみ 2.8L大容量 猫 中小型犬 フィルター付き 重力設計 自動補水 電気不要 お留守番対応 Angelpet(グレー, フィルター3枚入り)"
+          },
+          {
+            "anchor": null,
+            "asin": "B0FGJD8P1G",
+            "reason": "Gardner Pet 犬猫用 自動給水器 3.85L 大容量【ステンレス製ボウル + 交換不要フィルター】 ペットウォーターディスペンサー 小型犬 大型犬 子犬 猫用 宝石カットのクリアデザインで上品 水飲みボウル 給水器 BPAフリー おしゃれデザイン (グレー, 3.85l)"
+          }
+        ]
+      },
+      {
+        "axis_id": "circulating_water",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Homerunpet  猫 水飲み器 みずのみ 給水器 犬 ペット用自動給水器 循環式 ワイヤレスポンプ 2L 組み立て簡単 お手入れ簡単",
+              "source_url": "https://www.amazon.co.jp/dp/B0BCDHH35Q"
+            },
+            "asin": "B0BCDHH35Q",
+            "reason": "Homerunpet  猫 水飲み器 みずのみ 給水器 犬 ペット用自動給水器 循環式 ワイヤレスポンプ 2L 組み立て簡単 お手入れ簡単"
+          },
+          {
+            "anchor": {
+              "quote": "PETKIT ペット用 みずのみ器 自動給水器 循環式 犬 猫 静音ポンプ 自動パワーオフ 1.8L大容量 (ホワイト) P4103S",
+              "source_url": "https://www.amazon.co.jp/dp/B0BN5JZLY5"
+            },
+            "asin": "B0BN5JZLY5",
+            "reason": "PETKIT ペット用 みずのみ器 自動給水器 循環式 犬 猫 静音ポンプ 自動パワーオフ 1.8L大容量 (ホワイト) P4103S"
+          }
+        ]
+      },
+      {
+        "axis_id": "bottle_dish",
+        "products": [
+          {
+            "anchor": {
+              "quote": "※市販の500mLペットボトルを利用してください。 › もっと見る",
+              "source_url": "https://www.amazon.co.jp/dp/B0C4L3TRM6"
+            },
+            "asin": "B0C4L3TRM6",
+            "reason": "※市販の500mLペットボトルを利用してください。 › もっと見る"
+          },
+          {
+            "anchor": {
+              "quote": "ボウル容量：約130mL　ペットボトルは、600mL以下のものをご使用ください。",
+              "source_url": "https://www.amazon.co.jp/dp/B0BW7Z3625"
+            },
+            "asin": "B0BW7Z3625",
+            "reason": "ボウル容量：約130mL　ペットボトルは、600mL以下のものをご使用ください。"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 26,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "pet-water-fountains"
+}
