@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "27da5cdbc5f24261d20fee236f67d197b02635a34796bb8e93342ef10774933e",
+  "generated_at": "2026-12-22T21:47:19.135420+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b086f87d176fb51d87deb89d7cb94797c1f7d7793de5f6f9e609ba062a0378ea",
+  "member_binding_revision": 192,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a27648902c186d01dac6916404ad504378264558b6ed4ebbb530bc3515568078",
+  "public_asset": {
+    "bytes": 97714,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b086f87d176fb51d87deb89d7cb94797c1f7d7793de5f6f9e609ba062a0378ea",
+    "public_sha256": "02782a7dd29bb69e2f649b8eda09a98fa7c30f3f742ab720a7aad24c0e553732",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T03-48-39-01a29f15-8c72-7ef3-bb71-14de640ac2df.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T21:47:19.136722+00:00",
+  "summary": "洗面台でブラシを一つのスタンドに立てて収納する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29f15-8c72-7ef3-bb71-14de640ac2df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 156106,
+    "input_tokens": 162281,
+    "output_tokens": 758,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 163039,
+    "uncached_input_tokens": 6175
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity storage editorial",
+  "visual_qa": {
+    "image_sha256": "b086f87d176fb51d87deb89d7cb94797c1f7d7793de5f6f9e609ba062a0378ea",
+    "model": "gpt-6-sol",
+    "reason": "メイクブラシをスタンドに立てて収納する場面が写っており、明らかな手の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
