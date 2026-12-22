@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9665719d9bbd022e1debc8df405088d5199f930ce2fb6ccd3b2299ab2aa6a1a3",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 19328,
+    "input_tokens": 19460,
+    "member_binding_revision": 4,
+    "output_tokens": 959,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 208,
+    "reused_product_qa": true,
+    "session_id": "01a29bbf-1d25-7a12-a169-18eb344ef22c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a296f0fe8a0093226ce20dd990bf1d48ca730b69e7dce71c0af2b0fab8c09676",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名と商品説明に「無印良品 コーヒーフィルター 60枚入 82932515」とあり、定番品を探す読者に枚数を示して紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「ウェーブシリーズ」「2~4人用」「KWF-185#22210」とあり、人気・定番の枠で識別して紹介できる。台形の101・103濾紙とは掲載上の形状・系列が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cone_shape",
+            "quote": "形状 コーン"
+          }
+        ],
+        "reason": "掲載名に「V60ペーパーフィルター01W」「1~2杯用」「VCF-01-100W」とあり、商品説明にも形状が「コーン」と記載されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cone_shape",
+            "quote": "CAFEC 三洋産業 コーヒーフィルター 白 2~4杯用 アバカ 円錐形 100枚入"
+          }
+        ],
+        "reason": "掲載名に「アバカ 円錐形 100枚入」とあり、商品説明に「台形ドリッパーでは使用不可」と明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "trapezoid_size",
+            "quote": "台形 4~7人用 FP103濾紙"
+          }
+        ],
+        "reason": "掲載名に「台形 4~7人用 FP103濾紙」とあり、台形ドリッパーのサイズ別の紹介に適する。101濾紙とは対応人数と型番が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "trapezoid_size",
+            "quote": "台形 1~2人用 101濾紙"
+          }
+        ],
+        "reason": "掲載名に「台形 1~2人用 101濾紙」とあり、台形ドリッパーのサイズ別の紹介に適する。103濾紙とは対応人数と型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもコーヒー用ペーパーフィルターで、掲載情報から商品と担当グループを識別できる。カリタのウェーブ型と台形型、台形型の103濾紙と101濾紙は、掲載名に異なる形状または対応人数が示されている。記事本文は未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
