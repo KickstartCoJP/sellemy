@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "bf4f134b2648016a15d5457d0d9f49078bf7b5b34b5349ff51a436655c7b9e9d",
+  "generated_at": "2026-12-22T10:15:40.433330+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "df99e34f4cc0b30f34c75238d6c0ed15f0e295ceea2df048437c78e6139e9f3b",
+  "member_binding_revision": 189,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "404e3bc4c979378c94e755a8a679ef3372d3baf88c85b93899c0c5a081d2cb5c",
+  "public_asset": {
+    "bytes": 85246,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "df99e34f4cc0b30f34c75238d6c0ed15f0e295ceea2df048437c78e6139e9f3b",
+    "public_sha256": "356c12b89c19a83a746388c80ab567420355df81ec6b7ed433dc2e463baf8952",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 75.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T18-37-56-01a29d1d-5a0b-7682-a26c-293e47929ecf.jsonl",
+      "used_percent": 25.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 75.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T10:15:40.434507+00:00",
+  "summary": "A person prepares to wash their face with lather beside a single soap bar at the sink. Verified PNG at 1536x1024.",
+  "thread_id": "01a29d1d-5a0b-7682-a26c-293e47929ecf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 161383,
+    "input_tokens": 167780,
+    "output_tokens": 762,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 168542,
+    "uncached_input_tokens": 6397
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom cleansing scene",
+  "visual_qa": {
+    "image_sha256": "df99e34f4cc0b30f34c75238d6c0ed15f0e295ceea2df048437c78e6139e9f3b",
+    "model": "gpt-6-sol",
+    "reason": "洗面台で泡立てた石けんを手に取る場面で、明らかな指や腕の異常、物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
