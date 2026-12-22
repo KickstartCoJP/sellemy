@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2c98fb938726bbce3a3bd56bb976f8757b2185f4710693c1ac314b2be02e99ec",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20365,
+    "member_binding_revision": 4,
+    "output_tokens": 1097,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 140,
+    "reused_product_qa": true,
+    "session_id": "01a29bb3-02c1-7d92-ade8-7667e3188e44",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "08c000107a6100ed47a534722b0f9b93d5f15dd86a25c7d8846acc155af396eb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「YFXCVSL 4 段 衣装ケース収納ボックス 折りたたみ キャスター付き 92L」から、衣類収納を対象に含む折りたたみ式ケースとして識別できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「アイリスオーヤマ ワイド チェスト W-543」と商品説明の「収納の目安（引出1段当たり）：Yシャツなら8枚、セーターなら4枚」から、衣類向けチェストとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "drawer_cases",
+            "quote": "引き出しの数 1"
+          }
+        ],
+        "reason": "掲載タイトルに「チェスト 収納ケース 衣類」「BC-L」とあり、商品情報にも「引き出しの数 1」と記載されている。引き出し式の衣類収納ケースとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "drawer_cases",
+            "quote": "引き出し耐荷重：（約）2.7kg"
+          }
+        ],
+        "reason": "掲載タイトル「天馬 収納ボックス フィッツケース クローゼット」「53-30M」と商品説明の「引き出し耐荷重：（約）2.7kg」から、引き出し式の衣類収納ケースとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fabric_cases",
+            "quote": "不織布製 透明窓付き 服 収納ボックス"
+          }
+        ],
+        "reason": "掲載タイトルに「アストロ」「衣類収納ケース」「不織布製」「171-01」とあり、布・不織布製の切り口に合う。消臭性能の実証を推薦理由の前提にはしない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fabric_cases",
+            "quote": "衣類収納 折りたたみ 取っ手付き ふた付き おしゃれ 布製 衣装ケース"
+          }
+        ],
+        "reason": "掲載元タイトルに「TIANZONG収納ボックス」「衣類収納」「布製衣装ケース」とあり、布製の切り口に合う。寸法と容量には掲載情報内で食い違いがあるため、具体的な数値の主張には使わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしの根拠情報レビュー。6商品は掲載タイトルと商品情報から衣類収納ケースとして識別でき、各紹介切り口に沿って個別に紹介できる。明白な重複や対象外の商品は示されていない。性能や消臭効果などの宣伝表現は、この判定で実証済みとは扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
