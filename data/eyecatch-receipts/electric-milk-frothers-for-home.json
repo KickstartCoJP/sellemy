@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1152f84d02b717f81052d6a663817870649324e545e57384e4b7f8bd0363e567",
+  "generated_at": "2026-12-22T09:51:38.733604+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f3d945c7cd3ccc8848976d5807204fbad127e68673635e627e2ce2107d9b1f7c",
+  "member_binding_revision": 189,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "93faf659cddd7667423e916ecaa453b5b931218b00e090b3abf27190ef4ca2e7",
+  "public_asset": {
+    "bytes": 132102,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f3d945c7cd3ccc8848976d5807204fbad127e68673635e627e2ce2107d9b1f7c",
+    "public_sha256": "445f822dae2477ff27706c6759036ac6d37372de6aed5bce4a28a68a690a9639",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 75.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T18-37-56-01a29d1d-5a0b-7682-a26c-293e47929ecf.jsonl",
+      "used_percent": 25.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 75.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T09:51:38.734687+00:00",
+  "summary": "A single electric milk frother is opened beside a coffee cup in a home kitchen. Verified PNG at 1536x1024.",
+  "thread_id": "01a29d1d-5a0b-7682-a26c-293e47929ecf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 103879,
+    "input_tokens": 110370,
+    "output_tokens": 783,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 111153,
+    "uncached_input_tokens": 6491
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home coffee preparation",
+  "visual_qa": {
+    "image_sha256": "f3d945c7cd3ccc8848976d5807204fbad127e68673635e627e2ce2107d9b1f7c",
+    "model": "gpt-6-sol",
+    "reason": "ミルク入りの電動フォーマーと蓋を持つ両手が自然に見え、明らかな形状の破綻や記事との不一致はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1152f84d02b717f81052d6a663817870649324e545e57384e4b7f8bd0363e567",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20588,
+    "member_binding_revision": 4,
+    "output_tokens": 1203,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 189,
+    "reused_product_qa": true,
+    "session_id": "01a29d25-f0ff-71e1-8bbd-b2ddeacac208",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "93faf659cddd7667423e916ecaa453b5b931218b00e090b3abf27190ef4ca2e7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CIRCLE JOY 充電式 ミルク泡立て器 電動ミルクフォーマーとカバー 二重攪拌ヘッド"
+          }
+        ],
+        "reason": "掲載名の「充電式 ミルク泡立て器」と「二重攪拌ヘッド」から、温めたミルクを泡立てる手持ち型として紹介できる。泡立て時間などの宣伝上の性能は評価根拠にしていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "牛乳をガラスポットに入れて電子レンジで40~60℃に温めます。目安は、500Wで約50~60秒、600Wで約40~50秒。その後、スイッチを押し、30~40秒程度泡立てます。"
+          }
+        ],
+        "reason": "掲載資料に「牛乳をガラスポットに入れて電子レンジで40~60℃に温めます。その後、スイッチを押し、30~40秒程度泡立てます」とあり、担当グループの用途に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_stick",
+            "quote": "ホットミルクフォーム（温め+泡立て / 最大容量 115ml）"
+          }
+        ],
+        "reason": "日本向け品番0004430/JPFBの電動ミルクフローサーとして識別できる。掲載資料の「温め+泡立て / 最大容量 115ml」は、少量を温めて泡立てるグループへの所属を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_stick",
+            "quote": "泡立て用最大130 ml、温めのみ最大250 ml。"
+          }
+        ],
+        "reason": "エアロチーノ3、品番3594/3596として識別できる。取扱説明書の「泡立て用最大130 ml、温めのみ最大250 ml」と掲載資料の温めながら泡立てる操作説明から、少量を温めて泡立てる用途に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "heating_countertop",
+            "quote": "53104-300-0 容量：泡立て200ml、ミックス400ml。"
+          }
+        ],
+        "reason": "エンフィニジー ミルクフォーマー53104-300として識別できる。メーカー資料の「泡立て200ml、ミックス400ml」により、作る量を選ぶ切り口で紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "heating_countertop",
+            "quote": "品番4194 100V 50-60Hz。泡立て用最大120ml、加熱用最大240ml。ホット泡立て2種、加熱のみ、冷たい泡。"
+          }
+        ],
+        "reason": "エアロチーノ4 リフレッシュ、品番4194として識別できる。取扱説明書の「ホット泡立て2種、加熱のみ、冷たい泡」により、泡の種類で選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用ミルクフォーマーで、掲載資料から各グループに沿った紹介が可能。p4とp6は同じブランドだが、エアロチーノ3（3594-JP-WH）とエアロチーノ4 リフレッシュ（4194-JP）として識別でき、後者には「ホット泡立て2種」を含む機能の違いがある。記事未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
