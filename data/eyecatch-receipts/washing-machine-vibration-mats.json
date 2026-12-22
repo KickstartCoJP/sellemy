@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ba80c87f9d889f4e42e27b4e2e6cda397ea8484d82d0d252850a7eb13e945b74",
+  "generated_at": "2026-12-22T09:44:49.455479+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a1ec2b7f538ac41c7da0b7073dc63bc69efa366cbfa480bbcc76fac677863ba8",
+  "member_binding_revision": 189,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "96e68d608c19a9721a512fcb53c6a49c4097e5261c06685a535f24c8e1cf5e01",
+  "public_asset": {
+    "bytes": 104640,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a1ec2b7f538ac41c7da0b7073dc63bc69efa366cbfa480bbcc76fac677863ba8",
+    "public_sha256": "a109d09f776621fcd5d7f8a0f99aabc7a27af765549d08d9a649d7afc92484c9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T18-37-56-01a29d1d-5a0b-7682-a26c-293e47929ecf.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 62,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T09:44:49.456842+00:00",
+  "summary": "A person measures a washing machine foot resting on a support pad, with the space and drain hose beneath visible. Verified PNG at 1536x1024.",
+  "thread_id": "01a29d1d-5a0b-7682-a26c-293e47929ecf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 61578,
+    "input_tokens": 68022,
+    "output_tokens": 792,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 68814,
+    "uncached_input_tokens": 6444
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in laundry detail",
+  "visual_qa": {
+    "image_sha256": "a1ec2b7f538ac41c7da0b7073dc63bc69efa366cbfa480bbcc76fac677863ba8",
+    "model": "gpt-6-sol",
+    "reason": "洗濯機の脚の下にあるマットを測る場面で、手や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
