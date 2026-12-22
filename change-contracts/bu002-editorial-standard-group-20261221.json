@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "WATCHDOG-GROWTH-POPULAR-GROUP-EDITORIAL-QA-20261221-001",
+  "instruction": "独立Editorial QA Criterion 5を、検証済み固定選定の定番1組×6商品の場合だけE03と一致させる。通常3組×2は同一契約・証明を維持。",
+  "implementer": "sellemy-ops isolated staging",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e",
+    "https://github.com/KickstartCoJP/sellemy/pull/287"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-editorial-standard-group-20261221.json",
+    "pipeline/editorial_qa.py",
+    "pipeline/independent_quality_gate.py",
+    "tests/test_editorial_standard_group_20261221.py"
+  ],
+  "preserved_rules": [
+    "通常3組×2のプロンプト・契約hash・subject・承認は変更なし。固定定番のみ選定evidenceの既存schema・ASIN割当と完全照合。",
+    "商品・安全・Claim・画像QA・承認・公開・稼働枠は維持。Writerや選定・記事データ・既存履歴・既存Job状態を変更せず、旧稿再送なし。",
+    "固定定番の編集QA証明のみ別バージョンに紐づける。公開承認の代用不可。"
+  ],
+  "acceptance_tests": [
+    "tests/test_editorial_standard_group_20261221.py"
+  ]
+}
