@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cea1527763724753314b8c7970f186899d2bc937942592d762a379d82d19061d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18666,
+    "member_binding_revision": 4,
+    "output_tokens": 965,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 141,
+    "reused_product_qa": true,
+    "session_id": "01a29f6d-ee7b-7c30-93c4-3acaf5a029df",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "bfd5a66dea5ac5576d03572b76cf9e747b3c9b49b0829f4d2432c835bce69909",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Schick(シック) 薬用シェーブガード シェービングフォーム ダブルパック Wパック おまけ付き 200g×2"
+          }
+        ],
+        "reason": "Schickの薬用シェーブガードとして識別できるフォーム。掲載情報の評価4.3・レビュー3261件は「人気・定番」の紹介材料になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Gillette ジレット スキンガード シェービングフォーム 敏感肌用 泡タイプ 245g"
+          }
+        ],
+        "reason": "Gilletteのスキンガードとして識別できる泡タイプ。掲載情報の評価4.3・レビュー1535件は「人気・定番」の紹介材料になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medicated_foam",
+            "quote": "サクセス 薬用シェービングフォーム 250ml"
+          }
+        ],
+        "reason": "サクセスの薬用シェービングフォームとして識別でき、薬用フォームの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medicated_foam",
+            "quote": "貝印 Men's K シェービングフォーム 薬用 シルクプロテイン配合 3個セット GA0045"
+          }
+        ],
+        "reason": "貝印 Men's Kの薬用シェービングフォームとして識別できる。3個セットという販売形態を、別商品の根拠にはしていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fragrance",
+            "quote": "髭剃りが楽しくなる、爽やかな香り アロエベラ配合 245g"
+          }
+        ],
+        "reason": "Gillette PROのシェービングフォームとして識別できる。掲載文に爽やかな香りとの記載があり、香りを手がかりに選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fragrance",
+            "quote": "by Amazon シェービングフォーム シトラスの香り 200g × 3本パック(SOLIMO)"
+          }
+        ],
+        "reason": "by Amazonのシェービングフォームとして識別できる。商品名にシトラスの香りと明記され、香りを手がかりに選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "商品掲載情報では、6商品はそれぞれ異なるシェービングフォームとして識別でき、指定された3つの紹介切り口に各2商品が適合する。p2は「スキンガード」、p5は「PRO」と異なる系列として掲載されており、同一商品の色・セット違いとする積極的な根拠はない。各商品を紹介するための事実はある。記事は未提出のため、本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

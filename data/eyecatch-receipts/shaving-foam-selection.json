@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cea1527763724753314b8c7970f186899d2bc937942592d762a379d82d19061d",
+  "generated_at": "2026-12-22T20:34:14.644128+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d945321fcb67d85be8df872130420c42aae28b3673a426869110b289bf563c13",
+  "member_binding_revision": 192,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "bfd5a66dea5ac5576d03572b76cf9e747b3c9b49b0829f4d2432c835bce69909",
+  "public_asset": {
+    "bytes": 75324,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d945321fcb67d85be8df872130420c42aae28b3673a426869110b289bf563c13",
+    "public_sha256": "5a4fddf28dd90bf74752983f855d7a95f9515fa4498bec250a61d9a3f376f31d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T03-48-39-01a29f15-8c72-7ef3-bb71-14de640ac2df.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 45,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T20:34:14.645248+00:00",
+  "summary": "洗面台でシェービングフォームを頬に広げる準備場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29f15-8c72-7ef3-bb71-14de640ac2df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119245,
+    "input_tokens": 125391,
+    "output_tokens": 766,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 126157,
+    "uncached_input_tokens": 6146
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "washbasin grooming editorial",
+  "visual_qa": {
+    "image_sha256": "d945321fcb67d85be8df872130420c42aae28b3673a426869110b289bf563c13",
+    "model": "gpt-6-sol",
+    "reason": "男性が頬にフォームを塗り、洗面台にカミソリがある。手指や物の形に明らかな異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
