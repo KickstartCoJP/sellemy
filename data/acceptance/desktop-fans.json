@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ae9ac28e562836d3f11858caa9a48b1f56153cbd0b358ea21a17516a97aeb4cf",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20094,
+    "member_binding_revision": 4,
+    "output_tokens": 931,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 196,
+    "reused_product_qa": true,
+    "session_id": "01a29c4a-4914-71e0-a390-2a3d5e07c4ec",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fc71627b009d12574329bdf6fd38fab5d47c0b21b92b44dc33aeac15784e0d66",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「USB駆動式ファン」「3段階風量調節」と記載する卓上扇風機。USB給電で使う選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はFreeFlyの充電式クリップ扇風機で、「卓上＆クリップ＆吊下げ」「3段階で切り替え可能」と記載する。置き方を選べる卓上用の選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "auto_oscillation",
+            "quote": "左右自動首振り機能を搭載"
+          }
+        ],
+        "reason": "KEYNICE KN-618の卓上・クリップ式扇風機として識別でき、自動首振りグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "auto_oscillation",
+            "quote": "3D Automatic Oscillating"
+          }
+        ],
+        "reason": "Monoyoiの充電式クリップ・卓上扇風機で、掲載情報に自動首振りの記載がある。風量段数には掲載情報内で食い違いがあるため、その数値を確定した事実として扱わずに紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_power_sources",
+            "quote": "電源：DC5V ACアダプター（付属）/USB端子/単3形乾電池×4本（別売り）"
+          }
+        ],
+        "reason": "ドウシシャのスリムコンパクトファンとして識別でき、複数の給電方法を選べるグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_power_sources",
+            "quote": "3-Way Power Supply: With 3 modes: outlet, USB, and battery"
+          }
+        ],
+        "reason": "TOPLAND YT-DF25IVの卓上扇風機として識別でき、複数の給電方法を選べるグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。6商品はいずれも卓上扇風機として企画に適合し、各紹介グループへの所属と簡潔な個別紹介を裏付ける記載がある。p2とp4について同一本体と示す積極的根拠はない。記事本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

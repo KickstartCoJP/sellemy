@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ae9ac28e562836d3f11858caa9a48b1f56153cbd0b358ea21a17516a97aeb4cf",
+  "generated_at": "2026-12-22T06:04:44.442724+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1c416b47bc04781868ae14389bb349f74d484f0836a790ad4ea9f114deb820b6",
+  "member_binding_revision": 184,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fc71627b009d12574329bdf6fd38fab5d47c0b21b92b44dc33aeac15784e0d66",
+  "public_asset": {
+    "bytes": 104406,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1c416b47bc04781868ae14389bb349f74d484f0836a790ad4ea9f114deb820b6",
+    "public_sha256": "63f656625008c4471693cee255f085ac45f07acafd4747ec3f19cb967cbf29ba",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 78.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T14-43-24-01a29c46-9f93-7133-9b5f-301ce33c219b.jsonl",
+      "used_percent": 22.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 78.0,
+    "roll": 19,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T06:04:44.443858+00:00",
+  "summary": "A clip-on desk fan being adjusted beside a laptop, with its USB connection visible. Verified PNG, 1536x1024.",
+  "thread_id": "01a29c46-9f93-7133-9b5f-301ce33c219b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 104054,
+    "input_tokens": 110200,
+    "output_tokens": 702,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 110902,
+    "uncached_input_tokens": 6146
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Modern home workspace editorial",
+  "visual_qa": {
+    "image_sha256": "1c416b47bc04781868ae14389bb349f74d484f0836a790ad4ea9f114deb820b6",
+    "model": "gpt-6-sol",
+    "reason": "卓上扇風機が机に設置され、人物の手や腕、扇風機の形状に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
