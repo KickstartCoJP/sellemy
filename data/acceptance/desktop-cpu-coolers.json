@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4cd3452b2c69e9dcd54d51500f2de11f266a930f02bbe934643e67672bfcf407",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20834,
+    "member_binding_revision": 4,
+    "output_tokens": 1192,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 244,
+    "reused_product_qa": true,
+    "session_id": "01a29d43-f65b-7662-891d-a16366c24a8c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "abb8bdd7a8e7299fdea6f456e3deb9e9a1be2d694a1f1978c47c4e568f313cb5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "公称全高154mmは付属ファン・ファンクリップを含む。前側15mm厚、ヒートシンク後方オフセット、フィン上部・後方のカットでマザーボード上のヒートシンクとの干渉を抑える設計。120mmファン2基。"
+          }
+        ],
+        "reason": "SCYTHEのFUMA3。メーカー資料に「公称全高154mm」「120mmファン2基」とあり、指定グループで紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SCMG-6000DBE。付属ファン込み公称132×132×154mm、前後120mmファン2基。"
+          }
+        ],
+        "reason": "SCYTHEのMUGEN6 BLACK EDITION、型番SCMG-6000DBE。メーカー資料に付属ファン込みで高さ154mm、ファン2基とある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_profile",
+            "quote": "Peerless Assassin 120 SE、ツインタワー、ヒートシンク高155mm。ケースの許容高は装着時高さを超え、背の高いメモリのための隙間も必要と明記。掲載品は120mm TL-C12C PWMファン2基。"
+          }
+        ],
+        "reason": "Peerless Assassin 120 SE。メーカー資料に高さ155mm、掲載品に120mmファン2基とあり、指定グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_profile",
+            "quote": "ID-COOLING FROZN-A620-PRO-SE 国内取扱元。クリップ込み、リテンションを除く寸法の高さ157.4mm。120mm PWMファン2基。"
+          }
+        ],
+        "reason": "FROZN A620 PRO SE。国内取扱元の資料に高さ157.4mm、ファン2基とあり、指定グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_tower",
+            "quote": "MAP-T6PN-225PK-R1 Hyper 612 APEX、本体寸法の高さ159mm、120mm Mobius 120Pファン2基。メモリやマザーボード周りの干渉を抑える設計。"
+          }
+        ],
+        "reason": "Hyper 612 APEX、型番MAP-T6PN-225PK-R1。メーカー資料に高さ159mm、ファン2基とあり、指定グループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dual_tower",
+            "quote": "DARK ROCK PRO 5、BK036。全高公称168mm、120mmと135mmのファン2基。高さ調整できる前側ファン。"
+          }
+        ],
+        "reason": "DARK ROCK PRO 5、型番BK036。国内取扱元の資料に高さ168mm、ファン2基とあり、指定グループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は型番または製品系列で識別でき、各2商品が指定された全高のグループに合う。p1の「FUMA3」とp2の「SCMG-6000DBE」は異なる製品として示されており、重複を示す根拠はない。記事本文がないため、記事に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
