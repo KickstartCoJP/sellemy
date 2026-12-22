@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "72e4d8ded42a632f186a3f9c19f7d44cf6c326cd1cee6999d3432d784261b39d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19467,
+    "member_binding_revision": 4,
+    "output_tokens": 992,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 127,
+    "reused_product_qa": true,
+    "session_id": "01a29c1c-f968-75c1-926c-24a45b6f1a37",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f53d0dd3c10080432ea1c27db8f8df360b5afcd786108602e0a09a1b6d0c4333",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "検証済み掲載タイトル「リンレイ オールワックスシート 4枚」と抜粋「シート数 4」から、床用ワックスシートとして紹介できる。液体のp2とは商品形態が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "検証済み抜粋に「リンレイ 液体 リンレイ オール 1リットル」と「フローリング床、ビニール製の床にどうぞ」とあり、液体の床用ワックスとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_material",
+            "quote": "用途：ビニル床タイル、ビニル床シート等の化学床材などに使用します。"
+          }
+        ],
+        "reason": "検証済み抜粋に「リンレイ 超耐久プロつやコートII HG 4L」と「用途：ビニル床タイル、ビニル床シート等の化学床材などに使用します」とあり、化学床材向けとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_material",
+            "quote": "鏡面塗装フローリングにおすすめの樹脂ワックスです"
+          }
+        ],
+        "reason": "検証済み抜粋に「リンレイ ハイテクフローリングコート1L」と「鏡面塗装フローリングにおすすめの樹脂ワックスです」とあり、対象床材に沿って紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "finish",
+            "quote": "フローリングに鏡のような美しいツヤを出す業務用ワックスです。"
+          }
+        ],
+        "reason": "検証済み掲載タイトル「リンレイ スーパーグロス 1L」と抜粋の「フローリングに鏡のような美しいツヤを出す業務用ワックスです」から、光沢仕上げを望む読者向けに紹介できる。実際の光沢や保護性能を保証する根拠としては扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "finish",
+            "quote": "自然で落ち着いたマット仕上げです。"
+          }
+        ],
+        "reason": "検証済み掲載タイトルに「Bona フローリングワックス」「ポリッシュ マット」「つやなし」とあり、落ち着いた仕上がりを選ぶ切り口に合う。p5とはブランドと仕上がりの位置付けが異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルと検証済み抜粋から、それぞれ異なる床用ワックス商品として識別できる。シート型と液体、床材別の商品、光沢とマット仕上げの商品が、指定された3つの紹介切り口に各2商品ずつ収まる。明白な重複や対象外の商品は示されていない。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
