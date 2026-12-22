@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ce1926261d2ac2612f0689f2364f8361dced4bf57aef4f3d16702ecc46f235d9",
+  "generated_at": "2026-12-22T16:21:42.082396+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7356168d9618461c662f5b36b231663c8dfeca2c9d7d787cdbb814ca8f63d6f3",
+  "member_binding_revision": 191,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ebf06d6d53b1bea95c4ece4402754e75f185ad84a0287210e3bbe5ca0eb30556",
+  "public_asset": {
+    "bytes": 77462,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7356168d9618461c662f5b36b231663c8dfeca2c9d7d787cdbb814ca8f63d6f3",
+    "public_sha256": "d67dd6bb3bcd3b92270ebdec5bb3a032d08284fed2a2fafac98183582a5aa9a5",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 74.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T20-25-21-01a29d7f-b046-73f2-9f46-9a65cbde8f3f.jsonl",
+      "used_percent": 26.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 74.0,
+    "roll": 23,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T16:21:42.083688+00:00",
+  "summary": "Verified 1536x1024 PNG showing a disc being placed into a player with shelf space visible.",
+  "thread_id": "01a29d7f-b046-73f2-9f46-9a65cbde8f3f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 140490,
+    "input_tokens": 146900,
+    "output_tokens": 821,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 147721,
+    "uncached_input_tokens": 6410
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "living room media setup",
+  "visual_qa": {
+    "image_sha256": "7356168d9618461c662f5b36b231663c8dfeca2c9d7d787cdbb814ca8f63d6f3",
+    "model": "gpt-6-sol",
+    "reason": "手がディスクをトレイに載せている場面で、明らかな人体や機器の形状の破綻は見られず、記事のテーマにも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
