@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9916c8b4cc8964529cb3797b764d705139670fa6f0b517fa375882606a6b01c9",
+  "generated_at": "2026-12-22T00:02:15.465579+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "180bdddded855d4302b3bfc938c747ed61291b485fc6ad63f7311ec9c0e617ea",
+  "member_binding_revision": 182,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3557008986ddeeab9e9139c784ca49934e8dfb18f3cfa3ec044d746129dd7426",
+  "public_asset": {
+    "bytes": 143596,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "180bdddded855d4302b3bfc938c747ed61291b485fc6ad63f7311ec9c0e617ea",
+    "public_sha256": "4e0163595d713afdb38a7c78a135703d18d4171948943e8ac2251dd17b8230c3",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 80.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T08-45-44-01a29aff-2beb-71b1-853a-865330504de2.jsonl",
+      "used_percent": 20.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 80.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T00:02:15.467051+00:00",
+  "summary": "駅のカフェでモバイルルーターを準備し、給電する場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a29aff-2beb-71b1-853a-865330504de2",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 60035,
+    "input_tokens": 66087,
+    "output_tokens": 819,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 66906,
+    "uncached_input_tokens": 6052
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "travel editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "180bdddded855d4302b3bfc938c747ed61291b485fc6ad63f7311ec9c0e617ea",
+    "model": "gpt-6-sol",
+    "reason": "駅のカフェでモバイルルーターを使う場面が写っており、手や機器に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
