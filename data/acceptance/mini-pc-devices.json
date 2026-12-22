@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ef7bcb6d70bc66092a2a1c0f5ddae7e98869c6414e852bb3874f3e9139c02fa6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 28217,
+    "member_binding_revision": 4,
+    "output_tokens": 961,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 102,
+    "reused_product_qa": true,
+    "session_id": "01a29d36-f988-7cc3-95bf-a3331d972204",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f3bcf99d09422e54c9b674fc36cd4e8030bc07c3045c3614f6efba3ca30bfda9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "three displays via 2 × HDMI + 1 × USB4"
+          }
+        ],
+        "reason": "GMKtec M10 Plusとして識別できるミニPC。メーカー資料の「three displays via 2 × HDMI + 1 × USB4」が、HDMIを2台に使う切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "映像用としてHDMI 2.0×2、USB Type-C（Alt DP1.4）×2"
+          }
+        ],
+        "reason": "GEEKOM A5として識別できるミニPC。メーカー資料の「HDMI 2.0×2、USB Type-C（Alt DP1.4）×2」が、HDMIを2台に使う切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_displays",
+            "quote": "triple output via HDMI / DP / Type-C"
+          }
+        ],
+        "reason": "GMKtec G10として識別できるミニPC。メーカー資料に「triple output via HDMI / DP / Type-C」とあり、担当する3系統の使い分けに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_displays",
+            "quote": "HDMI、DP1.4、Type-C インターフェースを自由に組み合わせ、4K 60Hz の 3 画面同時表示に対応"
+          }
+        ],
+        "reason": "GetorliのRyzen 5 7430U搭載ミニPCとして識別できる。検証済みの商品掲載情報に「HDMI、DP1.4、Type-C」を組み合わせた3画面表示の記載があり、担当する切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb4_lan",
+            "quote": "triple display via HDMI + DisplayPort + USB4; dual 2.5GbE LAN"
+          }
+        ],
+        "reason": "GMKtec K16として識別できるミニPC。メーカー資料の「USB4; dual 2.5GbE LAN」が、USB4映像と高速有線LANの切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb4_lan",
+            "quote": "HDMI・DP・USB4の3系統で3画面、2.5GbE LAN"
+          }
+        ],
+        "reason": "MINISFORUM UM750 Neoとして識別できるミニPC。メーカー資料に「HDMI・DP・USB4の3系統で3画面、2.5GbE LAN」とあり、担当する切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもミニPC本体で、製品名と型番から互いに異なる商品として識別できる。各商品の掲載情報は担当する紹介切り口への適合と、画面接続や有線LANに着目した簡潔な紹介を支えている。記事がないため、記事本文に関する項目は判定対象外としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
