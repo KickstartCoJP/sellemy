@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "bb339f7f151c64f864a62cf07b6f7352c328fb6f5b22431a749eec62b458999b",
+  "generated_at": "2026-12-22T17:21:26.962564+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e7519d8ddbf57d9203e55c39f6c77333b463b794f91f3bc8e4b22a4e0e6691f1",
+  "member_binding_revision": 191,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b6c05bc690a162dc41da662beb224f454e957a404c9a52ef040792d192f206fe",
+  "public_asset": {
+    "bytes": 159970,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e7519d8ddbf57d9203e55c39f6c77333b463b794f91f3bc8e4b22a4e0e6691f1",
+    "public_sha256": "c472677f481ec3eaa4d9146fbc85e193ae93172fc90d8e6b433360e9dc06d9a6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T20-25-21-01a29d7f-b046-73f2-9f46-9a65cbde8f3f.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 28,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T17:21:26.963971+00:00",
+  "summary": "Verified 1536x1024 PNG showing a textured towel blanket being spread across a bed.",
+  "thread_id": "01a29d7f-b046-73f2-9f46-9a65cbde8f3f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 159256,
+    "input_tokens": 165423,
+    "output_tokens": 779,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 166202,
+    "uncached_input_tokens": 6167
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bedroom lifestyle",
+  "visual_qa": {
+    "image_sha256": "e7519d8ddbf57d9203e55c39f6c77333b463b794f91f3bc8e4b22a4e0e6691f1",
+    "model": "gpt-6-sol",
+    "reason": "タオルケットをベッドに広げている場面で、手足や寝具に明らかな視覚的破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
