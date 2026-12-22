@@ -1,0 +1,30 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-QUALITY-FEEDBACK-F7CCE48D1A05C54F",
+  "instruction_ref": "WATCHDOG-GROWTH-TOOTHPASTE-GC-LABEL-CONFLICT-20261221-001",
+  "instruction": "既存歯磨き粉の本文是正・GC通常100gの現行公式年齢注意をカード内に保持。既存3製品の注意も維持。FAQとの差異と外箱未確定は根拠記録に保持。",
+  "implementer": "sellemy-ops direct",
+  "canonical_refs": [
+    "Sellemy 30 Content Production Pipeline",
+    "Sellemy 55 Growth通常運用｜品質設計・改修受入契約"
+  ],
+  "allowed_paths": [
+    "article/dailygoods/toothpastes-for-daily-use.html",
+    "data/payloads/toothpastes-for-daily-use.json",
+    "data/evidence/toothpastes-for-daily-use.json",
+    "data/acceptance/toothpastes-for-daily-use.json",
+    "tests/test_toothpaste_gc_label_20261221.py",
+    "change-contracts/bu002-toothpaste-gc-label-20261221.json"
+  ],
+  "preserved_rules": [
+    "既存URL・6商品・画像・購入導線不変",
+    "本文と根拠・受入証明のみ更新。正式承認前の本番変更なし",
+    "回収と扱わず小児使用可と案内しない"
+  ],
+  "acceptance_tests": [
+    "tests/test_toothpaste_gc_label_20261221.py"
+  ],
+  "qa_payload_sha256": "f4ab7308a5fee329e545dff3b8eef35c4f6460c8bab99bbe871ed4ec69717636",
+  "qa_receipt_sha256": "0a36fb7b5b7a071b213e6eb4a8ddb1a6eff2c283119a73e4f93936018775b210",
+  "qa_receipt_path": "/Users/kickstart/Library/Application Support/Sellemy/quality-feedback-drafts/TASK-BU002-QUALITY-FEEDBACK-F7CCE48D1A05C54F/independent-quality-receipts-gc-label-v2.json"
+}
