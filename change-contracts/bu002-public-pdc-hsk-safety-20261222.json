@@ -1,0 +1,78 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "WATCHDOG-SELLEMY-PDC-HSK-LOT-RECALL-20261222-001 / CAA 00000036337 / PMDA 2-13094",
+  "instruction": "既刊洗い流すフェイスパックのpdc HSK指定ロット安全修正のみ。販売個体ロット不明のため推薦と3購入導線を保留し公式ロット案内。",
+  "implementer": "sellemy-ops direct",
+  "canonical_refs": [
+    "共通正本",
+    "Sellemy 30 Content Production Pipeline",
+    "Sellemy 55 Growth通常運用｜品質設計・改修受入契約",
+    "#1040既刊安全修正"
+  ],
+  "allowed_paths": [
+    "article/beauty/wash-off-face-masks.html",
+    "data/acceptance/wash-off-face-masks.json",
+    "data/evidence/wash-off-face-masks.json",
+    "data/payloads/wash-off-face-masks.json",
+    "data/sellemy.db",
+    "json/products.json",
+    "products.html",
+    "tests/test_public_pdc_hsk_safety_20261222.py",
+    "change-contracts/bu002-public-pdc-hsk-safety-20261222.json"
+  ],
+  "preserved_rules": [
+    "同一URL、他5商品・画像・購入導線・大関商品を維持",
+    "旧6商品QAは当時の版の履歴として原Git版に保持し、新5商品版に流用しない",
+    "通常新規6商品QA・他業務を変更せず、正式CEO決裁前の公開なし"
+  ],
+  "acceptance_tests": [
+    "tests/test_public_pdc_hsk_safety_20261222.py"
+  ],
+  "safety_evidence": {
+    "article_sha256": "653734d1b8fd4e45737443911f70e07e6ade743633945631ab9ac4789bfe142c",
+    "asin": "B0HGWXMHKV",
+    "caa": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036337&screenkbn=03",
+    "caa_id": "00000036337",
+    "jan": "4961989609508",
+    "lots": [
+      "F7601C",
+      "F7602C",
+      "F7702C",
+      "F7703C",
+      "F7803C",
+      "F7804C",
+      "F7904C",
+      "F7004C",
+      "F7005C",
+      "FX105C",
+      "FX106C",
+      "FX107C",
+      "FX207C",
+      "FX208C",
+      "FX508C",
+      "FX509C",
+      "FX510C",
+      "FX610C",
+      "FY910C",
+      "FY911C",
+      "FY012C",
+      "FYA12C",
+      "FYA13C",
+      "FYA14C",
+      "FYB14C"
+    ],
+    "manufacturer": "pdc",
+    "manufacturer_url": "https://www.p-dc.com/shop/g/g4961989609508/",
+    "notice": "安全上のお知らせ：以前掲載していたpdc「ワフードメイド 発酵酒粕パック」170g（販売名：ワフードメイド HSKパック、JAN 4961989609508）は、容器キャップの樹脂片で目や肌を傷つけるおそれがあるため、2026年12月21日から指定ロットを自主回収しています。すべての製品が対象ではありません。お持ちの方はPMDAの回収情報の（1）HSKパックに記載された対象ロットと照合し、該当する場合は使用を中止してメーカーの回収案内に従ってください。販売店の個体のロットを確認できないため、当サイトでは推薦と購入リンクを保留しています。",
+    "other_cards_preserved": true,
+    "payload_sha256": "68c5d82f778acc2728e427fa7689feba7958f452a4be851a10784f59bb5fdf0c",
+    "pmda": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13094",
+    "pmda_id": "2-13094",
+    "prior_receipts": "historical only, original Git version preserved",
+    "published_base": "28cc24269c916c61229588d836ed2638a0363bf6",
+    "retail_lot_unknown": true,
+    "sales_name": "ワフードメイド HSKパック",
+    "size": "170g"
+  }
+}
