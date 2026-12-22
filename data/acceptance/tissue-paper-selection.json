@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "624c2e04e930e4a8278d26f7d2296f8e03365a05c655880e1eac9f3c6e880380",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18954,
+    "member_binding_revision": 4,
+    "output_tokens": 1007,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 107,
+    "reused_product_qa": true,
+    "session_id": "01a29f96-435c-7551-a615-6ef1ef5a947f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6894641038159d52e4f475eab3e0484ac64fae98a2400ee78a34c3d319385ca2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0CPLCZ27T）は「by Amazon ソフトパックティッシュ」「320枚(160組)x 24パック入」と明記する。ティッシュとして紹介でき、提示された評価・レビュー数も「人気・定番」の切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B017QOJFIA）は「スコッティ ティシュー」「400枚（200組）×5箱パック×12個入」と明記する。箱入りティッシュとして紹介でき、提示された評価・レビュー数も「人気・定番」の切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "moisturizing",
+            "quote": "エリエール 箱 ティッシュ 贅沢保湿 200組×3箱 パルプ100%"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B07HBWXCB1）は「エリエール 箱 ティッシュ 贅沢保湿 200組×3箱」と明記する。「保湿タイプ」の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "moisturizing",
+            "quote": "エリエール 箱 ティッシュ プラスウォーター(+Water) 180組×20箱(5箱×4パック) パルプ100%"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B09K7LR2KR）は「エリエール 箱 ティッシュ プラスウォーター(+Water) 180組×20箱」と明記する。p3とは商品系列が異なり、「保湿タイプ」の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "soft_pack",
+            "quote": "ネピア ティッシュ ソフトパック 400枚(200組)×5パック 得用 大容量"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0BZ7BGB4R）は「ネピア ティッシュ ソフトパック 400枚(200組)×5パック」と明記する。「箱なしのソフトパック」の切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "soft_pack",
+            "quote": "エリエール ソフトパック ティッシュ i:na(イーナ) 150組×50パック(10パック×5個)"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0CG1T4H4T）は「エリエール ソフトパック ティッシュ i:na(イーナ) 150組×50パック」と明記する。p3・p4とは商品系列または形態が異なり、「箱なしのソフトパック」の切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもティッシュペーパーで、掲載名から異なるブランドまたは商品系列として識別できる。各商品の掲載情報は割り当てられた紹介切り口に沿う紹介を支える。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

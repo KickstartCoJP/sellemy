@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "624c2e04e930e4a8278d26f7d2296f8e03365a05c655880e1eac9f3c6e880380",
+  "generated_at": "2026-12-22T21:16:57.659646+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3e19269ee94ea24720ab41e72db730ed8b13ab85ee16c242924d95bea04a01ed",
+  "member_binding_revision": 192,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6894641038159d52e4f475eab3e0484ac64fae98a2400ee78a34c3d319385ca2",
+  "public_asset": {
+    "bytes": 104670,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3e19269ee94ea24720ab41e72db730ed8b13ab85ee16c242924d95bea04a01ed",
+    "public_sha256": "1a036e549f81ca7ad83a17db556f67deaa61d3c605fc532a67decd88f6efb44b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T03-48-39-01a29f15-8c72-7ef3-bb71-14de640ac2df.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 67,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T21:16:57.660821+00:00",
+  "summary": "家庭でティッシュを取り出す場面と、棚に収まる予備の保管場所を一画面で示す。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29f15-8c72-7ef3-bb71-14de640ac2df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 137665,
+    "input_tokens": 143768,
+    "output_tokens": 782,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 144550,
+    "uncached_input_tokens": 6103
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home storage editorial",
+  "visual_qa": {
+    "image_sha256": "3e19269ee94ea24720ab41e72db730ed8b13ab85ee16c242924d95bea04a01ed",
+    "model": "gpt-6-sol",
+    "reason": "ティッシュペーパーを取り出す手の形と周囲の物の形に明らかな異常はなく、記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
