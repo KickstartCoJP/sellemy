@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b52e22ce95d99de3d927e1cfbac1471f21fb2fdf9638f7959cf2d0112203268c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 25796,
+    "member_binding_revision": 4,
+    "output_tokens": 1049,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 191,
+    "reused_product_qa": true,
+    "session_id": "01a29cfc-e87d-7f42-b913-1342a9ab11d3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0914ecfaac5664201c5cded2ee6b60277bd773833d4689ee988d30c8ebda2d88",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ブランド Philoent／製品の推奨用途 ゲーミング, ビジネス, ホームシネマ, 教育"
+          }
+        ],
+        "reason": "販売ページでPhiloentの小型プロジェクターと識別でき、レビュー件数と評価が「人気・定番」の紹介材料になる。輝度や寿命などの宣伝値は検証済み性能として扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "TOPTRO TP2はAndroid 14.0搭載の小型プロジェクターです。"
+          }
+        ],
+        "reason": "販売ページでTOPTRO TP2と識別できる小型プロジェクター。レビュー件数と評価が「人気・定番」の紹介材料になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "google_tv_mobile",
+            "quote": "【Google TV搭載で進化した操作性】Netflixの起動はリモコンのボタンを押すだけ。"
+          }
+        ],
+        "reason": "Nebula Capsule 3として識別でき、Google TV搭載とモバイル用途が掲載情報に明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "google_tv_mobile",
+            "quote": "Nebula Capsule 3 Laser、Google TV搭載。製品系列D2426。"
+          }
+        ],
+        "reason": "メーカー資料でNebula Capsule 3 LaserのGoogle TV版、型式D2426と識別できる。政府資料にはD2426の事故報告があるが、提示資料は回収告知ではない。安全性を保証する紹介は避け、事故情報を後段の安全審査に引き継ぐ必要がある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_connection",
+            "quote": "※本製品はWi-Fi・Android TVを搭載していません。"
+          }
+        ],
+        "reason": "Alprojecの小型プロジェクターとして掲載され、Wi-Fi非搭載と有線接続の用途が明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wired_connection",
+            "quote": "※本製品にはWi-Fi機能やAndroid TVシステムは搭載されておらず"
+          }
+        ],
+        "reason": "sainyerの小型プロジェクターとして掲載され、Wi-Fi非搭載と有線接続の用途が明記されている。p5と説明に共通点はあるが、同一本体を示す積極的な証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6商品はいずれも小型プロジェクターで、指定された各紹介切り口に合う。p3とp4は同系列だが、p4はレーザー光源の別モデルとして識別できる。未解決ペアに同一製品と断定できる根拠はない。掲載文の性能・安全性の宣伝表現は、記事で使用する際に別途検証が必要。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
