@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2b8dd893b59994e3ff425dd41c1cc8d35d8dabc65ed029e3db273fde6ce6a5a7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19189,
+    "member_binding_revision": 4,
+    "output_tokens": 1114,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 230,
+    "reused_product_qa": true,
+    "session_id": "01a29c7b-4184-7b33-9bef-8cd8f26244aa",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "20068dd2110f0d77342f2850e2c6004c8a7f9d9d2fd10a3dc194105156fe5fca",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ダストマン 生ごみ 消臭シート 1枚」と商品情報「商品の形状 シート」から、生ごみ向けのシートとして識別できる。人気・定番グループで紹介可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ゴミサワデー」「おむつ ゴミ箱用 クリアアップルの香り」および説明「ゴミ箱に貼るだけ」から、ゴミ箱用の香り付き商品として識別できる。人気・定番グループで紹介可能。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spray",
+            "quote": "超強力 消臭スプレー ゴミ箱 消臭剤"
+          }
+        ],
+        "reason": "掲載名に「消臭スプレー ゴミ箱」「300ml」とあり、ゴミ箱まわりに使うスプレーとして紹介できる。「約30秒で99.9%除菌」などの性能は、この掲載文だけを根拠に断定しない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spray",
+            "quote": "【用途】 消臭 芳香剤 生ゴミ用(ゴミ箱 三角コーナー 排水口などの消臭)"
+          }
+        ],
+        "reason": "掲載名「消臭力 生ゴミ用 スプレー」と説明「【用途】 消臭 芳香剤 生ゴミ用(ゴミ箱 三角コーナー 排水口などの消臭)」から、ゴミ箱向けスプレーとして識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "attach",
+            "quote": "【貼っても吊るしても使える】さまざまなタイプのゴミ箱に使える「貼る」「吊るす」両用タイプ。"
+          }
+        ],
+        "reason": "掲載名はゴミ箱用の「両用タイプ (貼る 吊るす)」。説明にも「貼る」「吊るす」両用とあり、p4のスプレーとは使い方と商品の形状が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "attach",
+            "quote": "【軽くて薄い】ゴミ箱のフタに貼るだけ。薄くて軽いので邪魔になりません。"
+          }
+        ],
+        "reason": "掲載名「脱臭炭 ゴミ箱用 脱臭剤」「無香タイプ」と説明「ゴミ箱のフタに貼るだけ」から、貼って使う無香タイプとして紹介できる。p5とは商品系列と掲載された形状が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はゴミ箱用の消臭・脱臭というテーマに合い、指定された各グループに2商品ずつ収まる。p4は生ゴミ用スプレー、p5は貼る・吊るす両用タイプで、同じブランドでも別の商品と判断できる。各商品の掲載情報から、具体的な性能を保証せずに用途や使い方に沿って紹介できる。記事本文がないため、本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
