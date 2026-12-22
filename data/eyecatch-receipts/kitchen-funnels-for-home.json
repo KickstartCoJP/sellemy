@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d194e67cb5bd6033d2e037f09cbbb3060aeb2a61d834bcf2ce09a2c005f41522",
+  "generated_at": "2026-12-22T09:47:11.101995+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3fdc2c9af371e11da954996481c78d66b35623bdd003e91bf0bbe256299cab95",
+  "member_binding_revision": 189,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d55ad974f71570ea508c2f54499506c558047f8582c6a07546b455c2a7e40933",
+  "public_asset": {
+    "bytes": 124906,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3fdc2c9af371e11da954996481c78d66b35623bdd003e91bf0bbe256299cab95",
+    "public_sha256": "dd47fdce1a91c77894b459185362d48b183af604bb8351580754f2d0df3a50e8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 75.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T18-37-56-01a29d1d-5a0b-7682-a26c-293e47929ecf.jsonl",
+      "used_percent": 25.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 75.0,
+    "roll": 11,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T09:47:11.103899+00:00",
+  "summary": "Rice is poured through a single funnel seated in a bottle in a lived-in kitchen. Verified PNG at 1536x1024.",
+  "thread_id": "01a29d1d-5a0b-7682-a26c-293e47929ecf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 168135,
+    "input_tokens": 175807,
+    "output_tokens": 1507,
+    "reasoning_output_tokens": 32,
+    "total_tokens": 177314,
+    "uncached_input_tokens": 7672
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen transfer scene",
+  "visual_qa": {
+    "image_sha256": "3fdc2c9af371e11da954996481c78d66b35623bdd003e91bf0bbe256299cab95",
+    "model": "gpt-6-sol",
+    "reason": "米をじょうごで瓶に移す場面が自然に描かれ、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
