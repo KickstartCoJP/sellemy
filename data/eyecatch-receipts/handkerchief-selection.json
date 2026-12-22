@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8d751f0ef76c25d163ae0941d8c72244ccc74a7f07d0e7ec3a498a4b80e23f9f",
+  "generated_at": "2026-12-22T12:47:52.375604+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "657e2421d68e45c05ff9420411f60450c18df79a4ad6e3b129210cd57a818177",
+  "member_binding_revision": 191,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d58afc6a00a129e4fc3e8cc28604a1ffd64f6c31cdefe9920b19767fe30d08b4",
+  "public_asset": {
+    "bytes": 126864,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "657e2421d68e45c05ff9420411f60450c18df79a4ad6e3b129210cd57a818177",
+    "public_sha256": "54e6f246228c5f6908e6afd6aea7578aa4f573a4f2f0cca8fb16557e2ca25abb",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 74.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T20-25-21-01a29d7f-b046-73f2-9f46-9a65cbde8f3f.jsonl",
+      "used_percent": 26.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 74.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T12:47:52.376883+00:00",
+  "summary": "Verified 1536x1024 PNG showing a textured handkerchief being tucked into a shoulder bag.",
+  "thread_id": "01a29d7f-b046-73f2-9f46-9a65cbde8f3f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 103411,
+    "input_tokens": 109493,
+    "output_tokens": 782,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 110275,
+    "uncached_input_tokens": 6082
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "everyday carry lifestyle",
+  "visual_qa": {
+    "image_sha256": "657e2421d68e45c05ff9420411f60450c18df79a4ad6e3b129210cd57a818177",
+    "model": "gpt-6-sol",
+    "reason": "バッグに青いハンカチを入れる場面で、手や物に明らかな形の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
