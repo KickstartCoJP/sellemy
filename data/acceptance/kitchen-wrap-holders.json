@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ff81740097aa2e403de974f9bea232fcd5f84826f12bed32e9fcfe03cb3ded9e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19700,
+    "member_binding_revision": 4,
+    "output_tokens": 1100,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 265,
+    "reused_product_qa": true,
+    "session_id": "01a29b45-15f0-7aa3-8136-a23a93c0d1d6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ac76d649fea36637303dec68e93bc8543a8d34864353d5757cbf2de3f836f6b2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「上段は、よく使うラップやアルミホイルを立てて入れることができます」とあり、ラップを含むキッチン小物の一括収納として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「マグネット キッチンペーパー & ラップホルダー」で、ラップとキッチンペーパーを収納する商品として識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_wrap_storage",
+            "quote": "磁石で簡単に取り付け可能なラップホルダーです。"
+          }
+        ],
+        "reason": "掲載情報に「磁石で簡単に取り付け可能なラップホルダーです」とあり、指定グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_wrap_storage",
+            "quote": "山崎実業(Yamazaki) マグネットラップホルダー 3段 タワー ホワイト 約W15XD7XH23cm タワー ラップ収納 4939"
+          }
+        ],
+        "reason": "掲載タイトルに「マグネットラップホルダー 3段」とあり、磁石で取り付ける3段のラップ収納として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "under_cabinet_combined_storage",
+            "quote": "ラップ４本と、フキン２枚、キッチンペーパーも、全部まとめて、吊り戸棚下の幅２３ｃｍ以内で納まります。"
+          }
+        ],
+        "reason": "掲載情報に「ラップ４本と、フキン２枚、キッチンペーパーも、全部まとめて、吊り戸棚下の幅２３ｃｍ以内で納まります」とあり、指定グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "under_cabinet_combined_storage",
+            "quote": "吊り戸棚の棚板に差し込んで使える、ホワイトカラーの吊り下げラックシリーズです"
+          }
+        ],
+        "reason": "掲載タイトルは「ラップホルダー＆キッチンペーパーホルダー」で、掲載情報には「吊り戸棚の棚板に差し込んで使える」とある。ラップとキッチンペーパーの吊り戸棚下収納として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもラップ収納に関係し、指定された紹介グループに適合する。p1とp2は収納構成、p3とp4は段数、p5とp6はふきん掛けの有無と幅が異なり、色や販売単位だけの重複を示す根拠はない。各商品の掲載情報から、具体的な収納方法を簡潔に紹介できる。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
