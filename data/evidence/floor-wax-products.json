@@ -1,0 +1,370 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/dailygoods/floor-wax-products.html",
+  "category": "dailygoods",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "floor_material",
+      "keywords": [
+        "床材に合わせて選ぶ"
+      ],
+      "label": "床材に合わせて選ぶ"
+    },
+    {
+      "id": "finish",
+      "keywords": [
+        "つやの仕上がりから選ぶ"
+      ],
+      "label": "つやの仕上がりから選ぶ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/floor-wax-products/floor-wax-products.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "72e4d8ded42a632f186a3f9c19f7d44cf6c326cd1cee6999d3432d784261b39d",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 19467,
+      "member_binding_revision": 4,
+      "output_tokens": 992,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 127,
+      "session_id": "01a29c1c-f968-75c1-926c-24a45b6f1a37",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "検証済み掲載タイトル「リンレイ オールワックスシート 4枚」と抜粋「シート数 4」から、床用ワックスシートとして紹介できる。液体のp2とは商品形態が異なる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "検証済み抜粋に「リンレイ 液体 リンレイ オール 1リットル」と「フローリング床、ビニール製の床にどうぞ」とあり、液体の床用ワックスとして紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "floor_material",
+              "quote": "用途：ビニル床タイル、ビニル床シート等の化学床材などに使用します。"
+            }
+          ],
+          "reason": "検証済み抜粋に「リンレイ 超耐久プロつやコートII HG 4L」と「用途：ビニル床タイル、ビニル床シート等の化学床材などに使用します」とあり、化学床材向けとして紹介できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "floor_material",
+              "quote": "鏡面塗装フローリングにおすすめの樹脂ワックスです"
+            }
+          ],
+          "reason": "検証済み抜粋に「リンレイ ハイテクフローリングコート1L」と「鏡面塗装フローリングにおすすめの樹脂ワックスです」とあり、対象床材に沿って紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "finish",
+              "quote": "フローリングに鏡のような美しいツヤを出す業務用ワックスです。"
+            }
+          ],
+          "reason": "検証済み掲載タイトル「リンレイ スーパーグロス 1L」と抜粋の「フローリングに鏡のような美しいツヤを出す業務用ワックスです」から、光沢仕上げを望む読者向けに紹介できる。実際の光沢や保護性能を保証する根拠としては扱わない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "finish",
+              "quote": "自然で落ち着いたマット仕上げです。"
+            }
+          ],
+          "reason": "検証済み掲載タイトルに「Bona フローリングワックス」「ポリッシュ マット」「つやなし」とあり、落ち着いた仕上がりを選ぶ切り口に合う。p5とはブランドと仕上がりの位置付けが異なる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品は掲載タイトルと検証済み抜粋から、それぞれ異なる床用ワックス商品として識別できる。シート型と液体、床材別の商品、光沢とマット仕上げの商品が、指定された3つの紹介切り口に各2商品ずつ収まる。明白な重複や対象外の商品は示されていない。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "リンレイ オールワックスシート 4枚",
+      "asin": "B00NW54S7G",
+      "brand": "リンレイ",
+      "candidate_price_observed_at": "2026-12-22T04:56:18.971629+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71K9YgNX6ML._AC_UL320_.jpg",
+      "observed_price": 439,
+      "product_id": "AMZ-B00NW54S7G",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p1",
+      "review_count": 3489,
+      "search_key": "リンレイ オールワックスシート 4枚",
+      "selection_reason": "リンレイ オールワックスシート 4枚",
+      "sources": [
+        {
+          "brand": "リンレイ",
+          "excerpt": "リンレイ オールワックスシート 4枚\nこの商品について\n商品サイズ (幅×奥行×高さ) :150×45×208\n内容量:4枚\nブラント名: リンレイ\nメーカー名: リンレイ\n原産国名: 日本 › もっと見る\n香り 無香り\nブランド リンレイ\nシート数 4\nパッケージ情報 バッグ\n商品の形状 クリーム, ワックス\n商品の個数 4\nユニット数 4 個\nメーカー リンレイ\nパッケージサイズ名 4シート 表示を増やす\nリンレイのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リンレイ オールワックスシート 4枚",
+          "url": "https://www.amazon.co.jp/dp/B00NW54S7G",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "リンレイ 液体 リンレイ オール 1リットル (x 1)",
+      "asin": "B000V2F27I",
+      "brand": "リンレイ",
+      "candidate_price_observed_at": "2026-12-22T04:56:18.971629+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71toZ3jM26L._AC_UL320_.jpg",
+      "observed_price": 787,
+      "product_id": "AMZ-B000V2F27I",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p2",
+      "review_count": 1971,
+      "search_key": "リンレイ 液体 リンレイ オール 1リットル (x 1)",
+      "selection_reason": "リンレイ 液体 リンレイ オール 1リットル (x 1)",
+      "sources": [
+        {
+          "brand": "リンレイ",
+          "excerpt": "リンレイ 液体 リンレイ オール 1リットル (x 1)\nこの商品について\n内容量:1L\nサイズ:107*62*250(mm)\n美しいツヤを長期間たもつ業務用ワックスです。フローリング床、ビニール製の床にどうぞ。\nブラント名: リンレイ\nメーカー名: リンレイ › もっと見る\nブランド リンレイ\n商品の形状 液体\n商品用途・使用方法 フロア\n素材の特徴 オーガニック\n商品体積 1000 ミリリットル\nユニット数 1000.0 ミリリットル\n推奨使用場所 床\n特徴 低臭\n商品の個数 1\n商品の重量 1.12 Kilograms 表示を増やす\nリンレイのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リンレイ 液体 リンレイ オール 1リットル (x 1)",
+          "url": "https://www.amazon.co.jp/dp/B000V2F27I",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "リンレイ 超耐久プロつやコートII HG 4L",
+      "asin": "B014OUZ05G",
+      "brand": "リンレイ",
+      "candidate_price_observed_at": "2026-12-22T04:56:18.971629+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "floor_material",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/513cwY+daDL._AC_UL320_.jpg",
+      "observed_price": 3849,
+      "product_id": "AMZ-B014OUZ05G",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p3",
+      "review_count": 434,
+      "search_key": "リンレイ 超耐久プロつやコートII HG 4L",
+      "selection_reason": "用途：ビニル床タイル、ビニル床シート等の化学床材などに使用します。 容量：４L 標準使用量：100㎡/L",
+      "sources": [
+        {
+          "brand": "リンレイ",
+          "excerpt": "リンレイ 超耐久プロつやコートII HG 4L\nこの商品について\nプロ仕様の光沢性：輝き感ある仕上がり\nプロ仕様のバランス：コストパフォーマンスと高品質な仕上がりを両立、ワンランク上の高耐久性で長持ち\nプロ仕様の速乾性：作業効率を上げる、軽快なモップさばきと優れた乾燥性\n低臭設計：作業中も気にならない低臭設計で匂いが気にならない\n用途：ビニル床タイル、ビニル床シート等の化学床材などに使用します。 容量：４L 標準使用量：100㎡/L\n日本製、商品サイズ (幅×奥行×高さ) :185mm×125mm×270mm › もっと見る\nブランド リンレイ\n商品の形状 液体\n商品用途・使用方法 フロア\n製品の推奨用途 ビニル床タイル、ビニル床シート等の化学床材\n商品の重量 4.28 Kilograms\n商品の個数 1\nユニット数 4000.0 ミリリットル\nメーカー リンレイ\nパッケージサイズ名 4リットル 表示を増やす\nリンレイのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リンレイ 超耐久プロつやコートII HG 4L",
+          "url": "https://www.amazon.co.jp/dp/B014OUZ05G",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "リンレイ ハイテクフローリングコート1L",
+      "asin": "B001V7WFF4",
+      "brand": "リンレイ",
+      "candidate_price_observed_at": "2026-12-22T04:56:19.930321+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "floor_material",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61CgP84emaL._AC_UL320_.jpg",
+      "observed_price": 1319,
+      "product_id": "AMZ-B001V7WFF4",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p4",
+      "review_count": 346,
+      "search_key": "リンレイ ハイテクフローリングコート1L",
+      "selection_reason": "鏡面塗装フローリングにおすすめの樹脂ワックスです",
+      "sources": [
+        {
+          "brand": "リンレイ",
+          "excerpt": "リンレイ ハイテクフローリングコート1L\nこの商品について\n鏡面塗装フローリングにおすすめの樹脂ワックスです\n<b>商品サイズ (幅X奥行X高さ) :</b> 107×62×250mm › もっと見る\nブランド リンレイ\n商品の形状 液体\n製品の推奨用途 床の保護と光沢の強調、特にUVや鏡面塗装の床に適した樹脂ワックス\n商品の重量 1.11 Kilograms\nユニット数 1000.0 ミリリットル\nメーカー リンレイ\nパッケージサイズ名 1リットル\nリンレイのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リンレイ ハイテクフローリングコート1L",
+          "url": "https://www.amazon.co.jp/dp/B001V7WFF4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "リンレイ スーパーグロス 1L",
+      "asin": "B000TKDFUS",
+      "brand": "リンレイ",
+      "candidate_price_observed_at": "2026-12-22T04:56:18.971629+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "finish",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61tCOEk94nL._AC_UL320_.jpg",
+      "observed_price": 3509,
+      "product_id": "AMZ-B000TKDFUS",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p5",
+      "review_count": 350,
+      "search_key": "リンレイ スーパーグロス 1L",
+      "selection_reason": "リンレイ スーパーグロス 1L",
+      "sources": [
+        {
+          "brand": "リンレイ",
+          "excerpt": "リンレイ スーパーグロス 1L\nこの商品について\n内容量:1L\nサイズ:110*67*240(mm)\n大切な床をキズ・シミ・汚れから守り、超光沢ポリマーにより、フローリングに鏡のような美しいツヤを出す業務用ワックスです。\n商品モデル番号: 4903339631111 › もっと見る\nブランド リンレイ\n商品の形状 液体\n商品用途・使用方法 クリーニング,光沢,輝く\n商品の重量 1.15 Kilograms\n商品の個数 1\nユニット数 1000.0 ミリリットル\nメーカー リンレイ\nパッケージサイズ名 1リットル 表示を増やす\nリンレイのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リンレイ スーパーグロス 1L",
+          "url": "https://www.amazon.co.jp/dp/B000TKDFUS",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Bona フローリングワックス 床保護 ポリッシュ マット 1L フローリング保護 水性フロアポリッシュ つやなし",
+      "asin": "B00AO79UZK",
+      "brand": "Bona",
+      "candidate_price_observed_at": "2026-12-22T04:56:19.930321+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "finish",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71GvTV3lVXL._AC_UL320_.jpg",
+      "observed_price": 4840,
+      "product_id": "AMZ-B00AO79UZK",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p6",
+      "review_count": 241,
+      "search_key": "Bona フローリングワックス 床保護 ポリッシュ マット 1L フローリ",
+      "selection_reason": "Bona フローリングワックス 床保護 ポリッシュ マット 1L フローリング保護 水性フロアポリッシュ つやなし",
+      "sources": [
+        {
+          "brand": "Bona",
+          "excerpt": "Bona フローリングワックス 床保護 ポリッシュ マット 1L フローリング保護 水性フロアポリッシュ つやなし\nこの商品について\n【UV・ウレタン仕上のフローリングに】UV塗装・ウレタン塗装のフローリング用ワックス。床の細かな傷を埋めて、均一な仕上がりを得られます。自然で落ち着いたマット仕上げです。\n無垢フローリング、パーケット、複合フローリングに使用できます。ラッカー仕上げ、ワニス仕上げ、ポリウレタン仕上げの木製フロアに最適で、現代的な住宅にも適しています。\n表面に再生可能な保護層を形成し、既存の仕上げを維持しながら、研磨や再仕上げまでの期間を延ばします。\n【モップで簡単に塗布】キレイにお掃除した後、床にポリッシュを垂らして、モップで塗り広げるだけ。面倒なワックス掛けが立ったまま簡単に行えます\n【1本で50㎡】本製品1本(1L)で50㎡。約30畳分に塗布できます（1回塗りの場合）\n商品仕様 容量：1L\nフローリングワックスとして高耐久コーディングを実現。床をキズや汚れから保護し、美しい状態を長く維持。 › もっと見る\nブランド Bona\n商品の形状 液体\n香り 無香料\n商品用途・使用方法 フロア\n素材の特徴 無臭\n商品体積 1 リットル\nユニット数 6 本\n推奨使用場所 床\n素材タイプフリー アルコールフリー\n特徴 ストリークフリー, ヒュームフリー, 低臭, 残留物フリー 表示を増やす\nBonaのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bona フローリングワックス 床保護 ポリッシュ マット 1L フローリング保護 水性フロアポリッシュ つやなし",
+          "url": "https://www.amazon.co.jp/dp/B00AO79UZK",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B00NW54S7G",
+            "reason": "リンレイ オールワックスシート 4枚"
+          },
+          {
+            "anchor": null,
+            "asin": "B000V2F27I",
+            "reason": "リンレイ 液体 リンレイ オール 1リットル (x 1)"
+          }
+        ]
+      },
+      {
+        "axis_id": "floor_material",
+        "products": [
+          {
+            "anchor": {
+              "quote": "用途：ビニル床タイル、ビニル床シート等の化学床材などに使用します。 容量：４L 標準使用量：100㎡/L",
+              "source_url": "https://www.amazon.co.jp/dp/B014OUZ05G"
+            },
+            "asin": "B014OUZ05G",
+            "reason": "用途：ビニル床タイル、ビニル床シート等の化学床材などに使用します。 容量：４L 標準使用量：100㎡/L"
+          },
+          {
+            "anchor": {
+              "quote": "鏡面塗装フローリングにおすすめの樹脂ワックスです",
+              "source_url": "https://www.amazon.co.jp/dp/B001V7WFF4"
+            },
+            "asin": "B001V7WFF4",
+            "reason": "鏡面塗装フローリングにおすすめの樹脂ワックスです"
+          }
+        ]
+      },
+      {
+        "axis_id": "finish",
+        "products": [
+          {
+            "anchor": {
+              "quote": "リンレイ スーパーグロス 1L",
+              "source_url": "https://www.amazon.co.jp/dp/B000TKDFUS"
+            },
+            "asin": "B000TKDFUS",
+            "reason": "リンレイ スーパーグロス 1L"
+          },
+          {
+            "anchor": {
+              "quote": "Bona フローリングワックス 床保護 ポリッシュ マット 1L フローリング保護 水性フロアポリッシュ つやなし",
+              "source_url": "https://www.amazon.co.jp/dp/B00AO79UZK"
+            },
+            "asin": "B00AO79UZK",
+            "reason": "Bona フローリングワックス 床保護 ポリッシュ マット 1L フローリング保護 水性フロアポリッシュ つやなし"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 27,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "floor-wax-products"
+}
