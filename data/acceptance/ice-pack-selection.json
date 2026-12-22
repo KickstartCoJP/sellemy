@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8cfefb27ff7256244075d3ce8e0b0e7fd98de29eb63c33e6c4274f8245b67045",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19120,
+    "member_binding_revision": 4,
+    "output_tokens": 1139,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 193,
+    "reused_product_qa": true,
+    "session_id": "01a29d53-fb09-71f1-8aed-c7af5062ce99",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "aa11a7d2efdcbc9c86b29c818acfdefe55f59a6cfdff040bf79b9f8e780ae628",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "公式型番81660608のギャップバー。棒型、1本約280g、縦5.5×横19.5×厚さ3cm。飲料ボトルのすき間に入れられる。"
+          }
+        ],
+        "reason": "メーカー資料で型番81660608、棒型、1本約280g、飲料ボトルのすき間に置けることを確認できる。選択商品は同型バー2本で、保冷剤の紹介に適する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "メーカー型番81660642のM、約600g、約19.6×13.8×2.6cm。ハードタイプ。"
+          }
+        ],
+        "reason": "メーカー資料で型番81660642のMサイズ、約600gのハードタイプと確認できる。p1とは形状と型番が異なる保冷剤として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_pack",
+            "quote": "本体重量:約300g(1個あたり)【 日本製 保冷剤 300g 】300gの保冷剤10個セット"
+          }
+        ],
+        "reason": "確認済みの販売情報にDR-532、1個約300g、10個セットとあり、複数の場所に分けて使うグループに適する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_pack",
+            "quote": "アサヒ興洋 保冷剤 S 6個セット 10×16cm 保冷効果 5~6時間 防カビ 抗菌加工 お弁当 長時間保冷 日本製 IC-01"
+          }
+        ],
+        "reason": "販売情報でIC-01の150g品6個セットと確認でき、メーカー資料にも150g品の寸法がある。複数個セットとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_packs",
+            "quote": "本体サイズ：縦15×横23cm 厚さ2cm\n内容量：500g"
+          }
+        ],
+        "reason": "確認済みの販売情報でIC-03のLサイズ、500g、縦15×横23cmの保冷剤と識別できる。p4の150g品より大きな本体で、大きめの保冷スペース向けのグループに適する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_packs",
+            "quote": "厚み(mm):33\n縦(mm):255\n横(mm):200\n質量(g):1100"
+          }
+        ],
+        "reason": "確認済みの販売情報で型番THZ1100、1100g、縦255×横200mmの保冷剤と識別できる。大きめの保冷スペース向けのグループに適する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも保冷剤として識別でき、指定された紹介グループに適合する。p1とp2はメーカー資料で棒型81660608とハードタイプM型81660642として区別できる。p4とp5は販売情報で150g・約10×16cmのSと500g・約15×23cmのLとして区別できる。各商品の識別と紹介に必要な事実があり、重複や対象外の商品を示す証拠はない。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
