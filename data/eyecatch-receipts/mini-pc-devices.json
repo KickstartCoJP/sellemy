@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ef7bcb6d70bc66092a2a1c0f5ddae7e98869c6414e852bb3874f3e9139c02fa6",
+  "generated_at": "2026-12-22T10:13:42.639962+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "545a10474b98ae21076dd70b5c4c84991ba95756628bd28216b90f0c84398bf9",
+  "member_binding_revision": 189,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f3bcf99d09422e54c9b674fc36cd4e8030bc07c3045c3614f6efba3ca30bfda9",
+  "public_asset": {
+    "bytes": 82524,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "545a10474b98ae21076dd70b5c4c84991ba95756628bd28216b90f0c84398bf9",
+    "public_sha256": "265cef481fd3d3c148f2e6e5b0740b91373f3c6d600a9f115076f2cd4eba6166",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 75.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T18-37-56-01a29d1d-5a0b-7682-a26c-293e47929ecf.jsonl",
+      "used_percent": 25.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 75.0,
+    "roll": 21,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T10:13:42.641312+00:00",
+  "summary": "A hand checks a cable against a mini PC’s video ports at a three-monitor desk. Verified PNG at 1536x1024.",
+  "thread_id": "01a29d1d-5a0b-7682-a26c-293e47929ecf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 142262,
+    "input_tokens": 148621,
+    "output_tokens": 774,
+    "reasoning_output_tokens": 18,
+    "total_tokens": 149395,
+    "uncached_input_tokens": 6359
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workstation connection detail",
+  "visual_qa": {
+    "image_sha256": "545a10474b98ae21076dd70b5c4c84991ba95756628bd28216b90f0c84398bf9",
+    "model": "gpt-6-sol",
+    "reason": "3台のモニターとミニPC、接続ケーブルが見え、手や機器に明らかな形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
