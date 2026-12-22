@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a8a1fdabb8b8d04019d93ce39a604bd77d7e1aff9ae610ca2efcf264155305a8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21566,
+    "member_binding_revision": 4,
+    "output_tokens": 1408,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 267,
+    "reused_product_qa": true,
+    "session_id": "01a29c3f-ccfc-73f1-b9c8-ef75d57d61e9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1339eddd07c3b897dd9895ed5930d8dd5c3f6499f5fcf6d30359252d062bb715",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "nishikawa 【 西川 】 からっと寝 敷くだけ簡単 寝具用除湿シート シングル ブルー"
+          }
+        ],
+        "reason": "西川の「からっと寝」寝具用除湿シートとして識別できる。掲載情報に「中材/シリカゲルBタイプ吸湿センサー付き」「いまお使いの布団やマットレスに敷いて使える」とあり、定番の寝具用シートとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Sunnyskies 除湿シート シングル 消臭 除湿 布団 湿気取り 結露対策 洗える 吸湿センサー付き"
+          }
+        ],
+        "reason": "Sunnyskiesのシングル用除湿シートとして識別できる。掲載情報に「中材／シリカゲルBタイプ（吸湿センサー付き）」と「汚れたらご家族の洗濯機で丸洗いできます（洗濯ネットをご使用ください）」があり、個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "machine_washable",
+            "quote": "【洗濯機で洗える】汚れたときは洗濯機で丸洗いできるので、清潔に保てます。"
+          }
+        ],
+        "reason": "山善の型番「AJS-S(LGY)」の寝具用除湿シートとして識別できる。掲載情報が「【洗濯機で洗える】汚れたときは洗濯機で丸洗いできる」と明記しており、担当する切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "machine_washable",
+            "quote": "ネット使用で洗濯機で洗えるので衛生的です。"
+          }
+        ],
+        "reason": "クモリのシリカゲルB型入り寝具用除湿シートとして識別できる。掲載情報に「ネット使用で洗濯機で洗える」とあり、洗濯機で洗えるタイプとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "absorbent_fiber",
+            "quote": "【商品情報】素材：表生地-ポリエステル100% 中材-アクリレート系繊維(吸湿繊維) 裏生地-ポリエステル100% 厚み-4mm 原産国：中国"
+          }
+        ],
+        "reason": "クモリの吸湿繊維入り寝具用除湿シートとして識別できる。掲載情報は中材を「アクリレート系繊維(吸湿繊維)」と明記し、「洗濯機での丸洗いは禁止」としている。担当する切り口に適合し、p4とは中材と手入れ方法が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "absorbent_fiber",
+            "quote": "【素材】ポリエステル70%、合成繊維(ベルオアシス(R))20%、複合繊維(ポリエステル)10%"
+          }
+        ],
+        "reason": "帝人フロンティアの「快眠ドライPlus」寝具用除湿シートとして識別できる。掲載情報に「合成繊維(ベルオアシス(R))20%」とあり、吸湿繊維を使ったタイプとして紹介できる。吸湿性能の倍率は、この掲載情報だけで検証済みの性能として扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも寝具用除湿シートで、提示された3つの紹介切り口に各2件が適合する。p4とp5は同じブランドのシングル・グレーだが、掲載情報では中材がそれぞれ「シリカゲルB型」と「アクリレート系繊維(吸湿繊維)」で、洗濯機で洗えるかどうかも異なる。色や掲載文言だけによる重複を示す証拠はない。記事は未提出のため、記事本文に関する項目は評価対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
