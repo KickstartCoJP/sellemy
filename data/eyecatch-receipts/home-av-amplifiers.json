@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "81cf34f15b0d92ff95660a50824890780875e23485d2eafbee06f43d1b8c5218",
+  "generated_at": "2026-12-22T05:46:54.948911+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "afa8703f5429e749bb29fd39a9c9eeff47a2a0183ca610e34b822175c771e218",
+  "member_binding_revision": 184,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "97a312ed3fbaebeb213382d47781d7c9c737b44c40510d81adb70b18eccb54d4",
+  "public_asset": {
+    "bytes": 122566,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "afa8703f5429e749bb29fd39a9c9eeff47a2a0183ca610e34b822175c771e218",
+    "public_sha256": "2212ae3afea674bde95a3f947c71d0f5cf7df2ecc4e4c340a83bdb93b13dfc42",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 78.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T14-43-24-01a29c46-9f93-7133-9b5f-301ce33c219b.jsonl",
+      "used_percent": 22.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 78.0,
+    "roll": 63,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T05:46:54.950541+00:00",
+  "summary": "A person connects an AV amplifier beneath a television flanked by speakers. Verified PNG, 1536x1024.",
+  "thread_id": "01a29c46-9f93-7133-9b5f-301ce33c219b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 116119,
+    "input_tokens": 122635,
+    "output_tokens": 972,
+    "reasoning_output_tokens": 126,
+    "total_tokens": 123607,
+    "uncached_input_tokens": 6516
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Modern living editorial",
+  "visual_qa": {
+    "image_sha256": "afa8703f5429e749bb29fd39a9c9eeff47a2a0183ca610e34b822175c771e218",
+    "model": "gpt-6-sol",
+    "reason": "テレビ、スピーカー、AVアンプを接続する場面が見え、明らかな解剖学的異常や物体の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
