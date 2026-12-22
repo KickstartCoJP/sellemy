@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3bb5efacf66cc9f59b1724ada9f908710d25e050741fa99d6ad52fb0d967ce34",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20364,
+    "member_binding_revision": 4,
+    "output_tokens": 1274,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 334,
+    "reused_product_qa": true,
+    "session_id": "01a29ef7-3bde-7202-bded-7a549826c372",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "191a8d8a9844242a504247033a3f27592348e0ffbdec7a92e8a3949b7632b2fa",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 3580"
+          }
+        ],
+        "reason": "掲載タイトルに「OK-805」、本文に「マットの裏に貼るだけで滑りを防ぐ、すべり止めシート」とあり、テーマに合う商品として紹介できる。レビュー数3580件は「人気・定番」の紹介切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 3580"
+          }
+        ],
+        "reason": "掲載タイトルに「三角形」「KY-92」、本文に「マットの裏に貼るだけのすべり止めシート(吸着タイプ)」とあり、p1とは異なる形状・型番の商品として識別できる。レビュー数3580件は「人気・定番」の紹介切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adhesive_pieces",
+            "quote": "ラグ・置き畳・玄関マット・キッチンマットなどの敷物の下に貼ってお使いください。"
+          }
+        ],
+        "reason": "掲載情報は約10×10cmの8枚組を滑り止めシールと識別し、ラグなどの敷物の下に貼る用途を明示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adhesive_pieces",
+            "quote": "カーペットマッの はく離紙を剥がしてから貼るだけ"
+          }
+        ],
+        "reason": "掲載タイトルと本文から、ラグに貼る長方形の滑り止めテープとして紹介できる。寸法表記には不一致があるため、寸法を断定した紹介は避ける。強い固定力や床を傷つけないといった宣伝文句は性能の根拠として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cuttable_underlays",
+            "quote": "ハサミで必要な大きさにカットでき、ラグやマットに合わせてサイズを調整できます"
+          }
+        ],
+        "reason": "掲載情報はREDREAMの約90×135cmのシートを識別し、ラグの下に敷き、必要な大きさに切れることを明示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cuttable_underlays",
+            "quote": "カーペットやラグ、マットなどのズレを防止するすべり止めシート。"
+          },
+          {
+            "axis_id": "cuttable_underlays",
+            "quote": "お好きなサイズにカットしても使える。"
+          }
+        ],
+        "reason": "掲載情報はアストロの型番333-20のシートを識別し、ラグのずれ対策とカット可能な形態を明示している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもラグやマットのずれ対策に使う商品として識別でき、割り当てられた紹介切り口に適合する。p1とp2は同一ブランドだが、掲載情報には異なる型番と形状が示されており、同一商品の色・包装違いとする根拠はない。各商品の用途と形態を説明する情報があり、個別の紹介は成立する。記事本文は未提出のため、記事に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

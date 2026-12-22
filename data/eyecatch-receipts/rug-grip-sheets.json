@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3bb5efacf66cc9f59b1724ada9f908710d25e050741fa99d6ad52fb0d967ce34",
+  "generated_at": "2026-12-22T18:50:05.000518+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "35220b6cfcb8d8394cc8fc8f2b6a4c7495fc71cb5f0bb456b5307f48c45b5a2f",
+  "member_binding_revision": 192,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "191a8d8a9844242a504247033a3f27592348e0ffbdec7a92e8a3949b7632b2fa",
+  "public_asset": {
+    "bytes": 167424,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "35220b6cfcb8d8394cc8fc8f2b6a4c7495fc71cb5f0bb456b5307f48c45b5a2f",
+    "public_sha256": "1015e7507ee8e244ed7b2bea09540a542239567f9783a06c1e98f7ec9a859bfc",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T20-25-21-01a29d7f-b046-73f2-9f46-9a65cbde8f3f.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 12,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T18:50:05.002034+00:00",
+  "summary": "ラグの角を持ち上げ、床との間に敷いた滑り止めシートを見せる生活シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a29f15-8c72-7ef3-bb71-14de640ac2df",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 88532,
+    "input_tokens": 96122,
+    "output_tokens": 1547,
+    "reasoning_output_tokens": 232,
+    "total_tokens": 97669,
+    "uncached_input_tokens": 7590
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "35220b6cfcb8d8394cc8fc8f2b6a4c7495fc71cb5f0bb456b5307f48c45b5a2f",
+    "model": "gpt-6-sol",
+    "reason": "カーペットの下に滑り止めシートが見え、手やカーペットに明らかな形状の異常はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
