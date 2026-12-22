@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "WATCHDOG-GROWTH-PLANNING-JSON-RETRY-20261221-001",
+  "instruction": "Plannerの既存CLIに正式な出力schemaを渡し、商品差戻しの企画不能結果を既存holdへ記録、通常runで再試行時の例外・checkpointの進捗を記録する。",
+  "implementer": "sellemy-ops isolated staging",
+  "canonical_refs": [
+    "https://app.notion.com/p/3dc67ec6a1008196b017ee01e1824bba",
+    "https://app.notion.com/p/3fd67ec6a10081339edef6932aae8d0e"
+  ],
+  "allowed_paths": [
+    "change-contracts/bu002-planning-json-retry-20261221.json",
+    "pipeline/codex_provider.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/growth_runtime.py",
+    "tests/test_planning_json_retry_20261221.py"
+  ],
+  "preserved_rules": [
+    "現行企画モデル・認定済みprovider条件・商品選定基準・独立QAと承認を保持。",
+    "既存Jobと証跡・商品除外・retry履歴維持、手動再実行なし。",
+    "有効な企画不能結果だけ既存のPRODUCT_HOLDへ。技術エラーは既存retry。通常実行で確認。"
+  ],
+  "acceptance_tests": [
+    "tests/test_planning_json_retry_20261221.py"
+  ]
+}

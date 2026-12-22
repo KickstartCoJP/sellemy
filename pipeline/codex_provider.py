@@ -1073,7 +1073,16 @@ def generate_isolated(command: tuple[str, ...], model: str, schema: dict, prompt
             args += ['--ignore-user-config', '--disable', 'plugins']
     args += ['--json', '--skip-git-repo-check', '--sandbox', 'read-only',
              '--model', model, '--config', f'model_reasoning_effort={effort}', '-']
-    completed = _run(args, prompt=task, timeout=timeout, cwd=root, surface_key=surface_key)
+    # The Planner's final response must be constrained at the CLI, not only
+    # requested in prose. Keep other role invocations and provider policy exact.
+    if surface_key == PLANNING_SURFACE and stage == 'planning':
+        with tempfile.TemporaryDirectory(prefix='sellemy-planning-schema-') as directory:
+            schema_path = Path(directory) / 'schema.json'
+            schema_path.write_text(json.dumps(_strict_schema(schema),ensure_ascii=False),encoding='utf-8')
+            args[-1:-1] = ['--output-schema',str(schema_path)]
+            completed = _run(args, prompt=task, timeout=timeout, cwd=root, surface_key=surface_key)
+    else:
+        completed = _run(args, prompt=task, timeout=timeout, cwd=root, surface_key=surface_key)
     if completed.returncode:
         raise CodexProviderError('Isolated Codex execution failed: ' + (completed.stderr or completed.stdout)[-700:])
     final = ''

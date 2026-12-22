@@ -543,7 +543,7 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
         except GroupingBlocked as exc:
             detail = {'reason':str(exc)[:1400], 'candidate_count':len(remaining),
                       'excluded_asins': sorted(exc.rejected_asins), 'shortage':exc.shortage}
-            probes[0].update(grouping_block=detail)
+            probes[0].update(grouping_block=detail, grouping_pool_sha256=digest(remaining))
             exc.viability_probes = probes
             if (fresh is not None and replacement is None and exc.shortage
                     and exc.rejected_asins and attempt < 2):
@@ -1085,6 +1085,7 @@ def commit_fresh_product_selection(slug, *, topic=None, evidence=None, selection
 
 def _reselect_candidate_first(slug, topic, progress, *, cache_only):
     from product_candidate_registry import is_ng
+    from candidate_first import GroupingBlocked
     from discovery_adapters import AmazonSearchUnavailable
     from growth_recovery import defer_provider, provider_unavailable
     if 'commit_pending' in progress:
@@ -1131,6 +1132,23 @@ def _reselect_candidate_first(slug, topic, progress, *, cache_only):
             replace_product_evidence(slug,evidence,selection,preserve_draft=exact_repair,completion_artifacts={
                 'topic.json':final,'product-search-progress.json':
                 {'candidates':pool,'excluded_asins':sorted(excluded),'complete':True}})
+    except GroupingBlocked as exc:
+        # Exact replacement uses a non-fresh pool; the fresh-only hold in
+        # _select_candidate_first_topic does not cover it. Preserve the original
+        # evidence and exclusion, and stop repeating a no-arrangement outcome.
+        state=load_job(slug)
+        if (state.get('source')=='runtime' and state.get('status')=='ACTIVE'
+                and state.get('current_stage')=='WRITER_PENDING'
+                and not state.get('review_id') and not state.get('published_commit')
+                and exact_repair and not cache_only):
+            from growth_recovery import hold_fresh_grouping
+            from comparison_acceptance import digest
+            probe=(getattr(exc,'viability_probes',None) or [{}])[0]
+            detail=probe.get('grouping_block') or {'reason':str(exc),
+                'candidate_count':probe.get('candidate_count'),
+                'shortage':exc.shortage,'excluded_asins':sorted(exc.rejected_asins)}
+            hold_fresh_grouping(slug,detail,probe.get('grouping_pool_sha256') or digest({'prior':prior,'excluded':sorted(excluded)}))
+        raise
     except ProductSelectionError as exc:
         if progress.get('fresh_in_progress'):
             from growth_recovery import discard
