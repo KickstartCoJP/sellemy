@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "746af097036009de7f151fd1209112cbce03d9e185eaf488b2ec0e75bcd2efe2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19762,
+    "member_binding_revision": 4,
+    "output_tokens": 1108,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 339,
+    "reused_product_qa": true,
+    "session_id": "01a29c3b-b00c-7a30-8a67-d76bef8c93ca",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a3023d45ff3d8c0dec922c2b6b616d1d7fa6252bd78a4c0db5413efb047ff8d8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの掲載名が「chamo ヘアアイロンポーチ」と明示し、ヘアアイロン用ポーチとして紹介できる。人気・定番の切り口には提示されたレビュー数111件が対応する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「ReFa HAIR IRON CASE」「made specifically for the ReFa Hair Iron」とあり、対象を特定したケースとして紹介できる。人気・定番の切り口には提示されたレビュー数70件が対応する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hanging_storage",
+            "quote": "Yamazaki 1383 Heat Resistant Hair Iron Pouch, L ... (including strap)"
+          }
+        ],
+        "reason": "掲載名の「Yamazaki 1383 Heat Resistant Hair Iron Pouch, L」と資料中の「including strap」から、ストラップ付きのヘアアイロン用ポーチと確認できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hanging_storage",
+            "quote": "Comes with a strap that is easy to hang"
+          }
+        ],
+        "reason": "掲載資料に「Comes with a strap that is easy to hang」とあり、吊り下げ収納の切り口に合うヘアアイロンケースとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "opens_as_mat",
+            "quote": "When the zipper is fully opened, it instantly becomes a heat-resistant mat."
+          }
+        ],
+        "reason": "掲載資料に「When the zipper is fully opened, it instantly becomes a heat-resistant mat」とあり、広げてマットとして使う切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "opens_as_mat",
+            "quote": "【2WAY仕様：広げれば耐熱マットに】ファスナーがフルオープンになる180度開閉設計を採用。"
+          }
+        ],
+        "reason": "掲載資料に「ファスナーがフルオープンになる180度開閉設計」と「広げれば耐熱マットに」とあり、指定された切り口に合う。p5と似た機能の記載はあるが、同一本体と示す証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもヘアアイロン用ケース・ポーチで、各紹介切り口に2件ずつ適合する。提示された資料に、同一本体の色違い・セット違いなどと断定できる証拠はない。各商品について、掲載情報に裏付けられた簡潔な紹介が可能。記事本文は未提出のため、本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
