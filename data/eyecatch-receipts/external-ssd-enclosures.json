@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "23b045196248a23a1a30a13a8dd40a2c24d5a97e2fd45e5fa20cf7fc2a1447de",
+  "generated_at": "2026-12-22T23:34:42.551239+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "caa0f23a93d4b97d36fc7474a86bfd402bcb6437a50c061a975175906ce3cb85",
+  "member_binding_revision": 193,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "dd7458eb7daa1adeb82cd46a3486c75e5050a0d3ff64964418a464d92d95f209",
+  "public_asset": {
+    "bytes": 113160,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "caa0f23a93d4b97d36fc7474a86bfd402bcb6437a50c061a975175906ce3cb85",
+    "public_sha256": "632eb5932dee25d214420a540771ddc2a682df023e285981fae70f9bd5f7c0ef",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T07-22-51-01a29fd9-a672-7fe2-82e1-1c86970b1bd1.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T23:34:42.552537+00:00",
+  "summary": "Verified 1536×1024 PNG showing an SSD being aligned with an open external enclosure on a home desk.",
+  "thread_id": "01a29fd9-a672-7fe2-82e1-1c86970b1bd1",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 118454,
+    "input_tokens": 125001,
+    "output_tokens": 1026,
+    "reasoning_output_tokens": 72,
+    "total_tokens": 126027,
+    "uncached_input_tokens": 6547
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living desk",
+  "visual_qa": {
+    "image_sha256": "caa0f23a93d4b97d36fc7474a86bfd402bcb6437a50c061a975175906ce3cb85",
+    "model": "gpt-6-sol",
+    "reason": "手がSSDを外付けケースに差し込む場面が自然に描かれており、明らかな指や物体の形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
