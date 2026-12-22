@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e26fc3b92437f5f0bc9312fda2e9db3548210e3f14103402ec08c7e04dfd5dc0",
+  "generated_at": "2026-12-22T01:32:06.583052+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c0c98e086c7bbc86eb62cbade71905e7bfabc9b1033da1d29968d64b01e87a54",
+  "member_binding_revision": 182,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "555595ea3c91349d44e5fc2dfa2f6982152c4f3accd28a63f9a5dc6dec070c5e",
+  "public_asset": {
+    "bytes": 98460,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c0c98e086c7bbc86eb62cbade71905e7bfabc9b1033da1d29968d64b01e87a54",
+    "public_sha256": "a8991d19a0d75819953a5e249944ebe6b9fa52fa38ada9e7c3fe233218f0ee36",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T08-45-44-01a29aff-2beb-71b1-853a-865330504de2.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 58,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T01:32:06.585395+00:00",
+  "summary": "色と仕上がりのサンプルを見ながらジェルネイルを選ぶ場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a29aff-2beb-71b1-853a-865330504de2",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 132814,
+    "input_tokens": 138962,
+    "output_tokens": 897,
+    "reasoning_output_tokens": 74,
+    "total_tokens": 139859,
+    "uncached_input_tokens": 6148
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity color selection editorial",
+  "visual_qa": {
+    "image_sha256": "c0c98e086c7bbc86eb62cbade71905e7bfabc9b1033da1d29968d64b01e87a54",
+    "model": "gpt-6-sol",
+    "reason": "ネイルカラーの見本と塗布場面が写っており、明らかな指や手の異常、物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
