@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3994637889d8b5df72ed04d159a694689d1a1326a2f78c278f5d42d99a8be82b",
+  "generated_at": "2026-12-22T03:32:55.617732+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9d123a36a78e1b241071ee2d3b8bc341ead2ac552c33da358e2302a66a7d5ca2",
+  "member_binding_revision": 183,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6059160a8831d25dada2382fa097a2109cd414a2a42623913b4ffa9e3895512b",
+  "public_asset": {
+    "bytes": 90574,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9d123a36a78e1b241071ee2d3b8bc341ead2ac552c33da358e2302a66a7d5ca2",
+    "public_sha256": "7ca7ce265dfad1daa8edc3dc766c0d6674be367f2eacce1ded23acf72f58489f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T11-34-29-01a29b99-aa9b-7592-a9cd-7790484741c9.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 74,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T03:32:55.619638+00:00",
+  "summary": "Verified 1536x1024 PNG showing a bathroom dispenser being refilled on a shelf.",
+  "thread_id": "01a29b99-aa9b-7592-a9cd-7790484741c9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 108050,
+    "input_tokens": 113823,
+    "output_tokens": 638,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 114461,
+    "uncached_input_tokens": 5773
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom refill lifestyle",
+  "visual_qa": {
+    "image_sha256": "9d123a36a78e1b241071ee2d3b8bc341ead2ac552c33da358e2302a66a7d5ca2",
+    "model": "gpt-6-sol",
+    "reason": "浴室で詰め替え用パウチからディスペンサー容器へ液体を注いでおり、手や容器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
