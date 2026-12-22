@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8d751f0ef76c25d163ae0941d8c72244ccc74a7f07d0e7ec3a498a4b80e23f9f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19698,
+    "member_binding_revision": 4,
+    "output_tokens": 1163,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 172,
+    "reused_product_qa": true,
+    "session_id": "01a29dc6-5c96-7730-b05d-2fbb1a0f0213",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d58afc6a00a129e4fc3e8cc28604a1ffd64f6c31cdefe9920b19767fe30d08b4",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "imaa(アイマ) 今治タオル タオルハンカチ ハンドタオル メンズ ビジネス"
+          }
+        ],
+        "reason": "出典の商品名に「imaa(アイマ) 今治タオル タオルハンカチ」とあり、定番のタオルハンカチとして紹介できる。掲載文中のセット枚数には食い違いがあるため、枚数は確定できない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "[ビジネスマン サポート] ハンカチ ガーゼ織 フランス綾織 パイル織 メンズハンカチ 5枚セット 25cm 綿100％"
+          }
+        ],
+        "reason": "出典の商品名に「ガーゼ織 フランス綾織 パイル織 メンズハンカチ 5枚セット」とあり、p1とは異なる商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_thin",
+            "quote": "[B-PLAID] ハンカチ メンズ 日本製 3枚 5枚 セット 大判サイズ 48×48cm チェック柄 速乾 吸水 薄手 ギフト"
+          }
+        ],
+        "reason": "出典の商品名がB-PLAIDの48×48cmの薄手ハンカチと示しており、「40cm超の薄手ハンカチ」に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_thin",
+            "quote": "[DsHome] ハンカチ メンズ 綿100% 3枚セット 薄手 ポケットでかさばらない 紳士 ビジネス 社会人 通勤 速乾 吸水 42×42cm"
+          }
+        ],
+        "reason": "出典の商品名がDsHomeの42×42cmの薄手ハンカチと示しており、同グループに適合する。p3とはブランドと記載サイズが異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gauze_towel",
+            "quote": "片面ガーゼなのでかさばらず、持ち運びに便利"
+          }
+        ],
+        "reason": "出典の商品名はトップファクトリー今治の「今治いろは」を示し、商品説明に「片面ガーゼ」とあるため、ガーゼを使ったタオルハンカチとして紹介できる。掲載文中のセット枚数には食い違いがある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gauze_towel",
+            "quote": "今治(Imabari) タオル 認定 ガーゼ&パイル ハンドタオル 3色セット フロネージュ タオルハンカチ 日本製 綿100% 25×25cm コンパクト イエロー ピンク グリーン"
+          }
+        ],
+        "reason": "出典の商品名はフロネージュのタオルハンカチを示し、「ガーゼ&パイル」と明記されている。p5とは異なる商品名とブランドで識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のため根拠情報のみを審査。6商品はいずれもハンカチとして識別でき、割り当てられた紹介グループに適合する。異なる商品を選ぶための情報があり、重複や商品種別の不適合を示す根拠はない。セット枚数など掲載情報に食い違いがある箇所は、記事で確定事項として扱わないこと。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
