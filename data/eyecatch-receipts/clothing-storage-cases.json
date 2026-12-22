@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2c98fb938726bbce3a3bd56bb976f8757b2185f4710693c1ac314b2be02e99ec",
+  "generated_at": "2026-12-22T03:18:41.677935+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "45f711b158e4b88954cbb58feb6fb69baed4810cf17e997562d8255cb77df20e",
+  "member_binding_revision": 183,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "08c000107a6100ed47a534722b0f9b93d5f15dd86a25c7d8846acc155af396eb",
+  "public_asset": {
+    "bytes": 131876,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "45f711b158e4b88954cbb58feb6fb69baed4810cf17e997562d8255cb77df20e",
+    "public_sha256": "f4d9bd8af317e54dd7984483706b37b1ab906a3ff36c3cf3cdf4180c44b58a37",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T11-34-29-01a29b99-aa9b-7592-a9cd-7790484741c9.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T03:18:41.679255+00:00",
+  "summary": "Verified 1536x1024 PNG showing clothes being placed in an open drawer, with a fabric storage case nearby.",
+  "thread_id": "01a29b99-aa9b-7592-a9cd-7790484741c9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 73203,
+    "input_tokens": 79086,
+    "output_tokens": 740,
+    "reasoning_output_tokens": 44,
+    "total_tokens": 79826,
+    "uncached_input_tokens": 5883
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home lifestyle",
+  "visual_qa": {
+    "image_sha256": "45f711b158e4b88954cbb58feb6fb69baed4810cf17e997562d8255cb77df20e",
+    "model": "gpt-6-sol",
+    "reason": "衣類収納ケースの引き出しにセーターをしまう場面で、明らかな手足の異常や壊れた形状は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
