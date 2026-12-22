@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e00ba71504fb18d18e8a036530002e5f13571718f36994194afc8655aa890cd1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20466,
+    "member_binding_revision": 4,
+    "output_tokens": 1113,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 218,
+    "reused_product_qa": true,
+    "session_id": "01a29cff-f7ee-7503-bd54-8b9ffcf182aa",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a6bf027efdbeab5c05df2e49f444a618f68b9fd3950b0aa5733e40c69a7aa9ba",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「ワンタッチメッシュエクステ」「取り外し簡単パッチンピンタイプ」とあり、色のアクセントに使うエクステとして紹介できる。出典：https://www.amazon.co.jp/dp/B09DSPBQ1W",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「ゴム付き」「ブレイズエクステ」「三つ編み」とあり、p1のパッチンピン式とは構造が異なる。出典：https://www.amazon.co.jp/dp/B0C2YYX4TM",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wrap_rope",
+            "quote": "カールロープウィッグ お団子ポイントウィッグ エクステ 巻き付け"
+          }
+        ],
+        "reason": "掲載タイトルの「カールロープウィッグ」「エクステ 巻き付け」から、巻き付けるタイプのつけ毛として識別できる。出典：https://www.amazon.co.jp/dp/B076BRBFZX",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wrap_rope",
+            "quote": "ボリュームが欲しい部分に巻きつけて、ピンで留めるだけ。"
+          }
+        ],
+        "reason": "掲載情報に「ロープウィッグ」と「ボリュームが欲しい部分に巻きつけて、ピンで留める」とあり、担当グループに合う。出典：https://www.amazon.co.jp/dp/B0CTCM6NVC",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tied_hair",
+            "quote": "地毛をまとめて、コームとリボンで固定するだけ"
+          }
+        ],
+        "reason": "掲載情報に「ポイントウィッグ」「コーム式」および「地毛をまとめて、コームとリボンで固定」とあり、結んだ髪に取り付ける用途に合う。出典：https://www.amazon.co.jp/dp/B0CR3VDFHR",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tied_hair",
+            "quote": "ゴムで簡単に装着できるエクステ4本セット"
+          }
+        ],
+        "reason": "掲載情報に「ゴム付き」のエクステと「ゴムで簡単に装着できるエクステ4本セット」とあり、結んだ髪に取り付ける選択肢として紹介できる。出典：https://www.amazon.co.jp/dp/B0GQGHFTQH",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもヘアエクステ・つけ毛として識別でき、担当する紹介グループに適合する。p1はパッチンピン式、p2はゴム付きの三つ編み、p3・p4はロープウィッグ、p5はコーム式、p6はゴム付きの毛束で、それぞれ紹介に使える事実がある。p1とp2は同じブランドだが、掲載情報に異なる構造が明記されており、同一商品の色・包装違いを示す証拠はない。記事本文がないため、文章と記事内の主張は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
