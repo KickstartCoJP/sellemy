@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "06993363c37f9d4a555eb509cdfed64cf185c1cb7d66b4607418183667abd7d4",
+  "generated_at": "2026-12-22T04:34:37.056351+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d7ce12e46370947e4ab4913dcda9d92d87eb74e481b07474eb7486d63fd9ca0d",
+  "member_binding_revision": 183,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "bb902c14c6be2729e65c803c1430058311c4e8bad8f40f66aca4ae54b6aa76f3",
+  "public_asset": {
+    "bytes": 113316,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d7ce12e46370947e4ab4913dcda9d92d87eb74e481b07474eb7486d63fd9ca0d",
+    "public_sha256": "39635982d9f6b57a637a6a46c3c612107c6e53e86fe054a10d3ed5584b22cf69",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T11-34-29-01a29b99-aa9b-7592-a9cd-7790484741c9.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T04:34:37.058316+00:00",
+  "summary": "Verified 1536x1024 PNG showing a caregiver checking a baby bottle against a countertop warmer beside a power outlet.",
+  "thread_id": "01a29b99-aa9b-7592-a9cd-7790484741c9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 125396,
+    "input_tokens": 131252,
+    "output_tokens": 714,
+    "reasoning_output_tokens": 28,
+    "total_tokens": 131966,
+    "uncached_input_tokens": 5856
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home preparation editorial",
+  "visual_qa": {
+    "image_sha256": "d7ce12e46370947e4ab4913dcda9d92d87eb74e481b07474eb7486d63fd9ca0d",
+    "model": "gpt-6-sol",
+    "reason": "哺乳瓶をウォーマーに入れる場面が写っており、手や製品に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
