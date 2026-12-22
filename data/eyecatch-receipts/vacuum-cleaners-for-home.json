@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "fe41a383816d1f1342d81a84cc955958d7fd719a87f706c602906a782948d9b4",
+  "generated_at": "2026-12-22T10:39:07.862664+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "28ee3e3e4e7336fda73fdac652d6201d78588e9c7c588da5c7d5afaba11e4684",
+  "member_binding_revision": 190,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3eb0b3af317bdde2d6dce2f21eca30bd9fc49069bc5d28a0fc6291af8b7dd4b0",
+  "public_asset": {
+    "bytes": 163058,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "28ee3e3e4e7336fda73fdac652d6201d78588e9c7c588da5c7d5afaba11e4684",
+    "public_sha256": "d2a8a84d7146576357133615a3f4b9c2f4b1e2183cc8566d22f27f5c8ccba2ce",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 75.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T19-16-48-01a29d40-f0c2-7c62-9904-296355698796.jsonl",
+      "used_percent": 25.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 75.0,
+    "roll": 61,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T10:39:07.864107+00:00",
+  "summary": "A canister vacuum’s floor head reaches beside a sofa in a lived-in room. Verified PNG, 1536×1024.",
+  "thread_id": "01a29d40-f0c2-7c62-9904-296355698796",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 85179,
+    "input_tokens": 91291,
+    "output_tokens": 664,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 91955,
+    "uncached_input_tokens": 6112
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home cleaning scene",
+  "visual_qa": {
+    "image_sha256": "28ee3e3e4e7336fda73fdac652d6201d78588e9c7c588da5c7d5afaba11e4684",
+    "model": "gpt-6-sol",
+    "reason": "キャニスター掃除機で床を掃除する場面が写っており、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
