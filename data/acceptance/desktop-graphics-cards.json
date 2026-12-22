@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ef5c85ea0cb1ef4eef9136cfce01df82c3b36cea6ee06359164294e366b5a066",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 18688,
+    "input_tokens": 18882,
+    "member_binding_revision": 4,
+    "output_tokens": 937,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 188,
+    "reused_product_qa": true,
+    "session_id": "01a29c21-1324-7921-aff7-1a2d05edc551",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e8c04d70bec5846f180c3a387fb6ff7b23e1a37f164320a09025897f5f362f95",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メーカー資料はGF-GT710-E1GB/HSを「ファンレス/ロープロファイル非対応 | 2スロット占有 | 1 GB」と示す。定番グループで個別に紹介できる。掲載情報のロープロファイル対応表記は採用しない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載情報はMSI GeForce RTX 3060 VENTUS 2X 12G OCと12GBメモリを示す。定番グループの独立した製品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_profile",
+            "quote": "GT 710 2GD3H LP | Low Profile Design"
+          }
+        ],
+        "reason": "メーカー資料はGT 710 2GD3H LPについて「Low Profile Design」と明記する。p1とはブランド・型番・メモリ容量が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_profile",
+            "quote": "GT 1030 2GD4 LP OC | 2GB DDR4 | Low Profile Bracket x 1"
+          }
+        ],
+        "reason": "メーカー資料はGT 1030 2GD4 LP OCについてロープロファイル用ブラケットを示す。p3とはGPUと型番が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "memory_12gb_plus",
+            "quote": "Capacity 16 GB"
+          }
+        ],
+        "reason": "確認済み掲載情報はASRock Challenger RX 9060XT 16GOを識別し、容量を16 GBと記す。12GB以上のグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "memory_12gb_plus",
+            "quote": "With 12GB of GDDR7 memory and 192-bit memory interface"
+          }
+        ],
+        "reason": "確認済み掲載情報はMSI GeForce RTX 5070 12G VENTUS 2X OCを識別し、12GBのGDDR7メモリを明記する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は型番・製品系列から区別でき、いずれもデスクトップ向けグラフィックボードとして担当グループに適合する。各商品の紹介に使える事実もある。p1のロープロファイル対応については掲載情報とメーカー情報が食い違うため、メーカー情報に従い対応品として紹介しない。記事本文がないため記事固有の項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
