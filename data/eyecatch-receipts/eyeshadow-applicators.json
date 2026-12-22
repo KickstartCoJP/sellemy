@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "478d302ec61d89c94c7b710672cb5cbed7303fd6c360d9924b8b792ba973b1bd",
+  "generated_at": "2026-12-22T08:54:02.799313+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a15d9100d338d20cc0c1d7cb6e5f6ddf3278ed95448bc3df2af90964154ea07b",
+  "member_binding_revision": 185,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a1dfb0a602ae7a1575dd46970f2145dc4d164d10591b6243b05f3dffd118a1df",
+  "public_asset": {
+    "bytes": 124638,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a15d9100d338d20cc0c1d7cb6e5f6ddf3278ed95448bc3df2af90964154ea07b",
+    "public_sha256": "97da0743a26c64779acf83e117da6ed15f3ae75488b164ff435561b75d48ba44",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T16-35-03-01a29cac-d933-7882-839f-149a1e2bd445.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 20,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T08:54:02.800803+00:00",
+  "summary": "An editorial vanity scene shows a double-ended eyeshadow applicator touching a palette. Verified PNG, 1536x1024.",
+  "thread_id": "01a29cac-d933-7882-839f-149a1e2bd445",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 226301,
+    "input_tokens": 232551,
+    "output_tokens": 957,
+    "reasoning_output_tokens": 115,
+    "total_tokens": 233508,
+    "uncached_input_tokens": 6250
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty_vanity_lifestyle",
+  "visual_qa": {
+    "image_sha256": "a15d9100d338d20cc0c1d7cb6e5f6ddf3278ed95448bc3df2af90964154ea07b",
+    "model": "gpt-6-sol",
+    "reason": "手でアイシャドウチップを持ち、パレットの色に触れている。明らかな手指の異常や物体の破綻は見られず、記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
