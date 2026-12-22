@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "23b045196248a23a1a30a13a8dd40a2c24d5a97e2fd45e5fa20cf7fc2a1447de",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24137,
+    "member_binding_revision": 4,
+    "output_tokens": 1174,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 184,
+    "reused_product_qa": true,
+    "session_id": "01a2a00a-989b-7633-aed3-bf17ca0bc166",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "dd7458eb7daa1adeb82cd46a3486c75e5050a0d3ff64964418a464d92d95f209",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "UGREEN 2.5 インチ HDD/SSD ケース 5Gbps 6TB容量 USB3.0 SATA3.0 高速ハードディスクケース"
+          }
+        ],
+        "reason": "掲載文はUGREENの2.5インチSATA HDD/SSD用ケースと識別できる。USB 3.0接続の定番候補として紹介でき、レビュー件数も提示されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "UGREEN 2.5インチ HDD ケース hdd/ssd ハードデスクケース SATA 3.0 USB3.1 Gen 2 Type-C接続規格 UASP対応"
+          }
+        ],
+        "reason": "掲載文はUGREENの2.5インチHDD/SSD用ケースと識別できる。p1と異なりUSB 3.1 Gen 2・Type-C接続と記され、定番候補として個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "m2_nvme_only",
+            "quote": "NGFF SATAのB-KeyとM&B-Key M.2 SSD、M.2 PCIe AHCI SSD、MSATA SSDには非対応。"
+          }
+        ],
+        "reason": "掲載文はUGREENのM.2 NVMe/PCIe用ケースと識別できる。M.2 SATAには非対応と明記され、NVMe専用グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "m2_nvme_only",
+            "quote": "【NVME/PCIE専用 SSD 外付けケース】このM.2 SSD 外付けケースは高性能チップを搭載され、8TBまで容量のM.2 NVME 2230/2242/2260/2280 のSSDに対応。"
+          }
+        ],
+        "reason": "掲載文はUGREENのM.2 NVMe/PCIe専用ケースと識別できる。ロック付き引き出し式と記され、p3とは別の候補として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "m2_nvme_sata",
+            "quote": "【NVME&SATA両対応 M.2 外付けケース】このM.2 SSD 外付けケースは4TB容量のM.2 SSD のNVME＆SATA２つのタイプに対応できます。"
+          }
+        ],
+        "reason": "掲載文はORICOのM.2 SSD用ケースと識別できる。NVMeとSATAの両対応が明記され、担当グループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "m2_nvme_sata",
+            "quote": "【NVME&SATA両対応 M.2 外付けケース】このM.2 SSD 外付けケースは8TB容量のM.2 SSD のNVME＆SATA２つのタイプに対応できます。"
+          }
+        ],
+        "reason": "掲載文はUGREENのM.2 SSD用ケースと識別できる。NVMeとSATAの両対応が明記され、担当グループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもSSDを外付けで使うためのケースで、各掲載文に担当グループへの適合を示す情報がある。p1とp2は接続規格、p3とp4は筐体寸法・装着方式、p4とp6は対応するSSDの種類に記載上の違いがあり、色や販売形態だけを変えた同一商品の証拠はない。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
