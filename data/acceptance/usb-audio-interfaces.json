@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "aa81b8fbaee2d95fc416d01871a2b0f748c0bf9d8010387ece31a5965623c22f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19625,
+    "member_binding_revision": 4,
+    "output_tokens": 1096,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 168,
+    "reused_product_qa": true,
+    "session_id": "01a29c9e-ae01-7a11-85fd-7abc22befc23",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9ddd58d49b7200cdf36a486f0e7b8ca1af8925d883d72a595c8bdb454e33d695",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "BEHRINGER ベリンガー USBオーディオインターフェイス UM2"
+          }
+        ],
+        "reason": "掲載タイトルでUM2と識別でき、商品情報に「2入力 2出力 USBオーディオインターフェース」とある。評価4.1、レビュー17663件という提示データも定番品を探す切り口に使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "M-AUDIO M-Track Solo USB オーディオインターフェース"
+          }
+        ],
+        "reason": "掲載タイトルでM-Track Soloと識別でき、商品情報に録音用のコンボ入力とLine/インストゥルメント入力の記載がある。評価4.0、レビュー7857件という提示データも定番品を探す切り口に使える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "external_audio_recording",
+            "quote": "録音や再生のためにお使いのコンピュータとあなたの楽器屋ミキサーをシンプルに接続します"
+          }
+        ],
+        "reason": "掲載タイトルでUCA202と識別できる。商品情報は、楽器やミキサーをコンピュータにつないで録音・再生する用途を明示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "external_audio_recording",
+            "quote": "アナログレコードやアナログテープの音源を簡単な USB 接続でコンピュータにアーカイブ"
+          },
+          {
+            "axis_id": "external_audio_recording",
+            "quote": "ラインイン入力はフォノ入力に切替可能。ターンテーブルを直結できます"
+          }
+        ],
+        "reason": "掲載タイトルでUFO202と識別できる。商品情報はレコードやテープの音源をコンピュータに取り込む用途を明示し、p3とは異なるモデル・機能を示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_microphone_recording",
+            "quote": "最大69dBの​ゲインを​持つ低ノイズの​マイクプリアンプを​2基搭載。"
+          },
+          {
+            "axis_id": "two_microphone_recording",
+            "quote": "マイク／ギター／キーボードをつなげる入力が2系統。"
+          }
+        ],
+        "reason": "掲載タイトルでScarlett 2i2 第4世代と識別できる。商品情報にマイクプリアンプ2基と入力2系統の記載があり、マイク2本を使う録音の紹介に足る。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_microphone_recording",
+            "quote": "マイク入力:2 (D-PRE)、アナログ入力:2 Combo"
+          }
+        ],
+        "reason": "掲載タイトルでUR22mkIIと識別できる。商品情報にマイク入力2系統が明記され、担当する録音用途に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルと商品情報からそれぞれ識別でき、担当する紹介切り口にも合う。p3のUCA202とp4のUFO202は別モデルで、p4には「ラインイン入力はフォノ入力に切替可能」と記載されている。記事本文がないため、本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
