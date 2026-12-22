@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c24247a0c2551097b10fa22bc73a21cac2ad41328ec9c45d854c39f52be40988",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23978,
+    "member_binding_revision": 4,
+    "output_tokens": 1386,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 355,
+    "reused_product_qa": true,
+    "session_id": "01a29c85-ee9f-7ed1-95dc-c66209b73458",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "07c03a635dfde2d415af1fa4506f6008c13098733fdf87708c493923c96b5767",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Chamequinho G5イヤホン型 AI翻訳機／4.9 5つ星のうち4.9／(543)"
+          }
+        ],
+        "reason": "掲載タイトルが「Chamequinho G5イヤホン型 AI翻訳機」と示し、掲載情報に評価4.9・543件のレビューがある。翻訳イヤホンとして「人気・定番」の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "製品型番 ‎W4 Pro／翻訳機 - 2位／(212)"
+          }
+        ],
+        "reason": "掲載タイトルと製品型番欄がTimekettle W4 Proを示す。掲載情報に翻訳機カテゴリ2位、212件のレビューがあり、「人気・定番」の切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "phone_translation",
+            "quote": "MUMEOMU Z16は、翻訳機能だけでなく、AIを活用した多彩な機能で、あなたのコミュニケーションや情報処理をサポートします。"
+          },
+          {
+            "axis_id": "phone_translation",
+            "quote": "主な搭載機能：オンライン翻訳、オフライン翻訳、カメラ翻訳、録音翻訳、リアルタイム翻訳、グループ翻訳、電話翻訳、入力翻訳"
+          }
+        ],
+        "reason": "掲載情報がMUMEOMU Z16を携帯翻訳機と示し、搭載機能として電話翻訳を明記している。電話越しの会話という切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "phone_translation",
+            "quote": "AUTOOSE Z9は、150カ国の言語に対応したオンライン翻訳機能を備えています。"
+          },
+          {
+            "axis_id": "phone_translation",
+            "quote": "主な搭載機能：オンライン翻訳、オフライン翻訳、カメラ翻訳、録音翻訳、リアルタイム翻訳、グループ翻訳、電話翻訳、入力翻訳"
+          }
+        ],
+        "reason": "掲載情報がAUTOOSE Z9を携帯翻訳機と示し、搭載機能として電話翻訳を明記している。電話越しの会話という切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "camera_translation",
+            "quote": "【カメラ翻訳】内蔵カメラで簡単撮影！写真の文字を自動で翻訳します。"
+          }
+        ],
+        "reason": "掲載情報がAUTOOSE Z2を携帯翻訳機と示し、内蔵カメラで撮影した文字の翻訳を説明している。「現地の文字も撮って翻訳する」に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "camera_translation",
+            "quote": "【カメラ翻訳】内蔵カメラで簡単撮影！写真の文字を自動で翻訳します。"
+          }
+        ],
+        "reason": "掲載タイトルは携帯翻訳機のカメラ翻訳を示し、説明文も内蔵カメラによる文字の翻訳を明記している。型番は説明文の「Z8」とサイズ欄の「Z6S」が食い違うため未確認として扱う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6件はいずれも携帯翻訳機または翻訳イヤホンで、割り当てられた紹介切り口に沿って紹介できる。掲載情報上、同一商品の色・数量・包装だけの違いと確認できる組み合わせはない。p6の説明文には型番の食い違いがあるため、記事で型番を断定する根拠には使えない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
