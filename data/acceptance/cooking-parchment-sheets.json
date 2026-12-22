@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b94169d6987609ab798324ea6f8aa9873f29ba5d76b47e54dbb5120888194cb6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18889,
+    "member_binding_revision": 4,
+    "output_tokens": 1046,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 197,
+    "reused_product_qa": true,
+    "session_id": "01a29f4c-c13d-74d0-82c1-92dbd0be78dc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a5df0937432f4d80f41517cd618e4377b6bdedba4419c7aabedef31ae83781e3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "アルファミック オーブンペーパー 30cm×50m 漂泊"
+          }
+        ],
+        "reason": "掲載情報でアルファミックの30cm×50mのロール型オーブンペーパーと識別できる。調理用シートの定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "アルテム クッキングシート フライパン20cm～用 丸型 50枚入"
+          }
+        ],
+        "reason": "掲載情報でアルテムの20cm以上のフライパンに対応する丸型シートと識別できる。p1とは形状と主な用途が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "roll_sheets",
+            "quote": "サイズ:幅30cm×長さ30m"
+          }
+        ],
+        "reason": "掲載情報で幅30cm、長さ30mのロール2本セットと識別でき、普段の調理向けロールシートの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "roll_sheets",
+            "quote": "本体サイズ：幅30cm×長さ10m"
+          }
+        ],
+        "reason": "掲載情報で宇部フィルムの幅30cm、長さ10mのロールシートと識別できる。p3とはブランドと1本あたりの長さが異なり、同一商品の包装違いとする根拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "steamer_sheets",
+            "quote": "せいろ シート 100枚入り 蒸籠シート 円形 使い捨て 料理用クッキングシー ト 中華セイロ用調理用紙 蒸し器 セイロ用紙 (直径18cm)"
+          }
+        ],
+        "reason": "掲載情報で直径18cmの円形せいろ用使い捨てシートと識別できる。性能をうたう宣伝文句に頼らず紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "steamer_sheets",
+            "quote": "無印良品 蒸篭用 クッキングシート 30枚入り/約22×22cm 84376542"
+          }
+        ],
+        "reason": "掲載情報で無印良品の約22×22cmの蒸篭用シートと識別できる。p5とはブランドと形状が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも調理用シートとして識別でき、各紹介切り口に2商品ずつ適合する。ロール、フライパン用の丸型、せいろ用のシートには用途や形状の違いがあり、同一商品の色・包装違いと示す根拠はない。各商品の形状や寸法など、簡潔な紹介に使える事実がある。記事本文は未提出のため、記事に関する項目は判定していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
