@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "59b6711a5f93e4772bdc8cb6a14fba8d1613106ba3ea82cbb1882a5a5cc77165",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 23552,
+    "input_tokens": 23674,
+    "member_binding_revision": 4,
+    "output_tokens": 1302,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 295,
+    "reused_product_qa": true,
+    "session_id": "01a29cf2-c105-7d23-ac66-8ba7340dc6b2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d00e046411676ee020409e10a8a43e9e8cf69fb937f8fb7c34bfbcc7c9c53ccf",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "4つの照明モード"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0B42R2GKP）の「4つの照明モード」「Type-C充電式」から、定番グループで紹介できる充電式懐中電灯と判断できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "5つの点灯モード"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0C3VZ57NY）の「5つの点灯モード」とメーカー情報の「K9137: USB-C Rechargeable & Power Indicator; 5 Lighting Modes.」から、紹介に必要な商品識別と機能が確認できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact",
+            "quote": "C3: length 4.78 in and weight 4.34 oz (約121 mm・約123 g)."
+          }
+        ],
+        "reason": "WUBEN C3は充電式懐中電灯。メーカー情報（https://www.wubenlight.com/products/wuben-c3-1200-lumens-flashlight-for-everyday-carry）の「length 4.78 in and weight 4.34 oz」が小型グループでの紹介を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact",
+            "quote": "G5: Size 3.7cm × 1.5cm × 6.2cm, weighs 52g."
+          }
+        ],
+        "reason": "WUBEN G5はC3と型番が異なる充電式ライト。メーカー情報（https://www.wubenlight.com/products/wuben-g5-400-lumens-edc-compact-flashlight）の寸法・重量から小型グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_indicator",
+            "quote": "4つの表示ランプにより、充電レベル（100%、75%、50%、25%）をひと目で確認できます。"
+          }
+        ],
+        "reason": "REHKITTZの充電式懐中電灯。Amazon掲載情報（https://www.amazon.co.jp/dp/B0D2Y13CQV）の「4つの表示ランプにより、充電レベル（100%、75%、50%、25%）をひと目で確認できます」が残量表示グループへの所属を支える。明るさの数値は掲載情報内で一致しないため、紹介の根拠に使わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_indicator",
+            "quote": "本体には見やすいLEDデジタル残量表示を搭載"
+          }
+        ],
+        "reason": "Syncoraの充電式懐中電灯。Amazon掲載情報（https://www.amazon.co.jp/dp/B0HNRXTPBJ）の「LEDデジタル残量表示を搭載」が残量表示グループへの所属を支える。照射性能や耐久性の宣伝文句を実証済みの性能として扱う必要はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも充電式の手持ちライトで、各2件が指定された紹介グループに合う。p1とp2は同じBlukar製で外観上の同一性は未確認だが、掲載情報には「4つの照明モード」と「5つの点灯モード」という機能差があり、同一本体の色・包装違いと示す根拠はない。各商品の紹介に使える事実も確認できる。記事未提出のため記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
