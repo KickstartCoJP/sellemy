@@ -176,3 +176,30 @@ def test_dec22_normal_planner_refills_rejected_sink_net_without_creating_it(monk
     assert "sink-drain-nets" in calls[1]["excluded_slugs"]
     assert "排水口用水切りネット" in calls[1]["rejected_themes"]
     assert not list(planning_sources.parent.glob("*/state.json"))
+
+
+@pytest.mark.parametrize('new_theme,old_theme,query', [
+    ('化粧用スパチュラ','メイク用スパチュラ','化粧品を容器から取り分ける'),
+    ('クレンジングシート','メイク落としシート','クレンジングシートを選びたい'),
+    ('ポータブルUSB DACアンプ','USB-C接続のポータブルDACアンプ','有線イヤホンで聴く'),
+    ('USBマイク','パソコン用USBマイク','パソコンで使うUSBマイクを選びたい'),
+])
+def test_recent_confirmed_intents_refill_before_product_search(planning_sources,monkeypatch,new_theme,old_theme,query):
+    planning_sources.write_text(json.dumps([topic('existing-article',old_theme)],ensure_ascii=False))
+    batches=iter([[{**topic('new-duplicate',new_theme),'query':query}],[topic('next-novel','異なる商品')]])
+    monkeypatch.setattr(pr,'discover_candidates',lambda **kwargs:next(batches))
+    assert rs._plan(provided=None,exclude=[])['candidate_slugs']==['next-novel']
+
+
+@pytest.mark.parametrize('theme,query', [
+    ('USBマイク','スマートフォンで使うUSBマイク'),
+    ('USBマイク','PCとスマートフォンに使うUSBマイク'),
+    ('洗濯用漂白剤','酸素系と塩素系の使い分け'),
+    ('Lightning接続のポータブルDACアンプ','Lightningでつなぐ'),
+    ('フェイスシートマスク','保湿用のシートマスク'),
+    ('ネイル用スパチュラ','ネイルジェルを混ぜる'),
+])
+def test_recent_guard_does_not_block_other_purchase_use(planning_sources,theme,query):
+    planning_sources.write_text(json.dumps([topic('existing-'+str(i),t) for i,t in enumerate(
+        ['パソコン用USBマイク','洗濯用酸素系漂白剤','ポータブルUSB DACアンプ','メイク落としシート','メイク用スパチュラ'])],ensure_ascii=False))
+    assert pr.rank_candidates([{**topic('distinct-topic',theme),'query':query}],FEEDBACK)

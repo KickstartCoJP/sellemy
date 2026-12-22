@@ -171,3 +171,43 @@ def test_scheduled_slot_prioritizes_existing_repair_before_new_planning():
     assert out['status']=='awaiting_chatgpt_final_review'
     assert out['recovery_slug']=='existing'
     assert 'planning' not in called and 'fresh_create' not in called
+
+
+@pytest.mark.parametrize('second', ['accepted','shortage','provider','no_novel','repeated'])
+def test_production_replaces_only_one_exact_shortage_in_same_slot(second):
+    calls=[]
+    def role(name,slug='',**kwargs):
+        req=kwargs.get('request',{})
+        calls.append((name,slug,req))
+        if name=='planning':
+            if req['exclude']:
+                assert req['exclude']==['first-shortage']
+                if second=='no_novel':
+                    raise RoleStageFailure('no fresh intent',details={'error_type':'NoFreshTheme'})
+                nxt='first-shortage' if second=='repeated' else 'second-topic'
+            else:
+                nxt='first-shortage'
+            return {'candidates':[{'slug':nxt}],'provider':{}}
+        if name=='fresh_create':
+            nxt=req['candidates'][0]['slug']
+            if nxt=='first-shortage' or second=='shortage':
+                return {'slug':nxt,'slot_candidate_shortage':True,
+                        'viability_probes':[{'slug':nxt,'grouping_block':{'shortage':True}}]}
+            if second=='provider':
+                return {'slug':nxt,'deferred':True}
+            return {'slug':nxt}
+        if name=='inspect':
+            assert slug=='second-topic'
+            return {'action':'coo_review'}
+        return _base(name,slug,**kwargs)
+    with patch.object(runtime,'execute_role',side_effect=role), \
+         patch.object(runtime,'load_job',return_value={'status':'ACTIVE','current_stage':'COO_REVIEW_PENDING'}):
+        out=runtime.run(publish=True,scheduled=True,lane='production',report_path=None)
+    launches=[r for op,_,r in calls if op=='fresh_create']
+    assert len(launches)==(1 if second in ('no_novel','repeated') else 2)
+    assert {r['admission']['receipt']['admission_id'] for r in launches}=={'today::09:00'}
+    assert sum(op=='scheduler' and r.get('operation')=='admit_scheduled' for op,_,r in calls)==1
+    assert [slug for op,slug,_ in calls if op=='planning_commit']==(['second-topic'] if second=='accepted' else [])
+    assert sum(op=='scheduler' and r.get('operation')=='reschedule_after_failure' for op,_,r in calls)==int(second in ('shortage','no_novel','repeated'))
+    if second=='provider': assert out['status']=='provider_deferred'
+    assert out['same_slot_rejected_candidate']=='first-shortage'

@@ -231,37 +231,61 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
             result['recovered_legacy_failed'] = []
 
         def create_fresh() -> str:
-            # One execution owns exactly one chosen theme; a rejection ends this run.
-            planned = execute_role('planning', request={
-                'planning_candidates': planning_candidates, 'exclude': []})
-            try:
-                created = execute_role('fresh_create', cache_only=cache_only,
-                    request={'candidates': planned['candidates'],
-                             'provider': planned.get('provider'),
-                             'admission': result.get('controller_decision') if scheduled else None})
-            except RoleStageFailure as exc:
-                probes = exc.details.get('viability_probes') or []
-                result.setdefault('viability_probes', []).extend(probes)
-                if not probes:
-                    # A Role error is not permission to reject a topic.
+            # One claimed slot can try one replacement only after an exact
+            # content shortage. A provider/search failure never opens it again.
+            decision=result.get('controller_decision') or {}
+            can_refill=(publish and scheduled and not cache_only and lane=='production'
+                        and decision.get('allowed') and planning_candidates is None)
+            exclude=[]
+            for attempt in range(2 if can_refill else 1):
+                try:
+                    planned=execute_role('planning', request={
+                        'planning_candidates':planning_candidates, 'exclude':exclude})
+                except RoleStageFailure as exc:
+                    if exclude and exc.details.get('error_type')=='NoFreshTheme':
+                        result['status']='product_research_hold'
+                        return ''
                     raise
-                qa = execute_role('product_qa_disposition', request={'viability_probes': probes})
-                result['product_qa_disposition'] = qa
-                if qa['decision'] == 'BLOCKED':
-                    result['status'] = 'qa_rejected_topic'
-                elif qa['decision'] == 'HOLD':
-                    result['status'] = 'product_research_hold'
-                else:
-                    raise GrowthRuntimeError('unexpected product QA decision')
-                return ''
-            result.update({key: value for key, value in created.items() if key != 'slug'})
-            if created.get('deferred'):
-                result['status']='provider_deferred'
-                return ''
-            execute_role('planning_commit', created['slug'], request={
-                'provider': planned.get('provider'),
-                'admission': result.get('controller_decision') if scheduled else None})
-            return created['slug']
+                if exclude and (not planned['candidates'] or planned['candidates'][0].get('slug') in exclude):
+                    result['status']='product_research_hold'
+                    return ''
+                try:
+                    created = execute_role('fresh_create', cache_only=cache_only,
+                        request={'candidates': planned['candidates'],
+                                 'provider': planned.get('provider'),
+                                 'admission': result.get('controller_decision') if scheduled else None})
+                except RoleStageFailure as exc:
+                    probes = exc.details.get('viability_probes') or []
+                    result.setdefault('viability_probes', []).extend(probes)
+                    if not probes:
+                        # A Role error is not permission to reject a topic.
+                        raise
+                    qa = execute_role('product_qa_disposition', request={'viability_probes': probes})
+                    result['product_qa_disposition'] = qa
+                    if qa['decision'] == 'BLOCKED':
+                        result['status'] = 'qa_rejected_topic'
+                    elif qa['decision'] == 'HOLD':
+                        result['status'] = 'product_research_hold'
+                    else:
+                        raise GrowthRuntimeError('unexpected product QA decision')
+                    return ''
+                if created.get('slot_candidate_shortage') is True:
+                    result.setdefault('viability_probes', []).extend(created.get('viability_probes') or [])
+                    slug=created.get('slug')
+                    if can_refill and attempt==0 and slug and planned['candidates'][0].get('slug')==slug:
+                        exclude=[slug]
+                        result['same_slot_rejected_candidate']=slug
+                        continue
+                    result['status']='product_research_hold'
+                    return ''
+                result.update({key: value for key, value in created.items() if key != 'slug'})
+                if created.get('deferred'):
+                    result['status']='provider_deferred'
+                    return ''
+                execute_role('planning_commit', created['slug'], request={
+                    'provider': planned.get('provider'),
+                    'admission': result.get('controller_decision') if scheduled else None})
+                return created['slug']
 
         # One legacy product hold is rechecked per normal recovery cycle.
         # Scheduled production slots prioritize their own admitted job.
@@ -315,8 +339,7 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
             if not slug and result.get('status') == 'provider_deferred':
                 return result
             if not slug and result.get('status') in {'qa_rejected_topic', 'product_research_hold'}:
-                # A failed single-topic launch ends here. A subsequent launch
-                # is admitted by the existing scheduler, never in this process.
+                # If no same-slot candidate passed, compensate using the scheduler.
                 decision = result.get('controller_decision') or {}
                 if publish and scheduled and decision.get('allowed'):
                     result['recovery_schedule'] = execute_role('scheduler', request={
