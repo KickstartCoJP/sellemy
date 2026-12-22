@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0ab8d1f2f246c803e72d1b028a152fe0cfa7d7fe4df3040ed80ef1326194fa68",
+  "generated_at": "2026-12-22T02:41:12.486185+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2d1c28aee381782dde9f44c744a57d66b31e6612d477943baa46c30cb92f6168",
+  "member_binding_revision": 183,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1731ecb2624ca51da45a6dff07c8b260c7923ccd708306a3233630de7d3f2cbf",
+  "public_asset": {
+    "bytes": 141008,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2d1c28aee381782dde9f44c744a57d66b31e6612d477943baa46c30cb92f6168",
+    "public_sha256": "8e84df1e47bf3ac7b5d423e6ec9c785a87292caacd2a4a4ebdfe14e7aac2c54e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 79.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T11-34-29-01a29b99-aa9b-7592-a9cd-7790484741c9.jsonl",
+      "used_percent": 21.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 79.0,
+    "roll": 72,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T02:41:12.487794+00:00",
+  "summary": "1536x1024 PNG showing a smartphone, wired earbuds, and an adapter in a calm desk scene.",
+  "thread_id": "01a29b99-aa9b-7592-a9cd-7790484741c9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 55200,
+    "input_tokens": 61226,
+    "output_tokens": 675,
+    "reasoning_output_tokens": 77,
+    "total_tokens": 61901,
+    "uncached_input_tokens": 6026
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "2d1c28aee381782dde9f44c744a57d66b31e6612d477943baa46c30cb92f6168",
+    "model": "gpt-6-sol",
+    "reason": "スマートフォンに変換アダプターが接続され、イヤホンのプラグを差し込もうとしている場面。手指や物の形に明らかな破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
