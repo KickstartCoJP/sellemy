@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "fa2746d5bb7c5c87e06d6d95088bfd353e17767f3e955e98c92434529b0ad937",
+  "generated_at": "2026-12-22T11:20:20.817373+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2397ba419114f3575e5ffddee468cd3af58ec9682d42e204fdc8756c8edab2e6",
+  "member_binding_revision": 190,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ec5d4c911f2bce5f18fe4dddf9ca40366c7510d32419c49b1e02c43ea712ce28",
+  "public_asset": {
+    "bytes": 143626,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2397ba419114f3575e5ffddee468cd3af58ec9682d42e204fdc8756c8edab2e6",
+    "public_sha256": "53fa6826cd3b0a6b6d98efd3285109d169a2ec8da38c3e2dc18d71d07845f99f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 74.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/22/rollout-2026-12-22T19-16-48-01a29d40-f0c2-7c62-9904-296355698796.jsonl",
+      "used_percent": 26.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 74.0,
+    "roll": 18,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-22T11:20:20.818672+00:00",
+  "summary": "Hands open a dishwashing glove cuff beside a kitchen sink, showing its inner surface before use. Verified PNG, 1536×1024.",
+  "thread_id": "01a29d40-f0c2-7c62-9904-296355698796",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 158353,
+    "input_tokens": 164523,
+    "output_tokens": 718,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 165241,
+    "uncached_input_tokens": 6170
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen preparation scene",
+  "visual_qa": {
+    "image_sha256": "2397ba419114f3575e5ffddee468cd3af58ec9682d42e204fdc8756c8edab2e6",
+    "model": "gpt-6-sol",
+    "reason": "食器洗い用手袋を手に取った場面で、手指や手袋に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

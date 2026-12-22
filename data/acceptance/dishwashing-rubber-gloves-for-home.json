@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fa2746d5bb7c5c87e06d6d95088bfd353e17767f3e955e98c92434529b0ad937",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18057,
+    "member_binding_revision": 4,
+    "output_tokens": 1114,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 170,
+    "reused_product_qa": true,
+    "session_id": "01a29d78-4b18-7213-9ad4-c33ff44d30f7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ec5d4c911f2bce5f18fe4dddf9ca40366c7510d32419c49b1e02c43ea712ce28",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "塩化ビニル、裏に植毛なし、内面はポリマーコート加工。"
+          }
+        ],
+        "reason": "KN-4の炊事手袋として識別できる。小売店資料に「塩化ビニル、裏に植毛なし、内面はポリマーコート加工」とあり、割り当てられたグループに合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "裏毛なしのビニール製。内面ビーズイン加工"
+          }
+        ],
+        "reason": "ナイスハンド するっとタッチとして識別できる。小売店資料に「裏毛なしのビニール製。内面ビーズイン加工」とあり、割り当てられたグループに合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lined_interior",
+            "quote": "表は塩化ビニル、内側はキュプラとレーヨンの混合繊維の裏毛。調理用には使用しない。"
+          }
+        ],
+        "reason": "ナイスハンド DAYS 裏毛つきとして識別できる。小売店資料に「表は塩化ビニル、内側はキュプラとレーヨンの混合繊維の裏毛」とあり、割り当てられたグループに合う。資料にある調理用には使用しないという制限は、記事で用途を述べる際に守る必要がある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lined_interior",
+            "quote": "表は塩化ビニル樹脂、内側はレーヨンと綿の植毛。"
+          }
+        ],
+        "reason": "ファミリー プレミアムタッチとして識別できる。メーカー資料に「表は塩化ビニル樹脂、内側はレーヨンと綿の植毛」とあり、割り当てられたグループに合う。販売対象は資料上、旧タイプのL・5双である。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "smooth_touch_models",
+            "quote": "商品番号82577136。M、左右兼用、6枚。表:天然ゴム 裏:綿(植毛)。"
+          }
+        ],
+        "reason": "商品番号82577136の左右兼用天然ゴム手袋として識別できる。商品掲載資料に「表:天然ゴム 裏:綿(植毛)」とあり、割り当てられたグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "smooth_touch_models",
+            "quote": "表は天然ゴム、裏は綿パイルの植毛。"
+          }
+        ],
+        "reason": "マリーゴールドハピネス Mとして識別できる。メーカー資料に「表は天然ゴム、裏は綿パイルの植毛」とあり、割り当てられたグループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はそれぞれ識別でき、家庭用の炊事手袋というテーマと割り当てられた紹介グループに適合する。提示された資料から、各商品を個別に紹介できる。記事本文がないため、本文に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
