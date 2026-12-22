@@ -134,6 +134,9 @@ _PRODUCT_THEME_ALIASES = {
     "家庭用除湿機": "除湿機",
     "車載スマートフォンホルダー": "車載スマホホルダー",
     "電動頭皮ブラシ": "電動頭皮マッサージ器",
+    "クレンジングシート": "メイク落としシート",
+    "化粧用スパチュラ": "メイク用スパチュラ",
+    "usbc接続のポータブルdacアンプ": "ポータブルusbdacアンプ",
 }
 
 
@@ -148,10 +151,20 @@ def _topic_tokens(value: str) -> set[str]:
     return {part for part in parts if len(part) >= 4 and part not in DIVERSITY_STOPWORDS and not part.isdigit()}
 
 
+def _record_theme_key(record: dict, value: str) -> str:
+    key = theme_dedupe_key(value)
+    if key == 'usbマイク':
+        intent = unicodedata.normalize("NFKC", str(record.get('query') or '')).lower()
+        if re.search(r'パソコン|\bpc\b', intent) and not re.search(
+                r'スマホ|スマートフォン|iphone|android|タブレット', intent):
+            return 'パソコン用usbマイク'
+    return key
+
+
 def _same_purchase_intent(candidate: dict, prior: dict) -> bool:
     """A product class may have only one article, regardless of reader intent."""
-    theme = theme_dedupe_key(str(candidate.get('product_theme') or ''))
-    old_theme = theme_dedupe_key(str(prior.get('product_theme') or ''))
+    theme = _record_theme_key(candidate, str(candidate.get('product_theme') or ''))
+    old_theme = _record_theme_key(prior, str(prior.get('product_theme') or ''))
     return bool(theme and old_theme and theme == old_theme)
 
 
@@ -507,7 +520,7 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rej
     feedback = feedback or load_feedback()
     existing = json.loads(ARTICLES.read_text(encoding='utf-8'))
     existing_slugs = {row['slug'] for row in existing}
-    existing_themes = {theme_dedupe_key(product_theme(row)) for row in existing}
+    existing_themes = {_record_theme_key(row, product_theme(row)) for row in existing}
     active_intents = _active_topic_intents()
     portfolio = _portfolio_signals(existing)
     category_counts = portfolio['category_counts']
@@ -518,7 +531,7 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rej
     ranked = []
     for candidate in candidates:
         validate_candidate(candidate)
-        theme = theme_dedupe_key(candidate['product_theme'])
+        theme = _record_theme_key(candidate, candidate['product_theme'])
         reasons=[]
         if candidate['slug'] in existing_slugs:
             reasons.append('published_slug')

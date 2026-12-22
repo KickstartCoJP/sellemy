@@ -124,3 +124,38 @@ def test_all_malformed_rows_get_only_one_refill(setup):
         with pytest.raises(gr.NoFreshTheme):
             rs._plan(provided=None,exclude=[])
     assert provider.call_count==2
+
+
+@pytest.mark.parametrize('missing_sources', [False, True])
+def test_only_persisted_grouping_shortage_can_release_candidate(setup,missing_sources):
+    from candidate_first import GroupingBlocked
+    t=topic('held-candidate','候補不足の商品')
+    claim={'allowed':True,'slot':'10:17','receipt':{'admission_id':'2026-12-08::10:17',
+           'admitted_at':gr.utcnow().isoformat()}}
+    def select(*args,**kwargs):
+        probe={'slug':t['slug'],'grouping_block':{'shortage':True,'reason':'only four eligible products'}}
+        if missing_sources:
+            probe['grouping_block']['missing_verified_product_evidence']=True
+        gr.hold_fresh_grouping(t['slug'],probe['grouping_block'],'fixture')
+        err=GroupingBlocked('only four eligible products',shortage=True)
+        err.viability_probes=[probe]
+        raise err
+    with patch.object(b,'_git',return_value='fixture'),patch.object(b,'select_viable_topic',side_effect=select):
+        out=rs._create_job(cache_only=False,candidates=[t],provider=None,admission=claim)
+    assert bool(out.get('slot_candidate_shortage')) is not missing_sources
+    assert bool(out.get('deferred')) is missing_sources
+    assert gr.load_job(t['slug'])['current_stage']=='PRODUCT_HOLD'
+    assert gr.read_artifact(t['slug'],'scheduled-admission.json')==claim['receipt']
+
+
+def test_scheduler_prefers_usable_replacement_to_original_product_hold(setup):
+    from adaptive_publish import AdaptivePublishController
+    claim={'allowed':True,'slot':'10:17','receipt':{'admission_id':'2026-12-08::10:17',
+           'admitted_at':gr.utcnow().isoformat()}}
+    for slug in ('zz-held-candidate','aa-winner'):
+        t=topic(slug,'テーマ '+slug)
+        gr.create_job(topic=t,evidence={'slug':slug,'products':[]},selection={},
+                      planning_provider=None,viability_probes=[],admission=claim)
+    gr.hold_fresh_grouping('zz-held-candidate',{'shortage':True,'reason':'only four eligible products'},'fixture')
+    controller=object.__new__(AdaptivePublishController)
+    assert controller._claimed_jobs('2026-12-08')[claim['receipt']['admission_id']]['slug']=='aa-winner'

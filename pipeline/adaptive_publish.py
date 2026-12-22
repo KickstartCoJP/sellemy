@@ -561,7 +561,14 @@ class AdaptivePublishController:
                 if not str(claim.get('admission_id','')).startswith(day+'::'):
                     continue
                 state=json.loads((path.parent/'state.json').read_text())
-                attached[claim['admission_id']]=state
+                key=claim['admission_id']
+                prior=attached.get(key)
+                def priority(row):
+                    return (row.get('current_stage') not in {'PRODUCT_HOLD','STATE_HOLD','PLANNING_HOLD'}
+                            and row.get('status')!='DISCARDED',
+                            row.get('created_at',''),row.get('slug',''))
+                if not prior or priority(state)>priority(prior):
+                    attached[key]=state
             except (OSError,ValueError,KeyError,TypeError):
                 continue
         return attached

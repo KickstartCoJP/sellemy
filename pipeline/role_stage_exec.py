@@ -291,9 +291,22 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
             'viability_probes': getattr(exc, 'viability_probes', [])})
         if checkpointed:
             from growth_role_business import ProductSelectionError
+            from candidate_first import GroupingBlocked
             from growth_recovery import handle_role_failure,discard
             current=read_artifact(slug,'product-search-progress.json',{}) or {}
-            write_artifact(slug,'viability-probes.json',getattr(exc,'viability_probes',[]))
+            probes=getattr(exc,'viability_probes',[])
+            write_artifact(slug,'viability-probes.json',probes)
+            if (isinstance(exc,GroupingBlocked) and exc.shortage
+                    and admission and admission.get('allowed')
+                    and load_job(slug).get('current_stage')=='PRODUCT_HOLD'
+                    and len(probes)==1 and probes[0].get('slug')==slug
+                    and probes[0].get('grouping_block',{}).get('shortage') is True
+                    and not probes[0]['grouping_block'].get('missing_verified_product_evidence')):
+                # A verified shortage is a terminal outcome for this slot's
+                # candidate, not a provider retry. Keep the held job and its
+                # original receipt for audit; the coordinator can offer the
+                # same admission to exactly one different candidate.
+                return {'slug':slug,'slot_candidate_shortage':True,'viability_probes':probes}
             if not isinstance(exc,ProductSelectionError):
                 handle_role_failure('fresh_create',slug,exc,before=job)
                 # Return the resumable job to the coordinator instead of a rejection receipt.
