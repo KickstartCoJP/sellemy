@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cceff92c6a346c9d02de608f67bec37a60db79e8a8468531930e5a210956f816",
+  "generated_at": "2026-12-23T21:10:27.042799+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "007266ee1886c534a65de2b3c2983c250cb2a16c8cb1a84d2b474030c0f3c235",
+  "member_binding_revision": 196,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f48c3700d70f5ea544a630d6a044e76d41e6741fb6532312b7ceb298cde634ce",
+  "public_asset": {
+    "bytes": 108846,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "007266ee1886c534a65de2b3c2983c250cb2a16c8cb1a84d2b474030c0f3c235",
+    "public_sha256": "4a6d38833e20b55880b98896e141d6fec6eeeb92b8be352f9b51d5bcf4e202f7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-02-51-01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 60,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:10:27.043962+00:00",
+  "summary": "洗面台でシェービングブラシをボウルに当てて泡立てる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 96871,
+    "input_tokens": 102958,
+    "output_tokens": 801,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 103759,
+    "uncached_input_tokens": 6087
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Refined bathroom vanity",
+  "visual_qa": {
+    "image_sha256": "007266ee1886c534a65de2b3c2983c250cb2a16c8cb1a84d2b474030c0f3c235",
+    "model": "gpt-6-sol",
+    "reason": "手でシェービングブラシを持ち、ボウルで泡立てている様子が自然で、明らかな形状や人体の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
