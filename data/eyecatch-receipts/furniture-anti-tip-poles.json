@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c0bccf37041ca905ba156e5be56d13039e35c6e943e8eb73c14176f492b3bf4b",
+  "generated_at": "2026-12-23T00:02:37.602057+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "235ae24499c4997353f87dc6f027298c303ec3e72d6b743f4a724808a5873591",
+  "member_binding_revision": 193,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6e72f41620adf4c9030fd89f2180e1d78948f4f7e0ce247201fc51b79c685bfc",
+  "public_asset": {
+    "bytes": 115528,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "235ae24499c4997353f87dc6f027298c303ec3e72d6b743f4a724808a5873591",
+    "public_sha256": "763a97444ba4e321d8536d2a1d4247ed2e3c5cfd5e43335402426fa6a99f000e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T07-22-51-01a29fd9-a672-7fe2-82e1-1c86970b1bd1.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 72,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T00:02:37.604076+00:00",
+  "summary": "Verified 1536×1024 PNG showing a ceiling gap being measured beside a furniture anti-tip pole.",
+  "thread_id": "01a29fd9-a672-7fe2-82e1-1c86970b1bd1",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 86470,
+    "input_tokens": 92650,
+    "output_tokens": 776,
+    "reasoning_output_tokens": 32,
+    "total_tokens": 93426,
+    "uncached_input_tokens": 6180
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home installation scene",
+  "visual_qa": {
+    "image_sha256": "235ae24499c4997353f87dc6f027298c303ec3e72d6b743f4a724808a5873591",
+    "model": "gpt-6-sol",
+    "reason": "家具と天井の間を測り、転倒防止ポールを設置する場面が自然に描かれており、明らかな手指や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
