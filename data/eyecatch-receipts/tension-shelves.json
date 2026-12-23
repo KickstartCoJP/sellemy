@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "42113c7a3051de3a1b09e7802e83ca42856ce560e7951f4b9ca5ef8ba80db178",
+  "generated_at": "2026-12-23T22:31:52.368164+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a9e7a024e6278952f14ebd56e627dddcddb1241cee9e55965809d5f3d256b429",
+  "member_binding_revision": 199,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "381bfc9ee8a10134a4d0a729bd5b97c6c223278d42ec96e51c0eac036b9d5ac9",
+  "public_asset": {
+    "bytes": 95482,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a9e7a024e6278952f14ebd56e627dddcddb1241cee9e55965809d5f3d256b429",
+    "public_sha256": "c462d4fcc3fcd005badef5d2cb6abb4f53895ecfff734d7a22982819a722c5a6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-09-32-01a2a4f3-d44d-7d91-ae15-b91a927f2f19.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 68,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T22:31:52.369345+00:00",
+  "summary": "洗濯機上のつっぱり棚で、壁との接点と収納スペースを確認する生活シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a4f3-d44d-7d91-ae15-b91a927f2f19",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 120529,
+    "input_tokens": 124743,
+    "output_tokens": 717,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 125460,
+    "uncached_input_tokens": 4214
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home laundry storage",
+  "visual_qa": {
+    "image_sha256": "a9e7a024e6278952f14ebd56e627dddcddb1241cee9e55965809d5f3d256b429",
+    "model": "gpt-6-sol",
+    "reason": "洗濯機上のつっぱり棚を設置する場面で、手足や棚に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
