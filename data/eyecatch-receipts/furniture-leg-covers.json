@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6e6f5c00f613e62659a7ef1a13d3f9d117e618955a6a61034bbbdce66b5d24e4",
+  "generated_at": "2026-12-23T00:32:04.077568+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2ea796e0e37a41594b6c59b2e4fe8c9d8f92d9193d55d1453923c75f7231908b",
+  "member_binding_revision": 193,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fc0d768827732474cffa27d9399d4acef43f22d4989323ff99bab402ec2afb10",
+  "public_asset": {
+    "bytes": 161716,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2ea796e0e37a41594b6c59b2e4fe8c9d8f92d9193d55d1453923c75f7231908b",
+    "public_sha256": "03d44819e61cf38e5964ab2ab36b3ffe812fb93d24ec17ec6954724dcd9a46ab",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T07-22-51-01a29fd9-a672-7fe2-82e1-1c86970b1bd1.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 88,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T00:32:04.079323+00:00",
+  "summary": "Verified 1536×1024 PNG showing a rectangular chair leg being measured beside a clear felt-bottom cover.",
+  "thread_id": "01a29fd9-a672-7fe2-82e1-1c86970b1bd1",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 123158,
+    "input_tokens": 129232,
+    "output_tokens": 748,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 129980,
+    "uncached_input_tokens": 6074
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home fitting scene",
+  "visual_qa": {
+    "image_sha256": "2ea796e0e37a41594b6c59b2e4fe8c9d8f92d9193d55d1453923c75f7231908b",
+    "model": "gpt-6-sol",
+    "reason": "家具の脚をメジャーで測り、脚カバーを手に持っている様子が明瞭で、手や物の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
