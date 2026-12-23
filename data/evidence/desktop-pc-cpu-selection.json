@@ -1,0 +1,392 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/desktop-pc-cpu-selection.html",
+  "category": "gadget",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "integrated_graphics",
+      "keywords": [
+        "内蔵GPUで画面出力できるCPU"
+      ],
+      "label": "内蔵GPUで画面出力できるCPU"
+    },
+    {
+      "id": "cooler_included",
+      "keywords": [
+        "CPUクーラーが付属するCPU"
+      ],
+      "label": "CPUクーラーが付属するCPU"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/desktop-pc-cpu-selection/desktop-pc-cpu-selection.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "27431fa89d117521f4f9c11d73c847950ee3653f950c25aca5fc7e6faf55ea3b",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 19990,
+      "member_binding_revision": 4,
+      "output_tokens": 920,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 129,
+      "session_id": "01a2a0b0-42d9-7d70-a375-e9e337c090d2",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "AMD公式仕様に「Ryzen 5 5600 100-100000927BOX」とあり、付属クーラーと専用グラフィックスカードが必要な点も示されている。独立したCPUとして紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "確認済みの商品掲載情報に「Ryzen 7 7800X3D」「100-100000910WOF」「CPUクーラー別売」とあり、p1とは異なるCPUとして識別できる。人気・定番の紹介枠に置ける。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "integrated_graphics",
+              "quote": "内蔵のGPUでグラフィックカードなし画面出力にも対応します。"
+            }
+          ],
+          "reason": "確認済みの商品掲載情報は「Ryzen 9 9900X」と識別し、内蔵GPUによる画面出力を明記している。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "integrated_graphics",
+              "quote": "GPU機能付きプロセッサのため、グラフィックボード以外の映像出力にも対応します。"
+            }
+          ],
+          "reason": "確認済みの商品掲載情報は「Core i7-14700K」と識別し、GPU機能を明記している。Intelの提示資料には、この型番に関する不安定化対策としてBIOSの確認が必要な旨もある。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "cooler_included",
+              "quote": "RM1サーマルソリューションが含まれています。 個別のグラフィックが必要です。"
+            }
+          ],
+          "reason": "確認済みの商品掲載情報は「Core i5-14400F」と識別し、RM1サーマルソリューションの同梱と個別のグラフィックスが必要な点を明記している。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "cooler_included",
+              "quote": "パッケージにトップフロー型空冷CPUクーラー 「Wraith Stealth cooler」が標準で付属しており、CPUクーラーを購入する必要はありません。"
+            }
+          ],
+          "reason": "確認済みの商品掲載情報は「Ryzen 5 5500GT」と識別し、Wraith Stealthクーラーの付属を明記している。p1とは型番が異なるCPUである。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "提示された商品名と根拠情報から、6商品はそれぞれ異なるデスクトップPC用CPUとして識別でき、各2商品が指定された紹介切り口に適合する。記事は未提出のため、本文に関する項目は判定対象外。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "AMD CPU Ryzen 5 5600 Wraith Stealth Cooler 100-10000927BOX CP1318",
+      "asin": "B09VCHR1VH",
+      "brand": "AMD",
+      "candidate_price_observed_at": "2026-12-23T01:58:07.845491+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51So7GoGvxL._AC_UL320_.jpg",
+      "observed_price": 22750,
+      "product_id": "AMZ-B09VCHR1VH",
+      "provisional": false,
+      "rating": 4.6,
+      "ref": "p1",
+      "review_count": 8897,
+      "search_key": "AMD CPU Ryzen 5 5600 Wraith Stealth",
+      "selection_reason": "AMD CPU Ryzen 5 5600 Wraith Stealth Cooler 100-10000927BOX CP1318",
+      "sources": [
+        {
+          "brand": "AMD",
+          "excerpt": "AMD CPU Ryzen 5 5600 Wraith Stealth Cooler 100-100000927BOX CP1318\nこの商品について\nロード時間、ブート時間、ファイル管理、システムの応答性を改善したいエンスージアストPCにとって強力なツールとなります。\n現在の主要VR-HMDメーカーOculus Rift、HTC ViveまたはMicrosoft Windows Mixed Realityのプロセッサー推奨仕様を満たすか上回っており、ご期待のバーチャルワールド・レベルを心ゆくまで堪能できます。\nZen3 Vermeer搭載。7nm Zen 3 コアアーキテクチャに基づいており、優れたパフォーマンスを実現します。\n多くのAM4対応マザーボードに対応しております。対応マザーボードのラインナップに関しては各マザーボードの商品HPをご確認ください。\nDDR4 3200MHz対応、より高速で優れたゲーミング体験をしていただけます。 › もっと見る\nブランド AMD\nCPUメーカー AMD\nCPUモデル Ryzen 5\nCPUスピード 3.5 GHz\nCPUソケット Socket AM4",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "AMD CPU Ryzen 5 5600 Wraith Stealth Cooler 100-100000927BOX CP1318",
+          "url": "https://www.amazon.co.jp/dp/B09VCHR1VH",
+          "verified": true
+        },
+        {
+          "brand": "AMD",
+          "excerpt": "Ryzen 5 5600 100-100000927BOX。付属クーラーはWraith Stealth。グラフィックスは専用カードが必要。",
+          "source_type": "manufacturer",
+          "title": "AMD Ryzen 5 5600 公式仕様",
+          "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "AMD CPU Ryzen 7 7800X3D, without Cooler 4.2GHz 8 Core / 16 Threads 104MB 120W Authorized Dealer Product 100-100000910WOF [Parallel Imported Item]",
+      "asin": "B0BTZB7F88",
+      "brand": "AMD",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51HqC0rU9HL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0BTZB7F88",
+      "provisional": false,
+      "rating": 4.7,
+      "ref": "p2",
+      "review_count": 8567,
+      "search_key": "AMD CPU Ryzen 7 7800X3D, without Coo",
+      "selection_reason": "AMD CPU Ryzen 7 7800X3D, without Cooler 4.2GHz 8 Core / 16 Threads 104MB 120W Authorized Dealer Product 100-100000910WOF [Parallel Imported Item]",
+      "sources": [
+        {
+          "brand": "AMD",
+          "excerpt": "AMD CPU CPU Ryzen 7 7800X3D, without Cooler 4.2GHz 8コア / 16スレッド 104MB 120W 正規代理店品 100-100000910WOF [並行輸入品]\nこの商品について\nAMD Ryzen 7000 シリーズ デスクトップ・プロセッサー\nソケット：AM5対応\nプロセスルール：5nm\n※CPUクーラー別売\nGPUクロック：2200MHz › もっと見る\nブランド AMD\nCPUメーカー AMD\nCPUモデル Ryzen 7\nCPUスピード 4.2 GHz\nCPUソケット Socket AM5",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "AMD CPU CPU Ryzen 7 7800X3D, without Cooler 4.2GHz 8コア / 16スレッド 104MB 120W 正規代理店品 100-100000910WOF [並行輸入品]",
+          "url": "https://www.amazon.co.jp/dp/B0BTZB7F88",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "AMD CPU Ryzen 9 9900X W/O Cooler WOF 100-10000662WOF CP1556",
+      "asin": "B0D6NN87T8",
+      "brand": "AMD",
+      "candidate_price_observed_at": "2026-12-23T01:58:07.845491+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "integrated_graphics",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61dukbEGziL._AC_UL320_.jpg",
+      "observed_price": 65454,
+      "product_id": "AMZ-B0D6NN87T8",
+      "provisional": false,
+      "rating": 4.8,
+      "ref": "p3",
+      "review_count": 1880,
+      "search_key": "AMD CPU Ryzen 9 9900X W/O Cooler WOF",
+      "selection_reason": "内蔵のGPUでグラフィックカードなし画面出力にも対応します。",
+      "sources": [
+        {
+          "brand": "AMD",
+          "excerpt": "AMD CPU Ryzen 9 9900X W/O Cooler WOF 100-100000662WOF CP1556\nこの商品について\n4nmの製造技術を採用、前世代と比較して分岐予測の精度とレイテンシの向上、より広くなったパイプラインとベクトルによるスループットの向上、設計全体のウィンドウ サイズの拡大による並列性の向上し、シングルスレッドIPCは前世代比で約16％改善しています。\n12コア24スレッドによる最大5.6GHzでの高速処理と合計76MBのキャッシュでゲーミングやストリーミングなどで高いパフォーマンスを発揮します。内蔵のGPUでグラフィックカードなし画面出力にも対応します。\n次世代規格「USB4」をサポート、対応マザーボードとの利用で高速充電や消費電力の大きいデバイスの接続、映像出力も可能なハイスペックUSBポートが利用可能。下位互換もあるため、従来のUSBも使用可能です。\nPCI Express 5.0規格のGPU・NVMe SSDをサポート、今後普及が見込まれる新規格のデバイスをサポートしています。\n最大5.6GHzまでのオーバークロックに対応したアンロック型CPUです。 › もっと見る\nブランド AMD\nCPUメーカー AMD\nCPUモデル Ryzen 9\nCPUスピード 4.4 GHz\nCPUソケット Socket AM5",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "AMD CPU Ryzen 9 9900X W/O Cooler WOF 100-100000662WOF CP1556",
+          "url": "https://www.amazon.co.jp/dp/B0D6NN87T8",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Intel 14th Gen CPU Core i7-14700K (Unlocked Version with GPU Function) 20 Cores/28 Threads Max Frequency 5.6GHz LGA1700 Genuine Product in Japan BX8071514700K",
+      "asin": "B0CGJ41C9W",
+      "brand": "インテル",
+      "candidate_price_observed_at": "2026-12-23T01:58:07.845491+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "integrated_graphics",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61aAAg73uLL._AC_UL320_.jpg",
+      "observed_price": 49829,
+      "product_id": "AMZ-B0CGJ41C9W",
+      "provisional": false,
+      "rating": 4.6,
+      "ref": "p4",
+      "review_count": 1613,
+      "search_key": "インテル Intel 14th Gen CPU Core i7-14700",
+      "selection_reason": "GPU機能付きプロセッサのため、グラフィックボード以外の映像出力にも対応します。",
+      "sources": [
+        {
+          "brand": "インテル",
+          "excerpt": "intel 第14世代 CPU Core i7-14700K (アンロック版・GPU機能付き) 20コア/28スレッド 最大周波数 5.6GHz LGA1700 日本国内正規品 BX8071514700K\nこの商品について\n日本正規代理店製品 保証3年\n第13世代 同グレードCPUと比較してEコアが4個・キャッシュメモリが増加し、ターボ時周波数が向上。更にスピードがアップしました。\nオーバークロックユーティリティ「Intel Extreme Tuning Utility(intel XTU)」によるAIオーバークロック機能を搭載。GPU機能付きプロセッサのため、グラフィックボード以外の映像出力にも対応します。\n正式にPCIe5.0 SSDをサポート。PCIe4.0と比較して2倍の32GT/sの帯域幅に対応、超高速NVMe SSDで全体のシステムスピードを向上させることが可能です。\n正式に192GBメモリ(48GBモジュール)をサポート。更に大容量のメモリ領域確保をサポートします。 › もっと見る\nブランド インテル\nCPUメーカー Intel\nCPUモデル Core i7\nCPUスピード 3.4 GHz\nCPUソケット LGA 1700",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "intel 第14世代 CPU Core i7-14700K (アンロック版・GPU機能付き) 20コア/28スレッド 最大周波数 5.6GHz LGA1700 日本国内正規品 BX8071514700K",
+          "url": "https://www.amazon.co.jp/dp/B0CGJ41C9W",
+          "verified": true
+        },
+        {
+          "brand": "インテル",
+          "excerpt": "Intelは対象CPUでIntel Default Settingsと、マイクロコード0x12F以降を含む最新BIOSを推奨。",
+          "source_type": "manufacturer",
+          "title": "Intel Core第13・14世代 デスクトップCPUの不安定化について",
+          "url": "https://www.intel.com/content/www/us/en/support/articles/000102331/processors.html",
+          "verified": true
+        },
+        {
+          "brand": "インテル",
+          "excerpt": "Vmin Shift Instabilityの一部対象にi7-14700K。マザーボードメーカーまたはシステムメーカーで対策BIOSを確認。",
+          "source_type": "manufacturer",
+          "title": "Intel 第13・14世代の技術声明",
+          "url": "https://cdrdv2-public.intel.com/830408/13_14%20Gen%20DT%20Passthrough%20Statements_20240815_1.pdf",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Intel Core i5-14400F Desktop Processor 10 Core (6 P Core + 4 E Core) up to 4.7 GHz",
+      "asin": "B0CQ1Y7KHV",
+      "brand": "インテル",
+      "candidate_price_observed_at": "2026-12-23T01:58:07.845491+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "cooler_included",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61IgclF1FEL._AC_UL320_.jpg",
+      "observed_price": 26848,
+      "product_id": "AMZ-B0CQ1Y7KHV",
+      "provisional": false,
+      "rating": 4.6,
+      "ref": "p5",
+      "review_count": 740,
+      "search_key": "インテル Intel Core i5-14400F Desktop Pro",
+      "selection_reason": "RM1サーマルソリューションが含まれています。",
+      "sources": [
+        {
+          "brand": "インテル",
+          "excerpt": "Intel Core i5-14400F デスクトッププロセッサー 10コア (6 Pコア + 4 Eコア) 最大4.7 GHz。\nこの商品について\n10コア(Pコア6個+Eコア4個)とスレッド16個。\nパフォーマンスハイブリッドアーキテクチャは、2つのコアマイクロアーキテクチャを統合し、ワークロードの優先順位付けと分散を行い、パフォーマンスを最適化します。\n最大4.7GHzのロック解除。 20MBキャッシュ。\nIntel 600シリーズ (BIOSアップデートの可能性あり) および700シリーズのチップセットベースのマザーボードに対応。\nPCIe 5.0 & 4.0対応。 DDR4とDDR5メモリ対応。 RM1サーマルソリューションが含まれています。 個別のグラフィックが必要です。 › もっと見る\nブランド インテル\nCPUメーカー Intel\nCPUモデル Core i5\nCPUスピード 4.7 GHz\nCPUソケット PGA LGA1700。",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Intel Core i5-14400F デスクトッププロセッサー 10コア (6 Pコア + 4 Eコア) 最大4.7 GHz。",
+          "url": "https://www.amazon.co.jp/dp/B0CQ1Y7KHV",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "AMD CPU Ryzen 5 5500GT BOX With Wraith Stealth Cooler 100-10001489BOX CP1457",
+      "asin": "B0CQ4H1B5B",
+      "brand": "AMD",
+      "candidate_price_observed_at": "2026-12-23T01:58:07.845491+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "cooler_included",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71CuDvQ-ELL._AC_UL320_.jpg",
+      "observed_price": 22980,
+      "product_id": "AMZ-B0CQ4H1B5B",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p6",
+      "review_count": 454,
+      "search_key": "AMD CPU Ryzen 5 5500GT BOX With Wrai",
+      "selection_reason": "パッケージにトップフロー型空冷CPUクーラー 「Wraith Stealth cooler」が標準で付属しており、CPUクーラーを購入する必要はありません。",
+      "sources": [
+        {
+          "brand": "AMD",
+          "excerpt": "AMD CPU Ryzen 5 5500GT BOX With Wraith Stealth Cooler 100-100001489BOX CP1457\nこの商品について\n6コア12スレッド・65Wという低消費電力を実現、小型PCや長時間動作のPCでも高速な処理を行い、内蔵のGPUでグラフィックカードなし画面出力にも対応します。\n「RADEON Graphics」機能を搭載、グラフィックスカードなしで軽めのゲーミング環境を実現します。もちろんグラフィックスカードを増設することも可能です。\nGPU機能を有しながら65Wという低消費電力を実現、消費電力が高いGPUを搭載しなくてもグラフィックス性能と高速クロックのPCが作成可能です。\nパッケージにトップフロー型空冷CPUクーラー 「Wraith Stealth cooler」が標準で付属しており、CPUクーラーを購入する必要はありません。\n低消費電力設計と強力なグラフィック機能を持っているため、Mini-ITXなどの小型フォームファクタにおいて部品点数が少ない省電力・高性能なPCを組むことが可能です。 › もっと見る\nブランド AMD\nCPUメーカー AMD\nCPUモデル Ryzen 5\nCPUスピード 3.6 GHz\nCPUソケット Socket AM4",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "AMD CPU Ryzen 5 5500GT BOX With Wraith Stealth Cooler 100-100001489BOX CP1457",
+          "url": "https://www.amazon.co.jp/dp/B0CQ4H1B5B",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09VCHR1VH",
+            "reason": "AMD CPU Ryzen 5 5600 Wraith Stealth Cooler 100-10000927BOX CP1318"
+          },
+          {
+            "anchor": null,
+            "asin": "B0BTZB7F88",
+            "reason": "AMD CPU Ryzen 7 7800X3D, without Cooler 4.2GHz 8 Core / 16 Threads 104MB 120W Authorized Dealer Product 100-100000910WOF [Parallel Imported Item]"
+          }
+        ]
+      },
+      {
+        "axis_id": "integrated_graphics",
+        "products": [
+          {
+            "anchor": {
+              "quote": "内蔵のGPUでグラフィックカードなし画面出力にも対応します。",
+              "source_url": "https://www.amazon.co.jp/dp/B0D6NN87T8"
+            },
+            "asin": "B0D6NN87T8",
+            "reason": "内蔵のGPUでグラフィックカードなし画面出力にも対応します。"
+          },
+          {
+            "anchor": {
+              "quote": "GPU機能付きプロセッサのため、グラフィックボード以外の映像出力にも対応します。",
+              "source_url": "https://www.amazon.co.jp/dp/B0CGJ41C9W"
+            },
+            "asin": "B0CGJ41C9W",
+            "reason": "GPU機能付きプロセッサのため、グラフィックボード以外の映像出力にも対応します。"
+          }
+        ]
+      },
+      {
+        "axis_id": "cooler_included",
+        "products": [
+          {
+            "anchor": {
+              "quote": "RM1サーマルソリューションが含まれています。",
+              "source_url": "https://www.amazon.co.jp/dp/B0CQ1Y7KHV"
+            },
+            "asin": "B0CQ1Y7KHV",
+            "reason": "RM1サーマルソリューションが含まれています。"
+          },
+          {
+            "anchor": {
+              "quote": "パッケージにトップフロー型空冷CPUクーラー 「Wraith Stealth cooler」が標準で付属しており、CPUクーラーを購入する必要はありません。",
+              "source_url": "https://www.amazon.co.jp/dp/B0CQ4H1B5B"
+            },
+            "asin": "B0CQ4H1B5B",
+            "reason": "パッケージにトップフロー型空冷CPUクーラー 「Wraith Stealth cooler」が標準で付属しており、CPUクーラーを購入する必要はありません。"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 16,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "desktop-pc-cpu-selection"
+}
