@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7383b0a09a7e82e852e1623ee0cde0b8e6e29e05efe47313599af2337edbaf90",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18884,
+    "member_binding_revision": 4,
+    "output_tokens": 1030,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 144,
+    "reused_product_qa": true,
+    "session_id": "01a2a289-c3ac-71c1-ad61-3836caf42d98",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3b9b0d93a23ea9d17d1a45595ee841bf6aff0358b100920993365f41485bc517",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "マペペ ヘアブラシクリーナー"
+          }
+        ],
+        "reason": "確認済みの商品掲載名「マペペ ヘアブラシクリーナー」で対象商品を識別できる。レビュー数698件という観測値があり、「人気・定番」の発見枠で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【ヘアブラシのクリーナー】天然毛ブラシやナイロンブラシに絡まった髪の毛やホコリを除去するための専用お掃除ブラシです。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報に、天然毛ブラシやナイロンブラシの髪の毛・ホコリを取る掃除用ブラシと明記されている。レビュー数681件という観測値があり、「人気・定番」の発見枠で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nylon_cleaners",
+            "quote": "毛の素材 ナイロン"
+          }
+        ],
+        "reason": "「ベス ヘアブラシクリーナーＰＲＯ」と識別でき、確認済みの商品掲載情報にナイロン毛と二股ピックの記載がある。ナイロン毛を使うタイプとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nylon_cleaners",
+            "quote": "毛の素材 ナイロン"
+          }
+        ],
+        "reason": "「美容師さんの3WAY ヘアブラシクリーナー」BCPと識別でき、確認済みの商品掲載情報にナイロン毛の記載がある。p3と同一商品である積極的な根拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_specific",
+            "quote": "獣毛ヘアブラシにまとわりついたホコリや髪の毛"
+          }
+        ],
+        "reason": "サンビー工業のヘアブラシクリーナーと識別でき、確認済みの商品掲載情報は獣毛ヘアブラシの髪の毛やホコリの手入れを用途として示す。掃除の容易さや所要時間は実証済みの性能として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_specific",
+            "quote": "La CASTA(ラ・カスタ) ヘッドスパブラシ専用 クリーナー"
+          }
+        ],
+        "reason": "確認済みの商品掲載名がラ・カスタのヘッドスパブラシ専用クリーナーと示しており、手入れするブラシの種類から選ぶ枠に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもヘアブラシ用クリーナーとして識別でき、指定された各グループで紹介できる。p3とp4は同一ブランドだが、掲載名と記載された構造・用途が異なり、同一本体や包装違いを示す積極的な根拠はない。記事本文は未提出のため、文章に関する項目は評価していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
