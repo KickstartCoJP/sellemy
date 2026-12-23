@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "65c13a78d845dbfcdffccd565afa3d84c33aacc6ff45c43bf3ca0f1dd288958b",
+  "generated_at": "2026-12-23T22:23:38.634451+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b8f749471721580192ac767e71b0dfdf18b73bb6865862261bc1e1001837d4d1",
+  "member_binding_revision": 199,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5635954308899bf5203faa0341d3d1a012c7b172083011d0c02f70b8d04b4d94",
+  "public_asset": {
+    "bytes": 129834,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b8f749471721580192ac767e71b0dfdf18b73bb6865862261bc1e1001837d4d1",
+    "public_sha256": "d6f881f0ac1d80bbc9e64ddbceeabd4085e46d843166cb0a12eea3bc2d599e71",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-09-32-01a2a4f3-d44d-7d91-ae15-b91a927f2f19.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T22:23:38.635552+00:00",
+  "summary": "窓ガラスに断熱シートを合わせ、取り付け位置を確認する生活シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a4f3-d44d-7d91-ae15-b91a927f2f19",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 95456,
+    "input_tokens": 99679,
+    "output_tokens": 703,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 100382,
+    "uncached_input_tokens": 4223
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home window preparation",
+  "visual_qa": {
+    "image_sha256": "b8f749471721580192ac767e71b0dfdf18b73bb6865862261bc1e1001837d4d1",
+    "model": "gpt-6-sol",
+    "reason": "窓に断熱シートを貼る場面が写っており、手足やシートに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
