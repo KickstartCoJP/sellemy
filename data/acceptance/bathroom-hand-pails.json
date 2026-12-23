@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d44975c0bb7ff69dc63d8abf9033bd518ad5c5f0d60954f6b6f7d90cbfa3a888",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19862,
+    "member_binding_revision": 4,
+    "output_tokens": 1055,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 191,
+    "reused_product_qa": true,
+    "session_id": "01a2a117-6c68-7e00-83fa-6ec7a23f863b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0e88d12a0db8d1ce1f88cd445929646f657d2826d9a7ae30512d23dbb1effe19",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「リッチェル(Richell) カラリ 手おけ HG」と明記し、サイズとPET樹脂も記載する。定番の手おけを探す読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「レック Defi (デフィ) 手おけ」と明記し、サイズと素材も記載する。p1とはブランドと系列が異なる手おけとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_storage",
+            "quote": "取り付け可能な壁面：マグネットがつく平らな面・スチール壁面"
+          }
+        ],
+        "reason": "掲載資料は山崎実業の「マグネット 手おけ」tower 3608と識別し、磁石がつく平らな壁面への取り付けを明記する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_storage",
+            "quote": "材質：本体/PP、底面：ラバーマグネット"
+          }
+        ],
+        "reason": "掲載資料はアスベルの「マグネット 手おけ」ラックスMG A5823と識別し、底面にラバーマグネットを使うと記載する。p3とはブランドと系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_or_hanging_storage",
+            "quote": "商品サイズ：折りたたみ時/(約)16.3×28×4.4cm、組み立て時/(約)16.3×28×12.2cm"
+          }
+        ],
+        "reason": "掲載資料は伊勢藤の「ソフト手おけ」I-523と識別し、折りたたみ時と組み立て時の寸法を記載する。畳んで収納する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_or_hanging_storage",
+            "quote": "リッチェル 手桶 ハユール ウオッシュボール ブルー 日本製 抗菌加工 持ち手付き 風呂 浴室 洗面器 シンプル おしゃれ フック穴付 風呂おけ 湯おけ バス用品 浴室用品 銀イオン 102018"
+          }
+        ],
+        "reason": "掲載資料はリッチェルの「ハユール ウオッシュボール」102018と識別し、商品名に「フック穴付」と明記する。掛けて収納する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報のみを審査。6点はいずれも手おけとして識別でき、各紹介切り口への適合が確認できる。p1とp6は同じブランドだが、掲載名にそれぞれ「カラリ 手おけ HG」「ハユール ウオッシュボール」と異なる系列が示されており、同一商品の色違いとする根拠はない。個々の用途に沿った紹介が可能。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
