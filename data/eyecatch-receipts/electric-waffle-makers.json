@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "11dc33a1d60394c13ff76327fcbab579eb51419c6d86117d121c834bf41c0753",
+  "generated_at": "2026-12-23T23:48:26.973764+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "97e25388e874939c8923274e7c2d258a8a18e0d3e02f116f122a2af8214a1b9a",
+  "member_binding_revision": 200,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "11e038a83655a942849196b077d0e4d1b53235013f33361c0168bac026e94898",
+  "public_asset": {
+    "bytes": 153390,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "97e25388e874939c8923274e7c2d258a8a18e0d3e02f116f122a2af8214a1b9a",
+    "public_sha256": "02e7295a6e19fd6c0a4abd9d6b3b6cd0e548011987911c82f73b98d77f4d582d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-37-17-01a2a50d-39c2-7d90-bcba-459022ae40c7.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 34,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T23:48:26.975009+00:00",
+  "summary": "Batter being poured onto a single electric waffle maker in a home kitchen. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a50d-39c2-7d90-bcba-459022ae40c7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 131922,
+    "input_tokens": 136159,
+    "output_tokens": 849,
+    "reasoning_output_tokens": 15,
+    "total_tokens": 137008,
+    "uncached_input_tokens": 4237
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen preparation scene",
+  "visual_qa": {
+    "image_sha256": "97e25388e874939c8923274e7c2d258a8a18e0d3e02f116f122a2af8214a1b9a",
+    "model": "gpt-6-sol",
+    "reason": "ワッフルメーカーに生地を注ぐ場面が記事の内容に合っており、手指や器具に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
