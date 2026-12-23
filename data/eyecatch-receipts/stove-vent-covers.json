@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6e72c4f2be65e41fc41c640243dbe53dfe0394ce571af4fbb2ad75f823d4081e",
+  "generated_at": "2026-12-23T21:40:13.903083+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e0f5213b14063e120df65ae43a9c8b4a9e1aef28c8f3687716dffa07629bf351",
+  "member_binding_revision": 197,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d18188282f314476f7367985c49131e0eb885a1801474404f7b736853d59a668",
+  "public_asset": {
+    "bytes": 135712,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e0f5213b14063e120df65ae43a9c8b4a9e1aef28c8f3687716dffa07629bf351",
+    "public_sha256": "27f1f072113c42a8626a6e01e9e77e23318b144fd2c2e1014c3a89cc3fcf39e3",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-22-22-01a2a4c8-a3ae-72a0-b3c4-b02fd1d7c0fb.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 11,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:40:13.904237+00:00",
+  "summary": "コンロの排気口を測り、カバーの設置寸法を確かめる場面を描いた1536×1024 PNG。",
+  "thread_id": "01a2a4c8-a3ae-72a0-b3c4-b02fd1d7c0fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 148795,
+    "input_tokens": 154669,
+    "output_tokens": 610,
+    "reasoning_output_tokens": 34,
+    "total_tokens": 155279,
+    "uncached_input_tokens": 5874
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen fit-check scene",
+  "visual_qa": {
+    "image_sha256": "e0f5213b14063e120df65ae43a9c8b4a9e1aef28c8f3687716dffa07629bf351",
+    "model": "gpt-6-sol",
+    "reason": "コンロの排気口をメジャーで測る場面で、明らかな手の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
