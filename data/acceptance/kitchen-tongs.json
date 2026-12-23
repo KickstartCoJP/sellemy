@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8323c70c2440637df98a1193c787076d2466e08358a704b96626f4d505f96f4b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19697,
+    "member_binding_revision": 4,
+    "output_tokens": 1176,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 231,
+    "reused_product_qa": true,
+    "session_id": "01a2a3a4-3da0-77d0-8e4b-eab24f949115",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e7d8397ea7d35450a9ab6375d3c8873fd05ca3b0cd36b451567a9fa2b8e3af55",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「ナイロン ヘッド ロック トング 中」とあり、キッチントングとして識別できる。抜粋には「閉じてロックされコンパクトに収納できる」とあり、収納時の扱いを具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「シリコン スプーン トング 小」とあり、p1とはヘッド形状と材質が異なる。抜粋の「スプーン状のトングで食材をしっかりキャッチできる」に基づき、食材をつかむ用途を紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "chopstick_shape",
+            "quote": "全長26cm 菜箸トング 仙武堂 燕三条 42497"
+          }
+        ],
+        "reason": "掲載名の「スマートキッチントング 大」「菜箸トング」「42497」から商品を識別できる。細身のトングという割り当てに合い、抜粋には「サイズ(約):幅4.5×全長26×高さ3.7cm」とある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "chopstick_shape",
+            "quote": "シリコーン 菜箸 トング ブラック 約W6XD2XH28cm タワー 滑りにくい 熱に強い 5196"
+          }
+        ],
+        "reason": "掲載名の「シリコーン 菜箸 トング」「5196」から商品を識別でき、細身のトングという割り当てに合う。抜粋には「本体:シリコーン(芯材:ナイロン)」とある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spoon_shape",
+            "quote": "シリコーン スプーン トング ブラック 約W10XD4.5XH22cm タワー 片面スリット入り 汁切できる 5194"
+          }
+        ],
+        "reason": "掲載名の「シリコーン スプーン トング」「5194」から商品を識別でき、スプーン形状という割り当てに合う。掲載名には「片面スリット入り」とあり、形状を具体的に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "spoon_shape",
+            "quote": "シリコーン 調理トング ブラック W10×D4.7×H29cm タワー tower 食洗機対応 先端が浮く スプーントング パスタトング 1776"
+          }
+        ],
+        "reason": "掲載名の「シリコーン 調理トング」「スプーントング」「1776」から商品を識別でき、スプーン形状という割り当てに合う。p5とは型番と記載寸法が異なり、抜粋には「商品サイズ：W10×D4.7×H29cm」とある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもキッチントングとして識別でき、割り当てられた紹介切り口に適合する。形状、材質、型番などに区別できる情報があり、同一商品の色・包装違いを示す積極的な根拠はない。各商品の掲載情報には、簡潔な紹介に使える事実がある。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
