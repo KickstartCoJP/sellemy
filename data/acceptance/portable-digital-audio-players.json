@@ -1,0 +1,108 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b5825c7b7ac80c58bc7c25109c8211f22b12327937eee857c826dd07954564f7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24476,
+    "member_binding_revision": 4,
+    "output_tokens": 1091,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 112,
+    "reused_product_qa": true,
+    "session_id": "01a2a350-0189-7240-8882-1983a788968c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c742e36bd849ed1fe187cccf6ccae9eb2c23175de60ba1eade66107175b1a7cf",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "HIFI WALKERのH2として識別できる携帯型プレーヤー。掲載情報に「モデル名 H2」「64GB microSDカードが付属」「物理ボタンを採用」とあり、保存した音楽を聴く機種として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "MECHENの携帯型プレーヤーとして識別できる。掲載情報に「32GBの超大容量を内蔵」「2.4インチのタッチ画面を搭載」とあり、個別紹介に足る事実がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wifi_apps",
+            "quote": "2.4GHz/5GHz WiFi機能も備えて、ストリーミングも対応しています。"
+          },
+          {
+            "axis_id": "wifi_apps",
+            "quote": "Playストアで自由にアプリを検索し、ダウンロードすることもできます。"
+          }
+        ],
+        "reason": "SWOFYのD22として識別できる。掲載情報の「2.4GHz/5GHz WiFi機能も備えて、ストリーミングも対応しています」「Playストアで自由にアプリを検索し、ダウンロードすることもできます」が担当グループを支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wifi_apps",
+            "quote": "Spotify、Pandora、Audible、Kindle、Amazon Music、HiBy Music、Deezer などの人気アプリが統合されており"
+          },
+          {
+            "axis_id": "wifi_apps",
+            "quote": "Google Play ストアからアプリのインストール、更新、アンインストールが可能"
+          }
+        ],
+        "reason": "PINHUIのAndroid 13搭載プレーヤーとして識別できる。掲載情報の「Spotify、Pandora、Audible、Kindle、Amazon Music、HiBy Music、Deezer などの人気アプリが統合されており」「Google Play ストアからアプリのインストール、更新、アンインストールが可能」が担当グループを支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "physical_buttons",
+            "quote": "独立した音量ボタンで音量を上下に調整でき、「ロックキー」を押すことで画面をロックできます。"
+          }
+        ],
+        "reason": "Aiandccのm6として識別できる携帯型プレーヤー。掲載情報の「独立した音量ボタンで音量を上下に調整でき、『ロックキー』を押すことで画面をロックできます」が担当グループを支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "physical_buttons",
+            "quote": "VOLボタンで音量調整や戻る操作、Mボタンでメニュー表示やボタンロックができます。"
+          }
+        ],
+        "reason": "RUIZUの携帯型プレーヤーとして識別できる。掲載情報の「VOLボタンで音量調整や戻る操作、Mボタンでメニュー表示やボタンロックができます」が担当グループを支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも携帯型デジタル音楽プレーヤーとして識別でき、各紹介グループに適合する。各商品の掲載情報には個別紹介に使える具体的な事実がある。選定された商品間に同一本体の重複を示す積極的な根拠はない。記事未提出のため、記事本文に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
