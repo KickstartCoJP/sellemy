@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6e433bca71c788919e935922b95fd71b044c64285e761c2d7371ca0f8028f543",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19517,
+    "member_binding_revision": 4,
+    "output_tokens": 1158,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 249,
+    "reused_product_qa": true,
+    "session_id": "01a2a320-27fc-7012-b089-51265e829626",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fae591f94bf3ac829834f862e9fa9fc709c97311ee7361d0444cf9d536616383",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「ケトル コーヒーポット 湯沸かし カンパーナ 1L 日本製 IH対応 CR-8877」と明記する。型番と用途を識別でき、人気・定番グループで紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「コーヒー ドリッパー 350ML ケトル 細口 コーヒーポット」と明記する。ブラック品には「直火不可」とあるため、加熱できる商品として紹介しなければ適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "direct_heat",
+            "quote": "V60ドリップケトル・フィット ガス火・IH対応 実用800ml シルバー 日本製 プレゼント ギフト 贈り物 VKF-120-HSV"
+          }
+        ],
+        "reason": "掲載タイトルは「V60ドリップケトル・フィット ガス火・IH対応 実用800ml」「VKF-120-HSV」と明記する。直火で湯を沸かせるグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "direct_heat",
+            "quote": "V60 ドリップケトル・ヴォ―ノ 実用容量500mL 直火OK IH非対応 ヘアラインシルバー プレゼント ギフト 贈り物 VKBR-70-HSV"
+          }
+        ],
+        "reason": "掲載タイトルは「V60 ドリップケトル・ヴォ―ノ 実用容量500mL 直火OK IH非対応」「VKBR-70-HSV」と明記する。p3とは型番と熱源対応が異なり、直火グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_capacity",
+            "quote": "満水容量:(約)380ml、適正容量:(約)200ml"
+          }
+        ],
+        "reason": "掲載資料は細口のコーヒーポットで「満水容量:(約)380ml、適正容量:(約)200ml」と明記する。少量の湯を注ぐグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_capacity",
+            "quote": "約300mL"
+          }
+        ],
+        "reason": "掲載資料は「ステンレス ドリップポット 目盛り付き MDP74A3A」「約300mL」と明記する。少量の湯を注ぐグループに適合する。直火・IHでは加熱できない旨も記載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもコーヒー用の細口ポットとして識別でき、担当グループに適合する。p3とp4は同じHARIO製だが、掲載資料にそれぞれ異なる型番「VKF-120-HSV」「VKBR-70-HSV」と、実用容量800mL・IH対応／500mL・IH非対応が示されており、同一商品の色や包装だけの違いとは認められない。各商品の掲載情報には、個別に紹介するための事実がある。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
