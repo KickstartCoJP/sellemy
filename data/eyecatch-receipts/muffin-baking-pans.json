@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "27f2a41a524f6aaf6556efdce232580da14769b92754b5a416317ce836b4826e",
+  "generated_at": "2026-12-23T20:50:05.245162+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "eafa0494692b390b62637d7d6c01b164c4f952fd72c392a6a4d78abdac61fdcc",
+  "member_binding_revision": 195,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e4e5048e5b6af274f84584d8a9cbe82f990bc58e43617f7bced6afa6fbc76285",
+  "public_asset": {
+    "bytes": 154678,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "eafa0494692b390b62637d7d6c01b164c4f952fd72c392a6a4d78abdac61fdcc",
+    "public_sha256": "c4d3c6d2470dd8a060ed48448d82e339838af1724763bcd6c2971a6e76dbdcac",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T05-32-08-01a2a49a-a4a6-7ea0-91f4-884fe6a579bf.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 87,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T20:50:05.246659+00:00",
+  "summary": "A home baker fills a six-cavity muffin pan. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a49a-a4a6-7ea0-91f4-884fe6a579bf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 110325,
+    "input_tokens": 116195,
+    "output_tokens": 724,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 116919,
+    "uncached_input_tokens": 5870
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home baking preparation",
+  "visual_qa": {
+    "image_sha256": "eafa0494692b390b62637d7d6c01b164c4f952fd72c392a6a4d78abdac61fdcc",
+    "model": "gpt-6-sol",
+    "reason": "A person is spooning batter into a six-cup muffin pan; the visible hands and objects show no clear anatomical or geometric defects.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
