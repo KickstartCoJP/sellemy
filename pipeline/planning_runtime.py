@@ -117,6 +117,15 @@ def _normalize(value: str) -> str:
 # Exact, evidence-verified aliases for one product class. Do not strip
 # qualifiers globally; "electric", "for children", etc. can define another class.
 _PRODUCT_THEME_ALIASES = {
+    # 2026-12-24: seven live incumbent/candidate pairs confirmed by COO.
+    # These are exact normalized labels, not broad keyword stems.
+    "アルミホイル": "食品用アルミホイル",
+    "壁掛け時計": "掛け時計",
+    "電動ペッパーミル": "電動ソルトペッパーミル",
+    "ピーラー": "手動ピーラー",
+    "調理用トング": "料理用トング",
+    "メイクブラシ用洗浄液": "メイクブラシ用洗浄剤",
+    "タオルハンガー": "タオル掛け",
     "手動ポテトマッシャー": "ポテトマッシャー",
     "野菜用ピーラー": "手動ピーラー",
     "野菜用皮むき器": "手動ピーラー",
