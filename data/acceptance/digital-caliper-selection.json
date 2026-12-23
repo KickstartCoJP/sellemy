@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8a1fbb8dd5d123bb0879c572c95cec995de9d740f21db946363dd51dbf71eb5c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19841,
+    "member_binding_revision": 4,
+    "output_tokens": 1178,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 224,
+    "reused_product_qa": true,
+    "session_id": "01a2a023-2526-7600-8a38-6869cad8d1c8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9d6b4375ada5a8f66b61234131126ec336245b2a1868f1c4998ca5440c7d148c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Adoricの150mmデジタルノギス本体。掲載情報には「大型液晶画面に測定値を大きく表示」「外径、内径、深さ、段差を測定」とあり、用途に沿って紹介できる。レビュー数37061件も人気・定番の切り口を支える。耐久性や測定物を傷つけないという宣伝文句は実証済み性能として扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SCITOOLSの150mmデジタルノギス本体。掲載情報の「文字高10mmの大型液晶表示」「保管や持ち運びに便利なケース付」に基づき紹介できる。レビュー数2451件も人気・定番の切り口を支える。電池の誤食を避けられるという記述は安全性の保証として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "carbon_body",
+            "quote": "材質 アクリロニトリルブタジエンスチレン (ABS), カーボンコンポジットプラスチック（カーボン5%含有）"
+          }
+        ],
+        "reason": "シンワ測定の型番19990。掲載情報に「カーボンコンポジットプラスチック（カーボン5%含有）」「文字高15mm」とあり、素材と表示の事実に沿って紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "carbon_body",
+            "quote": "本体:カーボンファイバー、モジュール:ABS樹脂"
+          }
+        ],
+        "reason": "イーバリューの型番EDV-75。掲載情報に「ミニタイプ 75mm」「本体:カーボンファイバー、モジュール:ABS樹脂」とあり、短い測定範囲の本体として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stainless_body",
+            "quote": "材質 アクリロニトリルブタジエンスチレン (ABS), ステンレス鋼"
+          }
+        ],
+        "reason": "シンワ測定の型番19995。掲載情報に「ステンレス鋼」「測定範囲：0.01～150mm」「読み取りやすい大型液晶」とあり、p3とは型番と掲載素材が異なる本体として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stainless_body",
+            "quote": "材質:ステンレス"
+          }
+        ],
+        "reason": "高儀のサムローラー付き150mmデジタルノギス本体。掲載情報に「材質:ステンレス」「最小読取値:0.01mm」とあり、素材と操作部の構成に沿って紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもデジタルノギス本体で、各掲載情報から異なる商品として識別できる。p3とp5は同じシンワ製だが、型番19990と19995、掲載素材が異なり、同一品の色・包装違いを示す根拠はない。各商品は割り当てられた紹介切り口に適合し、確認できた事実に基づく簡潔な紹介が可能。記事本文がないため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
