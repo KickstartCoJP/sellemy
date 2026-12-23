@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f43c0ed5fea79e77ed03e0d1fc9707890a5eb6d58beb79b58d34b5215afde08b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20583,
+    "member_binding_revision": 4,
+    "output_tokens": 1251,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 279,
+    "reused_product_qa": true,
+    "session_id": "01a2a266-b1b7-76e2-aba1-4a2dacb46d0e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7d243fdf9ab22c77e202ee8f3f0f166b0833c1ba03caa86f6ade9dee3c0b9a46",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【ワイン保存の定番商品】vacu vin（バキュバン）は1986年にオランダで開発されたワイン保存器具"
+          }
+        ],
+        "reason": "掲載資料に「V-20」は「ポンプ1個とストッパー2個」とあり、ワイン保存用の栓を含む商品として識別できる。資料は「ワイン保存の定番商品」とも記載しており、担当グループに合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料の「OXO オクソー ワンプッシュ ワイン ストッパー セット」と、ステンレス部分を押して栓を装着する説明から、ワイン栓として紹介できる。提示された評価件数は5,171件で、「人気・定番」の発見枠にも沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "additional_functions",
+            "quote": "OXO オクソー ワインストッパー & ポワラー 2-in-1"
+          }
+        ],
+        "reason": "掲載タイトルが「ワインストッパー & ポワラー 2-in-1」と明示しており、栓と注ぎ口を備えた商品として担当グループに合う。液だれ防止などの効果を実証済みとは扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "additional_functions",
+            "quote": "星三製作所 ワインボトル栓 (栓抜付) KT-132"
+          }
+        ],
+        "reason": "掲載タイトルの「ワインボトル栓 (栓抜付) KT-132」から、栓抜き付きのワイン栓として識別でき、担当グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "closure_mechanism",
+            "quote": "電池・ポンプ不要の手動プッシュ式真空構造。"
+          }
+        ],
+        "reason": "掲載資料はPourisのワイン栓について「電池・ポンプ不要の手動プッシュ式真空構造」と記載している。閉め方を切り口に紹介できるが、風味を保つ効果は実証済みとは扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "closure_mechanism",
+            "quote": "レバー式ステンレスクリップがテコの原理でボトルをガッチリ押さえつけます。"
+          }
+        ],
+        "reason": "掲載資料はaméliageの商品をワイン・シャンパン用ストッパーとし、「レバー式ステンレスクリップ」によるロック構造を説明している。閉め方を切り口に紹介できるが、密閉性能や炭酸保持の効果は実証済みとは扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠資料には、ワイン栓として用途に合う6つの異なる商品が示されている。各商品は割り当てられた紹介切り口に沿って紹介できる。p2とp3は同じブランドだが、掲載情報ではワンプッシュ式ストッパーと注ぎ口付きストッパーとして機能が異なり、同一商品の色・数量違いとする証拠はない。保存性能や液漏れ防止の効果は掲載文言だけで実証されたものとして扱わない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

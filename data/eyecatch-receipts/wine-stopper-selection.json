@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f43c0ed5fea79e77ed03e0d1fc9707890a5eb6d58beb79b58d34b5215afde08b",
+  "generated_at": "2026-12-23T20:51:58.587437+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "263a218b1a1d2e8fd3ae131b51b36ef54217bf3733ad6ac58d2b97bd19906f26",
+  "member_binding_revision": 195,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7d243fdf9ab22c77e202ee8f3f0f166b0833c1ba03caa86f6ade9dee3c0b9a46",
+  "public_asset": {
+    "bytes": 88574,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "263a218b1a1d2e8fd3ae131b51b36ef54217bf3733ad6ac58d2b97bd19906f26",
+    "public_sha256": "bbf586f2d73c21be784955716b3d7c361831760afca9386a216ebe0017ca5415",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T05-32-08-01a2a49a-a4a6-7ea0-91f4-884fe6a579bf.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 14,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T20:51:58.589398+00:00",
+  "summary": "A hand places a stopper on a partly consumed wine bottle. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a49a-a4a6-7ea0-91f4-884fe6a579bf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 127902,
+    "input_tokens": 133777,
+    "output_tokens": 733,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 134510,
+    "uncached_input_tokens": 5875
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home dining moment",
+  "visual_qa": {
+    "image_sha256": "263a218b1a1d2e8fd3ae131b51b36ef54217bf3733ad6ac58d2b97bd19906f26",
+    "model": "gpt-6-sol",
+    "reason": "ワインボトルにストッパーを差し込む手が自然に見え、記事の内容とも一致している。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
