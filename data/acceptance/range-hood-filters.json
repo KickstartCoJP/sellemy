@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "03877e68a8690005bde0f95761ed5f161640c87b63db8a50d37bbf26ea0b241a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21399,
+    "member_binding_revision": 4,
+    "output_tokens": 1208,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 243,
+    "reused_product_qa": true,
+    "session_id": "01a2a1b6-f57f-7d03-beb5-7096f5224c87",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8cce8e716f18a4fbb6841c95dd8ee2d043301c921bf84b27006a4f25abe2d425",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "東洋アルミ レンジフードフィルター 整流板付専用 約64cm×91cm 1枚入"
+          }
+        ],
+        "reason": "掲載情報に「整流板付専用」「フィルたん S3074」とあり、整流板付きレンジフード向けのフィルターとして識別できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "東洋アルミ パッと貼るだけ深型用フィルター60cm3枚入 2712"
+          }
+        ],
+        "reason": "掲載情報に「パッと貼るだけ深型用フィルター60cm3枚入 2712」とあり、深型用の貼り付けフィルターとして識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "deep_hood_thick",
+            "quote": "東洋アルミ パット貼るだけ厚手スーパー深60cm3枚入"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「厚手スーパー深60cm3枚入」とあり、厚手の深型用フィルターとして紹介できる。p2と共通する掲載説明から、厚さや性能の具体的な差までは判断しない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "deep_hood_thick",
+            "quote": "kireidea レンジフードフィルター 超厚手 深型用 ホワイト 幅34cm×横30cm"
+          }
+        ],
+        "reason": "掲載情報に「超厚手 深型用」とあり、深型向けの厚手フィルターとして識別できる。掲載タイトル中の吸油力については、性能が実証された事実として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "metal_replacement",
+            "quote": "【純正】 富士工業 スロットフィルタ 1枚入り 【RCSF10-3421】"
+          },
+          {
+            "axis_id": "metal_replacement",
+            "quote": "こちらのフィルターに記載の刻印【F341】"
+          }
+        ],
+        "reason": "掲載情報に富士工業のスロットフィルタ「RCSF10-3421」と刻印「F341」が示され、既存フィルターの刻印を手掛かりに選ぶ金属製交換フィルターとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "metal_replacement",
+            "quote": "富士工業 バリューフィルタ 【 VRF10-3421-2 】"
+          },
+          {
+            "axis_id": "metal_replacement",
+            "quote": "バリューフィルタと取り替えられる、フィルターの刻印【F341】【341】【341A】"
+          }
+        ],
+        "reason": "掲載情報に富士工業のバリューフィルタ「VRF10-3421-2」と交換対象の刻印が示されている。p5とは製品名・型番・記載材質が異なる金属製交換フィルターとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもレンジフード用フィルターとして識別でき、指定された紹介切り口に沿って紹介できる。p2とp3は掲載情報に共通部分があるが、通常の深型用と厚手の深型用という商品名の違いがあり、同一商品の証拠はない。p5とp6も型番と製品名が異なる。記事本文は未提出のため、記事に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
