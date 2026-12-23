@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "22af270ac8369bcbb5de7215c92fbbe002800a60b9b22e6da2ae89bb6479f94e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21522,
+    "member_binding_revision": 4,
+    "output_tokens": 1263,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 225,
+    "reused_product_qa": true,
+    "session_id": "01a2a2a5-8ab2-7a82-a82a-9c12ca327756",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "81740b1d4dbe38d4d8b0d09f44238de9e1b49e85ed99fc706f235f5ee86b3599",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "おすすめ度\n4.1 5つ星のうち4.1\n(4,191)"
+          }
+        ],
+        "reason": "掲載名はGihaliの「スーパー スターディ」ヘアディフューザー。レビュー数4,191件の掲載情報があり、「人気・定番」の枠で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【公式】ウィキャン WETECH オールフィット エアディフューザー ヘアディフューザー ドライヤー ディフューザー 温風拡散器 WJ-7009 44～66mm対応"
+          }
+        ],
+        "reason": "掲載名はWETECHのWJ-7009で、p1とは異なる識別情報を持つディフューザー。レビュー数510件の掲載情報があり、「人気・定番」の枠で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "diameter_range",
+            "quote": "本商品のディフューザー ドライヤーは、4 cm 〜 7 cm の吹き出し口に対応可能"
+          }
+        ],
+        "reason": "Lorigunのヘアドライヤー用ディフューザーで、吹き出し口の口径を基準に選ぶ枠に合う。ただし商品名は「4〜6 cm」、説明文は「4 cm 〜 7 cm」と記し、対応範囲の正確な数値は未確認。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "diameter_range",
+            "quote": "テスコム (TESCOM) ヘアドライヤーディフューザー 口径4.0cm～7.0cm対応 パーマ再現性アップ ボリュームアップ ディフューザー カール ウェーブ カーリー ヘアケア ブラック TAD01A-K"
+          }
+        ],
+        "reason": "テスコムのTAD01A-Kとして識別できるディフューザー。掲載情報に吹き出し口の対応口径があり、口径を基準に選ぶ枠に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "specific_fit",
+            "quote": "ヘアドライヤー用 ディフューザー 大口径対応 吹き出し口 外径4.3-8.0cm パーマ くせ毛 カール GD-200 (ホワイト)"
+          }
+        ],
+        "reason": "GihaliのGD-200として識別できるディフューザー。掲載名に大口径対応と外径4.3〜8.0cmが示され、割り当てられた枠に合う。p1と同一商品であることを示す積極的な根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "specific_fit",
+            "quote": "ダイソン ドライヤー ディフューザー 互換品 HD01 HD02 HD04 HD08 HD15 対応 カール パーマ くせ毛 グレー"
+          }
+        ],
+        "reason": "PALTIAの特定機種向け互換ディフューザーとして識別できる。掲載名に対応対象のドライヤー型番が示され、特定機種への対応で選ぶ枠に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもヘアドライヤー用ディフューザーで、掲載情報から各グループに沿った紹介が可能。p1とp5は同じブランドだが、同一商品と示す根拠はなく、掲載された対応口径と商品名も異なる。p3の対応口径は商品名と説明文で食い違うため、具体的な数値は未確認として扱う。記事は未提出のため、本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
