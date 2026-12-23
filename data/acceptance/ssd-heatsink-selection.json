@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "bde9242fcd3002270a1bbd0ac2f1fa1999b87aa7c165c3621ffb720f1948adfe",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20596,
+    "member_binding_revision": 4,
+    "output_tokens": 1035,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 245,
+    "reused_product_qa": true,
+    "session_id": "01a2a510-af2c-7b40-bd80-9b59b1c30cab",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "289b8354ba88295619e929ceb5243c3c1adfd5c4d4b034eeb4d53f54a79c2b98",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載文に「GLOTRENDS M.2 SSD ヒートシンク（2280 NVMe/SATA SSD用、薄型）」とあり、対象製品を識別できる。定番候補として紹介可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載文に「SABRENT M.2 NVMe PS5ヒートシンク」と型番「SB-PSHS」があり、PS5向けのヒートシンクとして識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_copper",
+            "quote": "銅製 M.2 SSD ヒートシンク 1.5mm 薄型"
+          }
+        ],
+        "reason": "確認済みの商品掲載文に「銅製 M.2 SSD ヒートシンク 1.5mm 薄型」とあり、薄型の銅製ヒートシンクという紹介切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_copper",
+            "quote": "Easycargo ノートパソコン M.2 ヒートシンクキット スリム銅ヒートシンク"
+          }
+        ],
+        "reason": "確認済みの商品掲載文に「Easycargo」「スリム銅ヒートシンク」とあり、薄型の銅製ヒートシンクとして紹介できる。2個パックという販売数量を別商品の根拠にはしていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fan_equipped",
+            "quote": "2280 SSDのみ用 20mmファン付き"
+          }
+        ],
+        "reason": "確認済みの商品掲載文に「2280 SSDのみ用 20mmファン付き」と型番「C2600Fan」があり、ファン搭載型として識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fan_equipped",
+            "quote": "60mm角ファン搭載 ヒートパイプ採用 M2 SSD ヒートシンク Type2280専用 M2-THREE"
+          }
+        ],
+        "reason": "確認済みの商品掲載文に「60mm角ファン搭載 ヒートパイプ採用 M2 SSD ヒートシンク Type2280専用 M2-THREE」とあり、ファン搭載型として識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6件はいずれもM.2 SSD用ヒートシンクとして識別でき、割り当てられた紹介グループに適合する。確認できた商品情報で各商品を紹介でき、同一本体の色・数量違いなどを示す積極的な証拠はない。記事本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
