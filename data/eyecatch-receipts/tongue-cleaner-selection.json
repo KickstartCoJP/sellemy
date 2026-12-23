@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "066c85f71adc8a486a3800fed5ae348c12d6e0a4273177e907df1dc30d48703b",
+  "generated_at": "2026-12-23T05:48:18.921776+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4a1157263957d1e0e067d5fb045ab482967eb16a9323673ba26fc10fb994bbb0",
+  "member_binding_revision": 194,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a5b784422183a84b4e44317be3119a5c5ca71584e24eaa29dcd0f80be3fb418b",
+  "public_asset": {
+    "bytes": 80010,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4a1157263957d1e0e067d5fb045ab482967eb16a9323673ba26fc10fb994bbb0",
+    "public_sha256": "58e8ad6ef796e2a3517b970d05b52f3529f839e2641e353e0c639a45495cbfaf",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T11-45-31-01a2a0ca-2116-7f12-afca-9a84f2b5e4c4.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 78,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T05:48:18.923198+00:00",
+  "summary": "洗面台で舌ブラシを手に取る場面。毛先の形とジェル・収納ケースが見える。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a0ca-2116-7f12-afca-9a84f2b5e4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 148341,
+    "input_tokens": 154446,
+    "output_tokens": 835,
+    "reasoning_output_tokens": 55,
+    "total_tokens": 155281,
+    "uncached_input_tokens": 6105
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "washbasin preparation lifestyle",
+  "visual_qa": {
+    "image_sha256": "4a1157263957d1e0e067d5fb045ab482967eb16a9323673ba26fc10fb994bbb0",
+    "model": "gpt-6-sol",
+    "reason": "舌ブラシとケースが洗面台に置かれ、手指や物の形状に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
