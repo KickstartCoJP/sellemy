@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cc5d535bd12ccc6a510ab51d5dca5c58a62008b1bf0bad456d06b90a8e9c8b38",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21467,
+    "member_binding_revision": 4,
+    "output_tokens": 1183,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 235,
+    "reused_product_qa": true,
+    "session_id": "01a2a3dd-f986-7b03-825a-2c313bde781c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3a0b347315ffb1c28615bc74732f3b021cbab84888e4d24decf40d777e1aee7c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「TOFU ヘアファンデーション」「白髪隠し」「パウダー」と明記する。掲載情報には分け目・生え際への使用も記載され、定番商品を探す読者にヘア用パウダーとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「THICK FIBER」「ルートタッチアップパウダー」「白髪隠し」と明記する。掲載情報には付属ブラシで根元付近に塗る方法があり、商品として紹介できる。耐水・耐汗性能の宣伝文句を検証済みの性能として扱う必要はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "puff_application",
+            "quote": "パフとボトルの一体型なので普段使うのが難しい生え際、つむじなど場所でも、ヘアファンデで白髪を自然に隠すことができます。"
+          }
+        ],
+        "reason": "SMHヘアファンデーションは、掲載タイトルと説明にパフ一体型で生え際や分け目の白髪に使うヘアパウダーと記載されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "puff_application",
+            "quote": "【研究を重ねたN/H独自のパフでスピーディーかつピンポイント塗布が可能】"
+          }
+        ],
+        "reason": "Ｎ／Ｈの掲載タイトルは白髪隠し用のヘアファンデーション・パウダーと明記し、説明はパフでの塗布を明示する。仕上がりや所要時間の宣伝文句を事実として採用せずに紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "root_touch_up",
+            "quote": "薄毛・根元の白髪を自然にカバーするヘア用パウダー。"
+          }
+        ],
+        "reason": "セザンヌ ヘアメイクパウダーは、掲載情報に根元の白髪をカバーするヘア用パウダーと明記され、割り当てられたグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "root_touch_up",
+            "quote": "Boobeen ヘアシャドウパウダーキット、根元タッチアップパウダーカバーヘアカラー、白髪の根元用 ブラシ付き テンポラリーコンシーラーパウダー（ミディアムブラウン）"
+          }
+        ],
+        "reason": "Boobeenの掲載タイトルは白髪の根元用タッチアップパウダーと明記する。説明にも根元への使用と付属ブラシが記載され、ヘア用商品として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はそれぞれ異なるブランド・商品名で識別でき、いずれも白髪や生え際を扱うヘア用パウダーとして企画に適合する。各商品の掲載情報には、割り当てられた紹介グループに沿って個別に紹介できる事実がある。色やセット内容だけが異なる同一商品の組み合わせを示す証拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

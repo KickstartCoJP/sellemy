@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cc5d535bd12ccc6a510ab51d5dca5c58a62008b1bf0bad456d06b90a8e9c8b38",
+  "generated_at": "2026-12-23T22:00:37.144494+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "99721004362791518d51f6d8c6755bdb83793749b1eca6e7e2f786356160961a",
+  "member_binding_revision": 198,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3a0b347315ffb1c28615bc74732f3b021cbab84888e4d24decf40d777e1aee7c",
+  "public_asset": {
+    "bytes": 92100,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "99721004362791518d51f6d8c6755bdb83793749b1eca6e7e2f786356160961a",
+    "public_sha256": "53a06f18f99d80b99577871b1957db405eea31ccaa6e154469f89eb7bfdd475e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-47-31-01a2a4df-ac2a-7ed1-b1b4-00d8ec5e6518.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 20,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T22:00:37.145557+00:00",
+  "summary": "鏡の前で髪の生え際にパウダーをのせる一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a4df-ac2a-7ed1-b1b4-00d8ec5e6518",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 95291,
+    "input_tokens": 99543,
+    "output_tokens": 738,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 100281,
+    "uncached_input_tokens": 4252
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity hair-root application scene",
+  "visual_qa": {
+    "image_sha256": "99721004362791518d51f6d8c6755bdb83793749b1eca6e7e2f786356160961a",
+    "model": "gpt-6-sol",
+    "reason": "鏡を見ながら生え際にパウダーを塗る場面で、見えている手指や物の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
