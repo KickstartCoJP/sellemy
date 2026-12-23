@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "98b7025bfece74c869136052f0534038141fc1fa9a7b2fba973a55baea7f1940",
+  "generated_at": "2026-12-23T21:50:38.276621+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2067f5f34e61adc2b9b30a105808e263bac15012a538fa08889b79dc45d48d62",
+  "member_binding_revision": 198,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "65856f5af91841f07f59b61349ef675455a6155e69bd124d953ef4404b98b176",
+  "public_asset": {
+    "bytes": 107312,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2067f5f34e61adc2b9b30a105808e263bac15012a538fa08889b79dc45d48d62",
+    "public_sha256": "56b3099408cacf3f3f791837aa780426bdc173cdb567e597499e59a13965f7ea",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-47-31-01a2a4df-ac2a-7ed1-b1b4-00d8ec5e6518.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 4,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:50:38.277672+00:00",
+  "summary": "キッチン扉のタオルバーにタオルを掛ける一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a4df-ac2a-7ed1-b1b4-00d8ec5e6518",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 57275,
+    "input_tokens": 61540,
+    "output_tokens": 744,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 62284,
+    "uncached_input_tokens": 4265
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen installation scene",
+  "visual_qa": {
+    "image_sha256": "2067f5f34e61adc2b9b30a105808e263bac15012a538fa08889b79dc45d48d62",
+    "model": "gpt-6-sol",
+    "reason": "タオルハンガーをキッチンの扉に設置した場面で、手や器具に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

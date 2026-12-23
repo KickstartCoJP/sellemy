@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "98b7025bfece74c869136052f0534038141fc1fa9a7b2fba973a55baea7f1940",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18278,
+    "member_binding_revision": 4,
+    "output_tokens": 1302,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 213,
+    "reused_product_qa": true,
+    "session_id": "01a2a463-850b-7053-b792-1f8736d27f60",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "65856f5af91841f07f59b61349ef675455a6155e69bd124d953ef4404b98b176",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "山崎実業(Yamazaki) キッチン タオルハンガーバー ホワイト タワー tower"
+          }
+        ],
+        "reason": "掲載資料に「キッチン タオルハンガーバー ホワイト タワー tower」「扉の厚みにぴったり調節」とあり、扉に取り付けるタオル掛けとして紹介できる。https://www.amazon.co.jp/dp/B01KXGTYVQ",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "山崎実業 タオルハンガー プレート ホワイト 2793"
+          }
+        ],
+        "reason": "掲載資料に「タオルハンガー プレート ホワイト 2793」「取付方式:シンクドア用」とあり、p1とは異なる商品名と設置対象で紹介できる。https://www.amazon.co.jp/dp/B01BXZTSRG",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "screw_mounted_bar",
+            "quote": "池永鉄工(Ikenaga Iron Works) タオルハンガー タオル掛け ねじ式 ステンレス 30cm 日本製 ST-300"
+          }
+        ],
+        "reason": "掲載名に「タオル掛け ねじ式 ステンレス 30cm 日本製 ST-300」とあり、ねじ取付のバー型に該当する。https://www.amazon.co.jp/dp/B0083P2PDY",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "screw_mounted_bar",
+            "quote": "設置タイプ ねじ込み式"
+          }
+        ],
+        "reason": "掲載名は「SH-AC30TB タオルバー ホワイト 400mm」で、資料に「設置タイプ ねじ込み式」とある。p3とはブランドと型番が異なる。https://www.amazon.co.jp/dp/B0BBQCRFFH",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ring_shape",
+            "quote": "TOTO タオルリング YT410"
+          }
+        ],
+        "reason": "掲載名に「TOTO タオルリング YT410」とあり、リング型のタオル掛けとして紹介できる。https://www.amazon.co.jp/dp/B00BCVTYXA",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ring_shape",
+            "quote": "レック ストロング オープン タオルリング (タオル掛け) 木ネジ + アンカー"
+          }
+        ],
+        "reason": "掲載名に「オープン タオルリング」、資料に「取付方法:木ネジ+アンカー」とあり、リング型の別商品として紹介できる。https://www.amazon.co.jp/dp/B0035IEBAO",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもタオル掛け本体で、割り当てられた紹介切り口に合う。p1とp2は同じメーカーだが、掲載名は「タワー tower」と「プレート ホワイト 2793」で、寸法と取付方式の記述も異なる。同一本体の色・包装違いとする肯定的な根拠はない。各商品を資料で確認できる範囲で紹介できる。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
