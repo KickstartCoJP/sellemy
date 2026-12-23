@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "97f83fcf72e68c7a01a436d0a68d0ab29fa544c26d3dc0ebe6458314045604ee",
+  "generated_at": "2026-12-23T21:23:47.593419+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fdc7431f54d53bc411be9151ba82100cf6a0fc98eaaaf93039fbc152b2a8929e",
+  "member_binding_revision": 197,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "673c5fe52a626d162c7299d2484c53ed2286048c5a9934c5c48a05ab7fb1857a",
+  "public_asset": {
+    "bytes": 107406,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "fdc7431f54d53bc411be9151ba82100cf6a0fc98eaaaf93039fbc152b2a8929e",
+    "public_sha256": "141e18b09a8e1ba99cd217f20e1bb4f45344e97cd6fb0817fb5e33746b90811e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-02-51-01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 99,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:23:47.594548+00:00",
+  "summary": "壁面の歯ブラシ収納と洗面台の空間を描いた、文字なしの1536×1024 PNG。",
+  "thread_id": "01a2a4c8-a3ae-72a0-b3c4-b02fd1d7c0fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 72332,
+    "input_tokens": 79096,
+    "output_tokens": 1029,
+    "reasoning_output_tokens": 139,
+    "total_tokens": 80125,
+    "uncached_input_tokens": 6764
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in bathroom lifestyle scene",
+  "visual_qa": {
+    "image_sha256": "fdc7431f54d53bc411be9151ba82100cf6a0fc98eaaaf93039fbc152b2a8929e",
+    "model": "gpt-6-sol",
+    "reason": "歯ブラシを壁掛けのホルダーに収納する場面で、手や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
