@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3648b8c60f866d0eae09293f675015d87a0687c95f71a97297a3ee70d3cb50ec",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18965,
+    "member_binding_revision": 4,
+    "output_tokens": 1158,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 224,
+    "reused_product_qa": true,
+    "session_id": "01a2a16c-9f18-7222-a845-bc6338756a34",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "11c651aaed7224830c2a277b97088d4d6a6359b28f51961c1188c5ce7a2cb41a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「SHISEIDO メーキャップ チップ ・ ブラシ KATANA FUDE アイライニングブラシ」から商品を識別できる。アイライニングブラシとして「人気・定番」の紹介枠で扱えるが、具体的な性能はこの資料から主張できない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「貝印 Docchi-mo Brush for Eye」で、商品説明には「斜めカットブラシは細いラインが描きやすく」とある。アイライナー用途を含む2in1ブラシとして個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "natural_hair",
+            "quote": "毛の素材 ポニー毛"
+          }
+        ],
+        "reason": "掲載名「ROWNYEON アイライナーブラシ…J39」と素材欄「毛の素材 ポニー毛」により、天然毛の紹介枠に適合する。素材の性能に関する宣伝文句は実証済みの効果として扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "natural_hair",
+            "quote": "全成分 : セーブル"
+          }
+        ],
+        "reason": "掲載名「shu uemura(シュウ ウエムラ) アイライナーブラシ Natural 4F」と「全成分 : セーブル」の記載から、天然毛のアイライナーブラシとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "synthetic_fiber",
+            "quote": "毛の素材 PBT（人工毛）"
+          }
+        ],
+        "reason": "掲載名にCM161と「1本2役 斜め型 円弧型」があり、素材欄に「毛の素材 PBT（人工毛）」とある。合成繊維の紹介枠に適合し、p3のJ39とは異なる商品として識別できる。仕上がりなどの宣伝上の効果は断定できない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "synthetic_fiber",
+            "quote": "竹宝堂 CHIKUHODO K-5 K-Series アイライナーブラシ 携帯用 PBT(合成繊維) 熊野筆 化粧筆"
+          }
+        ],
+        "reason": "掲載名は「竹宝堂 CHIKUHODO K-5 K-Series アイライナーブラシ 携帯用 PBT(合成繊維)」で、キャップ付き携帯用という紹介理由も記載されている。一方、素材欄には「PBT（合成繊維）」と「材質 アニマルヘアー」が併記されており、毛材質の断定にはこの食い違いの解消が必要。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は型番・商品名で識別でき、いずれもアイライナーブラシとして企画に適合する。各紹介切り口に2商品ずつ割り当てられ、掲載資料から各商品を個別に紹介できる。p3とp5は同ブランドだが、掲載名はそれぞれJ39とCM161で、同一商品を示す積極的な根拠はない。p6の材質欄には記載の食い違いがあるため、素材を断定する際は解消が必要。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
