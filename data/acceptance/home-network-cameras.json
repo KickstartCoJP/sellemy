@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "10d9d3e3efb6054adcf931540baee110dfb9d11dfe529458cfab9205c75aa706",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22343,
+    "member_binding_revision": 4,
+    "output_tokens": 1149,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 106,
+    "reused_product_qa": true,
+    "session_id": "01a2a1e6-220e-7813-b84d-f734adc18e4f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7ec9a7a49eacd0db8509b7f3cc61fe558ff4ef2c20a468e99cee835c805f3b46",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "モデル名 ‎Tapo C200\n接続技術 Wi-Fi 内蔵\n屋内/屋外使用 インドア"
+          }
+        ],
+        "reason": "掲載情報はTapo C200を屋内用Wi-Fiカメラと明示している。見守り用途のカメラとして紹介でき、人気・定番の切り口に配置された商品として成立する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "モデル名 Tapo C500\n接続技術 ワイヤレス\n屋内/屋外使用 屋外用"
+          }
+        ],
+        "reason": "掲載情報はTapo C500を屋外用Wi-Fiカメラと明示している。p1とは型番と設置場所が異なり、人気・定番の切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "outdoor_poe",
+            "quote": "【迅速でシンプルなPoE給電】PoE（Power over Ethernet）技術により、この屋外用ブレット型カメラは、ネットワークケーブル1本で映像の送信と電源の供給が可能です。"
+          }
+        ],
+        "reason": "掲載情報はRLC-810Aを屋外用の有線PoEカメラと明示しており、割り当てられた切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "outdoor_poe",
+            "quote": "【より迅速でシンプルなPoE設置】： PoE（パワーオーバーイーサネット、WiFi接続ではない）技術により、この屋外用ブレット型カメラは、ネットワークケーブル1本で映像の送信と電源の供給が可能です。"
+          }
+        ],
+        "reason": "掲載情報はRLC-811Aを屋外用の有線PoEカメラと明示している。p3のRLC-810Aとは型番が異なり、掲載情報には5倍光学ズームという機能上の違いも示されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_indoor_outdoor",
+            "quote": "屋内/屋外使用 インドア, 屋外用\n電源 電池式"
+          }
+        ],
+        "reason": "掲載情報はTapo C425を屋内外で使う電池式Wi-Fiカメラと示しており、充電式で屋内外への設置を検討する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable_indoor_outdoor",
+            "quote": "Anker Eufy (ユーフィ) eufyCam C35 ブラック 屋内外兼用防犯カメラ 充電式 2K 360度撮影"
+          }
+        ],
+        "reason": "掲載情報はeufyCam C35を屋内外兼用の充電式カメラと示しており、割り当てられた切り口に合う。タイトルの「2K」と詳細欄の「1080p」は一致しないため、解像度は未確認として扱う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報のみの審査。6商品は掲載情報からそれぞれ識別でき、いずれもネットワークカメラで、割り当てられた紹介切り口に合う。p3とp4は同一ブランドだが型番がRLC-810AとRLC-811Aで異なり、p1・p2・p5もそれぞれTapo C200・C500・C425と識別できる。p6の解像度表記には掲載情報内で不一致があるため、その数値を記事の確定事実として使わないこと。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

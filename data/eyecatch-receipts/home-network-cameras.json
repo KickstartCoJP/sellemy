@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "10d9d3e3efb6054adcf931540baee110dfb9d11dfe529458cfab9205c75aa706",
+  "generated_at": "2026-12-23T22:47:46.868189+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d9aba7a077f770b729784faf84ec8f6de9256a1aba43e4ee7ab4b6e88fc9f9e8",
+  "member_binding_revision": 200,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7ec9a7a49eacd0db8509b7f3cc61fe558ff4ef2c20a468e99cee835c805f3b46",
+  "public_asset": {
+    "bytes": 77310,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d9aba7a077f770b729784faf84ec8f6de9256a1aba43e4ee7ab4b6e88fc9f9e8",
+    "public_sha256": "61a5c131790411a8307e86066cc9eecf987ceba54e4648c079dec83d12761ff2",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-37-17-01a2a50d-39c2-7d90-bcba-459022ae40c7.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 94,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T22:47:46.869713+00:00",
+  "summary": "A single home camera being positioned near an entryway. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a50d-39c2-7d90-bcba-459022ae40c7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 68392,
+    "input_tokens": 72572,
+    "output_tokens": 829,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 73401,
+    "uncached_input_tokens": 4180
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial installation scene",
+  "visual_qa": {
+    "image_sha256": "d9aba7a077f770b729784faf84ec8f6de9256a1aba43e4ee7ab4b6e88fc9f9e8",
+    "model": "gpt-6-sol",
+    "reason": "玄関付近にネットワークカメラを設置する場面で、手や機器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
