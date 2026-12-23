@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6e1a6cf30fa2b205a194f160d35007799d424aaca712b835f781d5d89aeb006d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20593,
+    "member_binding_revision": 4,
+    "output_tokens": 1157,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 268,
+    "reused_product_qa": true,
+    "session_id": "01a2a3e8-44cb-72b3-8974-c2098adc6ceb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9639f092e994d6e0d72d2787b6ad816d39ef9a146f6620a7cc98993dc0db883f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【7種サイズ】ヘアカーラーの長さは18cmで、直径：22mm、18mm、16mm、14mm、13mm、12mm、11mm 7種サイズがあります。"
+          }
+        ],
+        "reason": "掲載情報の「AIDUCHO」「42PCS」「7種サイズ」から、複数サイズの手巻きカーラーとして紹介できる。熱による損傷がないという販売上の主張は実証済みの効果として扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「ラッキー 美人巻きカーラー 114-01A 40mm ピンク」から、40mmのカーラーとして識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aluminum_core",
+            "quote": "アルミがドライヤーの熱を効率よく伝えて速攻巻き髪"
+          }
+        ],
+        "reason": "掲載名「マペペ ヒートカーラー(3ケ) L」と、アルミを使う旨の掲載情報が担当グループに合う。速く巻けるという効果の断定は避ける。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aluminum_core",
+            "quote": "✅【アルミ内蔵で時短スタイリング】熱を効率よく伝えるアルミプレート内蔵。"
+          }
+        ],
+        "reason": "Soraveの3cm・4cm・5cmセットとして識別でき、掲載情報にアルミプレート内蔵とある。時短や仕上がりの効果は実証済みと扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bangs_fixing",
+            "quote": "本体表面にはフック形状の起毛を採用しており、髪をやさしくしっかりキャッチ。巻くだけでピタッと固定でき、クリップやピンを使わなくてもズレにくい構造です。"
+          }
+        ],
+        "reason": "NZ-baseの50mm前髪カーラーで、フック形状の起毛によるピン不要の留め方が示されている。p6のクリップ構造とは異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bangs_fixing",
+            "quote": "フック状の突起がしっかり噛み合うクリップ構造で髪をやさしく固定。"
+          }
+        ],
+        "reason": "NZ-baseのクリップ付き前髪カーラーとして識別でき、クリップで留める構造が担当グループに合う。p5との違いは色やセット数だけではない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもヘアカーラーとして識別でき、担当グループで紹介できる。p5とp6は同ブランドだが、p5の掲載情報は「クリップやピンを使わなくても」固定できる構造、p6は「クリップ構造」と明記しており、機能構造が異なる。商品記事は未提出のため、記事に関する項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
