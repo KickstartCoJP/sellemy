@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "373bfdf34ddadf364c6241276a45fc54528ef41cc2d2a824374d2ecadd587aa2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19006,
+    "member_binding_revision": 4,
+    "output_tokens": 1138,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 190,
+    "reused_product_qa": true,
+    "session_id": "01a2a23c-4aa3-7c42-bc1d-5301583d83c6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7058e2054fcc07992f60ba57a64a0c1fc2e32168a2039a3039b8b5c266ae7e7c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ナプラ N. オムシアクリーム 100g"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトルは「ナプラ N. オムシアクリーム 100g」。抜粋にも「なめらかなクリームワックス」とあり、ヘアスタイリング用途の商品として紹介できる。評価4.4、レビュー1500件という提供データから、人気・定番の切り口にも適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "モモリしっとりまとまるヘアクリーム"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトルは「モモリしっとりまとまるヘアクリーム」。抜粋に内容量150gと香りの記載があり、個別に紹介できる。評価4.2、レビュー922件という提供データから、人気・定番の切り口にも適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hair_up",
+            "quote": "マー&ミー 親子で使える まとめ髪 クリーム 75g"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトルに「マー&ミー 親子で使える まとめ髪 クリーム 75g」とあり、まとめ髪用クリームとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hair_up",
+            "quote": "【用途】濡れ髪ヘア、バレエのまとめ髪にも"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトルは「黒ばら本舗 ツバキオイル ヘアクリーム 150g」。抜粋に「【用途】濡れ髪ヘア、バレエのまとめ髪にも」とあり、担当する切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "moist_finish",
+            "quote": "Genos ジェノス ヘアクリーム 超しっとり"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトルは「Genos ジェノス ヘアクリーム 超しっとり」。抜粋も「超しっとりヘアクリーム」と記し、しっとりした仕上がりを選ぶ切り口に適合する。商品属性欄には形状「オイル」との不一致があるため、その形状は本文で断定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "moist_finish",
+            "quote": "特徴　傷んだ髪を補修しながらしっとりまとまる"
+          }
+        ],
+        "reason": "確認済みの商品掲載タイトルは「ロゼノア ローズヘアクリーム 150g」。抜粋に「しっとりまとまる」とあり、担当する切り口に適合する。p4とは同じメーカーの掲載だが、商品名と系列が異なり、同一商品の色や包装だけの違いを示す根拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもヘアスタイリング用クリームとして識別でき、割り当てられた紹介切り口に適合する。掲載タイトルと確認済みの商品抜粋には、各商品を個別に紹介するための事実がある。明白な重複や無関係な商品は認められない。記事本文がないため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
