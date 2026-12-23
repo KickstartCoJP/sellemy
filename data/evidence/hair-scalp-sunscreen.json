@@ -1,0 +1,404 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/hair-scalp-sunscreen.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "leave_in_treatment",
+      "keywords": [
+        "洗い流さないヘアトリートメント"
+      ],
+      "label": "洗い流さないヘアトリートメント"
+    },
+    {
+      "id": "hair_styling_balm",
+      "keywords": [
+        "髪を整えるUVバーム"
+      ],
+      "label": "髪を整えるUVバーム"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/hair-scalp-sunscreen/hair-scalp-sunscreen.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "17c39704892491bd1c16cafdeb5af974263bbbe3cd94d0c68e6f45eb37b3eff5",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 20000,
+      "member_binding_revision": 4,
+      "output_tokens": 1234,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 281,
+      "session_id": "01a2a4a9-876d-7053-89e0-b68295e72355",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "透明タイプなので白浮きせず、髪・頭皮のUV対策やメイクの上からも使用できます。"
+            }
+          ],
+          "reason": "コーセー公式資料に「髪・頭皮」とあり、髪と頭皮に使うUVスプレーとして紹介できる。人気・定番の切り口には提示された評価・レビュー件数も利用できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "普段使いにピッタリなスプレータイプの日焼け止め。髪にも体にも使えて、紫外線から全身を守ります。"
+            }
+          ],
+          "reason": "確認済みの商品掲載文に「髪にも体にも使えて」とあり、髪に使うUVスプレーとして紹介できる。頭皮への使用や付随する効能は、この資料からは断定しない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "leave_in_treatment",
+              "quote": "セラムとエマルジョンはタオルドライ後の濡れ髪用、日焼けが気になる分け目の頭皮にも使用可。"
+            }
+          ],
+          "reason": "セラムという商品名で識別でき、メーカー資料がタオルドライ後の濡れ髪と分け目の頭皮への使用を示す。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "leave_in_treatment",
+              "quote": "エマルジョンとセラムはタオルドライ後の濡れ髪用。分け目の頭皮への使用も案内。"
+            }
+          ],
+          "reason": "エマルジョンという商品名でp3のセラムと区別できる。メーカー資料がタオルドライ後の濡れ髪と分け目の頭皮への使用を示す。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "hair_styling_balm",
+              "quote": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バーム【日焼け止め】【髪用】"
+            }
+          ],
+          "reason": "確認済みの商品名が髪用のスタイリングバームと明示しており、該当する切り口で紹介できる。ヘアカラーの色落ち防止効果は、この商品掲載文だけを根拠に断定しない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "hair_styling_balm",
+              "quote": "ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF30 / PA+++ 40g〈ヘアバーム・ハンドクリーム〉"
+            }
+          ],
+          "reason": "確認済みの商品名が乾いた髪用のヘアバームと明示している。p3・p4の濡れ髪用トリートメントとは形状と使用場面で区別できる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はスプレー、洗い流さないトリートメント、髪用バームとして企画に適合する。p3とp4はセラムとエマルジョン、p6は乾いた髪用バームとして商品名と資料で区別できる。各商品を根拠のある範囲で紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "サンカット プロテクトＵＶ 日焼け止め スプレー 大容量 キングサイズ 300g ＳＰＦ５０＋ ＰＡ＋＋＋＋耐水性★ KOSE",
+      "asin": "B07T7KHB66",
+      "brand": "サンカット",
+      "candidate_price_observed_at": "2026-12-23T14:09:25.136083+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41FUGjkXBrL._AC_UL320_.jpg",
+      "observed_price": 1790,
+      "product_id": "AMZ-B07T7KHB66",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p1",
+      "review_count": 637,
+      "search_key": "サンカット プロテクトＵＶ 日焼け止め スプレー 大容量 キングサイズ 30",
+      "selection_reason": "サンカット プロテクトＵＶ 日焼け止め スプレー 大容量 キングサイズ 300g ＳＰＦ５０＋ ＰＡ＋＋＋＋耐水性★ KOSE",
+      "sources": [
+        {
+          "brand": "サンカット",
+          "excerpt": "サンカット プロテクトＵＶ 日焼け止め スプレー 大容量 キングサイズ 300g ＳＰＦ５０＋ ＰＡ＋＋＋＋耐水性★ KOSE\nこの商品について\nパッケージ重量: 0.38 kg\nサイズ: 300グラム (x 1) › もっと見る\n香り 無香\n商品特長 【ＳＰＦ５０＋　ＰＡ＋＋＋＋耐水性★】日やけ止めスプレー累計売上第１位※。※インテージＳＲＩ＋日やけ止めスプレー（セルフ・薬系）市場２０２０年６月～２０２３年５月の累計販売金額, 瞬さら！簡単手軽に隙なくまもりぬく、速乾透明ＵＶスプレー。, 肌にしっかり密着し、花粉・ちり・ほこり・ＰＭ２．５などの環境ストレスからもまもります。, 透明タイプなので白浮きせず、髪・頭皮のUV対策やメイクの上からも使用できます。, 通常品の5本分！たっぷり使えるお得なキングサイズ。 表示を増やす\n日焼け防止指数 50 日焼け防止指数（SPF）\n商品の重量 377 g\n商品の個数 1\nユニット数 300.0 グラム\n肌タイプ オイリー肌, 乾燥肌, 全肌質, 敏感肌, 混合肌\nブランド サンカット\n商品体積 0.3 キログラム\n防水レベル 耐水 表示を増やす\nサンカットのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "サンカット プロテクトＵＶ 日焼け止め スプレー 大容量 キングサイズ 300g ＳＰＦ５０＋ ＰＡ＋＋＋＋耐水性★ KOSE",
+          "url": "https://www.amazon.co.jp/dp/B07T7KHB66",
+          "verified": true
+        },
+        {
+          "brand": "サンカット",
+          "excerpt": "SPF50+ PA++++、髪・頭皮、メイク上可。顔に使うときは一度手のひらへ出して少量ずつ伸ばす。成分LPGとエタノール。",
+          "source_type": "manufacturer",
+          "title": "コーセー公式 サンカット プロテクトUVスプレー300g",
+          "url": "https://maison.kose.co.jp/site/g/gWIXE/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ALITTLE UVスプレー 日焼け止め スプレー 顔 髪 全身 SPF50+ PA++++ ウォータープルーフ 日焼け 消臭 メイクプロテクト 虫除け",
+      "asin": "B0BYRQSM1P",
+      "brand": "ALITTLE",
+      "candidate_price_observed_at": "2026-12-23T14:09:25.136083+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71f7z4XKjDL._AC_UL320_.jpg",
+      "observed_price": 2380,
+      "product_id": "AMZ-B0BYRQSM1P",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 578,
+      "search_key": "ALITTLE UVスプレー 日焼け止め スプレー 顔 髪 全身 SPF50+",
+      "selection_reason": "ALITTLE UVスプレー 日焼け止め スプレー 顔 髪 全身 SPF50+ PA++++ ウォータープルーフ 日焼け 消臭 メイクプロテクト 虫除け",
+      "sources": [
+        {
+          "brand": "ALITTLE",
+          "excerpt": "ALITTLE UVスプレー 日焼け止め スプレー 顔 髪 全身 SPF50+ PA++++ ウォータープルーフ 日焼け 消臭 メイクプロテクト 虫除け\nこの商品について\n✅【ALITTLE UVカットミストスプレー】普段使いにピッタリなスプレータイプの日焼け止め。髪にも体にも使えて、紫外線から全身を守ります。\n✅【強力UVカット】SPF50+PA++++、しかもロングUVA対応で、強力UVをカット。特に、他の紫外線に比べ波長が長く、一年中降り注いでいるUVA（紫外線A波）もしっかりガード。\n✅【4つの特徴】①紫外線を集中ブロックする最高水準のSPF50+PA++++②虫よけ、消臭、皮脂抑制など多様な成分を配合③ひんやりとした清涼感で、ベタつきを抑えサラサラの肌へ④ウォータープルーフ、肌へのダメージ軽減、石鹸で簡単オフなどの嬉しい機能性 › もっと見る\n香り グレープフルーツ\n商品特長 ウォータープルーフ, 日焼け止め・虫除け・ウォータープルーフ・消臭ケアを併せ持つマルチ日焼け止めスプレー, 消臭ケア, 紫外線保護, 虫除け\n日焼け防止指数 50 日焼け防止指数（SPF）\n商品の重量 80 g\n商品の個数 1\nユニット数 1.0 個\n肌タイプ 普通肌\n商品寸法 (長さx幅x高さ) 38 x 38 x 125 mm\nブランド ALITTLE\n商品体積 50 ミリリットル 表示を増やす\nALITTLEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ALITTLE UVスプレー 日焼け止め スプレー 顔 髪 全身 SPF50+ PA++++ ウォータープルーフ 日焼け 消臭 メイクプロテクト 虫除け",
+          "url": "https://www.amazon.co.jp/dp/B0BYRQSM1P",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ミルボン MILBON エルジューダ サンプロテクト セラム SPF30 PA+++ 120mL アウトバストリートメント",
+      "asin": "B0BYTWYLKV",
+      "brand": "ミルボン(MILBON)",
+      "candidate_price_observed_at": "2026-12-23T14:09:25.136083+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "leave_in_treatment",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31FO3fZP5gL._AC_UL320_.jpg",
+      "observed_price": 2113,
+      "product_id": "AMZ-B0BYTWYLKV",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p3",
+      "review_count": 238,
+      "search_key": "ミルボン(MILBON) ミルボン MILBON エルジューダ サンプロテクト セラム S",
+      "selection_reason": "ミルボン MILBON エルジューダ サンプロテクト セラム SPF30 PA+++ 120mL アウトバストリートメント",
+      "sources": [
+        {
+          "brand": "ミルボン(MILBON)",
+          "excerpt": "ミルボン MILBON エルジューダ サンプロテクト セラム SPF30 PA+++ 120mL アウトバストリートメント\nこの商品について\n商品名：ミルボン MILBON エルジューダ サンプロテクト セラム SPF30 PA+++ 120mL アウトバストリートメント\nメーカー/ブランド名：ミルボン MILBON\n区分：国内製 ・ 化粧品\n分類：ボディケア ＞ ヘアケア\n※予告なく商品パッケージが変更となる場合があり、掲載画像と異なる事がございます。予めご了承下さいませ。 › もっと見る\n香り バニラ\n商品特長 紫外線保護\n日焼け防止指数 30 日焼け防止指数（SPF）\n商品の個数 1\nユニット数 120.0 ミリリットル\n肌タイプ 乾燥肌\nブランド ミルボン(MILBON)\n商品体積 120 ミリリットル\n防水レベル 非防水\n原産国/地域 日本 表示を増やす\nブランド: ミルボン(MILBON)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ミルボン MILBON エルジューダ サンプロテクト セラム SPF30 PA+++ 120mL アウトバストリートメント",
+          "url": "https://www.amazon.co.jp/dp/B0BYTWYLKV",
+          "verified": true
+        },
+        {
+          "brand": "ミルボン(MILBON)",
+          "excerpt": "SPF30/PA+++。セラムとエマルジョンはタオルドライ後の濡れ髪用、日焼けが気になる分け目の頭皮にも使用可。",
+          "source_type": "manufacturer",
+          "title": "ミルボン公式 エルジューダ サンプロテクト セラム・エマルジョン",
+          "url": "https://www.milbon.com/ms/elujuda/sunprotect/index.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ミルボン エルジューダ サンプロテクト エマルジョン SPF30 PA+++ 120ml",
+      "asin": "B0BYTXZRHQ",
+      "brand": "ミルボン(MILBON)",
+      "candidate_price_observed_at": "2026-12-23T14:09:25.136083+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "leave_in_treatment",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31+awn5DkmL._AC_UL320_.jpg",
+      "observed_price": 2166,
+      "product_id": "AMZ-B0BYTXZRHQ",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 228,
+      "search_key": "ミルボン(MILBON) ミルボン エルジューダ サンプロテクト エマルジョン SPF30",
+      "selection_reason": "商品名：ミルボン MILBON エルジューダ サンプロテクト エマルジョン SPF30 PA+++ 120mL アウトバストリートメント",
+      "sources": [
+        {
+          "brand": "ミルボン(MILBON)",
+          "excerpt": "ミルボン エルジューダ サンプロテクト エマルジョン SPF30 PA+++ 120ml\nこの商品について\n商品名：ミルボン MILBON エルジューダ サンプロテクト エマルジョン SPF30 PA+++ 120mL アウトバストリートメント\nメーカー/ブランド名：ミルボン MILBON\n区分：国内製 ・ 化粧品\n分類：ボディケア ＞ ヘアケア\n※予告なく商品パッケージが変更となる場合があり、掲載画像と異なる事がございます。予めご了承下さいませ。 › もっと見る\n香り アクアティックムスク\n商品特長 紫外線保護\n日焼け防止指数 30 日焼け防止指数（SPF）\n商品の重量 170 g\n商品の個数 1\nユニット数 120.0 ミリリットル\n肌タイプ 乾燥肌\nブランド ミルボン(MILBON)\n商品体積 120 ミリリットル\n防水レベル 非防水 表示を増やす\nブランド: ミルボン(MILBON)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ミルボン エルジューダ サンプロテクト エマルジョン SPF30 PA+++ 120ml",
+          "url": "https://www.amazon.co.jp/dp/B0BYTXZRHQ",
+          "verified": true
+        },
+        {
+          "brand": "ミルボン(MILBON)",
+          "excerpt": "エマルジョンとセラムはタオルドライ後の濡れ髪用。分け目の頭皮への使用も案内。SPF30/PA+++。",
+          "source_type": "manufacturer",
+          "title": "ミルボン公式 エルジューダ サンプロテクト エマルジョン・セラム",
+          "url": "https://www.milbon.com/ms/elujuda/sunprotect/index.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バーム【日焼け止め】【髪用】",
+      "asin": "B0DSGWF4HV",
+      "brand": "ALLIE(アリィー)",
+      "candidate_price_observed_at": "2026-12-23T14:09:25.136083+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "hair_styling_balm",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71rf3e+zcXL._AC_UL320_.jpg",
+      "observed_price": 2750,
+      "product_id": "AMZ-B0DSGWF4HV",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p5",
+      "review_count": 191,
+      "search_key": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バ",
+      "selection_reason": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バーム【日焼け止め】【髪用】",
+      "sources": [
+        {
+          "brand": "ALLIE(アリィー)",
+          "excerpt": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バーム【日焼け止め】【髪用】\nこの商品について\n紫外線をカットし、ヘアカラーの色落ちを防ぐ › もっと見る\n香り マグノリア＆カシスの香り\n商品特長 紫外線をカットし、ヘアカラーの色落ちを防ぐ!\n日焼け防止指数 50 日焼け防止指数（SPF）\n商品の重量 35 g\n商品の個数 1\nユニット数 35.0 グラム\n肌タイプ 普通肌\nブランド ALLIE(アリィー)\n防水レベル 耐水\n商品の形状 クリーム 表示を増やす\nALLIE(アリィー)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バーム【日焼け止め】【髪用】",
+          "url": "https://www.amazon.co.jp/dp/B0DSGWF4HV",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF30 / PA+++ 40g〈ヘアバーム・ハンドクリーム〉",
+      "asin": "B0BZRJWXN5",
+      "brand": "ミルボン(MILBON)",
+      "candidate_price_observed_at": "2026-12-23T14:09:25.136083+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "hair_styling_balm",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/31WpVQbnSeL._AC_UL320_.jpg",
+      "observed_price": 2292,
+      "product_id": "AMZ-B0BZRJWXN5",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p6",
+      "review_count": 111,
+      "search_key": "ミルボン(MILBON) ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF",
+      "selection_reason": "ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF30 / PA+++ 40g〈ヘアバーム・ハンドクリーム〉",
+      "sources": [
+        {
+          "brand": "ミルボン(MILBON)",
+          "excerpt": "ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF30 / PA+++ 40g〈ヘアバーム・ハンドクリーム〉\nこの商品について\n紫外線防止 › もっと見る\n日焼け防止指数 30 日焼け防止指数（SPF）\n商品の重量 40 g\nユニット数 40.0 グラム\nブランド ミルボン(MILBON)\n商品体積 40 ミリリットル\n原産国/地域 日本\n商品の形状 クリーム\n特徴 紫外線防止 表示を増やす\nブランド: ミルボン(MILBON)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF30 / PA+++ 40g〈ヘアバーム・ハンドクリーム〉",
+          "url": "https://www.amazon.co.jp/dp/B0BZRJWXN5",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B07T7KHB66",
+            "reason": "サンカット プロテクトＵＶ 日焼け止め スプレー 大容量 キングサイズ 300g ＳＰＦ５０＋ ＰＡ＋＋＋＋耐水性★ KOSE"
+          },
+          {
+            "anchor": null,
+            "asin": "B0BYRQSM1P",
+            "reason": "ALITTLE UVスプレー 日焼け止め スプレー 顔 髪 全身 SPF50+ PA++++ ウォータープルーフ 日焼け 消臭 メイクプロテクト 虫除け"
+          }
+        ]
+      },
+      {
+        "axis_id": "leave_in_treatment",
+        "products": [
+          {
+            "anchor": {
+              "quote": "ミルボン MILBON エルジューダ サンプロテクト セラム SPF30 PA+++ 120mL アウトバストリートメント",
+              "source_url": "https://www.amazon.co.jp/dp/B0BYTWYLKV"
+            },
+            "asin": "B0BYTWYLKV",
+            "reason": "ミルボン MILBON エルジューダ サンプロテクト セラム SPF30 PA+++ 120mL アウトバストリートメント"
+          },
+          {
+            "anchor": {
+              "quote": "商品名：ミルボン MILBON エルジューダ サンプロテクト エマルジョン SPF30 PA+++ 120mL アウトバストリートメント",
+              "source_url": "https://www.amazon.co.jp/dp/B0BYTXZRHQ"
+            },
+            "asin": "B0BYTXZRHQ",
+            "reason": "商品名：ミルボン MILBON エルジューダ サンプロテクト エマルジョン SPF30 PA+++ 120mL アウトバストリートメント"
+          }
+        ]
+      },
+      {
+        "axis_id": "hair_styling_balm",
+        "products": [
+          {
+            "anchor": {
+              "quote": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バーム【日焼け止め】【髪用】",
+              "source_url": "https://www.amazon.co.jp/dp/B0DSGWF4HV"
+            },
+            "asin": "B0DSGWF4HV",
+            "reason": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バーム【日焼け止め】【髪用】"
+          },
+          {
+            "anchor": {
+              "quote": "ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF30 / PA+++ 40g〈ヘアバーム・ハンドクリーム〉",
+              "source_url": "https://www.amazon.co.jp/dp/B0BZRJWXN5"
+            },
+            "asin": "B0BZRJWXN5",
+            "reason": "ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF30 / PA+++ 40g〈ヘアバーム・ハンドクリーム〉"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 28,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "hair-scalp-sunscreen"
+}
