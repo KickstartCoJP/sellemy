@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "77d5f235b2e3fb6a350cd3e1011c3c0f8d924be7f499460e577520142300c990",
+  "generated_at": "2026-12-23T20:41:47.740647+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6b5cbd274ecf51bcc6362de014b7276530e3f7db864a7b4ed210c5cf460fc1d1",
+  "member_binding_revision": 195,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5c02a06f4e2f2131b086aec6b4113b2ff3a683d0798e47eb3dfd6ca39baa1fd2",
+  "public_asset": {
+    "bytes": 134164,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6b5cbd274ecf51bcc6362de014b7276530e3f7db864a7b4ed210c5cf460fc1d1",
+    "public_sha256": "0df25a4ea88738728a9bf3d1f14e044fe9bd02cea9f0443e69f560dab8fa77bd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T05-32-08-01a2a49a-a4a6-7ea0-91f4-884fe6a579bf.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 96,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T20:41:47.742096+00:00",
+  "summary": "A household battery being checked in a tester, with a coin cell nearby. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a49a-a4a6-7ea0-91f4-884fe6a579bf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 75017,
+    "input_tokens": 80943,
+    "output_tokens": 751,
+    "reasoning_output_tokens": 12,
+    "total_tokens": 81694,
+    "uncached_input_tokens": 5926
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern home electronics editorial",
+  "visual_qa": {
+    "image_sha256": "6b5cbd274ecf51bcc6362de014b7276530e3f7db864a7b4ed210c5cf460fc1d1",
+    "model": "gpt-6-sol",
+    "reason": "手で乾電池をチェッカーに差し込む場面が自然に描かれており、明らかな形状や人体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
