@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8a1840e9433ee8a8f84131c14646817613019875aca03a1d9185be3181f81464",
+  "generated_at": "2026-12-23T04:17:21.609878+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c038c55d9cbfdd28e11c1b551e4b545030be31433dc0e32acef922830b90ba5f",
+  "member_binding_revision": 194,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f329c620cdc4dead59707f7c20f0f22ad86c71cd082e946993bdc049f84158ff",
+  "public_asset": {
+    "bytes": 80268,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c038c55d9cbfdd28e11c1b551e4b545030be31433dc0e32acef922830b90ba5f",
+    "public_sha256": "bcf6cbb18f1b8bff5d7de1dd5812626e68c8e236e19e39b012e434bd749e8eb1",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T11-45-31-01a2a0ca-2116-7f12-afca-9a84f2b5e4c4.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T04:17:21.611215+00:00",
+  "summary": "鏡の前で目元用シートを貼る場面。トレー上の異なる形状のパッチで選び方のテーマを示す。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a0ca-2116-7f12-afca-9a84f2b5e4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 40593,
+    "input_tokens": 63384,
+    "output_tokens": 811,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 64195,
+    "uncached_input_tokens": 22791
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "c038c55d9cbfdd28e11c1b551e4b545030be31433dc0e32acef922830b90ba5f",
+    "model": "gpt-6-sol",
+    "reason": "目元にシートパックを貼る場面で、手指や鏡の映り込みに明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
