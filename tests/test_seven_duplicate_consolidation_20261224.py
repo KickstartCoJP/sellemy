@@ -91,3 +91,25 @@ def test_rejects_ambiguous_or_nonactive_old_catalog():
         m.restore_products([new],{s:[old,old]},{"known"})
     with pytest.raises(ValueError,match="not in an active"):
         m.restore_products([new],{s:[old]},set())
+
+def test_existing_publication_transaction_applies_retirement(tmp_path,monkeypatch):
+    import publish_payload as p
+    db=tmp_path/"publication.db";db.write_bytes(baseline("data/sellemy.db"))
+    monkeypatch.setattr(p,"DB",db)
+    monkeypatch.setattr(p,"ROOT",ROOT)
+    payload,evidence=p._load("window-insulation-films")
+    assert len(p._upsert_products(payload,evidence))==6
+    with sqlite3.connect(db) as conn:
+        assert not any(r[0] in m.PAIRS for r in conn.execute("select article_slug from product_articles"))
+        assert all(not conn.execute("select 1 from products where product_id=?",(pid,)).fetchone() for pid in REMOVED)
+
+def test_retirement_rollback_leaves_original_edges(tmp_path):
+    from retired_duplicate_consolidation import reconcile
+    db=tmp_path/"rollback.db";db.write_bytes(baseline("data/sellemy.db"))
+    with sqlite3.connect(db) as conn:
+        before=conn.execute("select * from product_articles").fetchall()
+        with pytest.raises(RuntimeError,match="next publication fails"):
+            with conn:
+                reconcile(conn,root=ROOT)
+                raise RuntimeError("next publication fails")
+        assert conn.execute("select * from product_articles").fetchall()==before
