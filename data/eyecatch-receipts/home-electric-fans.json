@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "86fdb3848bf5c3fa566375f7caa2e4e72c864092dd8758b1acfb69e2e1f28704",
+  "generated_at": "2026-12-23T22:45:34.133612+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1e82d9d18c814fadab1dbca4f2e9a07e6a61469001c81fb03075234456243c32",
+  "member_binding_revision": 200,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e7faf54703ffc969d7d8891cdcfc829df99fc0fdffbd96954c36c5ece4f0f195",
+  "public_asset": {
+    "bytes": 138956,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1e82d9d18c814fadab1dbca4f2e9a07e6a61469001c81fb03075234456243c32",
+    "public_sha256": "02695c390f1824ab3e69321e185543d70d4b0431365f4e50280e30380c751b3f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-37-17-01a2a50d-39c2-7d90-bcba-459022ae40c7.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 11,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T22:45:34.134736+00:00",
+  "summary": "A fan placed in a lived-in room, with a hand reaching for its controls. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a50d-39c2-7d90-bcba-459022ae40c7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 55835,
+    "input_tokens": 60083,
+    "output_tokens": 825,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 60908,
+    "uncached_input_tokens": 4248
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home scene",
+  "visual_qa": {
+    "image_sha256": "1e82d9d18c814fadab1dbca4f2e9a07e6a61469001c81fb03075234456243c32",
+    "model": "gpt-6-sol",
+    "reason": "女性が家庭用扇風機の操作部に手を伸ばしており、手足や扇風機に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
