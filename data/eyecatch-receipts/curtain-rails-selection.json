@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "be112562648edf89df83feebe975e17ba259e12eb4eba78ffacf3a4ddbe4e162",
+  "generated_at": "2026-12-23T21:21:13.947356+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "05c7dbf93429541b0336a62e98ad9b46f55d086a0fbc30716e42cbb41afbcb35",
+  "member_binding_revision": 196,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "04444cefb3a0f00e2c0514e29d7a828b70be3136c6e03900bcc2c3e60ada0fa7",
+  "public_asset": {
+    "bytes": 143952,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "05c7dbf93429541b0336a62e98ad9b46f55d086a0fbc30716e42cbb41afbcb35",
+    "public_sha256": "2f040bd78f4491592b918804c31e184148453a30f8f0390070f91af093f5d15e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-02-51-01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:21:13.948513+00:00",
+  "summary": "カーテンレールの取付位置と窓幅を測る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 151994,
+    "input_tokens": 158216,
+    "output_tokens": 895,
+    "reasoning_output_tokens": 70,
+    "total_tokens": 159111,
+    "uncached_input_tokens": 6222
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lived-in window preparation",
+  "visual_qa": {
+    "image_sha256": "05c7dbf93429541b0336a62e98ad9b46f55d086a0fbc30716e42cbb41afbcb35",
+    "model": "gpt-6-sol",
+    "reason": "窓の上の幅をメジャーで測る場面で、手や腕、窓まわりに明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "be112562648edf89df83feebe975e17ba259e12eb4eba78ffacf3a4ddbe4e162",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19906,
+    "member_binding_revision": 4,
+    "output_tokens": 1176,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 133,
+    "reused_product_qa": true,
+    "session_id": "01a2a38c-c15c-7aa1-96c5-6b642c4c7651",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "04444cefb3a0f00e2c0514e29d7a828b70be3136c6e03900bcc2c3e60ada0fa7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazonベーシック カーテンレール カーテンロッド 遮光カーテン用 122~224cm ブラック"
+          }
+        ],
+        "reason": "掲載タイトルに「Amazonベーシック カーテンレール カーテンロッド 遮光カーテン用 122~224cm ブラック」とあり、調整式のカーテンロッドとして紹介できる。人気・定番グループへの配置は提示されたレビュー件数49078件とも整合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "カーテンレール 曲がる 3m 白 シングル 出窓 間仕切り 天井付け カット可能 マグネットランナー付き"
+          }
+        ],
+        "reason": "掲載タイトルに「カーテンレール 曲がる 3m 白 シングル 出窓 間仕切り 天井付け」とあり、曲げられるレールとして識別できる。人気・定番グループへの配置は提示されたレビュー件数3861件とも整合する。遮光性能の宣伝文句は推薦の根拠としない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_window_single",
+            "quote": "TOMOYASU カーテンレール シングル 伸縮 サイズ 0.6-1m ■ホワイト 角型 日本製"
+          }
+        ],
+        "reason": "掲載タイトルの「シングル 伸縮 サイズ 0.6-1m」により、小さな窓向けグループに適合する。商品情報には、このサイズにはマグネットランナーが付属しないとも記載されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_window_single",
+            "quote": "グラムスタイル カーテンレール 伸縮 角型 0.6-1.0m シングル 天井付け 正面付け 兼用 木目調 おしゃれ ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルの「0.6-1.0m シングル」により、小さな窓向けグループに適合する。木目調の外観も商品を紹介する際の確認済みの切り口になる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "double_rail",
+            "quote": "カーテンレール 伸縮2m（1.1～2ｍ）ダブル 強化＆長持ちランナー仕様・ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルに「1.1～2ｍ）ダブル」とあり、2列用グループに適合する。メーカーや耐久性を裏付ける資料はないため、「国内大手メーカー製造」「長持ち」といった掲載文中の宣伝は事実として使わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "double_rail",
+            "quote": "トーソー カーテンレール ホワイト ダブル 1.1m~2.0m 伸縮式カーテンレール 30003689"
+          }
+        ],
+        "reason": "掲載タイトルの「トーソー」「ダブル 1.1m~2.0m」「30003689」により商品を識別でき、2列用グループに適合する。p5と長さの範囲は近いが、同一商品を示す積極的な根拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもカーテン用のレールまたはロッドで、掲載タイトルと取得済みの商品情報から各紹介グループへの適合を確認できる。明白な同一商品や部品の混入はない。性能や耐久性に関する宣伝文句を事実として採用せずとも、それぞれを紹介できる。記事未提出のため記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
