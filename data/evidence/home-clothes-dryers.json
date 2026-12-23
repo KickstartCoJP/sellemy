@@ -1,0 +1,440 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/home-clothes-dryers.html",
+  "category": "gadget",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "4〜4.5kg：小分けで乾かす"
+      ],
+      "label": "4〜4.5kg：小分けで乾かす"
+    },
+    {
+      "id": "five_kg",
+      "keywords": [
+        "5kg：奥行と扉の開閉を比較"
+      ],
+      "label": "5kg：奥行と扉の開閉を比較"
+    },
+    {
+      "id": "six_kg",
+      "keywords": [
+        "6kg：幅と奥行のどちらを優先するか"
+      ],
+      "label": "6kg：幅と奥行のどちらを優先するか"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/home-clothes-dryers/home-clothes-dryers.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "dea348eb69aac11529465d5e397601a238351cb815832a174f56f6cd77edd837",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 19445,
+      "member_binding_revision": 4,
+      "output_tokens": 1066,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 161,
+      "session_id": "01a2a14f-6060-76b0-80b7-93b65c0966fe",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "4kg。幅630×奥行439×高さ670mm。前面を開放し背面・左右・天井と4.5cm以上離して設置。"
+            }
+          ],
+          "reason": "日立 DE-N40HXは4kgの衣類乾燥機。公式仕様に容量と寸法があり、小分けで乾かすグループに合う。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "ED-45A4は4.5kg、幅650×奥行468×高さ650mm。"
+            }
+          ],
+          "reason": "東芝 ED-45A4は4.5kgの衣類乾燥機。公式仕様に容量と寸法があり、小分けで乾かすグループに合う。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "five_kg",
+              "quote": "5.0kg、幅634×高さ680×奥行499mm。左開き、右開き変更可。排水ホースとユニット台取り付け用ねじが付属。"
+            }
+          ],
+          "reason": "パナソニック NH-D503は5kgの衣類乾燥機。公式仕様に奥行と扉の開き方があり、割り当てられたグループで紹介できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "five_kg",
+              "quote": "5kg、幅630×奥行446×高さ670mm。前面開放、背面・左右・天井と4.5cm以上離す。"
+            }
+          ],
+          "reason": "日立 DE-N50HVは5kgの衣類乾燥機。公式仕様に奥行と設置時に必要な空間があり、割り当てられたグループで紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "six_kg",
+              "quote": "6.0kg、幅600×高さ697×奥行544mm。左開きのみ。"
+            }
+          ],
+          "reason": "パナソニック NH-D605は6kgの衣類乾燥機。公式仕様に幅、奥行、扉の開き方があり、設置寸法を考えるグループに合う。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "six_kg",
+              "quote": "DE-N60HVは6kg、幅630×奥行516×高さ670mm。前面を開放し、背面・左右・天井と4.5cm以上離して設置。"
+            }
+          ],
+          "reason": "日立 DE-N60HVは6kgの衣類乾燥機。公式仕様に幅、奥行、設置時に必要な空間があり、設置寸法を考えるグループに合う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品はそれぞれ異なる型番の衣類乾燥機で、各商品の容量と寸法が割り当てられた紹介グループに合う。各商品を個別に紹介できる事実があり、重複を示す積極的な根拠はない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 4.0kg ピュアホワイト DE-N40HX W 低温乾燥コース",
+      "asin": "B0BJP5D5KF",
+      "brand": "日立",
+      "candidate_price_observed_at": "2026-12-23T05:10:47.386640+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/91oyLK0u-kL._AC_SL1000_.jpg",
+      "observed_price": 53799,
+      "product_id": "AMZ-B0BJP5D5KF",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p1",
+      "review_count": 286,
+      "search_key": "日立 DE-N40HX",
+      "selection_reason": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 4.0kg ピュアホワイト DE-N40HX W 低温乾燥コース",
+      "sources": [
+        {
+          "brand": "日立",
+          "excerpt": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 4.0kg ピュアホワイト DE-N40HX W 低温乾燥コース\nこの商品について ※商品は配送のみとなります。スタンドは別売です。 取り出すまでシワを防ぐ「ふんわりガード」 縮みを抑えて乾燥する「低温乾燥コース」 衣類温度を高温で長く保ち除菌する「除菌（75℃）」コース ぶつかり音をやわらげ運転音が静かに「クッション付きドラム」 › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 4.0kg ピュアホワイト DE-N40HX W 低温乾燥コース",
+          "url": "https://www.amazon.co.jp/dp/B0BJP5D5KF",
+          "verified": true
+        },
+        {
+          "brand": "日立",
+          "excerpt": "4kg。幅630×奥行439×高さ670mm。前面を開放し背面・左右・天井と4.5cm以上離して設置。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "日立 DE-N40HX 公式仕様",
+          "url": "https://kadenfan.hitachi.co.jp/catalog/wash/book/data/target.pdf",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ED-45A4-W(ピュアホワイト) 衣類乾燥機 4.5kg",
+      "asin": "B0D8ST4837",
+      "brand": "東芝",
+      "candidate_price_observed_at": "2026-12-23T05:10:46.340298+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61p+PArFfkL._AC_SL1500_.jpg",
+      "observed_price": 54690,
+      "product_id": "AMZ-B0D8ST4837",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p2",
+      "review_count": 33,
+      "search_key": "東芝 ED-45A4",
+      "selection_reason": "ED-45A4-W(ピュアホワイト) 衣類乾燥機 4.5kg",
+      "sources": [
+        {
+          "brand": "東芝",
+          "excerpt": "ED-45A4-W(ピュアホワイト) 衣類乾燥機 4.5kg\nこの商品について 乾燥容量:ED-60A4:6.0kg 乾燥容量:ED-45A4:4.5kg ボディ幅:650mm › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ED-45A4-W(ピュアホワイト) 衣類乾燥機 4.5kg",
+          "url": "https://www.amazon.co.jp/dp/B0D8ST4837",
+          "verified": true
+        },
+        {
+          "brand": "東芝",
+          "excerpt": "ED-45A4は4.5kg、幅650×奥行468×高さ650mm。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "東芝 ED-45A4 公式仕様",
+          "url": "https://www.toshiba-lifestyle.com/jp/laundries/ed-60a4/spec/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "パナソニック 5.0kg 電気衣類乾燥機(ホワイト) ホワイト NH-D503-W",
+      "asin": "B06XZV8LQM",
+      "brand": "パナソニック",
+      "candidate_price_observed_at": "2026-12-23T05:10:51.974815+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "five_kg",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61tzKx2AJZL._AC_SL1500_.jpg",
+      "observed_price": 53800,
+      "product_id": "AMZ-B06XZV8LQM",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p3",
+      "review_count": 314,
+      "search_key": "パナソニック NH-D503",
+      "selection_reason": "パナソニック 5.0kg 電気衣類乾燥機(ホワイト) ホワイト NH-D503-W",
+      "sources": [
+        {
+          "brand": "パナソニック",
+          "excerpt": "パナソニック 5.0kg 電気衣類乾燥機(ホワイト) ホワイト NH-D503-W\nこの商品について 2017年製 乾燥容量：5.0kg 幅　　634mm 奥行　499mm 高さ　680mm ふんわり＆スピーディに仕上げる「ツイン2温風」 内部を高温にして除菌効果を高める「約75 ℃除菌」コース › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "パナソニック 5.0kg 電気衣類乾燥機(ホワイト) ホワイト NH-D503-W",
+          "url": "https://www.amazon.co.jp/dp/B06XZV8LQM",
+          "verified": true
+        },
+        {
+          "brand": "パナソニック",
+          "excerpt": "5.0kg、幅634×高さ680×奥行499mm。左開き、右開き変更可。排水ホースとユニット台取り付け用ねじが付属。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "パナソニック NH-D503 公式仕様",
+          "url": "https://panasonic.jp/wash/products/NH-D503/spec.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 5.0kg ピュアホワイト DE-N50HV W 風乾燥",
+      "asin": "B0BJPMQN8P",
+      "brand": "日立",
+      "candidate_price_observed_at": "2026-12-23T05:10:45.326995+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "five_kg",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51Itmsso+sL._AC_SL1000_.jpg",
+      "observed_price": 57799,
+      "product_id": "AMZ-B0BJPMQN8P",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 286,
+      "search_key": "日立 DE-N50HV",
+      "selection_reason": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 5.0kg ピュアホワイト DE-N50HV W 風乾燥",
+      "sources": [
+        {
+          "brand": "日立",
+          "excerpt": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 5.0kg ピュアホワイト DE-N50HV W 風乾燥\nこの商品について ※商品は配送のみとなります。スタンドは別売です。 ヒーターを使わず優しく乾燥する「風乾燥」 取り出すまでシワを防ぐ「ふんわりガード」 縮みを抑えて乾燥する「低温乾燥コース」 衣類温度を高温で長く保ち除菌する「除菌（75℃）」コース › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 5.0kg ピュアホワイト DE-N50HV W 風乾燥",
+          "url": "https://www.amazon.co.jp/dp/B0BJPMQN8P",
+          "verified": true
+        },
+        {
+          "brand": "日立",
+          "excerpt": "5kg、幅630×奥行446×高さ670mm。前面開放、背面・左右・天井と4.5cm以上離す。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "日立 DE-N50HV 公式仕様",
+          "url": "https://kadenfan.hitachi.co.jp/wash/lineup/de-n50hv/spec.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "パナソニック 乾燥容量6.0kg 衣類乾燥機 NH-D605-W ホワイト",
+      "asin": "B0CB646XTH",
+      "brand": "パナソニック",
+      "candidate_price_observed_at": "2026-12-23T05:10:50.531503+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "six_kg",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51z2OjnWJEL._AC_SL1000_.jpg",
+      "observed_price": 58176,
+      "product_id": "AMZ-B0CB646XTH",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 59,
+      "search_key": "パナソニック NH-D605",
+      "selection_reason": "パナソニック 乾燥容量6.0kg 衣類乾燥機 NH-D605-W ホワイト",
+      "sources": [
+        {
+          "brand": "パナソニック",
+          "excerpt": "パナソニック 乾燥容量6.0kg 衣類乾燥機 NH-D605-W ホワイト\nこの商品について 【ご注文前に必ずご確認ください】大きな商品でございますので、ご注文前に必ず仕様・機能などご確認ください。ご注文間違いがないよう、ご注意をお願いいたします。仕様や使い方など商品の詳細はメーカーへお問い合わせください。 設置や開梱など作業の可否は出品者によって異なります。作業無しの出品者が多いため、ご注文前に必ずご確認をお願いいたします。また、通常は玄関口でのお渡しになりますが、運送会社は階段を使った搬入をしない（1階に置いたまま帰る）場合が多いため、特にエレベーターが無い集合住宅の場合はご注意ください（ご注文前に必ず出品者にご確認ください）。トラブル防止のため、事前のご確認にご協力をお願いいたします。●出荷後のお客様都合による返品や交換はお受けできません。予めご了承ください。 乾燥容量：6.0kg 消費電力：1255W　※消費電力は室温30℃でヒーター「強」の場合の数値です。 乾燥方式：空冷除湿式 総外形寸法(幅×高さ×奥行)：600×697×544mm 、本体質量：約31kg › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "パナソニック 乾燥容量6.0kg 衣類乾燥機 NH-D605-W ホワイト",
+          "url": "https://www.amazon.co.jp/dp/B0CB646XTH",
+          "verified": true
+        },
+        {
+          "brand": "パナソニック",
+          "excerpt": "6.0kg、幅600×高さ697×奥行544mm。左開きのみ。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "パナソニック NH-D605 公式仕様",
+          "url": "https://panasonic.jp/wash/products/NH-D605/spec.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 6.0kg ピュアホワイト DE-N60HV W 風乾燥",
+      "asin": "B0BJNTQ489",
+      "brand": "日立",
+      "candidate_price_observed_at": "2026-12-23T05:10:48.003900+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "six_kg",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/91VqeIN803L._AC_SL1000_.jpg",
+      "observed_price": 73800,
+      "product_id": "AMZ-B0BJNTQ489",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p6",
+      "review_count": 286,
+      "search_key": "日立 DE-N60HV",
+      "selection_reason": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 6.0kg ピュアホワイト DE-N60HV W 風乾燥",
+      "sources": [
+        {
+          "brand": "日立",
+          "excerpt": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 6.0kg ピュアホワイト DE-N60HV W 風乾燥\nこの商品について ※商品は配送のみとなります。スタンドは別売です。 ヒーターを使わず優しく乾燥する「風乾燥」 取り出すまでシワを防ぐ「ふんわりガード」 縮みを抑えて乾燥する「低温乾燥コース」 衣類温度を高温で長く保ち除菌する「除菌（75℃）」コース › もっと見る",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 6.0kg ピュアホワイト DE-N60HV W 風乾燥",
+          "url": "https://www.amazon.co.jp/dp/B0BJNTQ489",
+          "verified": true
+        },
+        {
+          "brand": "日立",
+          "excerpt": "DE-N60HVは6kg、幅630×奥行516×高さ670mm。前面を開放し、背面・左右・天井と4.5cm以上離して設置。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "日立 DE-N60HV 公式仕様",
+          "url": "https://kadenfan.hitachi.co.jp/catalog/wash/book/data/target.pdf",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": {
+              "quote": "4kg。幅630×奥行439×高さ670mm。前面を開放し背面・左右・天井と4.5cm以上離して設置。",
+              "source_url": "https://kadenfan.hitachi.co.jp/catalog/wash/book/data/target.pdf"
+            },
+            "asin": "B0BJP5D5KF",
+            "reason": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 4.0kg ピュアホワイト DE-N40HX W 低温乾燥コース"
+          },
+          {
+            "anchor": {
+              "quote": "ED-45A4は4.5kg、幅650×奥行468×高さ650mm。",
+              "source_url": "https://www.toshiba-lifestyle.com/jp/laundries/ed-60a4/spec/"
+            },
+            "asin": "B0D8ST4837",
+            "reason": "ED-45A4-W(ピュアホワイト) 衣類乾燥機 4.5kg"
+          }
+        ]
+      },
+      {
+        "axis_id": "five_kg",
+        "products": [
+          {
+            "anchor": {
+              "quote": "5.0kg、幅634×高さ680×奥行499mm。左開き、右開き変更可。排水ホースとユニット台取り付け用ねじが付属。",
+              "source_url": "https://panasonic.jp/wash/products/NH-D503/spec.html"
+            },
+            "asin": "B06XZV8LQM",
+            "reason": "パナソニック 5.0kg 電気衣類乾燥機(ホワイト) ホワイト NH-D503-W"
+          },
+          {
+            "anchor": {
+              "quote": "5kg、幅630×奥行446×高さ670mm。前面開放、背面・左右・天井と4.5cm以上離す。",
+              "source_url": "https://kadenfan.hitachi.co.jp/wash/lineup/de-n50hv/spec.html"
+            },
+            "asin": "B0BJPMQN8P",
+            "reason": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 5.0kg ピュアホワイト DE-N50HV W 風乾燥"
+          }
+        ]
+      },
+      {
+        "axis_id": "six_kg",
+        "products": [
+          {
+            "anchor": {
+              "quote": "6.0kg、幅600×高さ697×奥行544mm。左開きのみ。",
+              "source_url": "https://panasonic.jp/wash/products/NH-D605/spec.html"
+            },
+            "asin": "B0CB646XTH",
+            "reason": "パナソニック 乾燥容量6.0kg 衣類乾燥機 NH-D605-W ホワイト"
+          },
+          {
+            "anchor": {
+              "quote": "DE-N60HVは6kg、幅630×奥行516×高さ670mm。前面を開放し、背面・左右・天井と4.5cm以上離して設置。",
+              "source_url": "https://kadenfan.hitachi.co.jp/catalog/wash/book/data/target.pdf"
+            },
+            "asin": "B0BJNTQ489",
+            "reason": "【商品配送のみ・スタンド別売】日立 衣類乾燥機 6.0kg ピュアホワイト DE-N60HV W 風乾燥"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 6,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "home-clothes-dryers"
+}

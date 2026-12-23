@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "dea348eb69aac11529465d5e397601a238351cb815832a174f56f6cd77edd837",
+  "generated_at": "2026-12-23T05:20:08.613764+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7731514da6133171f22a2f57ec75534550f290902ace07d7d09991377c57231b",
+  "member_binding_revision": 194,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e927d5bd09b2d439a40e158623f0f1a5674c15022e12373aea9e39b518ea24aa",
+  "public_asset": {
+    "bytes": 129974,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7731514da6133171f22a2f57ec75534550f290902ace07d7d09991377c57231b",
+    "public_sha256": "4fe46493af4d577bbeb89e88b19d1b2a6cbb653c7ba83e0d1eebccc8131e5fa8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T11-45-31-01a2a0ca-2116-7f12-afca-9a84f2b5e4c4.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 99,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T05:20:08.615287+00:00",
+  "summary": "既存の洗濯機の上に置き台で設置した衣類乾燥機へ洗濯物を入れる場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a0ca-2116-7f12-afca-9a84f2b5e4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 87736,
+    "input_tokens": 99741,
+    "output_tokens": 834,
+    "reasoning_output_tokens": 38,
+    "total_tokens": 100575,
+    "uncached_input_tokens": 12005
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern laundry lifestyle",
+  "visual_qa": {
+    "image_sha256": "7731514da6133171f22a2f57ec75534550f290902ace07d7d09991377c57231b",
+    "model": "gpt-6-sol",
+    "reason": "洗濯機の上に据え置き型の衣類乾燥機があり、人物の手足や機器に明らかな視覚的破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
