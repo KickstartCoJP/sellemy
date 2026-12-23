@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1a1e31dd5cf403483b4a28757ce4bf3ad13ca4df9c48e17bd0c9db1e43e4d241",
+  "generated_at": "2026-12-23T23:30:24.978023+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f475e6299177eca148c4d3035bd12c726dc528b9bbfb938251e4cf1ffd4131ba",
+  "member_binding_revision": 200,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5f32b17884cd593d2b914aa0d9555ea81656ae148e3f44ef57b8a95331ffd62b",
+  "public_asset": {
+    "bytes": 198878,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f475e6299177eca148c4d3035bd12c726dc528b9bbfb938251e4cf1ffd4131ba",
+    "public_sha256": "b2c98d9db7054b2b85a9455155f5237d30ce4214a8a48100815287e66e999a3f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-37-17-01a2a50d-39c2-7d90-bcba-459022ae40c7.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 18,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T23:30:24.979314+00:00",
+  "summary": "A triangular sink basket shown in place during rinsing. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a50d-39c2-7d90-bcba-459022ae40c7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119222,
+    "input_tokens": 123474,
+    "output_tokens": 831,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 124305,
+    "uncached_input_tokens": 4252
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen use scene",
+  "visual_qa": {
+    "image_sha256": "f475e6299177eca148c4d3035bd12c726dc528b9bbfb938251e4cf1ffd4131ba",
+    "model": "gpt-6-sol",
+    "reason": "シンクで水を流しながら水切りかごを手で持っている場面で、手や物の形状に明らかな破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
