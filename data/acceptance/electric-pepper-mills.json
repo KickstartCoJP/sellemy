@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6903c1f543f77070cb1308402af7a4b631c5aabda9cefe922b2917bfb10c8582",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21761,
+    "member_binding_revision": 4,
+    "output_tokens": 1100,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 139,
+    "reused_product_qa": true,
+    "session_id": "01a2a3f9-1ca0-7671-b5bd-cbc6d57700b1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "73f8895ca2cf9b714da69bcd6aa9674fb55e79c5794bf6ab3b5af99c7260ef1c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CIRCLE JOY 電動ペッパーグラインダーセット 電池式ペッパーミル 70ml容器"
+          }
+        ],
+        "reason": "掲載タイトルに「電池式ペッパーミル 70ml容器」とあり、電池式の選択肢として紹介できる。レビュー数は2351件。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CIRCLE JOY 電動ペッパーミル USB充電式 塩コショウグラインダー 粗さ調節可能 110mlコンテナ 充電ベース"
+          }
+        ],
+        "reason": "掲載タイトルに「USB充電式」「110mlコンテナ」「充電ベース」とあり、p1とは電源方式と容器容量が異なる選択肢として紹介できる。レビュー数は2239件。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "external_grind_adjustment",
+            "quote": "CIRCLE JOY 充電式ペッパーミル 電動 ステンレス製ペッパーミル 研削速度可変 厚さを外部で調整する 95ml容器"
+          }
+        ],
+        "reason": "掲載タイトルに「充電式」「厚さを外部で調整する」「95ml容器」とあり、外側で粗さを調整できる充電式という切り口に合う。掲載文には挽く速度の調整も記載されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "external_grind_adjustment",
+            "quote": "CIRCLE JOY 小型 充電式ペッパーミルセット 電動 ステンレス製ペッパーミル 厚さを外部で調整する 30ml容器"
+          }
+        ],
+        "reason": "掲載タイトルに「小型 充電式」「厚さを外部で調整する」「30ml容器」とあり、担当する切り口に合う。p3とは掲載された容量と速度調整の有無が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mini_size",
+            "quote": "ラッセルホブス 電動ミル ソルト&ペッパー ミニ (2本セット) 7933JP シルバー"
+          }
+        ],
+        "reason": "掲載タイトルに「ミニ」「7933JP」とあり、ミニサイズの電動ミルとして識別できる。掲載文には高さ約18.5cm、単4乾電池4本と記載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mini_size",
+            "quote": "ラッセルホブス 充電式ミル ソルト＆ペッパー ミニ 7941JP"
+          }
+        ],
+        "reason": "掲載タイトルに「充電式ミル」「ミニ」「7941JP」とあり、p5とは型番と電源方式が異なるミニサイズの選択肢として識別できる。掲載文には高さ約14cmと記載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも電動ペッパーミルとして識別でき、割り当てられた紹介切り口に適合する。掲載情報には電源方式、容量、型番など、個別に紹介するための根拠がある。確認できた範囲で同一商品の色・包装違いを示す積極的な証拠はない。記事は未提出のため、本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
