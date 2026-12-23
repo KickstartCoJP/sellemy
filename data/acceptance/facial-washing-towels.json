@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d1484dc3d4fa2caa3b8cb6acaf4bd3f4642299a4568f40184ee47dfb1b781055",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21922,
+    "member_binding_revision": 4,
+    "output_tokens": 1304,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 142,
+    "reused_product_qa": true,
+    "session_id": "01a2a0c2-3a3a-73e2-ac1d-7a1ebcd11f56",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3f2e8d20a8a1e42a5f1aad038c322afc9feeb6391b05b2ae7d3b79adf1a08605",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「タオル研究所 [ボリュームリッチ] #003 フェイスタオル」と明示する。厚手の綿製フェイスタオルとして、洗って使う選択肢を紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "『軽さの理由』は、単なる軽くて薄いタオルではありません。薄いタオルは、硬くて吸水力が弱く、安っぽいというマイナスイメージを払拭すべく、軽量タオルの良さを最大限に引き出し、洗顔・スキンケアなどに心地よくお使いいただけるタオルを徹底的に追及しました。"
+          }
+        ],
+        "reason": "掲載タイトルは「タオル研究所 [軽さの理由] #006 フェイスタオル」と明示し、p1とは異なるシリーズを識別できる。掲載本文にも「洗顔・スキンケアなどに心地よくお使いいただけるタオル」とある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_cotton",
+            "quote": "乾きやすさと普段の使いやすさを考慮しやや薄手に織り上げています。"
+          }
+        ],
+        "reason": "掲載タイトルは「hiorie(ヒオリエ) 日本製 タオル フェイスタオル 10枚セット」と明示する。掲載本文は「やや薄手に織り上げています」と記載し、薄手の綿タオルのグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_cotton",
+            "quote": "Kosugizen フェイスタオル 徳用カラータオル 10色各1枚入 34×80㎝ 乾きやすい薄手タイプ まとめてお得 10枚セット SV-7500-10"
+          }
+        ],
+        "reason": "掲載タイトルは「Kosugizen フェイスタオル 徳用カラータオル」「乾きやすい薄手タイプ」と明示する。p3とはブランドと商品が異なり、薄手の綿タオルとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "disposable_sheets",
+            "quote": "Winner フェイスタオル クレンジングタオル OEKO-TEX®認証 300枚入り(100枚×3個セット) 天然コットン ふきとり用 フェイスペーパー 毛羽立ちなし 使い捨て 手拭き 顔拭き メイク落とし 敏感肌用 乾湿両用 20x20cm"
+          }
+        ],
+        "reason": "掲載タイトルはWinnerの「使い捨て」「顔拭き」用クレンジングタオルと明示する。使い捨てシートとして紹介できるが、敏感肌への安全性や清浄力などの宣伝文句は実証された性能として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "disposable_sheets",
+            "quote": "Preceed クレンジングタオル プレミアム[極厚300枚入] 使い捨て フェイスタオル フェイシャルタオル"
+          }
+        ],
+        "reason": "掲載タイトルはPreceedの「使い捨て フェイスタオル フェイシャルタオル」と明示する。p5とはブランドと商品名が異なり、使い捨てシートとして紹介できる。吸水力や品質試験に関する宣伝文句は検証済みの性能として扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも洗顔後の顔拭きに使えるタオルまたは使い捨てシートとして識別でき、指定された紹介グループに適合する。p1とp2は同じブランドだが、掲載情報に異なるシリーズ名と厚さの記載があり、色やセット数だけを変えた同一商品とは認められない。各商品を事実に基づいて紹介できる。記事は未提出のため、記事本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
