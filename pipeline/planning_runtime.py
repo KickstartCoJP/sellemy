@@ -137,6 +137,11 @@ _PRODUCT_THEME_ALIASES = {
     "クレンジングシート": "メイク落としシート",
     "化粧用スパチュラ": "メイク用スパチュラ",
     "usbc接続のポータブルdacアンプ": "ポータブルusbdacアンプ",
+    # COO-confirmed recurrences with the same purchase decision, not broad stems.
+    "家庭用ジューサー": "ジューサー",
+    "キッチンクロス": "キッチン用ふきん",
+    "pc用ゲームパッド": "pc用ゲームコントローラー",
+    "防災用簡易トイレ": "簡易トイレ",
 }
 
 
@@ -151,20 +156,31 @@ def _topic_tokens(value: str) -> set[str]:
     return {part for part in parts if len(part) >= 4 and part not in DIVERSITY_STOPWORDS and not part.isdigit()}
 
 
-def _record_theme_key(record: dict, value: str) -> str:
+def planning_purchase_key(record: dict, value: str) -> str:
+    """Apply the same evidence-backed purchase key at each Planning gate."""
     key = theme_dedupe_key(value)
+    if key == 'ネイル用接着剤':
+        query = _normalize(str(record.get('query') or ''))
+        discovery = {_normalize(text) for text in (record.get('discovery_queries') or []) if isinstance(text, str)}
+        # Compare the verified general-purpose proposal signature. Role input
+        # has no grouped axes yet. Do not collapse adhesives for decorations
+        # or practice stands, ambiguous queries, or other specialized uses.
+        if query == 'ネイル用接着剤を購入するならどんな製品がある' and discovery == {
+            'ネイル用接着剤', 'ネイルグルー',
+        }:
+            return 'ネイルチップ用接着剤'
     if key == 'usbマイク':
         intent = unicodedata.normalize("NFKC", str(record.get('query') or '')).lower()
-        if re.search(r'パソコン|\bpc\b', intent) and not re.search(
+        if re.search(r'パソコン|(?<![a-z0-9])pc(?![a-z0-9])', intent) and not re.search(
                 r'スマホ|スマートフォン|iphone|android|タブレット', intent):
             return 'パソコン用usbマイク'
     return key
 
 
 def _same_purchase_intent(candidate: dict, prior: dict) -> bool:
-    """A product class may have only one article, regardless of reader intent."""
-    theme = _record_theme_key(candidate, str(candidate.get('product_theme') or ''))
-    old_theme = _record_theme_key(prior, str(prior.get('product_theme') or ''))
+    """Compare canonical purchase decisions without grouping distinct uses."""
+    theme = planning_purchase_key(candidate, str(candidate.get('product_theme') or ''))
+    old_theme = planning_purchase_key(prior, str(prior.get('product_theme') or ''))
     return bool(theme and old_theme and theme == old_theme)
 
 
@@ -520,7 +536,7 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rej
     feedback = feedback or load_feedback()
     existing = json.loads(ARTICLES.read_text(encoding='utf-8'))
     existing_slugs = {row['slug'] for row in existing}
-    existing_themes = {_record_theme_key(row, product_theme(row)) for row in existing}
+    existing_themes = {planning_purchase_key(row, product_theme(row)) for row in existing}
     active_intents = _active_topic_intents()
     portfolio = _portfolio_signals(existing)
     category_counts = portfolio['category_counts']
@@ -531,7 +547,7 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rej
     ranked = []
     for candidate in candidates:
         validate_candidate(candidate)
-        theme = _record_theme_key(candidate, candidate['product_theme'])
+        theme = planning_purchase_key(candidate, candidate['product_theme'])
         reasons=[]
         if candidate['slug'] in existing_slugs:
             reasons.append('published_slug')
@@ -572,7 +588,7 @@ def rank_candidates(candidates: list[dict], feedback: dict | None = None, *, rej
     unique = []
     seen_themes = set()
     for row in sorted(ranked, key=lambda row: (-row['planning_score'], row['slug'])):
-        theme = theme_dedupe_key(row['product_theme'])
+        theme = planning_purchase_key(row, row['product_theme'])
         if theme not in seen_themes:
             unique.append(row)
             seen_themes.add(theme)
