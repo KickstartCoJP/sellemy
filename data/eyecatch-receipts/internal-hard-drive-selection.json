@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9e030c9867d18177f01a136594ef4d85a3fbd7eb9a81f119c333dd607e35c029",
+  "generated_at": "2026-12-23T05:33:55.549241+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4995afd83a4c8e885ca26c5da91e87d98595c850d7a01ec95b09606ded69a735",
+  "member_binding_revision": 194,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ea8618c6adbe1d4671cacac5c4646c84868308c9d0906a81b6624e38f7216c58",
+  "public_asset": {
+    "bytes": 136556,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4995afd83a4c8e885ca26c5da91e87d98595c850d7a01ec95b09606ded69a735",
+    "public_sha256": "a496e9b9f78ce13e9bb7b64695bdf3a03c8ea115c3821c22a48cb2d035479e65",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T11-45-31-01a2a0ca-2116-7f12-afca-9a84f2b5e4c4.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 38,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T05:33:55.551071+00:00",
+  "summary": "PCケースの空きベイへ内蔵HDDを取り付ける直前の場面。設置スペースと接続端子が見える。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a0ca-2116-7f12-afca-9a84f2b5e4c4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 130154,
+    "input_tokens": 136206,
+    "output_tokens": 794,
+    "reasoning_output_tokens": 15,
+    "total_tokens": 137000,
+    "uncached_input_tokens": 6052
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "desktop installation editorial",
+  "visual_qa": {
+    "image_sha256": "4995afd83a4c8e885ca26c5da91e87d98595c850d7a01ec95b09606ded69a735",
+    "model": "gpt-6-sol",
+    "reason": "内蔵HDDをPCケースに取り付けようとしている場面で、手や機器に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
