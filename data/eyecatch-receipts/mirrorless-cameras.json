@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "172f85595e241c92cd7932fe345d62605e17c44c97ec119a60af929cebb4710a",
+  "generated_at": "2026-12-23T22:36:08.924339+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "22fa4d03e39561b43cf1462a7b0f2ec5f6abc9806e819cc9e3468c3a319a369a",
+  "member_binding_revision": 199,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "145a5ee5cf5ae0939e28c2096c1be68a9aa035899ef5a0eec5c2b798c5be62ce",
+  "public_asset": {
+    "bytes": 155730,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "22fa4d03e39561b43cf1462a7b0f2ec5f6abc9806e819cc9e3468c3a319a369a",
+    "public_sha256": "03f87d3e90bbf78e576197a0eb517704542459d07dc67f94db32dbbbc3a46a4b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-09-32-01a2a4f3-d44d-7d91-ae15-b91a927f2f19.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 94,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T22:36:08.925734+00:00",
+  "summary": "レンズを装着したミラーレスカメラを外出用バッグに収める場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a4f3-d44d-7d91-ae15-b91a927f2f19",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 145685,
+    "input_tokens": 149877,
+    "output_tokens": 719,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 150596,
+    "uncached_input_tokens": 4192
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial everyday carry",
+  "visual_qa": {
+    "image_sha256": "22fa4d03e39561b43cf1462a7b0f2ec5f6abc9806e819cc9e3468c3a319a369a",
+    "model": "gpt-6-sol",
+    "reason": "人物がミラーレスカメラをバッグに入れている場面で、手や腕、カメラ、バッグに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
