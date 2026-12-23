@@ -169,6 +169,8 @@ def _upsert_products(payload: dict, evidence: dict) -> list[str]:
     canonical_ids = []
     with sqlite3.connect(DB) as connection:
         _ensure_product_schema(connection)
+        from retired_duplicate_consolidation import reconcile
+        reconcile(connection, root=ROOT)
         reconcile_published_feature_seeds(connection, root=ROOT)
         for product in evidence['products']:
             asin = product['asin'].upper()
