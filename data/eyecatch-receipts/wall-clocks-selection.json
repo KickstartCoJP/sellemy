@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4bb4c3a235ca6f524259d878940e0688ed8afa7874a5aa5043fe17fc0729d08b",
+  "generated_at": "2026-12-23T21:17:33.935292+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9c27c9bb7457ecaeed93aa1e6eb012cebd48baddcc8797077621cdf9f5729974",
+  "member_binding_revision": 196,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "68471c4e9e1d16eb0f2a2079d856e6a1ce142aa973512f7b1bafca67caa375ed",
+  "public_asset": {
+    "bytes": 129034,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9c27c9bb7457ecaeed93aa1e6eb012cebd48baddcc8797077621cdf9f5729974",
+    "public_sha256": "37c090891ee02659a5b9ec29cd4f9c6fee12618753c7372365a6ad3ba3b3d333",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-02-51-01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:17:33.936555+00:00",
+  "summary": "部屋からの見え方を考えながら壁掛け時計の位置を合わせる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115151,
+    "input_tokens": 121302,
+    "output_tokens": 886,
+    "reasoning_output_tokens": 61,
+    "total_tokens": 122188,
+    "uncached_input_tokens": 6151
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lived-in living room",
+  "visual_qa": {
+    "image_sha256": "9c27c9bb7457ecaeed93aa1e6eb012cebd48baddcc8797077621cdf9f5729974",
+    "model": "gpt-6-sol",
+    "reason": "壁掛け時計を壁に掛けている場面で、手や腕、時計に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
