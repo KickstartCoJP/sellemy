@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5f92c2a623175b22b59f4f9ce30ba5edff6f0dfc029cfca5171a00587081282c",
+  "generated_at": "2026-12-23T22:08:24.587474+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f1ff1153142c85f57a5a9832fede103156106f53a2a6ba2a4ea048f87976fa60",
+  "member_binding_revision": 198,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8327e76118523e14f4b6d594d629c07f7a0d6d9abc14eea0f41fa834bdd5a33b",
+  "public_asset": {
+    "bytes": 95486,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f1ff1153142c85f57a5a9832fede103156106f53a2a6ba2a4ea048f87976fa60",
+    "public_sha256": "5c0c4957ad34c5c6fb2d27d967d04aa4e2fda9d00c431fed45be4b4bfb0915b7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-47-31-01a2a4df-ac2a-7ed1-b1b4-00d8ec5e6518.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 19,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T22:08:24.588666+00:00",
+  "summary": "洗面台でメイクブラシの毛先を洗う一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a4df-ac2a-7ed1-b1b4-00d8ec5e6518",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 146454,
+    "input_tokens": 150726,
+    "output_tokens": 775,
+    "reasoning_output_tokens": 25,
+    "total_tokens": 151501,
+    "uncached_input_tokens": 4272
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity brush-cleaning scene",
+  "visual_qa": {
+    "image_sha256": "f1ff1153142c85f57a5a9832fede103156106f53a2a6ba2a4ea048f87976fa60",
+    "model": "gpt-6-sol",
+    "reason": "手が自然にブラシを持ち、洗浄液の入った皿でブラシを洗っている様子が記事の内容に合っている。明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
