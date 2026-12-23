@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9e030c9867d18177f01a136594ef4d85a3fbd7eb9a81f119c333dd607e35c029",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19863,
+    "member_binding_revision": 4,
+    "output_tokens": 1089,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 198,
+    "reused_product_qa": true,
+    "session_id": "01a2a154-bc87-71e2-980c-8c39e64bfb8b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ea8618c6adbe1d4671cacac5c4646c84868308c9d0906a81b6624e38f7216c58",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「ST1000DM010」「3.5インチ内蔵HDD 1TB」と明記する。内蔵HDDの定番候補として容量を軸に紹介でき、ほかの5商品と型番が異なる。人気順位は未確認。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「WD20EZRZ-RT [WD Blue（2TB 3.5インチ SATA 6G 5400rpm 64MB）]」と明記する。内蔵HDDの定番候補として紹介でき、ほかの5商品と型番が異なる。人気順位は未確認。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pc_8tb",
+            "quote": "Seagate BarraCuda 3.5インチ 内蔵HDD 8TB PC用 ST8000DM004"
+          }
+        ],
+        "reason": "掲載タイトルの「Seagate BarraCuda 3.5インチ 内蔵HDD 8TB PC用 ST8000DM004」が、PC用8TBグループへの適合と商品識別を裏付ける。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pc_8tb",
+            "quote": "WD Blue 内蔵 HDD ハードディスク 8TB CMR 3.5インチ SATA 5640rpm キャッシュ256MB メーカー保証2年 WD80EAAZ-AJP"
+          }
+        ],
+        "reason": "掲載タイトルは「WD Blue 内蔵 HDD ハードディスク 8TB」および型番「WD80EAAZ-AJP」を示し、掲載本文はデスクトップPC向けと記す。PC用8TBグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nas_use",
+            "quote": "WD HDD 内蔵ハードディスク 3.5インチ 2TB WD Red NAS用 WD20EFRX"
+          }
+        ],
+        "reason": "掲載タイトルの「2TB WD Red NAS用 WD20EFRX」は、NAS向けグループへの適合と商品識別を裏付ける。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nas_use",
+            "quote": "8TB WDRed Plus HDD 3.5 NAS向け CMR WD80EFPX-AJP"
+          }
+        ],
+        "reason": "掲載タイトルの「8TB WDRed Plus HDD 3.5 NAS向け CMR WD80EFPX-AJP」は、NAS向けグループへの適合と商品識別を裏付ける。p5とは系列名、型番、容量が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "証拠のみの審査。6商品はいずれも3.5インチの内蔵HDDで、掲載情報に異なる型番が示されている。PC用8TBとNAS向けの各グループには、掲載タイトルで用途と容量が明示された商品が2つずつある。「人気・定番」の2商品も内蔵HDDとして紹介可能で、評価件数が記録されている。ただし、人気順位や性能上の優劣はこの資料から主張しない。記事本文がないため記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
