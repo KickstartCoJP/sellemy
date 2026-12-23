@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2fdcfe6fe0d182fe38859e3b7e6ed7b278c45661f340e04bd182d9c2abba17ff",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18418,
+    "member_binding_revision": 4,
+    "output_tokens": 1122,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 153,
+    "reused_product_qa": true,
+    "session_id": "01a2a43a-8d04-7761-9ec2-dc688f9e08a4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "419728be90af1abb620c5c48968b05c00bfc279ce58eb98aa79c560b5338f4bd",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "[ORIGINLIFE（オリジンライフ）] バスローブ ふわふわ マイクロファイバー ガウン"
+          }
+        ],
+        "reason": "確認済みの掲載情報に「バスローブ ふわふわ マイクロファイバー ガウン」とあり、バスローブとして紹介できる。人気・定番の切り口には提示された評価件数934件も利用できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "[Jomoku] バスローブ 綿100% タオル生地 メンズ レディース 部屋着 ガウン ルームウェア"
+          }
+        ],
+        "reason": "掲載情報に「バスローブ 綿100% タオル生地」とあり、商品カテゴリと生地の特徴を示して紹介できる。人気・定番の切り口には提示された評価件数537件も利用できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "after_bath",
+            "quote": "［Bobo&Hanhan］パジャマ バスローブ フード付き レディース メンズ 乾きやすい 吸水 リラックス 腰ベルト付き お風呂上がり"
+          }
+        ],
+        "reason": "掲載情報にフード付きバスローブと「お風呂上がり」の用途が明記されている。乾きやすさや吸水性能の実証までは示されていない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "after_bath",
+            "quote": "バスローブ レディース 大人用 タオル地 ポケット付き 吸水 速乾 湯浴み着 お風呂上り"
+          }
+        ],
+        "reason": "掲載情報に大人用バスローブ、タオル地、お風呂上がりの用途が明記されており、この切り口で紹介できる。吸水・速乾性能の実証までは示されていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "roomwear",
+            "quote": "[Jomoku] バスローブ 綿100% ワッフル生地 立体的に織られ メンズ レディース 部屋着 ガウン ルームウェア"
+          }
+        ],
+        "reason": "掲載情報にワッフル生地のバスローブと「部屋着」「ルームウェア」が明記されている。p2とは同じブランドだが、生地の記載が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "roomwear",
+            "quote": "[JIFA] バスローブ メンズ レディース フランネル ガウン ふわふわ あったか 保温 ポケット付き 洗える 秋冬 部屋着 着る毛布 男女兼用 ルームウェア"
+          }
+        ],
+        "reason": "掲載情報にフランネルのバスローブと「部屋着」「着る毛布」が明記されており、部屋着の切り口で紹介できる。保温性能の実証までは示されていない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもバスローブとして識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。p2とp5は同じブランドだが、掲載情報はそれぞれ「タオル生地」「ワッフル生地」と記載しており、同一本体や色・数量だけの違いを示す証拠はない。記事未提出のため本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
