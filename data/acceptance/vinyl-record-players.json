@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "75c356f4f219cd9c0945d8be16a57edad16d0899f4e041829f0f70023a9e229a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19508,
+    "member_binding_revision": 4,
+    "output_tokens": 1026,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 123,
+    "reused_product_qa": true,
+    "session_id": "01a2a3bf-a774-7241-947d-137a432abda8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "005b0892ce18d903e42ce8cc9b80bd8f4fc3edaa24091d6029251bf6428b6156",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはION Max LPをレコードプレーヤーとして識別している。商品情報には「ステレオスピーカーを内蔵したレコードプレーヤー」とあり、定番商品の紹介枠で具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはION Vinyl Transportをスーツケース型レコードプレーヤーとして識別している。商品情報には「単三電池稼働またはACアダプターで稼働」とあり、持ち運ぶ用途を具体的に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "full_auto",
+            "quote": "スタートボタンを押すだけでレコードの再生・停止を行う、33/45回転に対応可能なフルオート式のターンテーブル。"
+          }
+        ],
+        "reason": "掲載タイトルはAT-LP60Xをフルオートのレコードプレーヤーとして識別している。商品情報はスタートボタンによる再生・停止を明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "full_auto",
+            "quote": "デノン Denon DP-29F レコードプレーヤー ターンテーブル フルオート フォノイコライザー内蔵 シルバー"
+          }
+        ],
+        "reason": "掲載タイトルはDenon DP-29Fを「フルオート」のレコードプレーヤーとして識別している。商品情報にも「フルオートシステム」とあり、割り当てられた紹介枠に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bluetooth_output",
+            "quote": "Bluetooth対応のスピーカーやヘッドホンにレコードの音をワイヤレス伝送。"
+          }
+        ],
+        "reason": "掲載タイトルはAT-LP60XBTをワイヤレスのレコードプレーヤーとして識別している。商品情報はBluetooth対応機器へのレコード音声の伝送を明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bluetooth_output",
+            "quote": "Bluetooth（R）対応のワイヤレススピーカー/サウンドバー/ヘッドホンなどと接続し、ワイヤレスでレコードの音を楽しめます"
+          }
+        ],
+        "reason": "掲載タイトルはSony PS-LX310BTをBluetooth対応のレコードプレーヤーとして識別している。商品情報は対応するスピーカーやヘッドホンへのワイヤレス接続を明記している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載タイトルと取得済みの商品情報から、それぞれレコードプレーヤーとして識別できる。p1のMax LPとp2のVinyl Transportは異なる系列で、後者には持ち運びと電池駆動が明記されている。p3のAT-LP60Xとp5のAT-LP60XBTは型番が異なり、p5にはBluetooth送信機能が明記されている。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる。記事本文は未提出のため、本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
