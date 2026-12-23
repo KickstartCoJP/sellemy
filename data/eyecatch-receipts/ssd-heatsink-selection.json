@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "bde9242fcd3002270a1bbd0ac2f1fa1999b87aa7c165c3621ffb720f1948adfe",
+  "generated_at": "2026-12-23T23:51:03.216751+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4c000e9b96700b6a7c0d565fbb2d8ede81711a901561e491f1eefd9ea7f8dee7",
+  "member_binding_revision": 200,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "289b8354ba88295619e929ceb5243c3c1adfd5c4d4b034eeb4d53f54a79c2b98",
+  "public_asset": {
+    "bytes": 142874,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4c000e9b96700b6a7c0d565fbb2d8ede81711a901561e491f1eefd9ea7f8dee7",
+    "public_sha256": "b1bfdedd144ca1b35781529b781f987679e63e115123e842b3d1fe8b57060b10",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-37-17-01a2a50d-39c2-7d90-bcba-459022ae40c7.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 10,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T23:51:03.218132+00:00",
+  "summary": "A heatsink being checked against an M.2 SSD inside an open computer. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a50d-39c2-7d90-bcba-459022ae40c7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 144633,
+    "input_tokens": 148901,
+    "output_tokens": 872,
+    "reasoning_output_tokens": 24,
+    "total_tokens": 149773,
+    "uncached_input_tokens": 4268
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "tech installation scene",
+  "visual_qa": {
+    "image_sha256": "4c000e9b96700b6a7c0d565fbb2d8ede81711a901561e491f1eefd9ea7f8dee7",
+    "model": "gpt-6-sol",
+    "reason": "開いたPC内でSSD用ヒートシンクを取り付ける場面が写っており、明らかな解剖学的異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
