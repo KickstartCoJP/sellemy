@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "77d5f235b2e3fb6a350cd3e1011c3c0f8d924be7f499460e577520142300c990",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20473,
+    "member_binding_revision": 4,
+    "output_tokens": 1165,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 247,
+    "reused_product_qa": true,
+    "session_id": "01a2a332-0b15-7050-bb5e-885d6841f0af",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5c02a06f4e2f2131b086aec6b4113b2ff3a683d0798e47eb3dfd6ca39baa1fd2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「Dlyfull B2 電池チェッカー LCD表示 単1単2単3単4・9V対応」。家庭用電池を確認する商品として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「スマイルキッズ バッテリーチェッカー デジタル 電池チェッカー II ADC-07」。掲載情報には「測定可能電池:単1・2・3・4・5形乾電池 1.5Vボタン形電池」とあり、対象商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "coin_cell",
+            "quote": "測定可能電池:単1・2・3・4形乾電池、ボタン型電池、アルカリボタン電池、コイン型リチウム電池"
+          }
+        ],
+        "reason": "掲載名は「コイン電池が測れる電池チェッカー ADC-10」。コイン形電池を確認したい人向けの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "coin_cell",
+            "quote": "コイン型リチウム電池(定格3V):CR1216,CR1220,CR1616,CR1620,CR2012,CR2016,CR2025,CR2032,"
+          }
+        ],
+        "reason": "掲載名は「トラスコ中山(TRUSCO) 電池チェッカー 測定用電源不要 TADC-10」。掲載情報にコイン型リチウム電池の対象型番が示され、割り当てられた切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "needle_display",
+            "quote": "「GOOD（緑）」は充分な電力を持っている状態、「LOW（黄）」は残量が少なくなっている状態、「REPLACE（赤）」は使い古しや不良を示し"
+          }
+        ],
+        "reason": "掲載名は「Dlyfull 電池チェッカー BT-168」。針と色で状態の目安を読む切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "needle_display",
+            "quote": "【残量表示の見方】針が指す色が残量の目安になります。●緑：良い(残量が十分)●黄：弱い(残量がわずか)●赤：使えない"
+          }
+        ],
+        "reason": "掲載名は「アイメディア(Aimedia) 電池チェッカー」。針と色で状態の目安を読む切り口に合う。掲載情報にはボタン形・コイン形電池と充電用電池には使用できない旨も明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも電池チェッカーとして識別でき、割り当てられた紹介切り口に適合する。p1とp5はB2とBT-168、p2とp3はADC-07とADC-10として掲載されており、色や販売単位だけの違いを示す証拠はない。各商品の簡潔な紹介に使える事実がある。記事本文は未提出のため、本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
