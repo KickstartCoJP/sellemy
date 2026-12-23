@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f23a16320b7d916b54bb91f089e1968eee8b704edb62f50f0f94b0a6e70bac91",
+  "generated_at": "2026-12-23T21:52:23.863466+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4555a7c7a95e6231715002f2eae3b05a3c6c30d5fd83caa3475bc6d0c9713ba0",
+  "member_binding_revision": 198,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "299310f164948c0cd278667c56ebc34d6f005b92b993380564e94a2877b5c168",
+  "public_asset": {
+    "bytes": 158214,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4555a7c7a95e6231715002f2eae3b05a3c6c30d5fd83caa3475bc6d0c9713ba0",
+    "public_sha256": "47a6dccca1edad41fa3f0c44ec03516173c237fe552cc44b676c1f3f4bf9035c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-47-31-01a2a4df-ac2a-7ed1-b1b4-00d8ec5e6518.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:52:23.864902+00:00",
+  "summary": "自宅に設置した電子ピアノとスタンド、ペダルを見せる一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a4df-ac2a-7ed1-b1b4-00d8ec5e6518",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 69913,
+    "input_tokens": 74112,
+    "output_tokens": 737,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 74849,
+    "uncached_input_tokens": 4199
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home music corner",
+  "visual_qa": {
+    "image_sha256": "4555a7c7a95e6231715002f2eae3b05a3c6c30d5fd83caa3475bc6d0c9713ba0",
+    "model": "gpt-6-sol",
+    "reason": "自宅で88鍵の電子ピアノを弾く場面が写っており、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

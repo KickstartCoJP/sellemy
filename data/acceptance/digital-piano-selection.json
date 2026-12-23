@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f23a16320b7d916b54bb91f089e1968eee8b704edb62f50f0f94b0a6e70bac91",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21462,
+    "member_binding_revision": 4,
+    "output_tokens": 966,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 105,
+    "reused_product_qa": true,
+    "session_id": "01a2a2c6-63ef-7042-a643-f5aed04211a4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "299310f164948c0cd278667c56ebc34d6f005b92b993380564e94a2877b5c168",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「NikoMaku 電子ピアノ 88鍵盤 SWAN-S」と商品を識別しており、88鍵の電子ピアノとして紹介できる。スタンド付きセットという掲載内容もある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「ヤマハ YAMAHA 電子ピアノ Pシリーズ 88鍵盤 ブラック P-45B」と明記する。p3のP-225Bとは型番が異なり、88鍵モデルとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_hammer_action",
+            "quote": "新開発の鍵盤「GHC鍵盤」を搭載。コンパクトボディながらピアノらしい本格的なタッチ感を実現"
+          }
+        ],
+        "reason": "掲載タイトルの「電子ピアノ P-225B Pシリーズ 88鍵盤」と掲載本文のGHC鍵盤・コンパクトボディの記載により、商品と担当グループへの適合を確認できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_hammer_action",
+            "quote": "CASIO(カシオ) 電子ピアノ CDP-S105BK 88鍵盤フルスケール 卓上タイプ ヘッドホン端子付き スケーリングハンマーアクション鍵盤II"
+          }
+        ],
+        "reason": "掲載タイトルに「CDP-S105BK 88鍵盤フルスケール 卓上タイプ」および「スケーリングハンマーアクション鍵盤II」とあり、商品と担当グループへの適合を確認できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stand_included",
+            "quote": "Carina 電子ピアノ 88鍵盤 キーボード ハンマーアクション鍵盤 3本ペダル 木製スタンド (ブラック）"
+          }
+        ],
+        "reason": "掲載タイトルはCarinaの88鍵電子ピアノ本体、3本ペダル、木製スタンドを示している。スタンド付きモデルとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stand_included",
+            "quote": "【専用スタンドイス付き】Longeye ロンアイ 電子ピアノ 88鍵盤 改良した音源 MOLD2 木製ボディ"
+          }
+        ],
+        "reason": "掲載タイトルはLongeyeのMOLD2、88鍵電子ピアノ、専用スタンドとイス付きのセットを示している。電子ピアノ本体を含むスタンド付きモデルとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも88鍵の電子ピアノで、掲載情報から各商品の識別と割り当てられた紹介切り口への適合を確認できる。YAMAHAの2商品もP-45BとP-225Bという異なるモデルであり、同一商品の色・セット違いを示す根拠はない。articleがないため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
