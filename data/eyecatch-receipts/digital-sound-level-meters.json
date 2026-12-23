@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "800023bc794be1691a45a7580bdc55b71227e67722300a9ae26850fb86503331",
+  "generated_at": "2026-12-23T23:01:15.255622+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "43c70f0076537953c1a20cc0ac0abd36d8c40110a22cf963634d33cad5cb7774",
+  "member_binding_revision": 200,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "241ac6954722ce0af02de30583de0ac7c0380c94af98de9924e0daf7753d677d",
+  "public_asset": {
+    "bytes": 116152,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "43c70f0076537953c1a20cc0ac0abd36d8c40110a22cf963634d33cad5cb7774",
+    "public_sha256": "241b01eca2bbdb3e20715df23afba375a2300b3e507ec18f15b243eed61a84f8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-37-17-01a2a50d-39c2-7d90-bcba-459022ae40c7.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 97,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T23:01:15.257671+00:00",
+  "summary": "A sound level meter being positioned on a tripod in a home setting. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a50d-39c2-7d90-bcba-459022ae40c7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 106506,
+    "input_tokens": 110757,
+    "output_tokens": 843,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 111600,
+    "uncached_input_tokens": 4251
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial measurement scene",
+  "visual_qa": {
+    "image_sha256": "43c70f0076537953c1a20cc0ac0abd36d8c40110a22cf963634d33cad5cb7774",
+    "model": "gpt-6-sol",
+    "reason": "A sound level meter on a tripod is shown in a room. The visible hand and objects have no clear anatomical or geometric defects.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
