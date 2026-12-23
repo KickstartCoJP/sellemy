@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1758061acc15c5b18d356ce2be63ebbe2665d06df96267c200c25ce0183f9c80",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20338,
+    "member_binding_revision": 4,
+    "output_tokens": 1152,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 151,
+    "reused_product_qa": true,
+    "session_id": "01a2a1ef-2d49-72a3-b233-e2eeedf8f149",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "42588f88267222c390f1c1a2385edd41fdeb9dd0cd5074142790a4bec8e28e4c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "耳かき カメラ付き【業界新モデル AI温度制御 超高画素！】みみかき カメラ 耳掃除 光る耳かき 極細レンズ ピンセット ブラック"
+          }
+        ],
+        "reason": "確認済みの掲載名「耳かき カメラ付き」とブランド「TAREASS」から、カメラ付き耳かきとして識別できる。掲載上の評価4.4、レビュー3493件は「人気・定番」の紹介切り口にも沿う。掲載文中の温度制御や画質などの性能表現は、実証済みの性能として扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【Bebird 第3世代R1】カメラ付き耳かき｜見える·光る·LEDライト付き"
+          }
+        ],
+        "reason": "確認済みの掲載名「【Bebird 第3世代R1】カメラ付き耳かき」とブランド「BEBIRD」から識別できる。掲載上の評価4.4、レビュー3100件は「人気・定番」の紹介切り口にも沿う。p1とはブランドと掲載された商品系列が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bamboo",
+            "quote": "匠の技 最高級 煤竹耳かき 2本組"
+          }
+        ],
+        "reason": "確認済みの掲載名「匠の技 最高級 煤竹耳かき 2本組」から、竹製の耳かきとして識別できる。2本入りという数量を別商品の根拠にはしていない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bamboo",
+            "quote": "材質:耳かき:竹凡天:羽毛"
+          }
+        ],
+        "reason": "確認済みの掲載名「貝印 凡天耳かき S 2本入 HL0562」と掲載文「材質:耳かき:竹凡天:羽毛」から、竹製の耳かきとして識別できる。p6とは掲載された型番と機能が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lighted",
+            "quote": "YFFSFDC LEDライト付き耳かき ピンセットローズゴールド"
+          }
+        ],
+        "reason": "確認済みの掲載名「YFFSFDC LEDライト付き耳かき ピンセットローズゴールド」から、ライト付きのピンセット型耳かきとして識別できる。p6とはブランドと掲載された形状が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lighted",
+            "quote": "貝印 ライト付き 耳かき みみかき 耳掃除 白 KQ0291"
+          }
+        ],
+        "reason": "確認済みの掲載名「貝印 ライト付き 耳かき みみかき 耳掃除 白 KQ0291」から、ライト付き耳かきとして識別できる。p4と同じブランドだが、掲載された型番と機能は異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも耳かきとして識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。p4とp6は同じ貝印ブランドだが、掲載名はそれぞれ竹製の凡天耳かき「HL0562」とライト付き耳かき「KQ0291」であり、同一品を示す根拠はない。記事が未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
