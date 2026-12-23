@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1f6ac65f8c90616d76bdd03f7f4c2d1d9156271cc766c5b57073da3c7b5f7a62",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19982,
+    "member_binding_revision": 4,
+    "output_tokens": 989,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 248,
+    "reused_product_qa": true,
+    "session_id": "01a2a458-5b86-7390-a663-c60fd5235059",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1960341aa18460f26d09e5b2fa8c09e8d3482f041b3d885b7aceca1cb60ee0ad",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報にOXOの縦型ピーラー、型番20081とある。人気・定番の切り口では、提示された評価4.4・レビュー51751件も紹介候補とする根拠になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報にOXOのY字ピーラーとあり、p1とは形状が異なる。提示された評価4.6・レビュー37743件から、人気・定番の切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vertical",
+            "quote": "貝印 KAI SELECT100 ピーラー I型ピーラー 縦型 DH3001"
+          }
+        ],
+        "reason": "SELECT100のI型ピーラーDH3001と識別でき、縦型の持ち方という切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vertical",
+            "quote": "フルーツナイフのように使用できる縦型タイプ"
+          }
+        ],
+        "reason": "関孫六の縦型ロングピーラーDH3302と識別できる。p3とは系列・型番が異なり、縦型の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stainless_body",
+            "quote": "貝印 KAI T型 ピーラー 皮むき器 サビにくい オールステンレス シルバー SELECT100 DH3000"
+          }
+        ],
+        "reason": "SELECT100のT型ピーラーDH3000と識別できる。掲載タイトルにオールステンレスとあり、本体素材の切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stainless_body",
+            "quote": "素材・材質：刃部＝ステンレス刃物鋼、本体＝18-8ステンレススチール"
+          }
+        ],
+        "reason": "ステンレスピーラーDH8009と識別できる。本体の材質が明記されており、p5とは型番が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも皮むき器として識別でき、提示された3つの紹介切り口に各2商品が適合する。形状や型番などから別商品として扱える情報があり、同一商品の色・包装違いと示す積極的な根拠はない。各商品を事実に基づいて紹介できる。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1f6ac65f8c90616d76bdd03f7f4c2d1d9156271cc766c5b57073da3c7b5f7a62",
+  "generated_at": "2026-12-23T21:36:34.784980+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "468986f78e54e896329e4fb3c10f1e7e2f73a68f2488a462ec611e6ba1eb1b29",
+  "member_binding_revision": 197,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1960341aa18460f26d09e5b2fa8c09e8d3482f041b3d885b7aceca1cb60ee0ad",
+  "public_asset": {
+    "bytes": 174878,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "468986f78e54e896329e4fb3c10f1e7e2f73a68f2488a462ec611e6ba1eb1b29",
+    "public_sha256": "22a91be3172c101370b623ec1221bda036c860879cb7db7826ddd0ca8c1ff063",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-22-22-01a2a4c8-a3ae-72a0-b3c4-b02fd1d7c0fb.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 92,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:36:34.786148+00:00",
+  "summary": "家庭のキッチンでY字ピーラーを使ってにんじんの皮をむく場面を描いた1536×1024 PNG。",
+  "thread_id": "01a2a4c8-a3ae-72a0-b3c4-b02fd1d7c0fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 113645,
+    "input_tokens": 119466,
+    "output_tokens": 582,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 120048,
+    "uncached_input_tokens": 5821
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen preparation close-up",
+  "visual_qa": {
+    "image_sha256": "468986f78e54e896329e4fb3c10f1e7e2f73a68f2488a462ec611e6ba1eb1b29",
+    "model": "gpt-6-sol",
+    "reason": "野菜の皮むきにピーラーを使う場面で、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
