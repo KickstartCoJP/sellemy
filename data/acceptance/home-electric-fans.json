@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "86fdb3848bf5c3fa566375f7caa2e4e72c864092dd8758b1acfb69e2e1f28704",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20998,
+    "member_binding_revision": 4,
+    "output_tokens": 1249,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 217,
+    "reused_product_qa": true,
+    "session_id": "01a2a2f8-aaac-71d2-a9ba-2b7b872c18af",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e7faf54703ffc969d7d8891cdcfc829df99fc0fdffbd96954c36c5ece4f0f195",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「扇風機 タワーファン スリム」「TWF-M73」とあり、家庭用扇風機として識別できる。p2のリビング扇とは形状と型番が異なる。出典：https://www.amazon.co.jp/dp/B07Q1FL8LL",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「リビング扇 ホワイト PF-301RA-W」「風量調節:3段階」とあり、家庭用扇風機として紹介できる。p1のタワーファンとは異なる型番・形状が示されている。出典：https://www.amazon.co.jp/dp/B088H9DQ9L",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "push_button_living",
+            "quote": "シンプルな押しボタンスイッチ。弱、中、強の風量3段階設定"
+          }
+        ],
+        "reason": "掲載文に「シンプルな押しボタンスイッチ。弱、中、強の風量3段階設定」とあり、担当グループに合う。p6はDCモーター・リモコン付きと記載され、機能構成が異なる。出典：https://www.amazon.co.jp/dp/B09QSY88CX",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "push_button_living",
+            "quote": "見やすい操作部は押しボタンスイッチとダイヤルスイッチのシンプル構造。"
+          }
+        ],
+        "reason": "掲載文に「押しボタンスイッチとダイヤルスイッチのシンプル構造」とあり、担当グループに合う。型番YLT-AG30E(GR)はp5のYLX-AED30(WH)と異なり、掲載された操作方式とモーター構成にも違いがある。出典：https://www.amazon.co.jp/dp/B0C27ZW1ZF",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dc_living",
+            "quote": "DCモーター搭載のリビング扇風機。"
+          },
+          {
+            "axis_id": "dc_living",
+            "quote": "風量は12段階と細かく設定できる"
+          }
+        ],
+        "reason": "掲載文に「DCモーター搭載のリビング扇風機」「風量は12段階」とあり、担当グループに合う。型番YLX-AED30(WH)も示されている。出典：https://www.amazon.co.jp/dp/B0CW1PZH9W",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dc_living",
+            "quote": "パワフルで静かなDCモーター。9枚の羽根が穏やかで自然なそよ風のように空気を動かす"
+          }
+        ],
+        "reason": "掲載文に「DCモーター」「9枚の羽根」「風量5段階設定」「リモコン付き」とあり、担当グループに合う。p3の押しボタン式ACモーター機とは機能構成が異なる。出典：https://www.amazon.co.jp/dp/B09QSXQ94X",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしのEvidence審査。6件はいずれも扇風機で、提示された掲載文からタワー型、押しボタン式リビング扇、DCモーター搭載リビング扇として紹介できる。未確定ペアにも同一商品を示す積極的な根拠はなく、p3とp6、p4とp5には機能・型番の違いが示されている。商品ごとの紹介と用途に沿った推薦は成立する。本文に関する判定項目は記事未提出のためfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
