@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "26f255d8bbc3d254ceecc9ea197f9fdb7a4eb8528b588718a1fbab035025ac3e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20826,
+    "member_binding_revision": 4,
+    "output_tokens": 1094,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 156,
+    "reused_product_qa": true,
+    "session_id": "01a2a315-5ac5-7c11-a582-375980f8ec8b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "280f3ceb45c7915a5fcc337a8616b9af9811d68a45e818f39c8b12555021e943",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「HR-D1701B」「175L」「冷蔵室が122L、冷凍室が53L」と記す。コンパクト冷蔵庫として紹介でき、人気・定番の切り口にはレビュー数2938件という選定情報もある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「RCD45WH/E」「容量：45L」「本体サイズ：幅472×奥行450×高さ492mm」と記す。小型冷蔵庫として紹介でき、人気・定番の切り口にはレビュー数1730件という選定情報もある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "width_45cm_or_less",
+            "quote": "【スリム設計】 幅445×奥行470×高さ500mm。"
+          }
+        ],
+        "reason": "掲載情報は「HR-A45S」「1ドア」と記し、幅について「幅445×奥行470×高さ500mm」と明示する。幅45cm以下の1ドア冷蔵庫に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "width_45cm_or_less",
+            "quote": "■本体サイズ:W450xD470xH500mm"
+          }
+        ],
+        "reason": "掲載情報は「SP-47LD」「1ドア冷蔵庫 47L」と記し、「本体サイズ:W450xD470xH500mm」と明示する。幅45cm以下の1ドア冷蔵庫に適合する。製氷室については「アイスクリームや冷凍商品の保存はできません」とあり、冷凍室として紹介しないことが重要。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_door_with_freezer",
+            "quote": "総容量95L（冷凍室28L、冷蔵室67L）"
+          }
+        ],
+        "reason": "掲載情報は「SAMKYO 冷蔵庫 95L 小型 2ドア」と記し、「総容量95L（冷凍室28L、冷蔵室67L）」と明示する。冷凍室を備えた2ドア冷蔵庫に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_door_with_freezer",
+            "quote": "定格内容積／全体：90L（冷凍室：28L、冷蔵室：62L）\nドア数：2"
+          }
+        ],
+        "reason": "掲載タイトルは「アイリスオーヤマ 冷蔵庫 90L」「IRSD-9B-W」と識別し、商品説明は「ドア数：2」「冷凍室：28L、冷蔵室：62L」と記す。冷凍室を備えた2ドア冷蔵庫に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも冷蔵庫として識別でき、割り当てられた紹介切り口に適合する。p1とp3は同じブランドだが、掲載情報にそれぞれ「HR-D1701B」「175L」と「HR-A45S」「45L」とあり、同一本体を示す証拠はない。各商品の容量や構造など、個別に紹介できる事実がある。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
