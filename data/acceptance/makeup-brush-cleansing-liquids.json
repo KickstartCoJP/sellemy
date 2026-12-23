@@ -1,0 +1,90 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5f92c2a623175b22b59f4f9ce30ba5edff6f0dfc029cfca5171a00587081282c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20014,
+    "member_binding_revision": 4,
+    "output_tokens": 1202,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 151,
+    "reused_product_qa": true,
+    "session_id": "01a2a49d-93c7-78f2-9b16-8858080820e4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8327e76118523e14f4b6d594d629c07f7a0d6d9abc14eea0f41fa834bdd5a33b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文は博雲堂の熊野筆リセッターをメイクブラシ用洗浄液として識別している（https://www.amazon.co.jp/dp/B07G14L233）。人気・定番の紹介枠にも合う。除菌、抗菌、洗浄性能などの宣伝文句は実証済みの効能として扱えない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "コージー本舗のブラシドライクリーナーとして識別できる。メーカーの説明は、ティッシュに吹きかけてブラシの汚れを拭き取る水洗い不要の商品と明示している（https://www.koji-honpo.co.jp/brushdrycleaner/）。人気・定番の紹介枠に合う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_and_puff",
+            "quote": "様々なタイプのパフやスポンジ、ブラシのお手入れに使えます！"
+          }
+        ],
+        "reason": "PROSIAのパフ・スポンジ用クリーナーとして識別でき、掲載文はブラシにも使えると明示している（https://www.amazon.co.jp/dp/B0D6V3K292）。担当する両用の紹介枠に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_and_puff",
+            "quote": "パウダーパフやスポンジパフ、メイクブラシなどのメイク道具の使用に適しています。"
+          }
+        ],
+        "reason": "SIXPLUSのメイクブラシクリーナーとして識別でき、掲載文はパフ・スポンジにも使えると明示している（https://www.amazon.co.jp/dp/B094N8MP3P）。担当する両用の紹介枠に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "シュウ ウエムラのブラシクリーナーとして識別でき、メーカーの使用方法もブラシ用であることを裏付ける（https://www.shuuemura.jp/makeup/pro-tools/tools-others/brush-cleaner/4935421648967.html）。担当するブラシクリーナーの紹介枠に合う。掲載文内で容量が食い違うため、容量は未確認とする。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルからSHISEIDOのブラシクリーナーとして識別できる（https://www.amazon.co.jp/dp/B0D4Y99Q15）。担当するブラシクリーナーの紹介枠に合う。追加の仕様や性能は確認されていない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもメイクブラシ用クリーナーとして識別でき、担当する紹介切り口に合う。ブラシとパフ・スポンジの両用はp3・p4の掲載文で明示されている。重複を示す根拠はない。p1の除菌・抗菌などの効能表現は掲載文だけで実証された事実として扱わず、p5の容量は掲載文内で150mLと140mLが食い違うため未確認とする。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
