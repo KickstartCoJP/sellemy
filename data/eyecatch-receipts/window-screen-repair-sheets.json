@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b625ab2cf5e605cd4d1068cba9c085a6ae168ba108d5d63ea3374e08d7f7d4df",
+  "generated_at": "2026-12-23T21:06:45.160024+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4d129fb03cb36b02428f34e242b7ec3375c2a3f742ad6335ece20fddc00aae52",
+  "member_binding_revision": 196,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "02899a7b7c306b48d1e846445c92287399ebd3c261d6b30c251f28f96b8057bd",
+  "public_asset": {
+    "bytes": 176298,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4d129fb03cb36b02428f34e242b7ec3375c2a3f742ad6335ece20fddc00aae52",
+    "public_sha256": "676a27f9102dfe2d3c7c7875eca1f58c19352a7ef582242b33f2e01375458e1a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 63.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T06-02-51-01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a.jsonl",
+      "used_percent": 37.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 63.0,
+    "roll": 5,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T21:06:45.161560+00:00",
+  "summary": "網戸の破れに補修シートを合わせる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a4b6-c5aa-7b92-86af-5a4b1f1e6c8a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 60255,
+    "input_tokens": 66443,
+    "output_tokens": 885,
+    "reasoning_output_tokens": 69,
+    "total_tokens": 67328,
+    "uncached_input_tokens": 6188
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lived-in home repair",
+  "visual_qa": {
+    "image_sha256": "4d129fb03cb36b02428f34e242b7ec3375c2a3f742ad6335ece20fddc00aae52",
+    "model": "gpt-6-sol",
+    "reason": "網戸の破れに補修シートを当てている様子で、手や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
