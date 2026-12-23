@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "17c39704892491bd1c16cafdeb5af974263bbbe3cd94d0c68e6f45eb37b3eff5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20000,
+    "member_binding_revision": 4,
+    "output_tokens": 1234,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 281,
+    "reused_product_qa": true,
+    "session_id": "01a2a4a9-876d-7053-89e0-b68295e72355",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "db244cf7be80a5cd6538adb985ecbad56ce5827b0898c5901e35246ecc1c28a6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "透明タイプなので白浮きせず、髪・頭皮のUV対策やメイクの上からも使用できます。"
+          }
+        ],
+        "reason": "コーセー公式資料に「髪・頭皮」とあり、髪と頭皮に使うUVスプレーとして紹介できる。人気・定番の切り口には提示された評価・レビュー件数も利用できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "普段使いにピッタリなスプレータイプの日焼け止め。髪にも体にも使えて、紫外線から全身を守ります。"
+          }
+        ],
+        "reason": "確認済みの商品掲載文に「髪にも体にも使えて」とあり、髪に使うUVスプレーとして紹介できる。頭皮への使用や付随する効能は、この資料からは断定しない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "leave_in_treatment",
+            "quote": "セラムとエマルジョンはタオルドライ後の濡れ髪用、日焼けが気になる分け目の頭皮にも使用可。"
+          }
+        ],
+        "reason": "セラムという商品名で識別でき、メーカー資料がタオルドライ後の濡れ髪と分け目の頭皮への使用を示す。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "leave_in_treatment",
+            "quote": "エマルジョンとセラムはタオルドライ後の濡れ髪用。分け目の頭皮への使用も案内。"
+          }
+        ],
+        "reason": "エマルジョンという商品名でp3のセラムと区別できる。メーカー資料がタオルドライ後の濡れ髪と分け目の頭皮への使用を示す。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hair_styling_balm",
+            "quote": "ALLIE(アリィー) クロノビューティ UＶ ヘアカラーラスティング&スタイリング バーム【日焼け止め】【髪用】"
+          }
+        ],
+        "reason": "確認済みの商品名が髪用のスタイリングバームと明示しており、該当する切り口で紹介できる。ヘアカラーの色落ち防止効果は、この商品掲載文だけを根拠に断定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hair_styling_balm",
+            "quote": "ミルボン〈乾いた髪用〉エルジューダ サンプロテクトバーム SPF30 / PA+++ 40g〈ヘアバーム・ハンドクリーム〉"
+          }
+        ],
+        "reason": "確認済みの商品名が乾いた髪用のヘアバームと明示している。p3・p4の濡れ髪用トリートメントとは形状と使用場面で区別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はスプレー、洗い流さないトリートメント、髪用バームとして企画に適合する。p3とp4はセラムとエマルジョン、p6は乾いた髪用バームとして商品名と資料で区別できる。各商品を根拠のある範囲で紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
