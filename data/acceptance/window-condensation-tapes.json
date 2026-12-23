@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cacc550984d5c0024ce377bc17d3dc9abe49298c82039767242581c58d75183a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20112,
+    "member_binding_revision": 4,
+    "output_tokens": 1040,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 252,
+    "reused_product_qa": true,
+    "session_id": "01a2a212-c286-7422-8402-127d8397b1a4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7f43ebba53c9d10aa757a81336465a0f71f13426d5311820d11035d08025cd35",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はニトムズの結露吸水テープE1110を幅3cm・長さ10mと示す。長いテープを使いたい場合の選択肢として紹介できる。出典：https://www.amazon.co.jp/dp/B0010W80VS",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はニトムズの結露吸水テープE1150を幅6cm・長さ2mと示す。p1とは型番と幅が異なり、広幅の選択肢として紹介できる。出典：https://www.amazon.co.jp/dp/B009MXT6FG",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "patterned",
+            "quote": "結露シート スノー柄"
+          }
+        ],
+        "reason": "掲載情報でスノー柄の結露シートと識別できる。柄を選ぶグループに適合する。出典：https://www.amazon.co.jp/dp/B0CS599ND2",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "patterned",
+            "quote": "外から見てもかわいい両面柄入りです"
+          }
+        ],
+        "reason": "掲載情報でニット柄の結露吸水テープH-311と識別できる。柄を選ぶグループに適合する。出典：https://www.amazon.co.jp/dp/B07YMR1QW1",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "reusable_suction",
+            "quote": "汚れたら洗って、繰り返し使用できます。"
+          }
+        ],
+        "reason": "掲載情報は吸着タイプのH-3104を幅6cmと示し、洗って繰り返し使えると記載する。出典：https://www.amazon.co.jp/dp/B0C4TC77SF",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "reusable_suction",
+            "quote": "汚れたら洗って、繰り返し使用できます。"
+          }
+        ],
+        "reason": "掲載情報は吸着タイプのH-3105を幅20cmと示し、洗って繰り返し使えると記載する。p5とは型番と幅が異なる。出典：https://www.amazon.co.jp/dp/B0C4TDS8WB",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも窓の結露対策用品で、指定された紹介グループに適合する。p1・p2は型番と幅が異なり、p5・p6も型番と幅が異なる。各商品の掲載情報には、個別に紹介できる事実がある。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
