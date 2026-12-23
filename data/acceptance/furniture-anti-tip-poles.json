@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c0bccf37041ca905ba156e5be56d13039e35c6e943e8eb73c14176f492b3bf4b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20701,
+    "member_binding_revision": 4,
+    "output_tokens": 1262,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 355,
+    "reused_product_qa": true,
+    "session_id": "01a2a025-c713-7562-81e5-a285757c5ed4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6e72f41620adf4c9030fd89f2180e1d78948f4f7e0ce247201fc51b79c685bfc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "4.3 5つ星のうち4.3 (5,879)"
+          }
+        ],
+        "reason": "メーカー資料に「REQ-35、取付高さ35～50cm、2本組」とあり、家具転倒防止用の突っ張り棒として識別できる。レビュー数も定番商品を探す切り口の手掛かりになる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "4.3 5つ星のうち4.3 (3,328)"
+          }
+        ],
+        "reason": "メーカー資料に「UEQ-50Wはマットホワイト、取付高さ50～75cm、2本組」とあり、p1とは型番と対応するすき間が異なる。レビュー数も定番商品を探す切り口の手掛かりになる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_clearance",
+            "quote": "家具と天井のすき間10～20cm。家具1台に付き左右2台設置して下さい。"
+          }
+        ],
+        "reason": "ふんばりくんＺは家具と天井のすき間10～20cm向けとして識別できる。取扱資料には家具1台につき左右2台の設置が指定されており、紹介時には1個入りである点とともに伝える必要がある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_clearance",
+            "quote": "本体サイズ：(約)幅7.2×奥行21.2×取付範囲(高さ)27～35cm"
+          }
+        ],
+        "reason": "カインズのミニサイズの家具固定ポールで、取付範囲27～35cm、2本入りと掲載されている。低いすき間向けの候補として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tool_free_installation",
+            "quote": "工具不要だから取り付け簡単。ネジの持ち手を長くし、回しやすくしました。"
+          }
+        ],
+        "reason": "掲載タイトルとメーカー欄からアイリスオーヤマのKTB-30Rと識別できる。掲載文に工具不要の取り付けが明記されている。ブランド欄の「凄厚」との表記差は、商品名の断定に使わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tool_free_installation",
+            "quote": "●ねじ・釘不要の突っ張り固定式"
+          }
+        ],
+        "reason": "コーナンオリジナルのLFX01-1986として識別できる家具転倒防止ポール。ねじ・釘不要の突っ張り固定式と掲載され、指定グループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家具転倒防止用の本体で、指定された紹介グループに合う。p1とp2は同一メーカーだが、型番と取付高さが異なり、メーカー資料でもREQシリーズとUEQシリーズを区別している。各商品の用途を根拠に沿って紹介できる。記事未提出のため記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
