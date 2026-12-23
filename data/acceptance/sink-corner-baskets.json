@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1a1e31dd5cf403483b4a28757ce4bf3ad13ca4df9c48e17bd0c9db1e43e4d241",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18837,
+    "member_binding_revision": 4,
+    "output_tokens": 990,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 169,
+    "reused_product_qa": true,
+    "session_id": "01a2a4dc-2be8-7792-afad-9830848459ec",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5f32b17884cd593d2b914aa0d9555ea81656ae148e3f44ef57b8a95331ffd62b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「タケコシ 三角コーナー 蓋付 抗菌ステンレス CK-114S」。蓋付きの三角コーナーとして識別でき、人気・定番の紹介枠にも適合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「和平フレイズ(Wahei freiz) アミ三角コー ナー 小 SUIグート SUI-6052」。小型の網タイプとして識別でき、人気・定番の紹介枠にも適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "antibacterial_stainless",
+            "quote": "[材質]本体:抗菌ステンレス鋼/足:合成ゴム"
+          }
+        ],
+        "reason": "掲載情報は髙儀の抗菌仕様ステンレス製三角コーナーで、本体材質の記載が指定グループを裏付ける。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "antibacterial_stainless",
+            "quote": "材質：抗菌ステンレス・合成ゴム"
+          }
+        ],
+        "reason": "掲載情報は「タケコシ 抗菌ステンレス 三角コーナー CK-112」。p1とは型番が異なり、p1に記載された蓋付き仕様は本商品の掲載情報にはない。材質の記載が指定グループを裏付ける。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "18_8_stainless",
+            "quote": "本体:18-8ステンレス鋼、脚ゴム:エラストマー樹脂"
+          }
+        ],
+        "reason": "掲載情報は「SUIマイスター ミニ 日本製 SUI-712」。p2とは系列と型番が異なるメッシュ三角コーナーで、本体材質の記載が指定グループを裏付ける。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "18_8_stainless",
+            "quote": "材質:本体/18-8ステンレス、フタ/18-8ステンレス、足部/合成ゴム"
+          }
+        ],
+        "reason": "掲載情報は「ヨシカワ プレミアム・ミズリード 円柱コーナーポット YH9617」。シンク周りに置く蓋付きのコーナーポットとして紹介でき、本体と蓋の材質の記載が指定グループを裏付ける。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもシンク周りの生ごみ入れとして紹介でき、掲載情報から商品ごとの形状、型番、材質などを区別できる。各商品は指定された紹介グループに適合する。明白な重複を示す根拠はない。記事未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
