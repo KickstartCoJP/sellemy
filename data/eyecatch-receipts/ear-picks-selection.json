@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1758061acc15c5b18d356ce2be63ebbe2665d06df96267c200c25ce0183f9c80",
+  "generated_at": "2026-12-23T22:50:21.150653+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3a733c83d39ce07d10104699a3c4db2367f0a15580a3212f8abbf1b6900e5c1a",
+  "member_binding_revision": 200,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "42588f88267222c390f1c1a2385edd41fdeb9dd0cd5074142790a4bec8e28e4c",
+  "public_asset": {
+    "bytes": 141864,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3a733c83d39ce07d10104699a3c4db2367f0a15580a3212f8abbf1b6900e5c1a",
+    "public_sha256": "8f34b0267ba507bd0cf4883b204bef4c4210415ce375c726d32a22e7b4c1237c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 62.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-37-17-01a2a50d-39c2-7d90-bcba-459022ae40c7.jsonl",
+      "used_percent": 38.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 62.0,
+    "roll": 6,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T22:50:21.152126+00:00",
+  "summary": "A calm ear care preparation scene at a home vanity. Verified PNG at 1536x1024.",
+  "thread_id": "01a2a50d-39c2-7d90-bcba-459022ae40c7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 81032,
+    "input_tokens": 85278,
+    "output_tokens": 849,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 86127,
+    "uncached_input_tokens": 4246
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity preparation scene",
+  "visual_qa": {
+    "image_sha256": "3a733c83d39ce07d10104699a3c4db2367f0a15580a3212f8abbf1b6900e5c1a",
+    "model": "gpt-6-sol",
+    "reason": "A person holds an ear pick beside a mirror; the visible hand and objects have no clear anatomical or geometric defects, and the scene matches the article topic.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
