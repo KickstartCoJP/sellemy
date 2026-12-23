@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "65c13a78d845dbfcdffccd565afa3d84c33aacc6ff45c43bf3ca0f1dd288958b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22043,
+    "member_binding_revision": 4,
+    "output_tokens": 1448,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 316,
+    "reused_product_qa": true,
+    "session_id": "01a2a27d-cb00-7b33-9245-ae33fe70dbab",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5635954308899bf5203faa0341d3d1a012c7b172083011d0c02f70b8d04b4d94",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Rabbitgoo 窓ガラス目隠しフィルム 目隠しシート 窓 フィルム(ホワイト 90x200cm)"
+          }
+        ],
+        "reason": "Rabbitgooの窓ガラス用目隠しフィルムとして識別できる。掲載情報に「遮熱防寒」への言及があり、窓向けフィルムとして紹介可能。掲載された効果の程度は実証されていない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【様々な使い方】 窓ガラスに貼ることでお部屋の冷暖房効果をアップ。"
+          }
+        ],
+        "reason": "UPstoreの両面アルミ断熱シートとして識別できる。掲載情報は「窓ガラスに貼る」用途を明示しており、窓向け断熱シートとして紹介可能。厚みの表示には食い違いがあるため、記事で確定値として扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "summer_sunlight",
+            "quote": "①【夏の暑さ対策・西日対策に】 遮熱・UVカット機能で、強い日差しや夏場の暑さをやわらげます。"
+          }
+        ],
+        "reason": "R・BOOMの窓用マジックミラーフィルムとして識別できる。掲載情報は西日対策を用途に挙げており、夏の日差しを意識したグループに合う。遮熱効果の程度は実証されていない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "summer_sunlight",
+            "quote": "【夏の暑さ対策に！断熱・UVカットで快適空間】 窓から入り込む強い日差しや熱をしっかりカットし、室内温度の上昇を抑える断熱・遮熱タイプの窓用フィルムです。"
+          }
+        ],
+        "reason": "NOHOOのクリアな窓用フィルムとして識別できる。掲載情報は夏の日差しへの用途を明示しており、指定グループに合う。室温や冷房効率への効果は販売文句だけでは確定できない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "winter_cold",
+            "quote": "ニトムズ 窓ガラス断熱シート キューブタイプ2P 水で貼れる 結露防止 窓 防寒 リビング 寝室 デザインガラス風 E1177"
+          }
+        ],
+        "reason": "ニトムズの窓ガラス断熱シート、キューブタイプE1177として識別できる。掲載情報は防寒用途と水貼り方式を示しており、冬向けグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "winter_cold",
+            "quote": "防寒シート 窓 ガラス断熱シート 冬 寒さ対策 窓保温シート 冷気遮断 省エネ 節電 結露防止シート マジックテープ付き 貼付簡単 冬の窓断熱キット 室内/風呂/寝室用(120*150cm)"
+          }
+        ],
+        "reason": "CHWNIBAYの面ファスナー付き窓用防寒シートとして識別できる。掲載情報は窓枠への取り付けと冬の寒さ対策を明示しており、指定グループに合う。防寒・防音性能の程度は実証されていない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は窓向けのフィルム・断熱シートとして紹介でき、各掲載情報から異なる商品として識別できる。指定された3つの切り口に各2商品を配置できる。断熱性能などの販売文句を実証済みの効果として扱わずに紹介することが前提。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
