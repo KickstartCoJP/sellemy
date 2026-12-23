@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-SEARCH-DEMAND-PLANNING-20261209",
+  "instruction_ref": "2026-12-22/23 JST: 企画採用前に同じ購入目的の重複を止める",
+  "instruction": "通常候補と同じ枠での差し替え候補に同じ購入目的の判定を適用し、確認済みの重複は商品探索・執筆前に除外する。バッチ内と再探索でも同じ判定キーを使う。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1261",
+    "https://www.sellemy.jp/article/gadget/electric-fruit-vegetable-juicers.html",
+    "https://www.sellemy.jp/article/beauty/nail-tip-adhesives.html",
+    "https://www.sellemy.jp/article/dailygoods/furniture-leg-felt-pads.html"
+  ],
+  "allowed_paths": [
+    "pipeline/planning_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_coo_shared_intent_gate_20261223.py",
+    "change-contracts/bu002-planning-shared-purchase-intent-20261223.json"
+  ],
+  "preserved_rules": [
+    "明確な同一購入目的だけを除外し、用途が異なる候補は残す。",
+    "6商品の独立QA、画像QA、正式承認手順を維持する。",
+    "既刊、商品・リンク、生産枠、外部接続・設定は変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_coo_shared_intent_gate_20261223.py"
+  ]
+}
