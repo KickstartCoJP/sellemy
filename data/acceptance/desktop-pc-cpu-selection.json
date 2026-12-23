@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "27431fa89d117521f4f9c11d73c847950ee3653f950c25aca5fc7e6faf55ea3b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19990,
+    "member_binding_revision": 4,
+    "output_tokens": 920,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 129,
+    "reused_product_qa": true,
+    "session_id": "01a2a0b0-42d9-7d70-a375-e9e337c090d2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6afc5aed8895b508f302ce515a525fee1e523d87e21403ea50ce33264079bbb1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "AMD公式仕様に「Ryzen 5 5600 100-100000927BOX」とあり、付属クーラーと専用グラフィックスカードが必要な点も示されている。独立したCPUとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報に「Ryzen 7 7800X3D」「100-100000910WOF」「CPUクーラー別売」とあり、p1とは異なるCPUとして識別できる。人気・定番の紹介枠に置ける。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "integrated_graphics",
+            "quote": "内蔵のGPUでグラフィックカードなし画面出力にも対応します。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「Ryzen 9 9900X」と識別し、内蔵GPUによる画面出力を明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "integrated_graphics",
+            "quote": "GPU機能付きプロセッサのため、グラフィックボード以外の映像出力にも対応します。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「Core i7-14700K」と識別し、GPU機能を明記している。Intelの提示資料には、この型番に関する不安定化対策としてBIOSの確認が必要な旨もある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cooler_included",
+            "quote": "RM1サーマルソリューションが含まれています。 個別のグラフィックが必要です。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「Core i5-14400F」と識別し、RM1サーマルソリューションの同梱と個別のグラフィックスが必要な点を明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cooler_included",
+            "quote": "パッケージにトップフロー型空冷CPUクーラー 「Wraith Stealth cooler」が標準で付属しており、CPUクーラーを購入する必要はありません。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「Ryzen 5 5500GT」と識別し、Wraith Stealthクーラーの付属を明記している。p1とは型番が異なるCPUである。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された商品名と根拠情報から、6商品はそれぞれ異なるデスクトップPC用CPUとして識別でき、各2商品が指定された紹介切り口に適合する。記事は未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
