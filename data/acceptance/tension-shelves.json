@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "42113c7a3051de3a1b09e7802e83ca42856ce560e7951f4b9ca5ef8ba80db178",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21387,
+    "member_binding_revision": 4,
+    "output_tokens": 1451,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 283,
+    "reused_product_qa": true,
+    "session_id": "01a2a48a-b871-7fe1-803d-356d5f44febb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "381bfc9ee8a10134a4d0a729bd5b97c6c223278d42ec96e51c0eac036b9d5ac9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "HEIAN SHINDO 突っ張り棚 強力タイプ ホワイト 取付幅63~93cm 耐荷重30~13kg KB-63 平安伸銅工業"
+          }
+        ],
+        "reason": "掲載情報は突っ張り棚「KB-63」を示し、設置幅63～93cmの棚として紹介できる。出典: https://www.amazon.co.jp/dp/B005EP348Q",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "HEIAN SHINDO 突っ張り棚 強力タイプ ホワイト 取付幅75~120cm 耐荷重:25-10kg KB-75 平安伸銅工業"
+          }
+        ],
+        "reason": "掲載情報は突っ張り棚「KB-75」を示し、設置幅75～120cmの棚として紹介できる。p1とは型番と設置幅が異なる。出典: https://www.amazon.co.jp/dp/B005MUEURC",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_installation",
+            "quote": "【サイズ】幅45~65×高3.4×棚部奥行24cm 【取付幅】45~65cm"
+          }
+        ],
+        "reason": "フラットメッシュ型「TNR-S」で、掲載された取付幅45～65cmは狭い幅向けの切り口に合う。出典: https://www.amazon.co.jp/dp/B0C42P6YJC",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_installation",
+            "quote": "【サイズ】幅28.5~43×高2.2×棚部奥行23cm【取付幅】28.5~43cm"
+          }
+        ],
+        "reason": "隙間収納用の「SMR-24」で、掲載された取付幅28.5～43cmは狭い幅向けの切り口に合う。出典: https://www.amazon.co.jp/dp/B00C1STM5S",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "deeper_shelf",
+            "quote": "【サイズ】幅73-112×高5.5×奥行32cm(棚部奥行30.0cm) 　 【取付幅】73~112cm"
+          }
+        ],
+        "reason": "強力ワイドタイプの「TAI-17」で、掲載された棚部奥行30.0cmは奥行きが広めの棚という切り口に合う。出典: https://www.amazon.co.jp/dp/B002WQOWK4",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "deeper_shelf",
+            "quote": "サイズ(約):68×35.5×H5cm、取り付け寸法:68~104cm"
+          }
+        ],
+        "reason": "新輝合成の伸縮ラック「WM-104」で、掲載された奥行き35.5cmは奥行きが広めの棚という切り口に合う。出典: https://www.amazon.co.jp/dp/B078H6N89L",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも突っ張り棚で、掲載情報により型番や設置幅を識別できる。KB-63とKB-75は同系列だが、型番・設置幅・耐荷重が異なり、色や包装だけの違いを示す証拠はない。各商品は割り当てられた紹介切り口に沿って紹介できる。記事本文がないため、記事に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
