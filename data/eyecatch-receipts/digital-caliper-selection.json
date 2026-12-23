@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8a1fbb8dd5d123bb0879c572c95cec995de9d740f21db946363dd51dbf71eb5c",
+  "generated_at": "2026-12-23T00:04:34.435047+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e8ad2e01bc771798bb63c8714923adfc4012a894bbe6188a9511f9cf6a930e09",
+  "member_binding_revision": 193,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9d6b4375ada5a8f66b61234131126ec336245b2a1868f1c4998ca5440c7d148c",
+  "public_asset": {
+    "bytes": 141196,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e8ad2e01bc771798bb63c8714923adfc4012a894bbe6188a9511f9cf6a930e09",
+    "public_sha256": "a3e9d6fc510190ad1fbbc2175524e642de9bc4ae51a92379c61c948d01ac392d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/23/rollout-2026-12-23T07-22-51-01a29fd9-a672-7fe2-82e1-1c86970b1bd1.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 94,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-23T00:04:34.436971+00:00",
+  "summary": "Verified 1536×1024 PNG showing a digital caliper measuring a small metal fitting beside its storage case.",
+  "thread_id": "01a29fd9-a672-7fe2-82e1-1c86970b1bd1",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 104920,
+    "input_tokens": 111056,
+    "output_tokens": 736,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 111792,
+    "uncached_input_tokens": 6136
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home worktable measurement scene",
+  "visual_qa": {
+    "image_sha256": "e8ad2e01bc771798bb63c8714923adfc4012a894bbe6188a9511f9cf6a930e09",
+    "model": "gpt-6-sol",
+    "reason": "デジタルノギスで金属部品を測定している場面で、手や工具に明らかな視覚的欠陥は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
