@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5d33f11e9ba45644fe80cf793e6fe65308184972c13ffbc722c110b2bfe5a766",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21364,
+    "member_binding_revision": 4,
+    "output_tokens": 1046,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 168,
+    "reused_product_qa": true,
+    "session_id": "01a2a35a-cff9-7730-b84f-e40e9cd5a5a1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fff758014e57653d4c18687af49017d22d7c447e40d6a9a8b2616d054ed5c48c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は不二貿易の型番72091をスタンドミラーとして識別し、「お部屋に馴染むシンプルなスタンドミラー」と記載する。定番の床置き型姿見として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はBOOMIEのアクリルミラー30×30cm・4枚セットを示し、「出かける前に全身をサッとチェックできます」と記載する。貼って使う姿見として紹介でき、p1とは構成と設置方法が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "film_mirror",
+            "quote": "ガラスではなく0.04MMの薄いミラーフイルムを採用しています。"
+          }
+        ],
+        "reason": "掲載情報はLA LA SPACEの60×160cmの姿見を示し、「ガラスではなく0.04MMの薄いミラーフイルムを採用しています」と記載する。フィルムミラーの切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "film_mirror",
+            "quote": "従来のガラスミラーとは一線を画す、ガラスを一切使用しないフィルム素材のミラーです。"
+          }
+        ],
+        "reason": "掲載タイトルはKWM-50160の全身鏡を識別し、本文は「ガラスを一切使用しないフィルム素材のミラー」と記載する。フィルムミラーとして紹介できる。ただし掲載タイトルの「アイリスオーヤマ」とブランド欄の「凄厚」は一致しないため、ブランドを断定する際は注意を要する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stand_or_wall",
+            "quote": "壁掛け鏡としても、スタンドミラーとしても使える便利な2WAY仕様。"
+          }
+        ],
+        "reason": "掲載情報はANDWINTのアーチ型36×146cmの姿見を示し、「壁掛け鏡としても、スタンドミラーとしても使える便利な2WAY仕様」と記載する。指定の設置方法の切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stand_or_wall",
+            "quote": "壁に取り付けても、付属のスタンドで床置きしても使用可能。"
+          }
+        ],
+        "reason": "掲載情報はWISDHMの幅30×長さ120cmの姿見を示し、「壁に取り付けても、付属のスタンドで床置きしても使用可能」と記載する。指定の設置方法の切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも姿見として識別でき、各2商品が指定された紹介切り口に適合する。相互に同一商品と示す積極的な根拠はない。商品ごとの紹介に使える事実も掲載情報にある。記事本文がないため、記事固有の項目は未評価としてfalseとする。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
