@@ -1,0 +1,41 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-SEARCH-DEMAND-PLANNING-20261209",
+  "instruction_ref": "2026-12-24 08:05 JST CEO: 7件の統合修正を正式レビューに出す",
+  "instruction": "誤承認後に公開された新稿7件を既刊へ統合。旧URLは静的な即時リダイレクトとcanonicalを既刊へ向け、一覧・サイトマップ・商品台帳を同じ範囲で整合。既刊・既存商品表示・承認履歴を保持。本番反映はCEO正式承認後。 旧#1320の承認後マージ競合から最新mainへ限定再生成。旧承認は再利用しない。 通常公開とのDB競合をなくすため、公開カタログ統合は正式PR、DBの同一42紐付け整理は同じ正式変更で承認される次回の既存通常公開トランザクション内の一度限り・冪等な処理とする。DBバイナリやTOP共用ブロックをPRで差分化しない。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1311",
+    "https://github.com/KickstartCoJP/sellemy/commit/e822c6edb09b7027f4983615e7511a7633e616ab",
+    "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+    "https://github.com/KickstartCoJP/sellemy/pull/1320"
+  ],
+  "allowed_paths": [
+    "article/beauty/makeup-brush-cleansing-liquids.html",
+    "article/dailygoods/aluminum-foil-selection.html",
+    "article/dailygoods/kitchen-peelers.html",
+    "article/dailygoods/kitchen-tongs.html",
+    "article/dailygoods/towel-hangers.html",
+    "article/dailygoods/wall-clocks-selection.html",
+    "article/gadget/electric-pepper-mills.html",
+    "articles.html",
+    "change-contracts/bu002-seven-duplicate-consolidation-20261224.json",
+    "json/articles.json",
+    "json/products.json",
+    "pipeline/publish_payload.py",
+    "pipeline/retired_duplicate_consolidation.py",
+    "products.html",
+    "scripts/stage_seven_duplicate_consolidation_20261224.py",
+    "sitemap.xml",
+    "tests/test_seven_duplicate_consolidation_20261224.py"
+  ],
+  "preserved_rules": [
+    "既刊7件と共通商品22件の元の公開商品データを維持。共有ASINは誤承認公開前の実際の掲載先に戻す。新稿だけに掲載された20商品の稼働台帳を整理。",
+    "原稿・商品根拠・画像・QA・過去承認履歴は残す。他記事及び他商品は不変。",
+    "本番設定、供給枠、QA、公開承認手順を変更しない。",
+    "公開処理の既存トランザクションに限定し、DB再整合で新たな公開や外部連絡を行わない。共有22件、専属20件、7件の厳密なID照合で失敗時ロールバック。"
+  ],
+  "acceptance_tests": [
+    "tests/test_seven_duplicate_consolidation_20261224.py"
+  ]
+}
