@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5e47c252b888c9a6f39bf5cccacc8ebed62beef88ae570734dffbe977b0bfd33",
+  "generated_at": "2026-12-24T00:16:13.296901+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cdf4124d7e1674189a61d086bdd959e9a61cfab72c62a0be946166b8f33470ce",
+  "member_binding_revision": 201,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3bac6230a1d1da221caedc9a95ac9ecf26c87be5949bff396ffc6c573ffe1921",
+  "public_asset": {
+    "bytes": 136268,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "cdf4124d7e1674189a61d086bdd959e9a61cfab72c62a0be946166b8f33470ce",
+    "public_sha256": "62e119ff3c5c081757d0061c6047374535413343da39fff26b66f8cd78e938f4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T09-03-07-01a2a55b-d0b3-7661-b82d-2e3975c258c2.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 28,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T00:16:13.298203+00:00",
+  "summary": "家庭用冷凍庫の設置スペースと扉の開き方を確認する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a55b-d0b3-7661-b82d-2e3975c258c2",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 66914,
+    "input_tokens": 73157,
+    "output_tokens": 862,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 74019,
+    "uncached_input_tokens": 6243
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Modern kitchen lifestyle",
+  "visual_qa": {
+    "image_sha256": "cdf4124d7e1674189a61d086bdd959e9a61cfab72c62a0be946166b8f33470ce",
+    "model": "gpt-6-sol",
+    "reason": "女性が冷凍庫の設置スペースを測っており、手足や冷凍庫の形状に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
