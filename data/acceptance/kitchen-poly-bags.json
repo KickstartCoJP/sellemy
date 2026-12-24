@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6105c03811b8e3d1242906c2100a4cdfbe2ed62a23a19c62a3a86f8d8cef86b1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19052,
+    "member_binding_revision": 4,
+    "output_tokens": 1155,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 233,
+    "reused_product_qa": true,
+    "session_id": "01a2a5f5-d6e4-77a0-aec8-debc5f4f4415",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2920ce33586245de4cffcd6f21240ff206cf4dbeb9b22a5c8c1fc9a99352cb9a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「岩谷マテリアル アイラップ 60枚入」「清潔に食品の包装ができ」から、テーマに合う袋として紹介できる。評価4.5、レビュー11137件という提示データも「人気・定番」の切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「ワタナベ工業」「食品用ポリ袋 80枚」「冷蔵・冷凍から湯せんまで」から商品と用途を識別できる。評価4.5、レビュー1189件という提示データは「人気・定番」の切り口に沿う。3袋セットという販売数量を別商品の根拠にはしていない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hot_water_cooking",
+            "quote": "耐熱温度：110℃（湯煎調理可能）"
+          }
+        ],
+        "reason": "掲載情報の「PP-TKPM-200」「耐熱温度：110℃（湯煎調理可能）」が商品識別と担当切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hot_water_cooking",
+            "quote": "おすすめの使い方：果物などの冷蔵保存、調理の下ごしらえ、湯煎調理"
+          }
+        ],
+        "reason": "掲載情報の「宇部フィルム キッチンパック 150枚入」と「おすすめの使い方：果物などの冷蔵保存、調理の下ごしらえ、湯煎調理」から商品識別と担当切り口を確認できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "boxed_bags",
+            "quote": "ハウスホールドジャパン キッチン ポリ袋 半透明 約35×19cm マチ付き 箱入り エンボス加工で滑りにくく、取り出しやすい KB18 300枚入"
+          }
+        ],
+        "reason": "掲載情報の「ハウスホールドジャパン」「KB18 300枚入」「箱入り」から商品識別と担当切り口を確認できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "boxed_bags",
+            "quote": "オルディ 使い捨て 高密度ポリエチレン (HDPE) キッチンポリ袋 食品保存袋 半透明 200枚入 マチ付き 縦35×横19×マチ幅6cm 厚さ0.01mm 箱入り CB-BM-200"
+          }
+        ],
+        "reason": "掲載情報の「オルディ」「箱入り CB-BM-200」から商品識別と担当切り口を確認できる。p3とは掲載型番と用途の記載が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも食品用のキッチンポリ袋として識別でき、各紹介切り口に2商品ずつ適合する。p3とp6は同じブランドだが、掲載情報に異なる型番「PP-TKPM-200」「CB-BM-200」と異なる用途・包装形態が示されており、同一商品の色や販売数量だけの違いとする根拠はない。記事本文は未提出のため、文章に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
