@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "47d21a8c7daee97242673c1399f56d5937a570fbefffb5029b5ff495c766e976",
+  "generated_at": "2026-12-24T00:04:42.226584+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d7eecf09051952917c50c7702d8293d2d0713715eb7ba35a6d26b5ce37e97efc",
+  "member_binding_revision": 201,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "852e7dc48368fe85a6bde41bdb89bfa4976232c35f3b0fb76ab2af4c46c4bb79",
+  "public_asset": {
+    "bytes": 98794,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d7eecf09051952917c50c7702d8293d2d0713715eb7ba35a6d26b5ce37e97efc",
+    "public_sha256": "dcebfb4766c5284cb4da363e49bb214f3010a7b94d9648bba547785dbc718170",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 61.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T07-37-17-01a2a50d-39c2-7d90-bcba-459022ae40c7.jsonl",
+      "used_percent": 39.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 61.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T00:04:42.227707+00:00",
+  "summary": "リップブラシで口紅を塗る洗面台の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a55b-d0b3-7661-b82d-2e3975c258c2",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 127498,
+    "input_tokens": 136203,
+    "output_tokens": 2036,
+    "reasoning_output_tokens": 366,
+    "total_tokens": 138239,
+    "uncached_input_tokens": 8705
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "d7eecf09051952917c50c7702d8293d2d0713715eb7ba35a6d26b5ce37e97efc",
+    "model": "gpt-6-sol",
+    "reason": "リップブラシを唇に当てている様子が明瞭で、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
