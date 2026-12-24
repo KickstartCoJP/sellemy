@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9cb059d117889b1efe30a33fa47c886f52ce13f70ec85293c7f87c27babcdf09",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24343,
+    "member_binding_revision": 4,
+    "output_tokens": 1178,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 217,
+    "reused_product_qa": true,
+    "session_id": "01a2a938-4a73-76e2-9fe5-ab6771c98a4c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0ab73d1d53f5cfedaa6dc5f17528c5dc3ca205fee6b5dfc38cea2ef047a5b66e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "製品は両面で使用できます。"
+          }
+        ],
+        "reason": "掲載タイトルはHomeFirstの130×180cmソファーカバーと識別できる。掲載本文の「製品は両面で使用できます」は、定番グループでリバーシブルの掛けるカバーとして紹介する根拠になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "このソファーカバーは伸縮性の高い素材、伸縮性のある裾が縫い付けられており"
+          }
+        ],
+        "reason": "掲載タイトルはTIANSHUの1人掛け・肘付きソファーカバーと識別できる。掲載本文の「伸縮性のある裾が縫い付けられており」は、定番グループでフィットタイプを探す読者に紹介する根拠になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_resistant",
+            "quote": "中地：防水素材(TPU隔水分子膜)＋天然コットン"
+          }
+        ],
+        "reason": "掲載タイトルはTAOCOCOのキルティング式ソファカバーと識別できる。掲載本文は中地のTPU防水素材を明記する。ただし、同じ本文には縫い目から水が浸透し得るとも記載されており、完全防水という推薦は支えられない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_resistant",
+            "quote": "中地：防水素材(TPU隔水分子膜)＋天然布"
+          }
+        ],
+        "reason": "掲載タイトルはHomeFirstの撥水加工をうたうソファーカバーと識別できる。掲載本文は中地のTPU防水素材を明記する。p1とは掲載された生地構造と機能が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "chenille_fabric",
+            "quote": "生地：シェニール（素材：ポリエステル繊維）"
+          }
+        ],
+        "reason": "掲載タイトルはHomeFirstの180×260cmシェニール製ソファカバーと識別できる。掲載本文にも生地をシェニールと記載しており、指定グループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "chenille_fabric",
+            "quote": "VENTOYA のシェニールソファカバーは 330g/m² の高密度生地を採用。"
+          }
+        ],
+        "reason": "掲載情報はVENTOYAの180×130cmシェニール製ソファカバーと識別できる。掲載本文はシェニール生地でソファに掛ける製品と記載しており、指定グループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもソファカバーとして紹介でき、指定された各グループに2点ずつ収まる。HomeFirstのp1・p4・p5も、掲載情報上はそれぞれリバーシブルの綿・ポリエステル製カバー、防水層を記載したカバー、シェニール生地のカバーであり、同一商品の色・数量違いと示す証拠はない。商品紹介に必要な識別情報とグループ適合の根拠がある。記事は未提出のため、本文に関する項目は未評価としてfalseとする。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

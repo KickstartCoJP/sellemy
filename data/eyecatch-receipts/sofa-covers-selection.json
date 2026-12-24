@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9cb059d117889b1efe30a33fa47c886f52ce13f70ec85293c7f87c27babcdf09",
+  "generated_at": "2026-12-24T18:06:55.941586+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3d5b4347920ab9c4b091dbe1b0447bdad82246dd8228f97bf495cf498a5da59f",
+  "member_binding_revision": 205,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0ab73d1d53f5cfedaa6dc5f17528c5dc3ca205fee6b5dfc38cea2ef047a5b66e",
+  "public_asset": {
+    "bytes": 233632,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3d5b4347920ab9c4b091dbe1b0447bdad82246dd8228f97bf495cf498a5da59f",
+    "public_sha256": "e43f1afee91562fbf8a95bea7df962137be424daf6f11d87378b60ae58b981ed",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 55.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T23-00-47-01a2a85a-b624-78d2-95c4-749d926b3650.jsonl",
+      "used_percent": 45.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 55.0,
+    "roll": 42,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T18:06:55.943264+00:00",
+  "summary": "肘掛けのあるソファにカバーを掛け、覆う範囲を整える場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a85a-b624-78d2-95c4-749d926b3650",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 122103,
+    "input_tokens": 128447,
+    "output_tokens": 833,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 129280,
+    "uncached_input_tokens": 6344
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in living room editorial",
+  "visual_qa": {
+    "image_sha256": "3d5b4347920ab9c4b091dbe1b0447bdad82246dd8228f97bf495cf498a5da59f",
+    "model": "gpt-6-sol",
+    "reason": "女性がソファにカバーを掛けている場面で、明らかな手足の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
