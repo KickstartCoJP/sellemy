@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "26c89c0dfff290afff39ed72cf4a639e3a37b9bf92658b10d2065649a8b1d037",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22352,
+    "member_binding_revision": 4,
+    "output_tokens": 1194,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 279,
+    "reused_product_qa": true,
+    "session_id": "01a2a553-6cd3-7590-97bc-f215ca0c352f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "bb458b22b7a20f96f5c0ea44fbf5779e0afe00edd25a7536d4bc6b59415e9f1b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「GOBOT コードレス電動モップクリーナー 回転モップ」。回転式の床掃除用品として紹介できる。人気・定番の切り口にも、提示された評価4.0・レビュー2190件が対応する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「GOBOT 電動モップ コードレス回転モップクリーナー」。掲載文は「スプレー噴射機能を搭載」と明記し、p1とは異なる紹介材料がある。人気・定番の切り口には提示された評価4.0・レビュー815件が対応する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick_handheld",
+            "quote": "場所に合わせて、スティックでもハンディでもお使いいただけます。"
+          }
+        ],
+        "reason": "掲載名は「GOBOT 電動モップ 回転モップクリーナ」。掲載文に「場所に合わせて、スティックでもハンディでもお使いいただけます」とあり、担当する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stick_handheld",
+            "quote": "場所に合わせて、スティックでもハンディでもお使いいただけます。"
+          }
+        ],
+        "reason": "掲載名で「Orage M200 S 電動モップ」と識別できる。掲載文に「場所に合わせて、スティックでもハンディでもお使いいただけます」とあり、担当する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_pad_care",
+            "quote": "水洗い可能な専用パッド、マイクロファイバーが汚れを吸収して取り除きます"
+          },
+          {
+            "axis_id": "water_pad_care",
+            "quote": "掃除するときも収納するときも便利な自立式モップと着脱式給水タンク"
+          }
+        ],
+        "reason": "掲載名で「Shark シャーク スチームモップ S1000J」と識別できる。電動のスチーム式床用モップで、掲載文の「水洗い可能な専用パッド」と「着脱式給水タンク」が担当する切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "water_pad_care",
+            "quote": "収納スタンドに置き、ワンタッチを押すと、電動モップのローラーは自動洗浄と脱水が可能。"
+          }
+        ],
+        "reason": "掲載名は「CLEANHOME コードレス回転モップクリーナー 自動洗浄機能」。掲載文に収納スタンドを使ったローラーの洗浄・脱水が記され、モップのお手入れという切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも床掃除用の電動モップで、割り当てられた紹介切り口に適合する。掲載資料には各商品を個別に紹介できる事実がある。同一ブランドのp1・p2・p3についても、同一本体や色・セット内容だけの違いを示す肯定的証拠はない。記事本文がないため、記事に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
