@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9653508bb038e8ee9f855acdab88b3ea05d214811b4d093390c0faf35e98d76b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20596,
+    "member_binding_revision": 4,
+    "output_tokens": 2597,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 1454,
+    "reused_product_qa": true,
+    "session_id": "01a2a697-182d-7190-9d1f-58b88f66d2c5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "caa2cb6346400edc71d2843a820e3825635300b71444fdce538e498c9c513adf",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "洗顔用のこんにゃくスポンジ。掲載文には「活性炭（2個）とアロエベラ（2個）」とあり、p2とは配合されたスポンジの組み合わせが異なる。洗顔スポンジを探す読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "洗顔用のこんにゃくスポンジ。掲載文には「ターメリック（イエロー2個）とアロエベラ（グリーン2個）」とあり、p1とは内容物が異なる。その配合による効能は立証されていないが、商品内容を事実として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "natural_materials",
+            "quote": "植物のこんにゃくの根から作られており、活性炭（2個）とアロエベラ（2個）がそれぞれ配合されています。"
+          }
+        ],
+        "reason": "こんにゃく素材の洗顔スポンジで、掲載情報は「ティアドロップ型」と明記する。p1とは形状と寸法が異なり、素材を切り口に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "natural_materials",
+            "quote": "ロージーローザ 天然海綿スポンジ Sサイズ 2個入 【水を含むとやわらかくなる天然海綿(シルク種) メイク落とし、洗顔、ファンデーションに】"
+          }
+        ],
+        "reason": "商品名に天然海綿スポンジと洗顔用途が明記され、こんにゃく素材のp3とは異なる選択肢になる。ただし掲載情報の材質欄には「コットン」ともあり、素材の詳細をそれ以上断定しない扱いが必要。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wipe_off_sponge",
+            "quote": "【特徴】厚み7mmできめが細かいタイプ\n【商品説明】クレンジングやマスクのふき取りに最適なフェイシャルスポンジ。"
+          }
+        ],
+        "reason": "クレンジングやマスクの拭き取り用フェイシャルスポンジ。掲載情報には「厚み7mmできめが細かいタイプ」とあり、p6とは厚みときめが異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wipe_off_sponge",
+            "quote": "【特徴】厚み10mmできめが粗いタイプ\n【商品説明】クレンジングやマスクのふき取りに最適なフェイシャルスポンジ。"
+          }
+        ],
+        "reason": "クレンジングやマスクの拭き取り用フェイシャルスポンジ。掲載情報には「厚み10mmできめが粗いタイプ」とあり、p5とは厚みときめが異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも洗顔用または顔用の拭き取りスポンジで、割り当てられた紹介切り口に合う。p1とp2は同ブランドの近い商品だが、掲載情報には活性炭入りとターメリック入りという内容物の違いが明記されており、色や数量だけの重複とは断定できない。p5とp6には厚みときめの違いが明記されている。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

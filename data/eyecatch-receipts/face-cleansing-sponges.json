@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9653508bb038e8ee9f855acdab88b3ea05d214811b4d093390c0faf35e98d76b",
+  "generated_at": "2026-12-24T06:21:48.031148+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "be82c03568b050adbc40c2a3e7f60ca8185bd6b510effe4c0f11da26ef29bd1b",
+  "member_binding_revision": 203,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "caa2cb6346400edc71d2843a820e3825635300b71444fdce538e498c9c513adf",
+  "public_asset": {
+    "bytes": 83852,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "be82c03568b050adbc40c2a3e7f60ca8185bd6b510effe4c0f11da26ef29bd1b",
+    "public_sha256": "6f1821a09c7e7fc09120e401ace05d51e464cd0cd28f05735c76ac1272219bbe",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 59.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T14-50-12-01a2a699-916a-7613-9c4b-d9e2dcebb9fc.jsonl",
+      "used_percent": 41.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 59.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T06:21:48.032692+00:00",
+  "summary": "洗面台で洗顔用スポンジを手に取る場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a699-916a-7613-9c4b-d9e2dcebb9fc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 68225,
+    "input_tokens": 74315,
+    "output_tokens": 671,
+    "reasoning_output_tokens": 32,
+    "total_tokens": 74986,
+    "uncached_input_tokens": 6090
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty vanity editorial",
+  "visual_qa": {
+    "image_sha256": "be82c03568b050adbc40c2a3e7f60ca8185bd6b510effe4c0f11da26ef29bd1b",
+    "model": "gpt-6-sol",
+    "reason": "洗面台で手が洗顔用スポンジを持っており、明らかな指の異常や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
