@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "391060e363cfde30a64ecfebe8d64ca1c42a8416af55ea173cbc23b0c9c162e4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20827,
+    "member_binding_revision": 4,
+    "output_tokens": 939,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 121,
+    "reused_product_qa": true,
+    "session_id": "01a2a9c0-06f0-7463-8936-62e4129c7693",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "df6623b340f23048876f856d5db5039546faed42a1a48bd28d23dfb0af69876a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「シャープ 電子辞書 BRAIN 高校生モデル(6教科対応) PW-SH7-B」とあり、電子辞書本体を識別できる。定番商品を探す切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「小学生モデル」「XD-SK2800WE えいご日記付きセット XD-SK2805WE」とあり、電子辞書本体とセット内容を識別できる。セットの違いだけを別商品とは数えていない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "school_study",
+            "quote": "CASIO XD-SV4000 電子辞書 EX-word XD-SV4000 （30コンテンツ/高校生エントリーモデル）"
+          }
+        ],
+        "reason": "掲載タイトルに「XD-SV4000」「30コンテンツ/高校生エントリーモデル」とあり、高校の教科学習に合わせて紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "school_study",
+            "quote": "カシオ 電子辞書 エクスワード 中学生モデル XD-Z3800BK ブラック 170コンテンツ"
+          }
+        ],
+        "reason": "掲載タイトルに「中学生モデル XD-Z3800BK」とあり、中学の教科学習に合わせて紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "english_study",
+            "quote": "カシオ 電子辞書 エクスワード 英語コンテンツ充実モデル XD-N9800WE ホワイト"
+          }
+        ],
+        "reason": "掲載タイトルに「英語コンテンツ充実モデル XD-N9800WE」とあり、英語の収録内容を重視する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "english_study",
+            "quote": "【商品内容】XD-SA4900BK + 特典マルチクロスが付いたアマゾンオリジナル"
+          },
+          {
+            "axis_id": "english_study",
+            "quote": "外国語は音声コンテンツ・受験単語・英検取得に役立つコンテンツを搭載"
+          }
+        ],
+        "reason": "掲載情報に「XD-SA4900BK」と、外国語学習向けの音声・受験単語・英検関連コンテンツの記載があり、英語学習の切り口で紹介できる。宣伝的な学習効果までは認定しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は掲載タイトルで異なる本体・型番として識別でき、各商品は電子辞書というテーマと割り当てられた紹介切り口に合う。各商品の事実に基づく簡潔な紹介が可能。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "391060e363cfde30a64ecfebe8d64ca1c42a8416af55ea173cbc23b0c9c162e4",
+  "generated_at": "2026-12-24T20:49:42.941418+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4a7d7bb941d96185203a7d4404a5077919709ea2b80c28415f813490971ec0ae",
+  "member_binding_revision": 206,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "df6623b340f23048876f856d5db5039546faed42a1a48bd28d23dfb0af69876a",
+  "public_asset": {
+    "bytes": 83664,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4a7d7bb941d96185203a7d4404a5077919709ea2b80c28415f813490971ec0ae",
+    "public_sha256": "2a7c993c5915216900a09909b6b8155b2dfa147e147e49e917a5cca8a35088ce",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 54.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T05-34-02-01a2a9c2-bfce-7342-8295-38530f8fffab.jsonl",
+      "used_percent": 46.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 54.0,
+    "roll": 12,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T20:49:42.942806+00:00",
+  "summary": "自宅の学習机で電子辞書を使う場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a9c2-bfce-7342-8295-38530f8fffab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 103984,
+    "input_tokens": 108814,
+    "output_tokens": 1235,
+    "reasoning_output_tokens": 104,
+    "total_tokens": 110049,
+    "uncached_input_tokens": 4830
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial study scene",
+  "visual_qa": {
+    "image_sha256": "4a7d7bb941d96185203a7d4404a5077919709ea2b80c28415f813490971ec0ae",
+    "model": "gpt-6-sol",
+    "reason": "電子辞書を使いながらノートを開いている場面で、見えている手や指、物の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
