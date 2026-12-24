@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2b7825689d46f451da3694895c28929ef851cc65c7abbc4fc7c5ea6fe0dda1dc",
+  "generated_at": "2026-12-24T02:38:18.750055+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e2cdc7d64edda65b2cbbf1712d46a343bda575f1e9a90025d0e2a01de3d98631",
+  "member_binding_revision": 202,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b5c9fe9bc3b34bac6bbed6ec39b82e378cc7b59442ac23606ce09c634b1907ba",
+  "public_asset": {
+    "bytes": 116972,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e2cdc7d64edda65b2cbbf1712d46a343bda575f1e9a90025d0e2a01de3d98631",
+    "public_sha256": "d3a9a32464d29bb9671a8fe39c10a59a6eccacbe52f1632530b6cf2a6be25eff",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 60.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T10-47-29-01a2a5bb-5c25-70a2-9e49-05d193123df4.jsonl",
+      "used_percent": 40.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 60.0,
+    "roll": 18,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T02:38:18.751549+00:00",
+  "summary": "一枚の平皿に普段の食事を盛り付ける場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a5bb-5c25-70a2-9e49-05d193123df4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 84527,
+    "input_tokens": 90658,
+    "output_tokens": 719,
+    "reasoning_output_tokens": 24,
+    "total_tokens": 91377,
+    "uncached_input_tokens": 6131
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial meal preparation",
+  "visual_qa": {
+    "image_sha256": "e2cdc7d64edda65b2cbbf1712d46a343bda575f1e9a90025d0e2a01de3d98631",
+    "model": "gpt-6-sol",
+    "reason": "平皿に料理を盛り付ける場面で、手や食器に明らかな形状の破綻はなく、記事のテーマにも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
