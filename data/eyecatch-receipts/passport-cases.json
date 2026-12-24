@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ccfa27c1a933f752e9e89208a94c9567083f23a9408c96a9d3721cc0d0e8df41",
+  "generated_at": "2026-12-24T01:32:32.825283+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "174333dbae3d0c3466d24a10651b0ce06539ecf750d423f270434a7a11825de8",
+  "member_binding_revision": 201,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1e0d05690003a2b6f4cb544c09d49394159caac56d559cb570f4292ad86b3e92",
+  "public_asset": {
+    "bytes": 193820,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "174333dbae3d0c3466d24a10651b0ce06539ecf750d423f270434a7a11825de8",
+    "public_sha256": "c4d3d94c9d160e49f6814c64c5a137c6a78797122c1d53bd9bef76bf5fb6a105",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 60.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T09-03-07-01a2a55b-d0b3-7661-b82d-2e3975c258c2.jsonl",
+      "used_percent": 40.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 60.0,
+    "roll": 25,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T01:32:32.826464+00:00",
+  "summary": "旅行前にパスポートと書類をケースへ収める場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a55b-d0b3-7661-b82d-2e3975c258c2",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 160155,
+    "input_tokens": 166412,
+    "output_tokens": 904,
+    "reasoning_output_tokens": 47,
+    "total_tokens": 167316,
+    "uncached_input_tokens": 6257
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Travel packing lifestyle",
+  "visual_qa": {
+    "image_sha256": "174333dbae3d0c3466d24a10651b0ce06539ecf750d423f270434a7a11825de8",
+    "model": "gpt-6-sol",
+    "reason": "パスポートをケースに収納する場面で、手やケースに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
