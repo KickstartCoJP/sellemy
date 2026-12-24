@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e6253b444acada7dc254b59a1699207ea1935970c1353de5bacabaedd9efe128",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18617,
+    "member_binding_revision": 4,
+    "output_tokens": 1146,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 301,
+    "reused_product_qa": true,
+    "session_id": "01a2a58a-ac74-7d31-bac9-36426bb6520d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "655fd8342e2b4d34c3331e19c739299e6988403affb86ebf11b7f85ba86243b7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「EFハンドタオル」「ソフトタイプ 2枚重ね」「400枚(200組) 3パック」と明記する。ペーパータオルとして識別でき、定番品を探す読者に枚数や重ね数を示して紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「by Amazon ペーパータオル シングル ホワイト FSC認証紙 200枚 16パック入」と明記する。p1とはブランド、商品構成、重ね数が異なり、まとめ買いを考える読者に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "recycled_paper",
+            "quote": "材質:再生紙100%"
+          }
+        ],
+        "reason": "掲載情報に「材質:再生紙100%」とあり、再生紙素材の切り口に合う。200枚×5袋のペーパータオルとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "recycled_paper",
+            "quote": "材質 日本製再生紙１００％（無漂白）"
+          }
+        ],
+        "reason": "掲載情報に「材質 日本製再生紙１００％（無漂白）」とあり、再生紙素材の切り口に合う。p3とはブランドと商品名が異なる。食品加工には適さない旨も掲載されており、用途の紹介時にはこの制限を守る必要がある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_format",
+            "quote": "エルヴェール ペーパータオル エコスマート シングル 小判"
+          }
+        ],
+        "reason": "掲載タイトル「エルヴェール ペーパータオル エコスマート シングル 小判」と商品情報の「小判サイズ」が、小判タイプという切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_format",
+            "quote": "エリエール Plus+キレイ ペーパータオル コンパクトタイプ 200組×10パック"
+          }
+        ],
+        "reason": "掲載タイトル「エリエール Plus+キレイ ペーパータオル コンパクトタイプ 200組×10パック」が、コンパクトタイプという切り口を支える。p5とは掲載上の商品系列と枚数構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもペーパータオルで、掲載タイトルと商品情報から異なる商品として識別できる。各商品は指定された紹介切り口に沿って紹介でき、根拠のある簡潔な推薦が可能。p5とp6は同じブランドだが、掲載上は「エコスマート シングル 小判」と「Plus+キレイ コンパクトタイプ」という異なる商品系列であり、同一本体の色・包装違いを示す根拠はない。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
