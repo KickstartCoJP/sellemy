@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7efba3e8a43c0fcddb41a45a3c708cfc50440a24b0a05c4f52ded868b9ca8944",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19590,
+    "member_binding_revision": 4,
+    "output_tokens": 1281,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 187,
+    "reused_product_qa": true,
+    "session_id": "01a2aa70-93e7-7573-9a76-b2dbc67d75e9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4d88685fead4a99c50522afc970a6597e4106941c740f58b485e619ccd9ff6ee",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "金正陶器(Kaneshotouki)ミッフィー 箸置き うさぎ S ホワイト 209537"
+          }
+        ],
+        "reason": "掲載名「金正陶器(Kaneshotouki)ミッフィー 箸置き うさぎ S ホワイト 209537」で商品を識別できる。掲載情報には磁器製・1個入りとあり、定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "おもしろ食器 相撲 箸置き 3個セット 力士"
+          }
+        ],
+        "reason": "掲載名は「相撲 箸置き 3個セット」。掲載情報にも「セット内容:箸置き×3」とあり、p1とは異なる相撲モチーフの商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "food_motifs",
+            "quote": "箸置き はしおき 約5×3cm マヨネーズ"
+          }
+        ],
+        "reason": "掲載名「有田焼 北川美宣窯 箸置き はしおき 約5×3cm マヨネーズ 日本製 475518」から商品と食べ物に関するモチーフを識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "food_motifs",
+            "quote": "箸置き そらまめ 箸置き"
+          }
+        ],
+        "reason": "掲載名「箸置き そらまめ」と「16個セット」から、そらまめをかたどった箸置きとして紹介できる。p3とは異なるモチーフの商品。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_piece_sets",
+            "quote": "かわいい飾り猫箸置き 雑貨 セラミック箸置き 5パック"
+          }
+        ],
+        "reason": "掲載名「かわいい飾り猫箸置き」「5パック」と説明文「猫5匹」から、複数人分を揃える猫型の箸置きとして紹介できる。材質欄には矛盾があるため、材質の断定は避ける。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multiple_piece_sets",
+            "quote": "Chicer ナイフレスト 箸置き 錆びない カトラリーレスト 亜鉛合金製 8cm おしゃれ ギフト (シルバー, 10個)"
+          }
+        ],
+        "reason": "掲載名に「Chicer ナイフレスト 箸置き」と「(シルバー, 10個)」があり、箸にも使う複数個セットとして紹介できる。p5とは形状とブランドが異なる。材質欄には矛盾があるため、材質や耐久性の断定は避ける。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも箸置きとして掲載され、名称・意匠・ブランドなどから別の商品として識別できる。各商品は割り当てられた紹介切り口に適合し、掲載情報に基づく簡潔な紹介が可能。記事未提出のため記事固有の項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
