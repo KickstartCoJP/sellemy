@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "da0a6f8d6427f812ee02db5a46dc54689901929c91fcc7f7b50beb75bb92c913",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20753,
+    "member_binding_revision": 4,
+    "output_tokens": 1122,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 289,
+    "reused_product_qa": true,
+    "session_id": "01a2a5b2-bb45-7a53-a174-538ca965caa1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ce341b03a483b46b4bd66cc0ff54c14e2d7c55d26aea0df67c587ccb75389f40",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "西川のセブンデイズ掛け布団。掲載情報に「詰めもの:ポリエステル100%(東レFTわた) 1.4kg」とあり、定番の掛け布団として個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Sねむりのサンショップの掛け布団。掲載情報に「中空ポリエステルの中わた」「ズレ防止ループ付き端の8ヶ所」とあり、p1とは別の商品として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light_seasonal",
+            "quote": "クモリ(Kumori) 薄掛け布団 シングル 春夏秋 軽量 洗える"
+          }
+        ],
+        "reason": "クモリの薄掛け布団。掲載タイトルの「春夏秋」と、説明の「春から初秋にぴったり」が季節向けの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "light_seasonal",
+            "quote": "AIFY 掛け布団 シングル 150 210cm 肌掛け布団 軽量 洗える ふんわり 抗菌 防ダニ 春夏秋向け"
+          }
+        ],
+        "reason": "AIFYの肌掛け布団。掲載情報に「約1.2kgの薄手タイプ」「春の肌寒い夜、夏の冷房対策、秋口の寝冷え対策」とあり、p3とは別の商品として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "winter_thinsulate",
+            "quote": "断熱素材シンサレート高機能中綿素材を使用"
+          }
+        ],
+        "reason": "Colorsroomの冬用掛け布団。掲載情報に「シンサレート高機能中綿素材を使用」「詰め物：1.5kg」とある。掲載文言の「羽毛より暖かい」は性能の実証として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "winter_thinsulate",
+            "quote": "下層部:シンサレート高機能素材 M60(ポリエステル100％)"
+          }
+        ],
+        "reason": "タンスのゲンの冬用掛け布団。掲載情報に「下層部:シンサレート高機能素材 M60」「詰め物重量 1.3kg」とあり、p5と異なるブランド・構成の商品として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも掛け布団で、各紹介切り口への所属と、個別に紹介できる事実を確認できる。明白な同一商品・色違い・セット違いは示されていない。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
