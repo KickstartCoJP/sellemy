@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cb8e28ade2f4a612a0d2e7114fc7963308f7ca203821b040ee634d5b2282816b",
+  "generated_at": "2026-12-24T08:47:51.828160+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c3fe2dcfd299046d7c3d7a21198f948e88f68573c3cdf7fa43ac94d236a0f2bd",
+  "member_binding_revision": 203,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "68b02463ee9a8530892591d36bf8a949ca460090603212a125e23a45e53e8f86",
+  "public_asset": {
+    "bytes": 105010,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c3fe2dcfd299046d7c3d7a21198f948e88f68573c3cdf7fa43ac94d236a0f2bd",
+    "public_sha256": "39b2cc01cff91ece4c0c2fe60b0dc4c1d5617321070d56425e1a8f4915fc61ba",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 58.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T14-50-12-01a2a699-916a-7613-9c4b-d9e2dcebb9fc.jsonl",
+      "used_percent": 42.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 58.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T08:47:51.829478+00:00",
+  "summary": "家庭用製氷機から氷をすくう場面。設置場所の余白も見える構図で、PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a699-916a-7613-9c4b-d9e2dcebb9fc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 140015,
+    "input_tokens": 146016,
+    "output_tokens": 712,
+    "reasoning_output_tokens": 59,
+    "total_tokens": 146728,
+    "uncached_input_tokens": 6001
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "c3fe2dcfd299046d7c3d7a21198f948e88f68573c3cdf7fa43ac94d236a0f2bd",
+    "model": "gpt-6-sol",
+    "reason": "家庭用製氷機から氷をすくう場面で、見えている手や製氷機に明らかな形状の異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

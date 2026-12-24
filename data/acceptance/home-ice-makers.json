@@ -1,0 +1,165 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cb8e28ade2f4a612a0d2e7114fc7963308f7ca203821b040ee634d5b2282816b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 26803,
+    "input_tokens": 27405,
+    "member_binding_revision": 4,
+    "output_tokens": 1349,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 0,
+    "reused_product_qa": true,
+    "session_id": "01a2a735-ded8-78e3-bd06-3a37623d838e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "68b02463ee9a8530892591d36bf8a949ca460090603212a125e23a45e53e8f86",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [
+      {
+        "is_duplicate": false,
+        "items": [
+          {
+            "item": "same_product_body",
+            "left_quote": "モデル名 HZB-12/H",
+            "reason": "型番の末尾は異なるが、本体が同じかは確定できない。",
+            "right_quote": "モデル名 HZB-12/G",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "color_design_only",
+            "left_quote": "日本語パネル 氷バスケット 小型 ミニ製氷機",
+            "reason": "掲載内容には色以外の記述差があるが、構造上の違いまでは確定できない。",
+            "right_quote": "ハンドル付き氷バスケット ポータブル 5.66kg",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "sales_packaging_only",
+            "left_quote": "ブラック",
+            "reason": "色の違いは明記されているが、それだけの販売違いとは立証されていない。",
+            "right_quote": "(ホワイト)",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "size_capacity_difference",
+            "left_quote": "商品の寸法 29.4奥行き x 29幅 x 22.2高さ cm",
+            "reason": "寸法の数値は並び替えると一致し、別の本体サイズを示す証拠にはならない。",
+            "right_quote": "商品の寸法 22.2奥行き x 29幅 x 29.4高さ cm",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "function_structure_difference",
+            "left_quote": "約6.2kg",
+            "reason": "掲載重量は異なるが、構造上の差は確認できない。",
+            "right_quote": "重さはわずか5.66kg",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "series_generation_difference",
+            "left_quote": "モデル名 HZB-12/H",
+            "reason": "型番末尾の違いが世代や機能の違いを意味するかは不明。",
+            "right_quote": "モデル名 HZB-12/G",
+            "status": "UNKNOWN"
+          },
+          {
+            "item": "manufacturer_brand_relation",
+            "left_quote": "ブランド EUHOMY",
+            "reason": "同一ブランドの製品である。",
+            "right_quote": "ブランド EUHOMY",
+            "status": "PASS"
+          },
+          {
+            "item": "independent_comparison_value",
+            "left_quote": "日本語対応の操作パネル",
+            "reason": "それぞれ紹介できる操作面の記述はあるが、本体差を確定する根拠にはならない。",
+            "right_quote": "わかりやすいインジケーターライト",
+            "status": "UNKNOWN"
+          }
+        ],
+        "left_ref": "p1",
+        "reason": "両商品のAmazon掲載資料に、同一ブランド、並び替えると一致する寸法、6分で9個という共通点がある。一方で型番末尾と掲載重量は異なり、同一本体の色違い・包装違いと断定できない。",
+        "right_ref": "p2"
+      }
+    ],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載資料に「モデル名 HZB-12/H」「日本語対応の操作パネル」とあり、家庭用製氷機として紹介できる。人気・定番グループへの配置を妨げる事実はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載資料に「モデル名 HZB-12/G」「頑丈なハンドル」とあり、家庭用製氷機として紹介できる。p1との同一本体は立証されていない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_footprint",
+            "quote": "商品の寸法 28奥行き x 20幅 x 26高さ cm"
+          }
+        ],
+        "reason": "CROWNFULの家庭用製氷機で、掲載資料の本体寸法を使って設置スペースという切り口で紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_footprint",
+            "quote": "商品の寸法 20.2奥行き x 28.1幅 x 26.2高さ cm"
+          }
+        ],
+        "reason": "ecozyの家庭用製氷機で、掲載資料の本体寸法を使って設置スペースという切り口で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ice_shape",
+            "quote": "EUHOMY 製氷機 家庭用 【キューブアイス 高速製氷 】"
+          }
+        ],
+        "reason": "EUHOMYの家庭用製氷機で、掲載タイトルにキューブアイスと明記され、氷の形という切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ice_shape",
+            "quote": "EUHOMY 【三日月氷 製氷機】 家庭用"
+          }
+        ],
+        "reason": "EUHOMYの家庭用製氷機で、掲載タイトルに三日月氷と明記され、p5とは異なる氷の形で紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしのEvidence審査。6件はいずれも家庭用製氷機で、指定された3つの紹介切り口に各2件が収まる。p1とp2は同一ブランドで寸法と製氷数が近く重複の疑いは残るが、同一本体の色違いと断定できる根拠はない。各商品の紹介に使える事実があり、現時点で再選定を要する不適合や重複は確認されない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
