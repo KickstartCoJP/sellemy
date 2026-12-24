@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8e90d72fb2a59969d90b85c19bffd0c4224bdb49457a7b49a3e5ea129e04cced",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19218,
+    "member_binding_revision": 4,
+    "output_tokens": 1168,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 225,
+    "reused_product_qa": true,
+    "session_id": "01a2a7e5-0890-75e2-89be-4e4827163bbd",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b28a46783b7a389582106d59f24f0af00477dc606c1ea13cb6cc5d735f3df51e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "shefun メンズ カチューシャ スプリング ヘアバンド 鉄 波型 くし付き 黒 シンプル 前髪 髪飾り 2本セット JP171 (B)"
+          }
+        ],
+        "reason": "shefunのJP171 (B)。掲載情報に「波型 くし付き」「2本セット」とあり、定番のシンプルなカチューシャとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "カチューシャ 3/5本セット メンズ 【3つタイプ・痛くない・防錆メッキ】スプリング ヘアバンド波型"
+          }
+        ],
+        "reason": "MOWOのスプリング・波型カチューシャ。掲載タイトルに「3/5本セット」「3つタイプ」とあり、セットを選ぶ候補として紹介できる。p5との同一本体性は未確定。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hair_holding_shapes",
+            "quote": "貝印 Groom! (グルーム)スプリングカチューシャ黒 HC3010"
+          }
+        ],
+        "reason": "貝印Groom!のHC3010として識別できる。掲載タイトルの「スプリングカチューシャ」が形状別の紹介を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hair_holding_shapes",
+            "quote": "カチューシャ コーム付き くし付 ヘッドバンド ヘアバンド 痛くない 太め 髪留め メンズ レディース兼用 1個入 ブラック"
+          }
+        ],
+        "reason": "KISARGのコーム付き・太めのカチューシャ。掲載タイトルから、髪をまとめる形状に着目して紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "outfit_styles",
+            "quote": "カチューシャ メンズ レディース 【痛くない・しっかり留まる・7つ組み合わせセット】 2・３本セット 防錆メッキ ヘアバンド 髪飾り"
+          }
+        ],
+        "reason": "MOWOの組み合わせセットとして掲載され、装いに合わせて組み合わせを選ぶ切り口に合う。p2と同じブランドだが、重複を示す積極的な根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "outfit_styles",
+            "quote": "ヴァンテーヌ VINGTAINE カチューシャ ベロア 痛くない ブラック ヘアアクセサリー 秋冬 大人っぽい 上品 レディース 大人っぽい シンプル かわいいHK-333"
+          }
+        ],
+        "reason": "神戸ヴァンテーヌのHK-333として識別できる。掲載タイトルの「ベロア」「ブラック」が装いに合わせるデザインの紹介を支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもカチューシャで、各掲載タイトルから担当グループに沿った紹介が可能。p2とp5は同じブランドだが、同一本体の色・包装違いと示す根拠はない。商品説明で痛みのなさや防錆などの性能を断定せず、確認できた形状・デザイン・セット内容を使う。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
