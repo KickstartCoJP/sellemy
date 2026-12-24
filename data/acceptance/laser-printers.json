@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c8451c7f6a3ea5289ca04ca8fb2588ceb49ffba5702caa6d50238285b7a10df6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20257,
+    "member_binding_revision": 4,
+    "output_tokens": 988,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 166,
+    "reused_product_qa": true,
+    "session_id": "01a2aa08-98c3-7113-8309-aaa663fe4e09",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3b7c4edbc3e6d7b9eea11ef877a10d956e0fa416378f27998aa88f6f51530618",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載抜粋に「モデル名 LBP621C」「機能:プリントのみ、CARPS2、NETEYE 最大用紙サイズ:A4 / 色:カラー」とあり、カラー印刷専用機として紹介できる。商品名の対応トナー表記だけで消耗品とは判断しない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名は「A4モノクロレーザー複合機 DCP-L2660DW」、抜粋は「基本機能:プリント、コピー、スキャン」と記載する。定番枠で機能を明示して紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fax_color_multifunction",
+            "quote": "基本機能:プリント、コピー、スキャン、ファクス"
+          }
+        ],
+        "reason": "掲載名は「A4カラーレーザー複合機 MFC-L3780CDW」で、指定グループに必要な機能が抜粋に明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fax_color_multifunction",
+            "quote": "コピー、プリンター、スキャナー、FAXを搭載したA4対応カラー複合機"
+          }
+        ],
+        "reason": "掲載名は「Satera MF656Cdw」で、カラー複合機としてコピー、スキャン、FAXを搭載すると記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "monochrome_print_only",
+            "quote": "基本機能:プリント"
+          }
+        ],
+        "reason": "掲載名は「A4モノクロレーザープリンター HL-L2460DW」。抜粋の「基本機能:プリント」と「インターフェイス:USB、有線LAN、無線LAN」により、印刷専用機として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "monochrome_print_only",
+            "quote": "基本機能:プリント"
+          }
+        ],
+        "reason": "掲載名は「A4モノクロレーザープリンター HL-L2400D」。抜粋の「基本機能:プリント」「インターフェイス:USB」により、印刷専用機として紹介できる。p5とは型番と接続方法が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報審査。6件はいずれもレーザープリンター本体またはレーザー複合機として識別でき、異なる型番と機能が示されている。各商品は指定された紹介グループに適合し、根拠に沿った個別紹介が可能。p1の商品名にある「対応トナーカートリッジ」は対応消耗品の記載であり、掲載抜粋には「モデル名 LBP621C」「機能:プリントのみ」とある。記事本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

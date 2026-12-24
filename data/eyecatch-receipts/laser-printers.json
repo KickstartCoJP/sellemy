@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c8451c7f6a3ea5289ca04ca8fb2588ceb49ffba5702caa6d50238285b7a10df6",
+  "generated_at": "2026-12-24T22:04:00.107737+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9e3b03141f76700dc700ed260f4758478c499327f55e59072606ba3c5b3f5faf",
+  "member_binding_revision": 206,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3b7c4edbc3e6d7b9eea11ef877a10d956e0fa416378f27998aa88f6f51530618",
+  "public_asset": {
+    "bytes": 145526,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9e3b03141f76700dc700ed260f4758478c499327f55e59072606ba3c5b3f5faf",
+    "public_sha256": "55491719365f13f7185669f9b63b37d1334b38bf9e6eea124ad0fac4b7d540b5",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 54.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T05-34-02-01a2a9c2-bfce-7342-8295-38530f8fffab.jsonl",
+      "used_percent": 46.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 54.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T22:04:00.109885+00:00",
+  "summary": "自宅の作業スペースでプリンターから出た用紙を確認する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a9c2-bfce-7342-8295-38530f8fffab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 87329,
+    "input_tokens": 91633,
+    "output_tokens": 812,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 92445,
+    "uncached_input_tokens": 4304
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home workspace",
+  "visual_qa": {
+    "image_sha256": "9e3b03141f76700dc700ed260f4758478c499327f55e59072606ba3c5b3f5faf",
+    "model": "gpt-6-sol",
+    "reason": "女性がプリンターから印刷物を取り出している様子で、手や機器に明らかな破綻はなく、記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
