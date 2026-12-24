@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ae03ecb553002dee76b6162b572b035b1171b4bea0799aa80fd5bc61879f8559",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21943,
+    "member_binding_revision": 4,
+    "output_tokens": 1324,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 318,
+    "reused_product_qa": true,
+    "session_id": "01a2a9b1-f971-7bb0-b262-2a2e3ee6e72c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d449a58db124bdfc8740d465b14fa917605bc2dee3850b113e8b8e3af4841eb0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「ProCase iPad A16 2025 第11世代/第10世代 2022 … HDクリア強化ガラスフィルム (1枚)」から、対象機種と商品の種類を識別できる。レビュー数の観測値もあり、定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「NIMASO ガラスフィルム iPad 10.2インチ 9世代/ 8世代/ 7世代用 …」から、p1とはブランドと対象機種が異なる商品と識別できる。レビュー数の観測値もあり、定番候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "paperlike_writing",
+            "quote": "【ケント紙のような描き心地】iPad 11世代 ペーパーフィルムは日本からの高密度素材を採用し、適度な摩擦と抵抗力があり、文字やイラストなどを書き込む際に滑りにくく、紙のような質感を楽しめます。"
+          }
+        ],
+        "reason": "BERSEMのiPad用ペーパーライクフィルムとして識別できる。掲載情報はペンでの筆記を想定した切り口への適合を明示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "paperlike_writing",
+            "quote": "匠彩【プロ漫画家推薦】 iPad 第11世代/第10世代 A16 11/10.9 インチ 用 ペーパーライクフィルム フィルム 上質紙タイプ"
+          }
+        ],
+        "reason": "匠彩のiPad用上質紙タイプのペーパーライクフィルムとして識別でき、p3とはブランドが異なる。掲載情報は筆記・描画を想定した切り口への適合を示す。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "guided_glass",
+            "quote": "付属しているUltraFitトレイを使用することで、正確な位置決め・ホコリ自動除去で簡単操作で気泡混入しない保護フィルムの貼り付けが行えます。"
+          }
+        ],
+        "reason": "ESRのiPad Air 11インチ用強化ガラスフィルムとして識別できる。付属トレイによる位置合わせが明記され、指定グループに合う。気泡が入らないという結果までは断定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "guided_glass",
+            "quote": "フィルムがキレイに貼れる専用ガイドフレーム付きです。機器本体にガイドフレームを取り付けることで、ガラスフィルムを置くだけで簡単に位置決めができます。"
+          }
+        ],
+        "reason": "型番TBWA22RFLGGJのエレコム製iPad用ガラスフィルムとして識別でき、p5とはブランドと対象機種が異なる。専用ガイドフレームの付属が明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもiPad用画面保護フィルムで、ブランド・対象機種・フィルムの種類などから個別に識別できる。明白な重複やカテゴリ違いはなく、各2商品が指定された3つの紹介切り口に合う。掲載情報から、性能の優劣を断定せずに各商品を紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
