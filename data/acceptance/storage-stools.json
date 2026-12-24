@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0a926ab3a76bfe3a8ee60df37bf1a2a7a45141ae810da622cdce25fd94107f4e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19997,
+    "member_binding_revision": 4,
+    "output_tokens": 1094,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 169,
+    "reused_product_qa": true,
+    "session_id": "01a2a794-bdc0-7f90-a051-25389ace2da5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "995510f7dcc8ac8f4b22db674e27ce8a0a5a504be1e406114067e58d359fd2ef",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルと商品説明でYOUDENOVAの折りたたみ式収納スツールと識別できる。38×38×38cmの収納オットマンとして紹介でき、人気・定番の切り口にはレビュー件数もある。出典：https://www.amazon.co.jp/dp/B086TRKRBS",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「不二貿易 収納スツール 折りたたみ オットマン 幅30cm ライトグレー ハント 85991」で識別できる。幅31×奥行31×高さ30.5cmの小型スツールとして紹介できる。出典：https://www.amazon.co.jp/dp/B087Z4ZV44",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_bench",
+            "quote": "サイズ:幅60×奥行30×高さ30cm、内寸:56×26×26cm"
+          }
+        ],
+        "reason": "掲載タイトルの「収納ベンチ」「ハント 86141」と商品説明の「サイズ:幅60×奥行30×高さ30cm」が横長のベンチ型を裏付ける。p2とは寸法と形状が異なる。出典：https://www.amazon.co.jp/dp/B08Q33Q2D6",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_bench",
+            "quote": "商品の寸法 38奥行き x 110幅 x 38高さ cm"
+          }
+        ],
+        "reason": "掲載タイトルと寸法欄でSONGMICSの幅110cmの収納スツールと識別でき、横長のベンチ型に適合する。出典：https://www.amazon.co.jp/dp/B0FFMGXJQ4",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "raised_legs",
+            "quote": "床からの浮きを確保し清潔感を保つ4本脚デザイン。"
+          }
+        ],
+        "reason": "掲載タイトルに「脚付き」、商品説明に「4本脚デザイン」とあり、脚付きの収納スツールとして紹介できる。p4とは寸法と脚の構造が異なる。出典：https://www.amazon.co.jp/dp/B0DPQTFCHD",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "raised_legs",
+            "quote": "アイリスオーヤマ スツール ベージュ 商品サイズ(cm):幅約38×奥行約38×高さ約35 脚付き収納スツール ASST-38"
+          }
+        ],
+        "reason": "掲載タイトルの「脚付き収納スツール ASST-38」と商品説明の木脚の記載により、脚付きの収納スツールとして識別できる。出典：https://www.amazon.co.jp/dp/B07SB9FCN4",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも収納スツールとして識別でき、割り当てられた紹介切り口に適合する。p2とp3は同じハント系列だが、掲載情報では幅31cmのスツールと幅60cmの収納ベンチであり、色や包装だけの違いではない。p4とp5も幅110cmの横長型と38cm幅の脚付き型で構造が異なる。記事本文は未提出のため、記事に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
