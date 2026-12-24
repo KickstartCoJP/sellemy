@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1741fed6fda117a1606272c06258004a925c4ab5bf25921002acb4ed9695a8f5",
+  "generated_at": "2026-12-24T19:07:58.385221+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "21a1c168c8b18757c0a9b3387dc175d33adff70b1ff9b10289767b89b3ec8ace",
+  "member_binding_revision": 205,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7ffe16a78893bc17afe73ae2bafdcb42d4eed038e43d787ae9b1127b12106447",
+  "public_asset": {
+    "bytes": 131616,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "21a1c168c8b18757c0a9b3387dc175d33adff70b1ff9b10289767b89b3ec8ace",
+    "public_sha256": "19797309d5a5af89a8a092df937ebe45a1b46ad602eb4ea7adac8c4439d5c3d7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 55.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T23-00-47-01a2a85a-b624-78d2-95c4-749d926b3650.jsonl",
+      "used_percent": 45.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 55.0,
+    "roll": 39,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T19:07:58.387380+00:00",
+  "summary": "棚のファイルボックスから書類を取り出す場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a85a-b624-78d2-95c4-749d926b3650",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 110029,
+    "input_tokens": 166782,
+    "output_tokens": 827,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 167609,
+    "uncached_input_tokens": 56753
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home study editorial",
+  "visual_qa": {
+    "image_sha256": "21a1c168c8b18757c0a9b3387dc175d33adff70b1ff9b10289767b89b3ec8ace",
+    "model": "gpt-6-sol",
+    "reason": "書類収納用ファイルボックスからファイルを取り出す場面が写っており、明らかな形状や手の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
