@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ae292215e9af87f81223ed3faef20881952f0ef68aefca4d915b7f02082e265c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19114,
+    "member_binding_revision": 4,
+    "output_tokens": 1264,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 190,
+    "reused_product_qa": true,
+    "session_id": "01a2a649-9ad9-7e12-8090-d1368d47bfad",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ba55aa5571e35e5e2917f71a6be5d5634681e232ab9cbdba52c1a31326399e99",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "おすすめ度 4.1 5つ星のうち4.1 (366)"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B00QV8PSYS）の「素肌タッチ ふたえ用テープ 肌色」「ENT350-5set」とレビュー366件から、定番の選択肢として識別・紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "おすすめ度 4.0 5つ星のうち4.0 (345)"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B000V2F6BU）の「ワンダーアイリッドテープ エクストラ N」「テープ120枚」とレビュー345件から、定番の選択肢として識別・紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "application_type",
+            "quote": "(Pellforia) 二重ファイバー 【コスメコンシェルジュ監修】 ばれない 取れない カンタン 防水 プッシャー 付 4か月分 260本"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0CVTP4HLJ）の「Pellforia 二重ファイバー」「260本」から商品とファイバー方式を識別できる。防水性や持続性などの宣伝文句を実証済みの性能として扱う必要はない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "application_type",
+            "quote": "shefun ふたえテープ 片面 約360枚 アイテープ 二重 奥二重 眼瞼下垂 二重まぶたテープ 目立たない JP305(太め)"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0F88B6QDJ）の「shefun ふたえテープ 片面」「JP305(太め)」から商品と片面方式を識別できる。眼瞼下垂への効能や粘着性能は、この審査で裏付けられた事実とは扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multipacks",
+            "quote": "ビューティーワールド クセづけ用 ふたえ用テープ 両面 接着 5個セット 30回分入り アイメイク ENT301"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B00QV8PO8S）の「両面 接着 5個セット」「ENT301」から商品とまとめ買いの切り口を識別できる。p1のENT350-5setとは型番とテープ方式が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multipacks",
+            "quote": "【エリザベス】エリザベスバイオリアアイテープ　３０回分 ×３個セット"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B00VPIL460）の「エリザベスバイオリアアイテープ」「３０回分 ×３個セット」から商品とまとめ買いの切り口を識別できる。任意の仕様は未確認のまま扱える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしのEvidence審査。6商品はいずれもふたえ用テープまたはファイバーで、割り当てられた紹介グループに適合する。p1とp5は同一ブランドだが、掲載情報に異なる型番（ENT350-5set／ENT301）と片面の肌色テープ／両面接着テープという構造上の違いが示されており、同一商品の包装違いとする根拠はない。各商品は掲載情報に基づく簡潔な紹介が可能。記事本文がないため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

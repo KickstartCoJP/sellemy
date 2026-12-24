@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ae292215e9af87f81223ed3faef20881952f0ef68aefca4d915b7f02082e265c",
+  "generated_at": "2026-12-24T04:51:17.060079+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b8da021b7b74d817b7a8a16a24d6b53c87bd020f427b36e483ee151b95330179",
+  "member_binding_revision": 202,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ba55aa5571e35e5e2917f71a6be5d5634681e232ab9cbdba52c1a31326399e99",
+  "public_asset": {
+    "bytes": 105704,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b8da021b7b74d817b7a8a16a24d6b53c87bd020f427b36e483ee151b95330179",
+    "public_sha256": "da0ff0eaa15e13e5a9bafe311df522820a507e8e424a86e853f7403a6542c2ed",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 60.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T10-47-29-01a2a5bb-5c25-70a2-9e49-05d193123df4.jsonl",
+      "used_percent": 40.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 60.0,
+    "roll": 64,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T04:51:17.061431+00:00",
+  "summary": "鏡の前で上まぶたに二重テープを合わせる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a5bb-5c25-70a2-9e49-05d193123df4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 240662,
+    "input_tokens": 249677,
+    "output_tokens": 1308,
+    "reasoning_output_tokens": 80,
+    "total_tokens": 250985,
+    "uncached_input_tokens": 9015
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty vanity editorial",
+  "visual_qa": {
+    "image_sha256": "b8da021b7b74d817b7a8a16a24d6b53c87bd020f427b36e483ee151b95330179",
+    "model": "gpt-6-sol",
+    "reason": "二重テープをまぶたに当てており、手指や顔に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
