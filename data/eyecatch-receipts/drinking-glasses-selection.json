@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f7da32afe9ee6003764e642a02740d6044980272ddbf5dd914c414d93907fd53",
+  "generated_at": "2026-12-24T02:16:33.400637+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "fe70ca279b2e71f82918bbb273d092364c59ca9782f49ffbdd42b10ce9fc9dfd",
+  "member_binding_revision": 202,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3d94f2d7f489f092e7515dd792e9a356f52af08bb1150e4eb85dd6368bf4f883",
+  "public_asset": {
+    "bytes": 154346,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "fe70ca279b2e71f82918bbb273d092364c59ca9782f49ffbdd42b10ce9fc9dfd",
+    "public_sha256": "da0299c9cf6bb265f9c5c2fccc576e04647e9b33d251c1910325a7ff503c4a29",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 60.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T10-47-29-01a2a5bb-5c25-70a2-9e49-05d193123df4.jsonl",
+      "used_percent": 40.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 60.0,
+    "roll": 67,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T02:16:33.402086+00:00",
+  "summary": "普段使いのグラスに水を注ぐ食卓の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a5bb-5c25-70a2-9e49-05d193123df4",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 66253,
+    "input_tokens": 72338,
+    "output_tokens": 676,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 73014,
+    "uncached_input_tokens": 6085
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "fe70ca279b2e71f82918bbb273d092364c59ca9782f49ffbdd42b10ce9fc9dfd",
+    "model": "gpt-6-sol",
+    "reason": "手がガラス容器を持ってグラスに水を注いでおり、明らかな形状の破綻や記事内容との不一致は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f7da32afe9ee6003764e642a02740d6044980272ddbf5dd914c414d93907fd53",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20191,
+    "member_binding_revision": 4,
+    "output_tokens": 1208,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 329,
+    "reused_product_qa": true,
+    "session_id": "01a2a5ce-4ef4-7382-b667-af563ac287ce",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3d94f2d7f489f092e7515dd792e9a356f52af08bb1150e4eb85dd6368bf4f883",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文の「PAVINA パヴィーナ ダブルウォールグラス 250ml」で飲用グラスとして識別できる。二重構造を紹介の手掛かりにできる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文の「PILATUS ピラトゥス ダブルウォール グラス 350ml」でp1とは異なるシリーズの飲用グラスとして識別できる。二重構造を紹介の手掛かりにできる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "reinforced_glass",
+            "quote": "材質 強化ガラス"
+          }
+        ],
+        "reason": "掲載文の「デュラレックス 強化ガラス ピカルディ 1140 250cc」で商品とグループへの適合を確認できる。ただし同じ抜粋に「素材：磁器」と「材質 強化ガラス」が併記されており、使用条件を断定する根拠にはできない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "reinforced_glass",
+            "quote": "薄氷 うすらい タンブラー 420ml HSハードストロング HSプラチナ 全面イオン強化グラス"
+          }
+        ],
+        "reason": "掲載文の「薄氷 うすらい タンブラー 420ml」「全面イオン強化グラス」で商品とグループへの適合を確認できる。耐久性能を示す宣伝文句は実証済みの性能として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "resin_glass",
+            "quote": "材質 アクリル"
+          }
+        ],
+        "reason": "掲載文の「SCANDINOVIA」「250ml」「4個セット」と材質欄の「アクリル」で、樹脂製の飲用コップとして識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "resin_glass",
+            "quote": "材質 PCT樹脂(トライタン)"
+          }
+        ],
+        "reason": "掲載文の「クラッシュタンブラー 大サイズ」「PG104_400」と材質欄の「PCT樹脂(トライタン)」で、p5とは異なる樹脂製タンブラーとして識別できる。電子レンジ使用時の注意は掲載文内にあるため、無条件の安全性を主張しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のため根拠情報のみを審査した。6商品は飲用グラスとして識別でき、各紹介グループに適合する。p1とp2は同じブランドだが、掲載文にそれぞれ「PAVINA」「PILATUS」と異なるシリーズ名があり、同一商品を示す積極的な根拠はない。各商品には材質、構造、容量など、事実に即した簡潔な紹介の手掛かりがある。p3の素材記載には矛盾があるため、オーブン使用などの具体的な使用条件を記事で主張する際は別途検証が必要。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
