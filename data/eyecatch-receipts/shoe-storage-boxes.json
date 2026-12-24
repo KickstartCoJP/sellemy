@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b2c0b78cfe732615d0aab82c3c5fff5e3c93ed64b730a1b1bfc69aeb0ba0980b",
+  "generated_at": "2026-12-24T10:03:00.220238+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0ac27ac50e6a9112869d745bf0f8c809619195564aa4189058dac82899fe4081",
+  "member_binding_revision": 204,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "aa8ce78124a604d34bcdc34b3a1d101694388da8fa56a658705709be9eea58c4",
+  "public_asset": {
+    "bytes": 158652,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0ac27ac50e6a9112869d745bf0f8c809619195564aa4189058dac82899fe4081",
+    "public_sha256": "8fca6459b1be05d00ff271f3c1770d2cadc5bd511cabdbf7d658c16ef992ad62",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 58.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T18-31-39-01a2a764-51c2-7cf3-a709-73f8737c00c3.jsonl",
+      "used_percent": 42.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 58.0,
+    "roll": 27,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T10:03:00.221532+00:00",
+  "summary": "玄関で靴を収納ボックスに収め、棚の幅を測る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a764-51c2-7cf3-a709-73f8737c00c3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 86875,
+    "input_tokens": 93277,
+    "output_tokens": 942,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 94219,
+    "uncached_input_tokens": 6402
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "0ac27ac50e6a9112869d745bf0f8c809619195564aa4189058dac82899fe4081",
+    "model": "gpt-6-sol",
+    "reason": "靴収納ボックスを置いた棚を測っている場面で、手足や物の形に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
