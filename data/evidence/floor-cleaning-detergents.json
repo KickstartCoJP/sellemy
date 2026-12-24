@@ -1,0 +1,380 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/dailygoods/floor-cleaning-detergents.html",
+  "category": "dailygoods",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "floor_spray",
+      "keywords": [
+        "スプレーでフローリングを掃除する"
+      ],
+      "label": "スプレーでフローリングを掃除する"
+    },
+    {
+      "id": "solid_wood",
+      "keywords": [
+        "無垢床への対応が明記されている"
+      ],
+      "label": "無垢床への対応が明記されている"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/floor-cleaning-detergents/floor-cleaning-detergents.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "365816ac7e9cd31002f609fa8b04cecac493e79d24d7df506d2f0b977f77c3bb",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 20333,
+      "member_binding_revision": 4,
+      "output_tokens": 1213,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 284,
+      "session_id": "01a2a850-f233-7761-bd06-11e2ec578156",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "review_count: 2479"
+            }
+          ],
+          "reason": "掲載情報の「リンレイ オール床クリーナー 500ml」「ワックスはくり剤としても使える住居用洗剤です」から、床用クリーナーとして紹介できる。レビュー数2479件が「人気・定番」の切り口を支える。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "review_count: 1938"
+            }
+          ],
+          "reason": "掲載情報に「99.9洗浄スプレー 350ml」とあり、用途にも「フローリング等の床掃除」と明記されている。レビュー数1938件が「人気・定番」の切り口を支える。洗浄性能や肌への安全性を宣伝文句から断定する必要はない。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "floor_spray",
+              "quote": "1㎡あたり約6回噴射"
+            }
+          ],
+          "reason": "掲載情報の「リンレイ つやピカフローリングクリーナー 400mL」と「1㎡あたり約6回噴射」から、フローリングに噴射して使う商品として識別できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "floor_spray",
+              "quote": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ"
+            }
+          ],
+          "reason": "掲載情報の「マジックリン フローリング つや出しスプレー 本体 400ｍｌ」から、フローリング用スプレーとして識別できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "solid_wood",
+              "quote": "無垢フローリングOK"
+            }
+          ],
+          "reason": "掲載情報に「床にスプレーして拭き上げるだけ」「無垢フローリングOK」とあり、無垢床への対応が明記された床用スプレーとして紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "solid_wood",
+              "quote": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液-フローリングケア剤-床用メンテナンス液-無垢材対応-床汚れ除去"
+            }
+          ],
+          "reason": "掲載情報の「ロボット掃除機用-フロアケア液」と「無垢材対応」から、p5とは用途の異なる床用洗浄液として紹介できる。タイトルの「1L」と本文の「1.1L」は一致しないため、容量は未確認として扱う。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6商品はいずれも床掃除用の洗剤・クリーナーとして識別でき、割り当てられた紹介切り口に適合する。p1とp3は商品名と用途が異なり、p5はスプレー式、p6はロボット掃除機用の濃縮液として区別できる。掲載情報には各商品を簡潔に紹介できる事実がある。p6の容量表記には不一致があるため、記事で容量を断定しないこと。記事は未提出のため、記事本文に関する判定は行っていない。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "リンレイ オール床クリーナー 500ml",
+      "asin": "B0012VQRAS",
+      "brand": "リンレイ",
+      "candidate_price_observed_at": "2026-12-24T13:48:19.693935+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61HMfbBsrKL._AC_UL320_.jpg",
+      "observed_price": 438,
+      "product_id": "AMZ-B0012VQRAS",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p1",
+      "review_count": 2479,
+      "search_key": "リンレイ オール床クリーナー 500ml",
+      "selection_reason": "リンレイ オール床クリーナー 500ml",
+      "sources": [
+        {
+          "brand": "リンレイ",
+          "excerpt": "リンレイ オール床クリーナー 500ml\nこの商品について\n内容量:500ml\nサイズ:97*48*220(mm)\nあらゆる床のしつこい汚れもスッキリ落とし、ワックスはくり剤としても使える住居用洗剤です。\nブラント名: リンレイ\nメーカー名: リンレイ › もっと見る\nブランド リンレイ\n商品の形状 液体\n商品用途・使用方法 ストーン, タイル, フロア, 木材\n商品体積 500 ミリリットル\nユニット数 500.0 ミリリットル\n推奨使用場所 タイル\n特徴 住居用\n商品の個数 1\n商品の重量 570 g\n液体内容物を含む はい 表示を増やす\nリンレイのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リンレイ オール床クリーナー 500ml",
+          "url": "https://www.amazon.co.jp/dp/B0012VQRAS",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【有吉ゼミで紹介】99.9洗浄スプレー 350ml 皮脂汚れ油汚れに強い 日本製 天然成分100％無添加 テーブル キッチン 床 壁 トイレ お風呂",
+      "asin": "B06XZ5KBFW",
+      "brand": "99.9/ｷｭｷｭｯｷｭ",
+      "candidate_price_observed_at": "2026-12-24T13:48:19.693935+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51B3YVsr7JL._AC_UL320_.jpg",
+      "observed_price": 1980,
+      "product_id": "AMZ-B06XZ5KBFW",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 1938,
+      "search_key": "99.9/ｷｭｷｭｯｷｭ 99.9洗浄スプレー 350ml 皮脂汚れ油汚れに強い 日本製",
+      "selection_reason": "【有吉ゼミで紹介】99.9洗浄スプレー 350ml 皮脂汚れ油汚れに強い 日本製 天然成分100％無添加 テーブル キッチン 床 壁 トイレ お風呂",
+      "sources": [
+        {
+          "brand": "99.9/ｷｭｷｭｯｷｭ",
+          "excerpt": "【有吉ゼミで紹介】99.9洗浄スプレー 350ml 皮脂汚れ油汚れに強い 日本製 天然成分100％無添加 テーブル キッチン 床 壁 トイレ お風呂\nこの商品について\n✅「汚れはよく取れるけど、手が荒れる」この問題解決！しかも汚れは取れる！\n✅「汚れは取れたけどステンレスが変色した」「アルミ系の汚れには使用できない」こういう問題を解決するのが、“99.9洗浄”です！\n✅油汚れに強い　同時に除菌もできます！だからテーブルや床、キッチン回りに使用できます！\n✅成分は無添加然のミネラル100%だから手肌に優しい、手袋なしでお掃除ができる♪アレルギー体質のお方もご安心してご使用下さい\n✅家中、職場のお掃除、これ１本でありとあらゆるところスプレーして拭き取るだけ！天然成分100％ですが、汚れがよく落ちる！お掃除が時短になります\n✅キッチンの水回り 換気扇 電子レンジ IHコンロ 冷蔵庫の汚れや嫌な臭いも除去するお掃除洗剤\n✅壁紙の汚れ、フローリング等の床掃除、トイレ掃除、風呂掃除、タバコのヤニ取りマルチに活用できるクリーナーです\n✅リピート様は、皆さん大容量(600ml、2L、最近では10Lでのご購入も増加)でリピートされています\n✅汚れが取れない場合は、素材を傷つけないようにタワシやブラシで擦ったり、繰り返しお手入れをしてみて下さい\n※根深くはえたカビやコゲついた油汚れ(長期化した酸化した汚れ)などは本商品だけでは取れません。※水で手荒れするお方は本商品でも荒れます。 表示件数を増やす › もっと見る\nブランド 99.9/ｷｭｷｭｯｷｭ\n商品の形状 液体\n香り 無香料\n商品用途・使用方法 電子レンジ 換気扇 冷蔵庫 窓 トイレ お風呂 フローリング 壁紙 テーブル スマホ 腕時計 タブレット 手荒れしない洗浄液 油汚れ取り 皮脂汚れ取り\n素材の特徴 オーガニック\n商品体積 350 ミリリットル\nユニット数 1.00 個\n推奨使用場所 キッチン、換気扇、壁、床、その他油汚れや皮脂で汚れたもの、鏡、ガラス\n素材タイプフリー アルコールフリー, 化学合成物質フリー, 塩素フリー, 研磨剤フリー, 香料フリー\n特徴 塩素フリー, 手肌に優しい, 無添加, 無香料, 非研磨剤 表示を増やす\n99.9/ｷｭｷｭｯｷｭのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "【有吉ゼミで紹介】99.9洗浄スプレー 350ml 皮脂汚れ油汚れに強い 日本製 天然成分100％無添加 テーブル キッチン 床 壁 トイレ お風呂",
+          "url": "https://www.amazon.co.jp/dp/B06XZ5KBFW",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "リンレイ つやピカフローリングクリーナー 400mL",
+      "asin": "B0D92JGPH7",
+      "brand": "リンレイ",
+      "candidate_price_observed_at": "2026-12-24T13:48:19.693935+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "floor_spray",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71bpIfECb8L._AC_UL320_.jpg",
+      "observed_price": 584,
+      "product_id": "AMZ-B0D92JGPH7",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 528,
+      "search_key": "リンレイ つやピカフローリングクリーナー 400mL",
+      "selection_reason": "リンレイ つやピカフローリングクリーナー 400mL",
+      "sources": [
+        {
+          "brand": "リンレイ",
+          "excerpt": "リンレイ つやピカフローリングクリーナー 400mL\nこの商品について\n1㎡あたり約6回噴射 › もっと見る\nブランド リンレイ\n商品の形状 液体\n香り 無香料\n商品用途・使用方法 フロア\n素材の特徴 フローリングをいつも清潔に保ちます\n商品体積 400 ミリリットル\nユニット数 400.0 ミリリットル\n商品の個数 1\n商品の重量 470 g\n液体内容物を含む はい 表示を増やす\nリンレイのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "リンレイ つやピカフローリングクリーナー 400mL",
+          "url": "https://www.amazon.co.jp/dp/B0D92JGPH7",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ",
+      "asin": "B01BZJTU28",
+      "brand": "マジックリン",
+      "candidate_price_observed_at": "2026-12-24T13:48:19.693935+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "floor_spray",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71HbfSNBDaL._AC_UL320_.jpg",
+      "observed_price": 412,
+      "product_id": "AMZ-B01BZJTU28",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 209,
+      "search_key": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ",
+      "selection_reason": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ",
+      "sources": [
+        {
+          "brand": "マジックリン",
+          "excerpt": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ\nこの商品について\nフローリングの『汚れ落とし』と『つや出し』が１度にできます。 › もっと見る\nブランド マジックリン\n商品の形状 液体\n香り さわやかシトラスの香り\n商品用途・使用方法 フロア\n商品体積 400 ミリリットル\nユニット数 400.0 ミリリットル\n推奨使用場所 床\n特徴 pH 中性\n商品の個数 1\n商品の重量 470 g 表示を増やす\nブランド: マジックリン",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ",
+          "url": "https://www.amazon.co.jp/dp/B01BZJTU28",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Bona 床クリーナー フロアクリーナー1Lスプレー フローリング洗剤 フローリングスプレー 床掃除 洗剤 無垢床対応 強力洗浄",
+      "asin": "B001UEVIEM",
+      "brand": "Bona",
+      "candidate_price_observed_at": "2026-12-24T13:48:19.693935+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "solid_wood",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61FnXyEcBFL._AC_UL320_.jpg",
+      "observed_price": 2640,
+      "product_id": "AMZ-B001UEVIEM",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 1222,
+      "search_key": "Bona 床クリーナー フロアクリーナー1Lスプレー フローリング洗剤 フ",
+      "selection_reason": "Bona 床クリーナー フロアクリーナー1Lスプレー フローリング洗剤 フローリングスプレー 床掃除 洗剤 無垢床対応 強力洗浄",
+      "sources": [
+        {
+          "brand": "Bona",
+          "excerpt": "Bona 床クリーナー フロアクリーナー1Lスプレー フローリング洗剤 フローリングスプレー 床掃除 洗剤 無垢床対応 強力洗浄\nこの商品について\n速乾性の高い中性床用クリーナー フローリングの汚れを安全に除去します。速乾性が高く、洗剤成分が床に残ることもないので、二度拭きいらず。 床にスプレーして拭き上げるだけです。\nGREENGUARD GOLD認証取得 世界でもっとも厳しいと言われている米国の室内空気環境基準 GREENGUARD GOLD認証を取得しており、健康と環境に配慮したクリーナーであることが第三者機関に認められています。 おこさまやご高齢者、ペットを飼われているご家庭にも最適です。\n無垢フローリングOK Bona社は北欧スウェーデンに本社を置き、フローリングメンテナンスのプロとして100年を超える歴史をもちます。 フローリングのことを考え抜いて作られたクリーナーは、無垢フローリングにも安心してご使用いただけます。 もちろんビニール床やタイル、石床などその他の床材にも使用できます。\n手軽に拭き掃除 Bonaプレミアムスプレーモップを使えば、面倒な拭き掃除も立ったまま手軽に行えます\n商品仕様 容量：1L\nフローリングや床の汚れをしっかり落とす床クリーナー。フローリング洗剤として日常の床掃除に最適で、強力な洗浄力で皮脂汚れや黒ずみを除去。床洗剤として幅広いフローリングに対応。 › もっと見る\nブランド Bona\n商品の形状 スプレー。,液体。\n香り n\n商品用途・使用方法 フロア\n素材の特徴 無臭\n商品体積 1 リットル\nユニット数 1.00 本\n推奨使用場所 床\n素材タイプフリー 無酸性\n特徴 pH 中性 表示を増やす\nBonaのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bona 床クリーナー フロアクリーナー1Lスプレー フローリング洗剤 フローリングスプレー 床掃除 洗剤 無垢床対応 強力洗浄",
+          "url": "https://www.amazon.co.jp/dp/B001UEVIEM",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液-フローリングケア剤-床用メンテナンス液-無垢材対応-床汚れ除去",
+      "asin": "B0F13ZY862",
+      "brand": "Bona",
+      "candidate_price_observed_at": "2026-12-24T13:48:21.424770+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "solid_wood",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61Hv-tI7HHL._AC_UL320_.jpg",
+      "observed_price": 6490,
+      "product_id": "AMZ-B0F13ZY862",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p6",
+      "review_count": 245,
+      "search_key": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液",
+      "selection_reason": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液-フローリングケア剤-床用メンテナンス液-無垢材対応-床汚れ除去",
+      "sources": [
+        {
+          "brand": "Bona",
+          "excerpt": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液-フローリングケア剤-床用メンテナンス液-無垢材対応-床汚れ除去\nこの商品について\n【経済的な濃縮タイプ】 水で20倍に希釈して使用する濃縮フォーミュラです。本製品1本（1.1L）で大量の洗浄液を作ることができ、頻繁に使用するロボット掃除機に最適で経済的です。（推奨希釈率 1:20 / 水200mlに対し本液10ml）\nGREENGUARD GOLD認証取得 世界でもっとも厳しいと言われている米国の室内空気環境基準 GREENGUARD GOLD認証を取得しており、健康と環境に配慮したクリーナーであることが第三者機関に認められています。 おこさまやご高齢者、ペットを飼われているご家庭にも最適です。\n無垢フローリングOK Bona社は北欧スウェーデンに本社を置き、フローリングメンテナンスのプロとして100年を超える歴史をもちます。 フローリングのことを考え抜いて作られたクリーナーは、無垢フローリングにも安心してご使用いただけます。 もちろんビニール床やタイル、石床などその他の床材にも使用できます。\n速乾性の高い中性床用クリーナー フローリングの汚れを安全に除去します。速乾性が高く、洗剤成分が床に残ることもないので、二度拭きいらず。 床にスプレーして拭き上げるだけです。\nBissell CrossWave、Hoover PowerDash、Tineco iFloor、Jashen M12、ionVac HydraClean、Roborock S8+、Roborock Q Revo、Roborock Dyad Pro、Dreame D10 Plus、Eufy L60 Hybrid などの直立型クリーニング機器およびモップロボットで使用できます※1\n※1 Bonaによる社内試験に基づいています。これらの商標の使用は、各商標権者との提携や承認を意味するものではありません。\nロボット掃除機に最適な床クリーナー用洗剤。ロボット掃除機洗浄液としてフローリングや床の汚れをしっかり除去し、日常の床掃除に最適。フローリング洗剤として使いやすく、強力な洗浄力で皮脂汚れや黒ずみに対応。 › もっと見る\nブランド Bona\n商品の形状 液体\n香り シダーウッド\n商品用途・使用方法 フロア\n素材の特徴 90%以上が植物由来成分で作られたバイオベースの処方。pHバランスの取れた中性洗剤。低VOC製品。\n商品体積 1.1 リットル\nユニット数 1.1 リットル\n推奨使用場所 木床（フローリング）、ワックス、オイル、ウレタン塗装など、あらゆる木質フローリング\n商品の個数 1\n特別な原料 非イオン界面活性剤、シダーウッドのエッセンシャルオイル 表示を増やす\nBonaのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液-フローリングケア剤-床用メンテナンス液-無垢材対応-床汚れ除去",
+          "url": "https://www.amazon.co.jp/dp/B0F13ZY862",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B0012VQRAS",
+            "reason": "リンレイ オール床クリーナー 500ml"
+          },
+          {
+            "anchor": null,
+            "asin": "B06XZ5KBFW",
+            "reason": "【有吉ゼミで紹介】99.9洗浄スプレー 350ml 皮脂汚れ油汚れに強い 日本製 天然成分100％無添加 テーブル キッチン 床 壁 トイレ お風呂"
+          }
+        ]
+      },
+      {
+        "axis_id": "floor_spray",
+        "products": [
+          {
+            "anchor": {
+              "quote": "リンレイ つやピカフローリングクリーナー 400mL",
+              "source_url": "https://www.amazon.co.jp/dp/B0D92JGPH7"
+            },
+            "asin": "B0D92JGPH7",
+            "reason": "リンレイ つやピカフローリングクリーナー 400mL"
+          },
+          {
+            "anchor": {
+              "quote": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ",
+              "source_url": "https://www.amazon.co.jp/dp/B01BZJTU28"
+            },
+            "asin": "B01BZJTU28",
+            "reason": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ"
+          }
+        ]
+      },
+      {
+        "axis_id": "solid_wood",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Bona 床クリーナー フロアクリーナー1Lスプレー フローリング洗剤 フローリングスプレー 床掃除 洗剤 無垢床対応 強力洗浄",
+              "source_url": "https://www.amazon.co.jp/dp/B001UEVIEM"
+            },
+            "asin": "B001UEVIEM",
+            "reason": "Bona 床クリーナー フロアクリーナー1Lスプレー フローリング洗剤 フローリングスプレー 床掃除 洗剤 無垢床対応 強力洗浄"
+          },
+          {
+            "anchor": {
+              "quote": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液-フローリングケア剤-床用メンテナンス液-無垢材対応-床汚れ除去",
+              "source_url": "https://www.amazon.co.jp/dp/B0F13ZY862"
+            },
+            "asin": "B0F13ZY862",
+            "reason": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液-フローリングケア剤-床用メンテナンス液-無垢材対応-床汚れ除去"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 21,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "floor-cleaning-detergents"
+}
