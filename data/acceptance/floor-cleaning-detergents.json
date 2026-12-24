@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "365816ac7e9cd31002f609fa8b04cecac493e79d24d7df506d2f0b977f77c3bb",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20333,
+    "member_binding_revision": 4,
+    "output_tokens": 1213,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 284,
+    "reused_product_qa": true,
+    "session_id": "01a2a850-f233-7761-bd06-11e2ec578156",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "11b88cf4aa4bdd9abc8835d04b8136509813b1feefd62a9dd7053eab13b48590",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 2479"
+          }
+        ],
+        "reason": "掲載情報の「リンレイ オール床クリーナー 500ml」「ワックスはくり剤としても使える住居用洗剤です」から、床用クリーナーとして紹介できる。レビュー数2479件が「人気・定番」の切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 1938"
+          }
+        ],
+        "reason": "掲載情報に「99.9洗浄スプレー 350ml」とあり、用途にも「フローリング等の床掃除」と明記されている。レビュー数1938件が「人気・定番」の切り口を支える。洗浄性能や肌への安全性を宣伝文句から断定する必要はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_spray",
+            "quote": "1㎡あたり約6回噴射"
+          }
+        ],
+        "reason": "掲載情報の「リンレイ つやピカフローリングクリーナー 400mL」と「1㎡あたり約6回噴射」から、フローリングに噴射して使う商品として識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_spray",
+            "quote": "マジックリン フローリング つや出しスプレー 本体 400ｍｌ"
+          }
+        ],
+        "reason": "掲載情報の「マジックリン フローリング つや出しスプレー 本体 400ｍｌ」から、フローリング用スプレーとして識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "solid_wood",
+            "quote": "無垢フローリングOK"
+          }
+        ],
+        "reason": "掲載情報に「床にスプレーして拭き上げるだけ」「無垢フローリングOK」とあり、無垢床への対応が明記された床用スプレーとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "solid_wood",
+            "quote": "Bona ロボット掃除機用-フロアケア液-1L-ロボット用床クリーニング液-フローリングケア剤-床用メンテナンス液-無垢材対応-床汚れ除去"
+          }
+        ],
+        "reason": "掲載情報の「ロボット掃除機用-フロアケア液」と「無垢材対応」から、p5とは用途の異なる床用洗浄液として紹介できる。タイトルの「1L」と本文の「1.1L」は一致しないため、容量は未確認として扱う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも床掃除用の洗剤・クリーナーとして識別でき、割り当てられた紹介切り口に適合する。p1とp3は商品名と用途が異なり、p5はスプレー式、p6はロボット掃除機用の濃縮液として区別できる。掲載情報には各商品を簡潔に紹介できる事実がある。p6の容量表記には不一致があるため、記事で容量を断定しないこと。記事は未提出のため、記事本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
