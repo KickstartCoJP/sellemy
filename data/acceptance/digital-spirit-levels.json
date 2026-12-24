@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4674eda7138ac2b8eaf74e4319330b4673789c212dca81908ba56434f5d1abeb",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21018,
+    "member_binding_revision": 4,
+    "output_tokens": 1145,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 272,
+    "reused_product_qa": true,
+    "session_id": "01a2a8b0-3219-7c50-a68e-d5ed75b4a9cd",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b3c73eaa2bcd79c625df17b83125a3781ef8be1e5216b6148c24d0119da16e2a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料はFieldNewのデジタル角度計と明記し、絶対・相対測定、マグネット付き底面、V溝を記載している。水平・角度確認の用途に沿って紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはHuepar AG01を気泡管付きデジタル角度計と識別し、掲載資料は気泡管とデジタル表示を記載している。p4のAG03とは型番が異なり、p4の資料には2軸測定が記載されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "audible_angle_alert",
+            "quote": "設定した角度に近づいたことや目標角度に達したことを音で確認できる"
+          }
+        ],
+        "reason": "掲載資料はPREXISOのデジタル水平器・角度計と明記し、設定角度への接近や到達を音で知らせるブザー機能を記載している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "audible_angle_alert",
+            "quote": "単軸測定モードで、アラーム角度と、角度範囲を設定可能で、目の届かない場所、狭い場所で測定する場合、ブザー音の提示で、角度を確認できます"
+          }
+        ],
+        "reason": "掲載タイトルはHuepar AG03と識別し、掲載資料は単軸・2軸測定に加え、設定した角度をブザー音で知らせる機能を記載している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "body_length",
+            "quote": "ブルーレベル Jr. 2 デジタル180㎜ 防塵防水 マグネット付 75321"
+          }
+        ],
+        "reason": "掲載タイトルはシンワ測定のブルーレベル Jr. 2 デジタル180㎜、型番75321と識別している。p6とは系列名・型番・本体長が異なり、本体長を見て選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "body_length",
+            "quote": "ブルーレベル Pro2 450mm 防塵防水 マグネット付 75317"
+          }
+        ],
+        "reason": "掲載タイトルはシンワ測定のブルーレベル Pro2 450mm、型番75317と識別している。p5とは系列名・型番・本体長が異なり、本体長を見て選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもデジタル水平器・角度計として企画に適合し、割り当てられた紹介切り口に沿って個別に紹介できる。示された資料に、同一本体の色・販売形態違いと認める根拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
