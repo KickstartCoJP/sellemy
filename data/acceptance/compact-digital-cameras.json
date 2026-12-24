@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "458f288ca819b5ea994fd9865216919ec90b51bdc764dc2291fc2f7dd22364d2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20261,
+    "member_binding_revision": 4,
+    "output_tokens": 1006,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 216,
+    "reused_product_qa": true,
+    "session_id": "01a2aa2b-1c56-72f2-bb9d-4693090b26b1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a9d7b60a467bf017bdf0c9e85cac248272d89c8492577a5b75fa86af52c3b8d2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでKODAK PIXPRO FZ55-BKと識別できる。光学5倍ズームと2.7インチ画面の記載があり、定番の選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルと本文でLecranのデジタルカメラと識別できる。オートフォーカスや2.4インチ画面など、個別に紹介できる情報がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "movable_screen",
+            "quote": "KODAK PIXPRO C1-撮影を再発明する回転スクリーン。"
+          }
+        ],
+        "reason": "掲載タイトルでKODAK PIXPRO C1と識別できる。掲載本文に回転スクリーンの記載があり、画面を動かして構図を確認する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "movable_screen",
+            "quote": "✅180度チルト式3.0型 184万ドットタッチパネルセンサー"
+          }
+        ],
+        "reason": "掲載タイトルでパナソニック LUMIX DC-TZ99-Kと識別できる。180度チルト式画面と自分撮り機能の記載があり、担当する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "optical_zoom",
+            "quote": "Canon コンパクトデジタルカメラ IXY 650 ブラック 光学12倍ズーム/Wi-Fi対応 IXY650BK"
+          }
+        ],
+        "reason": "掲載タイトルでCanon IXY 650と識別できる。光学12倍ズームの記載があり、ズーム倍率で選ぶ切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "optical_zoom",
+            "quote": "Canon コンパクトデジタルカメラ PowerShot SX740 HS シルバー 光学40倍ズーム/4K動画/Wi-Fi対応 PSSX740HSSL"
+          }
+        ],
+        "reason": "掲載タイトルでCanon PowerShot SX740 HSと識別できる。光学40倍ズームの記載があり、ズーム倍率で選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された商品名と確認済みの掲載情報から、6点はいずれもコンパクトデジタルカメラとして識別でき、各紹介切り口に適合する。p5のIXY 650とp6のPowerShot SX740 HSは異なる機種で、光学ズームの記載もそれぞれ12倍と40倍である。記事本文は未提出のため、本文に関する判定項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
