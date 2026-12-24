@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "725db4d06ea0e397b115d6ec0ce1733a952e7409adde681335d7f6ba87266818",
+  "generated_at": "2026-12-24T08:32:51.476074+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9b35d5ccf5e81388d052940d2d7d9455c171a76f6968e0c8f64e566e1f1f8927",
+  "member_binding_revision": 203,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6cafe5857fe833b93854d0349b6083c64334d196d96d69917575e36014e7a0fc",
+  "public_asset": {
+    "bytes": 140258,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9b35d5ccf5e81388d052940d2d7d9455c171a76f6968e0c8f64e566e1f1f8927",
+    "public_sha256": "468f8f451a561632516b77ab3d914518bc871e81a4ef4089f0f09abd424c60c8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 58.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T14-50-12-01a2a699-916a-7613-9c4b-d9e2dcebb9fc.jsonl",
+      "used_percent": 42.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 58.0,
+    "roll": 48,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T08:32:51.477596+00:00",
+  "summary": "鏡の前で綿棒を使い、目元のメイクを細かく整える場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a699-916a-7613-9c4b-d9e2dcebb9fc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 122198,
+    "input_tokens": 128064,
+    "output_tokens": 688,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 128752,
+    "uncached_input_tokens": 5866
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity touch-up editorial",
+  "visual_qa": {
+    "image_sha256": "9b35d5ccf5e81388d052940d2d7d9455c171a76f6968e0c8f64e566e1f1f8927",
+    "model": "gpt-6-sol",
+    "reason": "目元に綿棒を当ててメイクを修正する場面で、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
