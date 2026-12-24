@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0a926ab3a76bfe3a8ee60df37bf1a2a7a45141ae810da622cdce25fd94107f4e",
+  "generated_at": "2026-12-24T10:48:11.087413+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "bbd41fb2335cc7ce23024f793de79ec348c59b0a12f6a393666e02dcd0c30a44",
+  "member_binding_revision": 204,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "995510f7dcc8ac8f4b22db674e27ce8a0a5a504be1e406114067e58d359fd2ef",
+  "public_asset": {
+    "bytes": 211818,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "bbd41fb2335cc7ce23024f793de79ec348c59b0a12f6a393666e02dcd0c30a44",
+    "public_sha256": "b0464cc3fd66ad7f57b5ca0b846d679291851e6b73929319e50f59167d8c2fe4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 57.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T18-31-39-01a2a764-51c2-7cf3-a709-73f8737c00c3.jsonl",
+      "used_percent": 43.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 57.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T10:48:11.089472+00:00",
+  "summary": "リビングで収納スツールの座面を開け、ブランケットをしまう場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a764-51c2-7cf3-a709-73f8737c00c3",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82939,
+    "input_tokens": 89137,
+    "output_tokens": 774,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 89911,
+    "uncached_input_tokens": 6198
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "bbd41fb2335cc7ce23024f793de79ec348c59b0a12f6a393666e02dcd0c30a44",
+    "model": "gpt-6-sol",
+    "reason": "女性が収納スツールのふたを開け、中にブランケットをしまっている。手足や家具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
