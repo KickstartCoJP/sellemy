@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b5ecd877a488b7f0d9477e8139610c896d9e0c2dc2aba23d50d76e49b4ca5cb9",
+  "generated_at": "2026-12-24T23:17:59.892386+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5adfebfd05f516f66688e654a379610fb8273ce6c902029c8812df218d8a2d92",
+  "member_binding_revision": 206,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c5d10d921d77403a886fd1f99d858d77b6004a2fea596b8d077a48e4857521bd",
+  "public_asset": {
+    "bytes": 92346,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5adfebfd05f516f66688e654a379610fb8273ce6c902029c8812df218d8a2d92",
+    "public_sha256": "e1d1bc47ee6079235b1af8dafce185cc35c1ffc7da01b6887a5e70decf49ee5b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 53.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T05-34-02-01a2a9c2-bfce-7342-8295-38530f8fffab.jsonl",
+      "used_percent": 47.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 53.0,
+    "roll": 16,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T23:17:59.893937+00:00",
+  "summary": "家庭でインスタントカメラから出る写真を受け取る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a9c2-bfce-7342-8295-38530f8fffab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 113057,
+    "input_tokens": 117344,
+    "output_tokens": 779,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 118123,
+    "uncached_input_tokens": 4287
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "candid home moment",
+  "visual_qa": {
+    "image_sha256": "5adfebfd05f516f66688e654a379610fb8273ce6c902029c8812df218d8a2d92",
+    "model": "gpt-6-sol",
+    "reason": "家族がインスタントカメラから出た写真を見ており、手や指、カメラの形状に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

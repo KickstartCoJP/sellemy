@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b5ecd877a488b7f0d9477e8139610c896d9e0c2dc2aba23d50d76e49b4ca5cb9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21509,
+    "member_binding_revision": 4,
+    "output_tokens": 1180,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 241,
+    "reused_product_qa": true,
+    "session_id": "01a2aa46-1720-7a42-bafe-136a169bd0e6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c5d10d921d77403a886fd1f99d858d77b6004a2fea596b8d077a48e4857521bd",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "KODAK Mini Shot 2 Retro インスタントカメラ (5×7.6cm) 4PASS 38枚入り イエロー"
+          }
+        ],
+        "reason": "販売ページは「KODAK Mini Shot 2 Retro インスタントカメラ」と明記し、撮影後に写真を選んでプリントできると記載する。レビュー数5094件も提示されており、「人気・定番」で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "FUJIFILM インスタントカメラ チェキ instax mini8プラス 接写レンズ・純正ハンドストラップ付き バニラ INS MINI 8P VANILLA"
+          }
+        ],
+        "reason": "販売ページは「チェキ instax mini8プラス」と明記し、使用フィルムと撮影機能を記載する。レビュー数1380件も提示されており、「人気・定番」で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "smartphone_print",
+            "quote": "スマートフォンの写真をBluetooth接続でプリントできるスマホプリンタ機能"
+          }
+        ],
+        "reason": "販売ページはinstax mini LiPlayをカメラ兼スマホプリンターとして識別し、スマートフォンの写真をBluetooth接続でプリントできると明記する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "smartphone_print",
+            "quote": "チェキ Evo ハイブリッドインスタントカメラ(インスタントカメラ/スマホプリンター/デジタルカメラ) instax mini Evo"
+          }
+        ],
+        "reason": "販売ページはinstax mini Evoをハイブリッドインスタントカメラ兼スマホプリンターと明記する。p3とは異なる製品名で識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kids_thermal_print",
+            "quote": "インク不要の感熱紙を採用し、ボタン一つで白黒写真がすぐに出てきます。"
+          }
+        ],
+        "reason": "Aasonidaの子ども用プリントカメラとして掲載され、感熱紙で白黒写真を出すと明記されている。型番がないことだけを理由に不適合や重複とは判断できない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "kids_thermal_print",
+            "quote": "付属品：プリントカメラ本体*1、USB充電ケーブル*1、感熱紙ロール*6"
+          }
+        ],
+        "reason": "orantronxの子ども用プリントカメラとして掲載され、感熱紙ロールの付属が明記されている。p5とはブランドと掲載内容が異なり、同一商品と示す根拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された販売ページの掲載文言から、6件はいずれも撮影して写真を出せるカメラとして識別でき、割り当てられた紹介切り口に適合する。p2はinstax mini8+、p3はinstax mini LiPlay、p4はinstax mini Evoとして区別される。p5とp6にも同一商品と判断する積極的根拠はない。記事本文がないため、文章に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
