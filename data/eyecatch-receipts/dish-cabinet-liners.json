@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7d182031a67c03b80a8e6222748940a7c2e7fe589d7f76dfdd93b70dd02bdb2a",
+  "generated_at": "2026-12-24T06:48:59.085073+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c1dea095f96dfc4ed1d322b76f40102e9f7c72a9f5cf2e8167a429548739977f",
+  "member_binding_revision": 203,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0682f472a4e0a650df9f5669a1e8a9e97c95a192311a129e3045f5b7e5ab59cc",
+  "public_asset": {
+    "bytes": 130376,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c1dea095f96dfc4ed1d322b76f40102e9f7c72a9f5cf2e8167a429548739977f",
+    "public_sha256": "a3b9cb96ec7a747b56a12d867aa6657e4f5b89627b966b2a2eda4e0e304c4709",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 59.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T14-50-12-01a2a699-916a-7613-9c4b-d9e2dcebb9fc.jsonl",
+      "used_percent": 41.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 59.0,
+    "roll": 93,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T06:48:59.087062+00:00",
+  "summary": "食器棚の棚板にシートを敷く場面を描いた。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a699-916a-7613-9c4b-d9e2dcebb9fc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 86268,
+    "input_tokens": 92243,
+    "output_tokens": 690,
+    "reasoning_output_tokens": 31,
+    "total_tokens": 92933,
+    "uncached_input_tokens": 5975
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "c1dea095f96dfc4ed1d322b76f40102e9f7c72a9f5cf2e8167a429548739977f",
+    "model": "gpt-6-sol",
+    "reason": "食器棚の棚板にシートを敷いている様子が明瞭で、手や食器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

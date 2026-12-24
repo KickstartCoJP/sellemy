@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7d182031a67c03b80a8e6222748940a7c2e7fe589d7f76dfdd93b70dd02bdb2a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20775,
+    "member_binding_revision": 4,
+    "output_tokens": 1082,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 185,
+    "reused_product_qa": true,
+    "session_id": "01a2a6bf-433d-7b52-a0c4-9d89b4620f80",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0682f472a4e0a650df9f5669a1e8a9e97c95a192311a129e3045f5b7e5ab59cc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「Hersvin 食器棚シート 44.5*500cm」とあり、食器棚向けのシートとして識別できる。評価4.3、レビュー15418件の観測値があり、人気・定番の紹介枠に置ける。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載文に「食器棚シート 収納シート透明 EVA製」「(透明,44.5x600cm)」とあり、ブランド欄はwohomuke。評価4.3、レビュー7045件の観測値があり、人気・定番の紹介枠に置ける。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cuttable_30cm",
+            "quote": "裁断可能 EVA製 保護マット 滑り止め 防湿 防油 食器棚／引き出し／キッチンに適用 家具保護 (30*300cm/ホワイト)"
+          }
+        ],
+        "reason": "MooiFunの食器棚シート。掲載タイトルの幅30cm・裁断可能という記載が、指定された紹介切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cuttable_30cm",
+            "quote": "食器棚シート 30x610cm キッチン 保護シート 透明 EVA製 滑り止め 自由にカット可能・接着剤不要"
+          }
+        ],
+        "reason": "BELICOOの食器棚シート。掲載タイトルの幅30cm・カット可能という記載が、指定された紹介切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lace_or_cotton",
+            "quote": "東和産業 食器棚シート フリル付き レースシート ブロッサム 33×250cm"
+          }
+        ],
+        "reason": "東和産業のフリル付きレースシート「ブロッサム」。掲載文に材質はEVA樹脂とあり、レースの見た目で選ぶ紹介枠に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lace_or_cotton",
+            "quote": "材質 表面:綿、裏面:メタクリルブタジエンゴム"
+          }
+        ],
+        "reason": "東和産業の「CW食器棚クロス」。掲載文に表面は綿、裏面はメタクリルブタジエンゴムとあり、素材で選ぶ紹介枠に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも食器棚に敷くシートで、指定された各紹介切り口に適合する。p5とp6は同じブランドだが、p5は「フリル付き レースシート ブロッサム」で材質がEVA樹脂、p6は「CW食器棚クロス」で表面が綿・裏面がメタクリルブタジエンゴムと記載され、色やサイズだけの違いを示す証拠はない。各商品の掲載情報は、具体的な性能を付け足さずに個別紹介するための根拠として足りる。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
