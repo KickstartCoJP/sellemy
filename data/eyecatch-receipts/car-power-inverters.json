@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "236a874bcd3f03ff1801b9b5b6444a0789b137be252d863b7bbc3eb9df7b49c6",
+  "generated_at": "2026-12-24T18:08:57.016994+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6d86fb9086d33862d9808a9abb3f65ed9a437ebb051844e315f353e6afbe632c",
+  "member_binding_revision": 205,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "418129b87dbd38b4fe8ecb9674d47e3567be47d961390ebcb1aad98d499ecbff",
+  "public_asset": {
+    "bytes": 208530,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6d86fb9086d33862d9808a9abb3f65ed9a437ebb051844e315f353e6afbe632c",
+    "public_sha256": "72d7c0890eda74b14f53104f3392c876f82fccf0b11e30c376606f024951d78f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 55.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T23-00-47-01a2a85a-b624-78d2-95c4-749d926b3650.jsonl",
+      "used_percent": 45.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 55.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T18:08:57.019481+00:00",
+  "summary": "車内で接続前のインバーターと家電の電源を確認する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a85a-b624-78d2-95c4-749d926b3650",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 141143,
+    "input_tokens": 147546,
+    "output_tokens": 893,
+    "reasoning_output_tokens": 63,
+    "total_tokens": 148439,
+    "uncached_input_tokens": 6403
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "parked-car preparation editorial",
+  "visual_qa": {
+    "image_sha256": "6d86fb9086d33862d9808a9abb3f65ed9a437ebb051844e315f353e6afbe632c",
+    "model": "gpt-6-sol",
+    "reason": "車内でインバーターを手に持つ場面で、見えている手指や機器の形状に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
