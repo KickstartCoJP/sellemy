@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8f51c8511b49f3dc90f5d43b5bdf1d7f18a1d2dcd27b805a61b9362b1647eca0",
+  "generated_at": "2026-12-24T07:33:09.159316+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d872fd99930973606a6881809a594ccf52988dd51f0eddac187b00d25fb765b3",
+  "member_binding_revision": 203,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1028fd98df205338f6bb870089030518195cd1c4ec00117e067a390361386254",
+  "public_asset": {
+    "bytes": 128848,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d872fd99930973606a6881809a594ccf52988dd51f0eddac187b00d25fb765b3",
+    "public_sha256": "ed7ed2c364eea1dd2f21a7f72875dc2f3d16ea122403e5e7c01c1862b3f1aae0",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 58.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/24/rollout-2026-12-24T14-50-12-01a2a699-916a-7613-9c4b-d9e2dcebb9fc.jsonl",
+      "used_percent": 42.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 58.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-24T07:33:09.160624+00:00",
+  "summary": "家庭のキッチンで丸いケーキ型に生地を流し入れる場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2a699-916a-7613-9c4b-d9e2dcebb9fc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 104280,
+    "input_tokens": 110212,
+    "output_tokens": 683,
+    "reasoning_output_tokens": 29,
+    "total_tokens": 110895,
+    "uncached_input_tokens": 5932
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home baking editorial",
+  "visual_qa": {
+    "image_sha256": "d872fd99930973606a6881809a594ccf52988dd51f0eddac187b00d25fb765b3",
+    "model": "gpt-6-sol",
+    "reason": "生地を丸いケーキ型に流し込む場面で、記事のテーマに合っている。明らかな手指の異常や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
