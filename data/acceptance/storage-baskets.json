@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d17c56a64fb5d65d3fafea3852dac4965a5fbc88fca3e6bda4947218bcac6f3e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19825,
+    "member_binding_revision": 4,
+    "output_tokens": 1165,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 375,
+    "reused_product_qa": true,
+    "session_id": "01a2a80d-06b3-76b3-84e0-1455752b74ca",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c892932aba400d098b644536f8526b90c54e16d92fb0eeba2720deb719cecccb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報に「6個セットの布製収納キューブボックス」「折りたたみ式」とあり、収納用品として紹介できる。レビュー件数118687件も提供データにある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載タイトルに「山善」「どこでも収納ボックス」「YTCF-3P(BK)」とあり、p1とは別の商品として識別できる。レビュー件数5482件も提供データにある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "woven_materials",
+            "quote": "TeoKJ 収納バスケット (2セット) 専用デザイン 収納カゴ コットン コットンロープ 積み重ね 編み込み"
+          }
+        ],
+        "reason": "Amazon掲載タイトルでTeoKJのコットンロープ製収納バスケットと識別でき、編み素材の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "woven_materials",
+            "quote": "無印良品 重なるラタン長方形ボックス・小 (V)約幅26×奥行18×高さ12cm 47381238"
+          }
+        ],
+        "reason": "Amazon掲載タイトルに「無印良品 重なるラタン長方形ボックス・小」「47381238」とあり、p3とは素材・商品系列が異なる収納用品として識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shelf_storage",
+            "quote": "適合商品:CBボックス"
+          }
+        ],
+        "reason": "Amazon掲載タイトルの「カラーバスケット 深型」「CBK-38D」と、商品説明の「適合商品:CBボックス」が切り口を支える。タイトルとブランド欄の表記は一致しないため、記事でブランドを断定する際は注意が必要。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shelf_storage",
+            "quote": "アストロ 収納ボックス 不織布製 2個セット カラーボックスにぴったり ベージュ×ブラウン"
+          }
+        ],
+        "reason": "Amazon掲載タイトルに「アストロ 収納ボックス」「606-69」「カラーボックスにぴったり」とあり、p5とは別の商品として識別でき、棚収納の切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は収納かご・収納ボックスとして企画に適合し、掲載タイトルと取得済みの商品情報から互いに異なる商品として識別できる。各商品を割り当てられた切り口で紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
