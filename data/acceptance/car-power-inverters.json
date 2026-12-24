@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "236a874bcd3f03ff1801b9b5b6444a0789b137be252d863b7bbc3eb9df7b49c6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22899,
+    "member_binding_revision": 4,
+    "output_tokens": 1194,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 160,
+    "reused_product_qa": true,
+    "session_id": "01a2a92c-9cc0-7b51-8d3e-dba7f90d6e79",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "418129b87dbd38b4fe8ecb9674d47e3567be47d961390ebcb1aad98d499ecbff",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "BESTEK 正弦波 インバーター シガーソケット コンセント 300W DC12VをAC100Vに変換 2ポート搭載：USB-C PD 30W USB-A QC 18W ACコンセント2口 車載用インバーター カーインバーター 12V車専用 MRZ3010HU-PD"
+          }
+        ],
+        "reason": "掲載情報はBESTEK MRZ3010HU-PDを正弦波の車載用インバーターとして識別し、評価4.4・レビュー3206件の観測値も「人気・定番」の紹介を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "BESTEK インバーター 300W 修正正弦波 DC12VをAC100Vに変換 シガーソケット 接続 USB-C PD30W 急速充電 ノートPC・家電対応 車中泊・災害停電対策 6つ保護機能 車載用インバーター MRI3010HU"
+          }
+        ],
+        "reason": "掲載情報はBESTEK MRI3010HUを修正正弦波の車載用インバーターとして識別し、評価4.0・レビュー1309件の観測値も「人気・定番」の紹介を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rated_120w",
+            "quote": "定格120Wのパワー供給で最大9口の同時給電ができる。"
+          }
+        ],
+        "reason": "f-innovationの車載用インバーターとして識別でき、掲載情報が定格120Wを明示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rated_120w",
+            "quote": "瞬間最大出力:300W(0.1秒以内) 最大出力:150W 定格出力:120W"
+          }
+        ],
+        "reason": "セルスター PI-150/12Vとして識別でき、掲載情報が定格出力120Wを明示している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_connected_higher_output",
+            "quote": "定格出力：600W ピークパワー：1200W"
+          },
+          {
+            "axis_id": "battery_connected_higher_output",
+            "quote": "電源ケーブルで12Vバッテリーをインバーターに接続するだけで、AC100Vの出力電力を使用できます。"
+          }
+        ],
+        "reason": "ROARBATTの12Vインバーターとして識別でき、掲載情報が定格600Wとバッテリー接続方法を示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_connected_higher_output",
+            "quote": "LiTime 12V 2000W 純正弦波インバーター 4000W瞬間出力 50/60Hz切替 モニター付き 車中泊 キャンプ オフグリッド"
+          },
+          {
+            "axis_id": "battery_connected_higher_output",
+            "quote": "バッテリーと接続用ケーブル×2、アースケーブル×1"
+          }
+        ],
+        "reason": "LiTimeの12V 2000Wインバーター本体として識別できる。掲載情報は4000Wを瞬間出力として区別し、バッテリー接続用ケーブルの付属も示している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも車載用インバーターで、各紹介切り口に適合する。p1とp2は同一ブランドの300W製品だが、型番と出力波形が異なり、色や包装だけの重複を示す根拠はない。各商品の識別と紹介に必要な情報がある。記事は未提出のため、記事固有の項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
