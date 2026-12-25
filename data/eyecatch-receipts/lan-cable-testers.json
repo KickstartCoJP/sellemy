@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6cb988ba2c3c01981b353ee233ec8b44c5a72fa3cafcde7f07cc2131fa04a801",
+  "generated_at": "2026-12-25T18:01:33.453892+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c8b0c49f36631c31b74d4cef7726f75af13ebda3b9fb585d8d9a436936e7431e",
+  "member_binding_revision": 213,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d1cd6598432fd8b27435f7268959765e6a9961ab5b4e6dff33887715005c331c",
+  "public_asset": {
+    "bytes": 79428,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c8b0c49f36631c31b74d4cef7726f75af13ebda3b9fb585d8d9a436936e7431e",
+    "public_sha256": "56fcb474109aba36e0ff077020dc44079d910e802a5d2aec880ecfaa2b5abe5c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 46.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T02-32-54-01a2ae43-44bf-7a60-9ff5-7161ceeb0335.jsonl",
+      "used_percent": 54.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 46.0,
+    "roll": 29,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T18:01:33.455279+00:00",
+  "summary": "自宅の作業机でLANケーブルをテスターに接続する場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2ae43-44bf-7a60-9ff5-7161ceeb0335",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 57486,
+    "input_tokens": 61760,
+    "output_tokens": 756,
+    "reasoning_output_tokens": 42,
+    "total_tokens": 62516,
+    "uncached_input_tokens": 4274
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_workspace",
+  "visual_qa": {
+    "image_sha256": "c8b0c49f36631c31b74d4cef7726f75af13ebda3b9fb585d8d9a436936e7431e",
+    "model": "gpt-6-sol",
+    "reason": "手でLANケーブルをテスターの端子に差し込む場面が写っており、手指や機器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
