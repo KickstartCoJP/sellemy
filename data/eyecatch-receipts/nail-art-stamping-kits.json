@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "65e44a1274c0277ea4f2b02db0267b51e0444738fb55dad28e317da7963bc3be",
+  "generated_at": "2026-12-25T23:32:28.471315+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cb0f2a30b342f55944148d7f60dda5f70feb267d8673d4c145804c90d3680009",
+  "member_binding_revision": 215,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "71bf9f06e7a85f9588601c97d61551132bbc2f712fc4edab5e1af3edded01f2b",
+  "public_asset": {
+    "bytes": 95978,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "cb0f2a30b342f55944148d7f60dda5f70feb267d8673d4c145804c90d3680009",
+    "public_sha256": "a80a9749d4ad4b7c4e64a51d5b314a7aaddf77d1c02717acc1ca70ea4c83367c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 44.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T07-30-37-01a2af53-d75c-7413-95b3-fbaf67522f2b.jsonl",
+      "used_percent": 56.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 44.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T23:32:28.472501+00:00",
+  "summary": "ネイル用プレートに透明スタンパーを当てる場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2af53-d75c-7413-95b3-fbaf67522f2b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82916,
+    "input_tokens": 89132,
+    "output_tokens": 723,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 89855,
+    "uncached_input_tokens": 6216
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty vanity editorial",
+  "visual_qa": {
+    "image_sha256": "cb0f2a30b342f55944148d7f60dda5f70feb267d8673d4c145804c90d3680009",
+    "model": "gpt-6-sol",
+    "reason": "ネイルスタンプを使う手元と関連する道具が写っており、明らかな指の欠損や余分な指、形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
