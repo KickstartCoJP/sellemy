@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "96c95266a24363a8c5ef91c8a3ee0cc72399385a0aded3e29bbd989d3c1b3722",
+  "generated_at": "2026-12-25T02:05:53.095936+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a130cba847f5cf98ce83fcbf5082c1ba0847f6f56ce96e28c52e8b87f26197f9",
+  "member_binding_revision": 206,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "22a3ce77c12db1610b08503ef78844caefa324d596b910f5149f5b11f7138b9f",
+  "public_asset": {
+    "bytes": 88100,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a130cba847f5cf98ce83fcbf5082c1ba0847f6f56ce96e28c52e8b87f26197f9",
+    "public_sha256": "35f6d4ae4b42a812d8f3a7f21b4703ad16ae56567ed6ee4d60ac83a4b62343b4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 53.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T05-34-02-01a2a9c2-bfce-7342-8295-38530f8fffab.jsonl",
+      "used_percent": 47.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 53.0,
+    "roll": 52,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T02:05:53.098019+00:00",
+  "summary": "デスクでDisplayPort端子をモニターの接続口に合わせる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2a9c2-bfce-7342-8295-38530f8fffab",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 151816,
+    "input_tokens": 156058,
+    "output_tokens": 799,
+    "reasoning_output_tokens": 29,
+    "total_tokens": 156857,
+    "uncached_input_tokens": 4242
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial connection detail",
+  "visual_qa": {
+    "image_sha256": "a130cba847f5cf98ce83fcbf5082c1ba0847f6f56ce96e28c52e8b87f26197f9",
+    "model": "gpt-6-sol",
+    "reason": "モニター背面の端子にケーブルを接続しようとする場面で、手指や機器に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
