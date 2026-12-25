@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "44737edac6b987f2861d649058a7213eb55d343b686998c4080497ba07902c6a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19976,
+    "member_binding_revision": 4,
+    "output_tokens": 1300,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 290,
+    "reused_product_qa": true,
+    "session_id": "01a2ad3f-0a83-7c90-9166-4ceb8c710746",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6884cd1afbb9b742691019b1ffa54d595e5c1d27548e54f042902a3aeed1578f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの掲載情報に「ナイロン 補修 シート」「CP90」「シール タイプ」とあり、衣類の補修用品として識別できる。レビュー数2166件も提示されており、「人気・定番」グループで紹介可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「ダウンウェアの補修パッチ&シート」「CP228」と本文の「4種サイズ計5枚入り」から、p1とは異なる衣類補修用品と分かる。レビュー数1165件も提示されており、「人気・定番」グループで紹介可能。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "iron_on_fabric",
+            "quote": "KAWAGUCHI 補修布 普通地~厚地用 アイロン接着 幅6×長さ30cm 黒 93-005"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「普通地~厚地用 アイロン接着」「93-005」とあり、布地をアイロンで補修するグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "iron_on_fabric",
+            "quote": "コモライフ のび～る 衣類の補修シート 2枚入 服 伸びる 補修 布 伸縮性 黒 アイロン接着 洗濯OK 日本製"
+          }
+        ],
+        "reason": "確認済みの掲載情報に「ストレッチ素材なので、ジャージや体操服など伸縮性のある衣類の補修に適しています」と「アイロン接着」とあり、p3とは別の商品として担当グループで紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adhesive_nylon",
+            "quote": "KAWAGUCHI ナイロン用 補修シート シールタイプ 2枚セット 幅70mm×長さ300mm 透明 93-048"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「ナイロン用 補修シート シールタイプ」「93-048」とあり、ナイロン衣類に貼る補修シートのグループに合う。アイロン接着用のp3とは別の商品。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adhesive_nylon",
+            "quote": "ナイロン補修シート 幅7.62cm×長さ200cm テント バイクシート ダウンジャケット 布破れ 補修テープ 強力 粘着 ナイロン 防水テープ（ブラック）"
+          }
+        ],
+        "reason": "確認済みの掲載情報に「ナイロン補修シート」と「ダウンジャケット」「ナイロン製衣類」があり、担当グループと衣類補修の題材に合う。防水性や粘着性能の宣伝文句は推薦の根拠として採用しない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも衣類の補修に関係し、各掲載情報から商品と担当グループへの適合を確認できる。p1とp2は同一ブランドだが、CP90のナイロン補修シートとCP228のダウンウェア用パッチで商品系列と構成が異なる。p3とp5も、93-005のアイロン接着用補修布と93-048のナイロン用シールで用途と接着方式が異なる。残る商品にも重複を示す肯定的な証拠はない。各商品を個別に紹介できるだけの事実がある。記事は未提出のため記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
