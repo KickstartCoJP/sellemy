@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5173edfcddfb7f6a80df0e384ea6409eebe30d48191e193906bc8fc963d10516",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20691,
+    "member_binding_revision": 4,
+    "output_tokens": 1173,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 334,
+    "reused_product_qa": true,
+    "session_id": "01a2adbf-1156-7832-b887-59156507bf6b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d050f83ab045c46087a4c3193c272fc06c5222cbd84013f3f164e920e07cb14a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "BABLO POMADEの手動洗顔ブラシとして識別できる。掲載情報は極細毛のブラシと週1回程度の使用案内を明記しており、商品を具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "大人のカラダ改善計画の洗顔ブラシセットとして識別できる。掲載情報に「洗顔ブラシ、小鼻ブラシ、スタートガイドのセット」とあり、内容を具体的に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "silicone_brush",
+            "quote": "材質 シリコーン アクリロニトリルブタジエンスチレン (ABS)"
+          }
+        ],
+        "reason": "ilsoの毛穴クレンジングマスターとして識別できる。掲載情報の材質欄がシリコーンを明記しており、割り当て先に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "silicone_brush",
+            "quote": "品質表示　本体：シリコーンゴム　ネオジムマグネット"
+          }
+        ],
+        "reason": "山崎実業のtowerフェイシャルブラシ10615として識別できる。掲載情報の品質表示が本体のシリコーンゴムを明記しており、割り当て先に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "use_separately",
+            "quote": "洗顔ブラシ、小鼻ブラシ、スタートガイドのセットになります"
+          }
+        ],
+        "reason": "大人のカラダ改善計画の男性向け洗顔ブラシセットとして識別できる。掲載情報に洗顔ブラシと小鼻ブラシのセットとあり、部位による使い分けを紹介できる。p2との同一商品性を示す積極的な根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "use_separately",
+            "quote": "シリコン面でマッサージしながらクレンジングし、約15万本の濃密毛の面で洗顔料を泡立てながら洗顔します。"
+          }
+        ],
+        "reason": "FrancfrancのビューティーティップIIとして識別できる。掲載情報はシリコン面と濃密毛の面の使い分けを明記しており、割り当て先に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも手動の洗顔ブラシとしてテーマと割り当て先に適合し、各商品の特徴を根拠の範囲で紹介できる。p2とp5は同ブランドのセットだが、掲載情報には使用毛の号数に違いがあり、同一商品の色・包装だけの違いと断定する根拠はない。記事は未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
