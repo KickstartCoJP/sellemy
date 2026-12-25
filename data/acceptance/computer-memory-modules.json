@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5557b15de3ddbf8fe9ece253a693681c7db00f87eb841011a44532ca75d6fb09",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19773,
+    "member_binding_revision": 4,
+    "output_tokens": 1329,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 257,
+    "reused_product_qa": true,
+    "session_id": "01a2ad26-6fa3-7c53-959a-c9736ade615a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f57717ba4de57a69e2dbd7432e9b9f4490b94b87feb0a9ce1f204cc2f98a5ef6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「ノートPC用メモリ」「DDR3L 1600」「8GB×2枚」「SP016GLSTU160N22」から、対象カテゴリと商品を識別できる。レビュー件数も提示されており、人気・定番グループでの発見に使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「Timetec 16GB KIT(2x8GB) ノートPC用メモリ DDR3L / DDR3 1600MHz」から、対象カテゴリと商品構成を識別できる。レビュー件数も提示されており、人気・定番グループでの発見に使える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "laptop_ddr4",
+            "quote": "CFD販売 ノートPC用メモリ DDR4-3200 (PC4-25600) 16GB×1枚 (16GB) 相性保証 260pin シー・エフ・デー販売 CFD Standard D4N3200CS-16G"
+          }
+        ],
+        "reason": "掲載情報の「ノートPC用メモリ DDR4-3200」「16GB×1枚」「D4N3200CS-16G」が、商品識別と指定グループへの適合を裏付ける。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "laptop_ddr4",
+            "quote": "シリコンパワー ノートPC用メモリ DDR4-3200 (PC4-25600) 16GB×2枚 (32GB) 260Pin 1.2V CL22 SP032GBSFU320X22"
+          }
+        ],
+        "reason": "掲載情報の「ノートPC用メモリ DDR4-3200」「16GB×2枚」「SP032GBSFU320X22」が、商品識別と指定グループへの適合を裏付ける。p1とはメモリ規格と型番が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "laptop_ddr4_other",
+            "quote": "[SAMSUNG ORIGINAL] サムスン純正 PC4-19200 DDR4-2400 4GB (512Mx16) 260pin SO-DIMM ノート用メモリ バルク品"
+          }
+        ],
+        "reason": "掲載情報の「DDR4-2400 4GB」「260pin SO-DIMM ノート用メモリ」が、対象カテゴリと指定グループへの適合を裏付ける。製造元の確証を要する追加の主張は、この資料からは行わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "laptop_ddr4_other",
+            "quote": "【メモリ ノートパソコン専用 DDR4】 GIGASTONE 8GBx2枚 (16GB Kit) DDR4 2666MHz (2400MHz または 2133MHz) PC4-21300 (PC4-19200/17000) CL19 1.2V SODIMM 260ピン アンバッファー 非ECC ノートパソコンメモリモジュールアップグレード"
+          }
+        ],
+        "reason": "掲載情報の「ノートパソコン専用 DDR4」「8GBx2枚」「DDR4 2666MHz」「SODIMM 260ピン」が、商品構成と指定グループへの適合を裏付ける。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもノートPC向けメモリとして識別でき、指定された各グループに2件ずつ適合する。p1とp4は同一ブランドだが、掲載情報にDDR3L-1600とDDR4-3200という異なる規格・型番が示されており、同一商品の色や梱包だけの違いを示す根拠はない。各商品について簡潔な紹介に使える事実がある。記事は未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
