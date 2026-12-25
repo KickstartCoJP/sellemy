@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1f56e267c16ad65283c1f1f427913e60f28e5450f0307cca0910351dbccf2b32",
+  "generated_at": "2026-12-25T17:12:51.062067+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "14dcf6d9d876e7711dd34a9a2db5d08e9539ff5b7407d5444b67f3f45622740e",
+  "member_binding_revision": 212,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "09d5552a1fdd5fe36a423db8bdc767116ea75366e696e05ed838f8ef6d82ad53",
+  "public_asset": {
+    "bytes": 150086,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "14dcf6d9d876e7711dd34a9a2db5d08e9539ff5b7407d5444b67f3f45622740e",
+    "public_sha256": "ef2369a11aa6e8e5ebb021bd38085278030f2f13fc229c8dfb66e7d895e9859c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 47.0,
+      "resets_at": 1798322567,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T22-40-26-01a2ad6e-70a5-7621-b895-a4e850904359.jsonl",
+      "used_percent": 53.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 47.0,
+    "roll": 38,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T17:12:51.063609+00:00",
+  "summary": "脚立を使って棚にリネンを収める生活場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2ae2f-f104-7413-940e-a146cf07eacf",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 152571,
+    "input_tokens": 184916,
+    "output_tokens": 1283,
+    "reasoning_output_tokens": 116,
+    "total_tokens": 186199,
+    "uncached_input_tokens": 32345
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "14dcf6d9d876e7711dd34a9a2db5d08e9539ff5b7407d5444b67f3f45622740e",
+    "model": "gpt-6-sol",
+    "reason": "脚立に乗って高い棚を整理する場面で、明らかな人体や脚立の形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
