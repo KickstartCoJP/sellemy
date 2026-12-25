@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ea8ea7e9061cfabcce668d79ab0b05d88dbed2617735d3a22ea8b83db3129557",
+  "generated_at": "2026-12-25T22:29:28.011585+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "63dc31a3ba988250323ff0fafcc37c0180d350cf918f2fe93cd9f4a1e1b79693",
+  "member_binding_revision": 214,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "766f562b083a08982b6ff0f466850733e141c14b2b7bd7823fe83eee11811490",
+  "public_asset": {
+    "bytes": 125792,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "63dc31a3ba988250323ff0fafcc37c0180d350cf918f2fe93cd9f4a1e1b79693",
+    "public_sha256": "8e5e02d24a9054dcd7940af1cda226f3e88bf2bde2bd22d794ff66c6fcd110c5",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 44.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T06-02-38-01a2af03-4935-79f2-9b1a-dcdd97eeff67.jsonl",
+      "used_percent": 56.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 44.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T22:29:28.013135+00:00",
+  "summary": "洗濯機の水栓側と本体側の接続部、ホースの長さを確認する生活場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2af03-4935-79f2-9b1a-dcdd97eeff67",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 167807,
+    "input_tokens": 173955,
+    "output_tokens": 839,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 174794,
+    "uncached_input_tokens": 6148
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home laundry connection scene",
+  "visual_qa": {
+    "image_sha256": "63dc31a3ba988250323ff0fafcc37c0180d350cf918f2fe93cd9f4a1e1b79693",
+    "model": "gpt-6-sol",
+    "reason": "洗濯機用給水ホースと蛇口の接続部が写っており、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

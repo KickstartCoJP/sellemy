@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ea8ea7e9061cfabcce668d79ab0b05d88dbed2617735d3a22ea8b83db3129557",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 20992,
+    "input_tokens": 21213,
+    "member_binding_revision": 4,
+    "output_tokens": 1293,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 448,
+    "reused_product_qa": true,
+    "session_id": "01a2af49-5694-7993-b775-7c4e08b6fa9f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "766f562b083a08982b6ff0f466850733e141c14b2b7bd7823fe83eee11811490",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料でPT17-1-1.5、長さ1.5m、元口付きの自動洗濯機給水ホースと識別できる。設置距離と付属品を手掛かりに紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料でGA-LC002、長さ約1.0m、ビス止め式ジョイントなしの洗濯機用給水ホースと識別できる。付属品と長さを手掛かりに紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fitting_sold_separately",
+            "quote": "※給水ホースのみの製品です。元口は同梱していません。"
+          }
+        ],
+        "reason": "掲載資料とメーカー資料でPT17-1X-1の給水ホースと識別でき、元口が付属しないことも明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fitting_sold_separately",
+            "quote": "【注意】給水ホースのみの製品です。元口は同梱していません。別売りの元口や洗濯機ニップルをご購入ください。"
+          }
+        ],
+        "reason": "掲載資料でPT1700-1-0.8、長さ0.8m、L型接続部を持つ給水ホースと識別できる。元口は付属しない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_0_5m",
+            "quote": "商品長 0.5 メートル"
+          }
+        ],
+        "reason": "掲載資料で長さ0.5mの自動洗濯機給水ホースと識別できる。短い設置距離を検討する読者に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_0_5m",
+            "quote": "●全自動洗濯機用ホースの延長用。"
+          }
+        ],
+        "reason": "掲載資料とメーカー資料でPT17-2-1を既存の給水ホースにつなぐ延長用ホースと識別できる。延長という切り口に適合する。洗濯機へ直接接続できない点は紹介時に明示する必要がある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも洗濯機の給水に関係する識別可能な商品で、提示された3つの紹介切り口に各2商品が適合する。p1とp3は長さと元口の有無、p4はL型の接続部、p6は既存ホースを延長する用途が資料上明確で、同一商品の色・包装違いとする積極的な根拠はない。p6は洗濯機へ直接接続するホースではないため、その用途を明示して紹介する必要がある。記事は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
