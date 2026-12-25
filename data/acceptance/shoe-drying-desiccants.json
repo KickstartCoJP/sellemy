@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "426c13bdde7b2fc05f117fe29c9f821617557735f37e362feeaa8d56b6c6e857",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20311,
+    "member_binding_revision": 4,
+    "output_tokens": 1220,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 183,
+    "reused_product_qa": true,
+    "session_id": "01a2ad74-aca2-7d83-bf02-29f867c31866",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e8bfd6ffab2b1da8ffd433e4c0b45fe2dab4193218e8c86b4304814a75a11b3a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Meister 脱臭 消臭剤 除湿剤 脱臭剤 防湿剤 グローブ シューズ スポーツ用"
+          }
+        ],
+        "reason": "Meisterのグローブ・シューズ用パックとして識別できる。掲載タイトルに靴用とあり、靴にも使う定番候補として紹介できる。出典：https://www.amazon.co.jp/dp/B01BVW3OPS",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CLEVAST 靴 消臭 除湿剤 乾燥剤 消臭剤 湿気取り 車 靴箱 下駄箱 クローゼット 75ｇ*14個"
+          }
+        ],
+        "reason": "CLEVASTの竹炭バッグとして識別できる。掲載タイトルと抜粋に靴での使用が明記され、p1とは異なる商品である。出典：https://www.amazon.co.jp/dp/B09JSCPCXB",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sheet_and_sachets",
+            "quote": "ドライペット 【まとめ買い】備長炭 除湿剤 シートタイプ くつ用 4枚入×2個(4足分) 靴 湿気取り"
+          }
+        ],
+        "reason": "ドライペットのくつ用シート型除湿剤として識別できる。シートを靴に使う切り口に合う。出典：https://www.amazon.co.jp/dp/B00P2AVMRI",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sheet_and_sachets",
+            "quote": "ノンスメルドライ ポイっとシリカ 20g×12包入 乾燥剤 食品 靴 バッグ 鞄 カメラ 脱臭 除湿 活性炭 白元アース"
+          }
+        ],
+        "reason": "ノンスメルドライの小分けされた乾燥剤として識別できる。掲載タイトルに靴と12包入りが明記され、この切り口で紹介できる。出典：https://www.amazon.co.jp/dp/B08V64WV2L",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "reusable_shoe_inserts",
+            "quote": "天日干しで最大2年間くり返し使用できるのでコスパに優れて経済的。"
+          }
+        ],
+        "reason": "ハナマル良品のシューキーパー型竹炭バッグとして識別できる。靴用で、天日干しによる再使用が掲載文に明記されている。効果や使用可能期間は掲載文だけで実証されたものとして扱わない。出典：https://www.amazon.co.jp/dp/B09T5TXNGG",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "reusable_shoe_inserts",
+            "quote": "天日干しによる再生で、6ヶ月間繰り返しご使用できます。"
+          }
+        ],
+        "reason": "激乾の靴用除湿剤として識別できる。掲載文に天日干しによる再使用が明記され、p5とは異なる商品である。出典：https://www.amazon.co.jp/dp/B000FQO81G",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は靴の湿気対策というテーマに適合し、掲載タイトルと抜粋からそれぞれの紹介切り口への適合を確認できる。相互に同一商品と示す根拠はない。個別の商品紹介に使える事実はあるが、掲載文中の効果や安全性に関する宣伝的主張を検証済みの性能として扱ってはならない。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
