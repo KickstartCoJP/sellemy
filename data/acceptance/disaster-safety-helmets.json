@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8c53af381d9a6ae3ada172914609b2e2e651cb61243c6e56b99d34988c02b41e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19806,
+    "member_binding_revision": 4,
+    "output_tokens": 939,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 250,
+    "reused_product_qa": true,
+    "session_id": "01a2ac81-f7e5-7da0-9993-b0c89f65bff2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "068b89c2bf1028a4093ab2dd97c55307aad69a6d9de9121c49aaa4668101c749",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies a LUCINA disaster-preparedness helmet suitable for the topic. It expressly excludes work requiring a certified protective helmet; recommendations must retain that limitation. Its observed rating and review count support placement in the popular group, not a safety or performance claim.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies a 防災ダイレクト disaster helmet and states that it has a size adjuster. It fits the popular group and is identifiable separately from the folding オサメット listing.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foldable_storage",
+            "quote": "TOYO 防災用折りたたみヘルメット ブルーム グレー No.100"
+          }
+        ],
+        "reason": "The verified listing identifies TOYO ブルーム No.100 as a folding disaster helmet with a storage pouch. This directly supports its storage group.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foldable_storage",
+            "quote": "防災ヘルメット オサメット 反射材付き 国家検定合格品 折りたたみ osamet A4サイズ コンパクト収納 あご紐付 防災ダイレクト"
+          }
+        ],
+        "reason": "The verified listing identifies オサメット as a folding disaster helmet and describes compact A4-size storage. Its folding structure distinguishes it from p2's listed helmet.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "liner_equipped",
+            "quote": "スチロールライナー:入り"
+          }
+        ],
+        "reason": "The verified listing identifies TOYO ヴェンティーネオ No.393F as a helmet with a styrofoam liner. The named model and ventilated design distinguish it from the other listed TOYO helmets.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "liner_equipped",
+            "quote": "タイプ:補強リブ付きスチロールライナー入り"
+          }
+        ],
+        "reason": "The verified listing identifies TOYO No.170F as a helmet with a reinforced-rib styrofoam liner. Its model differs from p5's No.393F, and the supplied listings contain no affirmative same-body evidence.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. Six listings identify relevant helmets with distinct names, models, or structures. Each fits its assigned discovery group and has enough verified listing information for a concise introduction. The unresolved pairs contain no affirmative duplicate evidence. No article was supplied, so article-only fields are false.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8c53af381d9a6ae3ada172914609b2e2e651cb61243c6e56b99d34988c02b41e",
+  "generated_at": "2026-12-25T09:53:52.571289+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7e74359e943a81fdedcd0387e751515700dae81491641bc55d28938b053583a8",
+  "member_binding_revision": 209,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "068b89c2bf1028a4093ab2dd97c55307aad69a6d9de9121c49aaa4668101c749",
+  "public_asset": {
+    "bytes": 104504,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7e74359e943a81fdedcd0387e751515700dae81491641bc55d28938b053583a8",
+    "public_sha256": "b59346f0d83f432022721845c75e481db38fe18d37aef16903c90102e47a6f9a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 50.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T16-18-45-01a2ac11-00fa-7bf1-a3e3-e251537f61fb.jsonl",
+      "used_percent": 50.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 50.0,
+    "roll": 10,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T09:53:52.573465+00:00",
+  "summary": "玄関で防災用ヘルメットのフィット感とあご紐を確認する場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2ac11-00fa-7bf1-a3e3-e251537f61fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 122805,
+    "input_tokens": 128917,
+    "output_tokens": 799,
+    "reasoning_output_tokens": 21,
+    "total_tokens": 129716,
+    "uncached_input_tokens": 6112
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home preparedness",
+  "visual_qa": {
+    "image_sha256": "7e74359e943a81fdedcd0387e751515700dae81491641bc55d28938b053583a8",
+    "model": "gpt-6-sol",
+    "reason": "玄関で防災用ヘルメットを着用しており、見えている手や腕、ヘルメットの形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
