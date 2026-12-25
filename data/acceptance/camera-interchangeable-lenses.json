@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b1f9c7398ec06c1e09685a0d38e95b11bd198a3bc7b4bc73807650e7d66fe7bd",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19193,
+    "member_binding_revision": 4,
+    "output_tokens": 1369,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 330,
+    "reused_product_qa": true,
+    "session_id": "01a2acec-ba23-7903-9876-357ae25b01f8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f32a0bd752b2b91383bb9efe52af9316ad24bff6ff233eedfcc86e3d66136448",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報は「M.ZUIKO DIGITAL 40-150mm F4.0-5.6 R」とマイクロフォーサーズ対応のズームレンズであることを示す（https://www.amazon.co.jp/dp/B0058G40G6）。人気・定番グループの候補として個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報は「18-200mm F3.5-6.3 DiII VC キヤノン用 APS-C専用 B018E」を示し、メーカー資料もModel B018とCANON EFマウントを記載している（https://www.amazon.co.jp/dp/B013HXY1OC、https://www.tamron.com/jp/consumer/lenses/b018/spec.html）。人気・定番グループの候補として個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "telephoto_zoom",
+            "quote": "焦点距離(mm):55-210\nレンズタイプ 望遠"
+          }
+        ],
+        "reason": "商品名には「標準ズームレンズ」とあるが、確認済みの商品掲載情報は焦点距離55-210mm、レンズタイプ「望遠」、ソニーEマウント対応と記載する（https://www.amazon.co.jp/dp/B00HNJWSDS）。望遠域をカバーするズームのグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "telephoto_zoom",
+            "quote": "焦点距離100-400mmの超望遠ズームレンズ。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「RF100-400mm F5.6-8 IS USM」を100-400mmの超望遠ズームレンズと記載し、キヤノンRFマウント対応を示す（https://www.amazon.co.jp/dp/B09G8J5WNZ）。望遠域をカバーするズームのグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "standard_zoom",
+            "quote": "Canon 標準ズームレンズ EF-S18-135mm F3.5-5.6 IS STM APS-C対応"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「EF-S18-135mm F3.5-5.6 IS STM」を標準ズームレンズと記載し、キヤノンEF-Sマウント対応を示す（https://www.amazon.co.jp/dp/B0089SWZ3U）。標準域をカバーするズームのグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "standard_zoom",
+            "quote": "シグマ(Sigma) レンズ 18-50mm F2.8 DC DN FUJIFILM 富士フイルム Xマウント ズーム 標準 APS-C ミラーレス用 Contemporary"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「18-50mm F2.8 DC DN」を富士フイルムXマウント用の標準ズームレンズと記載する（https://www.amazon.co.jp/dp/B0BMD377VK）。標準域をカバーするズームのグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも交換レンズで、名称・焦点距離・対応マウントなどから別の商品として識別できる。各商品は割り当てられた紹介グループに適合し、確認済みの情報だけで個別に紹介できる。p4とp5は焦点距離と対応マウントが異なり、重複を示す証拠はない。記事本文は未提出のため、本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
