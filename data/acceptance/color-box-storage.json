@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "47a14079180b551a1b24e24a05d6b6922daeed53c2c76ff13640200ac673391b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19310,
+    "member_binding_revision": 4,
+    "output_tokens": 1382,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 320,
+    "reused_product_qa": true,
+    "session_id": "01a2ab14-f531-7820-9d6f-7aa2e793de63",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ef7dbd4710b9ef967ac54910caee321f4c8d18eeb5236807fb52eec63830590f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "アイリスオーヤマ 棚 カラーボックス 3段 収納ボックス テレビ台 ラック 収納 収納ケース コスメ収納 棚 おしゃれ ラック おしゃれ 収納ラック 13色 収納ボックス 本棚 幅41.5×奥行29×高さ88cm ナチュラル CX-3"
+          }
+        ],
+        "reason": "掲載情報に「CX-3」と「棚数 3」があり、3段のカラーボックスとして識別できる。レビュー数14479件という候補データも定番品を探す切り口に沿う。出典：https://www.amazon.co.jp/dp/B01GQYWZXS",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "アイリスオーヤマ スペース ユニット ホワイト/ライトメープル UB-6020"
+          }
+        ],
+        "reason": "掲載情報に「スペース ユニット」「UB-6020」とあり、幅約20cm・2段の収納棚として識別できる。レビュー数5506件という候補データも定番品を探す切り口に沿う。出典：https://www.amazon.co.jp/dp/B002FB6BF0",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_footprint",
+            "quote": "サイズ:幅41.8×奥行18.5×高さ89cm"
+          }
+        ],
+        "reason": "掲載情報に「本棚 4段」と「サイズ:幅41.8×奥行18.5×高さ89cm」があり、奥行きを抑えた収納棚として紹介できる。出典：https://www.amazon.co.jp/dp/B0034G4HL0",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_footprint",
+            "quote": "不二貿易キューブボックス オープンラック ホワイト 81901"
+          },
+          {
+            "axis_id": "compact_footprint",
+            "quote": "サイズ:幅34.5×奥行29.5×高さ34.5cm"
+          }
+        ],
+        "reason": "掲載情報に「キューブボックス オープンラック」と「サイズ:幅34.5×奥行29.5×高さ34.5cm」があり、1マスタイプとして紹介できる。出典：https://www.amazon.co.jp/dp/B004OXNT3E",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_two_tier",
+            "quote": "サイズ:幅41.5×奥行29×高さ59.5cm"
+          }
+        ],
+        "reason": "掲載情報に「CX-2」「棚数 2」「サイズ:幅41.5×奥行29×高さ59.5cm」があり、高さ約60cmの2段ボックスとして識別できる。出典：https://www.amazon.co.jp/dp/B00FE5E8V8",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "low_two_tier",
+            "quote": "ニトリ(NITORI) 連結できるNカラボ 本棚 収納 レギュラー 2段 ホワイトウォッシュ 幅41.9×奥行29.8×高さ59cm 8842173"
+          }
+        ],
+        "reason": "掲載情報に「連結できるNカラボ」「2段」「幅41.9×奥行29.8×高さ59cm」があり、高さ約60cmの2段ボックスとして識別できる。出典：https://www.amazon.co.jp/dp/B0CHM85KHL",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも収納棚としてテーマに適合する。p1とp5は同じCX系列だが3段と2段、p3とp4は4段ラックと1マスのキューブ型で、掲載情報から構造の違いが確認できる。各商品の識別と担当グループへの適合を示す情報があり、個別に紹介できる。記事は未提出のため、記事本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
