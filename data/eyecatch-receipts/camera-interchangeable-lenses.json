@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b1f9c7398ec06c1e09685a0d38e95b11bd198a3bc7b4bc73807650e7d66fe7bd",
+  "generated_at": "2026-12-25T11:33:40.967791+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "763b5222e5f7852d05738f868f03ccf387f0fc132996979aabba1587b7bc10c4",
+  "member_binding_revision": 210,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f32a0bd752b2b91383bb9efe52af9316ad24bff6ff233eedfcc86e3d66136448",
+  "public_asset": {
+    "bytes": 133454,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "763b5222e5f7852d05738f868f03ccf387f0fc132996979aabba1587b7bc10c4",
+    "public_sha256": "bc4d43ad0aac31fd6a3f6d4725c7dc489a98b22b91825ea3f2706f3d5dad4379",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 49.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T19-49-32-01a2acd1-fb2c-7170-ac32-574796a800d0.jsonl",
+      "used_percent": 51.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 49.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T11:33:40.968949+00:00",
+  "summary": "カメラ本体と交換レンズのマウントを合わせる直前の一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2acd1-fb2c-7170-ac32-574796a800d0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 86549,
+    "input_tokens": 90903,
+    "output_tokens": 813,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 91716,
+    "uncached_input_tokens": 4354
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "camera preparation editorial",
+  "visual_qa": {
+    "image_sha256": "763b5222e5f7852d05738f868f03ccf387f0fc132996979aabba1587b7bc10c4",
+    "model": "gpt-6-sol",
+    "reason": "人物が交換レンズをカメラに取り付けようとしている場面で、見えている手指や機材の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
