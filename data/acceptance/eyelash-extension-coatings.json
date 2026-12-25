@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c9413a8f86ff55ebe4d805faad05b29643edad214ff7263a35270f9150060e42",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20163,
+    "member_binding_revision": 4,
+    "output_tokens": 1602,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 749,
+    "reused_product_qa": true,
+    "session_id": "01a2abeb-2269-70c0-8910-e86f09fe59ed",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ada6f007b9b8e40ae2329cfadf69057b60d29cb4c0fb8d8fe0bbc4f0fea243f5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名がPHENIX EYEのアイラッシュサポートジェルを識別し、マツエク対応のまつ毛コーティング剤として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名がアヴァンセのマツエク プロテクトセラムを識別し、商品説明にもまつ毛のコーティングが明記されている。p5とは商品名と形状が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clear_finish",
+            "quote": "ヒルコス まつげエクステ まつ毛保湿コーティング美容液 新・アイラッシュ革命 11mg(透明タイプ)"
+          }
+        ],
+        "reason": "掲載名はヒルコスのまつげエクステ用コーティング美容液を識別し、「透明タイプ」と明記する。一方、同じ掲載情報の属性欄には「色 黒」とあるため、仕上がりの色を本文で断定する前に矛盾の解消が必要。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clear_finish",
+            "quote": "まつ毛エクステの仕上がりを透明コートするマツイクマスカラ"
+          }
+        ],
+        "reason": "掲載名がインテグレートのマツイクガールズラッシュ（ピュアキープ）を識別し、商品説明はマツエクの仕上がりを透明コートする用途を明記する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "black_finish",
+            "quote": "色 ブラック"
+          }
+        ],
+        "reason": "掲載名がアヴァンセのマツエク プロテクトマスカラを識別し、掲載属性に黒色とある。p2のプロテクトセラムとは異なる商品として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "black_finish",
+            "quote": "束感まつげキープコート ちゅるんとブラック 6.5g まつ毛コーティング剤 マツエクコーティング剤"
+          }
+        ],
+        "reason": "掲載名が粧美堂の束感まつげキープコート「ちゅるんとブラック」を識別し、マツエク用コーティング剤として掲載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載名と商品説明から個別に識別でき、いずれもマツエク向けのコーティングまたは仕上げに関係する。p2とp5は同じブランドだが、掲載名はそれぞれプロテクトセラムとプロテクトマスカラであり、同一商品の色違いとする根拠はない。p3は掲載名の「透明タイプ」と属性欄の「色 黒」が矛盾するため、透明という具体的な本文記述には追加確認が必要。記事は未提出のため、記事本文だけを対象とする判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
