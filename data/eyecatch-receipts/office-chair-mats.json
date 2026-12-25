@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "28842523cf7ff91a90a1d86811b9cd071d0d35fa9954ff51a124a363f7d0760d",
+  "generated_at": "2026-12-25T10:19:22.290954+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a7e4192d33b56e562323e94ced205ab768baf6e445c3de261720f8eb3188d914",
+  "member_binding_revision": 209,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "27197c91bd586f935f68b64dc02b4e275e3184cc9d7850a6bf015b3b1046a5d9",
+  "public_asset": {
+    "bytes": 163892,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a7e4192d33b56e562323e94ced205ab768baf6e445c3de261720f8eb3188d914",
+    "public_sha256": "fb7cc126b3c49bd03ed327015a01a030f352bb31f0ec81f5ae32e209ad840c19",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 50.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T16-18-45-01a2ac11-00fa-7bf1-a3e3-e251537f61fb.jsonl",
+      "used_percent": 50.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 50.0,
+    "roll": 24,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T10:19:22.292390+00:00",
+  "summary": "デスク周りで椅子を動かす範囲とマットの敷設面を示す場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2ac11-00fa-7bf1-a3e3-e251537f61fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 141193,
+    "input_tokens": 147328,
+    "output_tokens": 778,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 148106,
+    "uncached_input_tokens": 6135
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workspace",
+  "visual_qa": {
+    "image_sha256": "a7e4192d33b56e562323e94ced205ab768baf6e445c3de261720f8eb3188d914",
+    "model": "gpt-6-sol",
+    "reason": "チェアマットと椅子が明瞭に写っており、手足や家具に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
