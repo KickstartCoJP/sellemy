@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c3272e110d5e35803fc9a32f7698b96df6a329a9f0300392e497d7640eed784c",
+  "generated_at": "2026-12-25T23:34:22.029508+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "855417bf96a0a5ee107cde64f6600cbff8d2b57bacbfd1d8dc2157aa9ffe17b0",
+  "member_binding_revision": 215,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8f3f225b6f83256e3e669a6536cd091099208bfd9f2749799a7023cef005c403",
+  "public_asset": {
+    "bytes": 112822,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "855417bf96a0a5ee107cde64f6600cbff8d2b57bacbfd1d8dc2157aa9ffe17b0",
+    "public_sha256": "b8237f8442c29e18471d85aa047bea613a635787e51384344071b1779bf32bea",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T07-30-37-01a2af53-d75c-7413-95b3-fbaf67522f2b.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 18,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T23:34:22.030731+00:00",
+  "summary": "家庭のキッチンでシリコンスチーマーに野菜を入れる場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2af53-d75c-7413-95b3-fbaf67522f2b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 101559,
+    "input_tokens": 107798,
+    "output_tokens": 754,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 108552,
+    "uncached_input_tokens": 6239
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home kitchen preparation",
+  "visual_qa": {
+    "image_sha256": "855417bf96a0a5ee107cde64f6600cbff8d2b57bacbfd1d8dc2157aa9ffe17b0",
+    "model": "gpt-6-sol",
+    "reason": "手や容器に明らかな形状の破綻はなく、シリコンスチーマーに野菜を入れる場面は記事の内容に合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
