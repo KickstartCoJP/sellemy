@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "58747a727fe2f1bb22fa8aec8f30ffcb8671a985703888b8a441084b1563b87d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18451,
+    "member_binding_revision": 4,
+    "output_tokens": 1366,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 276,
+    "reused_product_qa": true,
+    "session_id": "01a2aeba-3557-72f3-8f04-0c87ff71b573",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "de53a676c8a42d65f5474c34d5cb178437e87649edb290c84a65621be3973eb8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "カネヨ石鹸 PVA 洗濯のり カネヨノール ボトル 液体 750g スライム作り (× 4)"
+          }
+        ],
+        "reason": "掲載名「カネヨ石鹸 PVA 洗濯のり カネヨノール ボトル 液体 750g スライム作り (× 4)」から商品を識別できる。洗濯のりとして紹介可能。レビュー数は提供データ上1035件だが、販売実績や性能の優位性までは示さない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "花王(Kao) KAO キーピング アイロン用 衣料用のり剤 ハンディスプレー 400ml"
+          }
+        ],
+        "reason": "掲載名「花王(Kao) KAO キーピング アイロン用 衣料用のり剤 ハンディスプレー 400ml」と商品説明の「アイロンがけの際に手軽に使用できるスプレー糊」から、衣料用のり剤として識別できる。レビュー数は提供データ上365件。形状欄の「粉末」は掲載名・説明と食い違うため、形状の断定には用いない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "liquid_starch",
+            "quote": "商品の形状 液体"
+          }
+        ],
+        "reason": "シルバー化成工業所の「洗濯のり PVA 750ml×3個」と識別でき、掲載情報に「商品の形状 液体」とある。p1とはブランドと掲載商品名が異なり、同一商品の容量・セット数だけの違いを示す証拠はない。水への溶けやすさは性能として検証済みとは扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "liquid_starch",
+            "quote": "商品の形状 液体"
+          }
+        ],
+        "reason": "掲載名「せんたく糊　ハイクリーチ×20本【1ケース】」から商品を識別でき、掲載情報に「商品の形状 液体」とある。ケース販売であること自体を別商品の根拠とはせず、他の5商品と同一の本体を示す証拠もない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shirt_starching",
+            "quote": "Yシャツ・ブラウスのアイロン前にえり・そで口にスプレーして下さい"
+          }
+        ],
+        "reason": "恵美須薬品加工の「スプレー洗濯のり タフターチ (1)」と識別できる。掲載説明にワイシャツの襟・袖口への使用が明記され、担当する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shirt_starching",
+            "quote": "ワイシャツ、制服、エプロン、シーツなど、水洗いできる衣類・リネン類の糊付けに使う液体洗濯のりです。"
+          }
+        ],
+        "reason": "「パリットスキップ プロ用糊剤」と識別できる。掲載説明にワイシャツの糊付け用途が明記され、担当する切り口に合う。仕上がりやアイロン滑りに関する宣伝文句を実証済みの性能とは扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidenceのみの審査。6商品は掲載名からそれぞれ識別でき、洗濯のりというテーマと割り当てられた紹介切り口に適合する。異なるASINだけを根拠とした判断ではなく、商品名・ブランド・用途を確認した。明白な重複や対象外の商品は認められない。各商品を事実に沿って簡潔に紹介できる。記事本文がないため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
