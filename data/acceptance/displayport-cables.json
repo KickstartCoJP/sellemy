@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "96c95266a24363a8c5ef91c8a3ee0cc72399385a0aded3e29bbd989d3c1b3722",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22268,
+    "member_binding_revision": 4,
+    "output_tokens": 1023,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 210,
+    "reused_product_qa": true,
+    "session_id": "01a2aad7-ae53-7432-8542-b7f82d290c61",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "22a3ce77c12db1610b08503ef78844caefa324d596b910f5149f5b11f7138b9f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「ディスプレイポート to ディスプレイポートケーブル 1.8m」と記し、本文に「バージョン1.2対応」とある。定番の紹介対象として識別でき、レビュー件数は31330件。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「iVANKY 80Gbps 16K DPケーブル…2M」。DisplayPortケーブルとして識別でき、人気・定番の切り口に使えるレビュー件数は20966件。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dp14",
+            "quote": "商品内容 : 1.8mのディスプレイポートケーブル 8K対応 DisplayPort-DisplayPort1.4用"
+          }
+        ],
+        "reason": "タイトルには「コンポジットケーブル」も含まれるが、商品説明はDisplayPort同士をつなぐ1.4用ケーブルと明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dp14",
+            "quote": "UGREEN Displayport ケーブル 8K@60Hz/4K@144Hz/2K@240Hz 32.4Gbps DP1.4 2M"
+          }
+        ],
+        "reason": "掲載タイトルでUGREENの2mのDP1.4ケーブルと識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dp21_80gbps",
+            "quote": "UGREEN Displayport ケーブル 80Gbps DP2.1 ゲーミング 16K@60Hz/8K@120Hz 4K@240Hz 2M"
+          }
+        ],
+        "reason": "掲載タイトルでUGREENの2mのDP2.1・80Gbps表示のあるケーブルと識別でき、p4とは記載規格が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dp21_80gbps",
+            "quote": "Sniokco 80Gbps 16K 8K 4K DisplayPort ケーブル 2.1 3M 16K対応DP ケーブル 16K 60Hz"
+          }
+        ],
+        "reason": "掲載タイトルでSniokcoの3mのDisplayPort 2.1・80Gbps表示のあるケーブルと識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしのEvidence審査。6件はいずれもDisplayPortケーブルとして識別でき、各紹介切り口に2件ずつ配置されている。p1とp3は掲載情報上それぞれDisplayPort 1.2、1.4、p4とp5は1.4、2.1であり、色や包装だけが異なる同一商品の証拠はない。各商品の紹介は成立する。掲載文の性能保証や認証表示を独立に実証したとの判断は含まない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
