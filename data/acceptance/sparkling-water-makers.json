@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "215e444c2eb15bb11b419e4cc22021e264d0229187ad621f172412cb50bc2154",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21621,
+    "member_binding_revision": 4,
+    "output_tokens": 1028,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 90,
+    "reused_product_qa": true,
+    "session_id": "01a2adb1-65a5-7fc2-bac1-6d4064ce713a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1e6d8d2835debcc2dcc8054d2bf2aa48b7cb96a196ca771fff4e24794e1332e6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "aarke (アールケ) カーボネーター 3 (スチールシルバー) 炭酸水メーカー 専用ボトル付き"
+          }
+        ],
+        "reason": "掲載タイトルでaarke Carbonator 3の本体と専用ボトル付き商品を識別できる。評価4.4、レビュー6028件という掲載データがあり、「人気・定番」の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "標準のDRM1013スターターセット(本体・Lボトル・60Lシリンダー）に加えて専用Sボトル・ ステンレスタンプラーがセット"
+          }
+        ],
+        "reason": "掲載情報でDrinkMate Series601の本体を含むセットと識別できる。評価4.4、レビュー1124件という掲載データがあり、「人気・定番」の切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_power",
+            "quote": "ソーダストリーム SPIRIT (スピリット) スターターキット ｜マシン本体 + 60Lガス1本+ボトル1本(1L)｜ ブラック 炭酸水メーカー 電源不要"
+          }
+        ],
+        "reason": "掲載タイトルでソーダストリーム SPIRITの本体を含むスターターキットと識別でき、「電源不要」と明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_power",
+            "quote": "ソーダストリーム GAIA (ガイア) スターターキット ｜マシン本体 + 60Lガス1本+ボトル1本(1L)｜ ブラック 炭酸水メーカー 電源不要"
+          }
+        ],
+        "reason": "掲載タイトルでソーダストリーム GAIAの本体を含むスターターキットと識別でき、「電源不要」と明記されている。SPIRITとは異なるモデル名が示されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "other_drinks",
+            "quote": "水から炭酸水だけでなく、ジュースやお酒を直接 炭酸飲料にできます。"
+          }
+        ],
+        "reason": "掲載情報でDrinkMate Series620の本体を含むセットと識別できる。ジュースやお酒への直接の炭酸注入が明記され、担当する切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "other_drinks",
+            "quote": "水から炭酸水だけでなく、ジュースやお酒を直接 炭酸飲料にできます。"
+          }
+        ],
+        "reason": "掲載情報でDrinkMate Series650の本体を含むセットと識別できる。ジュースやお酒への直接の炭酸注入が明記され、担当する切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "掲載資料の製品名から、6件はいずれも炭酸水メーカー本体を含む異なるモデルとして識別できる。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる事実がある。商品本体の重複を示す積極的な根拠はない。記事本文は未提出のため、記事に関する判定項目は評価対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
