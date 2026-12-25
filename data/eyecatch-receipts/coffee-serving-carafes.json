@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "fdd9e439ccd5b85375befce562bfab9b14c62f0672b892d266f528929c219adc",
+  "generated_at": "2026-12-25T15:32:40.404714+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "161a9848b65ee10be53613e586d4af844bb4a2a274f445b14153c89e525f78c6",
+  "member_binding_revision": 211,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "caaddeba4cd9c97ee94289670c55a8b0e68226c1426425afe33b8a66e43fe545",
+  "public_asset": {
+    "bytes": 173288,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "161a9848b65ee10be53613e586d4af844bb4a2a274f445b14153c89e525f78c6",
+    "public_sha256": "0833923393d3f04ebbbda52577b67db4db63ee30067c5fae5cdd2800c1ded41f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 47.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T22-40-26-01a2ad6e-70a5-7621-b895-a4e850904359.jsonl",
+      "used_percent": 53.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 47.0,
+    "roll": 17,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T15:32:40.406951+00:00",
+  "summary": "Verified 1536x1024 PNG showing coffee brewing through a filter into a glass server beside two cups.",
+  "thread_id": "01a2ad6e-70a5-7621-b895-a4e850904359",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 135822,
+    "input_tokens": 141658,
+    "output_tokens": 560,
+    "reasoning_output_tokens": 14,
+    "total_tokens": 142218,
+    "uncached_input_tokens": 5836
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial breakfast scene",
+  "visual_qa": {
+    "image_sha256": "161a9848b65ee10be53613e586d4af844bb4a2a274f445b14153c89e525f78c6",
+    "model": "gpt-6-sol",
+    "reason": "コーヒーサーバーとドリッパーでコーヒーを淹れる場面が写っており、明らかな形状や人体の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
