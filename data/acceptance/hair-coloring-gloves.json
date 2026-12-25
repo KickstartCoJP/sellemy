@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "392fd0b7e4546eec58af32c82ef4ae68c829d2c4ffb693cdac40e9e832c263f0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19020,
+    "member_binding_revision": 4,
+    "output_tokens": 1033,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 141,
+    "reused_product_qa": true,
+    "session_id": "01a2ace5-68c7-7190-9f83-644409ffc07d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "cadbb7d25f1aea07c0b7cb2080169af2100ff8dcc11b96c4309fe1d9c0c619e4",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SANYUの掲載タイトルに「ニトリル手袋」「毛染め」とあり、用途に合う使い捨て手袋として紹介できる。黒・青・白や枚数は選択肢を含む表記のため、選択された仕様としては扱わない。出典：https://www.amazon.co.jp/dp/B0D53KSG66",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "PROMEDIXの掲載情報に使い捨てニトリル手袋であることと「美容髪染め」の用途が記されている。出典：https://www.amazon.co.jp/dp/B07D55GYBQ",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_disposable",
+            "quote": "エステー 使いきり手袋 ニトリルゴム 極うす手 Mサイズ ホワイト 100枚 粉なし 左右両用タイプ 調理 掃除 毛染め 介護 ニトリル手袋 使い捨て"
+          }
+        ],
+        "reason": "エステーの掲載タイトルに「ニトリルゴム 極うす手」と「毛染め」が記されており、担当グループに合う。出典：https://www.amazon.co.jp/dp/B01JFXQ29U",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_disposable",
+            "quote": "【用途】家庭用手袋 調理 お掃除 衛生対策 毛染め"
+          }
+        ],
+        "reason": "エステーの掲載情報に「ポリエチレン 極うす手」と用途「毛染め」が記されている。p3とは記載された材質が異なる。出典：https://www.amazon.co.jp/dp/B084CHZ5FF",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "black_hair_color",
+            "quote": "カラー クリーム色 ブラック色\n○美容師さんにおすすめ！（シャンプー、ワインディング、カラーリングなど）"
+          }
+        ],
+        "reason": "サンフラワーのメーカー資料にハンドケアグローブの「ブラック色」と、カラーリング用途が記されている。出典：https://www.sunflower-angel.com/new/img/handcareglove_n.pdf",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "black_hair_color",
+            "quote": "オカモト(OKAMOTO) ヘアカラー専用 ブラックグローブM 50枚入り"
+          }
+        ],
+        "reason": "オカモトの掲載タイトルに「ヘアカラー専用 ブラックグローブM」とあり、担当グループに合う。出典：https://www.amazon.co.jp/dp/B002UNC5IK",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも毛染め用手袋の記事に適合し、各紹介グループで個別に紹介できる。p3とp4は同じブランドの「極うす手」だが、掲載資料ではそれぞれニトリルゴム製とポリエチレン製であり、同一本体の色・包装違いを示す証拠はない。記事本文は未提出のため、記事固有の項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
