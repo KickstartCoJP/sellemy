@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5173edfcddfb7f6a80df0e384ea6409eebe30d48191e193906bc8fc963d10516",
+  "generated_at": "2026-12-25T15:46:38.223173+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2dff401d1eee12a1b9a57585a7a845ff939373da72738625c4ed69d746254632",
+  "member_binding_revision": 211,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d050f83ab045c46087a4c3193c272fc06c5222cbd84013f3f164e920e07cb14a",
+  "public_asset": {
+    "bytes": 58408,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2dff401d1eee12a1b9a57585a7a845ff939373da72738625c4ed69d746254632",
+    "public_sha256": "5b84b718ae094146acfbe757424176603c6476e40f578e945d906cdb65dc8709",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 47.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T22-40-26-01a2ad6e-70a5-7621-b895-a4e850904359.jsonl",
+      "used_percent": 53.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 47.0,
+    "roll": 7,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T15:46:38.224387+00:00",
+  "summary": "Verified 1536x1024 PNG showing gentle use of a manual face cleansing brush at a home sink.",
+  "thread_id": "01a2ad6e-70a5-7621-b895-a4e850904359",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 153320,
+    "input_tokens": 159195,
+    "output_tokens": 613,
+    "reasoning_output_tokens": 43,
+    "total_tokens": 159808,
+    "uncached_input_tokens": 5875
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial washbasin scene",
+  "visual_qa": {
+    "image_sha256": "2dff401d1eee12a1b9a57585a7a845ff939373da72738625c4ed69d746254632",
+    "model": "gpt-6-sol",
+    "reason": "手動洗顔ブラシを頬に当てており、手指やブラシに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
