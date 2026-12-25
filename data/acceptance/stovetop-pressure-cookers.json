@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "02c8e3f4e59ab7f50d0059cf240362bb2d4b1cb790851e7212d1cf9a0da03524",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20037,
+    "member_binding_revision": 4,
+    "output_tokens": 1342,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 398,
+    "reused_product_qa": true,
+    "session_id": "01a2ada1-9b7d-74a1-a376-93dcff4f66d3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "90b7893938e12c6192a59a3c587d78aef83b0ac4ad65e2b4644ed80589a91c4a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載資料は「クイックエコ H-5039」「満水容量:2.5L」と記載する。圧力鍋として識別でき、提供データの評価件数も人気・定番という紹介切り口の参考になる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載資料は「アイリスオーヤマ 圧力鍋 片手鍋 5L」「KAR-5L」と記載する。圧力鍋として識別でき、提供データの評価件数も人気・定番という紹介切り口の参考になる。商品名中の節約・時短表現を実証済みの性能とは扱わない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "around_3l",
+            "quote": "ティファール 圧力鍋 3.2L IH ガス火対応 1~3人用 片手鍋 セキュア トレンディ 10年保証 P2584000"
+          }
+        ],
+        "reason": "Amazon掲載資料は「セキュア トレンディ」「P2584000」と記載し、容量を「3.2 リットル」と示す。満水容量3L前後のグループに適合する圧力鍋として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "around_3l",
+            "quote": "満水容量:3.0L"
+          }
+        ],
+        "reason": "Amazon掲載資料は「NEO HB-1734」「満水容量:3.0L」と記載する。p1とは型番・系列名・容量が異なり、満水容量3L前後のグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lid_opening",
+            "quote": "パール金属 圧力鍋 4.0L IH対応 3層底 ワンタッチレバー H-5388"
+          }
+        ],
+        "reason": "Amazon掲載資料は「ワンタッチレバー H-5388」「満水容量:4.0L」と記載する。p1・p4とは型番と容量が異なり、ふたの開閉方法という紹介切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lid_opening",
+            "quote": "ティファール 圧力鍋 4.2L 2~4人用 IHガス火対応 カンタン開閉 2in1なべ 「クリプソミニット デュオ」 ルージュ P4704231"
+          }
+        ],
+        "reason": "Amazon掲載資料は「カンタン開閉」「クリプソミニット デュオ」「P4704231」と記載する。p3とは系列名・型番・容量が異なり、ふたの開閉方法という紹介切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のないEvidence-only審査。6商品はいずれも圧力鍋で、掲載資料の型番・系列名・容量などからそれぞれ識別できる。明白な重複や商品カテゴリの不一致はない。各商品は指定された紹介グループに沿って紹介できる。人気・定番グループの評価件数は提供データ上の観測値として扱い、性能の証明には用いない。記事本文に関する判定項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
