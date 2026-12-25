@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "83db43b625be7bb08a2b4d6306e353421880c8f7a0a5c111d7c02250fb6087fa",
+  "generated_at": "2026-12-25T22:32:20.613766+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "65c92aa7acc7d7b90bfafcee88066306f8b28189eaea7bd1963bc72dbc92bb98",
+  "member_binding_revision": 215,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2f5b20585d626ea4e423eec9988deb67ae42b1691279a818b7a810068f4fc805",
+  "public_asset": {
+    "bytes": 96424,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "65c92aa7acc7d7b90bfafcee88066306f8b28189eaea7bd1963bc72dbc92bb98",
+    "public_sha256": "5ee417d8b2c8e200c970871b1f07402972661260ca5fd8ab232e3d252cfee14e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 44.0,
+      "resets_at": 1798322567,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T06-02-38-01a2af03-4935-79f2-9b1a-dcdd97eeff67.jsonl",
+      "used_percent": 56.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 44.0,
+    "roll": 31,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T22:32:20.615098+00:00",
+  "summary": "玄関ドアの開閉センサーとスマートフォンを描いた生活シーン。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2af53-d75c-7413-95b3-fbaf67522f2b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 106410,
+    "input_tokens": 113637,
+    "output_tokens": 1650,
+    "reasoning_output_tokens": 246,
+    "total_tokens": 115287,
+    "uncached_input_tokens": 7227
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle scene",
+  "visual_qa": {
+    "image_sha256": "65c92aa7acc7d7b90bfafcee88066306f8b28189eaea7bd1963bc72dbc92bb98",
+    "model": "gpt-6-sol",
+    "reason": "ドアと枠に開閉センサーが見え、手やドアに明らかな形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
