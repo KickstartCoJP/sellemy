@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f2842ee2220ad9289e543e1be815a9779c917316d20f4ed1f49f615dede6a394",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21115,
+    "member_binding_revision": 4,
+    "output_tokens": 1280,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 409,
+    "reused_product_qa": true,
+    "session_id": "01a2ab29-827a-7f00-8e41-a422de12422f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8deb6b73f39c0f96cdcba8c1616c6c493afa518b9d4e5df243d9254263f88d6a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「モデル名 WT3540」「最大高 152 センチメートル」とあるカメラ用三脚。高さや脚ロック、水平器を事実に沿って紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「モデル名 Amazon Basics 127 cm (50 Inch)」「40.9cmから127cmまで高さを調節」とあるカメラ用三脚。収納や持ち運びを含め、p1とは異なる製品として紹介できる。掲載資料の重量表記には差があるため、記事で重量を断定する際は注意が必要。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "reversible_center_column",
+            "quote": "2セクションのセンターポールは最大182cmまで上昇し、マクロ撮影用に反転させることもできます。"
+          }
+        ],
+        "reason": "NEEWER Basics TP14Bのカメラ用三脚。掲載資料に中心軸の反転が明記され、担当する切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "reversible_center_column",
+            "quote": "中心軸を反転することで、通常の三脚では難しい角度からの撮影が可能になります。"
+          }
+        ],
+        "reason": "XXZUのカメラ用三脚。掲載資料に中心軸の反転が明記され、担当する切り口に適合する。撮影結果や安定性を保証する宣伝表現は推薦の根拠にしない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_way_quick_release",
+            "quote": "3Way雲台 DIN規格クイックシュー対応"
+          }
+        ],
+        "reason": "型番EX-440のVelbon製カメラ用三脚。掲載資料が3Way雲台とクイックシュー対応を明示している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_way_quick_release",
+            "quote": "DIN規格クイックシュー対応の3WAY雲台。"
+          }
+        ],
+        "reason": "GX 7500のSLIK製カメラ用三脚。掲載資料が3WAY雲台とクイックシュー対応を明示している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしのEvidence審査。6件はいずれもカメラ用三脚で、割り当てられた紹介切り口に沿って個別に紹介できる。p1とp2は同一ブランドだが、掲載資料にはそれぞれ「モデル名 WT3540」「最大高 152 センチメートル」と「モデル名 Amazon Basics 127 cm (50 Inch)」「最大高 127 センチメートル」とあり、色だけが異なる同一本体と判断する根拠はない。反転できる中心軸はp3・p4、3WAY雲台とクイックシューはp5・p6の各掲載資料に明記されている。記事本文に関する項目は未審査。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
