@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5c39427292c29e85d0cd73bfa8f3fe8f21e508118f2e37b00b8a3ead10a4a695",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21797,
+    "member_binding_revision": 4,
+    "output_tokens": 1134,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 240,
+    "reused_product_qa": true,
+    "session_id": "01a2ae72-4e1f-7282-967c-7106e4ffa625",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0fd9d19464f39090f34b337aac2353c3ddc73c2f9f6d98f7b7b2ec4d150f9e04",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Grandekorのアルミブラインドとして識別できる。掲載情報に「0.5cm単位サイズ指定」「カーテンレール取付用金具」とあり、窓に合わせる方法や取付方法を紹介できる。人気・定番への配置は提示された評価4.2、レビュー637件とも整合する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Blinhdomeの突っ張り式ブラインドとして識別できる。掲載情報に「両側面に突っ張る力を利用して取付け」「ネジを使わない」とあり、ネジ穴を避けたい用途で紹介できる。人気・定番への配置は提示された評価4.4、レビュー174件とも整合する。掲載文中でサイズと色の記述が食い違うため、その値は記事の確定事実にできない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_order",
+            "quote": "ご注文サイズから0.1㎝単位で（幅40～200㎝、丈≤250㎝）オーダーメイド可能！"
+          }
+        ],
+        "reason": "SAIFANSIのアルミブラインドとして識別できる。掲載情報がサイズ指定への対応を明示しており、担当する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_order",
+            "quote": "サイズが1cm単位で選べるブラインド"
+          }
+        ],
+        "reason": "イージーブラインドのPVC製横型ブラインドとして識別できる。掲載情報が1cm単位のサイズ選択を明示しており、担当する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "curtain_rail",
+            "quote": "付属品：取付金具(カーテンレールにも取付可能)"
+          }
+        ],
+        "reason": "フルネスのハニカムブラインド「彩」として識別できる。窓用ブラインドの範囲に入り、付属金具によるカーテンレール取付への対応が明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "curtain_rail",
+            "quote": "カーテンレールにも取付できる、丈夫なアルミ製ブラインドです。"
+          }
+        ],
+        "reason": "トーソーの型番30018314のアルミ製ブラインドとして識別できる。カーテンレール取付への対応が明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載情報からそれぞれ識別でき、窓用ブラインドとして各紹介切り口に適合する。p1はサイズ指定可能なアルミ製、p2は突っ張り式、p3はサイズ指定可能なアルミ製、p4はサイズ指定可能な樹脂製、p5はカーテンレール取付可能なハニカム型、p6はカーテンレール取付可能なアルミ製として紹介できる。明白な重複はない。記事本文は未提出のため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

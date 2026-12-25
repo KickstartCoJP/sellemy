@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5c39427292c29e85d0cd73bfa8f3fe8f21e508118f2e37b00b8a3ead10a4a695",
+  "generated_at": "2026-12-25T18:33:26.048067+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "bc3ca30ba5c001b2aabdc844c29df73dbdcec147b0438fe0c82fae3cc8086224",
+  "member_binding_revision": 213,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0fd9d19464f39090f34b337aac2353c3ddc73c2f9f6d98f7b7b2ec4d150f9e04",
+  "public_asset": {
+    "bytes": 148488,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "bc3ca30ba5c001b2aabdc844c29df73dbdcec147b0438fe0c82fae3cc8086224",
+    "public_sha256": "aa05b170652b38fddaebf9b6d5609a9e21b5e3b525def3e1f22132d9fadcb7de",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 46.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T02-32-54-01a2ae43-44bf-7a60-9ff5-7161ceeb0335.jsonl",
+      "used_percent": 54.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 46.0,
+    "roll": 42,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T18:33:26.049528+00:00",
+  "summary": "ブラインドを設置する窓枠を採寸する生活場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2ae43-44bf-7a60-9ff5-7161ceeb0335",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 83079,
+    "input_tokens": 87341,
+    "output_tokens": 745,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 88086,
+    "uncached_input_tokens": 4262
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_home",
+  "visual_qa": {
+    "image_sha256": "bc3ca30ba5c001b2aabdc844c29df73dbdcec147b0438fe0c82fae3cc8086224",
+    "model": "gpt-6-sol",
+    "reason": "窓のブラインドを採寸している場面で、手足や窓まわりに明らかな視覚的破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
