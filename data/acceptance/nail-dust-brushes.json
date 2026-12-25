@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5ca0f66ab415f73ae5ee6542776c0fa9215e2562955d7383a4e229c962c559ad",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20375,
+    "member_binding_revision": 4,
+    "output_tokens": 1368,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 459,
+    "reused_product_qa": true,
+    "session_id": "01a2aaef-0a39-72c2-aed6-13c1e74c879c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6fb4b40d46fe79c2ab159ed2da84ecff73ecbbb902f0b43d6dc8cd90dd1f9444",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Semmeの掲載名は「ネイルダスト除去ブラシロングハンドル」と明記し、定番候補として紹介できる。掲載されたレビュー数は108件で、販売人気の断定までは裏付けない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Chimotoの掲載名は「ネイル ダスト クリーニング ブラシ」と明記する。掲載されたレビュー数は77件で、定番候補として扱えるが、販売人気の断定は避ける。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "placement_storage",
+            "quote": "ファイルスタンドに一緒に立てておいたり、ジェルブラシケースに省スペースに収納できる便利な形です"
+          }
+        ],
+        "reason": "iro gelのストーン入りネイルダストブラシ。掲載情報に収納方法が明記され、収納の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "placement_storage",
+            "quote": "自立 コンパクト 小型 軽量 ネイル ブラシ"
+          }
+        ],
+        "reason": "linogelのネイルダストブラシ。掲載名の「自立 コンパクト 小型」が置き方・収納の切り口を支える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "powder_use",
+            "quote": "ダストだけじゃなくネイルアートの余分なパウダー落としにも最適です"
+          }
+        ],
+        "reason": "iro gelのクリアダストブラシ。掲載情報はネイルアートの余分なパウダーを払う用途を明記する。p3との同一商品を示す根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "powder_use",
+            "quote": "パウダー・チーク・ハイライトブラシ、ネイルケア、爪除塵"
+          }
+        ],
+        "reason": "Akkerdsの掲載名はパウダーブラシと爪の除塵用途を示し、粉を払う用途の候補として紹介できる。ただし、ネイルアートの余分なパウダーを払う効果まで断定する根拠ではない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもネイルダストブラシとして紹介でき、各グループにも適合する。p3とp5は同ブランドだが、同一商品と示す根拠はない。記事は未提出のため、本文に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
