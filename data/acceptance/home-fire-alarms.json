@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b663556ee520413fa33a32e7316e6a7b1926ad759daab1bca3b3bd4d1a6b6f6a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22394,
+    "member_binding_revision": 4,
+    "output_tokens": 1252,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 120,
+    "reused_product_qa": true,
+    "session_id": "01a2af1e-5d51-7392-9f26-a90f10390214",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a2de0760b5d0392b2395a77eb5325d30798db0e5df15f0ed4842ac3c7ed26dac",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メーカー資料は「KRG-1D-X」「煙式」と明記している。住宅用の煙式警報器として紹介できる。出典: https://psi.nittan.com/downloadfile.php?ext=down&prod=1023&tk=b0b1bbc2a4ff9198fa3c83b4025249ad",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メーカー資料は「FSKJ225-B-N」「煙式（光電式、2種）」と明記している。住宅用の煙式警報器として紹介できる。出典: https://www.nohmi.co.jp/webcatalog_006/mamorukun_df_22000/pageindices/index3.html",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "heat_detection",
+            "quote": "CRG-1D-X 移報なし・引きひも付。熱式 CRG-1D 型式番号 住警第26～83号。"
+          }
+        ],
+        "reason": "メーカー資料は「CRG-1D-X」「熱式」と明記しており、p1の煙式とは感知方式が異なる。出典: https://psi.nittan.com/downloadfile.php?ext=down&prod=1023&tk=b0b1bbc2a4ff9198fa3c83b4025249ad",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "heat_detection",
+            "quote": "FSLJ015-B-N 国家検定型式番号 住警第2019～3号 熱式（定温式、65℃相当）"
+          }
+        ],
+        "reason": "メーカー資料は「FSLJ015-B-N」「熱式（定温式、65℃相当）」と明記しており、p2の煙式とは感知方式が異なる。出典: https://www.nohmi.co.jp/webcatalog_006/mamorukun_df_22000/pageindices/index3.html",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slim_smoke_detection",
+            "quote": "商品の寸法 10奥行き x 10幅 x 2.5高さ cm"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「SHK48455K」、煙式、高さ2.5cmと記載している。薄型煙式の切り口に合う。出典: https://www.amazon.co.jp/dp/B0BZYC7D68",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slim_smoke_detection",
+            "quote": "寸法 94.5mm×94.5mm×27.5mm（引掛フックを除く）。"
+          }
+        ],
+        "reason": "メーカー資料はSS-2LTシリーズを煙式、寸法を94.5mm×94.5mm×27.5mmと記載している。掲載商品の型番はSS-2LT-10HCCで、薄型煙式の切り口に合う。出典: https://www.hochiki.co.jp/pdf/support/personal/product_list/ss-2lt.pdf および https://www.amazon.co.jp/dp/B07DWPBD46",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも住宅用火災警報器で、型番または感知方式から別商品として識別できる。各商品は割り当てられた紹介切り口に合い、確認できた事実に基づいて個別に紹介できる。記事本文がないため、記事に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
