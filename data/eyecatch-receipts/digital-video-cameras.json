@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "870a2acd78f1fbd4de3deb7042289bf8a82dd33c6549e90341aef1786fae90dc",
+  "generated_at": "2026-12-25T09:46:46.538569+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5e3bf5610f133a858018ef5a44cb826c378286ba17ef1798d9ba895e3997262d",
+  "member_binding_revision": 209,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "374b8f57c75fb708e2701a3a2b20ff2ec2c7b7ff706ca8fa8c33ce02330bbdcc",
+  "public_asset": {
+    "bytes": 81496,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5e3bf5610f133a858018ef5a44cb826c378286ba17ef1798d9ba895e3997262d",
+    "public_sha256": "b7265ba5419e8c66b8403e909ebe44c39f637f28fe12513bb37117074a8b25f5",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 50.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T16-18-45-01a2ac11-00fa-7bf1-a3e3-e251537f61fb.jsonl",
+      "used_percent": 50.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 50.0,
+    "roll": 12,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T09:46:46.539666+00:00",
+  "summary": "離れた席からビデオカメラで行事を撮影する場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2ac11-00fa-7bf1-a3e3-e251537f61fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 104556,
+    "input_tokens": 110634,
+    "output_tokens": 780,
+    "reasoning_output_tokens": 19,
+    "total_tokens": 111414,
+    "uncached_input_tokens": 6078
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "event documentary",
+  "visual_qa": {
+    "image_sha256": "5e3bf5610f133a858018ef5a44cb826c378286ba17ef1798d9ba895e3997262d",
+    "model": "gpt-6-sol",
+    "reason": "会場のステージをビデオカメラで撮影しており、目立つ解剖学的異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
