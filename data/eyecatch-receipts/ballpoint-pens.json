@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ab11804e95c059d9caf9dc0c1e75c24033cd222cc6d60235b4bf2e701dd3c2c4",
+  "generated_at": "2026-12-25T06:20:49.870280+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0f7206aa2da834a810de472d082ce9442eacf63903043c95928d9a783901af23",
+  "member_binding_revision": 207,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "bcea40c685bb1a110fa207fcceda58025cd21cec7a48e3ec57ca5404ee4e6803",
+  "public_asset": {
+    "bytes": 107326,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0f7206aa2da834a810de472d082ce9442eacf63903043c95928d9a783901af23",
+    "public_sha256": "07889bb64d69b06f56063f6bc51aa622b23e75b29504c9967b77b0feb52fea7b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 52.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T11-07-04-01a2aaf3-a559-7951-8b53-879ea15f8577.jsonl",
+      "used_percent": 48.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 52.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T06:20:49.871430+00:00",
+  "summary": "自宅の机でボールペンを使って手帳に記入する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2aaf3-a559-7951-8b53-879ea15f8577",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 80840,
+    "input_tokens": 123853,
+    "output_tokens": 798,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 124651,
+    "uncached_input_tokens": 43013
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in desk editorial",
+  "visual_qa": {
+    "image_sha256": "0f7206aa2da834a810de472d082ce9442eacf63903043c95928d9a783901af23",
+    "model": "gpt-6-sol",
+    "reason": "ノートにボールペンで書く手と複数のペンが写っており、手指や物の形に明らかな異常は見られず、記事の内容にも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
