@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1b0bd4031797612e345d8ba304f710e9eb87a54908a63c311c0b49ebff220cad",
+  "generated_at": "2026-12-25T13:51:19.418630+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2ad2050fd42033c0d118ed99be00f21c15adc2b2ed075a63830e7dbe5d37c4a9",
+  "member_binding_revision": 211,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "44e311299e897a36e198cf6b2027d4c4b25ddda0bfb8ea56729f9a47ca0bea5e",
+  "public_asset": {
+    "bytes": 127234,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2ad2050fd42033c0d118ed99be00f21c15adc2b2ed075a63830e7dbe5d37c4a9",
+    "public_sha256": "6cbc383b62b508b882803ba1a30e047a260647988108bc11738a5998a4ef819c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 48.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T22-40-26-01a2ad6e-70a5-7621-b895-a4e850904359.jsonl",
+      "used_percent": 52.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 48.0,
+    "roll": 11,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T13:51:19.420898+00:00",
+  "summary": "Verified 1536x1024 PNG showing a silicone lid fitted to a glass food container in a lived-in kitchen.",
+  "thread_id": "01a2ad6e-70a5-7621-b895-a4e850904359",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 87734,
+    "input_tokens": 93887,
+    "output_tokens": 820,
+    "reasoning_output_tokens": 64,
+    "total_tokens": 94707,
+    "uncached_input_tokens": 6153
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home kitchen",
+  "visual_qa": {
+    "image_sha256": "2ad2050fd42033c0d118ed99be00f21c15adc2b2ed075a63830e7dbe5d37c4a9",
+    "model": "gpt-6-sol",
+    "reason": "ガラス容器にシリコン蓋をかぶせており、手指や容器に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
