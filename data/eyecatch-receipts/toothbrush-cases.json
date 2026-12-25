@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f32e86dbc20d70bff16b1174473956cdc09f1f6df4f5dd16f441ccef1aa584fd",
+  "generated_at": "2026-12-25T11:52:01.538543+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7d6e635dd2634d38810b00205986540815cb6064a3f416f7f190d539c49b03f0",
+  "member_binding_revision": 210,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5de20c48f5576167ed843ca5cdbebe5b64e349fd6add4c2a471d9f27b9565c13",
+  "public_asset": {
+    "bytes": 121506,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7d6e635dd2634d38810b00205986540815cb6064a3f416f7f190d539c49b03f0",
+    "public_sha256": "d248dd870112b4ba8a9234ef451d3fab470c3e5862d602472f821c519a3e4b35",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 49.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T19-49-32-01a2acd1-fb2c-7170-ac32-574796a800d0.jsonl",
+      "used_percent": 51.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 49.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T11:52:01.540755+00:00",
+  "summary": "洗面台で歯ブラシをケースに収める一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2acd1-fb2c-7170-ac32-574796a800d0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 112362,
+    "input_tokens": 116677,
+    "output_tokens": 802,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 117479,
+    "uncached_input_tokens": 4315
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "bathroom travel preparation",
+  "visual_qa": {
+    "image_sha256": "7d6e635dd2634d38810b00205986540815cb6064a3f416f7f190d539c49b03f0",
+    "model": "gpt-6-sol",
+    "reason": "開いた歯ブラシケースに歯ブラシを入れる場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

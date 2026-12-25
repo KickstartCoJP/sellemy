@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f32e86dbc20d70bff16b1174473956cdc09f1f6df4f5dd16f441ccef1aa584fd",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19224,
+    "member_binding_revision": 4,
+    "output_tokens": 1067,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 266,
+    "reused_product_qa": true,
+    "session_id": "01a2acfc-e55c-71f2-aba7-b15961b3466e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5de20c48f5576167ed843ca5cdbebe5b64e349fd6add4c2a471d9f27b9565c13",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Oralphiの歯ブラシケース。掲載文に「アルミニウム合金製」「電動歯ブラシ非対応」とあり、手動歯ブラシ用ケースとして紹介できる。衛生・耐久性能の宣伝文句は検証済みの効果として扱わない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "ProCaseの電動歯ブラシ用ケース。掲載文に「ケースのみ、歯ブラシやアクセサリーは含まれていません」とあり、ケース本体として識別できる。特定機種への適合は断定せずに紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hard_case",
+            "quote": "オフィスや旅行先にも携帯しやすいハードケース仕様のトラベルセット。"
+          }
+        ],
+        "reason": "Ora2のケース付きトラベルセット。掲載文に「ハードケース仕様のトラベルセット」とあり、硬いケースの切り口に合う。歯ブラシと歯磨き粉を含むセットであることを明示して紹介する必要がある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hard_case",
+            "quote": "素材・材質:ポリプロピレン"
+          }
+        ],
+        "reason": "スケーターの歯ブラシケース TBC2-A。掲載文に「素材・材質:ポリプロピレン」とあり、硬いケースの切り口で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mesh_pouch",
+            "quote": "両面がメッシュ素材になっている"
+          }
+        ],
+        "reason": "SIMPSの両面メッシュ型歯ブラシケース。掲載文に「両面がメッシュ素材」とあり、メッシュポーチの切り口に合う。清潔さへの効果は断定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mesh_pouch",
+            "quote": "2nul Toothbrush Pouch 歯ブラシポーチ メッシュ 歯ブラシケース オフホワイト"
+          }
+        ],
+        "reason": "2nulの歯ブラシ用メッシュポーチ。掲載タイトルに「Toothbrush Pouch 歯ブラシポーチ メッシュ」とあり、メッシュポーチの切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提示された6商品は、歯ブラシを持ち運ぶためのケースまたはケース付きセットとして識別でき、互いに異なる商品です。各商品の掲載情報から、割り当てられた紹介切り口で個別に紹介できます。p3は歯ブラシと歯磨き粉を含むセットとして扱う必要があります。記事は未提出のため、記事本文に関する項目はfalseです。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
