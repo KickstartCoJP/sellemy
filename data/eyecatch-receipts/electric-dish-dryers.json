@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "064b29b275dd05f41f549acf01924432e998dffe0a37b223f3e18aa6fcdd4a17",
+  "generated_at": "2026-12-25T21:43:08.489087+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ca065ca40317011842fb8b944aacc0e195ce1168845c752c745b8177ba25cf54",
+  "member_binding_revision": 214,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6a857c2f8b2ef34bd943910abfb7065c44ca972c3bf7059660ae812ec5146efe",
+  "public_asset": {
+    "bytes": 154780,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ca065ca40317011842fb8b944aacc0e195ce1168845c752c745b8177ba25cf54",
+    "public_sha256": "e03a3b872f4a9e3478d7b0907982d1e657cc079a619d1b3e4a7a0ad0ad06f1bd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 44.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T06-02-38-01a2af03-4935-79f2-9b1a-dcdd97eeff67.jsonl",
+      "used_percent": 56.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 44.0,
+    "roll": 33,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T21:43:08.490928+00:00",
+  "summary": "シンク横の食器乾燥機に食器を入れる場面。設置スペースと食器量が伝わる構図。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2af03-4935-79f2-9b1a-dcdd97eeff67",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 149368,
+    "input_tokens": 155477,
+    "output_tokens": 834,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 156311,
+    "uncached_input_tokens": 6109
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "kitchen use editorial scene",
+  "visual_qa": {
+    "image_sha256": "ca065ca40317011842fb8b944aacc0e195ce1168845c752c745b8177ba25cf54",
+    "model": "gpt-6-sol",
+    "reason": "食器乾燥機に食器を入れる場面で、明らかな手足の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

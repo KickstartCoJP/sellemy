@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "064b29b275dd05f41f549acf01924432e998dffe0a37b223f3e18aa6fcdd4a17",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19531,
+    "member_binding_revision": 4,
+    "output_tokens": 1050,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 193,
+    "reused_product_qa": true,
+    "session_id": "01a2af1a-ebcf-7c70-be01-ecf56b6d1706",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6a857c2f8b2ef34bd943910abfb7065c44ca972c3bf7059660ae812ec5146efe",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは象印の食器乾燥器EY-GB50AM-HAを識別している。掲載文の「省スペース・たて型」「ステンレスのトレー、かご、はし立て」を使い、定番候補として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはコイズミの食器乾燥機KDE-5000/Wを識別している。掲載文は約6人分の容量と45分ダイヤルタイマーを示しており、定番候補として具体的に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_body",
+            "quote": "商品の寸法 33.5奥行き x 40.5幅 x 50.5高さ cm"
+          }
+        ],
+        "reason": "掲載タイトルは象印の食器乾燥器EY-KB50-HAを識別している。掲載寸法の幅40.5cmは割り当てられた切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_body",
+            "quote": "本体サイズ:41.5(W)×33.5(D)×36.0(H)cm"
+          }
+        ],
+        "reason": "掲載タイトルは象印の食器乾燥器EY-JF50-HAを識別している。掲載寸法の幅41.5cmは割り当てられた切り口に合う。p3とは型番と掲載寸法が異なり、同一本体と認定する根拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stainless_body",
+            "quote": "汚れがつきにくい「クリアコートステンレスボディ」"
+          }
+        ],
+        "reason": "掲載タイトルは象印の食器乾燥器EY-SB60-XHを識別している。掲載文はステンレスボディを明示しており、割り当てられた切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stainless_body",
+            "quote": "高質感&清潔感!ステンレスボディタイプ"
+          }
+        ],
+        "reason": "掲載タイトルはパナソニックの食器乾燥器FD-S35T3-Xを識別している。掲載文はステンレスボディと着脱式トレーを明示しており、割り当てられた切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報レビュー。6件はいずれも食器乾燥器で、掲載タイトルに示された型番は異なる。明白な同一本体の色違い・セット違いを示す根拠はない。各商品には割り当てられた紹介切り口に沿って説明できる情報がある。ステンレスボディの2件は掲載文に明記され、本体幅42cm未満の2件は掲載寸法で確認できる。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
