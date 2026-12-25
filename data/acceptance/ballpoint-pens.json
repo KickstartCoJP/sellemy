@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ab11804e95c059d9caf9dc0c1e75c24033cd222cc6d60235b4bf2e701dd3c2c4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19589,
+    "member_binding_revision": 4,
+    "output_tokens": 1258,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 250,
+    "reused_product_qa": true,
+    "session_id": "01a2abcf-d588-7dd1-b775-fdba9af516c4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "bcea40c685bb1a110fa207fcceda58025cd21cec7a48e3ec57ca5404ee4e6803",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B004AYDUOA）は「多機能ペン ジェットストリーム 4&1 0.5」「インク色:黒、赤、青、緑」と記載する。ボールペンを含む多機能ペンとして識別でき、人気・定番の紹介枠で個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B0060S2V8K）は「ジェルボールペン サラサクリップ 0.5 黒 5本 P-JJ15-BK5」と記載する。5本組の商品だが、他の選定品と同一本体の数量違いを示す組み合わせはない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "black_ink",
+            "quote": "【インク】油性インク\n【ペン先】0.5mm/ノック式"
+          },
+          {
+            "axis_id": "black_ink",
+            "quote": "インクの色 ブラック"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B01EXWUQLI）は「スタビロ 油性ボールペン ポイントボール 0.5mm ブラック 2本 B6030-46」と記載する。黒インク1色の筆記用途に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "black_ink",
+            "quote": "【インク色】黒 【ボール径】0.5mm"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B002U0QWP0）は「ジェットストリーム スタンダード 油性ボールペン 0.5mm 黒 [1本] SXN15005.24」と記載する。p1とは多機能ペンと単色ペンの違いがある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_colors",
+            "quote": "【インク色】黒・赤・青 【ボール径】0.38mm 【替芯】SXR-80-38"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B07N2RFTMG）は「3色ボールペン ジェットストリーム スリムコンパクト 0.38」「SXE3JSS38.31」と記載する。黒・赤・青の3色用として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_colors",
+            "quote": "【機構】ノック式【ボール径】0.5mm【インク色】黒・赤・青"
+          }
+        ],
+        "reason": "Amazon掲載情報（https://www.amazon.co.jp/dp/B09NKPNWG5）は「3色ボールペン ジェットストリーム 0.5」「SXE350705.32」と記載し、黒用ノック棒を後端に配置すると説明する。p5とは型番、ボール径、説明された機構が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもボールペンで、掲載情報から商品を識別できる。p1は4色とシャープペンを備える多機能ペン、p4は黒1色の単色ペン。p5とp6も型番、ボール径、機構の説明が異なり、色違いだけの重複を示す根拠はない。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる。記事は未提出のため、記事本文に関する項目は評価していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
