@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c9413a8f86ff55ebe4d805faad05b29643edad214ff7263a35270f9150060e42",
+  "generated_at": "2026-12-25T07:02:28.927344+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "34448c533a4d0609653ffd640384609d47bdc05175501f4cd519e1373657c3bb",
+  "member_binding_revision": 207,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ada6f007b9b8e40ae2329cfadf69057b60d29cb4c0fb8d8fe0bbc4f0fea243f5",
+  "public_asset": {
+    "bytes": 105296,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "34448c533a4d0609653ffd640384609d47bdc05175501f4cd519e1373657c3bb",
+    "public_sha256": "7dcd7ef8c627d65fc19fe10a322ae268dde1fe36d2fc852eb65aabac0515fac6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 52.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T11-07-04-01a2aaf3-a559-7951-8b53-879ea15f8577.jsonl",
+      "used_percent": 48.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 52.0,
+    "roll": 8,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T07:02:28.928426+00:00",
+  "summary": "鏡を見ながらまつげにコーティング剤を塗る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2aaf3-a559-7951-8b53-879ea15f8577",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 264157,
+    "input_tokens": 319663,
+    "output_tokens": 899,
+    "reasoning_output_tokens": 24,
+    "total_tokens": 320562,
+    "uncached_input_tokens": 55506
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial beauty vanity",
+  "visual_qa": {
+    "image_sha256": "34448c533a4d0609653ffd640384609d47bdc05175501f4cd519e1373657c3bb",
+    "model": "gpt-6-sol",
+    "reason": "鏡を見ながらまつげにブラシを当てている場面で、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
