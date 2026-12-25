@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1f56e267c16ad65283c1f1f427913e60f28e5450f0307cca0910351dbccf2b32",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19292,
+    "member_binding_revision": 4,
+    "output_tokens": 1144,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 220,
+    "reused_product_qa": true,
+    "session_id": "01a2ae28-d43d-7ea1-9a39-0d687cb7f05c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "09d5552a1fdd5fe36a423db8bdc767116ea75366e696e05ed838f8ef6d82ad53",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Yamazen 5-Step Ladder」および型番「KBE-5」とあり、5段の脚立として識別できる。人気・定番の紹介枠で個別に紹介可能。出典：https://www.amazon.co.jp/dp/B07K34H8S5?th=1",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Hasegawa Dedicated Stepladder, 5 Levels, RZ-15c」とあり、脚立専用品として識別できる。人気・定番の紹介枠に適合する。出典：https://www.amazon.co.jp/dp/B085J22Q81?th=1",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handle_or_handrail",
+            "quote": "Convenient hand grips"
+          }
+        ],
+        "reason": "4段の脚立として掲載され、説明に「Convenient hand grips」とある。持ち手付きの紹介枠に適合する。出典：https://www.amazon.co.jp/dp/B0H455ZCLB?th=1",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handle_or_handrail",
+            "quote": "XinSunho Stepladder, 4 Tier Aluminum Telescopic Handrail"
+          }
+        ],
+        "reason": "掲載タイトルに「4 Tier Aluminum Telescopic Handrail」とあり、伸縮式の手すりを備えた脚立として紹介できる。出典：https://www.amazon.co.jp/dp/B0BNHGWV2Q?th=1",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ladder_combination",
+            "quote": "長谷川工業(Hasegawa) はしご兼用脚立 (軽量・定番) (高さ1.7m) RC-18c (10943)"
+          }
+        ],
+        "reason": "掲載情報に「はしご兼用脚立」と型番「RC-18c」が明記され、はしご兼用の紹介枠に適合する。出典：https://www.amazon.co.jp/dp/B000JQLG7G",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ladder_combination",
+            "quote": "Ladder Length: 13.1 - 15.2 ft (3.99 - 4.63 m)"
+          }
+        ],
+        "reason": "掲載情報に型番「RYZ-21d」と「Ladder Length: 13.1 - 15.2 ft (3.99 - 4.63 m)」があり、はしごとしても使う脚立の紹介枠に適合する。p2の脚立専用RZ-15cとは型番と記載された用途が異なる。出典：https://www.amazon.co.jp/dp/B0C6JSM8DH?th=1",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6商品はいずれも家庭用脚立の企画と割当グループに適合し、掲載情報から個別に紹介できる。p2は脚立専用のRZ-15c、p6ははしごとしての長さも記載されたRYZ-21dで、同一商品の色・包装違いを示す証拠はない。未確認の安全性や性能は本文の事実として扱わず、後段の審査に委ねる。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
