@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "40f1b2059dce63c6f7b39262b092f68b3f28448c3b35dffd5e48d26c8be04264",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20866,
+    "member_binding_revision": 4,
+    "output_tokens": 1131,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 244,
+    "reused_product_qa": true,
+    "session_id": "01a2aae4-893f-7ad2-8c0d-f9103e7fd96a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "41f4b2654457291367b0765e17da42a3bd81fde564bfff0b0654ad4fee282d04",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0D6BNGVP8）に「使い捨て 耳キャップ 100枚入り」「毛染め 髪染め」とあり、定番の使い捨てタイプとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0CM5W9XMW）に「スモール(小さいサイズ)」「毛染め シャンプー」とあり、小さめの耳向けという選択理由がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stretch_fit",
+            "quote": "耳キャップ 200枚入り イヤーキャップ 毛染め 強い伸縮性 耳カバー"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0DX1QR7PR）に「毛染め 強い伸縮性 耳カバー」とあり、伸縮性に着目する枠に合う。実際のフィット感までは確認されていない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stretch_fit",
+            "quote": "【フリーサイズ 男女兼用】伸縮性に優れたフリーサイズ設計"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0GZNSDXMW）に「ヘアカラー 白髪染め 100枚入り」、説明に「伸縮性に優れたフリーサイズ設計」とあり、この枠で紹介できる。快適さの宣伝文句は実証済みの性能として扱えない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "transparent",
+            "quote": "使い捨て イヤーキャップ 耳カバー 防水 カラーリング 毛染め 髪染め 業務用 男女兼用 約100枚入り (透明)"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0F4QVVHTD）に「毛染め 髪染め」「約100枚入り (透明)」とあり、透明タイプとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "transparent",
+            "quote": "イヤーカバー 耳キャップ イヤーキャップ 1000個セット ビニール 透明 毛染め カラーリング 男女兼用 フリーサイズ 業務用 NYANDELMO"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0DD8P7KNR）に「1000個セット ビニール 透明 毛染め」と型番「ND-0123-R12」があり、透明な大容量タイプとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも毛染め用の耳カバーで、掲載情報から各紹介枠への適合を確認できる。異なるASINだけを根拠とせず、提供資料に同一商品の色・入数違いと断定できる証拠はない。各商品は確認できた特徴に限って個別に紹介できる。記事は未提出のため記事本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
