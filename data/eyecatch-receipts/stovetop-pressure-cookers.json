@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "02c8e3f4e59ab7f50d0059cf240362bb2d4b1cb790851e7212d1cf9a0da03524",
+  "generated_at": "2026-12-25T14:50:28.001087+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c1d1b7fddee87a7865e390fd00f82253e5d9e4031a838d191776e39000b8b28a",
+  "member_binding_revision": 211,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "90b7893938e12c6192a59a3c587d78aef83b0ac4ad65e2b4644ed80589a91c4a",
+  "public_asset": {
+    "bytes": 122872,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c1d1b7fddee87a7865e390fd00f82253e5d9e4031a838d191776e39000b8b28a",
+    "public_sha256": "1b74da850f569b198d2ed0888b35c9b2e22d1e66b7b1f2fa61c37d19e6490f40",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 48.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T22-40-26-01a2ad6e-70a5-7621-b895-a4e850904359.jsonl",
+      "used_percent": 52.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 48.0,
+    "roll": 54,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T14:50:28.002392+00:00",
+  "summary": "Verified 1536x1024 PNG showing a stovetop pressure cooker's lid being positioned before cooking.",
+  "thread_id": "01a2ad6e-70a5-7621-b895-a4e850904359",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 100488,
+    "input_tokens": 106375,
+    "output_tokens": 585,
+    "reasoning_output_tokens": 29,
+    "total_tokens": 106960,
+    "uncached_input_tokens": 5887
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen preparation",
+  "visual_qa": {
+    "image_sha256": "c1d1b7fddee87a7865e390fd00f82253e5d9e4031a838d191776e39000b8b28a",
+    "model": "gpt-6-sol",
+    "reason": "圧力鍋のふたと取っ手を両手で扱う場面で、明らかな手指の異常や物体の破綻は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
