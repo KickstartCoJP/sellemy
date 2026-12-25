@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0ac8c2331faf0b9c36eec466c9dba69aa9bf6872d84723b99d0bfa18212de70d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 23303,
+    "member_binding_revision": 4,
+    "output_tokens": 1068,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 151,
+    "reused_product_qa": true,
+    "session_id": "01a2abc9-5ace-77a2-9d9f-e1b599d3a902",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "bfc247e33589afce772009a8edf2773b9c4bdf8e82bcc817e9e5fb189e3261e7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Jackery SolarSaga 100 ソーラーパネル 100W"
+          }
+        ],
+        "reason": "掲載タイトルはJackery SolarSaga 100の100W折りたたみ式ソーラーパネルと示す。評価4.3、レビュー2300件という提示データもあり、「人気・定番」の紹介対象として成立する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "DOKIO ソーラーパネル 20w ポータブルソーラー充電器"
+          }
+        ],
+        "reason": "掲載タイトルはDOKIOの20W携帯用ソーラーチャージャーと示す。評価4.2、レビュー1951件という提示データがあり、「人気・定番」に適合する。本文でポータブル電源への給電を勧めないよう、掲載抜粋のDC出力なしという記述を守る必要がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_and_dc",
+            "quote": "本体にUSB-AおよびType-C出力ポートを装備"
+          },
+          {
+            "axis_id": "usb_c_and_dc",
+            "quote": "付属の5 in 1 接続ケーブル（Anderson、XT60、DC8020、DC7909、DC5521）"
+          }
+        ],
+        "reason": "ZOUPWの110Wパネルとして識別できる。掲載抜粋はType-C出力ポートと、DC端子を含む接続ケーブルを明記しており、割り当てられた切り口に沿って紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_and_dc",
+            "quote": "DC出力とUSB Type-C出力ポートを備えており"
+          }
+        ],
+        "reason": "EcoFlowの45Wパネルとして識別できる。掲載抜粋がDC出力とUSB Type-C出力を明記する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rated_200w_class",
+            "quote": "ZOUPW 220W ソーラーパネル N型 16BB"
+          }
+        ],
+        "reason": "掲載タイトルはZOUPWの220Wパネルと示し、200W級の切り口に適合する。p3の110W品とは定格出力が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rated_200w_class",
+            "quote": "Jackery ソーラーパネル SolarSaga 200 200W"
+          }
+        ],
+        "reason": "掲載タイトルはJackery SolarSaga 200の200Wパネルと示し、200W級の切り口に適合する。p1のSolarSaga 100とは製品系列内の別出力モデルとして識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも携帯用ソーラーパネルで、各紹介切り口に2商品ずつ適合する。p1とp6はSolarSaga 100（100W）とSolarSaga 200（200W）、p3とp5はZOUPWの110W品と220W品として掲載されており、色や梱包だけの違いを示す証拠はない。各商品を個別に紹介できる事実がある。記事は未提出のため、記事のみを対象とする項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
