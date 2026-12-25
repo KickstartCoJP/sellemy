@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "570349decb18673f24c3fba2b125171055bc75517a68b74192c6a6f1a9a09fc8",
+  "generated_at": "2026-12-25T13:41:15.281721+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e864d3d023fb59587986870b7243c7ff8f4ebe834d020754c6bec3986a7850b5",
+  "member_binding_revision": 211,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f6547ce7062087989a1c1e03ea96d9a38a069ff620b188e21b32242902c93138",
+  "public_asset": {
+    "bytes": 99826,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e864d3d023fb59587986870b7243c7ff8f4ebe834d020754c6bec3986a7850b5",
+    "public_sha256": "c18307b3d2c27407c20a54ee6a6a040c8c03f57731dbbc0cfc4ecce0b1e41c61",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 48.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T19-49-32-01a2acd1-fb2c-7170-ac32-574796a800d0.jsonl",
+      "used_percent": 52.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 48.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T13:41:15.283755+00:00",
+  "summary": "1536x1024 PNG verified. A wired mouse and one cable bungee show the cable holder, arm, base, and desk placement.",
+  "thread_id": "01a2ad6e-70a5-7621-b895-a4e850904359",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 42596,
+    "input_tokens": 50527,
+    "output_tokens": 730,
+    "reasoning_output_tokens": 154,
+    "total_tokens": 51257,
+    "uncached_input_tokens": 7931
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle desk scene",
+  "visual_qa": {
+    "image_sha256": "e864d3d023fb59587986870b7243c7ff8f4ebe834d020754c6bec3986a7850b5",
+    "model": "gpt-6-sol",
+    "reason": "有線マウスのケーブルがマウスバンジーに保持されており、形状や接続に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
