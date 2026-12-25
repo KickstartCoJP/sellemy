@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "003eba98f5a5842c51deb68da368c8c874f9d777575f6b5a76aaa5a3d1ee12ad",
+  "generated_at": "2026-12-25T20:46:08.494624+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ba6e5972c3316faf968af57738d991eaf439b0b1835e8921505743b24ed696e4",
+  "member_binding_revision": 213,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e45d2ffbd808a1ebd621ed756fd31ac3580a21cca03d1f05d2b6d2f658cf75b1",
+  "public_asset": {
+    "bytes": 139776,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ba6e5972c3316faf968af57738d991eaf439b0b1835e8921505743b24ed696e4",
+    "public_sha256": "49e5b1bd949b1194b3a768ecee7d127479754a4f50e14a0a8f7d9bc7df21ca12",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 45.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T02-32-54-01a2ae43-44bf-7a60-9ff5-7161ceeb0335.jsonl",
+      "used_percent": 55.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 45.0,
+    "roll": 82,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T20:46:08.496126+00:00",
+  "summary": "家庭のキッチンでコンロ天板を布で拭く場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2ae43-44bf-7a60-9ff5-7161ceeb0335",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 134220,
+    "input_tokens": 138587,
+    "output_tokens": 748,
+    "reasoning_output_tokens": 20,
+    "total_tokens": 139335,
+    "uncached_input_tokens": 4367
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_kitchen_lifestyle",
+  "visual_qa": {
+    "image_sha256": "ba6e5972c3316faf968af57738d991eaf439b0b1835e8921505743b24ed696e4",
+    "model": "gpt-6-sol",
+    "reason": "手指や腕に明らかな形の異常はなく、コンロを拭く場面はキッチン掃除用洗剤の記事内容に合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
