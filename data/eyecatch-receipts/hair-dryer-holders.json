@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d1969be99d5d15a7557dd637b75ac448ad6ffb4f8be1ad4790de87883b9323c7",
+  "generated_at": "2026-12-25T18:03:22.632358+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e6978898e099cf2a02577b911aecea7227e1e92bb75a98965ad1a1a08ad820f3",
+  "member_binding_revision": 213,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b47b007efc6dbea1b60b7a108bab8be855557d78a7383f76ea73b271dd2815e2",
+  "public_asset": {
+    "bytes": 71950,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e6978898e099cf2a02577b911aecea7227e1e92bb75a98965ad1a1a08ad820f3",
+    "public_sha256": "7f7b3870b6a1ad32af2412418de9a419431dd4b9f2bd7b53362c51d29d7e0c67",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 46.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T02-32-54-01a2ae43-44bf-7a60-9ff5-7161ceeb0335.jsonl",
+      "used_percent": 54.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 46.0,
+    "roll": 84,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T18:03:22.634491+00:00",
+  "summary": "洗面台の棚下ホルダーにドライヤーを収める場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2ae43-44bf-7a60-9ff5-7161ceeb0335",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 70333,
+    "input_tokens": 74613,
+    "output_tokens": 729,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 75342,
+    "uncached_input_tokens": 4280
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_vanity",
+  "visual_qa": {
+    "image_sha256": "e6978898e099cf2a02577b911aecea7227e1e92bb75a98965ad1a1a08ad820f3",
+    "model": "gpt-6-sol",
+    "reason": "洗面台下のホルダーにヘアドライヤーを収納する場面が明瞭で、手や製品に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
