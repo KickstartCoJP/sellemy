@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a5b545d2e1a911e00d66421ba5a5a847b0e3e09d40df8f22af918a98411a94e0",
+  "generated_at": "2026-12-25T17:34:23.420494+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b69dfae58afff37c3aa46b84c5005612bced911cc4c7eb5eb773e39a97be279a",
+  "member_binding_revision": 213,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "dfaa7238edaf9aa2a447878bebcb8e9c646124400b9f73433cea898cd6e4c770",
+  "public_asset": {
+    "bytes": 116120,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b69dfae58afff37c3aa46b84c5005612bced911cc4c7eb5eb773e39a97be279a",
+    "public_sha256": "f1b8a6af5dfe7e826158ea25a4c399013de439846b28ea46384f827ec4b3e271",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 46.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T02-11-47-01a2ae2f-f104-7413-940e-a146cf07eacf.jsonl",
+      "used_percent": 54.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 46.0,
+    "roll": 74,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T17:34:23.421668+00:00",
+  "summary": "家庭のキッチンでエスプレッソを準備する一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2ae43-44bf-7a60-9ff5-7161ceeb0335",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 73220,
+    "input_tokens": 78765,
+    "output_tokens": 1439,
+    "reasoning_output_tokens": 240,
+    "total_tokens": 80204,
+    "uncached_input_tokens": 5545
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "b69dfae58afff37c3aa46b84c5005612bced911cc4c7eb5eb773e39a97be279a",
+    "model": "gpt-6-sol",
+    "reason": "エスプレッソマシンにポルタフィルターを取り付ける場面で、手や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
