@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "987f0a3c8a7380790a571d609974df976d0e481713a0a6d0e70bbbf3edd8cd37",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22734,
+    "member_binding_revision": 4,
+    "output_tokens": 1164,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 219,
+    "reused_product_qa": true,
+    "session_id": "01a2ae81-1f49-76e3-b813-2729ba628f06",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "597c58a1a31730189970d1265c2779454d98b30cd14955f11ca23e3acc80c804",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "practicalWsの白いシートとして識別できる。掲載文に「本棚、古い家具など、水やほこりのない平らで滑らかな面に貼り付け可能」とあり、家具表面を覆う用途に合う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "COSNIGHTの大理石調シートとして識別できる。掲載文に「キッチンカウンター、家具、ノート、引き出し、工芸品、ナイトスタンド、本棚、ドア」とあり、家具表面への使用を紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "synthetic_leather",
+            "quote": "この補修シートなら合皮レザーの裏が接着シールなので剥離紙をはがして貼るだけ簡単に補修ができます"
+          }
+        ],
+        "reason": "GELAISIの黒い合皮補修シートとして識別できる。掲載文に「ソファなどの破れ、傷などの補修」とある。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "synthetic_leather",
+            "quote": "ソファ・椅子・車やバイクのシート・自転車のサドル・バッグ・財布など、幅広い合皮製品の補修にお使いいただけます。破れ・キズ・はがれのケアに便利で"
+          }
+        ],
+        "reason": "モエライフの合皮補修シートとして識別できる。掲載文はソファ・椅子の合皮製品と破れ・キズを用途として挙げている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wood_grain",
+            "quote": "茶色の木目の壁紙は、平らで乾燥した滑らかな表面に適しており、家の装飾、古い家具の改修だけでなく、リビングルーム、ベッドルーム、キッチン、キャビネット、カウンター、カウンター、テーブル、引き出し、棚、ライナー、ドレッサー、本棚、本棚、ワードローブ、ドアパネル、手工芸品、装飾壁、オフィスなどに使用することができます."
+          }
+        ],
+        "reason": "HOLOMEYの茶色い木目調シートとして識別できる。掲載文は古い家具、テーブル、引き出しなどへの使用を挙げている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wood_grain",
+            "quote": "【木目調リメイクシート 多用途】改修ワードローブ、戸棚、食器棚、机、ドア、引出し、本棚、台面、玄関、テーブル"
+          }
+        ],
+        "reason": "TOTIOの木目調シートとして識別できる。掲載文は戸棚、机、引き出し、本棚、テーブルなどへの使用を挙げている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家具の表面を覆うシートとして紹介でき、割り当てられた切り口に適合する。掲載情報ではブランド、外観または用途がそれぞれ識別でき、同一商品の色・包装違いを示す積極的な証拠はない。記事本文がないため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
