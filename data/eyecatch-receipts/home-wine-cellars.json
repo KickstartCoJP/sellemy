@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1cef0549d703f9662b18254fa636ffd5bd05651c2621ef2a610091ca168fe234",
+  "generated_at": "2026-12-25T11:39:55.840872+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1ac483101dba9973e2aef6bbf890c861216524f2c32a6200f6942025a01a8f3b",
+  "member_binding_revision": 210,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c9db5c6f1757b1b1a2f2570bfea6ab635579dbd6325a8667b02b7a2def17dff1",
+  "public_asset": {
+    "bytes": 127672,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1ac483101dba9973e2aef6bbf890c861216524f2c32a6200f6942025a01a8f3b",
+    "public_sha256": "3dd3c057257124c4722c5366bece3a3f336db704e5b9577f62ca499d5dc3a0c8",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 49.0,
+      "resets_at": 1798322567,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T19-49-32-01a2acd1-fb2c-7170-ac32-574796a800d0.jsonl",
+      "used_percent": 51.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 49.0,
+    "roll": 96,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T11:39:55.842106+00:00",
+  "summary": "家庭のワインセラーにボトルを収める場面。収納と設置スペースが見える構図。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2acd1-fb2c-7170-ac32-574796a800d0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 99463,
+    "input_tokens": 103749,
+    "output_tokens": 807,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 104556,
+    "uncached_input_tokens": 4286
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home appliance editorial",
+  "visual_qa": {
+    "image_sha256": "1ac483101dba9973e2aef6bbf890c861216524f2c32a6200f6942025a01a8f3b",
+    "model": "gpt-6-sol",
+    "reason": "ワインセラーからボトルを取り出す場面で、手足や扉に明らかな破綻はなく、記事の内容とも一致しています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

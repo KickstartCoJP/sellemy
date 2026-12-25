@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1cef0549d703f9662b18254fa636ffd5bd05651c2621ef2a610091ca168fe234",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20776,
+    "member_binding_revision": 4,
+    "output_tokens": 980,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 217,
+    "reused_product_qa": true,
+    "session_id": "01a2acf8-5644-7412-ab10-76ddd5c8d0f7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c9db5c6f1757b1b1a2f2570bfea6ab635579dbd6325a8667b02b7a2def17dff1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載文に「WIE ワインセラー 8本収納」とあり、家庭用の少量収納モデルとして紹介できる。p2とはブランドが異なり、同一商品を示す根拠はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載文に「型番：PWC-251P-B」「最大8本収納可能」とあり、商品を識別できる。定番の小型ワインセラーとして紹介可能。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_temperature_zones",
+            "quote": "【温度設定(環境温度:25℃)】上段:8~18℃:下段:10~18℃"
+          }
+        ],
+        "reason": "Amazon掲載文に「PWC-502P-B」「上段:8~18℃:下段:10~18℃」「最大収納本数】18本」とあり、上下段の温度設定を紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_temperature_zones",
+            "quote": "温度管理の種類 2温度 設定温度 上室0-20℃ 下室5-20℃"
+          }
+        ],
+        "reason": "メーカーのSB38製品詳細に「温度管理の種類 2温度」「設定温度 上室0-20℃ 下室5-20℃」とあり、2温度管理の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "storage_32_plus",
+            "quote": "Antarctic Star ワインセラー 36本収納 125L コンプレッサー式"
+          }
+        ],
+        "reason": "Amazon掲載名に「Antarctic Star ワインセラー 36本収納 125L コンプレッサー式」とあり、32本以上の収納を求める読者に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "storage_32_plus",
+            "quote": "最大収納本数：32本収納可能"
+          }
+        ],
+        "reason": "Amazon掲載文に「PWC-781P-B」「最大収納本数：32本収納可能」とあり、32本以上の収納という切り口に合う。p2・p3とは型番と収納本数が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもワインセラー本体で、提示された商品名・型番・収納本数から別の商品として識別できる。各商品は割り当てられた紹介切り口に合い、掲載資料に基づく簡潔な個別紹介が可能。記事本文がないため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
