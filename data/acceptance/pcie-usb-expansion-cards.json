@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4a6bcf2dbdbfc449625da1027e4ba69bbf5190b78453f7e30ccc3020eabb697c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20862,
+    "member_binding_revision": 4,
+    "output_tokens": 1164,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 175,
+    "reused_product_qa": true,
+    "session_id": "01a2acb9-865d-7f30-a336-5fa9a8005e15",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "634a74eec4e47929af650d1a6fb1c3e9a4ab50f42465f112f6b57e90fd190e55",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "7ポートUSB 3.0PCIe拡張カード デスクトップPC用"
+          }
+        ],
+        "reason": "販売ページの表題は「7ポートUSB 3.0PCIe拡張カード」と明記する。USB端子をまとめて増設する候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "7つのUSBポート(4つのUSB Type-Aと3つのType-Cポート)、PCI Express(PCIe)拡張カード"
+          }
+        ],
+        "reason": "販売ページは「7つのUSBポート(4つのUSB Type-Aと3つのType-Cポート)」を備えるPCIeカードと明記する。p1とは端子構成が異なり、USB-AとUSB-Cを増やしたい用途で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c",
+            "quote": "GLOTRENDS U6A2C PCIe USB 拡張カード (8 ポート、2C+6A) USB3.2 Gen1"
+          }
+        ],
+        "reason": "販売ページの表題は型番U6A2Cと「8 ポート、2C+6A」を明記する。USB-C端子を2つ増設したい用途に合い、USB-A端子も備える構成として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c",
+            "quote": "玄人志向 USB3.2 Gen2 (10Gbps) Type-C×2 インターフェース カード (PCI-Express x4 接続) ASMedia社製 ASM3142 搭載 USB3.2C-P2-PCIE3"
+          }
+        ],
+        "reason": "販売ページの表題は型番USB3.2C-P2-PCIE3と「Type-C×2」を明記する。USB-C端子の増設用途に合う。p5とは型番、端子の種類、接続仕様が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "internal_header",
+            "quote": "仕様:USB3.2 Gen1(USB3.0) 2ポート(外部)+ 2ポート(ピンヘッダ)"
+          }
+        ],
+        "reason": "販売ページは型番USB3.0RA-P2H2-PCIEと「2ポート(外部)+ 2ポート(ピンヘッダ)」を明記する。ケース前面用の接続も増やしたい用途に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "internal_header",
+            "quote": "GLOTRENDS U3055-N PCIe USB 拡張カード (2 ポート、2A) USB3.2 Gen1"
+          },
+          {
+            "axis_id": "internal_header",
+            "quote": "外部USB-A 2ポートと内部19ピンUSB 3.0ヘッダー1基"
+          }
+        ],
+        "reason": "販売ページは型番U3055-Nと「外部USB-A 2ポートと内部19ピンUSB 3.0ヘッダー1基」を明記する。ケース前面用の接続を増やしたい用途に合う。p3とは型番と端子構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもPCIe接続のUSB増設カードで、各商品の端子構成または型番から個別に識別できる。割り当てられた紹介切り口にも適合し、各商品を事実に基づいて紹介できる。記事本文は未提出のため、記事のみを対象とする項目は判定していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
