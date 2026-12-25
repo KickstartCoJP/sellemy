@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "606d6399bddadf1be77262982cde28f5257ff5e9578cf67fc5a26c713a27477c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19457,
+    "member_binding_revision": 4,
+    "output_tokens": 1008,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 190,
+    "reused_product_qa": true,
+    "session_id": "01a2ac74-d4e9-75f2-8315-be3421435c24",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b0f9849cc055c73a7a33fbf6b21cb567832abbb1865b05fd01317c2e951367b8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「片手で押すだけ みじん切り器 チョッパー」とあり、手動チョッパーとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名に「ぶんぶんチョッパー5S」「BBC-23」とあり、900mlの手動みじん切り器として識別できる。掲載情報は「食洗機不可」と明記している。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mixing_attachment",
+            "quote": "混ぜ器付きなのでまんべんなく混ぜられます。"
+          }
+        ],
+        "reason": "掲載名に「みじん切り器」「混ぜ器付き」「CTC-A370」とあり、刻む用途と混ぜる用途の両方に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mixing_attachment",
+            "quote": "5枚カッター：お好みの粗さに食材を刻むことができます。ブレンダー：泡立てたり、混ぜ合わせることができます。"
+          }
+        ],
+        "reason": "掲載名に「ハンディチョッパーII K-HC6」とあり、掲載情報はカッターとブレンダーの用途をそれぞれ記載している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_compatible",
+            "quote": "食洗機対応"
+          }
+        ],
+        "reason": "掲載名に「ぶんぶんチョッパースーパー5」「BBC-24BR」とあり、900mlのみじん切り器として識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_compatible",
+            "quote": "食洗機対応"
+          }
+        ],
+        "reason": "掲載名に「ぶんぶんチョッパー Boss」「BBC-41」「1.5L」とあり、p2・p5とは容量と型番が異なるみじん切り器として識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも手動のみじん切り器で、掲載情報から個別に識別できる。p2はBBC-23・900ml・食洗機不可、p5はBBC-24BR・900ml・食洗機対応、p6はBBC-41・1.5L・食洗機対応と記載され、色や包装だけの違いを示す証拠はない。p3の「混ぜ器付き」、p4の「ブレンダー：泡立てたり、混ぜ合わせることができます」、p5とp6の「食洗機対応」は各担当グループを裏付ける。人気・定番グループのp1とp2にも商品識別と紹介に足る情報がある。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
