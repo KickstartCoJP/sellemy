@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "44737edac6b987f2861d649058a7213eb55d343b686998c4080497ba07902c6a",
+  "generated_at": "2026-12-25T13:24:52.446479+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "81e075abc665b18f20a9fdcb81465a889cf89d2577fbda29f2d54af5803ac345",
+  "member_binding_revision": 210,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6884cd1afbb9b742691019b1ffa54d595e5c1d27548e54f042902a3aeed1578f",
+  "public_asset": {
+    "bytes": 103364,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "81e075abc665b18f20a9fdcb81465a889cf89d2577fbda29f2d54af5803ac345",
+    "public_sha256": "73f14489372c185f65dc5ed43841ad5d05992cd57eabaa20fda0100d4663602c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 49.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T19-49-32-01a2acd1-fb2c-7170-ac32-574796a800d0.jsonl",
+      "used_percent": 51.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 49.0,
+    "roll": 85,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T13:24:52.447573+00:00",
+  "summary": "衣類の傷みに補修パッチの大きさと位置を合わせる一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2acd1-fb2c-7170-ac32-574796a800d0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 150757,
+    "input_tokens": 155034,
+    "output_tokens": 804,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 155838,
+    "uncached_input_tokens": 4277
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home mending editorial",
+  "visual_qa": {
+    "image_sha256": "81e075abc665b18f20a9fdcb81465a889cf89d2577fbda29f2d54af5803ac345",
+    "model": "gpt-6-sol",
+    "reason": "衣類の破れに補修用の布片を当てている場面で、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
