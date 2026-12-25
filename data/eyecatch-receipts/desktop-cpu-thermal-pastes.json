@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "75a4cf6ce0987c39b70a90b6f1da94fe8e1de6dfc1892cd6217bc22df3b513f4",
+  "generated_at": "2026-12-25T10:50:33.195012+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "987902d1b52407de592c0eb83d685bdb7636f5cb097b8282f002bde6fb04b36c",
+  "member_binding_revision": 210,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "af78340e4e6ca396be0a8ca56c16853bed323636a82287dda66e50ab4388b57f",
+  "public_asset": {
+    "bytes": 149996,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "987902d1b52407de592c0eb83d685bdb7636f5cb097b8282f002bde6fb04b36c",
+    "public_sha256": "048c359493b70cd67baa4d9022f2075fd9f3afb3dc6f225562f7ef8c560ff888",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 50.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T16-18-45-01a2ac11-00fa-7bf1-a3e3-e251537f61fb.jsonl",
+      "used_percent": 50.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 50.0,
+    "roll": 10,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T10:50:33.197090+00:00",
+  "summary": "CPUにグリスを塗る直前の自作PC作業シーン。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2acd1-fb2c-7170-ac32-574796a800d0",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 60013,
+    "input_tokens": 66633,
+    "output_tokens": 1121,
+    "reasoning_output_tokens": 113,
+    "total_tokens": 67754,
+    "uncached_input_tokens": 6620
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle workbench",
+  "visual_qa": {
+    "image_sha256": "987902d1b52407de592c0eb83d685bdb7636f5cb097b8282f002bde6fb04b36c",
+    "model": "gpt-6-sol",
+    "reason": "CPUにグリスを塗布する場面として自然で、手指や機材に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

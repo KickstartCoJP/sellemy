@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "75a4cf6ce0987c39b70a90b6f1da94fe8e1de6dfc1892cd6217bc22df3b513f4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20273,
+    "member_binding_revision": 4,
+    "output_tokens": 1154,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 288,
+    "reused_product_qa": true,
+    "session_id": "01a2acc3-4160-7ab0-98d3-ed0311b9deed",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "af78340e4e6ca396be0a8ca56c16853bed323636a82287dda66e50ab4388b57f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "(106,616)\n5つ星のうち4.5"
+          }
+        ],
+        "reason": "掲載タイトルの「ARCTIC MX-4 (4g)」で商品を識別できる。掲載情報にはCPU向けサーマルペーストとあり、レビュー件数も示されているため、定番商品を探す切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルの「Thermal Grizzly オーバークロック用特別設計高性能熱伝導グリス Kryonaut 1.5ml」で商品を識別できる。CPU用グリスであり、提供された評価・レビュー件数から人気・定番の切り口に適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_manual_spreading",
+            "quote": "ヒートシンクを取り付ける前に手で広げる必要のない簡単な塗布"
+          }
+        ],
+        "reason": "掲載タイトルの「Noctua NT-H2 3.5g」で商品を識別できる。掲載本文はヒートシンク装着前に手で広げる必要がないと明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_manual_spreading",
+            "quote": "MX-7は設計上、手動で塗り広げることができません。低い付着性により、クーラーの圧力で自然に広がり"
+          }
+        ],
+        "reason": "掲載タイトルの「ARCTIC MX-7 (8g)」でMX-4とは別モデルと識別できる。掲載本文は手動で塗り広げない塗布方法を明記している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nano_diamond",
+            "quote": "主成分 : ナノダイヤモンド、シリコン"
+          }
+        ],
+        "reason": "掲載タイトルの「ナノダイヤモンドグリス JP-DX1」で商品を識別できる。掲載本文は主成分としてナノダイヤモンドとシリコンを明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nano_diamond",
+            "quote": "主成分: ナノダイヤモンド、シリコン"
+          }
+        ],
+        "reason": "掲載タイトルの「ナノダイヤモンドグリス JP-DX2」でJP-DX1とは別モデルと識別できる。掲載本文は主成分としてナノダイヤモンドとシリコンを明記している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもデスクトップCPU向けグリスとして紹介でき、各切り口に2商品ずつ適合する。名称と掲載情報からMX-4とMX-7、JP-DX1とJP-DX2はそれぞれ別モデルと識別でき、色や容量だけの違いを示す証拠はない。商品ごとの簡潔な紹介に必要な情報がある。記事本文がないため、文章に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
