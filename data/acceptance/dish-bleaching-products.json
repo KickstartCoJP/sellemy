@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cf61acbff564f6d77838f2d3bb0e7a78681368403134fe9ced4bfbb5cdad7b25",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23078,
+    "member_binding_revision": 4,
+    "output_tokens": 1221,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 282,
+    "reused_product_qa": true,
+    "session_id": "01a2aaba-eecd-71c3-ac92-9a7ceb36c05a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "69d1c8512988faac517a10efdf2c90a45e79edf1500df626c3be65ab996c823a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "漬けおいたあと、よくすすぎ、食器用洗剤で洗ってください。"
+          }
+        ],
+        "reason": "公式の食器洗い案内に、漬けおき後はよくすすぎ食器用洗剤で洗うとある。粉末のオキシクリーン1500gとして識別でき、食器の漬けおき用途で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "容量・入数 1000mL×6 原液使用 除菌 消臭 漂白 アルカリ性 泡タイプ"
+          }
+        ],
+        "reason": "花王の製品情報で業務用キッチン泡ハイター1000mLと識別でき、使えるものに陶器・ガラス器、使えないものにメラミン食器が示されている。泡タイプの定番候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_volume_liquid",
+            "quote": "食器の黒ずみ・シミ・茶シブ等の漂白に。"
+          }
+        ],
+        "reason": "花王の製品情報はキッチンハイター業務用5kgを食器の漂白用途として示し、希釈して使う方法も記載している。5kgの液体タイプに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_volume_liquid",
+            "quote": "カネヨ石鹸株式会社 / カネヨキッチンブリーチ 5kg"
+          }
+        ],
+        "reason": "カネヨ石鹸の製品情報はカネヨキッチンブリーチ5kgと識別でき、食器の漂白中の取り扱いにも言及している。5kgの液体タイプに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishes_explicitly_listed",
+            "quote": "用途 ： キッチン用品 まな板、包丁、食器（茶碗、湯飲み、カップ）"
+          }
+        ],
+        "reason": "花王の製品情報は無臭性ハンディスプレー400mLと識別でき、用途に食器を明記している。p2の業務用1000mLとは無臭性という製品仕様も異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishes_explicitly_listed",
+            "quote": "ふきん、おしぼり、まな板、食器、ボール、ザル、プラスチック製品の漂白と除菌・除臭・茶しぶの漂白"
+          }
+        ],
+        "reason": "ライオンハイジーンの製品情報はニューブリーチ食添を食品に触れる厨房器具の除菌・漂白用と示し、掲載情報には食器の用途が明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも食器の漂白に関係する独立した製品として識別でき、指定された3つの紹介切り口に各2商品が適合する。p2は業務用泡スプレー、p3は希釈して使う5kgの液体であり、同一商品の容量違いを示す証拠はない。記事は未提出のため、記事本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
