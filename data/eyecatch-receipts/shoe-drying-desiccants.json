@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "426c13bdde7b2fc05f117fe29c9f821617557735f37e362feeaa8d56b6c6e857",
+  "generated_at": "2026-12-25T14:09:32.526871+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ad040e8275035675b67b621f02c944a484b9e666393ed2968343d71a380c80ae",
+  "member_binding_revision": 211,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e8bfd6ffab2b1da8ffd433e4c0b45fe2dab4193218e8c86b4304814a75a11b3a",
+  "public_asset": {
+    "bytes": 131200,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ad040e8275035675b67b621f02c944a484b9e666393ed2968343d71a380c80ae",
+    "public_sha256": "98813816f14679171aa3ba408f44449ca06d45bba6ede9c1ada8a542bf870e4d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 48.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/25/rollout-2026-12-25T22-40-26-01a2ad6e-70a5-7621-b895-a4e850904359.jsonl",
+      "used_percent": 52.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 48.0,
+    "roll": 51,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T14:09:32.529013+00:00",
+  "summary": "Verified 1536x1024 PNG showing a desiccant pouch being placed inside a shoe.",
+  "thread_id": "01a2ad6e-70a5-7621-b895-a4e850904359",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82946,
+    "input_tokens": 88820,
+    "output_tokens": 602,
+    "reasoning_output_tokens": 39,
+    "total_tokens": 89422,
+    "uncached_input_tokens": 5874
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home entryway",
+  "visual_qa": {
+    "image_sha256": "ad040e8275035675b67b621f02c944a484b9e666393ed2968343d71a380c80ae",
+    "model": "gpt-6-sol",
+    "reason": "靴と小分け袋が写っており、手指や物体に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
