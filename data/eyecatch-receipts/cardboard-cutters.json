@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "e873b4cf054fb1008a33d59d06e5b20dd096ef8426d89dfe95ee4402a5cd9673",
+  "generated_at": "2026-12-25T22:47:43.883768+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d550e74da0b4d370c6b2ae8257f9b72024890ef30c49d69bc75ab2a5eb517901",
+  "member_binding_revision": 215,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "754517c428d85fe60856a98ab684c0ecc9f0ac08017779f83a9ba6fd77500869",
+  "public_asset": {
+    "bytes": 120378,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d550e74da0b4d370c6b2ae8257f9b72024890ef30c49d69bc75ab2a5eb517901",
+    "public_sha256": "171f3f3a30f212d344c45a7ab0aabba04a3d11ccc37029ec40aeafe5dc06f8fd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 44.0,
+      "resets_at": 1798322566,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T07-30-37-01a2af53-d75c-7413-95b3-fbaf67522f2b.jsonl",
+      "used_percent": 56.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 44.0,
+    "roll": 1,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-25T22:47:43.884941+00:00",
+  "summary": "家庭で段ボール箱の梱包テープをカッターで開ける場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2af53-d75c-7413-95b3-fbaf67522f2b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64368,
+    "input_tokens": 70565,
+    "output_tokens": 739,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 71304,
+    "uncached_input_tokens": 6197
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle scene",
+  "visual_qa": {
+    "image_sha256": "d550e74da0b4d370c6b2ae8257f9b72024890ef30c49d69bc75ab2a5eb517901",
+    "model": "gpt-6-sol",
+    "reason": "段ボール箱をカッターで開ける場面が写っており、手や道具に明らかな視覚的欠陥は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

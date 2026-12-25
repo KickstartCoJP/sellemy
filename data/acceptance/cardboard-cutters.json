@@ -1,0 +1,108 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e873b4cf054fb1008a33d59d06e5b20dd096ef8426d89dfe95ee4402a5cd9673",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18962,
+    "member_binding_revision": 4,
+    "output_tokens": 1292,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 278,
+    "reused_product_qa": true,
+    "session_id": "01a2af5c-4d6d-7e20-9e65-b7b64013d0c0",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "754517c428d85fe60856a98ab684c0ecc9f0ac08017779f83a9ba6fd77500869",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B008RIS0UY）は「段ボール用 ダンちゃん」「DC-190F」と記載する。開梱向けの本体として識別でき、レビュー件数7933件も人気・定番の紹介切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B08LV9MCWF）は「ミドリ カッター ダンボールカッター 黒A 35409006」と記載する。段ボールカッターの本体であり、レビュー件数5524件も人気・定番の紹介切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_storage",
+            "quote": "商品サイズ:W4.7×D1.2×H4.7cm"
+          },
+          {
+            "axis_id": "magnetic_storage",
+            "quote": "使用できる面:マグネットがつく平らな面・スチール面"
+          }
+        ],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B0F2DHYW3T）は型番1351の段ボールカッター本体と、マグネットがつく面への収納を記載する。小型のマグネット付きという指定グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_storage",
+            "quote": "プラス ダンボールカッター アケトル 開梱用 オープナー マグネット ラベルリムーバー付 多機能カッター ブラック BC-011 36-753"
+          }
+        ],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B0DPKQG5BX）は「アケトル」BC-011を開梱用本体として記載し、マグネットとラベルリムーバーを明示する。指定グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "replaceable_blade",
+            "quote": "仕様:替刃式・左右両用\n適合替刃:XB239-2・XB239-10"
+          }
+        ],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B0989ZQHT8）は「替刃式カイコーンPRO 239B」を開梱用カッター本体として記載し、適合替刃も示す。刃を交換して使う指定グループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "replaceable_blade",
+            "quote": "仕様:替刃式、左右両用(左利きの方も使用可能)、グッドデザイン賞"
+          },
+          {
+            "axis_id": "replaceable_blade",
+            "quote": "スプリングで刃が自動的に戻る開梱用カッター"
+          }
+        ],
+        "reason": "掲載資料（https://www.amazon.co.jp/dp/B001D3AQE8）は「セーフティカッター 149B」を開梱用カッター本体として記載し、替刃式と刃の自動復帰を明示する。p5とは型番と記載された機構が異なり、指定グループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は段ボールの開梱に使う本体として識別でき、各2商品が指定された紹介グループに合う。p5とp6は同じブランドだが型番と記載された機構が異なり、同一商品の色・包装違いとする根拠はない。各商品について簡潔な紹介を支える事実がある。記事本文は未提出のため、記事のみを対象とする判定はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
