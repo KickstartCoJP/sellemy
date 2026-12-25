@@ -1,0 +1,431 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/home-fire-alarms.html",
+  "category": "gadget",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "heat_detection",
+      "keywords": [
+        "熱を感知するタイプ"
+      ],
+      "label": "熱を感知するタイプ"
+    },
+    {
+      "id": "slim_smoke_detection",
+      "keywords": [
+        "高さ3cm未満の薄型煙式"
+      ],
+      "label": "高さ3cm未満の薄型煙式"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/home-fire-alarms/home-fire-alarms.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "b663556ee520413fa33a32e7316e6a7b1926ad759daab1bca3b3bd4d1a6b6f6a",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 22394,
+      "member_binding_revision": 4,
+      "output_tokens": 1252,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 120,
+      "session_id": "01a2af1e-5d51-7392-9f26-a90f10390214",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "メーカー資料は「KRG-1D-X」「煙式」と明記している。住宅用の煙式警報器として紹介できる。出典: https://psi.nittan.com/downloadfile.php?ext=down&prod=1023&tk=b0b1bbc2a4ff9198fa3c83b4025249ad",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "メーカー資料は「FSKJ225-B-N」「煙式（光電式、2種）」と明記している。住宅用の煙式警報器として紹介できる。出典: https://www.nohmi.co.jp/webcatalog_006/mamorukun_df_22000/pageindices/index3.html",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "heat_detection",
+              "quote": "CRG-1D-X 移報なし・引きひも付。熱式 CRG-1D 型式番号 住警第26～83号。"
+            }
+          ],
+          "reason": "メーカー資料は「CRG-1D-X」「熱式」と明記しており、p1の煙式とは感知方式が異なる。出典: https://psi.nittan.com/downloadfile.php?ext=down&prod=1023&tk=b0b1bbc2a4ff9198fa3c83b4025249ad",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "heat_detection",
+              "quote": "FSLJ015-B-N 国家検定型式番号 住警第2019～3号 熱式（定温式、65℃相当）"
+            }
+          ],
+          "reason": "メーカー資料は「FSLJ015-B-N」「熱式（定温式、65℃相当）」と明記しており、p2の煙式とは感知方式が異なる。出典: https://www.nohmi.co.jp/webcatalog_006/mamorukun_df_22000/pageindices/index3.html",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "slim_smoke_detection",
+              "quote": "商品の寸法 10奥行き x 10幅 x 2.5高さ cm"
+            }
+          ],
+          "reason": "確認済みの商品掲載情報は「SHK48455K」、煙式、高さ2.5cmと記載している。薄型煙式の切り口に合う。出典: https://www.amazon.co.jp/dp/B0BZYC7D68",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "slim_smoke_detection",
+              "quote": "寸法 94.5mm×94.5mm×27.5mm（引掛フックを除く）。"
+            }
+          ],
+          "reason": "メーカー資料はSS-2LTシリーズを煙式、寸法を94.5mm×94.5mm×27.5mmと記載している。掲載商品の型番はSS-2LT-10HCCで、薄型煙式の切り口に合う。出典: https://www.hochiki.co.jp/pdf/support/personal/product_list/ss-2lt.pdf および https://www.amazon.co.jp/dp/B07DWPBD46",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品はいずれも住宅用火災警報器で、型番または感知方式から別商品として識別できる。各商品は割り当てられた紹介切り口に合い、確認できた事実に基づいて個別に紹介できる。記事本文がないため、記事に関する項目は判定対象外としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 煙式 10年 「音と光」でお知らせ (スイープブザー/感度補正/遅延付電池切れ音声警報) 日本消防検定協会試験合格 けむタンちゃん",
+      "asin": "B01GCA9Y4O",
+      "brand": "ニッタン(Nittan)",
+      "candidate_price_observed_at": "2026-12-25T21:08:50.034178+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61PGiur8jiL._AC_UL320_.jpg",
+      "observed_price": 2245,
+      "product_id": "AMZ-B01GCA9Y4O",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p1",
+      "review_count": 1325,
+      "search_key": "ニッタン(Nittan) 火災報知器 家庭用 煙式 10年 「音と光」でお知らせ (スイー",
+      "selection_reason": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 煙式 10年 「音と光」でお知らせ (スイープブザー/感度補正/遅延付電池切れ音声警報) 日本消防検定協会試験合格 けむタンちゃん",
+      "sources": [
+        {
+          "brand": "ニッタン(Nittan)",
+          "excerpt": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 煙式 10年 「音と光」でお知らせ (スイープブザー/感度補正/遅延付電池切れ音声警報) 日本消防検定協会試験合格 けむタンちゃん\nこの商品について\n【安心の日本メーカー】創業76年(昭和26年創立)を突破した日本の老舗メーカーでありセコムのグループ企業である[NITTAN(ニッタン)]が手掛ける住宅用火災警報機です。法人向けの商品では官公庁や大規模商業施設への納品実績が多数あり、確かな品質の商品をお客様へお届けしています。\n商品の特徴【1：スイープブザー警報】スピーカーを使ったスイープ音(ビュービュービュー)で家庭用品のブザー音と区別できる。【2：感度補正機能】汚れなどによる感度変化を常時監視し自動的に補正。経年変化による誤作動を低減【3：遅延付電池切れ音声警報】夜中や早朝に電池切れ音声警報を出にくくする機能。夜中の睡眠を妨げないように配慮しています。\n商品スペック：【感知方式】煙式【感度】光電式2種【音量】1mにて70ｄB以上【警報方法】音と光でお知らせ。警報音「ビュービュービュー(スピーカーによるスイープ音)」が鳴り、同時に表示灯が点滅(全方向から視認可能)【電源】専用リチウム電池DC3V(同梱)【電池寿命】約10年（機器交換の目安も約10年）【移報】なし【引きひも】あり(必要な方のみ警報音停止時、テスト時にご使用下さい)【自動試験機能】電池切れや故障を自動的にお知らせ【警報停止機能】作動停止時：5分、故障・電池切れ停止時：約12時間【大型ボタン採用】警報音停止時やテスト時に押しやすい【復旧方式】自己復旧方式【推奨設置場所】寝室･居室･階段･台所など【設置位置】天井面･壁面【外形寸法】φ100 × 40.5 mm【質量】約130g(電池含む)【使用温度範囲】0℃～40℃【付属品】取付ねじ2本、クギ2本、専用電池(警報器に組み込んであります)、取扱説明書【品質】日本消防検定協会の試験に合格しています。【メーカー保証】1年\n本体サイズ:直径100mm×高さ40.5mm\n電源:専用リチウム電池DC3V 300mA\n本体サイズ:直径100mm×高さ40.5mm\n電源:専用リチウム電池DC3V 300mA\n感知方式:煙式\n感度:光電式2種\n音量:1mにて70dB以上 表示件数を増やす › もっと見る\nブランド ニッタン(Nittan)\nスタイル 煙式(けむタンちゃん)\n電源 バッテリー式\n色 ホワイト\n商品の寸法 10奥行き x 10幅 x 4.1高さ cm\n商品の重量 130 g\nアラーム オーディブル\nユニット数 1 個\n商品の個数 1\nメーカー ニッタン(Nittan) 表示を増やす\nブランド: ニッタン(Nittan)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 煙式 10年 「音と光」でお知らせ (スイープブザー/感度補正/遅延付電池切れ音声警報) 日本消防検定協会試験合格 けむタンちゃん",
+          "url": "https://www.amazon.co.jp/dp/B01GCA9Y4O",
+          "verified": true
+        },
+        {
+          "brand": "ニッタン(Nittan)",
+          "excerpt": "KRG-1D-X 移報なし・引きひも付。煙式 KRG-1D 型式番号 住警第26～82号。外形寸法40.5mm。日本消防検定協会の試験に合格した検定品（住宅用火災警報器）。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ニッタン住宅用火災警報器 けむタンちゃん10 KRG-1D-X",
+          "url": "https://psi.nittan.com/downloadfile.php?ext=down&prod=1023&tk=b0b1bbc2a4ff9198fa3c83b4025249ad",
+          "verified": true
+        },
+        {
+          "brand": "消防庁",
+          "excerpt": "消防法令で寝室や階段室に設置が義務付けられているのは煙を感知する（煙式）住宅用火災警報器です。市町村の火災予防条例により、台所やその他の居室にも設置が必要な地域があります。合格の表示（型式適合検定に合格したものである旨の表示）。",
+          "http_status": 200,
+          "source_type": "government",
+          "title": "消防庁 住宅用火災警報器Q＆A",
+          "url": "https://www.fdma.go.jp/relocation/html/life/yobou_contents/qa/",
+          "verified": true
+        },
+        {
+          "brand": "消防庁",
+          "excerpt": "定期的に作動確認を行い、設置後10年を目安に交換しましょう。",
+          "http_status": 200,
+          "source_type": "government",
+          "title": "消防庁 住宅用火災警報器を設置しましょう",
+          "url": "https://www.fdma.go.jp/relocation/html/life/juukei.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 煙式 FSKJ225-B-N 【コンパクトタイプ】",
+      "asin": "B07L44NLW3",
+      "brand": "能美防災",
+      "candidate_price_observed_at": "2026-12-25T21:08:50.034178+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71gvIgrRjPL._AC_UL320_.jpg",
+      "observed_price": 2036,
+      "product_id": "AMZ-B07L44NLW3",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p2",
+      "review_count": 765,
+      "search_key": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 煙式 FSKJ225-B",
+      "selection_reason": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 煙式 FSKJ225-B-N 【コンパクトタイプ】",
+      "sources": [
+        {
+          "brand": "能美防災",
+          "excerpt": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 煙式 FSKJ225-B-N 【コンパクトタイプ】\nこの商品について\n住宅用火災警報器「まもるくん」シリーズで2019年度グッドデザイン賞受賞! 住空間との一体型を目指した薄く、フラットで、シンプルな外観\n種別:光電式住宅用防災警報器\n感知方式:煙式(光電式・2種)\n警報方式:音声式\n色:ナチュラルホワイト › もっと見る\nブランド 能美防災\nスタイル コンパクトタイプ\n電源 バッテリー式\n色 ホワイト\n商品の寸法 9.9奥行き x 9.9幅 x 2.6高さ cm\n商品の重量 80 g\nアラーム オーディブル\n商品の個数 1\nメーカー 能美防災 表示を増やす\nブランド: 能美防災",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 煙式 FSKJ225-B-N 【コンパクトタイプ】",
+          "url": "https://www.amazon.co.jp/dp/B07L44NLW3",
+          "verified": true
+        },
+        {
+          "brand": "能美防災",
+          "excerpt": "FSKJ225-B-N 国家検定型式番号 住警第30～4号 煙式（光電式、2種） 専用リチウム電池（電池寿命：約10年）",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "能美防災 住宅用火災警報器 FSKJ225-B-N",
+          "url": "https://www.nohmi.co.jp/webcatalog_006/mamorukun_df_22000/pageindices/index3.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 熱式 10年 「音と光」でお知らせ (スイープブザー/遅延付電池切れ音声警報) 日本消防検定協会試験合格 ねつタンちゃん 10 CRG-1D-X [メーカー保証1年]",
+      "asin": "B01GCAA08S",
+      "brand": "ニッタン(Nittan)",
+      "candidate_price_observed_at": "2026-12-25T21:08:50.034178+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "heat_detection",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/610hJuSSINL._AC_UL320_.jpg",
+      "observed_price": 2173,
+      "product_id": "AMZ-B01GCAA08S",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p3",
+      "review_count": 405,
+      "search_key": "ニッタン(Nittan) 火災報知器 家庭用 熱式 10年 「音と光」でお知らせ (スイー",
+      "selection_reason": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 熱式 10年 「音と光」でお知らせ (スイープブザー/遅延付電池切れ音声警報) 日本消防検定協会試験合格 ねつタンちゃん 10 CRG-1D-X [メーカー保証1年]",
+      "sources": [
+        {
+          "brand": "ニッタン(Nittan)",
+          "excerpt": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 熱式 10年 「音と光」でお知らせ (スイープブザー/遅延付電池切れ音声警報) 日本消防検定協会試験合格 ねつタンちゃん 10 CRG-1D-X [メーカー保証1年]\nこの商品について\n商品の特徴【1:スイープブザー警報】スピーカーを使ったスイープ音(ビュービュービュー)で家庭用品のブザー音と区別できる。【2:遅延付電池切れ音声警報】夜中や早朝に電池切れ音声警報を出にくくする機能。夜中の睡眠を妨げないように配慮しています。\n【安心の日本メーカー】創業76年(昭和26年創立)を突破した日本の老舗メーカーでありセコムのグループ企業である[NITTAN(ニッタン)]が手掛ける住宅用火災警報機です。法人向けの商品では官公庁や大規模商業施設への納品実績が多数あり、確かな品質の商品をお客様へお届けしています。\n商品スペック:【感知方式】熱式【感度】定温式65℃相当【音量】1mにて70ｄB以上【警報方法】音と光でお知らせ。警報音「ビュービュービュー(スピーカーによるスイープ音)」が鳴り、同時に表示灯が点滅(業界初のリング式表示灯で360度すべての方向から容易に視認可能)【電源】専用リチウム電池DC3V(同梱)【電池寿命】約10年(機器交換の目安も約10年)【移報】なし【引きひも】あり(必要な方のみ警報音停止時、テスト時にご使用下さい)【自動試験機能】電池切れや故障を自動的にお知らせ【警報停止機能】作動停止時:5分、故障・電池切れ停止時:約12時間【大型ボタン採用】警報音停止時やテスト時に押しやすい【復旧方式】自己復旧方式【推奨設置場所】調理の煙や湯気による誤報の発生が心配される台所など【設置位置】天井面・壁面【外形寸法】φ100 × 43.5 mm【質量】約120g(電池含む)【使用温度範囲】0℃~40℃【付属品】取付ねじ2本、クギ2本、専用電池(警報器に組み込んであります)、取扱説明書【品質】日本消防検定協会の試験に合格しています。【メーカー保証】1年\n色: 白 › もっと見る\nブランド ニッタン(Nittan)\nスタイル 熱式(ねつタンちゃん)\n電源 バッテリー式\n色 ホワイト\n商品の寸法 10奥行き x 10幅 x 4.4高さ cm\n商品の重量 0.12 g\nアラーム オーディブル\nユニット数 1 個\n商品の個数 1\nメーカー ニッタン(Nittan) 表示を増やす\nブランド: ニッタン(Nittan)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 熱式 10年 「音と光」でお知らせ (スイープブザー/遅延付電池切れ音声警報) 日本消防検定協会試験合格 ねつタンちゃん 10 CRG-1D-X [メーカー保証1年]",
+          "url": "https://www.amazon.co.jp/dp/B01GCAA08S",
+          "verified": true
+        },
+        {
+          "brand": "ニッタン(Nittan)",
+          "excerpt": "CRG-1D-X 移報なし・引きひも付。熱式 CRG-1D 型式番号 住警第26～83号。日本消防検定協会の試験に合格した検定品（住宅用火災警報器）。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ニッタン住宅用火災警報器 ねつタンちゃん10 CRG-1D-X",
+          "url": "https://psi.nittan.com/downloadfile.php?ext=down&prod=1023&tk=b0b1bbc2a4ff9198fa3c83b4025249ad",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 熱式 FSLJ015-B-N 【コンパクトタイプ】",
+      "asin": "B0813YCBCJ",
+      "brand": "能美防災",
+      "discovery_axis_id": "heat_detection",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/711nvqZF-uL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0813YCBCJ",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 283,
+      "search_key": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 熱式 FSLJ015-B",
+      "selection_reason": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 熱式 FSLJ015-B-N 【コンパクトタイプ】",
+      "sources": [
+        {
+          "brand": "能美防災",
+          "excerpt": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 熱式 FSLJ015-B-N 【コンパクトタイプ】\nこの商品について\n●住宅用火災警報器「まもるくん」シリーズで2019年度グッドデザイン賞受賞! 住空間との一体型を目指した薄く、フラットで、シンプルな外観&熱式住宅用火災警報器でフラット型を実現\n●種別:定温式住宅用防災警報器<br>●感知方式:熱式(定温式・65度相当)<br>●警報方式:音声式<br>●色:ナチュラルホワイト › もっと見る\nブランド 能美防災\nスタイル コンパクトタイプ\n電源 バッテリー式\n色 ホワイト\n商品の寸法 9.9奥行き x 9.9幅 x 2.6高さ cm\n商品の重量 80 g\nアラーム オーディブル\nユニット数 1 個\n商品の個数 1\nメーカー 能美防災 表示を増やす\nブランド: 能美防災",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 熱式 FSLJ015-B-N 【コンパクトタイプ】",
+          "url": "https://www.amazon.co.jp/dp/B0813YCBCJ",
+          "verified": true
+        },
+        {
+          "brand": "能美防災",
+          "excerpt": "FSLJ015-B-N 国家検定型式番号 住警第2019～3号 熱式（定温式、65℃相当） 専用リチウム電池（電池寿命：約10年）",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "能美防災 住宅用火災警報器 FSLJ015-B-N",
+          "url": "https://www.nohmi.co.jp/webcatalog_006/mamorukun_df_22000/pageindices/index3.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "パナソニック 住宅用火災警報器 けむり当番 薄型 2種 電池式・移報接点なし クールホワイト 1台 SHK48455K",
+      "asin": "B0BZYC7D68",
+      "brand": "パナソニック(Panasonic)",
+      "candidate_price_observed_at": "2026-12-25T21:08:50.034178+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "slim_smoke_detection",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41PFce7XLwL._AC_UL320_.jpg",
+      "observed_price": 2622,
+      "product_id": "AMZ-B0BZYC7D68",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p5",
+      "review_count": 728,
+      "search_key": "パナソニック(Panasonic) パナソニック 住宅用火災警報器 けむり当番 薄型 2種 電池",
+      "selection_reason": "●入数(台)：1<br>●電池式・単独型<br>●形状：露出型・薄型<br>●検定型式番号：住警第30～7号<br>●作動方式：煙式(光電式2種)<br>●警報音・音声警報(ピーク値)：1mにて約90dB(検定基準にもとづく自社測定による)(ピューピュー 火事です 火事です)<br>●移報接点：なし<br>●電源(同梱)：専用リチウム電池(品番：SH384552520) › もっと見る",
+      "sources": [
+        {
+          "brand": "パナソニック(Panasonic)",
+          "excerpt": "パナソニック 住宅用火災警報器 けむり当番 薄型 2種 電池式・移報接点なし クールホワイト 1台 SHK48455K\nこの商品について\n●入数(台)：1<br>●電池式・単独型<br>●形状：露出型・薄型<br>●検定型式番号：住警第30～7号<br>●作動方式：煙式(光電式2種)<br>●警報音・音声警報(ピーク値)：1mにて約90dB(検定基準にもとづく自社測定による)(ピューピュー 火事です 火事です)<br>●移報接点：なし<br>●電源(同梱)：専用リチウム電池(品番：SH384552520) › もっと見る\nブランド パナソニック(Panasonic)\nスタイル けむり当番\n電源 バッテリー式\n色 クールホワイト\n商品の寸法 10奥行き x 10幅 x 2.5高さ cm\n商品の重量 105 g\nアラーム オーディブル\n温度定格の上限 40 摂氏\nセンサータイプ 煙式\nユニット数 1 個 表示を増やす",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "パナソニック 住宅用火災警報器 けむり当番 薄型 2種 電池式・移報接点なし クールホワイト 1台 SHK48455K",
+          "url": "https://www.amazon.co.jp/dp/B0BZYC7D68",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ホーチキ 火災警報器 ホワイト 9.5×9.5×2.8cm 音声タイプ(煙式) SS-2LT-10HCC",
+      "asin": "B07DWPBD46",
+      "brand": "ホーチキ(Hochiki)",
+      "candidate_price_observed_at": "2026-12-25T21:08:50.034178+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "slim_smoke_detection",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/41GpC39sNxL._AC_UL320_.jpg",
+      "observed_price": 6480,
+      "product_id": "AMZ-B07DWPBD46",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p6",
+      "review_count": 556,
+      "search_key": "ホーチキ(Hochiki) ホーチキ 火災警報器 ホワイト 9.5×9.5×2.8cm 音声",
+      "selection_reason": "ホーチキ 火災警報器 ホワイト 9.5×9.5×2.8cm 音声タイプ(煙式) SS-2LT-10HCC",
+      "sources": [
+        {
+          "brand": "ホーチキ(Hochiki)",
+          "excerpt": "ホーチキ 火災警報器 ホワイト 9.5×9.5×2.8cm 音声タイプ(煙式) SS-2LT-10HCC\nサイズ:幅9.5×奥行9.5×高さ2.8cm\n音声タイプ(煙式)\n生産国:日本\n保証期間:1年\n電池寿命:約10年(電池寿命は使用頻度により異なります) › もっと見る\nASIN B07DWPBD46\nおすすめ度\n4.2 5つ星のうち4.2\n(556)\n5つ星のうち4.2\nAmazon 売れ筋ランキング\nDIY・工具・ガーデン - 9,337位 (DIY・工具・ガーデンの売れ筋ランキングを見る)\n火災警報器 - 26位\nAmazon.co.jp での取り扱い開始日 2018/6/21\nブランド\n‎ホーチキ(Hochiki)\n製品型番\n‎SS-2LT-10HCC\n製品サイズ\n‎1 x 1 x 1 cm; 100 g\n色\n‎ホワイト\n表札の名字\n‎フラット\n電源\n‎バッテリー式\n入数\n‎1\nレーザークラス\n‎個\n付属品\n‎なし\n電池付属\n‎はい\nバッテリータイプ\n‎二酸化マンガンリチウム\n保証について\n‎1年\n商品の重量\n‎100 g\nブランド: ホーチキ(Hochiki)",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ホーチキ 火災警報器 ホワイト 9.5×9.5×2.8cm 音声タイプ(煙式) SS-2LT-10HCC",
+          "url": "https://www.amazon.co.jp/dp/B07DWPBD46",
+          "verified": true
+        },
+        {
+          "brand": "ホーチキ(Hochiki)",
+          "excerpt": "商品記号 SS-2LT-10HC□。型式番号 住警第２９～１号。感知方式 煙式（光電式：2種）。寸法 94.5mm×94.5mm×27.5mm（引掛フックを除く）。消防法令適合品。",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "ホーチキ 住宅用火災警報器 SS-2LTシリーズ 取扱説明書",
+          "url": "https://www.hochiki.co.jp/pdf/support/personal/product_list/ss-2lt.pdf",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B01GCA9Y4O",
+            "reason": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 煙式 10年 「音と光」でお知らせ (スイープブザー/感度補正/遅延付電池切れ音声警報) 日本消防検定協会試験合格 けむタンちゃん"
+          },
+          {
+            "anchor": null,
+            "asin": "B07L44NLW3",
+            "reason": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 煙式 FSKJ225-B-N 【コンパクトタイプ】"
+          }
+        ]
+      },
+      {
+        "axis_id": "heat_detection",
+        "products": [
+          {
+            "anchor": {
+              "quote": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 熱式 10年 「音と光」でお知らせ (スイープブザー/遅延付電池切れ音声警報) 日本消防検定協会試験合格 ねつタンちゃん 10 CRG-1D-X [メーカー保証1年]",
+              "source_url": "https://www.amazon.co.jp/dp/B01GCAA08S"
+            },
+            "asin": "B01GCAA08S",
+            "reason": "ニッタン(NITTAN) 【日本製】 火災報知器 家庭用 熱式 10年 「音と光」でお知らせ (スイープブザー/遅延付電池切れ音声警報) 日本消防検定協会試験合格 ねつタンちゃん 10 CRG-1D-X [メーカー保証1年]"
+          },
+          {
+            "anchor": {
+              "quote": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 熱式 FSLJ015-B-N 【コンパクトタイプ】",
+              "source_url": "https://www.amazon.co.jp/dp/B0813YCBCJ"
+            },
+            "asin": "B0813YCBCJ",
+            "reason": "能美防災 住宅用火災警報器 グッドデザイン賞受賞 熱式 FSLJ015-B-N 【コンパクトタイプ】"
+          }
+        ]
+      },
+      {
+        "axis_id": "slim_smoke_detection",
+        "products": [
+          {
+            "anchor": {
+              "quote": "●入数(台)：1<br>●電池式・単独型<br>●形状：露出型・薄型<br>●検定型式番号：住警第30～7号<br>●作動方式：煙式(光電式2種)<br>●警報音・音声警報(ピーク値)：1mにて約90dB(検定基準にもとづく自社測定による)(ピューピュー 火事です 火事です)<br>●移報接点：なし<br>●電源(同梱)：専用リチウム電池(品番：SH384552520) › もっと見る",
+              "source_url": "https://www.amazon.co.jp/dp/B0BZYC7D68"
+            },
+            "asin": "B0BZYC7D68",
+            "reason": "●入数(台)：1<br>●電池式・単独型<br>●形状：露出型・薄型<br>●検定型式番号：住警第30～7号<br>●作動方式：煙式(光電式2種)<br>●警報音・音声警報(ピーク値)：1mにて約90dB(検定基準にもとづく自社測定による)(ピューピュー 火事です 火事です)<br>●移報接点：なし<br>●電源(同梱)：専用リチウム電池(品番：SH384552520) › もっと見る"
+          },
+          {
+            "anchor": {
+              "quote": "ホーチキ 火災警報器 ホワイト 9.5×9.5×2.8cm 音声タイプ(煙式) SS-2LT-10HCC",
+              "source_url": "https://www.amazon.co.jp/dp/B07DWPBD46"
+            },
+            "asin": "B07DWPBD46",
+            "reason": "ホーチキ 火災警報器 ホワイト 9.5×9.5×2.8cm 音声タイプ(煙式) SS-2LT-10HCC"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 24,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "home-fire-alarms"
+}
