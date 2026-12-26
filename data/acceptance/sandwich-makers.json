@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3c8c9e12ada09026443aa45afe725b35c372f3db6d5d4b7a7b68e3c53b8df9bd",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 19840,
+    "input_tokens": 19958,
+    "member_binding_revision": 4,
+    "output_tokens": 919,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 191,
+    "reused_product_qa": true,
+    "session_id": "01a2b256-fea4-7201-8fe4-160645469c32",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d82dc3c054eeb7e4066734c144fc0879bb5e11e6f4d3b516992fee50ad5b2500",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "4.2、3946件のレビュー"
+          }
+        ],
+        "reason": "掲載資料に「あつほかダイニング AM-9867」「ガス火専用」「本体は分解できる」とあり、定番候補として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "4.4、3425件のレビュー"
+          }
+        ],
+        "reason": "掲載資料でLatunaの直火・IH対応タイプと識別でき、上下分離型という構造も記されている。人気・定番の候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ih_compatible",
+            "quote": "IH対応"
+          }
+        ],
+        "reason": "掲載資料に「あつほかダイニング AM-9868」「IH対応」とあり、ガス火専用のp1とは型番と対応熱源が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ih_compatible",
+            "quote": "対応熱源:ガス火、IH(100V/200V)"
+          }
+        ],
+        "reason": "掲載資料で杉山金属「サンドdeグルメ」と識別でき、ガス火とIHの対応が明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_storage",
+            "quote": "サイズ:約38.5×20×4cm"
+          }
+        ],
+        "reason": "掲載資料にワイド型の「あつほかダイニング MB-1772」と寸法が記されており、サイズを切り口に紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "size_storage",
+            "quote": "収納時サイズ:幅13.6×奥行19.2×高さ5.3cm"
+          }
+        ],
+        "reason": "掲載資料でSOTOのST-952と識別でき、折りたたみ式ハンドルと収納時寸法が記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもホットサンドメーカーで、各紹介切り口に2商品ずつ適合する。p1とp3は同系列だが型番と対応熱源が異なり、p5はワイド型の別型番である。重複を示す積極的な根拠はない。商品ごとの紹介に必要な事実は提示された資料で確認できる。記事は未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
