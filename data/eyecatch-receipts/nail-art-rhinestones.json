@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3732717b5a8ad788f16f7ca9b49f9ca29534d5909fe5c2d7b57fca91316043dc",
+  "generated_at": "2026-12-26T02:02:33.684551+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b950a953b9758bcd685b5e0198f7cdc571d15dd056be3e8de291714891a47603",
+  "member_binding_revision": 216,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f1ad9c9efa5ac1316d0668a61299d3f1985065635c441c11ea54dbd9b780901c",
+  "public_asset": {
+    "bytes": 109650,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b950a953b9758bcd685b5e0198f7cdc571d15dd056be3e8de291714891a47603",
+    "public_sha256": "be55156c9f6c344053a0652e864918c5817a4eefb4641161edc9af16282bd87d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T10-46-43-01a2b007-5e78-74c3-bcad-13d6c286527c.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 74,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T02:02:33.686273+00:00",
+  "summary": "色とサイズの異なるラインストーンを選び、爪に置く場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2b007-5e78-74c3-bcad-13d6c286527c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 81083,
+    "input_tokens": 87132,
+    "output_tokens": 748,
+    "reasoning_output_tokens": 20,
+    "total_tokens": 87880,
+    "uncached_input_tokens": 6049
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty nail care close-up",
+  "visual_qa": {
+    "image_sha256": "b950a953b9758bcd685b5e0198f7cdc571d15dd056be3e8de291714891a47603",
+    "model": "gpt-6-sol",
+    "reason": "ネイルにラインストーンを置く場面が明瞭で、見えている手指や道具に明らかな形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
