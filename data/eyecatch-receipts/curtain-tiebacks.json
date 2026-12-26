@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "49bdd7868fb8a1252dc23a56346660435e547a45267dd072788d93e8da5079a5",
+  "generated_at": "2026-12-26T09:32:23.343671+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ec1d69aaaeae22c0714e6c150010405c1ab47622c3d5983260aed06f75c863cd",
+  "member_binding_revision": 218,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fe9bb4e25e226251918a0525049bbdfb07ea699f5cbfa9c9b8a6f2f62df96c9b",
+  "public_asset": {
+    "bytes": 137976,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ec1d69aaaeae22c0714e6c150010405c1ab47622c3d5983260aed06f75c863cd",
+    "public_sha256": "b8f6512d3f3264085a1fd344458dee2bbf0f49ce63dfa3c1741d32c8c41b9a03",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T15-50-21-01a2b11d-5d89-76c0-b06e-fce98b39b93f.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 15,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T09:32:23.345066+00:00",
+  "summary": "室内でカーテンを束ね、タッセルを房掛けに留める一場面。生成結果のPNG形式と1536×1024の寸法を確認しました。",
+  "thread_id": "01a2b11d-5d89-76c0-b06e-fce98b39b93f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 126262,
+    "input_tokens": 130373,
+    "output_tokens": 711,
+    "reasoning_output_tokens": 22,
+    "total_tokens": 131084,
+    "uncached_input_tokens": 4111
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "daily_lifestyle",
+  "visual_qa": {
+    "image_sha256": "ec1d69aaaeae22c0714e6c150010405c1ab47622c3d5983260aed06f75c863cd",
+    "model": "gpt-6-sol",
+    "reason": "手でカーテンタッセルを留める場面が写っており、明らかな指や物の形の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
