@@ -1,0 +1,122 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "175fa84f109f8e941248787ce92b1bf1cd65581cfeac52a2967f3d42fcdc401a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20439,
+    "member_binding_revision": 4,
+    "output_tokens": 1222,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 157,
+    "reused_product_qa": true,
+    "session_id": "01a2b095-8f56-7e51-a740-0329bf9c9503",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b00ad90ffcc3f2ba12ff9cf566b8b3b937c267708fadbddfa31980efb4f3a6ec",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "iHouse all 耐震ジェル 極 耐震マット 粘着マット"
+          },
+          {
+            "axis_id": "popular",
+            "quote": "4.4 5つ星のうち4.4\n(3,887)"
+          }
+        ],
+        "reason": "掲載情報に「iHouse all 耐震ジェル 極」と「4cm×4cm×0.5cm」の記載があり、置く物の下に使う耐震ジェルとして紹介できる。「4.4」「(3,887)」の掲載情報も人気・定番の切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【SOSOYOKI】 耐震マット プレミアム 超強力タイプ"
+          },
+          {
+            "axis_id": "popular",
+            "quote": "4.4 5つ星のうち4.4\n(1,582)"
+          }
+        ],
+        "reason": "掲載情報に「SOSOYOKI」「耐震マット プレミアム」と型番「ZT-4504」があり、p1とは別ブランドの商品として識別できる。「4.4」「(1,582)」の掲載情報が人気・定番の切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_furniture_base",
+            "quote": "ニトムズ 家具転倒防止安定板 ふんばる君 ねじ・くぎ不要 長さ90cm 1枚入 M5880"
+          }
+        ],
+        "reason": "「ニトムズ 家具転倒防止安定板 ふんばる君」「長さ90cm」「M5880」と識別でき、家具の底面に沿わせる長尺タイプに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_furniture_base",
+            "quote": "長さ90cm(30cm×3枚) UEQ-303 平安伸銅工業"
+          }
+        ],
+        "reason": "「平安伸銅工業」「UEQ-303」「長さ90cm(30cm×3枚)」と識別できる。3枚で家具の底面に沿わせる長尺タイプとして紹介でき、p3とはブランドと製品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_furniture_base",
+            "quote": "カクセー 家具転倒防止 安定板 耐震 ストッパー ブラウン 約長さ20.7×幅5×高さ1.2cm(1枚あたり)"
+          },
+          {
+            "axis_id": "short_furniture_base",
+            "quote": "メーカー型番:31605"
+          }
+        ],
+        "reason": "「カクセー 家具転倒防止 安定板」「約長さ20.7×幅5×高さ1.2cm」と型番「31605」の記載があり、家具の下に置く短いストッパーとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_furniture_base",
+            "quote": "デビカ 耐震 家具 転倒防止 たおれま ストッパー 幅100mm 2個入2P 703829"
+          }
+        ],
+        "reason": "「デビカ」「たおれま ストッパー」「幅100mm」「703829」と識別でき、家具の下に置く短いストッパーに適合する。p5とはブランドと製品名が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。掲載情報から6商品をそれぞれ識別でき、耐震ジェル、家具の底面に沿わせる長尺タイプ、家具の下に置く短いストッパータイプとして、割り当てられた紹介切り口に適合する。明白な重複や対象外の商品は見当たらない。耐震性能などの宣伝上の数値は、この判定で実証済みとは扱わない。記事がないため記事本文に関する項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

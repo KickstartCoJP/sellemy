@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "175fa84f109f8e941248787ce92b1bf1cd65581cfeac52a2967f3d42fcdc401a",
+  "generated_at": "2026-12-26T04:31:55.889859+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "40d962fdc42cb4c721cc3d5d7fc3517d73147848aa43c36f0848a108ee11751d",
+  "member_binding_revision": 217,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b00ad90ffcc3f2ba12ff9cf566b8b3b937c267708fadbddfa31980efb4f3a6ec",
+  "public_asset": {
+    "bytes": 146254,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "40d962fdc42cb4c721cc3d5d7fc3517d73147848aa43c36f0848a108ee11751d",
+    "public_sha256": "3fefa54305a6dbd933ed9f777beba33da9008e15c00c4c13ba69cedcd8b7888f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T12-39-29-01a2b06e-9e1b-7a12-8fd4-530ddea58fb7.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 2,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T04:31:55.891076+00:00",
+  "summary": "本棚の底面と床の接点を確認し、安定板を差し込む場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b06e-9e1b-7a12-8fd4-530ddea58fb7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 106264,
+    "input_tokens": 112626,
+    "output_tokens": 751,
+    "reasoning_output_tokens": 50,
+    "total_tokens": 113377,
+    "uncached_input_tokens": 6362
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_installation",
+  "visual_qa": {
+    "image_sha256": "40d962fdc42cb4c721cc3d5d7fc3517d73147848aa43c36f0848a108ee11751d",
+    "model": "gpt-6-sol",
+    "reason": "家具の足元に安定板を設置する場面が写っており、手指や家具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
