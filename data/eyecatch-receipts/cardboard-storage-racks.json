@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d0cb229a8e93e974dd86612dfbfb360b146830563adc26a786b9b9d7ff80980e",
+  "generated_at": "2026-12-26T21:37:48.132413+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f6f1ef055fb29c933e120ddf28049b7f7f1db1efca2d5e63aecf0397cab16e6e",
+  "member_binding_revision": 222,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "92cec7d7af4cfc3e958c672d47a30909c02ef28c9a61b56bdd1bc40a504e7173",
+  "public_asset": {
+    "bytes": 164954,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f6f1ef055fb29c933e120ddf28049b7f7f1db1efca2d5e63aecf0397cab16e6e",
+    "public_sha256": "435008663a8a57ff27e0683a5b7126a9dd5e3096397a06cfb3c55a78d788dbfb",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T04-51-08-01a2b3e8-300c-79f1-b656-96c5e7780872.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 84,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T21:37:48.134618+00:00",
+  "summary": "玄関脇でダンボールを保管し、回収に向けて束ねる場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b3e8-300c-79f1-b656-96c5e7780872",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 135459,
+    "input_tokens": 141770,
+    "output_tokens": 954,
+    "reasoning_output_tokens": 60,
+    "total_tokens": 142724,
+    "uncached_input_tokens": 6311
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "f6f1ef055fb29c933e120ddf28049b7f7f1db1efca2d5e63aecf0397cab16e6e",
+    "model": "gpt-6-sol",
+    "reason": "ダンボールをストッカーに立てて保管する場面が写っており、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
