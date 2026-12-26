@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "fc0fc23371e442f20ba540aa349a98e0c33a41e066a4c197a8f6c3bcdb8c80c1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20770,
+    "member_binding_revision": 4,
+    "output_tokens": 1082,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 117,
+    "reused_product_qa": true,
+    "session_id": "01a2b301-d4dc-7a93-99ed-ac0f73450565",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "834880e762a6369da9f73db090a805b32b96d6b4df28ef4cf97f715427b10e5b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはbagasinのノートPCケースを示す。商品説明の「弾性EVAパディング」「余分な 2 つのメッシュポケット」は、この商品を具体的に紹介する根拠になる。出典：https://www.amazon.co.jp/dp/B0BLNF8V1K",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはMigeecの13.3インチ用ノートPCケースを示す。商品説明の「3層構造」「持ち手は収納可能」は、この商品を具体的に紹介する根拠になる。出典：https://www.amazon.co.jp/dp/B0B5T8NYF4",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_padding",
+            "quote": "ウエーブ形状の低反発ポリウレタン(低反発ウエーブフォーム)"
+          }
+        ],
+        "reason": "掲載タイトルの型番はZSB-IBUB02BK。商品説明に「ウエーブ形状の低反発ポリウレタン」とあり、フォーム状の緩衝材という切り口に合う。出典：https://www.amazon.co.jp/dp/B008CLR2BO",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_padding",
+            "quote": "内側はネオプレンフォーム層と柔らかなフリース裏地を採用"
+          }
+        ],
+        "reason": "掲載タイトルはMOSISOの16インチ用ノートPCケースを示す。商品説明に「ネオプレンフォーム層と柔らかなフリース裏地」とあり、フォーム状の緩衝材という切り口に合う。出典：https://www.amazon.co.jp/dp/B0CBX18FDB",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "edge_padding",
+            "quote": "四角にある特許取得のゴム「CornerArmor」クッション、PC四辺をフル周る厚手の高弾性エッジ"
+          }
+        ],
+        "reason": "掲載タイトルはtomtocの15.6～16インチ用PCケースを示す。商品説明に四角の「CornerArmor」クッションと四辺のエッジへの言及があり、角や側面の緩衝材という切り口に合う。出典：https://www.amazon.co.jp/dp/B073TVG5CX",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "edge_padding",
+            "quote": "ケース内部には、収納機器の周囲を360度保護する、クッション内蔵のコーナーガードを備えています。"
+          }
+        ],
+        "reason": "掲載タイトルの型番はBM-IBSP14NBK。商品説明に「クッション内蔵のコーナーガード」とあり、角や側面の緩衝材という切り口に合う。出典：https://www.amazon.co.jp/dp/B0B4NN6DVP",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもノートPC用ケースで、提示された3つの紹介切り口に各2件ずつ適合する。p3とp6は同一ブランドだが、掲載タイトルにそれぞれ「ZSB-IBUB02BK」「BM-IBSP14NBK」と異なる型番があり、掲載内容も異なる構造を示す。同一商品の色・数量違いと判断する根拠はない。各商品の紹介に使える事実が提示されている。記事本文は未提出のため、本文に関する項目は未評価とする。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
