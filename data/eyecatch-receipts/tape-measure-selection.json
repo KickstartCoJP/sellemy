@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f8a082eec937a6441ad540953f5d5cfa50a88f828980270e16ff9018bebc8e67",
+  "generated_at": "2026-12-26T10:20:18.465672+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3348b6d8ee60aa112b8e3782602bf81e9ddcac388118e3e60734f57613979a7e",
+  "member_binding_revision": 219,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7744934896072c264ec5acedc43904f2d9e70911e4476ca46f3f96634dfb16bb",
+  "public_asset": {
+    "bytes": 97690,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3348b6d8ee60aa112b8e3782602bf81e9ddcac388118e3e60734f57613979a7e",
+    "public_sha256": "3335c49424264180c7892a6067aa465e31ca8283f428e5df9b74dcf217d391c6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T19-07-01-01a2b1d1-6bd1-77e2-b44d-1a621cf443de.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 43,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T10:20:18.466948+00:00",
+  "summary": "家庭の棚板をコンベックスで測る一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b1d1-6bd1-77e2-b44d-1a621cf443de",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 57446,
+    "input_tokens": 61584,
+    "output_tokens": 644,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 62228,
+    "uncached_input_tokens": 4138
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "3348b6d8ee60aa112b8e3782602bf81e9ddcac388118e3e60734f57613979a7e",
+    "model": "gpt-6-sol",
+    "reason": "棚の長さをコンベックスで測っており、手や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
