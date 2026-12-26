@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5f7425d767f455de302cccba9bd68af7077532dc87224c8d6286d404733c6d21",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22872,
+    "member_binding_revision": 4,
+    "output_tokens": 1151,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 278,
+    "reused_product_qa": true,
+    "session_id": "01a2b125-d44d-7113-ac5c-02073d537aa6",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1ec851f40098573315bb9189d4784026e221735b59b6b2e073b308ae86962fb8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies a PORTTA 4×2 HDMI matrix with Toslink and 3.5 mm audio extraction (https://www.amazon.co.jp/dp/B0CD17C9NN). It supports an introduction within the supplied general discovery group.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies the BLUPOW VA45 as an HDMI audio separator with optical digital and R/L analog outputs (https://www.amazon.co.jp/dp/B01M6XIVAQ). It supports an introduction within the supplied general discovery group.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "optical_4k30",
+            "quote": "Fire TV Stick用HDMI 音声分離器 4K@30Hz オーディオ抽出器 HDMI&光出力 Dolby/DTS 5.1対応 CAMWAY"
+          }
+        ],
+        "reason": "The verified listing identifies a CAMWAY HDMI audio extractor for Fire TV Stick with a distinct direct-plug design (https://www.amazon.co.jp/dp/B0FYFJ9HB2). Its stated resolution and optical output fit the assigned group.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "optical_4k30",
+            "quote": "【HDMI1.4・HDCP1.4対応】4K（3840*2160p@30Hz）、フルHD（1920*1080p@60Hz）、3D映像に対応します。"
+          }
+        ],
+        "reason": "The verified listing identifies the ELEVIEW EHD-031N as an HDMI audio separator with optical output (https://www.amazon.co.jp/dp/B01KBNL39C). Its stated 4K/30Hz support fits the assigned group.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "arc_4k60",
+            "quote": "PORTTA HDMI マトリックス 4入力 4出力 4K 60Hz 4イン 4アウト スイッチスプリッター 4x4 ARC付き Toslink 3.5mmオーディオエクストラクター"
+          }
+        ],
+        "reason": "The verified listing identifies a PORTTA 4×4 HDMI matrix, structurally distinct from p1's 4×2 model (https://www.amazon.co.jp/dp/B0DHKT8RGR). Its stated ARC and 4K/60Hz capabilities fit the assigned group.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "arc_4k60",
+            "quote": "OREI HDMIオーディオエクストラクター ARC 4K@60Hz、ダウンミックス、CEC、HDCP 2.2、L/R、光学。"
+          }
+        ],
+        "reason": "The verified listing identifies the OREI HDA-915 as an HDMI audio extractor with ARC, optical and analog outputs (https://www.amazon.co.jp/dp/B0GM1KRNZD). Its stated 4K/60Hz support fits the assigned group.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. Six listings identify relevant HDMI audio extraction products. The potentially similar PORTTA items have different 4×2 and 4×4 input/output structures; no affirmative evidence establishes a duplicate. Each item fits its assigned editorial group and has enough sourced facts for a concise introduction. No article was supplied, so article-only fields are false.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
