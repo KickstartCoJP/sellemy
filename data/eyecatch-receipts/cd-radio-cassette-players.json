@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5f972eb1343e9f2d802e39ff04b8f2163af0b72e578837141a5db21925e16b11",
+  "generated_at": "2026-12-26T02:39:35.878824+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7717192f53ff3fd68f3fd612ea9303f428c477f7ef54f9e8bb4f685ef9921324",
+  "member_binding_revision": 216,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7a3f89a92f11dfbe661eff113cf1b03301b34e1882d421ccb2a2ecb3c4564656",
+  "public_asset": {
+    "bytes": 188550,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7717192f53ff3fd68f3fd612ea9303f428c477f7ef54f9e8bb4f685ef9921324",
+    "public_sha256": "efa9af8aa7c2193521018faf21734c5cc753dec82a284b4772046d3f8aeedb78",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T10-46-43-01a2b007-5e78-74c3-bcad-13d6c286527c.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 76,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T02:39:35.880943+00:00",
+  "summary": "リビングのCDラジオにディスクを入れる場面を制作。PNG形式、1536x1024、保存先を確認済み。",
+  "thread_id": "01a2b007-5e78-74c3-bcad-13d6c286527c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 117258,
+    "input_tokens": 123249,
+    "output_tokens": 744,
+    "reasoning_output_tokens": 32,
+    "total_tokens": 123993,
+    "uncached_input_tokens": 5991
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "gadget living room scene",
+  "visual_qa": {
+    "image_sha256": "7717192f53ff3fd68f3fd612ea9303f428c477f7ef54f9e8bb4f685ef9921324",
+    "model": "gpt-6-sol",
+    "reason": "CDラジオにディスクを入れる場面で、手や機器に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
