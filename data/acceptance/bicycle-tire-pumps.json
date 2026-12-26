@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e3f6e409f726e28cf08aeec1670ad87818b2817ea85e6df2ec38a046b19ef0d1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19791,
+    "member_binding_revision": 4,
+    "output_tokens": 1187,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 282,
+    "reused_product_qa": true,
+    "session_id": "01a2b47a-bc3e-77a2-86fb-695c2aa940a4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "35bb8a1de92b2651e5d3ed6a7b44cb6e64700689a41648a38fd3141aed27da61",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「スマートポンプ」「英式バルブ専用」「付属アタッチメント:ボール用ノズル、浮輪用ノズル」とあり、英式バルブ向けの手動ポンプとして紹介できる。出典: https://www.amazon.co.jp/dp/B01JG26RAY",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「携帯型電動空気入れ」「デジタル圧力計搭載・自動停止」とあり、電動式を探す読者に向けて紹介できる。注入速度などの宣伝上の性能値を実証済みの結果として扱う必要はない。出典: https://www.amazon.co.jp/dp/B0FCMPPPKM",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_gauge",
+            "quote": "ゲージ付き 樹脂製 フロアポンプ"
+          }
+        ],
+        "reason": "掲載資料に「ゲージ付き 樹脂製 フロアポンプ」「適応バルブ：英・米・仏」とあり、空気圧計付きの据え置き型に適合する。出典: https://www.amazon.co.jp/dp/B07L4PXQ1V",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "floor_gauge",
+            "quote": "ゲージ付き 高圧対応 ボール・浮き輪用アダプター付属 アルミ製 フロアポンプ"
+          }
+        ],
+        "reason": "掲載資料に「ゲージ付き 高圧対応」「アルミ製 フロアポンプ」とあり、同じ据え置き型でもp3とは本体材質と記載された充填圧上限が異なる。出典: https://www.amazon.co.jp/dp/B07RK7N8LF",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable_manual",
+            "quote": "自転車 空気入れ 携帯ポンプ 全バルブ対応"
+          }
+        ],
+        "reason": "掲載資料に「携帯ポンプ」「フットステップ付で軽量コンパクトなアルミ製本体」とあり、持ち運べる手動型に適合する。出典: https://www.amazon.co.jp/dp/B000L428J6",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable_manual",
+            "quote": "ジーヨ(GIYO) GP-61S 携帯ポンプ"
+          }
+        ],
+        "reason": "掲載資料に「ジーヨ(GIYO) GP-61S 携帯ポンプ」「対応バルブ:仏/米」「電源 手動」とあり、型番で識別できる持ち運び用の手動ポンプとして紹介できる。出典: https://www.amazon.co.jp/dp/B0026FC8AC",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも自転車用空気入れとして識別でき、指定された紹介切り口に沿って紹介できる。p3とp4は同ブランドの据え置き型だが、掲載資料には本体材質、充填圧上限、付属品の違いが明記されている。記事本文は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
