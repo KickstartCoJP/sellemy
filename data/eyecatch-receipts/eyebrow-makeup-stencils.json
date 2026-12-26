@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f8d4c24e5711f4e8f6cb33da4a543d9d93742c89df438e210bd04e012eb73dd5",
+  "generated_at": "2026-12-26T01:58:11.676745+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "11e32a24b8cb8b281b6ced0e23c56543a35f3edb496ba693f43771a00664d4d3",
+  "member_binding_revision": 216,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a4f1e9a5e8b0a02f7c012a1da84af055fe772d2722a78749b9a469f6f9316202",
+  "public_asset": {
+    "bytes": 135570,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "11e32a24b8cb8b281b6ced0e23c56543a35f3edb496ba693f43771a00664d4d3",
+    "public_sha256": "8f021105c7eda571d06b57941eca4a1f8f18b3b6f9d13b0be19b7a2681a62a23",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T10-46-43-01a2b007-5e78-74c3-bcad-13d6c286527c.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T01:58:11.677938+00:00",
+  "summary": "眉型を当てて描く場面を描いた、1536x1024のPNGアイキャッチ。保存先と形式を確認済み。",
+  "thread_id": "01a2b007-5e78-74c3-bcad-13d6c286527c",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 62450,
+    "input_tokens": 68725,
+    "output_tokens": 803,
+    "reasoning_output_tokens": 76,
+    "total_tokens": 69528,
+    "uncached_input_tokens": 6275
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "beauty vanity lifestyle",
+  "visual_qa": {
+    "image_sha256": "11e32a24b8cb8b281b6ced0e23c56543a35f3edb496ba693f43771a00664d4d3",
+    "model": "gpt-6-sol",
+    "reason": "眉にテンプレートを当ててペンシルで描いている場面で、手指や道具に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
