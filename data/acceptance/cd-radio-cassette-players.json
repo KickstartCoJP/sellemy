@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5f972eb1343e9f2d802e39ff04b8f2163af0b72e578837141a5db21925e16b11",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23040,
+    "member_binding_revision": 4,
+    "output_tokens": 1236,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 232,
+    "reused_product_qa": true,
+    "session_id": "01a2b027-978e-7150-8a8e-1664ff522c90",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7a3f89a92f11dfbe661eff113cf1b03301b34e1882d421ccb2a2ecb3c4564656",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": true,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Gueray CDプレーヤー Bluetooth5.0送受信 デスクトップ用 ステレオスピーカー内蔵"
+          },
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 4694"
+          }
+        ],
+        "reason": "Guerayの卓上CDプレーヤー。掲載情報にCD再生、FMラジオ、内蔵スピーカーが明記され、レビュー件数も4694件と示されている。定番候補として紹介可能。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CDプレーヤー cdラジカセ Bluetooth 受信/送信 スピーカー内蔵 卓上＆壁掛け式"
+          },
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 1777"
+          }
+        ],
+        "reason": "Kegaudioの給電式CDプレーヤー。掲載情報にFM、内蔵スピーカー、卓上・壁掛け対応が明記され、レビュー件数は1777件。p6とは内蔵電池の有無が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable_power",
+            "quote": "ポータブルCDプレーヤーにはAC電源コードが付属しているので、室内でCDプレーヤーを使用することができ、バッテリー駆動なので、屋外にCDプレーヤーを持ち出すことができます。"
+          }
+        ],
+        "reason": "GelielimのCD・AM/FMラジオ搭載機。掲載情報にAC電源と電池での駆動が明記され、持ち運んで聴くグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "portable_power",
+            "quote": "3000mAhの充電式バッテリーを内蔵したCDプレーヤー"
+          }
+        ],
+        "reason": "ArafunaのCD・FMラジオ搭載機。掲載情報に充電式バッテリー内蔵と明記され、持ち運んで聴くグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flexible_placement",
+            "quote": "TOSHIBA(東芝) CDラジオ TY-C260 (W)／縦型でスリムなデザイン"
+          }
+        ],
+        "reason": "東芝の型番TY-C260 (W)のCDラジオ。掲載情報に縦型でスリムなデザインと明記され、指定グループの縦型という切り口に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flexible_placement",
+            "quote": "CDプレーヤー cdラジカセ Bluetooth 受信/送信 スピーカー内蔵 卓上＆壁掛け式 電池内蔵 USB充電式"
+          }
+        ],
+        "reason": "KegaudioのCDプレーヤー。掲載情報に卓上・壁掛け対応と電池内蔵・USB充電式が明記され、設置方法の切り口に適合する。給電式のp2とは電源方式が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもCD再生機能を持つ実在の商品として識別でき、指定された紹介グループに沿って紹介できる。p2とp6は同じブランドで掲載文言も似ているが、p2は電池を内蔵せず、p6は電池内蔵・USB充電式と明記されており、色や販売形態だけの違いとは判断しない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
