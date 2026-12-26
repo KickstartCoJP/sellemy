@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "32df9137b2fba7c000936396f6ae3acfcc92044acbb04d516d136be29ccce4c4",
+  "generated_at": "2026-12-26T12:50:37.605306+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "294a97e1995c14fadbec0db38ab7755ade53c250617f7876667ffb7824549bf7",
+  "member_binding_revision": 219,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "06b7a78ad934d1ad7385d59bca59c115d9706b25589c8857d1106d39c4d9a5ca",
+  "public_asset": {
+    "bytes": 92884,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "294a97e1995c14fadbec0db38ab7755ade53c250617f7876667ffb7824549bf7",
+    "public_sha256": "f4b0fd3ef9d8dc5ce4be9fd1c039bcc4fabb005875d2f5f43f629c56087d17cd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 93.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T19-07-01-01a2b1d1-6bd1-77e2-b44d-1a621cf443de.jsonl",
+      "used_percent": 7.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 93.0,
+    "roll": 31,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T12:50:37.606949+00:00",
+  "summary": "テレビのそばでリモコン裏面の型番を確認する一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b1d1-6bd1-77e2-b44d-1a621cf443de",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119189,
+    "input_tokens": 123325,
+    "output_tokens": 686,
+    "reasoning_output_tokens": 43,
+    "total_tokens": 124011,
+    "uncached_input_tokens": 4136
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "294a97e1995c14fadbec0db38ab7755ade53c250617f7876667ffb7824549bf7",
+    "model": "gpt-6-sol",
+    "reason": "人物がテレビのリモコンを両手で確認している場面で、手指や物体に明らかな破綻は見られず、記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
