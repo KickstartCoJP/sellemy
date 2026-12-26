@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "70cf08d966db89e4f96b53a2bcca34a4d86ce55bde1678e3480020f89a951720",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19457,
+    "member_binding_revision": 4,
+    "output_tokens": 1156,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 160,
+    "reused_product_qa": true,
+    "session_id": "01a2afa6-eec3-7390-b697-80b34e443f2a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f770db60465865521b49241d62b255c850bc5c5f1f7d17bc7339649aa28e1cd1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ブラジリアンワックス 鼻毛 12回分 ブルー ワックス脱毛 1個 (x 1)"
+          }
+        ],
+        "reason": "掲載タイトルに「ブラジリアンワックス 鼻毛 12回分」とあり、鼻毛用ワックスとして識別できる。人気・定番の切り口には、提示されたレビュー件数も利用できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "粒状 ハードワックス 100g ホワイト ブラジリアンワックス 鼻毛 鼻毛脱毛"
+          }
+        ],
+        "reason": "掲載タイトルの「粒状 ハードワックス 100g」と「鼻毛 鼻毛脱毛」から、鼻毛用途も掲げる粒状ワックスとして紹介できる。人気・定番の切り口には、提示されたレビュー件数も利用できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "body_use",
+            "quote": "製品の推奨用途 体"
+          }
+        ],
+        "reason": "「無着色ハードワックス 敏感肌用 400g」という掲載タイトルと、記載された体への推奨用途がグループに合う。肌への効果を保証する根拠としては扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "body_use",
+            "quote": "製品の推奨用途 鼻、全身"
+          }
+        ],
+        "reason": "掲載タイトルは500gの粒状ハードワックスを示し、記載された全身への推奨用途がグループに合う。刺激の少なさなどの宣伝文句を実証済みの性能として扱う必要はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "specific_areas",
+            "quote": "GOSSO（ゴッソ）ブラジリアンワックス鼻毛脱毛セット"
+          }
+        ],
+        "reason": "掲載タイトルがGOSSOの鼻毛脱毛セットと明示しており、鼻の部位から選ぶグループに合う。セット内容も掲載文に記載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "specific_areas",
+            "quote": "製品の推奨用途 眉, 顔"
+          }
+        ],
+        "reason": "掲載タイトルがフェイシャル用ハードワックスを示し、記載された眉・顔への推奨用途がグループに合う。p3と同じブランド・400gでも、掲載上の用途と商品名は異なり、同一品を示す肯定的根拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも脱毛用ワックスまたはそのセットで、掲載タイトルと記載された用途から各紹介グループへの適合を説明できる。p1は「鼻毛 12回分」、p2は「粒状 ハードワックス 100g」、p3は「無着色ハードワックス 敏感肌用 400g」、p4は「clair ブラジリアンワックス 粒 ビーンズ 500g」、p5は「GOSSO（ゴッソ）ブラジリアンワックス鼻毛脱毛セット」、p6は「フェイシャル 用 脱毛 ハードワックス 400g」と記載されている。明白な同一商品の色・容量・包装違いや、企画と無関係な商品を示す肯定的根拠はない。性能や肌への効果を断定せず、確認できる商品形態・用途を中心に紹介できる。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
