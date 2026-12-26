@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "03b50aac18647acf280496162dd2da580843c67546b99ae26773adc546fe556f",
+  "generated_at": "2026-12-26T18:38:40.814826+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0f21b9316f0599fffec973f029a0db8573d05155db0d01f885689602791fe895",
+  "member_binding_revision": 221,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d234a7305a9aa1a9720fa9fe7547411482155942f14a218d1583940f365bf5f0",
+  "public_asset": {
+    "bytes": 113884,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0f21b9316f0599fffec973f029a0db8573d05155db0d01f885689602791fe895",
+    "public_sha256": "4ef13a647f7532bde22cef123591cc236ad1fe2e854c0b2c871e4ff66857f238",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T03-01-03-01a2b383-6793-7412-8033-4edcb9170272.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 30,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T18:38:40.815985+00:00",
+  "summary": "トイレ前に置いた踏み台の高さ、足を置く面、設置余白が分かる生活シーン。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a2b383-6793-7412-8033-4edcb9170272",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 129346,
+    "input_tokens": 135502,
+    "output_tokens": 800,
+    "reasoning_output_tokens": 53,
+    "total_tokens": 136302,
+    "uncached_input_tokens": 6156
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "0f21b9316f0599fffec973f029a0db8573d05155db0d01f885689602791fe895",
+    "model": "gpt-6-sol",
+    "reason": "トイレの前に踏み台が置かれ、見えている脚や物の形に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
