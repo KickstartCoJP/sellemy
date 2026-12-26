@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2563d30ca11978d2028fb1e0a16e550e0c2d2107f402df298269639f6a425636",
+  "generated_at": "2026-12-26T19:36:50.003157+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ab40853f9c4433dab3727f9ea3fcb3ce1a9621e363a18536b97b39ba2723ebc2",
+  "member_binding_revision": 221,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c5276c0f053af87fa7cdff9560d8d4d1121621f2305c500299f594153f35971c",
+  "public_asset": {
+    "bytes": 111496,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ab40853f9c4433dab3727f9ea3fcb3ce1a9621e363a18536b97b39ba2723ebc2",
+    "public_sha256": "23608a2fe5ba920da897d2f82fc997053b4b5cc0caad5a88a881aff3b5966b6b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T03-01-03-01a2b383-6793-7412-8033-4edcb9170272.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 68,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T19:36:50.004361+00:00",
+  "summary": "掃除機の紙パック室を開き、交換用紙パックの接続部を合わせる場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a2b383-6793-7412-8033-4edcb9170272",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 222818,
+    "input_tokens": 228929,
+    "output_tokens": 688,
+    "reasoning_output_tokens": 21,
+    "total_tokens": 229617,
+    "uncached_input_tokens": 6111
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "ab40853f9c4433dab3727f9ea3fcb3ce1a9621e363a18536b97b39ba2723ebc2",
+    "model": "gpt-6-sol",
+    "reason": "掃除機に紙パックを取り付ける場面で、手や本体に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
