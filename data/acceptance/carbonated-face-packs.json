@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "bde4e20fcd9187bec1203a733c91eed4e82e3097e3a5a7ce653c50e780c2e06f",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21056,
+    "member_binding_revision": 4,
+    "output_tokens": 1286,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 169,
+    "reused_product_qa": true,
+    "session_id": "01a2b087-3d04-7d41-b869-12ab953c866e",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "360509a99705cb37b8180716bcd0dece0c4e554d3449084ef8455a3b23938581",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "おすすめ度\n4.6 5つ星のうち4.6\n(2,155)"
+          }
+        ],
+        "reason": "掲載タイトルは「アネラホワイト 炭酸洗顔」で、商品説明に「泡洗顔 炭酸パック マッサージの３機能」とある。洗顔とパックを兼ねる顔用商品として識別できる。評価4.6、レビュー2,155件の掲載データも「人気・定番」の紹介に使える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "メディスホワイト 炭酸洗顔 洗顔フォーム 毛穴ケア 洗顔 泡【洗顔パックで毛穴レスな透明肌へ】医薬部外品"
+          }
+        ],
+        "reason": "掲載タイトルの「メディスホワイト 炭酸洗顔」「洗顔パック」から、顔用の洗顔兼パックとして識別できる。評価4.4、レビュー601件の取得データがあり、「人気・定番」に配置できる。薬用効果の具体的な主張は販売文言だけから拡張できない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam",
+            "quote": "ソーダスパフォームプレミアム10,000 1本 炭酸 スパフォーム 角質ケア 毛穴ケア 毛穴レス フェイスパック 泡 パック 洗顔 10000ppm 東洋炭酸研究所"
+          }
+        ],
+        "reason": "掲載タイトルの「ソーダスパフォームプレミアム10,000」「フェイスパック 泡 パック 洗顔」により、泡を使う顔用パックとして識別できる。販売文中の濃度や効果の優位性は、この審査で実証されたものとは扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam",
+            "quote": "直径5cmほどの泡を手に取り、清潔で乾いた状態のお顔全体に厚めに広げます。"
+          }
+        ],
+        "reason": "掲載タイトルは「リッツ SHEE BY LITS 炭酸美容パック 130g」で、使用方法に「泡を手に取り、清潔で乾いた状態のお顔全体に厚めに広げます」とある。泡を広げて使う顔用パックとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gel",
+            "quote": "Mediplorer(メディプローラー) CO2ジェルマスク(6回分)"
+          }
+        ],
+        "reason": "掲載タイトルの「Mediplorer(メディプローラー) CO2ジェルマスク(6回分)」から、ジェルマスク本体と回数を識別できる。追加仕様は未確認だが、ジェルタイプの顔用パックとして簡潔に紹介する根拠はある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gel",
+            "quote": "ドクターメディオン(Dr.MEDION) スパオキシジェル 炭酸パック 3回分 カップ・スパチュラ付き"
+          }
+        ],
+        "reason": "掲載タイトルの「ドクターメディオン(Dr.MEDION) スパオキシジェル 炭酸パック 3回分 カップ・スパチュラ付き」から、ジェルタイプのパック本体として識別できる。p5とはブランドと商品系列が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のないEvidence-only審査。6商品は掲載タイトルと取得済み情報からそれぞれ識別でき、顔に使う炭酸パックという企画と割り当てられた紹介切り口に合う。p1・p2は洗顔とパックを兼ねる商品、p3・p4は泡を広げて使う商品、p5・p6はジェルタイプとして紹介できる。明白な同一商品や無関係な商品は認められない。効果や性能に関する販売文言は、記事で具体的に主張する際に別途検証が必要。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
