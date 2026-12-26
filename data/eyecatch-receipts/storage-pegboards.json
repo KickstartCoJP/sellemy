@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6070abf972792c36345a73bb28f04c4623622f171f99322900c41ca2b65dcf7d",
+  "generated_at": "2026-12-26T01:31:15.954216+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a658a37d0aa97690aa0f10e4ca87c9da43efbfb66430197a2cc0fca8b8fb2402",
+  "member_binding_revision": 215,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3c2ec3395367eb6254debcd552fe9872bcb1628234ef3221db7ab30589b0ceae",
+  "public_asset": {
+    "bytes": 131078,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a658a37d0aa97690aa0f10e4ca87c9da43efbfb66430197a2cc0fca8b8fb2402",
+    "public_sha256": "260090cc584b6f0010ad1580f05d39f4c9dce40644d16ff03c002fc8d4ef2f26",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T07-30-37-01a2af53-d75c-7413-95b3-fbaf67522f2b.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 94,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T01:31:15.969880+00:00",
+  "summary": "机上の壁に設置した有孔ボードへフックを取り付ける場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2af53-d75c-7413-95b3-fbaf67522f2b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 157426,
+    "input_tokens": 163592,
+    "output_tokens": 735,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 164327,
+    "uncached_input_tokens": 6166
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workspace installation",
+  "visual_qa": {
+    "image_sha256": "a658a37d0aa97690aa0f10e4ca87c9da43efbfb66430197a2cc0fca8b8fb2402",
+    "model": "gpt-6-sol",
+    "reason": "壁に取り付けた有孔ボードへフックを設置する場面で、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
