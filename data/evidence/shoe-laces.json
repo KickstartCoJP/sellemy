@@ -1,0 +1,370 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/dailygoods/shoe-laces.html",
+  "category": "dailygoods",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "no_tie_elastic",
+      "keywords": [
+        "結ばずに使うゴム製の靴ひも"
+      ],
+      "label": "結ばずに使うゴム製の靴ひも"
+    },
+    {
+      "id": "waxed_leather_shoes",
+      "keywords": [
+        "革靴向けの蝋引き靴ひも"
+      ],
+      "label": "革靴向けの蝋引き靴ひも"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/shoe-laces/shoe-laces.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "c8700b1068e48f4db3b0c56c59625ed652942790080618c5ea5963335314458c",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 17816,
+      "member_binding_revision": 4,
+      "output_tokens": 1127,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 228,
+      "session_id": "01a2b0b1-0d80-7d31-8e83-fa7446b1debe",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載タイトルは「ACTIKA(アクティカ) 靴紐 スニーカー 平紐」「石目織」と明記する。靴ひもとして紹介でき、レビュー数1961件の掲載情報も「人気・定番」グループでの発見に役立つ。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [],
+          "reason": "掲載タイトルは「[HIGH FIVE] 靴ひも ゴム 結ばない靴紐」「ネジ留め」と明記する。p1とはブランドと構造の記載が異なる靴ひもで、レビュー数1655件の掲載情報も「人気・定番」グループでの発見に役立つ。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "no_tie_elastic",
+              "quote": "[UPBEATLIFE] 靴紐 結ばない 靴紐 ゴム 靴ひも 留め具"
+            }
+          ],
+          "reason": "掲載タイトルにゴム製で結ばずに使う靴ひもと留め具が明記され、担当グループに合う。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "no_tie_elastic",
+              "quote": "[Lock Laces] ロックレース - 靴紐 結ばない ゴム紐 シューレース"
+            }
+          ],
+          "reason": "掲載タイトルに結ばないゴム製の靴ひもと明記され、担当グループに合う。p3との同一本体を示す証拠はない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "waxed_leather_shoes",
+              "quote": "[M.モゥブレィ] 紗乃織靴紐 さのはた 丸紐 幅2mm 丈夫 長持ち ほどけにくい ビジネス 革靴 蝋引き 金属セル 水に強い"
+            }
+          ],
+          "reason": "掲載タイトルに革靴向けの蝋引き丸紐と明記され、担当グループに合う。耐久性や耐水性の宣伝文句は性能の証拠として扱わない。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "waxed_leather_shoes",
+              "quote": "[MONDSHOELACE] 蝋引き靴紐 平紐石目柄5.5mm | 金属セル 太め 革靴・ブーツ向き"
+            }
+          ],
+          "reason": "掲載タイトルに革靴・ブーツ向けの蝋引き平紐と明記され、担当グループに合う。p5とは丸紐・平紐という形状の記載も異なる。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6件はいずれも靴ひもで、提示された商品掲載情報から各グループへの適合を確認できる。異なる商品を選ぶ企画として成立し、同一本体の色・包装違いなどを示す証拠もない。性能や耐久性の宣伝文句は検証済みの事実として扱わない。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "ACTIKA(アクティカ)",
+      "asin": "B005EOOXVO",
+      "brand": "ACTIKA(アクティカ)",
+      "candidate_price_observed_at": "2026-12-26T04:50:55.089134+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61Ed+VDyx6L._AC_UL320_.jpg",
+      "observed_price": 286,
+      "product_id": "AMZ-B005EOOXVO",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p1",
+      "review_count": 1961,
+      "search_key": "ACTIKA(アクティカ)",
+      "selection_reason": "ACTIKA(アクティカ)",
+      "sources": [
+        {
+          "brand": "ACTIKA(アクティカ)",
+          "excerpt": "ACTIKA(アクティカ) 靴紐 スニーカー 平紐 丈夫な石目織 日本製 長さと幅を選べる 90cm~200cm 幅6mm 幅8mm 運動靴 スポーツ石目靴紐ユニセックス大人\nACTIKA(アクティカ)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ACTIKA(アクティカ) 靴紐 スニーカー 平紐 丈夫な石目織 日本製 長さと幅を選べる 90cm~200cm 幅6mm 幅8mm 運動靴 スポーツ石目靴紐ユニセックス大人",
+          "url": "https://www.amazon.co.jp/dp/B005EOOXVO",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "HIGH FIVE",
+      "asin": "B0B2J6KCTN",
+      "brand": "HIGH FIVE",
+      "candidate_price_observed_at": "2026-12-26T04:50:55.089134+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61sdkr8lvYL._AC_UL320_.jpg",
+      "observed_price": 476,
+      "product_id": "AMZ-B0B2J6KCTN",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p2",
+      "review_count": 1655,
+      "search_key": "HIGH FIVE",
+      "selection_reason": "HIGH FIVE",
+      "sources": [
+        {
+          "brand": "HIGH FIVE",
+          "excerpt": "[HIGH FIVE] 靴ひも ゴム 結ばない靴紐 ほどけない 伸びる シューレース スニーカー ネジ留め 106cm 1足分(2本)\nHIGH FIVEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[HIGH FIVE] 靴ひも ゴム 結ばない靴紐 ほどけない 伸びる シューレース スニーカー ネジ留め 106cm 1足分(2本)",
+          "url": "https://www.amazon.co.jp/dp/B0B2J6KCTN",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "UPBEATLIFE",
+      "asin": "B0D4LCQ8WC",
+      "brand": "UPBEATLIFE",
+      "candidate_price_observed_at": "2026-12-26T04:50:55.089134+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "no_tie_elastic",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71hwfkQHBBL._AC_UL320_.jpg",
+      "observed_price": 499,
+      "product_id": "AMZ-B0D4LCQ8WC",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p3",
+      "review_count": 1045,
+      "search_key": "UPBEATLIFE",
+      "selection_reason": "[UPBEATLIFE] 靴紐 結ばない 靴紐 ゴム 靴ひも 留め具 シューレース ほどけない 簡単取り付け 伸びる靴紐 結ばない靴紐 子供 ローカット ハイカット スニーカー 色選べる 1足分 無地",
+      "sources": [
+        {
+          "brand": "UPBEATLIFE",
+          "excerpt": "[UPBEATLIFE] 靴紐 結ばない 靴紐 ゴム 靴ひも 留め具 シューレース ほどけない 簡単取り付け 伸びる靴紐 結ばない靴紐 子供 ローカット ハイカット スニーカー 色選べる 1足分 無地\nUPBEATLIFEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[UPBEATLIFE] 靴紐 結ばない 靴紐 ゴム 靴ひも 留め具 シューレース ほどけない 簡単取り付け 伸びる靴紐 結ばない靴紐 子供 ローカット ハイカット スニーカー 色選べる 1足分 無地",
+          "url": "https://www.amazon.co.jp/dp/B0D4LCQ8WC",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Lock Laces",
+      "asin": "B07CTF3SC7",
+      "brand": "Lock Laces",
+      "candidate_price_observed_at": "2026-12-26T04:50:56.174105+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "no_tie_elastic",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71oZHb9DYOL._AC_UL320_.jpg",
+      "observed_price": 1480,
+      "product_id": "AMZ-B07CTF3SC7",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p4",
+      "review_count": 910,
+      "search_key": "Lock Laces",
+      "selection_reason": "[Lock Laces] ロックレース - 靴紐 結ばない ゴム紐 シューレース",
+      "sources": [
+        {
+          "brand": "Lock Laces",
+          "excerpt": "[Lock Laces] ロックレース - 靴紐 結ばない ゴム紐 シューレース\nブランド: Lock Laces",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[Lock Laces] ロックレース - 靴紐 結ばない ゴム紐 シューレース",
+          "url": "https://www.amazon.co.jp/dp/B07CTF3SC7",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "紗乃織靴紐(さのはたくつひも)",
+      "asin": "B004FT9AHG",
+      "brand": "紗乃織靴紐(さのはたくつひも)",
+      "candidate_price_observed_at": "2026-12-26T04:50:55.089134+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "waxed_leather_shoes",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71tv1bwTltL._AC_UL320_.jpg",
+      "observed_price": 1660,
+      "product_id": "AMZ-B004FT9AHG",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p5",
+      "review_count": 934,
+      "search_key": "紗乃織靴紐(さのはたくつひも)",
+      "selection_reason": "[M.モゥブレィ] 紗乃織靴紐 さのはた 丸紐 幅2mm 丈夫 長持ち ほどけにくい ビジネス 革靴 蝋引き 金属セル 水に強い",
+      "sources": [
+        {
+          "brand": "紗乃織靴紐(さのはたくつひも)",
+          "excerpt": "[M.モゥブレィ] 紗乃織靴紐 さのはた 丸紐 幅2mm 丈夫 長持ち ほどけにくい ビジネス 革靴 蝋引き 金属セル 水に強い\n紗乃織靴紐(さのはたくつひも)のストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[M.モゥブレィ] 紗乃織靴紐 さのはた 丸紐 幅2mm 丈夫 長持ち ほどけにくい ビジネス 革靴 蝋引き 金属セル 水に強い",
+          "url": "https://www.amazon.co.jp/dp/B004FT9AHG",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "MONDSHOELACE",
+      "asin": "B0BN9RLV7G",
+      "brand": "MONDSHOELACE",
+      "candidate_price_observed_at": "2026-12-26T04:50:56.174105+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "waxed_leather_shoes",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71XsolmDs-L._AC_UL320_.jpg",
+      "observed_price": 1650,
+      "product_id": "AMZ-B0BN9RLV7G",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p6",
+      "review_count": 156,
+      "search_key": "MONDSHOELACE",
+      "selection_reason": "[MONDSHOELACE] 蝋引き靴紐 平紐石目柄5.5mm | 金属セル 太め 革靴・ブーツ向き",
+      "sources": [
+        {
+          "brand": "MONDSHOELACE",
+          "excerpt": "[MONDSHOELACE] 蝋引き靴紐 平紐石目柄5.5mm | 金属セル 太め 革靴・ブーツ向き\nMONDSHOELACEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[MONDSHOELACE] 蝋引き靴紐 平紐石目柄5.5mm | 金属セル 太め 革靴・ブーツ向き",
+          "url": "https://www.amazon.co.jp/dp/B0BN9RLV7G",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B005EOOXVO",
+            "reason": "ACTIKA(アクティカ)"
+          },
+          {
+            "anchor": null,
+            "asin": "B0B2J6KCTN",
+            "reason": "HIGH FIVE"
+          }
+        ]
+      },
+      {
+        "axis_id": "no_tie_elastic",
+        "products": [
+          {
+            "anchor": {
+              "quote": "[UPBEATLIFE] 靴紐 結ばない 靴紐 ゴム 靴ひも 留め具 シューレース ほどけない 簡単取り付け 伸びる靴紐 結ばない靴紐 子供 ローカット ハイカット スニーカー 色選べる 1足分 無地",
+              "source_url": "https://www.amazon.co.jp/dp/B0D4LCQ8WC"
+            },
+            "asin": "B0D4LCQ8WC",
+            "reason": "[UPBEATLIFE] 靴紐 結ばない 靴紐 ゴム 靴ひも 留め具 シューレース ほどけない 簡単取り付け 伸びる靴紐 結ばない靴紐 子供 ローカット ハイカット スニーカー 色選べる 1足分 無地"
+          },
+          {
+            "anchor": {
+              "quote": "[Lock Laces] ロックレース - 靴紐 結ばない ゴム紐 シューレース",
+              "source_url": "https://www.amazon.co.jp/dp/B07CTF3SC7"
+            },
+            "asin": "B07CTF3SC7",
+            "reason": "[Lock Laces] ロックレース - 靴紐 結ばない ゴム紐 シューレース"
+          }
+        ]
+      },
+      {
+        "axis_id": "waxed_leather_shoes",
+        "products": [
+          {
+            "anchor": {
+              "quote": "[M.モゥブレィ] 紗乃織靴紐 さのはた 丸紐 幅2mm 丈夫 長持ち ほどけにくい ビジネス 革靴 蝋引き 金属セル 水に強い",
+              "source_url": "https://www.amazon.co.jp/dp/B004FT9AHG"
+            },
+            "asin": "B004FT9AHG",
+            "reason": "[M.モゥブレィ] 紗乃織靴紐 さのはた 丸紐 幅2mm 丈夫 長持ち ほどけにくい ビジネス 革靴 蝋引き 金属セル 水に強い"
+          },
+          {
+            "anchor": {
+              "quote": "[MONDSHOELACE] 蝋引き靴紐 平紐石目柄5.5mm | 金属セル 太め 革靴・ブーツ向き",
+              "source_url": "https://www.amazon.co.jp/dp/B0BN9RLV7G"
+            },
+            "asin": "B0BN9RLV7G",
+            "reason": "[MONDSHOELACE] 蝋引き靴紐 平紐石目柄5.5mm | 金属セル 太め 革靴・ブーツ向き"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 9,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "shoe-laces"
+}

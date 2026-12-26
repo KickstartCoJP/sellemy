@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c8700b1068e48f4db3b0c56c59625ed652942790080618c5ea5963335314458c",
+  "generated_at": "2026-12-26T05:01:23.404209+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "eee07218f8a7f2f97e0810e71f81eaa2129eddbb692169add8e3650c433facc7",
+  "member_binding_revision": 217,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "864ed7ada569dba3f9ecc9139d00ee75a09378348d146b89ebfb5cfdc815d364",
+  "public_asset": {
+    "bytes": 194684,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "eee07218f8a7f2f97e0810e71f81eaa2129eddbb692169add8e3650c433facc7",
+    "public_sha256": "4cde8df0a55fc2e14cf87bcaae9e166e9f383cf833599034ddb14696aeeb77ef",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T12-39-29-01a2b06e-9e1b-7a12-8fd4-530ddea58fb7.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 37,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T05:01:23.406577+00:00",
+  "summary": "玄関で外した靴ひもの長さを測る場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b06e-9e1b-7a12-8fd4-530ddea58fb7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 144329,
+    "input_tokens": 150693,
+    "output_tokens": 751,
+    "reasoning_output_tokens": 61,
+    "total_tokens": 151444,
+    "uncached_input_tokens": 6364
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "entryway_care",
+  "visual_qa": {
+    "image_sha256": "eee07218f8a7f2f97e0810e71f81eaa2129eddbb692169add8e3650c433facc7",
+    "model": "gpt-6-sol",
+    "reason": "靴ひもを定規に沿って測る場面が写っており、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
