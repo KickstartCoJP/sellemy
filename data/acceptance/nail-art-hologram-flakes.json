@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "169cc8eca482fffe6e292bdf7d845efce036e96c582f7dd21575552e3b9c7929",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19320,
+    "member_binding_revision": 4,
+    "output_tokens": 1238,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 282,
+    "reused_product_qa": true,
+    "session_id": "01a2b019-bb49-7b73-a3be-da348ca43d57",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0b96c0bac53fce964c79b9d9ef6ba5263f791fca87973ef957199aea37c422d1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "4色セット ネイルグリッタージェルネイルラメホログラムセット1mm＆パウダーミクスサイズグリッターラメホログラム ケース入り"
+          }
+        ],
+        "reason": "掲載情報はOMOSIROIのネイル用ラメ・ホログラム4色セットを示す（https://www.amazon.co.jp/dp/B07KQXSJMC）。定番のセット商品として紹介できるが、人気の優劣は主張しない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ラメホログラム キラキラ ネイルパーツ グリッターラメパウダー ネイルパウダー"
+          }
+        ],
+        "reason": "掲載情報はYFFSFDCのネイル用ラメパウダーを示す（https://www.amazon.co.jp/dp/B0BNZW1VMV）。p3のクラッシュフレークとは商品形態が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flake_round",
+            "quote": "YFFSFDC クラッシュ ホログラム 12色セット ネオンフレーク 素材 手芸 レジン 封入 パーツ ネイルアート ラメフィルム"
+          }
+        ],
+        "reason": "掲載情報はYFFSFDCのネイルアートにも使うクラッシュホログラム12色セットを示し、フレークの切り口に合う（https://www.amazon.co.jp/dp/B0B92CM6N4）。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "flake_round",
+            "quote": "ネイル ホログラム 丸 ラウンド ケース入り (2mm（1g前後入り） 4.ブラック)"
+          }
+        ],
+        "reason": "掲載情報はプチココの丸型ネイル用ホログラムを示す（https://www.amazon.co.jp/dp/B0D8J88BZ9）。丸型の切り口に合い、p3のクラッシュフレークとも区別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "heart",
+            "quote": "3種類の大きさの薄いハートホロがギッシリ詰まっています"
+          }
+        ],
+        "reason": "掲載情報はPoPoのハート型ネイル用ホログラムを示す（https://www.amazon.co.jp/dp/B0CD2MT6G5）。複数の大きさを含む商品として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "heart",
+            "quote": "ハート ホロ ネイル ホログラム ハートホロ 1㎜ ネイルパーツ 6色セット (BYA-03)"
+          }
+        ],
+        "reason": "掲載情報はArchtypesの1mmハート型ホログラム6色セットを示す（https://www.amazon.co.jp/dp/B0F79ZWFRF）。p5とはブランド、掲載されたサイズ構成、セット構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもネイル用ホログラムに該当し、割り当てられた紹介切り口で個別に紹介できる。p2とp3は同一ブランドだが、掲載情報はそれぞれラメパウダーとクラッシュホログラムを示しており、同一商品の色・包装違いとする根拠はない。記事本文がないため、記事に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
