@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b558f79eb637e1ad2feeaa49acf31d013fd0111287a763c6b549515a3d5fd816",
+  "generated_at": "2026-12-26T16:09:24.256748+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "84d8d477644126f499ced5772f8f14f6f8d472561fd2086557c6863d30fb7764",
+  "member_binding_revision": 220,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b88ec597e711da199b024d2211121d8153ca0ae1d2f5372a55cd03f25dd4ecf9",
+  "public_asset": {
+    "bytes": 163586,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "84d8d477644126f499ced5772f8f14f6f8d472561fd2086557c6863d30fb7764",
+    "public_sha256": "4ae1d2c72bcbbf75dbad5e5d27bb4bc8f6a5bf69a603faf4b6101f3aad1bced9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 92.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T23-26-56-01a2b2bf-5fcb-7021-bfa7-5056f8528d31.jsonl",
+      "used_percent": 8.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 92.0,
+    "roll": 47,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T16:09:24.259240+00:00",
+  "summary": "床置き三脚の脚幅とリングライトの高さが分かる撮影準備の場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a2b2bf-5fcb-7021-bfa7-5056f8528d31",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 138666,
+    "input_tokens": 144966,
+    "output_tokens": 712,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 145678,
+    "uncached_input_tokens": 6300
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "自宅での立ち姿撮影シーン",
+  "visual_qa": {
+    "image_sha256": "84d8d477644126f499ced5772f8f14f6f8d472561fd2086557c6863d30fb7764",
+    "model": "gpt-6-sol",
+    "reason": "立ち姿の人物と床置き三脚付きリングライトが写っており、明らかな人体や機材の形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

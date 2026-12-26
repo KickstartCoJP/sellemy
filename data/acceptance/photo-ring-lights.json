@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b558f79eb637e1ad2feeaa49acf31d013fd0111287a763c6b549515a3d5fd816",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23468,
+    "member_binding_revision": 4,
+    "output_tokens": 1078,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 301,
+    "reused_product_qa": true,
+    "session_id": "01a2b316-0212-7dc2-90f0-1e5bec9c6225",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b88ec597e711da199b024d2211121d8153ca0ae1d2f5372a55cd03f25dd4ecf9",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「NEEWER 18インチLEDリングライト…RL-18」と商品説明のライト・スタンド構成から、撮影用リングライト本体と識別できる。候補データの評価503件は「人気・定番」の紹介切り口にも沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「XXZU 10インチLEDリングライト 173cm 三脚」と商品説明から、スマホ撮影向けのリングライト本体と識別できる。候補データの評価349件は「人気・定番」の紹介切り口にも沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tall_compact",
+            "quote": "KOSCHEAL 12インチリングライト 176cm三脚付き"
+          }
+        ],
+        "reason": "掲載タイトルに12インチのリングライトと176cmの三脚が明記されており、担当グループに適合する。p6とは掲載上のサイズが異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tall_compact",
+            "quote": "高さは、ライト部分を含み、最小73cm～最大181cm"
+          }
+        ],
+        "reason": "掲載タイトルに10インチのリングライトと三脚、商品説明に「最小73cm～最大181cm」とあり、高さ調節できる10〜12インチのグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_18inch",
+            "quote": "Arisen リングライト 直径48cm/18インチ LEDリングライト"
+          }
+        ],
+        "reason": "掲載タイトルと商品説明の双方が18インチのリングライト本体を示し、大型リングライトのグループに適合する。LED個数と色温度には掲載タイトルと説明文で食い違いがあるため、その数値は記事で確定事実として扱えない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_18inch",
+            "quote": "KOSCHEAL リングライト 18インチ 55W"
+          }
+        ],
+        "reason": "掲載タイトル「KOSCHEAL リングライト 18インチ」と商品説明から、18インチのリングライト本体と識別できる。p3の掲載上の12インチ製品とはサイズが異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもリングライト本体で、各紹介グループに適合する。p3とp6は同じブランドだが、掲載情報ではそれぞれ12インチと18インチであり、同一商品の色・包装違いを示す根拠はない。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
