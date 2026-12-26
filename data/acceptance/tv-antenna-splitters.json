@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2d55aa39d8c4d85c5b2ff8ec652e00f02156bba2fe0ae5b4a3081c0eda0bb111",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19896,
+    "member_binding_revision": 4,
+    "output_tokens": 1134,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 220,
+    "reused_product_qa": true,
+    "session_id": "01a2b06c-9d19-7430-a849-dcb6bbdb5749",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8c08813ee04ce40ab65d132f16e1de6aa86d198bdaf677b413fc716f8f54b30b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「テレビコンセント直付け」「2分配」「TS-A2SP00WH TAROS」とあり、壁のアンテナ端子に直付けする分配器として紹介できる。評価4.2、レビュー1437件という提供データも定番候補としての配置に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルに「4Cケーブル一体型 50cm」「2分配」「FF-4829WH」とあり、ケーブル一体型の分配器として紹介できる。評価4.2、レビュー1423件という提供データも定番候補としての配置に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_or_more_outputs",
+            "quote": "入力 出力1端子間通電形4分配器。テレビの電波を4つに分けます。"
+          }
+        ],
+        "reason": "DXアンテナの4DMSと識別でき、掲載抜粋に4分配と明記されている。3台以上へ分ける切り口に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_or_more_outputs",
+            "quote": "F-Factory 4K 8K放送対応 アンテナ3分配器 4K8K/BS/CS/地デジ/CATV対応 全端子電流通過型 テレビ分配器 3分配 3224MHz対応 FE-TSP-3DL"
+          }
+        ],
+        "reason": "F-FactoryのFE-TSP-3DLと識別でき、掲載タイトルに3分配と明記されている。p2とは分配数と型番が異なり、3台以上へ分ける切り口に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "indoor_two_outputs",
+            "quote": "【用途】屋内で２分配する際に使用します。（全出力端子→入力端子間電通　3224MHz対応）"
+          }
+        ],
+        "reason": "日本アンテナのEDG2Pと識別でき、掲載抜粋に屋内で2分配する用途が明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "indoor_two_outputs",
+            "quote": "STORIA/ストリア STO-2DAP 4K 8K BS/CS UHF 地デジ対応 屋内用 2分配器 全端子電流通過型 TVアンテナ配線"
+          }
+        ],
+        "reason": "STORIAのSTO-2DAPと識別でき、掲載タイトルに屋内用の2分配器と明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもテレビアンテナ分配器で、割り当てられた紹介切り口に適合する。掲載タイトルと確認済みの抜粋から、各商品を個別に紹介できる。未判定とされたp2・p4も、p2は「2分配」「FF-4829WH」、p4は「3分配」「FE-TSP-3DL」と記載され、同一商品の色・包装違いを示す根拠はない。記事本文は未提出のため、本文に関する判定項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
