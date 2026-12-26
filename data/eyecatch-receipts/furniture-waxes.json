@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "edc11767c097e1507b2b25cae2ec672c2a9f0f4556b68245ccc810b877fcb1c2",
+  "generated_at": "2026-12-26T04:55:03.413696+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9083277b43a9d2be6221ed526de73b8237d02b473beaee02a2cde616202c7b9b",
+  "member_binding_revision": 217,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a3714902207395b6f673b6a1844915cabecb891b1a8b329031c4b18af7866884",
+  "public_asset": {
+    "bytes": 130024,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9083277b43a9d2be6221ed526de73b8237d02b473beaee02a2cde616202c7b9b",
+    "public_sha256": "a3cc1f01d9eb6314a9959fc462f68cffcf3d2a1bc9f9e9c5f9bb690d74e9a07f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T12-39-29-01a2b06e-9e1b-7a12-8fd4-530ddea58fb7.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 58,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T04:55:03.415932+00:00",
+  "summary": "木製家具の表面を確かめ、ワックスと布を用意する場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b06e-9e1b-7a12-8fd4-530ddea58fb7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 125264,
+    "input_tokens": 131618,
+    "output_tokens": 757,
+    "reasoning_output_tokens": 51,
+    "total_tokens": 132375,
+    "uncached_input_tokens": 6354
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_care_detail",
+  "visual_qa": {
+    "image_sha256": "9083277b43a9d2be6221ed526de73b8237d02b473beaee02a2cde616202c7b9b",
+    "model": "gpt-6-sol",
+    "reason": "木製家具のそばにワックスと布があり、見えている手指や腕、家具の形状に明らかな破綻はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
