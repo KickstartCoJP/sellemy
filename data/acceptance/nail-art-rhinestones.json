@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3732717b5a8ad788f16f7ca9b49f9ca29534d5909fe5c2d7b57fca91316043dc",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19802,
+    "member_binding_revision": 4,
+    "output_tokens": 1211,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 475,
+    "reused_product_qa": true,
+    "session_id": "01a2b00e-d087-7513-9d4d-ca606f63ff2a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f1ad9c9efa5ac1316d0668a61299d3f1985065635c441c11ea54dbd9b780901c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.6、review_count: 1912"
+          }
+        ],
+        "reason": "掲載文に「ネイル用 ラインストーン キット」「SS3」「SS10」とあり、小さめのサイズを含むクリスタル系キットとして紹介できる。評価4.6、レビュー1912件も提示されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.6、review_count: 1302"
+          }
+        ],
+        "reason": "掲載文に「フラットバック ラインストーン キット」「SS6」「SS20」とあり、p1とはサイズ構成の異なるクリスタル系キットとして紹介できる。評価4.6、レビュー1302件も提示されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mixed_colors",
+            "quote": "色 ミックスカラー"
+          }
+        ],
+        "reason": "掲載タイトルにネイル装飾用ラインストーンとあり、掲載文の「色 ミックスカラー」が複数色のグループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mixed_colors",
+            "quote": "AB色と透明色の結晶の2箱が含まれています"
+          }
+        ],
+        "reason": "掲載タイトルにネイル用ラインストーンとあり、掲載文にはAB色と透明色の2箱が含まれると記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "single_color",
+            "quote": "色 クリア\nサイズ SS12/約3.2mm"
+          }
+        ],
+        "reason": "掲載タイトルはネイルパーツ用ラインストーンのクリア、SS12の選択品を示しており、色をそろえるグループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "single_color",
+            "quote": "色 シルバー・ラウンド"
+          }
+        ],
+        "reason": "掲載タイトルにネイルラインストーンとあり、掲載文は選択品を「シルバー・ラウンド」と示している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "商品掲載情報から6商品はいずれもネイル用ラインストーンとして識別でき、担当する紹介グループにも適合する。p1とp2は同じブランドのクリスタル系キットだが、記載されたサイズ構成が異なり、同一商品の色・包装違いだけと断定できる根拠はない。記事本文がないため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
