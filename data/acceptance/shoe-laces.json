@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c8700b1068e48f4db3b0c56c59625ed652942790080618c5ea5963335314458c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 17816,
+    "member_binding_revision": 4,
+    "output_tokens": 1127,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 228,
+    "reused_product_qa": true,
+    "session_id": "01a2b0b1-0d80-7d31-8e83-fa7446b1debe",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "864ed7ada569dba3f9ecc9139d00ee75a09378348d146b89ebfb5cfdc815d364",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「ACTIKA(アクティカ) 靴紐 スニーカー 平紐」「石目織」と明記する。靴ひもとして紹介でき、レビュー数1961件の掲載情報も「人気・定番」グループでの発見に役立つ。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「[HIGH FIVE] 靴ひも ゴム 結ばない靴紐」「ネジ留め」と明記する。p1とはブランドと構造の記載が異なる靴ひもで、レビュー数1655件の掲載情報も「人気・定番」グループでの発見に役立つ。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_tie_elastic",
+            "quote": "[UPBEATLIFE] 靴紐 結ばない 靴紐 ゴム 靴ひも 留め具"
+          }
+        ],
+        "reason": "掲載タイトルにゴム製で結ばずに使う靴ひもと留め具が明記され、担当グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "no_tie_elastic",
+            "quote": "[Lock Laces] ロックレース - 靴紐 結ばない ゴム紐 シューレース"
+          }
+        ],
+        "reason": "掲載タイトルに結ばないゴム製の靴ひもと明記され、担当グループに合う。p3との同一本体を示す証拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "waxed_leather_shoes",
+            "quote": "[M.モゥブレィ] 紗乃織靴紐 さのはた 丸紐 幅2mm 丈夫 長持ち ほどけにくい ビジネス 革靴 蝋引き 金属セル 水に強い"
+          }
+        ],
+        "reason": "掲載タイトルに革靴向けの蝋引き丸紐と明記され、担当グループに合う。耐久性や耐水性の宣伝文句は性能の証拠として扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "waxed_leather_shoes",
+            "quote": "[MONDSHOELACE] 蝋引き靴紐 平紐石目柄5.5mm | 金属セル 太め 革靴・ブーツ向き"
+          }
+        ],
+        "reason": "掲載タイトルに革靴・ブーツ向けの蝋引き平紐と明記され、担当グループに合う。p5とは丸紐・平紐という形状の記載も異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも靴ひもで、提示された商品掲載情報から各グループへの適合を確認できる。異なる商品を選ぶ企画として成立し、同一本体の色・包装違いなどを示す証拠もない。性能や耐久性の宣伝文句は検証済みの事実として扱わない。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
