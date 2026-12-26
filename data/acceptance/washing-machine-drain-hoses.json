@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2ddca3c588735d27de060e24df44d1066ce9574c1e37e78c411b36b56c185055",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19742,
+    "member_binding_revision": 4,
+    "output_tokens": 1288,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 263,
+    "reused_product_qa": true,
+    "session_id": "01a2b0bc-84d7-7530-8cc0-1567d779e2d1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c0b2827b1d6365449de5f2319207b9c9d51e75fab24112669db34fba09c0d70b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "カクダイ(KAKUDAI) 洗濯機排水ホース アイボリー 1m 4361-1"
+          }
+        ],
+        "reason": "掲載情報に「カクダイ(KAKUDAI) 洗濯機排水ホース アイボリー 1m 4361-1」とあり、1mの排水ホースとして識別できる。レビュー数1267件も提示されており、人気・定番の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "GAONA(ガオナ) マジカヨ・アリエーネ 洗濯機用 排水ホース 延長用 取替用 (伸縮式 取付簡単) GA-LD005"
+          }
+        ],
+        "reason": "掲載情報に「GAONA(ガオナ)」「GA-LD005」「延長用 取替用」「伸縮式」とあり、用途と商品を識別できる。レビュー数232件も提示されており、人気・定番の切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "l_shaped",
+            "quote": "カクダイ 洗濯機排水ホース L型 約0.9m 436-153"
+          }
+        ],
+        "reason": "掲載タイトルの「L型 約0.9m 436-153」が接続形状と型番を示す。p4とは型番が異なり、p4に明記された伸縮式でもない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "l_shaped",
+            "quote": "カクダイ(KAKUDAI) 洗濯機排水ホース 伸縮式・L型 約330~930mm 436-152"
+          }
+        ],
+        "reason": "掲載タイトルの「伸縮式・L型 約330~930mm 436-152」が形状と伸縮構造を示す。p3とは構造と型番で区別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "extension_and_replacement",
+            "quote": "UrbanPulse 洗濯機排水ホース 全自動洗濯機排水延長ホース 厚い PVC 抗菌 防臭 抜け防止 水漏れ防止 取替用 80cm 内径 32mm"
+          }
+        ],
+        "reason": "掲載タイトルに「UrbanPulse」「排水延長ホース」「取替用 80cm」とあり、この切り口に合う排水ホースとして紹介できる。抗菌、防臭、漏水防止などの効果は、この掲載文だけで立証されたとは扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "extension_and_replacement",
+            "quote": "既存ホースの延長や交換に最適です。"
+          }
+        ],
+        "reason": "掲載情報にブランド「ISTORA」、商品名に「洗濯機 排水ホース 伸縮式」「交換用」、説明文に「既存ホースの延長や交換に最適」とある。長さの数値はタイトルと説明文で食い違うため、記事で確定値として使わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも洗濯機用排水ホースで、提示された商品名と型番・構造・ブランドから別商品として紹介できる。カクダイの3件も、4361-1、L型の436-153、伸縮式L型の436-152と識別できる。各商品の用途に沿った簡潔な紹介は可能。耐久性、抗菌効果、漏水防止、幅広い機種への対応などの宣伝文句は、検証済みの性能として扱わない。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
