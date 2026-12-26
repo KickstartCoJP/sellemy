@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2ddca3c588735d27de060e24df44d1066ce9574c1e37e78c411b36b56c185055",
+  "generated_at": "2026-12-26T05:17:02.611742+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9b060a139f524931959fd94b29753f9230dfa739eb5778e3db8578e008df0ec4",
+  "member_binding_revision": 217,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c0b2827b1d6365449de5f2319207b9c9d51e75fab24112669db34fba09c0d70b",
+  "public_asset": {
+    "bytes": 110154,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9b060a139f524931959fd94b29753f9230dfa739eb5778e3db8578e008df0ec4",
+    "public_sha256": "7e12440e3d65f382fe3a1bfc1c2e00b14e1ec5bc7d33b52bc097e9971b992c87",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T12-39-29-01a2b06e-9e1b-7a12-8fd4-530ddea58fb7.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 21,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T05:17:02.613863+00:00",
+  "summary": "洗濯機側の接続部と排水口までの距離を確認する場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b06e-9e1b-7a12-8fd4-530ddea58fb7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 163472,
+    "input_tokens": 169875,
+    "output_tokens": 760,
+    "reasoning_output_tokens": 44,
+    "total_tokens": 170635,
+    "uncached_input_tokens": 6403
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "laundry_installation",
+  "visual_qa": {
+    "image_sha256": "9b060a139f524931959fd94b29753f9230dfa739eb5778e3db8578e008df0ec4",
+    "model": "gpt-6-sol",
+    "reason": "洗濯機の排水ホースを長さと接続部を確認しながら扱う場面で、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
