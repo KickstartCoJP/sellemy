@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7f249084da9008b0f619e026cf37e4a594f924c127b704dd331b3b4f4e9313f8",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20378,
+    "member_binding_revision": 4,
+    "output_tokens": 1044,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 175,
+    "reused_product_qa": true,
+    "session_id": "01a2b157-8d0c-7b62-99c5-48cc2494e7ac",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b5f5d3fc7b19bade4b2735518bc55991b7e15d37e9ea6d237c24986dcc750899",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「高桑金属(Takakuwa) ステンレス ミラー シルバー 角 801855」と寸法「5.4長さ x 8.6幅 cm」から、小型の角型ミラーとして紹介できる。人気・定番グループへの配置を妨げる情報はない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「堀内鏡工業 Plune.Mirror コンパクトミラー」を示し、説明には「二つ折りタイプではない」「全体サイズ：約75mm丸」とある。携帯用ミラーとして紹介でき、p3とは構造が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "folding",
+            "quote": "【二つ折りミラー】蓋が付いた二つ折りですので使い終われば蓋をして鏡面をカバーできます。"
+          }
+        ],
+        "reason": "掲載説明に二つ折りの蓋で鏡面を覆えることが明記され、携帯用の折りたたみミラーとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "folding",
+            "quote": "無印良品 アルミ折りたたみミラー S 93×63×4.4mm OHG63A3A"
+          }
+        ],
+        "reason": "掲載タイトル「無印良品 アルミ折りたたみミラー S 93×63×4.4mm OHG63A3A」が商品と折りたたみ構造を示す。p6とは型番・形状・構造が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "round",
+            "quote": "手のひらに収まる円型デザインで、重さはわずか96g。"
+          }
+        ],
+        "reason": "掲載説明に「手のひらに収まる円型デザイン」とあり、丸型の携帯用ミラーとして紹介できる。LEDや拡大鏡の性能上の効果は、この資料だけから断定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "round",
+            "quote": "無印良品 スチロール丸型コンパクトミラー 直径60mm OHA21A9S"
+          }
+        ],
+        "reason": "掲載タイトル「無印良品 スチロール丸型コンパクトミラー 直径60mm OHA21A9S」が丸型の携帯用ミラーを明示する。p4とは型番・形状・構造が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも携帯用ミラーとして識別でき、担当グループに適合する。p2は丸型の非折りたたみ式、p3は長方形の二つ折り式と掲載情報に明記されている。無印良品のp4とp6も、型番・形状・構造が異なる。各商品の紹介に使える事実があり、商品発見・推薦の企画として成立する。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
