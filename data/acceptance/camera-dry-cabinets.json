@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6d7eed18c5a4494531e5e3b176b6dd06d39ea310c0794c6335982506eb502812",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20987,
+    "member_binding_revision": 4,
+    "output_tokens": 1136,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 356,
+    "reused_product_qa": true,
+    "session_id": "01a2b1c3-91d9-7c92-ba1a-7ec61858a8a3",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "78e6956742c10d6d7e37c33c669ff5ca406e325dbd328079b55835d479066aa5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「キャパティ ドライボックス 27L」「湿度計と乾燥剤付」と明記する。カメラ用品を湿気に配慮して収納する選択肢として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「ドライボックスNEO 5.5L」と識別し、「カメラや交換レンズ」を収納対象に挙げる。乾燥剤付きの小型保管ケースとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_electronic",
+            "quote": "電子式防湿保管庫。2台目にもちょうどいい20Lサイズ。"
+          }
+        ],
+        "reason": "掲載情報は「E-ドライボックス KED-P20E (20L)」を電子式防湿保管庫と明記する。指定グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_electronic",
+            "quote": "21Lのカメラ防湿庫。"
+          }
+        ],
+        "reason": "掲載名は「防湿庫 21L Lite」「RCL-21D」と識別し、説明はカメラ用の自動除湿式防湿庫としている。指定グループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "interior_lighting",
+            "quote": "防湿庫内にはLED照明を搭載。"
+          }
+        ],
+        "reason": "掲載名は「HP-48EX」「容量48L」と識別し、説明は庫内LED照明の搭載を明記する。指定グループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "interior_lighting",
+            "quote": "庫内にLEDライトを搭載（コントローラーパネルでON/OFF）"
+          }
+        ],
+        "reason": "掲載名は「ドライキャビ PDシリーズ 25リットル PD-28」と識別し、説明は庫内LEDライトを明記する。指定グループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は掲載情報上それぞれ識別でき、指定された紹介グループに適合する。p1・p2は乾燥剤を使う保管ケース、p3・p4は20L前後の電子式防湿庫、p5・p6は庫内LED照明付きの防湿庫として紹介できる。p2とp3は同じハクバ製でも、掲載名と構造が異なり、重複を示す根拠はない。記事本文は未提出のため、記事だけを対象とする項目は判定していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
