@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b353dcd930db51dbbf3b78ef6f8126182b73dc68faaca922c4034a3875dd3d41",
+  "generated_at": "2026-12-26T09:46:20.485311+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "301d2199128ac67331878d2f4826bc187fdb89681328aa7379427196ec8a024d",
+  "member_binding_revision": 218,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8962d99152ab4d10ed7935b01905d1f3942d236cfd2a2bf6274d3d830bd0506c",
+  "public_asset": {
+    "bytes": 150708,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "301d2199128ac67331878d2f4826bc187fdb89681328aa7379427196ec8a024d",
+    "public_sha256": "05fc381db6ca9d2f5bbdd4e0cb37c7302e6d62e53c8f680c352ebdc96b52c1e7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T15-50-21-01a2b11d-5d89-76c0-b06e-fce98b39b93f.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T09:46:20.487686+00:00",
+  "summary": "家庭の台所でおにぎり型からご飯を取り出す一場面。生成結果のPNG形式と1536×1024の寸法を確認しました。",
+  "thread_id": "01a2b11d-5d89-76c0-b06e-fce98b39b93f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 134483,
+    "input_tokens": 138577,
+    "output_tokens": 679,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 139256,
+    "uncached_input_tokens": 4094
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "daily_lifestyle",
+  "visual_qa": {
+    "image_sha256": "301d2199128ac67331878d2f4826bc187fdb89681328aa7379427196ec8a024d",
+    "model": "gpt-6-sol",
+    "reason": "おにぎりを型から取り出す場面が写っており、見える手指や道具の形に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
