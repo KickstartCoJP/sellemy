@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c14a6021ab3326a959b7d35253d399d323f09f5c116edff150340a43f8d984a5",
+  "generated_at": "2026-12-26T07:09:28.641477+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1ce025ff87c641882c798a02b13243c4fbc894db744e0615c49b4cb41d248ce3",
+  "member_binding_revision": 218,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "536f73f3776a6797170463e1b517f5591556c1b8df8528dcc95239bf203ac271",
+  "public_asset": {
+    "bytes": 125082,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1ce025ff87c641882c798a02b13243c4fbc894db744e0615c49b4cb41d248ce3",
+    "public_sha256": "9a8983df20f5c80d1e5cfe439ac24e26e5ef97c758459c92cfbe509e485b0b82",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T15-50-21-01a2b11d-5d89-76c0-b06e-fce98b39b93f.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 12,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T07:09:28.643980+00:00",
+  "summary": "テレビ番組の録画を準備するリビングの一場面。生成結果のPNG形式と1536×1024の寸法を確認しました。",
+  "thread_id": "01a2b11d-5d89-76c0-b06e-fce98b39b93f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 93114,
+    "input_tokens": 97258,
+    "output_tokens": 764,
+    "reasoning_output_tokens": 65,
+    "total_tokens": 98022,
+    "uncached_input_tokens": 4144
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "1ce025ff87c641882c798a02b13243c4fbc894db744e0615c49b4cb41d248ce3",
+    "model": "gpt-6-sol",
+    "reason": "テレビとブルーレイレコーダーが写っており、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
