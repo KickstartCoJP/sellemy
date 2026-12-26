@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ca95545097cb9dce4262b6e1fb21092cec55825ebfd9701c2907c7aaf283a271",
+  "generated_at": "2026-12-26T12:17:11.681603+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "042a1f01fe28d56fe38bf172c9273e1fb6a7df36dc751e5c53b516527625424b",
+  "member_binding_revision": 219,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7afdf4a7a6e104530d82da2cfd4f4453275cdc2b264cca0f03de69a26c8d2fb9",
+  "public_asset": {
+    "bytes": 151694,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "042a1f01fe28d56fe38bf172c9273e1fb6a7df36dc751e5c53b516527625424b",
+    "public_sha256": "062a4023164cc3279ff1cd9550e44cd64d9b49bcd91cc038aec61ab0a825870d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 94.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T19-07-01-01a2b1d1-6bd1-77e2-b44d-1a621cf443de.jsonl",
+      "used_percent": 6.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 94.0,
+    "roll": 87,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T12:17:11.683194+00:00",
+  "summary": "家庭のキッチンで玄米を精米機に入れる準備の一場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b1d1-6bd1-77e2-b44d-1a621cf443de",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 94429,
+    "input_tokens": 98593,
+    "output_tokens": 670,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 99263,
+    "uncached_input_tokens": 4164
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_kitchen",
+  "visual_qa": {
+    "image_sha256": "042a1f01fe28d56fe38bf172c9273e1fb6a7df36dc751e5c53b516527625424b",
+    "model": "gpt-6-sol",
+    "reason": "家庭用精米機に米を注ぐ場面で、手や機器に明らかな形状の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
