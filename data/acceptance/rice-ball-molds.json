@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b353dcd930db51dbbf3b78ef6f8126182b73dc68faaca922c4034a3875dd3d41",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21435,
+    "member_binding_revision": 4,
+    "output_tokens": 1277,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 427,
+    "reused_product_qa": true,
+    "session_id": "01a2b1ac-61dc-7222-bca5-c27c2f34b12b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8962d99152ab4d10ed7935b01905d1f3942d236cfd2a2bf6274d3d830bd0506c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 2558"
+          }
+        ],
+        "reason": "掲載名は「おにぎり達人」の6穴おにぎり型。掲載情報に「一度に6個のおにぎりが簡単に作れます」とあり、まとめて作る用途で紹介できる。レビュー数は2558件。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "review_count: 2558"
+          }
+        ],
+        "reason": "掲載名は「おにぎり仙人」の6個用おにぎり型。掲載情報に「一度に6個のおにぎりが作れるおにぎり型です」とあり、用途が明確。p1との同一本体は立証されていない。レビュー数は2558件。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "NEIGHBOR CLOWNの押し型で、掲載情報は「ご飯と具材を入れて押し型をかぶせ、数回押してから裏返す」と使い方を示す。一度に作れる個数は記載されておらず、2～3個とは断定できない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_batch",
+            "quote": "ごはんを詰めて押すだけで、誰でも簡単に同じ形のおにぎりが一度に3個作れます！"
+          }
+        ],
+        "reason": "アイメディアの3個用おにぎり型。掲載情報に「一度に3個作れます」とあり、付属しゃもじも明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_batch",
+            "quote": "住友 PE おにぎり型(B)関東型 5ヶ取 大 OB5LO"
+          }
+        ],
+        "reason": "住友の「おにぎり型(B)関東型 5ヶ取 大 OB5LO」と識別できる。掲載名の「5ヶ取」が5個用の切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_batch",
+            "quote": "食洗機対応 で6個まとめて作れる おにぎりメーカー です。"
+          }
+        ],
+        "reason": "Rozallyの6個用おにぎりメーカー。掲載情報に「6個まとめて作れる」とあり、作ったおにぎりを容器のまま運べる用途も説明されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもおにぎり型として識別でき、各紹介グループで紹介できる。p1とp2は同一ブランドの6個用で形状も近いが、同一本体と断定できる根拠はなく、商品名と掲載仕様には差がある。p3の一度に作れる個数は未確認のため、記事では2～3個と断定しないこと。記事本文がないため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
