@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "32df9137b2fba7c000936396f6ae3acfcc92044acbb04d516d136be29ccce4c4",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20588,
+    "member_binding_revision": 4,
+    "output_tokens": 1314,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 324,
+    "reused_product_qa": true,
+    "session_id": "01a2b257-3202-7fe3-9b28-a0c883ce9406",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "06b7a78ad934d1ad7385d59bca59c115d9706b25589c8857d1106d39c4d9a5ca",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「for シャープ AQUOS」「液晶テレビ汎用」と明記する。AQUOS向けの代替リモコンとして紹介できる。出典：https://www.amazon.co.jp/dp/B0CZRTVDKZ",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「東芝テレビ用の汎用リモコン」「REGZA」と明記する。REGZA向けの代替リモコンとして紹介できる。出典：https://www.amazon.co.jp/dp/B0FX1ZXXM5",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_brand",
+            "quote": "シャープ、パナソニック、東芝、ソニー、三菱、日立、LG、ハイセンス、フナイ、アズマ、オリオン、アイワの12メーカーに対応しています。"
+          }
+        ],
+        "reason": "掲載情報は型番「ERC-TV01MBK-MU」と12メーカー対応を明示する。複数メーカー向けの選択肢として紹介できる。出典：https://www.amazon.co.jp/dp/B07N6HXL6W",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_brand",
+            "quote": "適合メーカー: 東芝、Panasonic、SHARP、SONY、日立、三菱、サンヨー、pioneer、Victor、DXアンテナ/フナイ、LGエレクトロニクス、オリオン、ユニデン、エプソン、バイデザイン、ナナオ、アズマ(DAYTON/Bullet)、DYNEX、MrMax、TMY、neXXion、CANDELA、Hisenseの主要メーカー25社に対応"
+          }
+        ],
+        "reason": "掲載タイトルで「RC-TV101」を識別でき、掲載情報は複数メーカーへの対応を明示する。出典：https://www.amazon.co.jp/dp/B0D52D2XZB",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "model_number",
+            "quote": "テレビ リモコン for パナソニック テレビ ビエラ リモコン N2QAYB000814 for Panasonic VIERA A300/A305/C65/C6/C60 液晶テレビに対応"
+          }
+        ],
+        "reason": "掲載情報は代替対象のリモコン型番「N2QAYB000814」と対応するVIERAの型番を示す。型番から探す選択肢として紹介できる。出典：https://www.amazon.co.jp/dp/B0BN3Y9GK8",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "model_number",
+            "quote": "簡単リモコン：東芝CT-90320A、CT-90320リモコンの交換商品です。"
+          }
+        ],
+        "reason": "掲載情報は東芝のリモコン型番「CT-90320A」「CT-90320」の交換商品と明示する。型番から探す選択肢として紹介できる。出典：https://www.amazon.co.jp/dp/B0B4JPK712",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもテレビ用リモコンで、掲載情報から各グループへの適合と個別の紹介が可能。p1とp2は同一ブランドだが、掲載上の対象はそれぞれシャープ AQUOSと東芝 REGZAであり、同一本体の色・包装違いと示す根拠はない。対応範囲や機能を記事で述べる際は、各掲載情報が明示する範囲に限る。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
