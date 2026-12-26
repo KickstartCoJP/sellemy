@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "602c1177d3472cd7b7c681bf272c83c460d8bf92a9b49df2b3342e7b7239fb56",
+  "generated_at": "2026-12-26T01:16:48.350907+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d4c12ae4f16affa84a99a496148d4b94822a8b698d3ff95867c21d1dfcb44ed4",
+  "member_binding_revision": 215,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "319df739422260237a39c960f89b72c56b4ef7d6c1c5b5945fc3e3b5bb1fe5b2",
+  "public_asset": {
+    "bytes": 124336,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d4c12ae4f16affa84a99a496148d4b94822a8b698d3ff95867c21d1dfcb44ed4",
+    "public_sha256": "7a9ebfc3d9fab692a5575388a74f84513a4cf62e36e4ded57d36f40c965e8629",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T07-30-37-01a2af53-d75c-7413-95b3-fbaf67522f2b.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 3,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T01:16:48.352964+00:00",
+  "summary": "旅行の荷造り中、靴を巾着型ケースに収める場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2af53-d75c-7413-95b3-fbaf67522f2b",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 138928,
+    "input_tokens": 145119,
+    "output_tokens": 730,
+    "reasoning_output_tokens": 19,
+    "total_tokens": 145849,
+    "uncached_input_tokens": 6191
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home travel packing",
+  "visual_qa": {
+    "image_sha256": "d4c12ae4f16affa84a99a496148d4b94822a8b698d3ff95867c21d1dfcb44ed4",
+    "model": "gpt-6-sol",
+    "reason": "靴を巾着型のシューズケースに入れている場面で、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
