@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "eab8c6a4ca7f8c95ce4d7819f06834a35b7454d10dee58faf36e732e7b56ddc0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20051,
+    "member_binding_revision": 4,
+    "output_tokens": 1329,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 269,
+    "reused_product_qa": true,
+    "session_id": "01a2b2b5-3c31-7551-828a-91fae7bcc8ba",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "49c84a1a3d101c8d463d67453a8ddf1af7ca29fe2f5892978d1a726e16677bd4",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "45Lのごみ袋。掲載タイトルにST-45H3、乳白色、30枚、0.020mm厚とあり、個別に紹介できる。出典：https://www.amazon.co.jp/dp/B00A62T7KG",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "45Lのごみ袋。掲載情報に乳白色、100枚、0.02mm厚、低密度ポリエチレンとあり、個別に紹介できる。出典：https://www.amazon.co.jp/dp/B086GQGJFG",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_choice",
+            "quote": "高密度ポリエチレン（HDPE）の「引っ張りへの強さ」と、低密度ポリエチレン（LDPE）の「しなやかな伸び」をミックスした独自の混合素材を採用。"
+          }
+        ],
+        "reason": "45Lのごみ袋。掲載タイトルにTA-5、半透明、0.025mm厚とあり、掲載本文には高密度・低密度ポリエチレンの混合素材とある。素材表示という切り口に合う。出典：https://www.amazon.co.jp/dp/B004VISVXU",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_choice",
+            "quote": "透明度の高い低密度ポリエチレンを採用。"
+          }
+        ],
+        "reason": "45Lのごみ袋。掲載タイトルにTN-20、透明、0.03mm厚、低密度ポリエチレンとあり、素材表示という切り口に合う。出典：https://www.amazon.co.jp/dp/B004VISUZ4",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thick_45l",
+            "quote": "厚さ：0.030mm"
+          }
+        ],
+        "reason": "45Lのごみ袋。掲載情報に白半透明、100枚、厚さ0.030mmとあり、指定された厚手の切り口に合う。出典：https://www.amazon.co.jp/dp/B094HPZNMJ",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thick_45l",
+            "quote": "厚さ0.04mm"
+          }
+        ],
+        "reason": "45Lのごみ袋。掲載タイトルにポリバッグビジネス P-65、透明、10枚、厚さ0.04mmとあり、指定された厚手の切り口に合う。出典：https://www.amazon.co.jp/dp/B001DZICVK",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも45Lのごみ袋で、各紹介切り口に2商品ずつ適合する。日本技研工業の3商品も、掲載情報上はST-45H3（0.020mm）、TA-5（混合素材・0.025mm）、TN-20（低密度ポリエチレン・0.03mm）と識別でき、同一商品の色や入り数だけの違いを示す積極的な証拠はない。各商品には個別紹介に使える確認済みの事実がある。破れにくさなどの性能表現は掲載文だけで実証されたものとして扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
