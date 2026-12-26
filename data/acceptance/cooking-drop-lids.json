@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9bd7597b18f746119555635d7983e330065deff7a65a03615fba89728e2286b7",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18683,
+    "member_binding_revision": 4,
+    "output_tokens": 1482,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 357,
+    "reused_product_qa": true,
+    "session_id": "01a2b2e1-f028-78f0-9f04-cf91b85c9db2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4e95f006692ae5ffd5f12d76d7e58f7006652b0f1c0d949337e3ba9381b3d9d5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "マーナ(marna) ブタの落しぶた 17.5cm ( シリコーン ) 落し蓋"
+          }
+        ],
+        "reason": "掲載情報は「ブタの落しぶた 17.5cm」「シリコーン」と明記。レビュー数1202件も示され、人気・定番の切り口で紹介できる。出典：https://www.amazon.co.jp/dp/B0HGBVVKW5",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ナガオ 燕三条 落とし蓋でR フリーサイズ 最大23cm ステンレス 日本製"
+          }
+        ],
+        "reason": "掲載情報は「ナガオ 燕三条 落とし蓋でR フリーサイズ 最大23cm ステンレス」と明記。レビュー数895件も示され、人気・定番の切り口で紹介できる。出典：https://www.amazon.co.jp/dp/B0039XRJF4",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe_adjustable",
+            "quote": "フルベジスマイル フリーサイズ落し蓋 食洗機 対応 FVS-501"
+          }
+        ],
+        "reason": "FVS-501として識別でき、掲載名にフリーサイズと食洗機対応が明記されている。出典：https://www.amazon.co.jp/dp/B07NQP85CZ",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe_adjustable",
+            "quote": "フリーサイズ落し蓋 ジー・クック 14~23cm 食洗器対応 日本製 GC-174"
+          }
+        ],
+        "reason": "GC-174として識別でき、掲載名にフリーサイズと食洗器対応が明記されている。出典：https://www.amazon.co.jp/dp/B07G7N8BBV",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wooden_lids",
+            "quote": "市原木工所 落し蓋 木製 樹婦人 16cm"
+          }
+        ],
+        "reason": "掲載名に市原木工所の木製落し蓋「樹婦人」16cmとあり、木製品の切り口で紹介できる。出典：https://www.amazon.co.jp/dp/B002YM8WQ6",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wooden_lids",
+            "quote": "市原木工所 落としぶた ナチュラル 20cm 4521540238921\nこの商品について\n素材:木材"
+          }
+        ],
+        "reason": "掲載名に市原木工所の落としぶた「ナチュラル」20cmとあり、商品情報には「素材:木材」と明記されている。p5との同一本体性は未確認で、重複を示す積極的な根拠はない。出典：https://www.amazon.co.jp/dp/B002YMG2G8",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも落としぶたで、掲載名と商品情報から担当グループに沿って紹介できる。p5とp6は同じブランドの木製品だが、同一本体のサイズ違いと断定できる根拠はない。記事がないため、本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

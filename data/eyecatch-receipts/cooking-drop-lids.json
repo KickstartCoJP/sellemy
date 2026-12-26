@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9bd7597b18f746119555635d7983e330065deff7a65a03615fba89728e2286b7",
+  "generated_at": "2026-12-26T15:16:18.084641+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6cbeb2519f8eff26c3cbbc361126ae942444c74b22bb23173de76d10bf696877",
+  "member_binding_revision": 220,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4e95f006692ae5ffd5f12d76d7e58f7006652b0f1c0d949337e3ba9381b3d9d5",
+  "public_asset": {
+    "bytes": 140836,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6cbeb2519f8eff26c3cbbc361126ae942444c74b22bb23173de76d10bf696877",
+    "public_sha256": "5c917f1fb0511718c4076bff4b41611ac6dad56596b4b20860644a1b20f95afe",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 92.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T23-26-56-01a2b2bf-5fcb-7021-bfa7-5056f8528d31.jsonl",
+      "used_percent": 8.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 92.0,
+    "roll": 84,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T15:16:18.086344+00:00",
+  "summary": "鍋の内側に木製の落としぶたを置く場面。PNG、1536×1024を確認済み。",
+  "thread_id": "01a2b2bf-5fcb-7021-bfa7-5056f8528d31",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 82058,
+    "input_tokens": 88418,
+    "output_tokens": 668,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 89086,
+    "uncached_input_tokens": 6360
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "家庭の調理シーン",
+  "visual_qa": {
+    "image_sha256": "6cbeb2519f8eff26c3cbbc361126ae942444c74b22bb23173de76d10bf696877",
+    "model": "gpt-6-sol",
+    "reason": "鍋に落としぶたを置く場面が写っており、手や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
