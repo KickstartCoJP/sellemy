@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9abc8a9c335095346f23ae4c76cfbcfd4c7731bd098b43c303fa9988412669cf",
+  "generated_at": "2026-12-26T03:41:31.323035+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a4484b567c6b8e3fc1ac2527a72e5fbdc4cc327d1824806b21ecfbbbaea1f87e",
+  "member_binding_revision": 217,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0af16e47c34e4fce20e8e6702db508a6e85218ea0f363034a7295a2b6c369928",
+  "public_asset": {
+    "bytes": 232842,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a4484b567c6b8e3fc1ac2527a72e5fbdc4cc327d1824806b21ecfbbbaea1f87e",
+    "public_sha256": "92c169e8654f0ec7a15a20ce182b6a0d9d4637a5d64113e1f2e36b660e88c040",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T10-46-43-01a2b007-5e78-74c3-bcad-13d6c286527c.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 0,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T03:41:31.324729+00:00",
+  "summary": "リビングで敷く範囲を測り、カバーの有無を考える場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b06e-9e1b-7a12-8fd4-530ddea58fb7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 91937,
+    "input_tokens": 100375,
+    "output_tokens": 1721,
+    "reasoning_output_tokens": 409,
+    "total_tokens": 102096,
+    "uncached_input_tokens": 8438
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "a4484b567c6b8e3fc1ac2527a72e5fbdc4cc327d1824806b21ecfbbbaea1f87e",
+    "model": "gpt-6-sol",
+    "reason": "カーペットのサイズを測る様子が記事の内容に合っており、明らかな形状や人体の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

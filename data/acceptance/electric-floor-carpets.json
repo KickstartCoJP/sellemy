@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9abc8a9c335095346f23ae4c76cfbcfd4c7731bd098b43c303fa9988412669cf",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20969,
+    "member_binding_revision": 4,
+    "output_tokens": 1129,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 260,
+    "reused_product_qa": true,
+    "session_id": "01a2b067-5cf2-7662-a140-6e686ebe29c8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0af16e47c34e4fce20e8e6702db508a6e85218ea0f363034a7295a2b6c369928",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載名に「アイリスオーヤマ」「1畳」「IHC-10-H」とあり、ホットカーペット本体を識別できる。人気・定番グループで紹介可能。取扱説明書には使用時に専用カバーが必要とあるため、使用案内ではこの制限を守る必要がある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載名に「ライフジョイ」「1.5畳」「JPU151H」とあり、個別の商品として紹介できる。人気・定番グループへの配置を妨げる情報はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "one_tatami",
+            "quote": "商品サイズ(cm):幅約90×高さ約180(1畳用)"
+          }
+        ],
+        "reason": "確認済み掲載情報に「TEKNOS」「1畳」「90×180cm」とあり、限られた床面向けのグループに適合する。掲載情報には届く型番が2種類あり得る旨も記載されているため、型番固有の仕様を断定しない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "one_tatami",
+            "quote": "フリーダン ホットカーペット 電気カーペット 1畳 176×88cm 長方形 省エネ FRU101H フリーダム"
+          }
+        ],
+        "reason": "確認済み掲載名に「FREEDAN」「1畳」「176×88cm」「FRU101H」とあり、限られた床面向けのグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_tatami",
+            "quote": "※こちらはホットカーペット3畳用 単品の販売ページです。"
+          }
+        ],
+        "reason": "確認済み掲載情報に「タンスのゲン」「3畳」「176×235cm」とあり、本体単品であることも明記されている。広い床面向けのグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_tatami",
+            "quote": "※当商品はホットカーペット＆カバーラグセットになります　※ホットカーペット本体は日本国内専用です。"
+          }
+        ],
+        "reason": "確認済み掲載情報にホットカーペット本体とカバーラグのセットであること、本体が約176×235cmであることが明記されている。本体を含むため記事の対象に合い、広い床面向けのグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもホットカーペット本体を含み、指定された各グループに適合する。商品名と確認済みの掲載情報から、それぞれを個別に紹介できる。明白な重複を示す根拠はない。記事は未提出のため、本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
