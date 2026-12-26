@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c3c227ca4ef6b51724cf040f5c3d1f6c2248acb57d9d18998f5173a1f4e8ad06",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20841,
+    "member_binding_revision": 4,
+    "output_tokens": 1169,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 304,
+    "reused_product_qa": true,
+    "session_id": "01a2b497-1da6-7423-a93d-f5a4044cdbd8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ecc3c9d651cb7cc8ab1d7380bc250417e03471773bdd35626abfcdac6d16717f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「Plustek OpticFilm 8100 フィルムスキャナー 365324」。掲載情報には読取り範囲、USB接続、スキャン速度が記され、独立したフィルムスキャナーとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「サンワダイレクト フィルムスキャナー … HDMI出力 SD保存 400-SCN058」。掲載文言にもテレビ画面での確認とSDカードへの保存があり、用途を具体的に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pc_35mm",
+            "quote": "【Windows・macOS対応】Windows 7 / 8 / 10 / 11（64bit版のみ）、macOS 10.14以降に対応しています。"
+          }
+        ],
+        "reason": "掲載タイトルでOpticFilm 135iと35mmフィルム・スライド対応を識別できる。Windows・macOS対応の記載が、パソコンを使う紹介切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pc_35mm",
+            "quote": "【Windows & macOS 対応】 Windows 7/8/10/11（64ビットのみ）およびmacOS 10.14以降に対応。"
+          }
+        ],
+        "reason": "掲載タイトルでOpticFilm 9000i Aiを識別でき、35mmフィルムとWindows・macOS対応の記載がある。掲載文言の性能上の宣伝表現に頼らず、用途を紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sd_display",
+            "quote": "HDMI出力対応で、テレビの画面を見ながらスキャンデータを確認したり、スキャン前のフィルムを確認することができます。スキャンした画像データは、パソコン・ソフト不要でSDカードに直接保存できます。"
+          }
+        ],
+        "reason": "掲載タイトルで400-SCN067と7インチモニタ付モデルを識別できる。画面での確認とSDカードへの直接保存が明記され、担当する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sd_display",
+            "quote": "ディスプレイで写っているコマを確認できるので、失敗なくスキャンできます。スキャン画像はSDカードに自動保存されるので、パソコン不要で使用できます。"
+          }
+        ],
+        "reason": "掲載タイトルで400-SCN064を識別できる。ディスプレイでのコマ確認とSDカードへの保存が明記され、担当する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもフィルムスキャナーで、掲載情報から異なる型番・商品系列として識別できる。各商品の掲載文言には、割り当てられた紹介切り口に沿って紹介できる事実がある。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
