@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d1840fae4c3f19b5d42b4dc22a0f36d25511df479cae7d31e8d4f445c5bbac2b",
+  "generated_at": "2026-12-26T09:04:18.878747+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d400b8a307c5d5766745c791b66ff77d23d6c17b76faca37e6683634d8ed51fe",
+  "member_binding_revision": 218,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "931b3baffa09dac3f4057c1776a3b9d59bc626faa234b9d32f9843accb6fb325",
+  "public_asset": {
+    "bytes": 183446,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d400b8a307c5d5766745c791b66ff77d23d6c17b76faca37e6683634d8ed51fe",
+    "public_sha256": "89f69c6e4743e4bf4555cbf0edf0509a63ec4d2895287ce0114ecc328e58eec9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798843936,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/26/rollout-2026-12-26T15-50-21-01a2b11d-5d89-76c0-b06e-fce98b39b93f.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 38,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-26T09:04:18.880079+00:00",
+  "summary": "風呂敷で持ち物を包み、結ぶ一場面。生成結果のPNG形式と1536×1024の寸法を確認しました。",
+  "thread_id": "01a2b11d-5d89-76c0-b06e-fce98b39b93f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 117946,
+    "input_tokens": 122134,
+    "output_tokens": 734,
+    "reasoning_output_tokens": 21,
+    "total_tokens": 122868,
+    "uncached_input_tokens": 4188
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "daily_lifestyle",
+  "visual_qa": {
+    "image_sha256": "d400b8a307c5d5766745c791b66ff77d23d6c17b76faca37e6683634d8ed51fe",
+    "model": "gpt-6-sol",
+    "reason": "両手の形や風呂敷の結び目に明らかな破綻はなく、持ち物を包む場面は記事の内容に合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
