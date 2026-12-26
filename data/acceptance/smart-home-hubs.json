@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4a28b34f6c6b4d2e02b4009d5b171b71f9cd86129763a67ff35716e6dd6c5053",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 24192,
+    "input_tokens": 24339,
+    "member_binding_revision": 4,
+    "output_tokens": 1189,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 165,
+    "reused_product_qa": true,
+    "session_id": "01a2b213-8db5-7721-8c92-e594ffd8c60b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "281c7bcc99c0ed7f105da3a4576357a87ca21178e1ef5dbe222281680be2935e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SwitchBot ハブ3 スマートリモコン スマートホーム アレクサ - スイッチボット 赤外線家電を管理 シーンで家電一括操作 2.4インチ大画面"
+          }
+        ],
+        "reason": "掲載情報はSwitchBot ハブ3を赤外線家電用スマートリモコンと特定し、画面とダイヤルによる操作も記載する。レビュー数1478件の定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SwitchBot ハブ2 スマートリモコン スマートホーム アレクサ - マター対応 スイッチボット 赤外線家電を管理 温湿度計機能 卓上 壁掛け"
+          }
+        ],
+        "reason": "掲載情報はSwitchBot ハブ2を特定し、赤外線家電の操作と温湿度表示を記載する。ハブ3とは異なる製品名で、レビュー数11975件の定番候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "matter_ir",
+            "quote": "Nature Remo nanoは、世界初の赤外線リモコン対応家電をMatter連携するブリッジデバイス"
+          }
+        ],
+        "reason": "Remo-5W1として識別できる。Nature公式情報が赤外線家電をMatterにつなぐ用途を示し、この切り口で紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "matter_ir",
+            "quote": "インターネットに接続できない赤外線の家電製品（エアコン、照明、テレビなど）や、従来HomeKit非対応のSwitchBot Bluetooth通信デバイスなど、ハブミニ(Matter対応) に連携して、Matter(マター)に通じて、Apple Homeアプリ上で管理したり"
+          }
+        ],
+        "reason": "掲載情報はSwitchBot ハブミニのMatter対応モデルを特定し、赤外線家電とMatterの連携を記載する。ハブ2・ハブ3とは製品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ir_and_device_network",
+            "quote": "M3ハブはAqaraのzigbeeデバイスを管理したり、Matterブリッジ機能でMatter⾮対応zigbeeデバイスをMatterに対応させたりすることができます。その他、Aqara最新のThreadデバイスをM3ハブに登録し"
+          }
+        ],
+        "reason": "Aqara M3ハブとして識別できる。掲載情報は赤外線家電の管理を、メーカー情報はZigbee・Thread機器との連携を示し、指定の切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ir_and_device_network",
+            "quote": "赤外線リモコン対応家電やTapoスマートセンサーをTapoアプリに追加後、Matterエコシステムに統合させることもできます。"
+          }
+        ],
+        "reason": "Tapo H110として識別できる。メーカー情報は赤外線家電とTapoスマートセンサーの登録・連携を示し、指定の切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は名称・型番または系列から識別でき、各2商品が指定された3つの紹介切り口に適合する。ハブ3、ハブ2、ハブミニは同一ブランドでも異なる製品名と機能の記載があり、色や販売形態だけの違いを示す根拠はない。記事は未提出のため、本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
