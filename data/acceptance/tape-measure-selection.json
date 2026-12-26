@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f8a082eec937a6441ad540953f5d5cfa50a88f828980270e16ff9018bebc8e67",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18456,
+    "member_binding_revision": 4,
+    "output_tokens": 1061,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 125,
+    "reused_product_qa": true,
+    "session_id": "01a2b1ce-8bb1-7e61-b0df-df06cb9d1377",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7744934896072c264ec5acedc43904f2d9e70911e4476ca46f3f96634dfb16bb",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Bosch Professional(ボッシュ) コンベックス(長さ:5m・幅:27㎜) 1600A016BH」とあり、コンベックス本体と識別できる。5m・27mmの製品として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Komelon コメロン コンベックス マグジャケット 19 テープ幅19mm 5.5M KMC-31RM」とあり、製品を識別できる。5.5m・19mmのコンベックスとして紹介でき、p3とは名称、寸法、記載された機能が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stop_operation",
+            "quote": "テープ幅:16mm テープ長:3.5m 目盛仕様:メートル・JIS1級 オートストップ機能付 テープ仕様:ナイロンコートテープ"
+          }
+        ],
+        "reason": "掲載情報に「コメロン(Komelon)セルフロックコンベ16mm幅3.5m」とあり、説明にも「オートストップ機能付」と明記されている。テープを止める操作という切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stop_operation",
+            "quote": "高儀 トリプルストップ コンベックス 19mm×5.5m グリップ付"
+          }
+        ],
+        "reason": "掲載タイトル「高儀 トリプルストップ コンベックス 19mm×5.5m グリップ付」で製品と停止操作に関する特徴を識別できる。停止機構の具体的な操作方法までは示されていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_hook",
+            "quote": "タジマ(Tajima) コンベックス 5.5m×25mm セフコンベGロックマグ爪25 SFGLM2555BL"
+          }
+        ],
+        "reason": "掲載タイトルに「セフコンベGロックマグ爪25 SFGLM2555BL」とあり、磁石付きの爪という切り口に合う5.5m・25mmのコンベックス本体として識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "magnetic_hook",
+            "quote": "タジマ(Tajima) コンベックス 剛厚テープ5m×25mm 剛厚セフGロックダブルマグ25 GASFGLWM2550"
+          }
+        ],
+        "reason": "掲載タイトルに「剛厚セフGロックダブルマグ25 GASFGLWM2550」とあり、磁石付きの爪という切り口に合う5m・25mmのコンベックス本体として識別できる。p5とは型番と製品系列の記載が異なり、同一商品とする証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもコンベックス本体で、掲載タイトルと商品情報から個別に識別できる。各商品は割り当てられた紹介切り口に合い、確認できた特徴を使って紹介できる。p2とp3、p5とp6について同一商品と判断できる証拠はない。記事本文がないため、記事に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
