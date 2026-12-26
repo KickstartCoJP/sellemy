@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1456ea2b45c5972f8bfd4a89cea94b22855b47e4f5821756ce912dec846b6b8c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21076,
+    "member_binding_revision": 4,
+    "output_tokens": 1150,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 173,
+    "reused_product_qa": true,
+    "session_id": "01a2b055-0ea8-7ef0-a17c-ca8d0fb1c303",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1548561db83b0578f1eeede75ec91c833c45c19c490c645c7634c6268ecb6fa2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【めっちゃミラーパウダー】カラー：1.Gold ゴールド"
+          }
+        ],
+        "reason": "掲載情報でLULUGELの「めっちゃミラー」Goldを識別できる。ミラーパウダーとしてテーマに合い、評価4.4・レビュー209件の観測値が「人気・定番」の紹介切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "iro gel (イロジェル) クロムパウダー(タイプB)メタリックパウダー ミラーネイル"
+          }
+        ],
+        "reason": "掲載タイトルでiro gelのクロムパウダー（タイプB）を識別できる。ミラーネイル用の商品で、評価4.2・レビュー204件の観測値が「人気・定番」の紹介切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multicolor",
+            "quote": "【サイズ＆セット内容】ケースのサイズ：直径3cm*高さ1.5cm　パッケージ：ミラーパウダー8色セット+スポンジチップ8本付き"
+          }
+        ],
+        "reason": "Kingsieの8色セットとして識別でき、複数の色を試せる切り口に合う。発色や扱いやすさの宣伝表現を実証済みの性能として扱う必要はない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multicolor",
+            "quote": "【ミラーパウダーパレット】メタリック感のあるミラーパウダーが一つのパレットにまとまっています。使用頻度の高いカラーが4種類揃っていて"
+          }
+        ],
+        "reason": "Kingsieの4色固形パレットとして識別でき、複数の色を試せる切り口に合う。p3の8色セットとは掲載上の形状と構成が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aurora",
+            "quote": "【セット内容】お届けする商品には、1瓶の高級オーロラネイルパウダーと1本のスポンジアイシャドウスティックが含まれています。"
+          }
+        ],
+        "reason": "ALLVDのオーロラネイルパウダーとして識別でき、オーロラ系の切り口に合う。鏡面効果などの宣伝表現を実証済みの性能として扱う必要はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "aurora",
+            "quote": "オーロラネイルパウダー 白 固形 ネイル ミラーパウダー オーロラパウダー ミラーネイル"
+          }
+        ],
+        "reason": "SensaBlissの白いオーロラネイルパウダーとして識別でき、オーロラ系の切り口に合う。タイトルの「固形」と本文の「1瓶」は形状の説明が一致しないため、形状を断定する推薦は避ける。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもミラーネイル用パウダーとして識別でき、担当する紹介切り口に合う。p3とp4は同じブランドだが、掲載情報はそれぞれ8色セットと4色の固形パレットを示しており、色や包装だけの違いとはいえない。重複を示す積極的な根拠はない。記事本文がないため、本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
