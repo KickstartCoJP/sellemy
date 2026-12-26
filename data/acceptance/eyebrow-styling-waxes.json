@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "aba6233971c4bad5110330edf156ad2ae3d1821ba316cfa6ac0547503a333622",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20820,
+    "member_binding_revision": 4,
+    "output_tokens": 995,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 134,
+    "reused_product_qa": true,
+    "session_id": "01a2b2c6-4de7-7932-822f-afcc910e073a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b8f086d804791abc11548c2545338c18cc05f3775c89c8722d7cb2db8ba4030a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載タイトルは「SHEGLAM 眉ホールドジェル クリスタルクリア - 耐水・崩れない透明眉ワックス」。透明タイプの眉用スタイリング商品として紹介できる。耐水・持続効果の断定は不要。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載タイトルは「マキアージュ アイブローカラーワックスN100 クリアブラウン 眉マスカラ」。色付きの眉用ワックスとして識別でき、p1とはブランドと商品形態が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multicolor_palette",
+            "quote": "2色のアイブロウパウダーに密着性の高いワックスをあわせた眉用のパレットです。"
+          }
+        ],
+        "reason": "確認済み掲載情報はOSAJI「ブロウシャドウ パレット」02 Kinsenを示し、2色の眉用パウダーとワックスを含むと明記している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multicolor_palette",
+            "quote": "眉頭側になじみやすい淡色（C）と眉尻側に馴染みやすい濃色（B）をセットに。"
+          },
+          {
+            "axis_id": "multicolor_palette",
+            "quote": "ワックス剤型のアイブロウベースの上からパウダーを乗せる"
+          }
+        ],
+        "reason": "確認済み掲載情報はチャコット「アイブロウニュアンサー」280モーヴブラウンを示し、ワックス剤型のベースと淡色・濃色のパウダーを含む。p3とは別ブランドの商品である。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wax_powder_combo",
+            "quote": "ワックス＋パウダーの2ステップで、ふんわり自然な立体眉に。"
+          }
+        ],
+        "reason": "確認済み掲載情報は＆be「アイブロウパレット 01」を示し、ワックスとパウダーを順に使う構成を説明している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wax_powder_combo",
+            "quote": "●容量 ワックス 0.8g ＋ パウダー 1.0g"
+          }
+        ],
+        "reason": "確認済み掲載情報はTOERI「アイブロウワックス＆パウダー」を示し、ワックスとパウダーの内容量をそれぞれ記載している。p5とは別ブランドの商品である。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はそれぞれ異なるブランドの商品として識別でき、眉のスタイリングというテーマと割り当てられた紹介切り口に適合する。確認済みの商品掲載情報から各商品の構成や用途を説明できる。耐水性や持続性などの性能表現を、検証済みの効果として扱う判定ではない。記事は未提出のため、記事固有の項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
