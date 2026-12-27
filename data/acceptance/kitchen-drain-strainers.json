@@ -1,0 +1,126 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b5b7ed3c6c64fe1d721689c43dca51880a0b1d76d1258a80fc73464d9cbce784",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20488,
+    "member_binding_revision": 4,
+    "output_tokens": 1344,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 309,
+    "reused_product_qa": true,
+    "session_id": "01a2b6f2-e581-7362-96b4-854f6d465ee9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "733d4d3154d844a88082dbbeb61c64c5f3b7251282ba3055fface27c7a9c8637",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "外径77.5mm,高さ154ｍｍ,パンチング穴直径2mm"
+          }
+        ],
+        "reason": "掲載情報に「ミニキッチン用 77.5ｍｍ ステンレス」と型番「PH65F」があり、小径のステンレス製排水栓カゴとして識別できる。高さ154mmも記載されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【サイズ】高さ約130mm 直径135mm×105mm(底部直径)"
+          }
+        ],
+        "reason": "掲載情報に「ステンレス製 BL仕様流し台用 H650AF」とあり、直径135mm、高さ約130mmの排水カゴとして識別できる。p1とは型番と寸法が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mini_kitchen_resin",
+            "quote": "ミニキッチン用の排水栓カゴです。"
+          },
+          {
+            "axis_id": "mini_kitchen_resin",
+            "quote": "購入前に寸法をご確認下さい。外径77mm、高さ164mm。材質:ポリプロピレン 耐熱:60℃"
+          }
+        ],
+        "reason": "掲載情報に「ミニキッチン用の排水栓カゴ」、型番「PH6500F-1」、材質「ポリプロピレン」とあり、樹脂製の深型カゴとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mini_kitchen_resin",
+            "quote": "製品サイズ：直径8×高さ16.4cm 材質：ポリプロピレン(抗菌剤入り)"
+          },
+          {
+            "axis_id": "mini_kitchen_resin",
+            "quote": "ミニキッチンの排水口にピッタリです。"
+          }
+        ],
+        "reason": "掲載情報に「ミニキッチン」、直径8×高さ16.4cm、材質「ポリプロピレン」とあり、p3とはブランドと掲載型番が異なる樹脂製カゴとして識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "regular_deep",
+            "quote": "髙儀(Takagi) 日本製 抗菌仕様 高儀 TAKAGI ステンレス 排水口ゴミ受け 深型 キッチン 台所 流し用 シンク カゴ シルバー"
+          },
+          {
+            "axis_id": "regular_deep",
+            "quote": "外径:約134mm"
+          }
+        ],
+        "reason": "掲載タイトルに「ステンレス 排水口ゴミ受け 深型」とあり、外径約134mmの一般径向けカゴとして紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "regular_deep",
+            "quote": "Belca 日本製 排水口 ゴミ受け ステンレス流し用ゴミカゴ 135/145両用タイプ 直径14.4・13.4×高さ11.9cm ステンレス SP-226"
+          },
+          {
+            "axis_id": "regular_deep",
+            "quote": "製品サイズ / アダプターあり：直径14.4×高さ11.9cm、アダプターなし：直径13.4×高さ11.9cm"
+          }
+        ],
+        "reason": "掲載情報に型番「SP-226」と、アダプターの有無による直径14.4cm・13.4cmの寸法があり、p5とは異なるステンレス製カゴとして識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも排水口用の深型ゴミ受けで、各商品の掲載情報から材質・寸法・型番などを識別できる。割り当てられた紹介切り口にも適合し、各商品を事実に基づいて紹介できる。記事は未提出のため、記事本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
