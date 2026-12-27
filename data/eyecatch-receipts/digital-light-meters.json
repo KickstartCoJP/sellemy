@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7bdaac6c11db869d1a5706e13d22b5429dbe64389708ca5802ebbd6557db424b",
+  "generated_at": "2026-12-27T20:31:29.959409+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a14322e8813b145563e0e285d9a7f6f7bcfe60e5cd8b83cbc7da17dfd1014417",
+  "member_binding_revision": 230,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "8163827816b5752ff5fc6d5dc2ca262c15f9ed9c16e07de2f7af13112c1a0973",
+  "public_asset": {
+    "bytes": 168374,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a14322e8813b145563e0e285d9a7f6f7bcfe60e5cd8b83cbc7da17dfd1014417",
+    "public_sha256": "925fd3b2cff82167edf8dbde841be167b30f14d5f66e1597b0aa94d8fcd1ddc1",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T01-21-08-01a2b84e-4abe-79b0-bea4-c64e438af4fb.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T20:31:29.960929+00:00",
+  "summary": "室内の植物用ライトの下で、照度計を使って明るさを確かめる場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2b932-c308-70b3-9f92-6057ad1ac6f9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 106986,
+    "input_tokens": 136912,
+    "output_tokens": 940,
+    "reasoning_output_tokens": 100,
+    "total_tokens": 137852,
+    "uncached_input_tokens": 29926
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle scene",
+  "visual_qa": {
+    "image_sha256": "a14322e8813b145563e0e285d9a7f6f7bcfe60e5cd8b83cbc7da17dfd1014417",
+    "model": "gpt-6-sol",
+    "reason": "室内で植物の明るさをデジタル照度計で測っている場面で、手や物体に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7bdaac6c11db869d1a5706e13d22b5429dbe64389708ca5802ebbd6557db424b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21304,
+    "member_binding_revision": 4,
+    "output_tokens": 1050,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 130,
+    "reused_product_qa": true,
+    "session_id": "01a2b923-25b5-7ca2-87ea-a8c00de2c0b9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "8163827816b5752ff5fc6d5dc2ca262c15f9ed9c16e07de2f7af13112c1a0973",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Customer Reviews\n4.2 4.2 out of 5 stars\n(919)"
+          }
+        ],
+        "reason": "Mcbazelの照度計として掲載され、評価919件の記載が「人気・定番」の発見材料になる。掲載文には「Easily switch between two major illuminance units (LUX and FC)」とあり、個別紹介にも使える。電池の種類・重量は掲載内で記載が食い違うため断定しない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Customer Reviews\n4.5 4.5 out of 5 stars\n(371)"
+          }
+        ],
+        "reason": "掲載情報はFieldNew、型番FN028Aの照度計と示し、p1とは別の商品として識別できる。評価371件の記載が「人気・定番」の発見材料になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "illuminance_temperature",
+            "quote": "Supports lux measurements between 0~200000 Lux and 0~20000 Fc, and can also automatically measure ambient temperature."
+          }
+        ],
+        "reason": "C-Timvasionの照度計として掲載され、照度と周囲温度を測る旨が明記されている。型番VLT113の記載もあり、担当する切り口で個別に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "illuminance_temperature",
+            "quote": "Check Temperature Simultaneously: You can also check the ambient temperature when measuring illuminance."
+          }
+        ],
+        "reason": "SANWA SUPPLYのCHE-LT1として識別できる。照度測定時に周囲温度も確認できる旨が明記され、担当する切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "indoor_and_plant_lighting",
+            "quote": "Can be used for a variety of purposes, such as checking plant lights, checking indoor brightness"
+          }
+        ],
+        "reason": "ONGiの照度計として掲載され、型番LUX-275の記載がある。植物用ライトと室内の明るさを確認する用途が明記され、担当する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "indoor_and_plant_lighting",
+            "quote": "Perfect for Photography, Plant Cultivation, Indoor Lighting"
+          }
+        ],
+        "reason": "掲載情報はWapoRichのRQ-881E照度計を示す。タイトルに植物栽培と室内照明の用途があり、担当する切り口で紹介できる。掲載文中の風速への言及は照度計の説明と整合しないため、記事の根拠に使わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のEvidence-only審査。6件はいずれも照度計として識別でき、担当する紹介切り口に沿って紹介できる。人気・定番の2件は掲載情報に評価件数があり、残る4件は室温確認または室内照明・植物用ライトの用途が資料に明記されている。提示資料に同一本体や色・包装だけの違いを示す積極的な証拠はない。仕様や性能の断定には各商品の記載範囲を守る必要がある。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
