@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6f4f53345ea14e1d878d58872725ca5d6c7913b3c8f2ec5ee1381226062d8f93",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19760,
+    "member_binding_revision": 4,
+    "output_tokens": 1282,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 383,
+    "reused_product_qa": true,
+    "session_id": "01a2b960-2e8e-7550-b66b-ca322379ec80",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a8e0efcb030264f904fd20c3e258bca5d0df5ceae3edeea84004a8dfa1a98354",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "CloudValleyの0.6mmスライド式Webカメラカバーとして識別できる。掲載資料に「Sliding open/close mechanism」とあり、定番のカバーとして紹介できる。出典：https://www.amazon.co.jp/dp/B079MCPJGH?th=1",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Toojccのスライド式Webカメラカバーとして識別できる。掲載タイトルの「Webcam Cover Slide」が用途を示す。厚さはタイトルと本文で食い違うため、確定した仕様として扱わない。出典：https://www.amazon.co.jp/dp/B08CVN5ZDD?th=1",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_camera_area",
+            "quote": "large opening and the hole size reaches 0.78\" x 0.47\""
+          }
+        ],
+        "reason": "ShinyFXの大型Webカメラカバーとして識別できる。掲載資料の「large opening and the hole size reaches 0.78\" x 0.47\"」が、大きめのカメラ部向けという切り口を支える。出典：https://www.amazon.co.jp/dp/B094GSF78H",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_camera_area",
+            "quote": "ELECOM Web Camera Lens Protection Cover Large Size 2-Piece Set ESE-03LBK"
+          }
+        ],
+        "reason": "エレコムのESE-03LBKとして識別できる。掲載タイトルの「Web Camera Lens Protection Cover Large Size」が、大きめのカメラ部向けという切り口を支える。出典：https://www.amazon.co.jp/dp/B08GLTRCQQ?th=1",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_cover_options",
+            "quote": "Only 0.4mm/0.015 inch thickness"
+          }
+        ],
+        "reason": "CloudValleyの0.4mm Webカメラカバーとして識別できる。掲載資料の「Only 0.4mm/0.015 inch thickness」が薄さを重視する切り口を支える。p1と同一の本体である証拠はない。出典：https://www.amazon.co.jp/dp/B0D4HQTWCZ",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_cover_options",
+            "quote": "Security stickers and seals to cover the in-camera (web camera) of your computer or smartphone"
+          }
+        ],
+        "reason": "クラムワークスのBSR5C89-GKとして識別できる。掲載資料の「Security stickers and seals to cover the in-camera」と「0.1 mm」が、薄いシールという切り口を支える。出典：https://www.amazon.co.jp/dp/B08TWKNR5J",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれもWebカメラ用の目隠し製品で、割り当てられた紹介切り口に沿って個別に紹介できる。p1とp5、p2とp3について同一商品の積極的な証拠はない。記事本文がないため、記事に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
