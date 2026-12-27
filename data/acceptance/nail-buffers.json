@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "23293ebc1b8f4525832093b2cba47af4fad2f6d296e39ae20b234846d60d2b10",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19851,
+    "member_binding_revision": 4,
+    "output_tokens": 1072,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 247,
+    "reused_product_qa": true,
+    "session_id": "01a2b906-9e5a-7860-8593-b421052bd35a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "69f45ccb685ce0a0a2922368c22c7a6131d48cc8cebced765ba2a3fd49e4c66d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Teenitorの6本入りネイルファイルセットとして識別できる。掲載資料には「A set of 6 basic nail files」とあり、定番のやすり・バッファーを探す読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "FIDACのガラス製爪やすり3個セットとして識別できる。掲載資料の「This set of 3 includes different shapes」は、セット内容を説明する根拠になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "length_and_surface",
+            "quote": "An electric nail clipper that adjusts nail length, polishes the surface to achieve natural shine."
+          }
+        ],
+        "reason": "XINGAの電動爪切りとして識別できる。掲載資料には「adjusts nail length, polishes the surface」とあり、爪先を整えてから表面も磨く切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "length_and_surface",
+            "quote": "Includes a hard file (EDGE) for length adjustment and shaping, a sponge (FLEX) for smoothing the surface, and a shine polisher"
+          }
+        ],
+        "reason": "Liruvanaの6本入りネイルファイルセットとして識別できる。掲載資料には長さ調整用のやすり、表面を整えるスポンジ、仕上げ用ポリッシャーが含まれると記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "manual_finishing",
+            "quote": "rub it with the glass sanding surface to polish the nail surface"
+          }
+        ],
+        "reason": "Dr.QolisのTSUMETONEガラス製爪やすりとして識別できる。掲載資料にはガラスの研磨面で爪表面を磨く用途が記載され、手で使う仕上げ用ツールに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "manual_finishing",
+            "quote": "Smooths the surface of nails with 1000G, and further polishes with 4000G"
+          }
+        ],
+        "reason": "NatuLaBieuteの両面シャイナーとして識別できる。掲載資料には1000/4000グリットの両面で爪表面を整え、磨く用途が記載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも爪先や爪表面のケアに関係し、割り当てられた紹介切り口に沿って個別に紹介できる。p1とp4は別ブランドのやすりセット、p2とp5は別ブランドのガラス製やすりであり、同一本体の色・数量違いと示す積極的根拠はない。記事が未提出のため、本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
