@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c07021bab7b66efc56a1a8be4b980fd30862cfd757c69d556a172afa5301793f",
+  "generated_at": "2026-12-27T17:38:31.860901+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "3aaa78876e4a25134868a6355c132680086b0e73917e88896c7d63bc0130cf3e",
+  "member_binding_revision": 229,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "2ad77d8e1b61efb1f6f92adc36a3874891ec6e07e95001e3a0d0b5b460b6d7c3",
+  "public_asset": {
+    "bytes": 137470,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "3aaa78876e4a25134868a6355c132680086b0e73917e88896c7d63bc0130cf3e",
+    "public_sha256": "4dbedf6fa7ca752e75c93406a2cc079b00289717570bc201a103b22bbaf576c6",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 92.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T01-21-08-01a2b84e-4abe-79b0-bea4-c64e438af4fb.jsonl",
+      "used_percent": 8.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 92.0,
+    "roll": 87,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T17:38:31.862181+00:00",
+  "summary": "玄関子機と室内モニターの位置関係、室内で応答する動作を描いた一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b84e-4abe-79b0-bea4-c64e438af4fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 60231,
+    "input_tokens": 66614,
+    "output_tokens": 932,
+    "reasoning_output_tokens": 31,
+    "total_tokens": 67546,
+    "uncached_input_tokens": 6383
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial entryway scene",
+  "visual_qa": {
+    "image_sha256": "3aaa78876e4a25134868a6355c132680086b0e73917e88896c7d63bc0130cf3e",
+    "model": "gpt-6-sol",
+    "reason": "女性が室内のテレビドアホンを操作しており、手指や玄関周りに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
