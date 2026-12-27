@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ed1f16d42c418a2cf1647db0b64ca84f0b332dfd8ca9bae2628d80863088ce27",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20126,
+    "member_binding_revision": 4,
+    "output_tokens": 1058,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 275,
+    "reused_product_qa": true,
+    "session_id": "01a2b6a4-a448-73e3-9e73-ad94dc6e7e38",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "dc5e2aff78eac6f19632e085a9515dc704f72dc365cd18d8b489ab184e24bfa5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「Edifier T5 70W サブウーファー アンプ内蔵」。家庭用サブウーファーとして紹介でき、レビュー数1936件も定番の切り口を支える。p3とはT5とT5sで型番が異なり、掲載寸法も異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「ヤマハ サブウーファー…NS-SW050(MB)」。家庭用サブウーファーとして紹介でき、レビュー数827件も定番の切り口を支える。p4のNS-SW210MBとは型番が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slim_placement",
+            "quote": "本体厚さわずか 17cm の薄型設計を採用。"
+          }
+        ],
+        "reason": "Edifier T5sは掲載情報で本体幅17cmの薄型設計とされ、設置幅を抑えたい人向けの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slim_placement",
+            "quote": "薄型テレビやAVラックの側にもすっきり置けるスリムな新デザイン"
+          }
+        ],
+        "reason": "YAMAHA NS-SW210MBは掲載情報でスリムなデザインとされ、設置幅を抑えたい人向けの切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_driver",
+            "quote": "大口径25cm径のロングストローク・ウーファー採用サブウファー"
+          }
+        ],
+        "reason": "Polk Audio PSW10は掲載情報に25cm径ウーファーの記載があり、大口径ウーファーの切り口に合う。p6とは型番と記載口径が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_driver",
+            "quote": "大口径30cm径のロングストローク・ウーファー採用サブウファー"
+          }
+        ],
+        "reason": "Polk Audio Monitor XTシリーズ MXT12は掲載情報に30cm径ウーファーの記載があり、大口径ウーファーの切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用サブウーファーで、掲載情報から異なる型番・系列として識別できる。各商品は割り当てられた紹介切り口に沿って、確認できた事実を用いて紹介できる。記事は未提出のため、記事本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
