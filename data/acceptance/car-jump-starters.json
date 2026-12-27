@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "dc9bc97a52d08225c51a5d2a3b21fc59e9b852357238468364574980611b5d96",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23007,
+    "member_binding_revision": 4,
+    "output_tokens": 1109,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 308,
+    "reused_product_qa": true,
+    "session_id": "01a2b5e3-4fd1-75a2-800f-1805dd9e20ce",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "18d512718caa96a140c61fc9542a9c11143443e1df04bdafcced6e02ecf9a4b5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "BIUBLEのJS003として識別できる。掲載資料に「(JS003) Jump Starter」「Brand BIUBLE」「Voltage 12 Volts」とあり、定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "UTRAIの12V車用ジャンプスターター。掲載資料に「UTRAI Jump Starter 12V for Car」とあり、ワイヤレス充電機能も記載されている。p3と同一製品である積極的な根拠はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "air_pump",
+            "quote": "UTRAI ジャンプスターター 空気入れ付き"
+          }
+        ],
+        "reason": "UTRAIの空気入れ付きジャンプスターター。掲載資料に「ジャンプスターター、電動空気入れ、モバイル電源、懐中電灯」とあり、割当先に適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "air_pump",
+            "quote": "AstroAI ジャンプスターター S8 Air Nano 空気入れ"
+          }
+        ],
+        "reason": "AstroAI S8 Air Nanoとして識別できる。掲載資料に「自動車用ジャンプスターター、タイヤインフレーター、気圧ゲージ」とあり、割当先に適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "power_storage",
+            "quote": "a batteryless jump starter equipped with a super capacitor"
+          }
+        ],
+        "reason": "Autowit Super Cap2として識別できる。掲載資料に「a batteryless jump starter equipped with a super capacitor」とあり、蓄電方式を切り口に紹介できる。安全性を示す宣伝表現の実証までは認めない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "power_storage",
+            "quote": "電池の種類 ナトリウムイオン"
+          }
+        ],
+        "reason": "JESIMAIK GK03として識別できる。掲載資料に「電池の種類 ナトリウムイオン」とあり、蓄電方式を切り口に紹介できる。「不燃性」などの宣伝表現の実証までは認めない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも12V車向けジャンプスターターとして識別でき、指定された3つの紹介切り口に各2件が適合する。p2とp3は同じUTRAI製だが、p3の掲載情報には空気入れが明記され、寸法も異なる。掲載文中の始動性能や安全性に関する宣伝表現は、この判定で実証済みとは扱わない。記事は未提出のため、記事固有の項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
