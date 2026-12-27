@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0150c5cd99a6796aab503fff849d185d6e96e4975a34c4b030febb2320e40b0c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22823,
+    "member_binding_revision": 4,
+    "output_tokens": 1021,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 207,
+    "reused_product_qa": true,
+    "session_id": "01a2b649-6a56-7dd3-8495-e9b56df4ceb7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "240c5b46280d844826af42e6b5f062d9e8bbfb4250905be65197c501af64bdee",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「LEDヘッドランプ」「スポット・ワイド・赤色サブLED切替」とあり、用途に応じた照射モードを紹介できる。レビュー数23159件も人気・定番の発見軸に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「ヘッドランプ」「白色と赤色LED・同時点灯可能」とあり、点灯方式を紹介できる。レビュー数20668件も人気・定番の発見軸に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_illumination",
+            "quote": "230°の広角照射により、ヘッドランプを動かさずに広範囲をしっかり照らします。"
+          }
+        ],
+        "reason": "掲載タイトルに「230°広角照射」、説明に「赤色テールライトを搭載」とあり、広い範囲を照らすヘッドランプとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_illumination",
+            "quote": "230度の広範囲近距離照射モード"
+          }
+        ],
+        "reason": "掲載タイトルに「230°COB 広角照明」、説明に「センサー機能を搭載」とあり、広角照明と操作方法を紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "replaceable_batteries",
+            "quote": "使用電池:単4形アルカリ電池×2本"
+          }
+        ],
+        "reason": "掲載情報でGENTOSの「オーヴァ VA-05D」と識別でき、「使用電池:単4形アルカリ電池×2本」と明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "replaceable_batteries",
+            "quote": "電源：単4形乾電池3本（別売）"
+          }
+        ],
+        "reason": "掲載情報でオーム電機の「LC-S24A7 08-0934」と識別でき、「電源：単4形乾電池3本（別売）」と明記されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもヘッドライトで、各紹介切り口への適合と簡潔な個別紹介を、提示された商品掲載情報で確認できる。p1とp2は同じLepro製の充電式だが、p1には「スポット・ワイド・赤色サブLED切替」、p2には「白色と赤色LED・同時点灯可能」と記載され、同一本体や包装違いと断定する根拠はない。p4は「230°COB 広角照明」の構成である。記事は未提出のため、記事本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
