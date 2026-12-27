@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d17dd161f602eb40dab673cecca0f32c2d9e2d1d75d4c4045b72b3ef6413f629",
+  "generated_at": "2026-12-27T08:06:22.872827+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "15a7a5b1604d293aa34990bd31653558b14f3d6d4d09b8dd16e79c85679d7ddc",
+  "member_binding_revision": 225,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e58985a346d4bca4a3d8ecab041df9cdb979e841ea2d970645a7b2b0184891ad",
+  "public_asset": {
+    "bytes": 108632,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "15a7a5b1604d293aa34990bd31653558b14f3d6d4d09b8dd16e79c85679d7ddc",
+    "public_sha256": "dd36aa839e89ab60dd1c64cded21acac545fbad60947c3ebaf01d2645bb83ddd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T13-22-24-01a2b5bc-43ea-7572-9d70-adaf14bd0ffa.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T08:06:22.874084+00:00",
+  "summary": "自宅のネイルケアで集塵機を使う一場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2b687-4032-7fa2-b0f2-e83481e33992",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 124099,
+    "input_tokens": 132887,
+    "output_tokens": 2276,
+    "reasoning_output_tokens": 501,
+    "total_tokens": 135163,
+    "uncached_input_tokens": 8788
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Beauty editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "15a7a5b1604d293aa34990bd31653558b14f3d6d4d09b8dd16e79c85679d7ddc",
+    "model": "gpt-6-sol",
+    "reason": "ネイル用集塵機の上で爪を削る場面が写っており、手指や器具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
