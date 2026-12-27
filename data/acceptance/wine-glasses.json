@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a56ea21a6e8849b061004913f695599f1c7d8c4c0784511cc107a90112900794",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18001,
+    "member_binding_revision": 4,
+    "output_tokens": 970,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 369,
+    "reused_product_qa": true,
+    "session_id": "01a2b9b7-d9ef-72c0-9bf0-b060ebdb571b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "78f1bdaa499d2d17d2bed2dfad4bddf348fdd70ec65a20dbece69a14807b9f8f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies Riedel 414/0 Cabernet / Merlo as a two-glass set. The supplied review count supports its placement in the popular group.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies Riedel 6408/00 Ovature Red Wine as a two-glass set, distinct by model from p1. The supplied review count supports its placement in the popular group.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe",
+            "quote": "Dishwasher safe: Yes"
+          }
+        ],
+        "reason": "The verified listing identifies a Toyo Sasaki Glass Diamant Burgundy wine glass, model RN-11285CS, and explicitly states dishwasher compatibility.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_safe",
+            "quote": "Dishwasher Safe: -Yes"
+          }
+        ],
+        "reason": "The verified listing identifies a ZWIESEL GLAS Bordeaux wine-glass pair, model m121869, and explicitly states dishwasher compatibility.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_piece_sets",
+            "quote": "Amazon Basics Red Wine Glasses with Stems, Set of 4, 20.2 fl oz (591 ml)"
+          }
+        ],
+        "reason": "The verified listing identifies Amazon Basics stemmed red-wine glasses as a set of four, fitting the multiple-glasses group.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "multi_piece_sets",
+            "quote": "Svalka / SVALKA Red Wine Glass / 6 Pieces [Ikea] IKEA (40137812)"
+          }
+        ],
+        "reason": "The verified listing identifies IKEA SVALKA red-wine glasses, item 40137812, as a six-piece set, fitting the multiple-glasses group.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review. Six wine-glass products have identifiable listings and fit their assigned discovery groups. The two Riedel listings identify different models, 414/0 and 6408/00; no affirmative duplicate evidence was supplied. The available facts support concise individual introductions without relying on unverified specifications.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

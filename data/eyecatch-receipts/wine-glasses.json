@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a56ea21a6e8849b061004913f695599f1c7d8c4c0784511cc107a90112900794",
+  "generated_at": "2026-12-27T23:16:58.877305+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c1d59d6a90e8ba3c2aa37bb158640e09edcb0cf7de9c949c5f1b586998ac579f",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "78f1bdaa499d2d17d2bed2dfad4bddf348fdd70ec65a20dbece69a14807b9f8f",
+  "public_asset": {
+    "bytes": 118772,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c1d59d6a90e8ba3c2aa37bb158640e09edcb0cf7de9c949c5f1b586998ac579f",
+    "public_sha256": "6409daa52227281f09caf0c483f3aa280f25fd3a5053fbe98db59ba3597fb761",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 89.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 11.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 89.0,
+    "roll": 2,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T23:16:58.878923+00:00",
+  "summary": "家庭の食卓にワイングラスを置く、落ち着いた夕食準備の場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 52374,
+    "input_tokens": 56340,
+    "output_tokens": 647,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 56987,
+    "uncached_input_tokens": 3966
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home dining scene",
+  "visual_qa": {
+    "image_sha256": "c1d59d6a90e8ba3c2aa37bb158640e09edcb0cf7de9c949c5f1b586998ac579f",
+    "model": "gpt-6-sol",
+    "reason": "食卓でワイングラスを置く場面が記事の主題に合っており、手やグラスに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
