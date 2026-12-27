@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "940376e8568f8c165c77ae4ecf2d4b0fb08f401d7ce69ba7b4fa5ea92139c1ed",
+  "generated_at": "2026-12-27T19:18:47.075912+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "6a1c808e6a8ff546d9a5eeefe10622dc1751f99ff3a881e4ce5aec8e6926c7fe",
+  "member_binding_revision": 229,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4da425266ae58f162f0d62bbc349214d4d73798166be216223df62b0b71cfc8a",
+  "public_asset": {
+    "bytes": 103112,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "6a1c808e6a8ff546d9a5eeefe10622dc1751f99ff3a881e4ce5aec8e6926c7fe",
+    "public_sha256": "7aa6291b5e69a85e27276dc9c02c1ac355470bd31e85be98e24cfc2014feb039",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T01-21-08-01a2b84e-4abe-79b0-bea4-c64e438af4fb.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T19:18:47.077036+00:00",
+  "summary": "レンズ前面にフィルターを合わせ、取り付け径を確かめる手元の一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b84e-4abe-79b0-bea4-c64e438af4fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 115830,
+    "input_tokens": 121788,
+    "output_tokens": 910,
+    "reasoning_output_tokens": 14,
+    "total_tokens": 122698,
+    "uncached_input_tokens": 5958
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial photography preparation",
+  "visual_qa": {
+    "image_sha256": "6a1c808e6a8ff546d9a5eeefe10622dc1751f99ff3a881e4ce5aec8e6926c7fe",
+    "model": "gpt-6-sol",
+    "reason": "カメラのレンズ前でフィルターを持つ場面が写っており、明らかな指や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
