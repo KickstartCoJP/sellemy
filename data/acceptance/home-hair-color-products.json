@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8cea22bc0baf06643ae6d04eefc0e853476182396c34d7174f167e2e9e5f8159",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 18304,
+    "input_tokens": 18528,
+    "member_binding_revision": 4,
+    "output_tokens": 1074,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 257,
+    "reused_product_qa": true,
+    "session_id": "01a2b698-f1a2-7fc3-a97b-0fe61a444fa5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f4386a9f9883e29c85fc98a3681a58b9b006147db55063ba080aa9562b2a5153",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Beauteen Hair Color, Makeup Color, Gray Ash x 1"
+          }
+        ],
+        "reason": "掲載タイトル「Beauteen Hair Color, Makeup Color, Gray Ash x 1」でおしゃれ染めのグレーアッシュを識別できる。3418件のレビュー情報もあり、定番商品を探すグループで紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Beauty Lab Whipped Hair Color Lagoon Ash"
+          }
+        ],
+        "reason": "掲載タイトル「Beauty Lab Whipped Hair Color Lagoon Ash」と説明「Whipped Hair Color」から、泡タイプのラグーンアッシュとして識別できる。1517件のレビュー情報があり、このグループで紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "coloring_milk",
+            "quote": "A rich emulsion that can be easily applied by hand, adheres without dripping"
+          }
+        ],
+        "reason": "掲載タイトルに「Coloring Milk Hitorijime Greige」とあり、説明にも「rich emulsion hair color」と記載されている。乳液タイプとして識別し、紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "coloring_milk",
+            "quote": "Item Form 乳液"
+          }
+        ],
+        "reason": "掲載タイトル「LUCIDO-L Milk Jam Hair Color #Classic Milk Tea」と剤型「乳液」から、乳液タイプのクラシックミルクティーとして識別できる。2個組の販売形態は別商品の根拠にはしていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "color_tone",
+            "quote": "Color: Premium Beige"
+          }
+        ],
+        "reason": "掲載タイトル「Freshlight Milky Hair Dye, Premium Beige」と色表示「Premium Beige」から、希望する色味を手掛かりに選べる商品として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "color_tone",
+            "quote": "For those with dark hair, it is recommended to lighten it beforehand with products like got2b Bonding Bleach!"
+          }
+        ],
+        "reason": "掲載タイトルに「Silver Blonde (Metallic Color/Bleach-on Color)」とあり、暗い髪は事前に明るくすることを勧める記載もある。染める前の髪色と希望する色を考えるグループに適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。掲載情報から6商品をそれぞれ識別でき、各商品は家庭用のおしゃれ染めとして割り当てられた紹介グループに適合する。確認できる色・剤型・購入時の選び方を使って個別に紹介できる。商品間の重複を示す根拠はない。記事が未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

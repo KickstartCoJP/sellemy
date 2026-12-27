@@ -1,0 +1,380 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/beauty/home-hair-color-products.html",
+  "category": "beauty",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番のおしゃれ染め"
+      ],
+      "label": "人気・定番のおしゃれ染め"
+    },
+    {
+      "id": "coloring_milk",
+      "keywords": [
+        "乳液タイプのおしゃれ染め"
+      ],
+      "label": "乳液タイプのおしゃれ染め"
+    },
+    {
+      "id": "color_tone",
+      "keywords": [
+        "染める前の髪色と希望する色から選ぶ"
+      ],
+      "label": "染める前の髪色と希望する色から選ぶ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/home-hair-color-products/home-hair-color-products.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "8cea22bc0baf06643ae6d04eefc0e853476182396c34d7174f167e2e9e5f8159",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 18304,
+      "input_tokens": 18528,
+      "member_binding_revision": 4,
+      "output_tokens": 1074,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 257,
+      "session_id": "01a2b698-f1a2-7fc3-a97b-0fe61a444fa5",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Beauteen Hair Color, Makeup Color, Gray Ash x 1"
+            }
+          ],
+          "reason": "掲載タイトル「Beauteen Hair Color, Makeup Color, Gray Ash x 1」でおしゃれ染めのグレーアッシュを識別できる。3418件のレビュー情報もあり、定番商品を探すグループで紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Beauty Lab Whipped Hair Color Lagoon Ash"
+            }
+          ],
+          "reason": "掲載タイトル「Beauty Lab Whipped Hair Color Lagoon Ash」と説明「Whipped Hair Color」から、泡タイプのラグーンアッシュとして識別できる。1517件のレビュー情報があり、このグループで紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "coloring_milk",
+              "quote": "A rich emulsion that can be easily applied by hand, adheres without dripping"
+            }
+          ],
+          "reason": "掲載タイトルに「Coloring Milk Hitorijime Greige」とあり、説明にも「rich emulsion hair color」と記載されている。乳液タイプとして識別し、紹介できる。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "coloring_milk",
+              "quote": "Item Form 乳液"
+            }
+          ],
+          "reason": "掲載タイトル「LUCIDO-L Milk Jam Hair Color #Classic Milk Tea」と剤型「乳液」から、乳液タイプのクラシックミルクティーとして識別できる。2個組の販売形態は別商品の根拠にはしていない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "color_tone",
+              "quote": "Color: Premium Beige"
+            }
+          ],
+          "reason": "掲載タイトル「Freshlight Milky Hair Dye, Premium Beige」と色表示「Premium Beige」から、希望する色味を手掛かりに選べる商品として紹介できる。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "color_tone",
+              "quote": "For those with dark hair, it is recommended to lighten it beforehand with products like got2b Bonding Bleach!"
+            }
+          ],
+          "reason": "掲載タイトルに「Silver Blonde (Metallic Color/Bleach-on Color)」とあり、暗い髪は事前に明るくすることを勧める記載もある。染める前の髪色と希望する色を考えるグループに適合する。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。掲載情報から6商品をそれぞれ識別でき、各商品は家庭用のおしゃれ染めとして割り当てられた紹介グループに適合する。確認できる色・剤型・購入時の選び方を使って個別に紹介できる。商品間の重複を示す根拠はない。記事が未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "Beauteen Hair Color, Makeup Color, Gray Ash x 1",
+      "asin": "B09C26T69H",
+      "brand": "ビューティーン",
+      "candidate_price_observed_at": "2026-12-18T07:02:58.165746+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71DC4+X2yVL._AC_UL320_.jpg",
+      "observed_price": 492,
+      "product_id": "AMZ-B09C26T69H",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p1",
+      "review_count": 3418,
+      "search_key": "ビューティーン Beauteen Hair Color, Makeup Color, Gray Ash x 1",
+      "selection_reason": "Beauteen Hair Color, Makeup Color, Gray Ash x 1",
+      "sources": [
+        {
+          "brand": "ビューティーン",
+          "excerpt": "Beauteen Hair Color, Makeup Color, Gray Ash x 1\nAbout this item\nA bright hair dye that enhances color vibrancy and allows you to enjoy a personalized hair color with a range of unique shades.\nMade in Japan.\nPackage Size: 2.3 x 3.1 x 6.7 inches (59.0 x 80.0 x 170.0 mm)\nBrand Name: Beauteen\nManufacturer: Hoyu. › See more product details\nColor grey ash\nPackage Information Box\nProduct Benefits Damage Repair, Moisturizing, glossy\nBrand ビューティーン\nItem Form Pack\nHair Type Normal\nNumber of Items 1\nUnit Count 149.0 Grams\nMaterial Feature Hypoallergenic\nMaterial Type Free Paraphenylenediamine Free See more\nVisit the ビューティーン Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Beauteen Hair Color, Makeup Color, Gray Ash x 1",
+          "url": "https://www.amazon.co.jp/dp/B09C26T69H?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Beauty Lab Whipped Hair Color Lagoon Ash",
+      "asin": "B0CXHQ3MTC",
+      "brand": "Beautylabo",
+      "candidate_price_observed_at": "2026-12-18T07:03:01.129932+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/5195N5qoZlL._AC_UL320_.jpg",
+      "observed_price": 749,
+      "product_id": "AMZ-B0CXHQ3MTC",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 1517,
+      "search_key": "Beautylabo Beauty Lab Whipped Hair Color Lagoon Ash",
+      "selection_reason": "Beauty Lab Whipped Hair Color Lagoon Ash",
+      "sources": [
+        {
+          "brand": "Beautylabo",
+          "excerpt": "Beauty Lab Whipped Hair Color Lagoon Ash\nAbout this item\nWhipped Hair Color\nIngredients: (1 agent) Active ingredients: hydrochloric acid 2, 4-diaminophenoxyethanol, toluene-2, 5-diamine, methaminophenol, resolecine; Other ingredients: BG, HEDTA, 3Na2 water salt, PG, POE (21) lauryl ether, POP gigglyceryl ether, ascorbic acid, ammonium chloride, orange. Juice, Gong Ann Monia Water, Stearatrimonium Chloride, Taurine, Theanine, Dense Glycerin, Polymethyl Dimethylene Pyrolizinium Solution, Sodium Anhydrous Sulfite, Monoethanolamine, Momo Juice, Lauryl Amino Dipropionic Acid, Lauryl Alcohol, Lauryl Dimethylbetaine, Apple Juice, Lemon Fruit juice, rose water, fragrance (2 ingredients); Active ingredients: Hydrogen peroxide water; Other ingredients: HEDTA, 3Na liquid, alkyl acrylic acid, alkyl methacrylic acid, methacrylic acid POE (20) stearyl ether copolymer emulsion, alkyl glycoside, honey, phenoxyethanol, sodium methyl sulfate, phosphoric acid 3N phosphate. a. Ingredients: Water, dimethicone, PG, ethanol, glycerin, cetearyl alcohol, benthtrimonium methosulfate, cetanol, BG, (C12-14) palace-12, EDTA-2Na, aminopropyl dimethicone, amodymethicone, hydrolyzed conchiolin, dimethiconol, taric acid, tata. Urin, Thiani Ren, Honey, Hydroxyethyl Cellulose, Phenoxyethanol, Octylmystinate, Fragrance\nProduct Size (Height x Depth x Width): 3.8 x 3.8 x 7.2 inches (97 x\nBrand Name: Beauty Lab\nManufacturer: Hoyu › See more product details\nColor Lagoon Ash\nPackage Information Sachet\nProduct Benefits A foaming hair color that is gentle on your hair with natural ingredients\nBrand Beautylabo\nItem Form Liquid\nHair Type All\nNumber of Items 3\nUnit Count 1 Count\nMaterial Type Free Alcohol Free\nFull Cure Time 30 Minutes See more\nVisit the Beautylabo Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Beauty Lab Whipped Hair Color Lagoon Ash",
+          "url": "https://www.amazon.co.jp/dp/B0CXHQ3MTC?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Parti Hair Color Coloring Milk Hitorijime Greige [Medical Outside Item]",
+      "asin": "B083MCJ94W",
+      "brand": "パルティ",
+      "candidate_price_observed_at": "2026-12-18T07:03:01.129932+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "coloring_milk",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71whNTKTtWL._AC_UL320_.jpg",
+      "observed_price": 604,
+      "product_id": "AMZ-B083MCJ94W",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p3",
+      "review_count": 2468,
+      "search_key": "パルティ Parti Hair Color Coloring Milk Hitorijime Greige [Medical Outside Item]",
+      "selection_reason": "Parti Hair Color Coloring Milk Hitorijime Greige [Medical Outside Item]",
+      "sources": [
+        {
+          "brand": "パルティ",
+          "excerpt": "Parti Hair Color Coloring Milk Hitorijime Greige [Medical Outside Item]\nAbout this item\nSmooth and creamy, evenly dyeing, rich emulsion hair color for black hair 【Medical Device External Product】\nA rich emulsion that can be easily applied by hand, adheres without dripping\nColor: Hitorijime Greige\nContents: Agent 1: 2.1 oz (60 g) + Agent 2: 4.2 fl oz (120 ml) + Hair Treatment Serum: 0.18 oz (5 g)\nCountry of Origin: Japan › See more product details\nColor Hitorigi Graige\nPackage Information Box\nProduct Benefits Nourishing\nBrand パルティ\nItem Form Hair Color\nHair Type All\nNumber of Items 1\nUnit Count 1.0 Count\nMaterial Feature Castor Oil\nFull Cure Time 20 Minutes See more\nBrand: パルティ",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Parti Hair Color Coloring Milk Hitorijime Greige [Medical Outside Item]",
+          "url": "https://www.amazon.co.jp/dp/B083MCJ94W?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "[Bulk Purchase] LUCIDO-L Milk Jam Hair Color #Classic Milk Tea (Quasi-Drug) 1 Piece (x 2)",
+      "asin": "B07C53BC1J",
+      "brand": "LUCIDO-L",
+      "candidate_price_observed_at": "2026-12-18T07:02:58.165746+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "coloring_milk",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/81wCJ-sEhhL._AC_UL320_.jpg",
+      "observed_price": 1048,
+      "product_id": "AMZ-B07C53BC1J",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 2326,
+      "search_key": "LUCIDO-L [Bulk Purchase] LUCIDO-L Milk Jam Hair Color #Classic Milk Tea (Quasi-Drug) 1 Piece (x 2)",
+      "selection_reason": "[Bulk Purchase] LUCIDO-L Milk Jam Hair Color #Classic Milk Tea (Quasi-Drug) 1 Piece (x 2)",
+      "sources": [
+        {
+          "brand": "LUCIDO-L",
+          "excerpt": "[Bulk Purchase] LUCIDO-L Milk Jam Hair Color #Classic Milk Tea (Quasi-Drug) 1 Piece (x 2)\nAbout this item\nAsh-toned brown, color that minimizes redness/somewhat brighter color\nSpreads well so it can quickly cover all your hair and blend evenly, even the inner hair\nAdheres firmly to each and every strand of hair for proper coloring. Achieves your desired hair color from the roots to the tips\nSuppresses the odor typical of hair coloring agents, and provides a gentle fragrance that does not linger on the hair\nContents: (40+80+5)×2 g + ml + g › See more product details\nColor Classic Milk Tea\nPackage Information Box\nProduct Benefits Even pigmentation and deep penetration\nBrand LUCIDO-L\nItem Form 乳液\nHair Type Coloring\nNumber of Items 2\nUnit Count 2 Count\nMaterial Feature Collagen\nMaterial Type Free Lead Free See more\nVisit the LUCIDO-L Store",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "[Bulk Purchase] LUCIDO-L Milk Jam Hair Color #Classic Milk Tea (Quasi-Drug) 1 Piece (x 2)",
+          "url": "https://www.amazon.co.jp/dp/B07C53BC1J?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Freshlight Milky Hair Dye, Premium Beige, Medicated Product",
+      "asin": "B075XM3DVZ",
+      "brand": "FRESHLIGHT",
+      "candidate_price_observed_at": "2026-12-18T07:02:58.165746+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "color_tone",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71Ze1PVBy+L._AC_UL320_.jpg",
+      "observed_price": 460,
+      "product_id": "AMZ-B075XM3DVZ",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 2681,
+      "search_key": "FRESHLIGHT Freshlight Milky Hair Dye, Premium Beige, Medicated Product",
+      "selection_reason": "Freshlight Milky Hair Dye, Premium Beige, Medicated Product",
+      "sources": [
+        {
+          "brand": "FRESHLIGHT",
+          "excerpt": "Freshlight Milky Hair Dye, Premium Beige, Medicated Product\nAbout this item\nColor: Premium Beige\nNet Content: 1.4 oz (40 g) + 2.7 fl oz (80 ml) / After Color Treatment: 0.5 oz (15 g)\nHair Type: Suitable for all hair types\nCountry of origin: Thailand\nBrand Name: Freshlight › See more product details\nColor premium beige\nPackage Information Box\nProduct Benefits Glossy\nBrand FRESHLIGHT\nItem Form Liquid\nHair Type All\nNumber of Items 1\nUnit Count 1 Count\nMaterial Feature No\nFull Cure Time 20 Minutes See more\nBrand: フレッシュライト",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Freshlight Milky Hair Dye, Premium Beige, Medicated Product",
+          "url": "https://www.amazon.co.jp/dp/B075XM3DVZ?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Henkel Japan Schwarzkopf [got2b] Bonding Metallics Hair Color Silver Blonde (Metallic Color/Bleach-on Color) 1 piece (x 1) Quasi-drug",
+      "asin": "B09SP25CCW",
+      "brand": "Schwarzkopf",
+      "candidate_price_observed_at": "2026-12-18T07:02:58.165746+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "color_tone",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71DDfBkWBxL._AC_UL320_.jpg",
+      "observed_price": 922,
+      "product_id": "AMZ-B09SP25CCW",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p6",
+      "review_count": 1935,
+      "search_key": "Schwarzkopf Henkel Japan Schwarzkopf [got2b] Bonding Metallics Hair Color Silver Blonde (Metallic Color/Bleach-on Color) 1 piece (x 1) Quasi-drug",
+      "selection_reason": "Henkel Japan Schwarzkopf [got2b] Bonding Metallics Hair Color Silver Blonde (Metallic Color/Bleach-on Color) 1 piece (x 1) Quasi-drug",
+      "sources": [
+        {
+          "brand": "Schwarzkopf",
+          "excerpt": "Henkel Japan Schwarzkopf [got2b] Bonding Metallics Hair Color Silver Blonde (Metallic Color/Bleach-on Color) 1 piece (x 1) Quasi-drug\nAbout this item\nBonding Bleach (Hair protection ingredient \"succinic acid\" penetrates deep into the hair, resulting in a smooth finish even at high tones.) )\nBonding Treatment (Contains hair protection and repair ingredient \"Magnesium Chloride\".) Work directly inside your hair to achieve unbreakable bleached hair )\nFor those with dark hair, it is recommended to lighten it beforehand with products like got2b Bonding Bleach!\nThe secret to beautiful color development (equipped with salon-inspired color technology Amino acid-based oil agents envelop the dye and moisturizing ingredients, delivering them to the core of the hair, resulting in a beautifully colored and moisturized, soft finish ) › See more product details\nColor silver blonde\nPackage Information Box\nProduct Benefits Hair Coloring\nBrand Schwarzkopf\nItem Form Cream\nHair Type Normal\nNumber of Items 1\nUnit Count 1 Count\nMaterial Type Free Paraben Free\nFull Cure Time 20 Minutes See more\nBrand: Schwarzkopf",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Henkel Japan Schwarzkopf [got2b] Bonding Metallics Hair Color Silver Blonde (Metallic Color/Bleach-on Color) 1 piece (x 1) Quasi-drug",
+          "url": "https://www.amazon.co.jp/dp/B09SP25CCW?th=1",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09C26T69H",
+            "reason": "Beauteen Hair Color, Makeup Color, Gray Ash x 1"
+          },
+          {
+            "anchor": null,
+            "asin": "B0CXHQ3MTC",
+            "reason": "Beauty Lab Whipped Hair Color Lagoon Ash"
+          }
+        ]
+      },
+      {
+        "axis_id": "coloring_milk",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Parti Hair Color Coloring Milk Hitorijime Greige [Medical Outside Item]",
+              "source_url": "https://www.amazon.co.jp/dp/B083MCJ94W?th=1"
+            },
+            "asin": "B083MCJ94W",
+            "reason": "Parti Hair Color Coloring Milk Hitorijime Greige [Medical Outside Item]"
+          },
+          {
+            "anchor": {
+              "quote": "[Bulk Purchase] LUCIDO-L Milk Jam Hair Color #Classic Milk Tea (Quasi-Drug) 1 Piece (x 2)",
+              "source_url": "https://www.amazon.co.jp/dp/B07C53BC1J?th=1"
+            },
+            "asin": "B07C53BC1J",
+            "reason": "[Bulk Purchase] LUCIDO-L Milk Jam Hair Color #Classic Milk Tea (Quasi-Drug) 1 Piece (x 2)"
+          }
+        ]
+      },
+      {
+        "axis_id": "color_tone",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Freshlight Milky Hair Dye, Premium Beige, Medicated Product",
+              "source_url": "https://www.amazon.co.jp/dp/B075XM3DVZ?th=1"
+            },
+            "asin": "B075XM3DVZ",
+            "reason": "Freshlight Milky Hair Dye, Premium Beige, Medicated Product"
+          },
+          {
+            "anchor": {
+              "quote": "Henkel Japan Schwarzkopf [got2b] Bonding Metallics Hair Color Silver Blonde (Metallic Color/Bleach-on Color) 1 piece (x 1) Quasi-drug",
+              "source_url": "https://www.amazon.co.jp/dp/B09SP25CCW?th=1"
+            },
+            "asin": "B09SP25CCW",
+            "reason": "Henkel Japan Schwarzkopf [got2b] Bonding Metallics Hair Color Silver Blonde (Metallic Color/Bleach-on Color) 1 piece (x 1) Quasi-drug"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 30,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "home-hair-color-products"
+}
