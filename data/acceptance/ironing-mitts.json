@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "54237ece73a131c111b8325c3b3a0b17b5a0468c744feba75dd06257ac499946",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20412,
+    "member_binding_revision": 4,
+    "output_tokens": 1011,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 234,
+    "reused_product_qa": true,
+    "session_id": "01a2b593-6e5a-7411-8259-89535c9833c2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "bc4d3011a045b9851e7205aae60036d2ea40213f0d4ef4c933f5c40a2f5ed6f1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載に「[Bimkole] アイロンミトン 衣類スチーマー用アイロン手袋 2枚組」とあり、対象カテゴリの商品として紹介できる。評価4.2、レビュー50件という提示データも定番候補を探す切り口に沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載に「アイロンミトン 耐熱性 ハンディ式 手袋 舟形 スチーム対応」とあり、対象カテゴリの商品として紹介できる。評価4.1、レビュー32件という提示データも定番候補を探す切り口に沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "steam_and_dry",
+            "quote": "衣類スチーマー・スチームアイロン・ドライアイロンのいずれにも対応し"
+          }
+        ],
+        "reason": "fogmanのアイロンミトンとして識別でき、確認済みの商品掲載にスチームアイロンとドライアイロンの両方への対応が明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "steam_and_dry",
+            "quote": "ドライアイロン・スチームアイロン両方に対応し"
+          }
+        ],
+        "reason": "Ginhkokのハンディ式アイロン用グローブとして識別でき、確認済みの商品掲載に両方式への対応が明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hanging_storage",
+            "quote": "テールのボタンホールで簡単に吊るして収納可能。"
+          }
+        ],
+        "reason": "LUYINGのハンディ式アイロングローブとして識別でき、確認済みの商品掲載に吊り下げ収納が明記されている。p6との同一商品本体は確認されていない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hanging_storage",
+            "quote": "テールのボタンホールで簡単に吊るして収納可能。"
+          }
+        ],
+        "reason": "FsGrgのハンディ式アイロングローブとして識別でき、確認済みの商品掲載に吊り下げ収納が明記されている。p5との同一商品本体は確認されていない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもアイロンミトンとして掲載され、担当する紹介切り口に沿って紹介できる。p5とp6には掲載文の類似があるが、同一商品本体と断定できる資料はなく、重複は未確定。記事は未提出のため、記事本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
