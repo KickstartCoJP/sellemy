@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c174d2d486dd484cf3d37f255579e6140b2730f945bb164b660b28d9460bb283",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22629,
+    "member_binding_revision": 4,
+    "output_tokens": 1070,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 145,
+    "reused_product_qa": true,
+    "session_id": "01a2b4f7-351d-7c91-aa2b-767ecafae7dd",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "de2606e55a052d01fbbaddbacb00d32ec35daae03dedffb16cedc218cdacdaad",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.2、review_count: 1290"
+          }
+        ],
+        "reason": "掲載資料は「NEEWER TT560」と特定し、「ユニバーサル単接点ホットシューと中央発光ピンのみを備えたマニュアルフラッシュ」と説明する。手動発光の定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.2、review_count: 512"
+          }
+        ],
+        "reason": "掲載資料は「GODOX TT600 フラッシュ スピードライト」と特定し、「光伝送と2.4G無線伝送の両方に対応」と記す。発光方法を軸に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "camera_mounted",
+            "quote": "Ulanzi SL03 Mini カメラフラッシュ スピードライトは、汎用のシングルコンタクトホットシュー開口部"
+          }
+        ],
+        "reason": "掲載資料は「Ulanzi SL03 Mini カメラフラッシュ」と特定し、「汎用のシングルコンタクトホットシュー」と記す。カメラ装着型の小型候補として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "camera_mounted",
+            "quote": "富士フイルム(FUJIFILM) クリップオンフラッシュ EF-X8"
+          }
+        ],
+        "reason": "掲載資料の「富士フイルム(FUJIFILM) クリップオンフラッシュ EF-X8」と「カメラフラッシュ ホットシュー」から、装着型フラッシュとして識別できる。詳細仕様を補わず簡潔に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ttl",
+            "quote": "TTLオート（自動露出）、マニュアル（1/256～1/1）、S1/S2光トリガー、マルチ（ストロボ）モード"
+          }
+        ],
+        "reason": "掲載資料は「NEEWER Q120スタジオ／屋外用フラッシュライト」と特定し、「TTLオート（自動露出）」を発光モードに挙げる。カメラ用の屋外照明候補として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ttl",
+            "quote": "【TTL自動調光＆マニュアル発光両対応】TTLオートモード搭載"
+          }
+        ],
+        "reason": "掲載資料は「VILTROX Vintage Z1 Pro」と特定し、「TTL自動調光＆マニュアル発光両対応」と記す。対応カメラの範囲を断定せず、TTL対応候補として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は型番・製品名で識別でき、いずれもカメラ用フラッシュとして担当グループに適合する。各商品の掲載資料には、固有の紹介に使える事実がある。p1とp5は同ブランドだが、資料上はTT560とQ120という異なる製品であり、同一本体を示す証拠はない。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

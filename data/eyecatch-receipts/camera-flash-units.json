@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c174d2d486dd484cf3d37f255579e6140b2730f945bb164b660b28d9460bb283",
+  "generated_at": "2026-12-27T01:07:42.544804+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a4fc46986d01310e55e95f0b58375b87a3f6335385d7632257cfb2692a98bcac",
+  "member_binding_revision": 223,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "de2606e55a052d01fbbaddbacb00d32ec35daae03dedffb16cedc218cdacdaad",
+  "public_asset": {
+    "bytes": 91740,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a4fc46986d01310e55e95f0b58375b87a3f6335385d7632257cfb2692a98bcac",
+    "public_sha256": "09086b31258acff49c2c65f2fea1527801327930bb329dea72c8e06f1f4a2210",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T09-04-24-01a2b4d0-0fac-7b80-88ec-f2eab2cdcf15.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 78,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T01:07:42.546330+00:00",
+  "summary": "室内でカメラにストロボを装着する場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2b4d0-0fac-7b80-88ec-f2eab2cdcf15",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 63021,
+    "input_tokens": 68976,
+    "output_tokens": 785,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 69761,
+    "uncached_input_tokens": 5955
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "a4fc46986d01310e55e95f0b58375b87a3f6335385d7632257cfb2692a98bcac",
+    "model": "gpt-6-sol",
+    "reason": "カメラにストロボを装着する場面で、見えている手指や機材の形状に明らかな異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
