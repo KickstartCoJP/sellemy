@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "940777e8cfa38aa485953c400b185b080303d5b0df4dd78dd50497d8c79cb549",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 20480,
+    "input_tokens": 20662,
+    "member_binding_revision": 4,
+    "output_tokens": 1126,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 266,
+    "reused_product_qa": true,
+    "session_id": "01a2b7b6-49e0-7d21-9988-dcb95af8fcf7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b66dc2651f5fd177dd799528d7b425cba4a8f3ee930e24b38f3fba94f564ffd5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Creative Sound Blaster Audigy Fx ハイレゾ対応 サウンドカード SB-AFXJA"
+          }
+        ],
+        "reason": "掲載タイトルの「Sound Blaster Audigy Fx」「SB-AFXJA」で識別できるPCI Express x1接続のサウンドカード。5.1ch対応など、個別紹介に使える掲載情報がある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Creative ハイレゾ対応 サウンドカード Sound Blaster Audigy Rx PCI-e SB-AGY-RX"
+          }
+        ],
+        "reason": "掲載タイトルの「Sound Blaster Audigy Rx」「SB-AGY-RX」でp1と区別できる。マイク入力や光デジタル出力など、個別紹介に使える掲載情報がある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slot_generation",
+            "quote": "ハードウェアインターフェイス PCI Express x1"
+          }
+        ],
+        "reason": "「Sound Blaster Z」「SB-Z」として識別でき、掲載情報にPCI Express x1接続が示されている。接続規格を扱うグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "slot_generation",
+            "quote": "インターフェース:PCI"
+          }
+        ],
+        "reason": "「SE-200PCI LTD」として識別でき、掲載情報は接続規格をPCIと記載している。p3のPCI Express製品とは接続規格の観点で紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "digital_audio",
+            "quote": "光デジタル出力端子（角型/パススルー対応 ※6 ）"
+          }
+        ],
+        "reason": "「Sound BlasterX AE-5」「SBX-AE5-BK」として識別できる。メーカー資料に光デジタル出力の仕様があり、割り当て先に適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "digital_audio",
+            "quote": "光デジタル出力：最大24bit / 96kHz"
+          }
+        ],
+        "reason": "「Sound BlasterX AE-5 Plus」「SBX-AE5P-BK」としてp5と区別できる。メーカー資料に光デジタル出力の仕様がある。接続規格は掲載情報とメーカー仕様が食い違うため、x4と記述してはならない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもデスクトップPC用サウンドカードとして識別でき、各2件の割り当てにも適合する。AE-5とAE-5 Plusは型番が異なり、Plusの掲載資料にはDolby Digital Live／DTS Connect対応が明記されている。記事は未提出のため、本文に関する判定は行っていない。p6の接続規格は掲載情報の「PCI Express x4」とメーカー仕様の「PCI Express x1」が食い違うため、記事で扱う際はメーカー仕様に合わせる必要がある。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

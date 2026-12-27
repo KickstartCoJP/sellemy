@@ -1,0 +1,386 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/gadget/desktop-pc-sound-cards.html",
+  "category": "gadget",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "定番のPCIeサウンドカード"
+      ],
+      "label": "定番のPCIeサウンドカード"
+    },
+    {
+      "id": "slot_generation",
+      "keywords": [
+        "接続規格と世代を確認する"
+      ],
+      "label": "接続規格と世代を確認する"
+    },
+    {
+      "id": "digital_audio",
+      "keywords": [
+        "DACと光デジタル出力の仕様で選ぶ"
+      ],
+      "label": "DACと光デジタル出力の仕様で選ぶ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/desktop-pc-sound-cards/desktop-pc-sound-cards.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "940777e8cfa38aa485953c400b185b080303d5b0df4dd78dd50497d8c79cb549",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 20480,
+      "input_tokens": 20662,
+      "member_binding_revision": 4,
+      "output_tokens": 1126,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 266,
+      "session_id": "01a2b7b6-49e0-7d21-9988-dcb95af8fcf7",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Creative Sound Blaster Audigy Fx ハイレゾ対応 サウンドカード SB-AFXJA"
+            }
+          ],
+          "reason": "掲載タイトルの「Sound Blaster Audigy Fx」「SB-AFXJA」で識別できるPCI Express x1接続のサウンドカード。5.1ch対応など、個別紹介に使える掲載情報がある。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "Creative ハイレゾ対応 サウンドカード Sound Blaster Audigy Rx PCI-e SB-AGY-RX"
+            }
+          ],
+          "reason": "掲載タイトルの「Sound Blaster Audigy Rx」「SB-AGY-RX」でp1と区別できる。マイク入力や光デジタル出力など、個別紹介に使える掲載情報がある。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "slot_generation",
+              "quote": "ハードウェアインターフェイス PCI Express x1"
+            }
+          ],
+          "reason": "「Sound Blaster Z」「SB-Z」として識別でき、掲載情報にPCI Express x1接続が示されている。接続規格を扱うグループに適合する。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "slot_generation",
+              "quote": "インターフェース:PCI"
+            }
+          ],
+          "reason": "「SE-200PCI LTD」として識別でき、掲載情報は接続規格をPCIと記載している。p3のPCI Express製品とは接続規格の観点で紹介できる。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "digital_audio",
+              "quote": "光デジタル出力端子（角型/パススルー対応 ※6 ）"
+            }
+          ],
+          "reason": "「Sound BlasterX AE-5」「SBX-AE5-BK」として識別できる。メーカー資料に光デジタル出力の仕様があり、割り当て先に適合する。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "digital_audio",
+              "quote": "光デジタル出力：最大24bit / 96kHz"
+            }
+          ],
+          "reason": "「Sound BlasterX AE-5 Plus」「SBX-AE5P-BK」としてp5と区別できる。メーカー資料に光デジタル出力の仕様がある。接続規格は掲載情報とメーカー仕様が食い違うため、x4と記述してはならない。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "6件はいずれもデスクトップPC用サウンドカードとして識別でき、各2件の割り当てにも適合する。AE-5とAE-5 Plusは型番が異なり、Plusの掲載資料にはDolby Digital Live／DTS Connect対応が明記されている。記事は未提出のため、本文に関する判定は行っていない。p6の接続規格は掲載情報の「PCI Express x4」とメーカー仕様の「PCI Express x1」が食い違うため、記事で扱う際はメーカー仕様に合わせる必要がある。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "Creative Sound Blaster Audigy Fx ハイレゾ対応 サウンドカード SB-AFXJA",
+      "asin": "B09MK2G3TK",
+      "brand": "CREATIVE",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51XCMtINpbL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B09MK2G3TK",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p1",
+      "review_count": 46,
+      "search_key": "CREATIVE Creative Sound Blaster Audigy Fx ハイレゾ対応 サウンドカード SB-AFXJA",
+      "selection_reason": "Creative Sound Blaster Audigy Fx ハイレゾ対応 サウンドカード SB-AFXJA",
+      "sources": [
+        {
+          "brand": "CREATIVE",
+          "excerpt": "Creative Sound Blaster Audigy Fx ハイレゾ対応 サウンドカード SB-AFXJA\nこの商品について\nクリエイティブ独自のSBX Pro Studioテクノロジーと5.1chサラウンドサウンドとを手軽にお楽しみいただけるコストパフォーマンスに優れたエントリーモデル\nS/N比106dBを実現した最大24bit/192kHz対応のステレオアナログ再生性能と、最大5.1chのマルチチャンネル再生をサポート\n迫力のバーチャルサラウンドや重低音、クリアーな再生、セリフの強化等などSBX Pro Studioテクノロジーの様々なオーディオ技術 › もっと見る\nブランド CREATIVE\nハードウェアインターフェイス PCI Express x1\nオーディオ出力モード サラウンド\nプラットフォーム Windows 10, Windows 7, Windows 8\nハードウェアプラットフォーム デスクトップパソコン\nCREATIVEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Creative Sound Blaster Audigy Fx ハイレゾ対応 サウンドカード SB-AFXJA",
+          "url": "https://www.amazon.co.jp/dp/B09MK2G3TK",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "クリエイティブ・メディア Creative ハイレゾ対応 サウンドカード Sound Blaster Audigy Rx PCI-e SB-AGY-RX",
+      "asin": "B00EZCAOH8",
+      "brand": "CREATIVE",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71ll1RsPqQL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B00EZCAOH8",
+      "provisional": false,
+      "rating": 4.1,
+      "ref": "p2",
+      "review_count": 323,
+      "search_key": "CREATIVE クリエイティブ・メディア Creative ハイレゾ対応 サウンドカード Sound Blaster Audigy Rx PCI-e SB-AGY-RX",
+      "selection_reason": "クリエイティブ・メディア Creative ハイレゾ対応 サウンドカード Sound Blaster Audigy Rx PCI-e SB-AGY-RX",
+      "sources": [
+        {
+          "brand": "CREATIVE",
+          "excerpt": "クリエイティブ・メディア Creative ハイレゾ対応 サウンドカード Sound Blaster Audigy Rx PCI-e SB-AGY-RX\nこの商品について\n2つのマイク入力端子を搭載、リバーブやピッチシフトなど幅広いマイク用エフェクトをフルコントロールすることができます。\n最大600Ωインピーダンスに対応するヘッドホン出力で、プライベートリスニングも高品質なサウンドでお楽しみいただけます。\nアナログ出力 : 24bit/192kHz/ステレオまたは24bit/96kHz/7.1ch\nアナログ入力:24bit/96kHz/ステレオ マイク入力:24bit/96kHz\nデジタル出力:光(角型)1系統 24bit/44.1・48・96kHz対応\nDolby Digital/DTS パススルー出力対応\n出力端子:ライン/ヘッドホン出力・ライン出力2・ライン出力3・光デジタル出力(角型)\n入力端子:ライン入力(3.5mmステレオミニ) ・マイク入力(3.5mmミニ)\n対応API : EAX 1.0 /2.0 /EAX ADVANCED HD/4.0、対応OS : Microsoft Windows8、Windows 7、WindowsVista、Windows XP\n■付属品:クイックスタートガイド、インストールCD(Windowsドライバ、Creativeソフトウェアスイート、ユーザーズガイド) 表示件数を増やす › もっと見る\n対応デバイス ヘッドホン\nブランド CREATIVE\nハードウェアインターフェイス PCI Express x1\nオーディオ出力モード ステレオ\nプラットフォーム Windows\nCREATIVEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "クリエイティブ・メディア Creative ハイレゾ対応 サウンドカード Sound Blaster Audigy Rx PCI-e SB-AGY-RX",
+          "url": "https://www.amazon.co.jp/dp/B00EZCAOH8",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Creative ハイレゾ対応 サウンドカード PCIe Sound Blaster Z 再生リダイレクト対応 24bit/192kH 【ファイナルファンタジーXIV: 新生エオルゼア Windows版 推奨】 SB-Z",
+      "asin": "B009NQU90I",
+      "brand": "CREATIVE",
+      "discovery_axis_id": "slot_generation",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71pesgtM0gL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B009NQU90I",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p3",
+      "review_count": 331,
+      "search_key": "CREATIVE Creative ハイレゾ対応 サウンドカード PCIe Sound Blaster Z 再生リダイレクト対応 24bit/192kH 【ファイナルファンタジーXIV: 新生エオルゼア Windows版 推奨】 SB-Z",
+      "selection_reason": "Creative ハイレゾ対応 サウンドカード PCIe Sound Blaster Z 再生リダイレクト対応 24bit/192kH 【ファイナルファンタジーXIV: 新生エオルゼア Windows版 推奨】 SB-Z",
+      "sources": [
+        {
+          "brand": "CREATIVE",
+          "excerpt": "Creative ハイレゾ対応 サウンドカード PCIe Sound Blaster Z 再生リダイレクト対応 24bit/192kH 【ファイナルファンタジーXIV: 新生エオルゼア Windows版 推奨】 SB-Z\nこの商品について\nカード上に高品質なDAコンバータを搭載、カード実測値でS/N比116dBという低ノイズなオーディオ環境を構築。\nフロントアナログ出力端子から24bit /192kHz処理の高品質ステレオ出力が可能なステレオダイレクト出力モードを搭載\n出力最高600Ωインピーダンスのヘッドホンでも駆動可能なヘッドホンアンプを搭載したヘッドホン出力端子を装備。\n新機能「スカウトモード」搭載。「足音」など、ゲーム内の環境音をハイライトする事で微かな動きをサウンドで感じ取る事が可能。\nCrystalVoiceテクノロジー機能でフレンド同士のボイスチャットをさらにクリアで快適にお楽しみいただけます。\nアナログ入力/マイク入力:24bit / 96kHz / ステレオ、デジタル入力:光1系統(角型)、\nアナログ出力:24bit / 192kHz / ステレオ または 24bit / 96kHz / 5.1ch\nデジタル出力:光1系統(角型)、AC-3/DTSパススルー、DolbyDigitalLive/DTSConnect\n対応OS: Microsoft Windows 8、Windows7(32-bit、または64-bit)、メーカー保証:1年\nパッケージ内容:SoundBlaster Beamformingマイクロフォン、クイックスタートガイド、インストールCD 表示件数を増やす › もっと見る\n対応デバイス ヘッドホン\nブランド CREATIVE\nハードウェアインターフェイス PCI Express x1\nオーディオ出力モード サラウンド, ステレオ, デジタル\nプラットフォーム マシン非依存\nCREATIVEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Creative ハイレゾ対応 サウンドカード PCIe Sound Blaster Z 再生リダイレクト対応 24bit/192kH 【ファイナルファンタジーXIV: 新生エオルゼア Windows版 推奨】 SB-Z",
+          "url": "https://www.amazon.co.jp/dp/B009NQU90I",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "ONKYO SE-200PCI LTD WAVIO PCIデジタルオーディオボード",
+      "asin": "B00170F28M",
+      "brand": "Onkyo",
+      "discovery_axis_id": "slot_generation",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51E8w7AReGL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B00170F28M",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p4",
+      "review_count": 79,
+      "search_key": "Onkyo ONKYO SE-200PCI LTD WAVIO PCIデジタルオーディオボード",
+      "selection_reason": "ONKYO SE-200PCI LTD WAVIO PCIデジタルオーディオボード",
+      "sources": [
+        {
+          "brand": "Onkyo",
+          "excerpt": "ONKYO SE-200PCI LTD WAVIO PCIデジタルオーディオボード\nこの商品について\n仕様:サウンドカード (オーディオカード)\nインターフェース:PCI\nチップ:VIA Envy24HT\n入力端子:SPDIF(角型)入力 x1 / ライン入力 x1 / マイク入力 x1\n出力端子:SPDIF(角型)出力 x1 / アナログ7.1ch出力 x1 / アナログ2ch出力 x1 › もっと見る\nブランド Onkyo\nハードウェアインターフェイス PCI\nオーディオ出力モード サラウンド\nプラットフォーム マシン非依存\nハードウェアプラットフォーム パソコン\nOnkyoのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "ONKYO SE-200PCI LTD WAVIO PCIデジタルオーディオボード",
+          "url": "https://www.amazon.co.jp/dp/B00170F28M",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "Creative Sound BlasterX AE-5 ブラック 最大32bit/384kHz ハイレゾ LED ゲーミング サウンドカード SBX-AE5-BK",
+      "asin": "B0744FXB4T",
+      "brand": "CREATIVE",
+      "discovery_axis_id": "digital_audio",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/51rls3W8FmL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B0744FXB4T",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p5",
+      "review_count": 161,
+      "search_key": "CREATIVE Creative Sound BlasterX AE-5 ブラック 最大32bit/384kHz ハイレゾ LED ゲーミング サウンドカード SBX-AE5-BK",
+      "selection_reason": "Creative Sound BlasterX AE-5 ブラック 最大32bit/384kHz ハイレゾ LED ゲーミング サウンドカード SBX-AE5-BK",
+      "sources": [
+        {
+          "brand": "CREATIVE",
+          "excerpt": "Creative Sound BlasterX AE-5 ブラック 最大32bit/384kHz ハイレゾ LED ゲーミング サウンドカード SBX-AE5-BK\nこの商品について\nWindows 10環境で、最大32bit/384kHz ハイレゾ対応 オーディオファイルグレードのゲーミング サウンドカード\nダイナミックレンジ 122dB ESS Technology製 SABRE クラスDAC搭載。左右チャンネル独立ヘッドホンアンプ「Xamp」も搭載\nクアッドコア オーディオプロセッサー「Sound Core3D」搭載。ソフトにより様々なオーディオ設定やボイス設定も利用可能。カスタマイズも\n1680万色「Aurora Reactive ライティングシステム」でカード本体や付属のLEDテープを美しくライティング。発色のカスタマイズも可能\n動きを音で感じ取る「Scout Mode」も「Scout 2.0」へと進化、iOS、Andoroid スマートデバイス連携の「Scout Radar」も提供 › もっと見る\n対応デバイス ヘッドホン\nブランド CREATIVE\nハードウェアインターフェイス ヘッドホン\nオーディオ出力モード ステレオ\nプラットフォーム Windows 10\nCREATIVEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "Creative Sound BlasterX AE-5 ブラック 最大32bit/384kHz ハイレゾ LED ゲーミング サウンドカード SBX-AE5-BK",
+          "url": "https://www.amazon.co.jp/dp/B0744FXB4T",
+          "verified": true
+        },
+        {
+          "brand": "CREATIVE",
+          "excerpt": "更される場合があります。 外形寸法：約145×20×128mm 重量：約215g インターフェイス：PCI Express x1 アナログ出力： 最大32bit/384kHz ※1※2 ステレオ（ライン出力１/ヘッドホン出力へのダイレクト出力時） 最大32bit/96kHz ※2※3 ステレオ/5.1ch デジタル出力：最大24bit/96kHz ※2 ステレオ アナログ入力：最大32bit/96kHz ※2※3 ステレオ（ライン入力）/モノラル（マイク入力） 入出力端子： ヘッドホン出力端子（3.5mm） ※4※5 ライン出力端子1～3（3.5mm） ※4 光デジタル出力端子（角型/パススルー対応 ※6 ） ライン入力/マイク入力 ※7 （3.5mm/共用） ※1：Windows 10パソコンに本サウンドカードとCreative製デバイスドライバーおよびSound Blaster Con",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Sound BlasterX AE-5 発売のお知らせ",
+          "url": "https://jp.creative.com/corporate/pressroom?id=13551",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "クリエイティブ・メディア pci express x4 Sound BlasterX AE-5 Plus Dolby Digital Live/DTS Connect SBX-AE5P-BK デスクトップパソコン用",
+      "asin": "B087725Y7K",
+      "brand": "クリエイティブ・メディア",
+      "discovery_axis_id": "digital_audio",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/71eYlxlpGgL._AC_UL320_.jpg",
+      "observed_price": null,
+      "product_id": "AMZ-B087725Y7K",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p6",
+      "review_count": 123,
+      "search_key": "クリエイティブ・メディア クリエイティブ・メディア pci express x4 Sound BlasterX AE-5 Plus Dolby Digital Live/DTS Connect SBX-AE5P-BK デスクトップパソコン用",
+      "selection_reason": "PCI Express x1",
+      "sources": [
+        {
+          "brand": "クリエイティブ・メディア",
+          "excerpt": "クリエイティブ・メディア pci express x4 Sound BlasterX AE-5 Plus Dolby Digital Live/DTS Connect SBX-AE5P-BK デスクトップパソコン用\nこの商品について\n122dB DNR 32bit/384kHz ハイレゾ対応SABRE32 Ultra DAC搭載ゲーミング サウンドカードのサラウンド サウンド機能などをパワーアップ\nDolby Digital LiveおよびDTS Connectによるサラウンド サウンドのエンコーディング機能も装備、マルチチャンネル コンテンツをDolby AudioまたはDTSにエンコードして光デジタル出力が可能\n足音や武器の切り替え、銃弾のリロードなど、ゲーム内の重要な環境音をハイライトする「Scout Mode」\n足音や武器の切り替え、銃弾のリロードなど、ゲーム内の重要な環境音をハイライトする「Scout Mode」を備えており、敵や相手のかすかな動きをサウンドで感じ取りやすくな › もっと見る\n対応デバイス パーソナルコンピュータ\nブランド クリエイティブ・メディア\nハードウェアインターフェイス PCI Express x4\nオーディオ出力モード ステレオ\nプラットフォーム Windows 10\nCREATIVEのストアを表示",
+          "http_status": 200,
+          "source_type": "marketplace_item",
+          "title": "クリエイティブ・メディア pci express x4 Sound BlasterX AE-5 Plus Dolby Digital Live/DTS Connect SBX-AE5P-BK デスクトップパソコン用",
+          "url": "https://www.amazon.co.jp/dp/B087725Y7K",
+          "verified": true
+        },
+        {
+          "brand": "クリエイティブ・メディア",
+          "excerpt": "事はできません。ダイレクト モード利用時は無効になります。 製品詳細 製品の仕様 インターフェイス：PCI Express x1 オーディオ出力 ※1 スピーカー出力（ステレオ）：最大32bit / 96kHz、ダイレクト出力モード時 最大32bit / 384kHz スピーカー出力（5.1）：最大32bit / 96kHz ヘッドホン出力：最大32bit / 96kHz、ダイレクト出力モード時 最大32bit / 384kHz 光デジタル出力：最大24bit / 96kHz オーディオ入力 ※1 マイク入力：最大24bit / 96kHz AUX入力：最大24bit / 96kHz 再生リダイレクト：最大24bit / 48kHz ヘッドホンアンプ 出力インピーダンス：1Ω ヘッドホン ゲイン ※2 ：16～31Ω（EMI）、32～149Ω（ノーマル）、150～600Ω（HIGH） 入出 rX AE-5 Plus - 最大32bit/384kHz ハイレゾ再生ゲーミング サウンドカードのDolby Digital Live/DTS Connect対応モデル - Creative Technology (日本) 当社では、Webサイトでのエクスペリエンスを向上させ、パーソナライズされたコンテンツを表示するために、小さなテキスト ファイルであるCookieを使用します。すべてを許可することも、個別に管理することもできます。 Do not sell or share my personal information 詳細 完了 すべて許可 🗙 必要なCookie これらのCookieは、サイトが完全な機能を確実に実行するために不可欠です。これらを無効にすることはできません。 詳しく知",
+          "http_status": 200,
+          "source_type": "manufacturer",
+          "title": "Sound BlasterX AE-5 Plus 製品仕様",
+          "url": "https://jp.creative.com/p/sound-cards/sound-blasterx-ae-5-plus",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B09MK2G3TK",
+            "reason": "Creative Sound Blaster Audigy Fx ハイレゾ対応 サウンドカード SB-AFXJA"
+          },
+          {
+            "anchor": null,
+            "asin": "B00EZCAOH8",
+            "reason": "クリエイティブ・メディア Creative ハイレゾ対応 サウンドカード Sound Blaster Audigy Rx PCI-e SB-AGY-RX"
+          }
+        ]
+      },
+      {
+        "axis_id": "slot_generation",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Creative ハイレゾ対応 サウンドカード PCIe Sound Blaster Z 再生リダイレクト対応 24bit/192kH 【ファイナルファンタジーXIV: 新生エオルゼア Windows版 推奨】 SB-Z",
+              "source_url": "https://www.amazon.co.jp/dp/B009NQU90I"
+            },
+            "asin": "B009NQU90I",
+            "reason": "Creative ハイレゾ対応 サウンドカード PCIe Sound Blaster Z 再生リダイレクト対応 24bit/192kH 【ファイナルファンタジーXIV: 新生エオルゼア Windows版 推奨】 SB-Z"
+          },
+          {
+            "anchor": {
+              "quote": "ONKYO SE-200PCI LTD WAVIO PCIデジタルオーディオボード",
+              "source_url": "https://www.amazon.co.jp/dp/B00170F28M"
+            },
+            "asin": "B00170F28M",
+            "reason": "ONKYO SE-200PCI LTD WAVIO PCIデジタルオーディオボード"
+          }
+        ]
+      },
+      {
+        "axis_id": "digital_audio",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Creative Sound BlasterX AE-5 ブラック 最大32bit/384kHz ハイレゾ LED ゲーミング サウンドカード SBX-AE5-BK",
+              "source_url": "https://www.amazon.co.jp/dp/B0744FXB4T"
+            },
+            "asin": "B0744FXB4T",
+            "reason": "Creative Sound BlasterX AE-5 ブラック 最大32bit/384kHz ハイレゾ LED ゲーミング サウンドカード SBX-AE5-BK"
+          },
+          {
+            "anchor": {
+              "quote": "PCI Express x1",
+              "source_url": "https://jp.creative.com/p/sound-cards/sound-blasterx-ae-5-plus"
+            },
+            "asin": "B087725Y7K",
+            "reason": "PCI Express x1"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 15,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "desktop-pc-sound-cards"
+}
