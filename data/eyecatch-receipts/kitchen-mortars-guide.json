@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d67d0c8a98c4aedcf2b4bedf11eb575014f7ac5d3c13d6c79dfe3eb0a1a3be73",
+  "generated_at": "2026-12-27T18:18:42.200022+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "9dccb33457a46dd402f47799b1a7c38752f9decd28e6194cab17d47fb769513c",
+  "member_binding_revision": 229,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "26b204bc77ef2fe4c315dcd9cb398e4b4e8487bc6d6c56bf14606080dda21b48",
+  "public_asset": {
+    "bytes": 180428,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "9dccb33457a46dd402f47799b1a7c38752f9decd28e6194cab17d47fb769513c",
+    "public_sha256": "e44213a3cd577c8e4b62c76a73b61350c283f0e500e39808b4a441724c70f25c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T01-21-08-01a2b84e-4abe-79b0-bea4-c64e438af4fb.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 49,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T18:18:42.201251+00:00",
+  "summary": "すり鉢の大きさ、内側の溝、素材感が伝わる調理中の一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b84e-4abe-79b0-bea4-c64e438af4fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 97496,
+    "input_tokens": 103601,
+    "output_tokens": 933,
+    "reasoning_output_tokens": 15,
+    "total_tokens": 104534,
+    "uncached_input_tokens": 6105
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial kitchen close-up",
+  "visual_qa": {
+    "image_sha256": "9dccb33457a46dd402f47799b1a7c38752f9decd28e6194cab17d47fb769513c",
+    "model": "gpt-6-sol",
+    "reason": "調理用すり鉢でごまをすっている場面で、見えている手や器具に明らかな形状の異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

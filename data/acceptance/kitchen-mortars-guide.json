@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d67d0c8a98c4aedcf2b4bedf11eb575014f7ac5d3c13d6c79dfe3eb0a1a3be73",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18752,
+    "member_binding_revision": 4,
+    "output_tokens": 1084,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 215,
+    "reused_product_qa": true,
+    "session_id": "01a2b8ab-ab14-70e0-a670-68646a5b46a4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "26b204bc77ef2fe4c315dcd9cb398e4b4e8487bc6d6c56bf14606080dda21b48",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.3, review_count: 626"
+          }
+        ],
+        "reason": "掲載タイトルの「SELECT100 DH3020」と付属の天然木製すりこ木棒から、小型のすり鉢セットとして識別できる。掲載文には少量のごまや離乳食への用途が示され、定番の紹介切り口で具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "rating: 4.6, review_count: 286"
+          }
+        ],
+        "reason": "掲載タイトルと商品欄の「Material Marble」「17×12 cm」から、大理石製の乳鉢・乳棒セットとして識別できる。スパイスなどを扱う大きめの選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "grooveless",
+            "quote": "No grooves on the inside"
+          }
+        ],
+        "reason": "掲載タイトルのスパイス潰し(S)と棒の寸法から商品を識別できる。掲載文が内側に溝がないことを明記しており、担当する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "grooveless",
+            "quote": "萬古焼 溝のないすり鉢 (半白) 小 国産すりこ木付き"
+          }
+        ],
+        "reason": "掲載タイトルの「萬古焼 溝のないすり鉢 (半白) 小 国産すりこ木付き」から識別できる。溝のないすり鉢という切り口に直接合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_comparison",
+            "quote": "Material: Ceramic"
+          }
+        ],
+        "reason": "掲載タイトルの山下工芸の日本製すり鉢・茶5号と、商品説明の「Material: Ceramic」により、陶器側の選択肢として紹介できる。ただし商品欄には「Material Bamboo」「ブランド: 竹人」という矛盾する記載もあるため、それらを仕様やブランドの根拠に使うべきではない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "material_comparison",
+            "quote": "Material Granite"
+          }
+        ],
+        "reason": "掲載タイトルのKG10と商品欄の「Material Granite」から、花崗岩製の乳鉢・乳棒セットとして識別できる。素材の切り口に合うが、耐久性や耐熱性などの宣伝文句は実証された性能として扱えない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれもすり鉢または乳鉢と棒のセットとして識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。明白な重複や無関係な商品は見当たらない。素材や使い勝手について掲載文にない性能まで主張する根拠はない。記事本文がないため記事専用の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
