@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cba62d1848950d0289f3123a6cc00f50e479cf118da787435e9614b751e0a201",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23188,
+    "member_binding_revision": 4,
+    "output_tokens": 1243,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 265,
+    "reused_product_qa": true,
+    "session_id": "01a2b669-85b1-7b71-b621-fddf504dd907",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "49a25417a361924bcd300187dec26f9f71847f2a5d567ba1f5aa600140368915",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「タフデント の クリア除菌 入れ歯洗浄剤 ミントの香り 108錠」と明記し、メーカー資料もタフデントの入れ歯洗浄用途を示す。人気・定番の切り口では、提示されたレビュー件数を紹介の根拠にできる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「ポリデント 部分入れ歯用 入れ歯洗浄剤 108錠+6錠増量品」と明記する。錠剤の入れ歯洗浄剤として紹介でき、提示されたレビュー件数も人気・定番の切り口を支える。p6は泡タイプであり、2本組と付属歯ブラシという包装差だけで区別しているわけではない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "partial_denture",
+            "quote": "パーシャルデント 小林製薬の 消臭洗浄 強力ミントタイプ 部分入れ歯用 入れ歯洗浄剤 108錠"
+          }
+        ],
+        "reason": "掲載情報に「強力ミントタイプ 部分入れ歯用 入れ歯洗浄剤 108錠」とあり、部分入れ歯用の錠剤として紹介できる。p5は同じブランドでも洗浄フォームで、剤形と洗い方が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "partial_denture",
+            "quote": "バリエーション 部分・総入れ歯兼用 部分入れ歯用"
+          }
+        ],
+        "reason": "掲載情報は「スッキリデント 入れ歯洗浄剤 部分用 酵素入り ミントの香り 120錠入」と明記し、メーカー資料にも「部分入れ歯用」「2.8g×120錠」とある。掲載情報内の液体・タブレットという矛盾した属性は紹介に使わず、確認できる錠剤の情報を使える。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam",
+            "quote": "泡で包んで手洗いする、ポンプタイプの入れ歯洗浄剤です"
+          }
+        ],
+        "reason": "メーカー資料は「泡で包んで手洗いする、ポンプタイプの入れ歯洗浄剤」と明記する。泡で洗う切り口に合い、p3の錠剤とは異なる商品として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam",
+            "quote": "ポリデント 泡ウォッシュ 部分入れ歯洗浄剤"
+          }
+        ],
+        "reason": "掲載情報は「ポリデント 泡ウォッシュ 部分入れ歯洗浄剤」と明記する。泡タイプとして紹介でき、p2の錠剤とは異なる。除菌率や洗浄性能の宣伝文句を使わなくても、商品形態と用途に基づく紹介が成立する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも入れ歯洗浄剤で、錠剤と泡タイプの違いを含め、同一商品の色・数量・セット違いだけで構成された組み合わせではない。各商品は指定された紹介切り口に沿って、確認できる事実を用いて個別に紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
