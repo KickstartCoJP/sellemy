@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b5edc2f110af3a87d6f4fa77832b6de5b7e1319a491c24baccebeed18a8f4f72",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20764,
+    "member_binding_revision": 4,
+    "output_tokens": 1153,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 174,
+    "reused_product_qa": true,
+    "session_id": "01a2b4be-5d0a-7660-bdc3-a3ad6cd4047d",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "cd14738f4886af4763a4215cf9b0f7321e3c351670193b249cfeb1be74f265bd",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0C434MS4C）はmiaXのスクレーパーと記載し、キッチンコンロの焦げやシール剥がしなどの用途を示す。レビュー件数の提示もあり、人気・定番グループで紹介できる。刃の材質には掲載名と説明の食い違いがあるため、具体的な材質は断定しない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0DG5DVQMK）は錫村商店の「根岸棒」を石鹸カス専用スクレーパーと記載する。レビュー件数の提示もあり、人気・定番グループで用途を明確にして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bathroom_water_scale",
+            "quote": "【ガチガチの水垢に】 スポンジや洗剤では落ちなかった、蛇口まわりのカリカリ汚れ・白い水垢に対応"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B071XYNR2Y）は錫村商店の「カリカリ落とし」を水垢落とし用ヘラと記載し、蛇口周りの白い水垢を用途に挙げる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bathroom_water_scale",
+            "quote": "風呂ドア、蛇口、シンクなどの気になる水垢汚れに。"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0DSFNSBF5）はIgattaの水垢取りスクレーパー単品と記載し、風呂ドアや蛇口の水垢を用途に挙げる。鏡やメッキには使えないとの記載があり、紹介時にはこの制限を残す必要がある。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ventilation_fan",
+            "quote": "シロッコファンの汚れをガッツリ掻き出す! 親方棒!"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B00QA43FJ8）は「親方棒」をシロッコファンの汚れをかき出す道具として記載している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "ventilation_fan",
+            "quote": "スティック先端の前後方向に油汚れをこそぎ取るスクレーパーが設計されています。"
+          }
+        ],
+        "reason": "掲載情報（https://www.amazon.co.jp/dp/B0816DVMT6）はアズマ工業の換気扇スクレーパー「BA748」と記載し、シロッコファンの羽に沿うスクレーパーと反対側のブラシを説明している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は、提示された掲載情報上、それぞれ異なる名称・用途またはブランドを持つ清掃用スクレーパーとして識別できる。p2の石鹸カス用「根岸棒」とp3の水垢用「カリカリ落とし」は同じ錫村商店でも別の商品として記載されている。各商品の掲載情報は担当グループへの適合と簡潔な紹介を支える。記事本文は未提出のため、記事固有の項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
