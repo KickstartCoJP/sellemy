@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ef16e85d75da90595367482a1c5451318adada1dd3ff993317b71ae4b2426f40",
+  "generated_at": "2026-12-27T11:11:11.465333+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2226fcb4206c64cb8f367b840ac9e6e15a29764b5b93bae6ad331a70ddc20054",
+  "member_binding_revision": 227,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "77efd25a14be157316a7f8fe362d9ac2f7e8d5e9c1ea53098dc25eb645db424c",
+  "public_asset": {
+    "bytes": 62022,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2226fcb4206c64cb8f367b840ac9e6e15a29764b5b93bae6ad331a70ddc20054",
+    "public_sha256": "27d5acf4d3c7d22061eeb1d529d1e95cb814b555d12e4293e5a31d39567c42d1",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T19-49-32-01a2b71e-b440-7d83-b3fa-5c7b50df7362.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 9,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T11:11:11.466735+00:00",
+  "summary": "ノートPCのUSB端子に無線LAN子機を差し込む場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b71e-b440-7d83-b3fa-5c7b50df7362",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 54168,
+    "input_tokens": 58383,
+    "output_tokens": 793,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 59176,
+    "uncached_input_tokens": 4215
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workspace editorial",
+  "visual_qa": {
+    "image_sha256": "2226fcb4206c64cb8f367b840ac9e6e15a29764b5b93bae6ad331a70ddc20054",
+    "model": "gpt-6-sol",
+    "reason": "手がUSB無線LAN子機をノートPCのUSB端子に差し込もうとしており、明らかな指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
