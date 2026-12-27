@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a323cbd4192fe612c62d418c598f9b8041e68ac278aea14a9e7be999abeefb3e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24103,
+    "member_binding_revision": 4,
+    "output_tokens": 1073,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 231,
+    "reused_product_qa": true,
+    "session_id": "01a2b772-ff0a-7c10-a8d9-025cd29d9229",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7fca7d849ed796453a20474bfd6111cc1fa5949b39db7abe8fb21d1556286988",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies an EENOUR D18 18L car refrigerator (https://www.amazon.co.jp/dp/B0CSSCMW2V?th=1). Its 533 reviews and 4.2 rating in the supplied evidence support placement in the popular group. The manufacturer specification says the battery is sold separately, so battery inclusion must not be asserted as a settled fact.",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "The verified listing identifies an EUHOMY 18L portable car refrigerator, part number CF004-18 (https://www.amazon.co.jp/dp/B0HCZNCXN5?th=1). Its 372 reviews and 4.4 rating in the supplied evidence support placement in the popular group.",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_included",
+            "quote": "EENOUR Car Refrigerator, C20, 5.6 gal (20 L) -4°F to 68°F (-20°C to 20°C), 1 Battery"
+          }
+        ],
+        "reason": "The verified listing identifies an EENOUR C20 20L car refrigerator with one battery (https://www.amazon.co.jp/dp/B0GV424VZM?th=1). The C20 model and 20L capacity distinguish it from p1's D18 18L model.",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "battery_included",
+            "quote": "Moreover, it comes with a complete set of accessories, including a 240Wh battery, a 100-240V AC adapter, a 12/24V DC power cord, and a Japanese instruction manual."
+          }
+        ],
+        "reason": "The verified listing identifies a BougeRV 20L portable refrigerator supplied as a set with a 240Wh battery (https://www.amazon.co.jp/dp/B0GHQH62WV?th=1). It fits the battery-included group and is distinct from the other listed brands and models.",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_capacity",
+            "quote": "KEEPJOY Portable Refrigerator 30L Car Refrigerator Compressor Type"
+          }
+        ],
+        "reason": "The verified listing identifies a KEEPJOY 30L portable car refrigerator, and the supplied title specifies model C31W (https://www.amazon.co.jp/dp/B0DZ5LJ45W?th=1). Its stated capacity fits the 30L-or-more group.",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_capacity",
+            "quote": "With a large capacity of 30L"
+          }
+        ],
+        "reason": "The verified listing identifies a SUNPIE 30L portable car refrigerator (https://www.amazon.co.jp/dp/B0DC5YVQ4J?th=1). Its stated capacity fits the 30L-or-more group; there is no affirmative evidence that it duplicates p5.",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "Evidence-only review: six portable refrigerators fit the topic and their assigned groups. p1 and p3 are identifiable as different EENOUR models, D18 (18L) and C20 (20L); the unresolved pair provides no affirmative duplication evidence. The verified listings support concise, factual introductions for all six products. Article-only judgments remain false because no article was submitted.",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
