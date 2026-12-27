@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f33357efa81c62f5f78cb8e492dc681011f589060913be7efdade73089f9f677",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 19712,
+    "input_tokens": 19827,
+    "member_binding_revision": 4,
+    "output_tokens": 1326,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 228,
+    "reused_product_qa": true,
+    "session_id": "01a2b71a-4452-7123-933f-c478806c6495",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0f1715d71721e5e0f87d091948ae07a3d1d62a8c59e940dc60b22e200585a3e8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "電気ストーブ 遠赤グラファイトヒーター 400W グリーン AEH-G409N-G"
+          }
+        ],
+        "reason": "掲載タイトルに「遠赤グラファイトヒーター 400W」「AEH-G409N-G」とあり、グラファイト式の電気ストーブとして識別できる。出典: https://www.amazon.co.jp/dp/B0FRFRYJ5J",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "電気ストーブ グラファイトヒーター 900/450W 速暖 二重安全転倒スイッチ スリム 縦型 ブラック KKS-0948/K"
+          }
+        ],
+        "reason": "掲載タイトルに「グラファイトヒーター 900/450W」「KKS-0948/K」とあり、p1とは型番と出力構成が異なる電気ストーブとして紹介できる。出典: https://www.amazon.co.jp/dp/B0DBPWF2MG",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quartz_compact",
+            "quote": "電気ストーブ ヒーター 小型 足元 転倒OFFスイッチ 出力切替2段階 簡単操作 ホワイト DS-D086(W)"
+          }
+        ],
+        "reason": "掲載タイトルに「電気ストーブ ヒーター 小型 足元」「DS-D086(W)」とあり、小型電気ストーブの紹介グループに合う。出典: https://www.amazon.co.jp/dp/B0145YNPDA",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "quartz_compact",
+            "quote": "【コンパクト&軽量設計】持ち運びしやすい軽量ボディ。"
+          }
+        ],
+        "reason": "掲載タイトルに「電気ストーブ 400W/800W」「EHT-800W」、本文に「コンパクト&軽量設計」とあり、指定グループに合う。ただしタイトルのメーカー名とブランド欄が食い違うため、メーカーの断定には追加確認が必要。出典: https://www.amazon.co.jp/dp/B0162LZZ1E",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "carbon_oscillating",
+            "quote": "遠赤外線 カーボンヒーター (900W/450W 2段階切替) 自動首振り機能付 ホワイト DC-S097(W)"
+          }
+        ],
+        "reason": "掲載タイトルに「カーボンヒーター」「自動首振り機能付」「DC-S097(W)」とあり、指定グループに合う。出典: https://www.amazon.co.jp/dp/B01M4FMS8I",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "carbon_oscillating",
+            "quote": "遠赤外線カーボンヒーター 700W/350W 出力2段階 左右自動首振り 電気ストーブ スリム グレージュ KDC-X07E(C)"
+          }
+        ],
+        "reason": "掲載タイトルに「カーボンヒーター 700W/350W」「左右自動首振り」「KDC-X07E(C)」とあり、指定グループに合う。p5とは型番と出力構成が異なる。出典: https://www.amazon.co.jp/dp/B0DFGWQVY5",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のないEvidence-only審査。6商品は掲載タイトルと型番から個別に識別でき、各2商品が指定された3つの紹介グループに適合する。山善の3商品には型番とヒーター種別・機能の違いが示され、同一本体の色や数量だけを変えた重複を示す根拠はない。p4は掲載タイトルの「アイリスオーヤマ」とブランド欄の「凄厚」が食い違うため、記事でメーカーを断定する際は別途確認が必要。現時点の根拠で各商品を簡潔に紹介することは可能。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
