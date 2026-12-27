@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "eabd0e4bae4a0ff13066c0aeb21b9ba90a995de296b18887fcf7f69e38655128",
+  "generated_at": "2026-12-27T04:23:05.821901+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "90200d0c0080af319164f105409a051c40531eb0ffffe9f0f635d3e50d33a0b0",
+  "member_binding_revision": 224,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c930a9bb0243e2bfbdda33a13b27394ae243a93cc309a4d890ce8fc4b5b3c015",
+  "public_asset": {
+    "bytes": 145606,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "90200d0c0080af319164f105409a051c40531eb0ffffe9f0f635d3e50d33a0b0",
+    "public_sha256": "8f1b6a501bc057012c6fb024ed23239970f4220330de0749c540c143983e7aac",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T09-04-24-01a2b4d0-0fac-7b80-88ec-f2eab2cdcf15.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 56,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T04:23:05.823389+00:00",
+  "summary": "自宅の洗面台で、ヘアブリーチの使用前に髪を分け、道具と注意書きを確認する場面。PNGヘッダーで1536×1024を確認。",
+  "thread_id": "01a2b5bc-43ea-7572-9d70-adaf14bd0ffa",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 25551,
+    "input_tokens": 55052,
+    "output_tokens": 605,
+    "reasoning_output_tokens": 116,
+    "total_tokens": 55657,
+    "uncached_input_tokens": 29501
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Editorial Lifestyle",
+  "visual_qa": {
+    "image_sha256": "90200d0c0080af319164f105409a051c40531eb0ffffe9f0f635d3e50d33a0b0",
+    "model": "gpt-6-sol",
+    "reason": "洗面台で髪を分け、ブリーチ剤の準備をしている場面で、手指や道具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

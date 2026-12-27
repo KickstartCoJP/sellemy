@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "eabd0e4bae4a0ff13066c0aeb21b9ba90a995de296b18887fcf7f69e38655128",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18705,
+    "member_binding_revision": 4,
+    "output_tokens": 1246,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 436,
+    "reused_product_qa": true,
+    "session_id": "01a2b5ae-de30-7ea0-8b91-6fb580874045",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c930a9bb0243e2bfbdda33a13b27394ae243a93cc309a4d890ce8fc4b5b3c015",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「got2b(ゴットゥービー)ボンディング・ブリーチ2箱入り」。ヘア用ブリーチとして識別でき、2箱入りという購入単位を事実に沿って紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「ボンディング・ポイントブリーチ」。商品説明の「ねらった部分をブリーチしやすい」が部分的な使用場面を裏付け、p1とは別の選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "color_base",
+            "quote": "用途：ヘアカラー前などの毛髪の脱色。"
+          }
+        ],
+        "reason": "「ホワイトブリーチ 2箱セット ヘア用脱色剤」と識別でき、「用途：ヘアカラー前などの毛髪の脱色。」が担当グループと推薦理由を直接支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "color_base",
+            "quote": "【次のカラーのベース作りに】しっかり脱色できるベースアップ用ブリーチ"
+          }
+        ],
+        "reason": "「ビューティーン ベースアップブリーチ」と識別でき、商品説明に次のカラーのベース作りに使う旨が明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "after_treatment",
+            "quote": "うるツヤケラチントリートメント付き。"
+          }
+        ],
+        "reason": "「フレッシュライト メガメガブリーチ」と識別でき、付属トリートメントの記載が担当グループを支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "after_treatment",
+            "quote": "ブリーチ後のデリケートな髪を補修&保護する2ステップのアフタートリートメント付き。"
+          }
+        ],
+        "reason": "「パルティ ミルクブリーチ」と識別でき、2ステップのアフタートリートメント付きという記載が担当グループを支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "商品掲載情報上、6点はいずれもヘア用ブリーチで、異なる商品として識別できる。p1は「ボンディング・ブリーチ2箱入り」、p2は「ボンディング・ポイントブリーチ」で、p2には「ねらった部分をブリーチしやすい」と記載され、単なる色・数量違いを示す証拠はない。残る4点も各グループに合う用途または付属品が明記されており、根拠に沿った簡潔な個別紹介が可能。記事は未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
