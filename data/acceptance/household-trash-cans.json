@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cea86f18869a7bc9f22ea0c2a340e2fdacf9c3cc9ee9838d2bef64bf339f5b35",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19903,
+    "member_binding_revision": 4,
+    "output_tokens": 984,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 155,
+    "reused_product_qa": true,
+    "session_id": "01a2b6e7-d578-7782-9663-811b99ba8dcc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "ed3823a4e877ef714dfcc4cf160dbad3e3c37d5e4b7c2af71193f55de9d453c7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "開口機構 蓋なし"
+          }
+        ],
+        "reason": "掲載情報に「トンボ トス」「O-30」「5.2リットル」とあり、ふたのない家庭用ゴミ箱として識別できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "開口機構 蓋なし"
+          }
+        ],
+        "reason": "掲載情報に「TUBELOR HOMME」「258HM」「11.4L」とあり、p1とは異なるふたなしのゴミ箱として識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lid_opening",
+            "quote": "手動フットレバー付きの5Lの長方形のステンレス製ゴミ箱"
+          }
+        ],
+        "reason": "掲載情報は5Lのふた付きペダル式ゴミ箱と明記しており、ふたを開けて捨てる小容量型に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lid_opening",
+            "quote": "容量 5.2L\nグレー\n原産国:日本"
+          },
+          {
+            "axis_id": "lid_opening",
+            "quote": "特徴 スイング式"
+          }
+        ],
+        "reason": "掲載情報に「Home&Home」「スイングペール」「5ND」とあり、5.2Lのスイング式ゴミ箱として識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bag_edge",
+            "quote": "ゴミ袋の取付けがカンタン：①付属の袋止めリングにゴミ袋をかける。②リングを本体に取付る。③フタを乗せる。"
+          }
+        ],
+        "reason": "掲載情報は9Lの角型ゴミ箱と袋止めリングの取り付け方を明記しており、袋の縁をおさえる切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bag_edge",
+            "quote": "◆6Lは袋留めが別売りとなっております◆"
+          },
+          {
+            "axis_id": "bag_edge",
+            "quote": "袋留めを使用されない場合は、本体に直接袋をかけて、上からフタで袋を留めていただく仕様となります。"
+          }
+        ],
+        "reason": "掲載情報に「KEYUCA pist」「6L」とあり、袋を上からふたで留める仕様が明記されている。袋留めは別売りという条件を保てば、この切り口で紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "提供された商品掲載情報では、6点はいずれも家庭用ゴミ箱として識別でき、同一商品の色・数量違いと判断できる組み合わせはない。各商品は指定された紹介切り口に合い、確認できた特徴を使って個別に紹介できる。記事本文は未提出のため、記事に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

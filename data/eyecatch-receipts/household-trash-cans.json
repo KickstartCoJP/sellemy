@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cea86f18869a7bc9f22ea0c2a340e2fdacf9c3cc9ee9838d2bef64bf339f5b35",
+  "generated_at": "2026-12-27T09:55:19.634206+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c00165c1463412598e35b58f4ecf09ce820018a8d9e79dbb7d8db2d1d1fe7bb9",
+  "member_binding_revision": 225,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ed3823a4e877ef714dfcc4cf160dbad3e3c37d5e4b7c2af71193f55de9d453c7",
+  "public_asset": {
+    "bytes": 124040,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c00165c1463412598e35b58f4ecf09ce820018a8d9e79dbb7d8db2d1d1fe7bb9",
+    "public_sha256": "0368b6a1253fa56764c8337a5d818b11d4c4c43976f6839be155add92d63c6b0",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 96.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T17-04-06-01a2b687-4032-7fa2-b0f2-e83481e33992.jsonl",
+      "used_percent": 4.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 96.0,
+    "roll": 61,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T09:55:19.635465+00:00",
+  "summary": "寝室の家具脇で小容量ゴミ箱を使う場面。投入口、袋の収まり、引き出しとの位置関係が見える。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2b687-4032-7fa2-b0f2-e83481e33992",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 141645,
+    "input_tokens": 147887,
+    "output_tokens": 809,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 148696,
+    "uncached_input_tokens": 6242
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Daily Goods bedroom editorial",
+  "visual_qa": {
+    "image_sha256": "c00165c1463412598e35b58f4ecf09ce820018a8d9e79dbb7d8db2d1d1fe7bb9",
+    "model": "gpt-6-sol",
+    "reason": "寝室の小容量ゴミ箱と、紙くずを捨てようとする手が自然に見え、明らかな形状や人体の異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
