@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cf59fba69b8f75198fd4ef1e8d697d262080f670257b89c98c96ad5b99b8d0ae",
+  "generated_at": "2026-12-27T22:38:09.422536+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "52dbda8cf14b400ea6bd33c4d9268e33268886bd966c9f96786e0d7f2fe08e98",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d2914de5d746f00a4001471fd429de5fa2191036f0673153ebb75fb855e37e7e",
+  "public_asset": {
+    "bytes": 96816,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "52dbda8cf14b400ea6bd33c4d9268e33268886bd966c9f96786e0d7f2fe08e98",
+    "public_sha256": "125d0c190e9ac38b2f3993da01cc80f2f1ec2ee77a3b07891c98dfb28ac033dd",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 89.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 11.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 89.0,
+    "roll": 8,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T22:38:09.423878+00:00",
+  "summary": "家庭の作業机で、3Dプリンターの設置スペースを確認する場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 44268,
+    "input_tokens": 48343,
+    "output_tokens": 674,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 49017,
+    "uncached_input_tokens": 4075
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home workshop scene",
+  "visual_qa": {
+    "image_sha256": "52dbda8cf14b400ea6bd33c4d9268e33268886bd966c9f96786e0d7f2fe08e98",
+    "model": "gpt-6-sol",
+    "reason": "家庭用3Dプリンターの設置スペースを測る場面で、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
