@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3efcd00ed68cf2dc89864727dfd41aec95ff7c37d02760513efcc829cd9310ec",
+  "generated_at": "2026-12-27T20:46:39.963928+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f6702ce6629aa0a091d896e0b1621dfbc2a246bce7b155d32d02853407570fc7",
+  "member_binding_revision": 230,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6d88bbb40bb4f38200ba2035eeea690dc8f3835e1eaebc07ec66eb6cb04a7211",
+  "public_asset": {
+    "bytes": 147080,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f6702ce6629aa0a091d896e0b1621dfbc2a246bce7b155d32d02853407570fc7",
+    "public_sha256": "149d07be4648971b8887c3c935e1103ed08d1a9de0281dd11927b3ca16e060c4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T05-30-41-01a2b932-c308-70b3-9f92-6057ad1ac6f9.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 23,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T20:46:39.965193+00:00",
+  "summary": "冬の室内で、ペットが一つのベッドに丸まって休む生活場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2b932-c308-70b3-9f92-6057ad1ac6f9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 130542,
+    "input_tokens": 136456,
+    "output_tokens": 618,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 137074,
+    "uncached_input_tokens": 5914
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "f6702ce6629aa0a091d896e0b1621dfbc2a246bce7b155d32d02853407570fc7",
+    "model": "gpt-6-sol",
+    "reason": "犬がペット用ベッドで眠っている場面で、明らかな解剖学的異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
