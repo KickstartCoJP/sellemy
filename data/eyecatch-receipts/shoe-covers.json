@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "464f8b3233d29ef226b7134df18d697f968cc5bc98905d0cc481c3fae4c01152",
+  "generated_at": "2026-12-27T22:05:52.093347+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ae609f4a2d4f75c16467774a49598ed24b049d4ead3d0ca4ef92607d3a3dc627",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1e65dead592e458f3c4480fc392bc062bfe65b39fef0b9caa070d9f6b6f9a48f",
+  "public_asset": {
+    "bytes": 135606,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ae609f4a2d4f75c16467774a49598ed24b049d4ead3d0ca4ef92607d3a3dc627",
+    "public_sha256": "70201d34e8b50098daf30812236e1541ecfc39490a0b25c0ea04fff49cb8e1a7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T05-30-41-01a2b932-c308-70b3-9f92-6057ad1ac6f9.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T22:05:52.095807+00:00",
+  "summary": "雨の日の玄関で、スニーカーにシューズカバーをかける場面。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 57094,
+    "input_tokens": 62359,
+    "output_tokens": 1119,
+    "reasoning_output_tokens": 208,
+    "total_tokens": 63478,
+    "uncached_input_tokens": 5265
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "ae609f4a2d4f75c16467774a49598ed24b049d4ead3d0ca4ef92607d3a3dc627",
+    "model": "gpt-6-sol",
+    "reason": "雨の日の玄関で靴にシューズカバーを装着しており、手足や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
