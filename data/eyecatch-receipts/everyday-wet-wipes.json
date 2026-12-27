@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c8d243c35d1d6d588d0fea3bc749cf3c2f36d3f973e2a03a3ba888d79be7556c",
+  "generated_at": "2026-12-27T05:54:03.235882+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "dcdf5c5afe576047a40c488dca6af6d3c58443ecb678a86cacd1aaa2026179c4",
+  "member_binding_revision": 224,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "fd3dc25de02fec61078c2bb933bc98ecc0d401754f409419f24ca45765a45437",
+  "public_asset": {
+    "bytes": 163730,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "dcdf5c5afe576047a40c488dca6af6d3c58443ecb678a86cacd1aaa2026179c4",
+    "public_sha256": "b2efa564c733b9e6cdc2fdf0ff33603485bd309ed67e59d5981f1c0854da1082",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T13-22-24-01a2b5bc-43ea-7572-9d70-adaf14bd0ffa.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 35,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T05:54:03.237437+00:00",
+  "summary": "食卓でウェットティッシュを取り出して拭く場面に、持ち歩き用パックを添えた。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b5bc-43ea-7572-9d70-adaf14bd0ffa",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 93013,
+    "input_tokens": 97229,
+    "output_tokens": 708,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 97937,
+    "uncached_input_tokens": 4216
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Lived-in Home Editorial",
+  "visual_qa": {
+    "image_sha256": "dcdf5c5afe576047a40c488dca6af6d3c58443ecb678a86cacd1aaa2026179c4",
+    "model": "gpt-6-sol",
+    "reason": "ウェットティッシュを取り出してテーブルを拭く場面が記事内容に合っており、明らかな手指や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

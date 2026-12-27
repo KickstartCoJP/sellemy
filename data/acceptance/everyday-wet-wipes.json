@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c8d243c35d1d6d588d0fea3bc749cf3c2f36d3f973e2a03a3ba888d79be7556c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19488,
+    "member_binding_revision": 4,
+    "output_tokens": 1542,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 516,
+    "reused_product_qa": true,
+    "session_id": "01a2b609-ca23-7d93-885b-a20fa717cc11",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fd3dc25de02fec61078c2bb933bc98ecc0d401754f409419f24ca45765a45437",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "エリエール 除菌できるアルコールタオル ウイルス除去用 ウェットティッシュ ボトル つめかえ 210枚(70枚×3パック)"
+          }
+        ],
+        "reason": "掲載タイトルに「除菌できるアルコールタオル ウイルス除去用」「ボトル つめかえ 210枚」とあり、詰め替え用ウェットティッシュとして識別できる。評価4.4、レビュー5636件という提示データも「人気・定番」の紹介に利用できる。メーカーFAQは対物用の掃除用途と説明しており、手拭き用として紹介する根拠にはならない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "レック(ポチデザイン) 純水99% ウエットシート 手・口ふき 「ポチ」 60枚入×20個"
+          }
+        ],
+        "reason": "掲載タイトルから「純水99% ウエットシート 手・口ふき『ポチ』」として識別できる。評価4.3、レビュー5506件という提示データが「人気・定番」の紹介を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "non_alcohol",
+            "quote": "タイプ:除菌(ノンアルコールタイプ)"
+          }
+        ],
+        "reason": "掲載情報がノンアルコールの除菌ウェットティッシュと明示しており、指定グループと記事テーマに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "non_alcohol",
+            "quote": "アイリスオーヤマ(IRIS OHYAMA) ウェットティッシュ ノンアルコール 除菌 480枚(60枚入×8個) コンパクト 掃除 持ち歩き 携帯 大容量 保湿 WTS-60N8P"
+          }
+        ],
+        "reason": "掲載タイトルに型番WTS-60N8Pと「ウェットティッシュ ノンアルコール 除菌」があり、商品と指定グループを識別できる。掲載中の除菌率は性能の実証として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_packs",
+            "quote": "キレイキレイ 【まとめ買い】 除菌ウェットシート アルコールタイプ 10枚×10個パック"
+          }
+        ],
+        "reason": "掲載タイトルにアルコールタイプの除菌ウェットシート「10枚×10個パック」とあり、少量パックを外出時に使う紹介切り口に合う。メーカーの使用上の注意も提示されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_packs",
+            "quote": "キレイキレイ 【まとめ買い】 除菌ウェットシート ノンアルコールタイプ 10枚×10個パック"
+          }
+        ],
+        "reason": "掲載タイトルにノンアルコールタイプの除菌ウェットシート「10枚×10個パック」とあり、少量パックを外出時に使う紹介切り口に合う。p5とはアルコールの有無が明示された異なるタイプである。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもウェットティッシュとして識別でき、指定された各紹介グループに2商品ずつ適合する。p5とp6は同じシリーズの10枚入りだが、掲載情報でアルコールタイプとノンアルコールタイプの違いが明示されている。p1は詰め替え用のウェットティッシュであり、記事の対象商品に該当する。記事本文は未提出のため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
