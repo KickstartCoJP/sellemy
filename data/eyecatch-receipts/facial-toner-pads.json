@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b9546f6b9ff9c1d0c8125c0ba052f11ff3cf3ac7f0c7013befd6b62543968361",
+  "generated_at": "2026-12-27T08:02:58.162653+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f90dbba4c4db967ad1adaa45d38c0618cfa71bcd56b2b37168c06481f29d007f",
+  "member_binding_revision": 224,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e6586ba8f8c8df2ffb719a8bfa52adcecc982c57e6c412ef84f007caf2267512",
+  "public_asset": {
+    "bytes": 110848,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f90dbba4c4db967ad1adaa45d38c0618cfa71bcd56b2b37168c06481f29d007f",
+    "public_sha256": "3179fa5f15369c66719851d2dfc6d21a318e8f3b30c6f22a6a7eee580e87ce24",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T13-22-24-01a2b5bc-43ea-7572-9d70-adaf14bd0ffa.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 8,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T08:02:58.163858+00:00",
+  "summary": "洗面台でトナーパッドを容器から一枚取り、頬にのせる直前の場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b5bc-43ea-7572-9d70-adaf14bd0ffa",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 134403,
+    "input_tokens": 138474,
+    "output_tokens": 675,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 139149,
+    "uncached_input_tokens": 4071
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Vanity Skincare Editorial",
+  "visual_qa": {
+    "image_sha256": "f90dbba4c4db967ad1adaa45d38c0618cfa71bcd56b2b37168c06481f29d007f",
+    "model": "gpt-6-sol",
+    "reason": "頬にトナーパッドを当て、容器を持つ様子が自然で、明らかな手指や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
