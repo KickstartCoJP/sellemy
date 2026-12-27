@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ea2c1d5fd80a3dfd15f18963cec854dcc3841e70464dc55c0efa79efdcd6204c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20407,
+    "member_binding_revision": 4,
+    "output_tokens": 1154,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 278,
+    "reused_product_qa": true,
+    "session_id": "01a2b536-b17d-7302-9703-17c90ca23eaa",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d0d8611c5a02b5305dfa74afde0626f8f68f57da87d9ef33efbf192bac300849",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報はFOMIYESの「再利用可能なスキンケアマスクカバー」と耳掛け設計を示す。基本的な使い方を軸に紹介できるが、保湿効果などの性能は実証済みとして扱えない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報はWONIONIの「フェイスマスクの上から装着するシリコンマスクカバー」と示す。基本的なカバー用途を紹介できる。掲載文中の美容効果や消毒方法は、そのまま確定した事実として扱えない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "transparent",
+            "quote": "YFFSFDC シリコンマスクカバー 透明フェイスマスク"
+          }
+        ],
+        "reason": "Amazon掲載タイトルがYFFSFDCのシリコンマスクカバーと透明タイプであることを示す。透明タイプを探す読者向けに紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "transparent",
+            "quote": "シリコンマスク フェイスパック用 1枚 29×20.5cm 耳掛け 透明 洗える パックカバー"
+          }
+        ],
+        "reason": "Amazon掲載情報はXIANFQNKJのフェイスパック用カバーで、透明タイプとして紹介できる。p5と同一商品であることを示す根拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_dimensional",
+            "quote": "小鼻まわりや顔の凹凸に沿いやすい立体形状と、伸縮性のあるシリコーン素材でフィット感を高めます。前後2か所のダブル耳掛け穴付き"
+          }
+        ],
+        "reason": "Amazon掲載情報はくらピタ365のシートマスクに重ねるカバーで、立体形状とダブル耳掛け穴を明記する。p4と同一商品であることを示す根拠はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "three_dimensional",
+            "quote": "シリコンマスクカバーは3dデザインを採用しており"
+          }
+        ],
+        "reason": "Amazon掲載情報はSWETRACEのシリコン製フェイスパックカバーで、3Dデザインを明記する。立体形状の切り口で紹介できるが、掲載情報内で数量とサイズの表記が食い違うため、それらは確定事項として述べられない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれもシートマスク用カバーとして紹介でき、指定された3つの紹介切り口に各2件が収まる。p4とp5を含め、同一商品と判断できる積極的な根拠はない。「人気・定番」は人気の実証や優劣を主張する根拠にはしない。記事本文がないため、文章に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
