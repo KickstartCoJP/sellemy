@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "cf59fba69b8f75198fd4ef1e8d697d262080f670257b89c98c96ad5b99b8d0ae",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23721,
+    "member_binding_revision": 4,
+    "output_tokens": 1689,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 629,
+    "reused_product_qa": true,
+    "session_id": "01a2b9a4-0cc7-77b2-82a4-ab2ceac1f096",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d2914de5d746f00a4001471fd429de5fa2191036f0673153ebb75fb855e37e7e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Item Model Number ‎PF002-M-AU; Included Components ‎Bambu Lab A1 mini; Customer Reviews (1,388) — https://www.amazon.co.jp/dp/B0CRYJBKQQ?th=1"
+          }
+        ],
+        "reason": "検証済みの商品掲載資料はA1 Mini本体、型番PF002-M-AU、レビュー1,388件を示す。人気・定番グループで小型機として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Item Model Number ‎PF002-A; Included Components ‎Bambu AMS lite, Bambu Lab A1 3D Printer; Customer Reviews (809) — https://www.amazon.co.jp/dp/B0D17V4SKM?th=1"
+          }
+        ],
+        "reason": "検証済みの商品掲載資料はA1本体とAMS liteを含むCombo、型番PF002-A、レビュー809件を示す。メーカーの現行販売ページにもA1 Comboの選択肢がある。過去のA1リコール資料もあるため、安全性は別途確認が必要。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "larger_build_area",
+            "quote": "Bambu Lab P2S Combo 3Dプリンター AMS2 pro付き CoreXY 多色造形 自動調整 造形サイズ256×256×256mm³ — https://www.amazon.co.jp/dp/B0FT818HCH"
+          }
+        ],
+        "reason": "商品名と検証済みの商品掲載資料はP2S Combo本体とAMS 2 Proを示し、提示された商品掲載名に造形サイズ256×256×256mm³とある。造形幅225mm以上のグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "larger_build_area",
+            "quote": "【Neptune 3 Pro Overview】 The 225*225*280mm³ printing size meets most users' needs. — https://www.amazon.co.jp/dp/B0928PRRRH?th=1"
+          }
+        ],
+        "reason": "検証済みの商品掲載資料はNeptune 3 Pro本体と225×225×280mm³の印刷サイズを明示し、造形幅225mm以上のグループに適合する。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "assembled_mini",
+            "quote": "Fully Assembled: High speed 3D printing with automatic bed leveling function, Tina2 Plus is an entry-level mini 3D printer. — https://www.amazon.co.jp/dp/B0FQ57M8M8?th=1"
+          }
+        ],
+        "reason": "検証済みの商品掲載資料はTINA2 Plusを小型の組み立て済み3Dプリンターとして明示する。TINA2Cとは異なるモデル名で識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "assembled_mini",
+            "quote": "Entina TINA2C Mini 3D Printer, Fully Assembled; Manufacturer reference DL-TINA2C-JP — https://www.amazon.co.jp/dp/B0GCKCPNGY?th=1"
+          }
+        ],
+        "reason": "検証済みの商品掲載資料はTINA2Cを小型の組み立て済み3Dプリンターとして明示する。TINA2 Plusと同一本体であることを示す積極的な資料はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件は掲載資料上、A1 mini、A1 Combo、P2S Combo、Neptune 3 Pro、TINA2 Plus、TINA2Cとして識別でき、各紹介グループに適合する。A1の資料には過去のリコールと現行品の改良済みケーブルの記載が併存するため、p2の個体について安全確認を省略できるという判定ではない。記事は未提出のため本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
