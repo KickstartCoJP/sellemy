@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "dc9bc97a52d08225c51a5d2a3b21fc59e9b852357238468364574980611b5d96",
+  "generated_at": "2026-12-27T05:22:23.042085+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2a757fb1554812662354d7f0e1ce6bdd452ee658c52870e94167b993cdc9c1db",
+  "member_binding_revision": 224,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "18d512718caa96a140c61fc9542a9c11143443e1df04bdafcced6e02ecf9a4b5",
+  "public_asset": {
+    "bytes": 150258,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2a757fb1554812662354d7f0e1ce6bdd452ee658c52870e94167b993cdc9c1db",
+    "public_sha256": "72a6620ebe12ceeee7cd98aa1e38327be15e8ea629751c6504d32400dd7f267d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T13-22-24-01a2b5bc-43ea-7572-9d70-adaf14bd0ffa.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 94,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T05:22:23.043448+00:00",
+  "summary": "自宅駐車場で、開いたボンネットの下のバッテリーとジャンプスターターの接続箇所を確認する場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2b5bc-43ea-7572-9d70-adaf14bd0ffa",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 129282,
+    "input_tokens": 133442,
+    "output_tokens": 743,
+    "reasoning_output_tokens": 22,
+    "total_tokens": 134185,
+    "uncached_input_tokens": 4160
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Practical Editorial Scene",
+  "visual_qa": {
+    "image_sha256": "2a757fb1554812662354d7f0e1ce6bdd452ee658c52870e94167b993cdc9c1db",
+    "model": "gpt-6-sol",
+    "reason": "車のバッテリーにジャンプスターターのクランプを接続する場面で、手や車体に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
