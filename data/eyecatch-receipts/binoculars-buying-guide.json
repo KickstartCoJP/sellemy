@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "2f9652d5a44b3f2155bd1eec04742207260d40c907b8b03fa98aac8062d089fc",
+  "generated_at": "2026-12-27T10:50:26.224778+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d39b94b0112d5b01c658bbae54952f1c7af37178c7a5dcc80b255283ddd4b79b",
+  "member_binding_revision": 227,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "584308bfb4748f482781b1b46ceb42ee933245519710b707f339bb556b73ef5c",
+  "public_asset": {
+    "bytes": 60396,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d39b94b0112d5b01c658bbae54952f1c7af37178c7a5dcc80b255283ddd4b79b",
+    "public_sha256": "59fa3d2960b3d9b26d3dac89829e18b9d2919e31f6062bf2c8226b2789bc0763",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T19-04-59-01a2b6f5-e951-7602-aa20-df7ea79f36e7.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 97,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T10:50:26.226887+00:00",
+  "summary": "双眼鏡のピントを調節する観客と舞台を一つの場面に描写。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b71e-b440-7d83-b3fa-5c7b50df7362",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 40709,
+    "input_tokens": 45221,
+    "output_tokens": 964,
+    "reasoning_output_tokens": 154,
+    "total_tokens": 46185,
+    "uncached_input_tokens": 4512
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "theater lifestyle scene",
+  "visual_qa": {
+    "image_sha256": "d39b94b0112d5b01c658bbae54952f1c7af37178c7a5dcc80b255283ddd4b79b",
+    "model": "gpt-6-sol",
+    "reason": "観劇中に双眼鏡を使う人物が写っており、明らかな手指や物体の破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
