@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "97d931cee516c1dc9a1225252e5dae87072076af05e64a9a5540cc19de0d3305",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21323,
+    "member_binding_revision": 4,
+    "output_tokens": 1197,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 236,
+    "reused_product_qa": true,
+    "session_id": "01a2b63c-1d7c-7152-975b-443bf8f79be8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "18c85c0c839cdf603b0b166c2fec11c11319766b8d9231940e0c03064572161b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載タイトルが「Amazonベーシック USB-C (オス) - USB-A (メス) 変換アダプターケーブル」と明示する。レビュー件数も提示されており「人気・定番」の紹介候補として成立する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載タイトルが「UGREEN USB Type C 変換アダプター」「2個セット」と示し、掲載本文はUSB-C機器でUSB-A周辺機器を使う用途を説明する。レビュー件数も提示されており「人気・定番」に適合する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cable_type",
+            "quote": "USBタイプC(オス)からUSBタイプA(メス)へ変換するアダプターです。全長:20㎝。"
+          }
+        ],
+        "reason": "掲載タイトルの変換方向は紛らわしいが、同じ商品の掲載本文は「USBタイプC(オス)からUSBタイプA(メス)へ変換するアダプターです。全長:20㎝」と明示する。ケーブル型のグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "cable_type",
+            "quote": "軽量でコンパクトなケーブル型デザインは、隣のポートを邪魔しません。"
+          }
+        ],
+        "reason": "掲載タイトルは「Type-C (オス) - USB-A (メス) 変換ケーブル」と示し、本文も「ケーブル型デザイン」と明示する。ケーブル型として紹介できる。速度、充電、安全性に関する宣伝文句の実性能は、この判定に用いていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjacent_ports",
+            "quote": "隣り合うUSB-Cポートにも干渉しづらい超コンパクト設計を実現しました。"
+          }
+        ],
+        "reason": "AnkerのUSB-C・USB-A変換アダプターと識別できる。掲載本文の「隣り合うUSB-Cポートにも干渉しづらい超コンパクト設計」が、割り当てられた形状の紹介切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "adjacent_ports",
+            "quote": "【干渉しにくいコネクタ設計】となり合うポートや、スマホケースなどに干渉しにくいコネクタ設計です。"
+          }
+        ],
+        "reason": "掲載タイトルはバッファローの型番「BSUAC321AD2BK/N」を示し、本文はType-A機器をType-C側につなぐ用途を説明する。「となり合うポートや、スマホケースなどに干渉しにくいコネクタ設計」が割り当てられた切り口に適合する。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもUSB-C側からUSB-A機器を使う変換アダプターとして識別でき、各紹介グループに適合する。異なる商品本体が同一であることを示す根拠はない。掲載情報は形状や用途を説明する根拠として十分だが、転送速度・安全性などの宣伝文句を実性能の証明とは扱わない。記事が未提出のため記事本文に関する判定は行っていない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
