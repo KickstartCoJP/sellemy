@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1e6796728952c1f93c116f9b3f1f4badbbc94e3eaa60e2644a03748772cd2314",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20013,
+    "member_binding_revision": 4,
+    "output_tokens": 1136,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 307,
+    "reused_product_qa": true,
+    "session_id": "01a2b8fa-87b4-7eb2-8c06-5a6a4c52843f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "c71c03f21a99edbb47d87f435dad9bf224bf36524d5a8dbccfa32a939280f6d4",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルは「Glocusentクリップライト」。取得済みの商品ページは5段階調光、3色温度、USB給電を記載しており、読書や机上で使うクリップライトとして紹介できる。評価4.4、レビュー2516件も提示されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルでオーム電機の型番「LTC-LC12U-WN」を識別できる。商品ページは昼白色、USB給電、クリップ式と記載しており、机上用ライトとして紹介できる。評価4.3、レビュー1934件も提示されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable",
+            "quote": "This clip-on desk light features a built-in 5000mAh high-capacity lithium battery and supports Type-C fast charging technology."
+          }
+        ],
+        "reason": "Govssingの充電式クリップライトとして識別できる。商品ページに「built-in 5000mAh high-capacity lithium battery」とあり、充電式グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rechargeable",
+            "quote": "This clip-on desk light features a built-in 6000mAh large-capacity lithium battery and a Type-C fast charging port."
+          }
+        ],
+        "reason": "Fevislightの充電式クリップライトとして識別できる。商品ページに「built-in 6000mAh large-capacity lithium battery」とあり、充電式グループに適合する。p3との同一本体を示す積極的な根拠は提示されていない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "e26_bulb",
+            "quote": "Bulb sold separately: Use E26 incandescent bulbs of 60W or less or LED bulbs of 10W or less"
+          }
+        ],
+        "reason": "ANZENSHIのE26クリップライトとして識別できる。商品ページに「Bulb sold separately」と「Bulb Base E26」があり、電球を別途選ぶグループに適合する。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "e26_bulb",
+            "quote": "it can be used as a reading light, task light, and more by simply attaching your preferred bulb"
+          }
+        ],
+        "reason": "共同照明の型番「GT-TD-BLACK」を掲載タイトルで識別できる。タイトルはE26、電球別売りと明記し、商品ページも「attaching your preferred bulb」と記載している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもクリップライトで、指定された各グループに適合する。掲載タイトルと取得済みの商品情報から個別に紹介でき、同一本体や色・数量違いと断定できる組み合わせはない。記事は未提出のため、本文に関する項目は判定しない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
