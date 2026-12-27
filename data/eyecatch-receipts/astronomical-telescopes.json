@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8240e6fd454d96d7a9cf934296e551917b033a2dc29ca39c672648da0db1804d",
+  "generated_at": "2026-12-27T22:36:20.047994+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ad708ea810aed1fe262e82f9b83fcae2865bd3ce5a1b8e3a71bbd154838aa92b",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "5dbedd7eefb5494d86c3abda7b01642f5d87226a87a2973882940696ea44dd21",
+  "public_asset": {
+    "bytes": 90832,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ad708ea810aed1fe262e82f9b83fcae2865bd3ce5a1b8e3a71bbd154838aa92b",
+    "public_sha256": "ceb33b1ff8b92b699dafe35c28fe6ade082a834fc9927bd3e7ddf046ceaa2551",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 93,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T22:36:20.049171+00:00",
+  "summary": "夕暮れのベランダで、三脚に据えた天体望遠鏡を調整しながら月を観察する場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 36201,
+    "input_tokens": 40234,
+    "output_tokens": 658,
+    "reasoning_output_tokens": 25,
+    "total_tokens": 40892,
+    "uncached_input_tokens": 4033
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "balcony observation scene",
+  "visual_qa": {
+    "image_sha256": "ad708ea810aed1fe262e82f9b83fcae2865bd3ce5a1b8e3a71bbd154838aa92b",
+    "model": "gpt-6-sol",
+    "reason": "ベランダで天体望遠鏡を使って夜空を見ており、手足や望遠鏡に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

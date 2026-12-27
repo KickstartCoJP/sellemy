@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8240e6fd454d96d7a9cf934296e551917b033a2dc29ca39c672648da0db1804d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19573,
+    "member_binding_revision": 4,
+    "output_tokens": 907,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 151,
+    "reused_product_qa": true,
+    "session_id": "01a2b99f-f017-7443-8943-7be91a5d03a7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5dbedd7eefb5494d86c3abda7b01642f5d87226a87a2973882940696ea44dd21",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「Model Name AstroMaster 70AZ Telescope」と「Optical System: Refracting (Achromat)」から、屈折式の天体望遠鏡と識別できる。Travel Scope 80およびStarSense Explorer LT 80AZとは商品系列・型番が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「Model Name Travel Scope 80 Portable Telescope with Smartphone Adapter」と「dedicated backpack」から、持ち運びを意識した天体望遠鏡として紹介できる。AstroMaster 70AZとは商品系列が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "app_assisted",
+            "quote": "The unique smartphone-linked app analyzes the starry sky in real time. The arrows on the screen guide you to the desired celestial object"
+          }
+        ],
+        "reason": "掲載情報の「StarSense Explorer LT 80AZ Astronomical Telescope」で商品を識別でき、スマートフォン連携アプリによる天体探しが指定グループに合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "app_assisted",
+            "quote": "The DWARFLAB app features an interactive star map"
+          }
+        ],
+        "reason": "掲載情報の「DWARF Mini Smart Telescope」で識別できるスマート望遠鏡。アプリ内の星図を使う用途が指定グループに合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "optical_design",
+            "quote": "High-Quality Optics & Maksutov-Cassegrain Design"
+          }
+        ],
+        "reason": "掲載情報の「SIGHTRON MAKSY60 NB1240010015」と光学方式の記載から識別できる天体望遠鏡。屈折式以外の方式を扱う指定グループに合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "optical_design",
+            "quote": "Objective Lens: Reflective, parabolic, multi-coated"
+          }
+        ],
+        "reason": "掲載情報の「Porta IIR130Sf 39954-3」で識別できる天体望遠鏡。反射式の記載が、屈折式以外の方式を扱う指定グループに合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも天体望遠鏡として識別でき、型番・商品系列と掲載情報から互いに異なる商品と判断できる。各商品は指定された紹介グループに適合し、個別に紹介できる。記事本文がないため、記事に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
