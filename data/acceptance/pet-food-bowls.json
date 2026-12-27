@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "b61c3f4b717dc869e0f9cf4b1dda903eba281d193a9ced9ec968e786d34d693d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20422,
+    "member_binding_revision": 4,
+    "output_tokens": 1318,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 330,
+    "reused_product_qa": true,
+    "session_id": "01a2b500-a8c2-7063-a5bb-a03643dc8e67",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6e4f967bdc29b375b6d1f16780dbfdb58e4c7d06a98d6334217c92953f962fa0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「ペット用ボウル ステンレス製 2点セット」と明記する。評価4.1、レビュー36649件の記録があり、定番商品を探すグループで紹介できる。出典：https://www.amazon.co.jp/dp/B01DOP5S9K",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報は「犬猫用スタンド付きセラミック食器」と明記する。評価4.3、レビュー11595件の記録があり、定番商品を探すグループで紹介できる。出典：https://www.amazon.co.jp/dp/B08ZYWSXCS",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "raised_cat_food_bowls",
+            "quote": "猫壱 ハッピーダイニング 脚付フードボウル レギュラー 猫柄 猫用 食器"
+          }
+        ],
+        "reason": "掲載情報から猫用の脚付フードボウルと識別できる。レギュラータイプとして個別に紹介できる。出典：https://www.amazon.co.jp/dp/B07N66Z5VM",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "raised_cat_food_bowls",
+            "quote": "猫壱 ハッピーダイニング 脚付にゃにゃめフードボウル ハイタイプ 猫柄 猫用 食器"
+          },
+          {
+            "axis_id": "raised_cat_food_bowls",
+            "quote": "角度付きで食べやすいタイプ。"
+          }
+        ],
+        "reason": "掲載情報は猫用の「角度付き」で「ハイタイプ」の脚付ボウルと示す。p3とは形状と高さが異なり、個別に紹介できる。出典：https://www.amazon.co.jp/dp/B09F9K9SHZ",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "raised_dog_feeding",
+            "quote": "猫壱 ハッピーダイニング 犬用 脚付フードボウル スモール 食器 電子レンジ&食器洗浄機対応"
+          }
+        ],
+        "reason": "掲載情報は犬用の脚付フードボウルのスモールサイズと明記する。高さがある犬用食器として紹介できる。出典：https://www.amazon.co.jp/dp/B09N71252Z",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "raised_dog_feeding",
+            "quote": "犬 食器台 4段高さ調節可能 食器 エサ台 餌入れ ご飯台お皿 中大型犬ステンレスボウル2個折り畳んで収納 洗いやすい ブラック"
+          }
+        ],
+        "reason": "掲載情報は犬用の高さ調節可能な食器台と付属ボウルを示す。単独の交換部品ではなく、犬向けの高さがある食器として紹介できる。健康効果を示す宣伝文句は推薦の根拠にしない。出典：https://www.amazon.co.jp/dp/B0D66K3DD5",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもペット用の給餌食器として識別でき、指定された紹介グループに適合する。p3とp4は同じシリーズだが、掲載情報はレギュラーの脚付ボウルと角度付きハイタイプという構造の違いを示しており、重複を示す根拠はない。各商品を個別に紹介できる情報がある。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
