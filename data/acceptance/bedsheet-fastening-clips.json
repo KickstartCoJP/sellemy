@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "238b045a66fa407f6b8431afca9a42b4ebe701be0d288b2520ca1748bb69ed26",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21066,
+    "member_binding_revision": 4,
+    "output_tokens": 1239,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 314,
+    "reused_product_qa": true,
+    "session_id": "01a2b6d0-0569-7f13-9b2f-2f38f2692358",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7fde1aa0a7338cb4bff9ab5f78061c7b31797e9e57bc8819b5671a75bbc3fb7c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "布団クリップ ズレ防止クリップ ベッドシーツクリップ 8本セット シーツ固定 調整でき 30〜129cm loyouve"
+          }
+        ],
+        "reason": "Loyouveのシーツ固定用クリップとして識別できる。掲載情報に「8本セット」「調整でき 30〜129cm」とあり、定番候補として具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ベッドシーツクリップ フラットシーツ 布団 クリップ シーツ ずれ防止"
+          }
+        ],
+        "reason": "Andexiのフラットシーツ用クリップとして識別できる。掲載情報に「4本セット」と長さ調整の記載があり、定番候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pin_type",
+            "quote": "布団クリップ シーツクリップ 8個セット 布団 ずれ防止 滑り止め ピン 可愛い きのこ型"
+          }
+        ],
+        "reason": "Umeloeoのピンを使うきのこ型固定具として識別できる。寝具向けの商品で、ピン式の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "pin_type",
+            "quote": "ピンを布団に通し、ピンをマッシュルームボタンの丸穴に差し込むだけで固定できます。"
+          }
+        ],
+        "reason": "Fifodの固定針を使うきのこ型固定具として識別できる。掲載情報にピンを通してボタンに差し込む方法があり、ピン式の切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "underside_clip",
+            "quote": "裏側から固定するので様々なマットレスやベッドにがっちり挟めるベッドシーツクリップでフラットシーツの固定やマットレスカバー、敷パッドのズレ防止に役立ちます。"
+          }
+        ],
+        "reason": "lewaulのベッドシーツクリップとして識別できる。裏側からシーツを挟む用途が明記され、担当する切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "underside_clip",
+            "quote": "本品はマットレスや敷布団の裏側（底面）の四隅に取り付けるシーツのズレ防止クリップです。1本につき3つのクリップが三角形に配置され"
+          }
+        ],
+        "reason": "fogmanの三角形に配置された3点クリップとして識別できる。掲載情報にマットレスや敷布団の裏側に取り付けるとあり、担当する切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも寝具を留める商品で、割り当てられた紹介切り口に合う。各商品の掲載情報から、本文で簡潔に紹介できる事実が得られる。p1とp5は構造が似ているが、同一商品と断定できる根拠はない。記事は未提出のため、記事本文に関する項目は判定していない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
