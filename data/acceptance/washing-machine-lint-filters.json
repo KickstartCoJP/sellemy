@@ -1,0 +1,105 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "429067274d3dc4eb751ee792a1d9a73cd3f2d5f365879d38f839a0b2fc8041d6",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19890,
+    "member_binding_revision": 4,
+    "output_tokens": 1304,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 361,
+    "reused_product_qa": true,
+    "session_id": "01a2b770-6191-7312-9407-08fa333877dc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9942dc05ffd94d7e63b88cd7b113389fdc65a6f7f9fd19ccde473ec6c41e4bac",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトルはELPAのハイアール用糸くずフィルターJW-RFG50ADHを識別している。評価4.5、レビュー2875件の候補情報があり、「人気・定番」の紹介対象として成立する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Customer Reviews\n4.2 4.2 out of 5 stars\n(1,516)"
+          }
+        ],
+        "reason": "掲載情報はMaenisumuのES-LP1・ES-LP2対応交換フィルターを示し、レビュー1516件も記載する。p5のES-LP3とは製品と世代の表記が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "panasonic_part_numbers",
+            "quote": "Compatible OEM part number is AXW22A-9MB0."
+          }
+        ],
+        "reason": "掲載情報はISTORAの型番IS-9MB、対応部品番号AXW22A-9MB0を明記している。p4とは対応部品番号と掲載型番が異なり、指定グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "panasonic_part_numbers",
+            "quote": "corresponding to the genuine part number 'AXW022AA5E00'"
+          }
+        ],
+        "reason": "掲載情報はISTORAの型番IS-5E00、対応部品番号AXW022AA5E00を示している。p3とは異なる部品番号から探せる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "genuine_labeled_parts",
+            "quote": "【純正品】シャープ 糸くずフィルター 抗菌・防カビ仕様 ES-LP3 (ES-LP1 / ES-LP2 後継品)"
+          }
+        ],
+        "reason": "掲載タイトルと商品情報はシャープES-LP3を識別し、タイトルに「純正品」の表記がある。抗菌・防カビの効能を推薦の根拠にする必要はない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "genuine_labeled_parts",
+            "quote": "エルパ (ELPA) 洗濯機用 糸くずフィルター (日立 純正/NET-T45H5) 洗濯機用フィルター/ごみ取りネット (NET-T45H5H)"
+          }
+        ],
+        "reason": "掲載タイトルはELPAの日立用NET-T45H5Hを識別し、「日立 純正」と表記している。対応部品番号も掲載されており、p1のハイアール用とは異なる交換対象として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも洗濯機用の交換糸くずフィルターで、掲載情報から異なる対応先または部品番号を識別できる。p2のES-LP1・ES-LP2対応品とp5の後継品ES-LP3も、同一品の色・数量違いとは示されていない。各商品は割り当てられた紹介グループに適合し、個別に紹介できる。純正品表記は掲載文言として扱い、製造元による純正品認定までは推定しない。記事本文は未提出のため、記事のみを対象とする項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
