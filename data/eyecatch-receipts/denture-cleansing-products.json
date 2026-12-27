@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cba62d1848950d0289f3123a6cc00f50e479cf118da787435e9614b751e0a201",
+  "generated_at": "2026-12-27T07:35:35.514222+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "8f4d2e022e1294507c0864eb69816d7a40f5fc0bdf5523ea8597d5535486532d",
+  "member_binding_revision": 224,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "49a25417a361924bcd300187dec26f9f71847f2a5d567ba1f5aa600140368915",
+  "public_asset": {
+    "bytes": 98400,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "8f4d2e022e1294507c0864eb69816d7a40f5fc0bdf5523ea8597d5535486532d",
+    "public_sha256": "1912d41a04d8382dc95a8a671d7f17887a7c295dd185ea5e5b485a1d484af8ce",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T13-22-24-01a2b5bc-43ea-7572-9d70-adaf14bd0ffa.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 23,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T07:35:35.515278+00:00",
+  "summary": "洗面台で、口から外した部分入れ歯を容器に入れて洗浄の準備をする一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b5bc-43ea-7572-9d70-adaf14bd0ffa",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 126039,
+    "input_tokens": 130285,
+    "output_tokens": 736,
+    "reasoning_output_tokens": 38,
+    "total_tokens": 131021,
+    "uncached_input_tokens": 4246
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "Bathroom Vanity Editorial",
+  "visual_qa": {
+    "image_sha256": "8f4d2e022e1294507c0864eb69816d7a40f5fc0bdf5523ea8597d5535486532d",
+    "model": "gpt-6-sol",
+    "reason": "手が洗浄錠を入れ歯の入った容器に入れており、明らかな形状や手指の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
