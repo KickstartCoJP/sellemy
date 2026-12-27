@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "a323cbd4192fe612c62d418c598f9b8041e68ac278aea14a9e7be999abeefb3e",
+  "generated_at": "2026-12-27T12:25:50.973451+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "cd95a9f1db3985a33790ffcfd0b4fbd2f159e93bb07430f7d433fde940c92579",
+  "member_binding_revision": 227,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7fca7d849ed796453a20474bfd6111cc1fa5949b39db7abe8fb21d1556286988",
+  "public_asset": {
+    "bytes": 138146,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "cd95a9f1db3985a33790ffcfd0b4fbd2f159e93bb07430f7d433fde940c92579",
+    "public_sha256": "dcdd393461d8d08306c3f91fc4fa6d06343840bed7331418e5a1ae8d17993483",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T19-49-32-01a2b71e-b440-7d83-b3fa-5c7b50df7362.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 99,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T12:25:50.975429+00:00",
+  "summary": "車の荷室でポータブル冷蔵庫に飲み物と食品を入れる場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b71e-b440-7d83-b3fa-5c7b50df7362",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 92336,
+    "input_tokens": 96577,
+    "output_tokens": 839,
+    "reasoning_output_tokens": 32,
+    "total_tokens": 97416,
+    "uncached_input_tokens": 4241
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "travel preparation editorial",
+  "visual_qa": {
+    "image_sha256": "cd95a9f1db3985a33790ffcfd0b4fbd2f159e93bb07430f7d433fde940c92579",
+    "model": "gpt-6-sol",
+    "reason": "車の荷室でポータブル冷蔵庫を使う場面が写っており、手足や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
