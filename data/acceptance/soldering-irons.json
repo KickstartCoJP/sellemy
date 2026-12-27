@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "a2f078e6770be509cf576e7c956d1c71eb1453e229122bfd50db7f0d754374b5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20125,
+    "member_binding_revision": 4,
+    "output_tokens": 1030,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 169,
+    "reused_product_qa": true,
+    "session_id": "01a2b789-85af-7432-9603-c200cb128e91",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "af9ae115faac5f36e4ed3790356656b4c2adf3fc92316bcd578773f7a7185ca0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メーカー資料の「BN-100 100W 545℃」と掲載商品の型番が一致する家庭用はんだこて。定番品を探す読者に、用途と型番を示して紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Cordless Soldering Iron with 4 Batteries」「MSD-40」とあり、電池式のはんだこてとして識別できる。p1のBN-100とは給電方式も型番も異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stand_and_supplies",
+            "quote": "HAKKO RED Electrical Appliance/Electrical Repair Soldering Iron 60W with Simple Iron Stand 503"
+          }
+        ],
+        "reason": "掲載情報の「60W with Simple Iron Stand 503」により、簡易こて台付きのはんだこてとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "stand_and_supplies",
+            "quote": "Taiyo Electric Sangyo (goot) Electronic Soldering Iron Set with Stable Large Stand, Soldering Iron, Solder Absorbing Wire, Solder, 40W BM-40S"
+          }
+        ],
+        "reason": "掲載情報の「Soldering Iron Set with Stable Large Stand」「40W BM-40S」により、こて台と作業用品を含むセットとして識別できる。p1のBN-100とは型番と出力が異なり、単なる包装違いを示す根拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "temperature_control",
+            "quote": "【Amazon.co.jp Exclusive】 HAKKO (白光) Dial Type Temperature Control Soldering Iron, Clear Type with Visible Circuit Board FX600A"
+          }
+        ],
+        "reason": "掲載情報の「Dial Type Temperature Control Soldering Iron」「FX600A」により、ダイヤル式の温度設定を切り口に紹介できる。p3のNo.503とは別型番・別機能の商品。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "temperature_control",
+            "quote": "YIHUA 928D-III Soldering Iron 110W High Power Digital Display Temperature Control (90°C ~ 480°C) with Switch Sleep Mode Durable Heat-resistant Holder Cleaning Wire Includes 3 Additional Tips PSE"
+          }
+        ],
+        "reason": "掲載情報の「928D-III Soldering Iron」「Digital Display Temperature Control」により、デジタル表示の温度設定を切り口に紹介できる。性能や安全性についての宣伝文句は実証済みの事実として扱わない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6商品はいずれもはんだこて本体を含み、型番・給電方式・構成からそれぞれ識別できる。各商品の割当先も掲載情報で説明でき、商品紹介に必要な事実がある。人気・定番は商品の優劣を示す軸ではない。記事は未提出のため、本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
