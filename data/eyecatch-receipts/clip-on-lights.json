@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "1e6796728952c1f93c116f9b3f1f4badbbc94e3eaa60e2644a03748772cd2314",
+  "generated_at": "2026-12-27T19:50:35.876977+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "b6307e7cfc8ba2104059944f61f0118dded5814eea319fb3742a3bfd05619a2c",
+  "member_binding_revision": 229,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c71c03f21a99edbb47d87f435dad9bf224bf36524d5a8dbccfa32a939280f6d4",
+  "public_asset": {
+    "bytes": 105632,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "b6307e7cfc8ba2104059944f61f0118dded5814eea319fb3742a3bfd05619a2c",
+    "public_sha256": "27b9793ede7153a598702df6e40fceffbc97f3208a3fa11acebf4ae917cd117f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 91.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T01-21-08-01a2b84e-4abe-79b0-bea4-c64e438af4fb.jsonl",
+      "used_percent": 9.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 91.0,
+    "roll": 52,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T19:50:35.878382+00:00",
+  "summary": "棚の縁に固定したクリップライトを読書面へ向ける一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2b84e-4abe-79b0-bea4-c64e438af4fb",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 133878,
+    "input_tokens": 140031,
+    "output_tokens": 911,
+    "reasoning_output_tokens": 10,
+    "total_tokens": 140942,
+    "uncached_input_tokens": 6153
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial bedside reading scene",
+  "visual_qa": {
+    "image_sha256": "b6307e7cfc8ba2104059944f61f0118dded5814eea319fb3742a3bfd05619a2c",
+    "model": "gpt-6-sol",
+    "reason": "棚に取り付けたクリップライトをベッド脇で使う場面が写っており、手やライトに明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
