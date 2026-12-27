@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b5b7ed3c6c64fe1d721689c43dca51880a0b1d76d1258a80fc73464d9cbce784",
+  "generated_at": "2026-12-27T10:05:49.021690+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ed8182d27350317531f64d820ad4c247b2ccb8c548f0897491d1e4f37815cbd3",
+  "member_binding_revision": 226,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "733d4d3154d844a88082dbbeb61c64c5f3b7251282ba3055fface27c7a9c8637",
+  "public_asset": {
+    "bytes": 129232,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ed8182d27350317531f64d820ad4c247b2ccb8c548f0897491d1e4f37815cbd3",
+    "public_sha256": "eca10a0d267e957bccf134c66f34bf6fce6bdd8f9570f886369840b425c3d0b9",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T17-04-06-01a2b687-4032-7fa2-b0f2-e83481e33992.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T10:05:49.024276+00:00",
+  "summary": "1536x1024 PNG showing a deep drain basket held over a kitchen sink drain while its opening is measured.",
+  "thread_id": "01a2b6f5-e951-7602-aa20-df7ea79f36e7",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 64074,
+    "input_tokens": 93502,
+    "output_tokens": 719,
+    "reasoning_output_tokens": 97,
+    "total_tokens": 94221,
+    "uncached_input_tokens": 29428
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in kitchen editorial",
+  "visual_qa": {
+    "image_sha256": "ed8182d27350317531f64d820ad4c247b2ccb8c548f0897491d1e4f37815cbd3",
+    "model": "gpt-6-sol",
+    "reason": "キッチンの排水口と深型ごみ受けを示しており、手や物体に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
