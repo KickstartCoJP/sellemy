@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ef16e85d75da90595367482a1c5451318adada1dd3ff993317b71ae4b2426f40",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23055,
+    "member_binding_revision": 4,
+    "output_tokens": 1111,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 220,
+    "reused_product_qa": true,
+    "session_id": "01a2b72a-b69d-7193-acfb-6af560e3b2ac",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "77efd25a14be157316a7f8fe362d9ac2f7e8d5e9c1ea53098dc25eb645db424c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "AC600 デュアルバンド Wi-Fi子機「Archer T2U nano」"
+          }
+        ],
+        "reason": "Amazon掲載タイトルはPC用の「Archer T2U Nano」をAC600のナノ型子機として識別する。TP-Linkのラインアップ資料も同型番をAC600子機として挙げている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "IEEE 802.11acは最大433Mbps、11nは最大200Mbpsの規格値に対応。"
+          }
+        ],
+        "reason": "Amazon掲載タイトルはPC用の超小型デュアルバンドUSB子機「TWA-001」を識別し、掲載本文は433Mbpsと200Mbpsの規格値を示す。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_ac1300",
+            "quote": "ハードウェアインターフェイス 802.11 ac/b/g/n, USB 2.0"
+          }
+        ],
+        "reason": "Amazon掲載タイトルはPC用「Archer T3U Nano/A」をAC1300子機として識別し、掲載本文はUSB 2.0と小型寸法を示す。T2U Nanoとは型番と記載された規格値が異なる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_ac1300",
+            "quote": "IEEE802.11ac 最大866Mbps ※実際のスループットはUSB 2.0規格の上限値(480Mbps)を超えることはありません。"
+          }
+        ],
+        "reason": "Amazon掲載タイトルはPC用「WI-U2-866DM/N」をUSB 2.0のコンパクトな子機として識別する。メーカー資料も最大866Mbpsの規格値とUSB 2.0の上限を示す。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb3",
+            "quote": "[USB3.0対応] USB2.0よりも10x高速なUSB3.0に対応"
+          }
+        ],
+        "reason": "Amazon掲載タイトルはPC用「Archer T3U」を識別し、掲載本文はUSB 3.0対応を明記する。メーカー比較資料ではT3UとT3U Nanoが別の本体として記載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb3",
+            "quote": "[特徴] USB3.0対応 867 + 400 Mbps規格値のWi-Fi子機"
+          }
+        ],
+        "reason": "Amazon掲載タイトルはPC用「Archer T3U Plus/A」を識別し、掲載本文はUSB 3.0対応とアンテナ搭載を示す。メーカー資料も「Archer T3U Plus」を独立した製品として挙げている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠審査。6商品はいずれもPC用USB無線LAN子機で、掲載タイトルと取得資料から異なる製品として識別できる。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる事実がある。未確定とされた組み合わせにも、重複を示す積極的な根拠はない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
