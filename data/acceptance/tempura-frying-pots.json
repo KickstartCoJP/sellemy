@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e260e2ffae75ce34b609afcb3c500ec354e59a97e757ded610d88df679946410",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21180,
+    "member_binding_revision": 4,
+    "output_tokens": 1062,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 279,
+    "reused_product_qa": true,
+    "session_id": "01a2b745-43a7-7ab0-9e34-78ec4ec5ef4b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9d1db418674b73f9164bc6519d7e7c49f070c794f90be74306fe65f65796d9ff",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "メーカー資料はTM-9090を「鉄製蓋付天ぷら鍋24cm」と特定し、温度計付きの掲載情報もある。24cmの蓋付き天ぷら鍋として紹介できる。p3とは型番とサイズが異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済み掲載情報は「両手 天ぷら鍋 20cm 温度計 付 日本製 DZ5847」と明記する。温度計付きの20cm鍋として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_batch",
+            "quote": "お弁当など少量の揚げ物調理に"
+          }
+        ],
+        "reason": "確認済み掲載情報はKR-8265を16cmの天ぷら鍋と特定し、「お弁当など少量の揚げ物調理に」と記載する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "small_batch",
+            "quote": "20cmのコンパクトサイズでお弁当のおかずや少量の揚げ物にぴったり"
+          }
+        ],
+        "reason": "確認済み掲載情報はSE-55を20cmの天ぷら鍋と特定し、少量調理向けと記載する。仕上がりなどの性能表現を使わずに紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rectangular",
+            "quote": "鍋(1個) ・内寸：幅16×奥行16深さ：7cm"
+          }
+        ],
+        "reason": "メーカー資料はA-78063を鍋2個、網皿、枠皿のセットと特定し、鍋の内寸を「幅16×奥行16」と記載する。角型の揚げ鍋として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "rectangular",
+            "quote": "富士ホーロー 天ぷら鍋 角型 琺瑯製 丸洗いできる温度計 スノコ網 バット付き ホワイト"
+          }
+        ],
+        "reason": "確認済み掲載情報は「天ぷら鍋 角型 琺瑯製」と明記し、温度計、スノコ網、バット付きと記載する。角型の天ぷら鍋として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも天ぷら鍋で、提示された型番・形状・サイズから別商品として識別できる。各商品は割り当てられた紹介切り口に合い、確認済みの情報だけで個別に紹介できる。記事本文は未提出。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
