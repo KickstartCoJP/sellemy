@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d6fef60d23515c96afd91ba9649f1e0698896c6a841dd36dcfc8d66ffbd574c9",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 24605,
+    "member_binding_revision": 4,
+    "output_tokens": 1283,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 286,
+    "reused_product_qa": true,
+    "session_id": "01a2b745-9c0b-7342-a1ae-4d8f0da5c627",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "727b117c662b952fcbbaed44c280be1d176c8d27dc207b50a66bdffa65cf9cef",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "視聴の際はモニター部にACアダプターの接続が必要です。"
+          }
+        ],
+        "reason": "掲載名がUN-19F10-Kの19V型ポータブルテレビと示す。レビュー908件・評価4.1が「人気・定番」の切り口を支える。メーカー仕様は視聴時にモニター部へのACアダプター接続が必要と明記する。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "内蔵電池持続時間 約3時間30分 ★1 内蔵電池充電時間 約4時間"
+          }
+        ],
+        "reason": "掲載名がUN-19FB10Hの19V型ポータブルテレビと示す。レビュー94件・評価4.1が「人気・定番」の切り口を支える。メーカー仕様に内蔵電池の記載があり、p1とは機能構成が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "home_antenna",
+            "quote": "アンテナ入力(UHF)、アンテナ入力(BS,CS)"
+          }
+        ],
+        "reason": "OT-3PT14AKの14型テレビ。メーカー仕様に地上波用とBS・CS用のアンテナ入力が明記され、自宅のアンテナ端子につなぐ切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "home_antenna",
+            "quote": "付属のMCX変換ケーブルを使用することで、ご自宅のテレビアンテナ端子に接続可能。"
+          }
+        ],
+        "reason": "掲載名がYogaesの7インチポータブルテレビと示す。掲載情報は付属ケーブルによる自宅のテレビアンテナ端子への接続を明記する。受信の安定性などの宣伝文句は性能の証拠として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hand_crank",
+            "quote": "Portable TV, Battery, USB Powered, Hand Crank Charging, 3-Way"
+          }
+        ],
+        "reason": "掲載名がALORIXの4.3インチ携帯テレビと示し、手回し充電への対応を明記する。具体的な駆動時間や充電性能は推薦の根拠に用いなくても、この切り口で紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hand_crank",
+            "quote": "USB給電・単3乾電池・手回し充電・電動ドリルによる充電の4WAY電源に対応。"
+          }
+        ],
+        "reason": "掲載名がALORIXの7インチ防災テレビと示し、手回し充電への対応を明記する。p5とは画面サイズと掲載された機能構成が異なる。電動ドリルによる充電方法を使用助言にする場合は、安全上の制限を伴う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもポータブルテレビとして識別でき、各紹介切り口に2商品ずつ適合する。p1とp2は型番が異なり、p1のメーカー仕様は視聴時のACアダプター接続、p2のメーカー仕様は内蔵電池を示す。p5とp6は掲載情報上、画面サイズと機能構成が異なる。色や販売形態だけによる重複を示す根拠はない。各商品の紹介に必要な事実は揃っている。記事未提出のため記事本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d6fef60d23515c96afd91ba9649f1e0698896c6a841dd36dcfc8d66ffbd574c9",
+  "generated_at": "2026-12-27T11:56:26.256833+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "34c808c4158b25aed1dfc9d3f8b6d66da2d2322598e3a58fce625d525eeb77c1",
+  "member_binding_revision": 227,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "727b117c662b952fcbbaed44c280be1d176c8d27dc207b50a66bdffa65cf9cef",
+  "public_asset": {
+    "bytes": 131232,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "34c808c4158b25aed1dfc9d3f8b6d66da2d2322598e3a58fce625d525eeb77c1",
+    "public_sha256": "e34978d9c6c5a451e70f1920c04ee5afca2480670379859b0be5910132c95433",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/27/rollout-2026-12-27T19-49-32-01a2b71e-b440-7d83-b3fa-5c7b50df7362.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 71,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T11:56:26.258658+00:00",
+  "summary": "家の中で小型テレビの置き場所と電源を確認する場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b71e-b440-7d83-b3fa-5c7b50df7362",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 79601,
+    "input_tokens": 83877,
+    "output_tokens": 836,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 84713,
+    "uncached_input_tokens": 4276
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home viewing editorial",
+  "visual_qa": {
+    "image_sha256": "34c808c4158b25aed1dfc9d3f8b6d66da2d2322598e3a58fce625d525eeb77c1",
+    "model": "gpt-6-sol",
+    "reason": "室内のテーブルにポータブルテレビを置く場面で、明らかな人体や物の形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
