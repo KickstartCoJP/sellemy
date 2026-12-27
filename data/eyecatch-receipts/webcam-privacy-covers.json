@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "6f4f53345ea14e1d878d58872725ca5d6c7913b3c8f2ec5ee1381226062d8f93",
+  "generated_at": "2026-12-27T21:41:09.457005+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "794cd0b4879a4eb2f32b1996365ac53dd941b935fec100347b35703cc5551d6e",
+  "member_binding_revision": 230,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a8e0efcb030264f904fd20c3e258bca5d0df5ceae3edeea84004a8dfa1a98354",
+  "public_asset": {
+    "bytes": 101140,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "794cd0b4879a4eb2f32b1996365ac53dd941b935fec100347b35703cc5551d6e",
+    "public_sha256": "a1367cfd66b81b321a69b22b557e065d5a23a077ad3ece237301bbfe3c5eb76e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T05-30-41-01a2b932-c308-70b3-9f92-6057ad1ac6f9.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 55,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-27T21:41:09.458131+00:00",
+  "summary": "開いたノートパソコンのWebカメラに、指でスライド式カバーを動かす場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2b932-c308-70b3-9f92-6057ad1ac6f9",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 148414,
+    "input_tokens": 154298,
+    "output_tokens": 647,
+    "reasoning_output_tokens": 17,
+    "total_tokens": 154945,
+    "uncached_input_tokens": 5884
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern desk editorial",
+  "visual_qa": {
+    "image_sha256": "794cd0b4879a4eb2f32b1996365ac53dd941b935fec100347b35703cc5551d6e",
+    "model": "gpt-6-sol",
+    "reason": "ノートパソコンのWebカメラカバーを指で操作しており、手や物体に明らかな視覚的欠陥はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
