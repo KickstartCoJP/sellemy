@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "20ae726f6457eeeab1e9bfe76ba518ecc60a49981856189e3adaed0ab792b528",
+  "generated_at": "2026-12-28T07:23:54.334225+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1d72bd5c5c5188d2480d758b0a6648078f057cb1835aff171725407d8639ae62",
+  "member_binding_revision": 232,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "f5e28337f2eca4b7ddb7199af8eb17ac72952c55c50539436ff8c07e3685fa3a",
+  "public_asset": {
+    "bytes": 137590,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1d72bd5c5c5188d2480d758b0a6648078f057cb1835aff171725407d8639ae62",
+    "public_sha256": "c1d263889baf8240c7d2755953acbf4f796c44f2180f797b952a777dc29c48be",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1799021066,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T16-20-05-01a2bb85-4b67-7c52-9cfd-00c22721ab83.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 60,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T07:23:54.335614+00:00",
+  "summary": "停車中の車内でナビ画面、スマホ接続、設置場所と電源を示す一場面。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2bb85-4b67-7c52-9cfd-00c22721ab83",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 63539,
+    "input_tokens": 69647,
+    "output_tokens": 810,
+    "reasoning_output_tokens": 21,
+    "total_tokens": 70457,
+    "uncached_input_tokens": 6108
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial car interior",
+  "visual_qa": {
+    "image_sha256": "1d72bd5c5c5188d2480d758b0a6648078f057cb1835aff171725407d8639ae62",
+    "model": "gpt-6-sol",
+    "reason": "車載ナビ画面とスマホ接続が写っており、明らかな形状や手足の異常は見えません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
