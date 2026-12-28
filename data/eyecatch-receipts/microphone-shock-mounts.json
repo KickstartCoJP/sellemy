@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8a3f0d29e3a93267d72cb8e30f5c6e8fec68aa7af163a12af9ebbaa14efaddfa",
+  "generated_at": "2026-12-28T03:34:38.723959+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "5fa4370e7a3c3fe4f8923ad092b523443304715507dd38c2552691dbc00b0c09",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b789e0d38e761e14292a9efbbce034a3468b67f1824333d36b1d5ad0fcc9b94f",
+  "public_asset": {
+    "bytes": 89298,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "5fa4370e7a3c3fe4f8923ad092b523443304715507dd38c2552691dbc00b0c09",
+    "public_sha256": "6dd1c6afc67fcdca610f0bb60662787aedbf05fb4ed8d0649c2e35bb54369eeb",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1799021066,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T03:34:38.725236+00:00",
+  "summary": "自宅の録音スペースで、マイクを支えるショックマウントとスタンドの接続部を確認する場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 108994,
+    "input_tokens": 113009,
+    "output_tokens": 661,
+    "reasoning_output_tokens": 16,
+    "total_tokens": 113670,
+    "uncached_input_tokens": 4015
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "recording equipment close-up",
+  "visual_qa": {
+    "image_sha256": "5fa4370e7a3c3fe4f8923ad092b523443304715507dd38c2552691dbc00b0c09",
+    "model": "gpt-6-sol",
+    "reason": "マイクのショックマウントと取り付けネジが見え、手指や機材に明らかな形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
