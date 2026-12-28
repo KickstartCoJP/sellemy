@@ -8,7 +8,11 @@ import requests
 
 
 class SourceTemporarilyUnavailable(RuntimeError):
-    pass
+    """Unavailable evidence; an ASIN identifies an item request, not a shared outage."""
+
+    def __init__(self, message, *, asin=None):
+        super().__init__(message)
+        self.asin = asin if re.fullmatch(r'[A-Z0-9]{10}', asin or '') else None
 
 
 class _ItemText(HTMLParser):
@@ -128,7 +132,7 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False, includ
     if direct is not None and not valid_url(direct['url']):
         if review_status and (direct['status_code'] in (403,408,429) or direct['status_code']>=500
                 or re.search(r'/ap/(?:signin|cvf)|captcha|validateCaptcha',str(direct['url']),re.I)):
-            raise SourceTemporarilyUnavailable('mandatory Amazon item redirected to unavailable source for '+asin)
+            raise SourceTemporarilyUnavailable('mandatory Amazon item redirected to unavailable source for '+asin, asin=asin)
         return None
     usable = bool(direct and direct['status_code'] == 200 and
                   re.search(r'(?<![A-Z0-9])' + re.escape(asin) + r'(?![A-Z0-9])', direct['text'], re.I) and
@@ -138,15 +142,15 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False, includ
             direct = _fetch_item_via_browser(url)
         except Exception as exc:
             if review_status:
-                raise SourceTemporarilyUnavailable('mandatory Amazon item browser unavailable for '+asin) from exc
+                raise SourceTemporarilyUnavailable('mandatory Amazon item browser unavailable for '+asin, asin=asin) from exc
             return None
     if not direct or direct['status_code'] != 200 or not valid_url(direct['url']):
         if review_status and (not direct or direct.get('status_code') in (403,408,429) or int(direct.get('status_code',0))>=500):
-            raise SourceTemporarilyUnavailable('mandatory Amazon review-status source unavailable for '+asin)
+            raise SourceTemporarilyUnavailable('mandatory Amazon review-status source unavailable for '+asin, asin=asin)
         return None
     body = direct['text']
     if review_status and not re.search(r'id=["\']productTitle["\']',body,re.I):
-        raise SourceTemporarilyUnavailable('mandatory Amazon item response incomplete for '+asin)
+        raise SourceTemporarilyUnavailable('mandatory Amazon item response incomplete for '+asin, asin=asin)
     if not re.search(r'(?<![A-Z0-9])' + re.escape(asin) + r'(?![A-Z0-9])', body, re.I):
         return None
     # Exclude page scripts and CSS from the attribution excerpt, retaining the real item fields.
