@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "f3346a967c97e0196c84a8ebdc6745d8cf0c75bef4e453049cf299dccd0f64b0",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20088,
+    "member_binding_revision": 4,
+    "output_tokens": 1080,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 263,
+    "reused_product_qa": true,
+    "session_id": "01a2ba78-8a40-7052-8600-60f6c9b76af0",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "0e86702402fa9a369ee64829e597804bea96d3e176cc5ef035f2fe5911c4d253",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料の「Yamazaki 5462 Under Desk Cable & Router Storage Rack」は、デスク下の配線収納用品として識別できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「Cable Tray Under Desk」とあり、保持クリップによる設置も記載されている。デスク下用トレーとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "screw_fixed",
+            "quote": "Sanwa Direct 200-CT002BK Cable Tray, Under Desk, Width 35.4 in (90 cm), Screw Fixing Type"
+          }
+        ],
+        "reason": "掲載資料の「Sanwa Direct 200-CT002BK」と「Screw Fixing Type」から、独立したネジ固定式トレーとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "screw_fixed",
+            "quote": "Accessories: Wood screws x 4, Cushions x 4 ・Tables that can be attached: Tables with a body size of approximately W63.5 x D12 cm or less, without interference from pillars or legs, and with a wooden or laminated board top that is at least approximately 2 cm thick on the underside"
+          }
+        ],
+        "reason": "掲載資料の「Yamazaki Under Desk Table Top Cable Rack, Long, Black, Tower」はデスク下用ラックを示し、付属の木ネジと取り付け可能な天板条件が記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clamp_fixed",
+            "quote": "【クランプ式＆両方向取り付け】机下 収納に最適な配線隠しケーブルトレー"
+          }
+        ],
+        "reason": "掲載資料はMozawaのデスク下用ケーブルトレーをクランプ式と明記している。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "clamp_fixed",
+            "quote": "Sanwa Direct 200-CT008BK Cable Tray, Under Desk, Width 23.6 in (60 cm), Clamp Fixing"
+          }
+        ],
+        "reason": "掲載資料の「Sanwa Direct 200-CT008BK」は、幅60cmのクランプ固定式デスク下トレーとして識別できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもデスク下の配線収納に適合する。山崎実業のp1とp4は、掲載情報上それぞれ「5462」と「天板ケーブルラック ロング」で、寸法と構造も異なる。サンワダイレクトのp3とp6は「200-CT002BK」のネジ固定式と「200-CT008BK」のクランプ式である。肯定的な重複証拠はなく、各商品を割り当てられた切り口で紹介できる。記事本文は未提出のため、記事固有の項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
