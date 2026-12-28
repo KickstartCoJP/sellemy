@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "aeac8c66bfe2e5f9e06948d493b66b5ab25ba95a007d0797bc29522a9916c13b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18201,
+    "member_binding_revision": 4,
+    "output_tokens": 995,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 209,
+    "reused_product_qa": true,
+    "session_id": "01a2bbd5-53e1-7cd1-bdde-31e7bcb05d32",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "5cff02e62a6e34dc299c25db767198fe852c3a60b6262cdcaa4e161ea6fa399a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Orly Nail Polish Thinner, 2.0 fl oz (60 ml), Thinner」と商品説明「This is a thinner to prevent polish from hardening」から、対象商品と用途を識別できる。人気・定番の切り口には、提示されたレビュー件数3210件が沿う。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「Seche Seche Restore (Thinner) 0.5 fl oz (14 ml)」と商品説明「A thinner that prevents nail polish from hardening.」から、対象商品と用途を識別できる。人気・定番の切り口には、提示されたレビュー件数1772件が沿う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "made_in_japan",
+            "quote": "Made in Japan"
+          }
+        ],
+        "reason": "掲載タイトル「Shiseido Enamel Thinner NA 15mL」から対象商品を識別でき、掲載情報に日本製と明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "made_in_japan",
+            "quote": "Made in Japan"
+          }
+        ],
+        "reason": "掲載タイトル「Nerpara Nail Polish Thinner, Polish Solvent, 1.7 fl oz (50 ml)」から対象商品を識別でき、掲載情報に日本製と明記されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "application_tools_included",
+            "quote": "Included Components Nail Polish Thinner, 0.3 fl oz (10 ml), 5 Stir Bulbs, 1 Straw See more"
+          }
+        ],
+        "reason": "掲載タイトル「BW Nail Polish Thinner」から対象商品を識別できる。掲載情報には液を加える際に使えるストローなどの付属品が記載されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "application_tools_included",
+            "quote": "付属のスポイトを使って、マニキュアの瓶に液を入れます。"
+          }
+        ],
+        "reason": "掲載タイトル「Dukart Enamel Thinner II」から対象商品を識別できる。メーカー資料には「付属のスポイトを使って、マニキュアの瓶に液を入れます」とあり、指定された切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6件はいずれも掲載タイトルでマニキュア用うすめ液と識別でき、異なるブランド・商品として示されている。重複を示す積極的な根拠はない。各商品は指定された紹介切り口に沿って簡潔に紹介できる。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
