@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "ecd36c3c7abae4ec719aa8f1dec4a69516b0f45405efef3c84695b16785f3292",
+  "generated_at": "2026-12-28T00:06:07.897862+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0346d81da0d9925dc7d6472a30b98a4327fa8db7f302b15e4b3a98f894255b19",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b076a201fcd4f38565a793b2e5fc41582ae57c8e9f026ce92496858a9d1e4a34",
+  "public_asset": {
+    "bytes": 125450,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0346d81da0d9925dc7d6472a30b98a4327fa8db7f302b15e4b3a98f894255b19",
+    "public_sha256": "fcc9c5f4f2b923bca8528b7dc5fd63097961f56e0a7c1db91100f6fc2bc0e16e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 89.0,
+      "resets_at": 1798929230,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 11.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 89.0,
+    "roll": 51,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T00:06:07.899260+00:00",
+  "summary": "洗面台で前腕にセルフタンニング剤を塗る場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 60379,
+    "input_tokens": 64411,
+    "output_tokens": 639,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 65050,
+    "uncached_input_tokens": 4032
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity skincare scene",
+  "visual_qa": {
+    "image_sha256": "0346d81da0d9925dc7d6472a30b98a4327fa8db7f302b15e4b3a98f894255b19",
+    "model": "gpt-6-sol",
+    "reason": "腕にローションを塗る場面で、手や腕に明らかな形状の異常はなく、記事の内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
