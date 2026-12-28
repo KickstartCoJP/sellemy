@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "168fe6e476d3a43856073aab7570b671fd6f24b9033aedb4b1c3c4c0a03c8380",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19753,
+    "member_binding_revision": 4,
+    "output_tokens": 1020,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 269,
+    "reused_product_qa": true,
+    "session_id": "01a2bb82-53bc-7513-87f4-fb8b6491ab3a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4391942e1e81b9c7f4a1e733d94707e643aeb53ed48d7426ee9a86b157f2b919",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Furinno Just Seriesの3段サイドテーブルとして識別できる。掲載情報は小型の3段構造を明示しており、定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "山善RYST5040Hの折りたたみ式ハイタイプとして識別できる。掲載情報に寸法と完成品であることが示され、p4とは構造も型番も異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shelf_storage",
+            "quote": "Divided into upper and lower sections without overcrowding, it provides ample space for storing items"
+          }
+        ],
+        "reason": "Embrace lifeの棚付きサイドテーブルとして識別できる。掲載情報に上段と下段の構造が明記されている。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "shelf_storage",
+            "quote": "Yamazen LSTB-3030 (OAK4/BK) Side Table, 2-Tier Mini Table, Shelf Rack"
+          }
+        ],
+        "reason": "山善LSTB-3030の2段サイドテーブルとして識別できる。掲載情報は棚と工具不要の組み立てを明記している。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "space_saving_shape",
+            "quote": "萩原(Hagihara) サイドテーブル 丸型 机 ナイトテーブル 【壁付けできる】 丸テーブル 天然木 ダークブラウン VT-7972DBR"
+          }
+        ],
+        "reason": "萩原VT-7972DBRの壁付けできる形のサイドテーブルとして識別できる。素材表記には食い違いがあるため、素材を推薦根拠には使わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "space_saving_shape",
+            "quote": "The slim depth design lets you make better use of your space."
+          }
+        ],
+        "reason": "アイリスオーヤマHST-180の奥行きが浅いサイドテーブルとして識別できる。掲載情報は省スペースの切り口に合う形状を示している。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもサイドテーブルで、提示された型番・構造・形状から別商品として識別できる。各商品は割り当てられた紹介切り口に適合し、掲載情報に基づく簡潔な紹介が可能。記事本文がないため、記事に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
