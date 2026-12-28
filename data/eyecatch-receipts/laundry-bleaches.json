@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d423e478a05e1f3d2a17be64fba3852a7c95aa826adcdef3d05e63ad8629390e",
+  "generated_at": "2026-12-28T07:12:42.903789+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "0b6bd6ed63ee8aeba7931c3de6f8a36e70400568a41f06b67540769a2791eaa8",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1e8dc7dfe6a5a8e2fd10317100b68930d626b437656974428dc0264b60c07bcf",
+  "public_asset": {
+    "bytes": 100178,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "0b6bd6ed63ee8aeba7931c3de6f8a36e70400568a41f06b67540769a2791eaa8",
+    "public_sha256": "a6ef52a3999ac624d3c4b68853a52b89283daebdc05b0353fe53fed9d83e4825",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 98.0,
+      "resets_at": 1799021067,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 2.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 98.0,
+    "roll": 37,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T07:12:42.904985+00:00",
+  "summary": "洗濯前に白い衣類のケアラベルを確認する場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 133399,
+    "input_tokens": 137539,
+    "output_tokens": 688,
+    "reasoning_output_tokens": 31,
+    "total_tokens": 138227,
+    "uncached_input_tokens": 4140
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home laundry inspection scene",
+  "visual_qa": {
+    "image_sha256": "0b6bd6ed63ee8aeba7931c3de6f8a36e70400568a41f06b67540769a2791eaa8",
+    "model": "gpt-6-sol",
+    "reason": "衣類の洗濯表示タグを確認している場面で、手や物の形に明らかな破綻は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "d423e478a05e1f3d2a17be64fba3852a7c95aa826adcdef3d05e63ad8629390e",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21739,
+    "member_binding_revision": 4,
+    "output_tokens": 1199,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 113,
+    "reused_product_qa": true,
+    "session_id": "01a28f5f-a68c-78f0-ba5c-9a8d57e75f4a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1e8dc7dfe6a5a8e2fd10317100b68930d626b437656974428dc0264b60c07bcf",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "オキシクリーン 1500g 粉末 つけ置き 無香料 界面活性剤不使用 マルチクリーナー 洗濯 掃除 シミ取り シミ抜き オキシ漬け 色柄物OK"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「オキシクリーン 1500g」「界面活性剤不使用」「洗濯」「シミ抜き」と明記する（https://www.amazon.co.jp/dp/B099MTRBD4）。衣類用の定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【EC専売品】オキシクリーン EX 2270g（アメリカ製）酸素系漂白剤 粉 大掃除"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「オキシクリーン EX 2270g」と識別し、衣類の洗濯への使用と界面活性剤入りを明記する（https://www.amazon.co.jp/dp/B01LY4151V）。p1とは成分構成が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "percarbonate_powder",
+            "quote": "全成分：過炭酸ナトリウム（酸素系）"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報に「全成分：過炭酸ナトリウム（酸素系）」とあり、粉末の衣類用漂白剤として識別できる（https://www.amazon.co.jp/dp/B07HFMH2F3）。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "percarbonate_powder",
+            "quote": "NICHIGA(ニチガ) 酸素系漂白剤 950g〈Oxygen bleach〉過炭酸ナトリウム 100％ 粉末"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「NICHIGA(ニチガ) 酸素系漂白剤 950g」「過炭酸ナトリウム 100％ 粉末」と明記し、衣類の漂白用途も示す（https://www.amazon.co.jp/dp/B002V8GWOW）。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "white_clothes",
+            "quote": "白物繊維用の塩素系漂白剤。"
+          }
+        ],
+        "reason": "メーカー公式情報は「ハイターE 5kg 業務用。白物繊維用の塩素系漂白剤」と明記する（https://pro.kao.com/jp/products/kps10/4901301021229/）。白い衣類向けとして紹介できる。使用時の保護メガネ、手袋、換気という安全情報もある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "white_clothes",
+            "quote": "オキシクリーン ホワイトリバイブ粉末タイプ 1360g。蛍光増白剤入り。淡色、生成りの素材には使用不可。"
+          }
+        ],
+        "reason": "メーカー公式情報は「オキシクリーン ホワイトリバイブ粉末タイプ 1360g」「蛍光増白剤入り」と明記する（https://www.oxicleanjapan.jp/oxiclean-white-revive-powder）。白い衣類向けとして識別でき、淡色・生成りには使用不可という制限も確認できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品はいずれも衣類用漂白剤として識別でき、指定された3つの紹介グループに各2商品が適合する。オキシクリーンの3商品も、通常品は界面活性剤不使用、EXは界面活性剤入り、ホワイトリバイブは蛍光増白剤入りの白い衣類向けとして区別できる。記事が未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
