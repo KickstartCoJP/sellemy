@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9f6be9cba04d2ab7d0662faa58183be9990d44d96d46fe9432122fb6457a6622",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20469,
+    "member_binding_revision": 4,
+    "output_tokens": 1044,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 157,
+    "reused_product_qa": true,
+    "session_id": "01a2ba58-7daa-7de2-a5bd-9fc9fcaf7262",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "d05d80303d0627f5d9ef5ab7106b3dbd7799c671aea086d2b1acd16ce9ff69e1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「タンスのゲン ダイニングチェア 2脚セット 天然木…布地…11719112 24AM」と取得済み商品情報から、布張り座面の木製ダイニングチェアとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載タイトル「不二貿易…ダイニングチェア…天然木 ファブリック…モルト 93004」と取得済み商品情報から識別できる。組立式のダイニングチェアとして紹介できる。寸法の記載には食い違いがあるため、正確な数値は未確認として扱う。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "with_armrests",
+            "quote": "タンスのゲン ダイニングチェア 【2脚セット】 肘付き クッション座面 エイジング加工 食卓椅子 ダイニング チェア 83200002(85118)"
+          }
+        ],
+        "reason": "掲載タイトルに「肘付き クッション座面」と型番「83200002(85118)」があり、肘付きチェアの切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "with_armrests",
+            "quote": "タンスのゲン お掃除ロボット対応 ダイニングチェア 【2脚セット】 肘付き ハーフアーム ハンギング レザー調 83200032(89541)"
+          }
+        ],
+        "reason": "掲載タイトルに「肘付き ハーフアーム ハンギング」と型番「83200032(89541)」がある。p3とは型番と記載された構造が異なり、肘付きチェアとして紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "windsor_style",
+            "quote": "Traditional British design Windsor chair・Rounded and gentle impression of Bow back"
+          }
+        ],
+        "reason": "掲載タイトルの型番「49600012(59126)」で識別でき、取得済み商品情報にウィンザーチェアと弓形の背もたれへの言及がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "windsor_style",
+            "quote": "ダイニングチェア Probasto ウィンザーチェア PP（強化ポリプロピレン） おしゃれ 北欧家具 椅子 いす リビングチェア ブルー【2脚セット】"
+          }
+        ],
+        "reason": "掲載タイトルが「Probasto ウィンザーチェア PP（強化ポリプロピレン）」と明示する。p5とはブランドと記載素材が異なるダイニングチェアとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれもダイニングチェアで、掲載タイトルと取得済み資料から個別に識別できる。肘付きとウィンザー形状の各組は紹介切り口に合い、人気・定番の組も一般的な椅子として紹介できる。異なる型番や構造を示す情報があり、同一商品との積極的な証拠はない。記事未提出のため本文に関する項目は未評価。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
