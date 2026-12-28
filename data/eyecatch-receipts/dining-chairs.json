@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "9f6be9cba04d2ab7d0662faa58183be9990d44d96d46fe9432122fb6457a6622",
+  "generated_at": "2026-12-28T02:10:42.859483+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "f4d91ee736643ee564a8f4fa4dd6509181be9098ab23c3652b6b4b3a7361f247",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d05d80303d0627f5d9ef5ab7106b3dbd7799c671aea086d2b1acd16ce9ff69e1",
+  "public_asset": {
+    "bytes": 153580,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "f4d91ee736643ee564a8f4fa4dd6509181be9098ab23c3652b6b4b3a7361f247",
+    "public_sha256": "7120d51df373c84932a7735ac9142689ca21f111555191d0e921bcefb9c9eb68",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1799021066,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 13,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T02:10:42.860730+00:00",
+  "summary": "食卓から椅子を引く場面で、座面や背もたれと周囲の空間を見せる構図。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 84683,
+    "input_tokens": 88760,
+    "output_tokens": 669,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 89429,
+    "uncached_input_tokens": 4077
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in dining scene",
+  "visual_qa": {
+    "image_sha256": "f4d91ee736643ee564a8f4fa4dd6509181be9098ab23c3652b6b4b3a7361f247",
+    "model": "gpt-6-sol",
+    "reason": "ダイニングチェアが食卓に自然に配置され、見えている手足や家具の形に明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
