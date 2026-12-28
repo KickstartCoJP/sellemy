@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "f3346a967c97e0196c84a8ebdc6745d8cf0c75bef4e453049cf299dccd0f64b0",
+  "generated_at": "2026-12-28T02:59:37.752390+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d7ca7b11e6ed61281906620a9a2b9e48e0f05b8c6a6a364565bb31978d6307a9",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0e86702402fa9a369ee64829e597804bea96d3e176cc5ef035f2fe5911c4d253",
+  "public_asset": {
+    "bytes": 120188,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d7ca7b11e6ed61281906620a9a2b9e48e0f05b8c6a6a364565bb31978d6307a9",
+    "public_sha256": "c0a81c4cf286012328c1515187083c126b14f19b4f6d0e46452624df82b48001",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1799021066,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 47,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T02:59:37.754363+00:00",
+  "summary": "デスク下のトレーへケーブルを収める場面。取り付け位置と机脚まわりの空間が分かる構図。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 100838,
+    "input_tokens": 104905,
+    "output_tokens": 681,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 105586,
+    "uncached_input_tokens": 4067
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "under-desk workspace scene",
+  "visual_qa": {
+    "image_sha256": "d7ca7b11e6ed61281906620a9a2b9e48e0f05b8c6a6a364565bb31978d6307a9",
+    "model": "gpt-6-sol",
+    "reason": "デスク下にケーブル収納トレーが設置され、手や物の形状に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
