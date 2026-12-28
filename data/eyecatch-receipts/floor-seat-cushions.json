@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "80b328324afffd8496eeb691fa6a840a6b87375e237eb166d7bcb7f102e20541",
+  "generated_at": "2026-12-28T06:20:39.800715+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "80ccdb70cf34d0a2ff7d45e49177238a2a598b2ec0698408d04045bfac9aa83c",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "04a7ad1e4746d145eb06fcd30e74a00245c448ac282cb0ac298066afbc743826",
+  "public_asset": {
+    "bytes": 188890,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "80ccdb70cf34d0a2ff7d45e49177238a2a598b2ec0698408d04045bfac9aa83c",
+    "public_sha256": "544b12344dd427a2ed8acfe020c64985da090f6f23f714ec479504457abb926c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1799021066,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 25,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T06:20:39.801923+00:00",
+  "summary": "低いテーブルのそばに座布団を置く場面。設置面積と厚みが分かる構図。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 60200,
+    "input_tokens": 121164,
+    "output_tokens": 673,
+    "reasoning_output_tokens": 24,
+    "total_tokens": 121837,
+    "uncached_input_tokens": 60964
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "floor seating scene",
+  "visual_qa": {
+    "image_sha256": "80ccdb70cf34d0a2ff7d45e49177238a2a598b2ec0698408d04045bfac9aa83c",
+    "model": "gpt-6-sol",
+    "reason": "座布団が床に置かれており、見えている手足や家具に明らかな形状の異常はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

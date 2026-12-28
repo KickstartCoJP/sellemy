@@ -1,0 +1,114 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "80b328324afffd8496eeb691fa6a840a6b87375e237eb166d7bcb7f102e20541",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20177,
+    "member_binding_revision": 4,
+    "output_tokens": 1260,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 198,
+    "reused_product_qa": true,
+    "session_id": "01a2bb3f-8d8d-7911-8437-3fc6825605a9",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "04a7ad1e4746d145eb06fcd30e74a00245c448ac282cb0ac298066afbc743826",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Baibu Home Zabuton Cushion, Thick, 2.8 inches (7 cm), Corduroy Fabric, Futon, Plain, Floor Cushion"
+          }
+        ],
+        "reason": "座布団として適合する。掲載資料は40×40×7cm、コーデュロイ生地、ポリプロピレンの中材を明記しており、同ブランドの他候補とは構造が異なる。出典：https://www.amazon.co.jp/dp/B09L4H7HZ4?th=1",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "[Dual-Layer Structure] A combination of 1.2\" memory foam and 3.5\" high-resilience foam"
+          }
+        ],
+        "reason": "43×43×12cmの座布団で、低反発材と高反発材の2層構造として紹介できる。p1とは中材・構造、p3とは寸法・層構造が異なる。出典：https://www.amazon.co.jp/dp/B0CDPH1WXN?th=1",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "larger_sizes",
+            "quote": "Size: Approx. Width 50 cm x Depth 50 cm x Thickness 10 cm."
+          }
+        ],
+        "reason": "50×50cmのフロアクッションで、大きめサイズのグループに適合する。掲載資料は3層構造も示しており、他候補との識別に使える。出典：https://www.amazon.co.jp/dp/B0F1CHQTRD?th=1",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "larger_sizes",
+            "quote": "【Comfortable Size】: Width approx. 17.7 inches x Depth approx. 16.5 inches"
+          },
+          {
+            "axis_id": "larger_sizes",
+            "quote": "the ergonomic design follows the contours of your feet"
+          }
+        ],
+        "reason": "45×42cmの大きめの椅子用クッションとしてグループに適合する。脚に沿う形状の記載があり、角形の他候補と識別できる。出典：https://www.amazon.co.jp/dp/B0DWSFKVJX?th=1",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "chair_use",
+            "quote": "Chair Cushion, Cushion, Double Layer, 16.5 x 16.6 inches (42 x 42 cm), Brown, Square"
+          }
+        ],
+        "reason": "42×42×7cmの角形の椅子用座布団で、椅子用グループに適合する。p2とは寸法・厚みが異なり、p4とは形状の記載が異なる。出典：https://www.amazon.co.jp/dp/B0CW9PHLY5?th=1",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "chair_use",
+            "quote": "Merry Night Cushion Memory Foam Seat Cushion \"Mochitron\" Blue Approximately 40×40 cm Chair Pad Square Urethane Living Chair Use Cushion Home Office Desk Work Drive MTR1003-73"
+          }
+        ],
+        "reason": "メリーナイト「もちとろん」MTR1003-73として識別できる約40×40cmの椅子用シートクッション。椅子用グループに適合し、Baibu Homeの各候補とはブランド・商品系列が異なる。出典：https://www.amazon.co.jp/dp/B0B79LG54D?th=1",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも座布団・シートクッションで、割り当てられた紹介グループに適合する。掲載資料には、素材・構造・寸法・形状・ブランドなど、各商品を紹介するための事実がある。色や販売単位だけが異なる同一商品の組み合わせを示す積極的な根拠はない。記事本文がないため、記事に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
