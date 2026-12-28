@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8a3f0d29e3a93267d72cb8e30f5c6e8fec68aa7af163a12af9ebbaa14efaddfa",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 19264,
+    "member_binding_revision": 4,
+    "output_tokens": 1060,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 260,
+    "reused_product_qa": true,
+    "session_id": "01a2baac-6d31-7673-973f-213ba98d35b7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b789e0d38e761e14292a9efbbce034a3468b67f1824333d36b1d5ad0fcc9b94f",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Movo SMM5-Bとして識別できるマイク・ポータブルレコーダー用ショックマウント。掲載情報に対応機器と1/4インチ取り付けネジが示されており、用途を具体的に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Boseenのマイク用ショックマウントとして識別できる。掲載情報に対応するマイク径47～53mmが示されており、径を基にした紹介ができる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "at_model_compatibility",
+            "quote": "対象機種：AT2020、AT2020USB+、AT2035、AT2050、AT2040、AT2040USB"
+          }
+        ],
+        "reason": "AT8458aとして識別できる。掲載情報にAT20系を含む対象機種が明記され、担当する対応機種の切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "at_model_compatibility",
+            "quote": "Audio-Technica AT8449a Shock Mount Condenser Microphone for 40 Series Compatible Models: AT4040, AT4050, AT4050ST"
+          }
+        ],
+        "reason": "AT8449aとして識別できる。掲載情報に40シリーズの対象機種が明記され、p3とは型番と対象機種が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mounting_conditions",
+            "quote": "Compatible Microphone: Fits microphone diameters 48mm-52mm"
+          }
+        ],
+        "reason": "AOROのマイク用ショックマウントとして識別できる。掲載情報に対応するマイク径が示され、取り付け条件の切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mounting_conditions",
+            "quote": "Package Includes: 1 x Black Metal Spider Shock Mount, 1 x 3/8\" to 5/8\" Metal Screw Adapter, 5 x Bottom Metal Screws of Different Sizes"
+          }
+        ],
+        "reason": "Geekria for Creatorsのマイク用ショックマウントとして識別できる。掲載情報に対象マイクと付属する3/8インチから5/8インチへのネジアダプターが示され、取り付け条件の切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもショックマウントで、掲載情報から商品として識別でき、割り当てられた紹介切り口に沿って個別に紹介できる。p3とp4は同じブランドだが型番と対象機種が異なり、同一商品とする根拠はない。記事本文がないため、文章に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
