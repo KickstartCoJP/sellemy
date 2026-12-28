@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4c658d8149bd197c1ddae7e609be13f30e6f80927aed96abbcff8ddbd90d0d14",
+  "generated_at": "2026-12-28T08:47:03.301636+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d909cfb7a069244eec8c61fbd436c517193c74ddbed86662024ac960bc9cdb52",
+  "member_binding_revision": 232,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "607a99649403f43eb4a2da09146b80413cbf57bc1e6cd080f0b21b5c5dcb65ee",
+  "public_asset": {
+    "bytes": 168406,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d909cfb7a069244eec8c61fbd436c517193c74ddbed86662024ac960bc9cdb52",
+    "public_sha256": "efd669366f7fbcfe053f469c4612c460d37d5d864c09d67f146166f2f9e59732",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1799021066,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T16-20-05-01a2bb85-4b67-7c52-9cfd-00c22721ab83.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 18,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T08:47:03.302813+00:00",
+  "summary": "机上で開いたペンケースから筆記具を選ぶ場面。収納量、見やすさ、持ち歩く大きさが伝わる。PNG形式と1536×1024の寸法を確認済み。",
+  "thread_id": "01a2bb85-4b67-7c52-9cfd-00c22721ab83",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 100471,
+    "input_tokens": 106633,
+    "output_tokens": 823,
+    "reasoning_output_tokens": 6,
+    "total_tokens": 107456,
+    "uncached_input_tokens": 6162
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial desk scene",
+  "visual_qa": {
+    "image_sha256": "d909cfb7a069244eec8c61fbd436c517193c74ddbed86662024ac960bc9cdb52",
+    "model": "gpt-6-sol",
+    "reason": "ペンケースからペンを取り出す場面が記事の内容に合っており、手指や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
