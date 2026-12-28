@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4206c0e0f5f6c227dd4ae4ea4d4433622b21e5feb4681d93dc33261bf85b3045",
+  "generated_at": "2026-12-28T01:40:02.899866+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1b9e3136210f9b54922841b407ba491d96c279c1fa60d21830f91fa2d4999951",
+  "member_binding_revision": 231,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "0b7ae253a503e606aa6f13fc9d66b4ee7a73ddbe08fd62e1f47547c849112ab6",
+  "public_asset": {
+    "bytes": 163714,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1b9e3136210f9b54922841b407ba491d96c279c1fa60d21830f91fa2d4999951",
+    "public_sha256": "fbe48644b351501288425cbe08efd9b119fa3887f7d6dbc212ad01b903e52c8c",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1799021066,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/28/rollout-2026-12-28T07-04-06-01a2b988-48eb-71e1-baac-26c4b2a6c492.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 86,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2026-12-28T01:40:02.901050+00:00",
+  "summary": "家庭のキッチンでピザカッターを使う場面。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2b988-48eb-71e1-baac-26c4b2a6c492",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 76546,
+    "input_tokens": 80625,
+    "output_tokens": 645,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 81270,
+    "uncached_input_tokens": 4079
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home kitchen action scene",
+  "visual_qa": {
+    "image_sha256": "1b9e3136210f9b54922841b407ba491d96c279c1fa60d21830f91fa2d4999951",
+    "model": "gpt-6-sol",
+    "reason": "ピザカッターでピザを切る場面が明瞭で、手指や道具に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
