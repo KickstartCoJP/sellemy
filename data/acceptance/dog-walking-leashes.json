@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2eb267846983532400825c4784bbf91115c7f09c6cf9b97c4a81f45e90cf2509",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20660,
+    "member_binding_revision": 4,
+    "output_tokens": 927,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 141,
+    "reused_product_qa": true,
+    "session_id": "01a2b9f4-79e1-74e1-b296-327f1eebdbe8",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "fd6ec2de55aa1a6c214b3d671301ddac4168887a7658191f0d72e31237e3cafc",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "SUSWIMの犬用リード。掲載情報に「スポンジ取っ手」「夜光材質」とあり、定番の散歩用リードとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Dog Gardenの犬用リード。掲載情報に「Non-Slip Leash for Medium to Large Dogs」「Fully Washable」とあり、日常の散歩に使うリードとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scene_features",
+            "quote": "Dog Lead, Glowing LED, 4.9 ft (1.5 m), Type-C Rechargeable"
+          }
+        ],
+        "reason": "SazuikのLED付き犬用リード。掲載タイトルに「Glowing LED」「Type-C Rechargeable」とあり、夜間の散歩という切り口に合う。視認距離や安全性の実証までは示されていない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "scene_features",
+            "quote": "Adjustable Length from 110 to 180 cm"
+          }
+        ],
+        "reason": "BaoChengの長さ調節式犬用リード。掲載情報に「Adjustable Length from 110 to 180 cm」とあり、長さ調節という切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_dogs",
+            "quote": "【製品仕様】主縄*1+副縄*2。メインロープの長さは約85cm、補助ロープの長さは約95cmです。"
+          }
+        ],
+        "reason": "benkyueの2匹用リード。掲載情報に「主縄*1+副縄*2」「2匹の犬を同時に散歩させることができます」とあり、2匹を一緒に散歩させる切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "two_dogs",
+            "quote": "PetBonuns 2 Leash, Tangle-free Dual Leash for Walking Two Dogs"
+          }
+        ],
+        "reason": "PetBonusの2匹用リード。掲載タイトルに「Dual Leash for Walking Two Dogs」とあり、2匹を一緒に散歩させる切り口に合う。p5とは掲載ブランドと記載された構成が異なり、同一商品の証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも犬の散歩用リードとして識別でき、割り当てられた3つの紹介切り口に各2商品が適合する。明白な重複や対象外の商品はなく、各商品を個別に紹介できる事実がある。記事本文は未提出のため、記事固有の判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
