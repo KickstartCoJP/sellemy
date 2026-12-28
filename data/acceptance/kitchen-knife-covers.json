@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3c3edec3b8459f6032c5d11fc2c57997838fff82b45357b1d828beda54d26376",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18681,
+    "member_binding_revision": 4,
+    "output_tokens": 1325,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 431,
+    "reused_product_qa": true,
+    "session_id": "01a2bb70-3cc0-72e1-8ec9-23df6d81c341",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "52297a9c7a5224584c7477beb05f84653cc81f3f2438c980be90dedb19542762",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの掲載文に「ZWILLING 30499-503」と三徳包丁・シェフナイフ向け14～20cmの刃用カバーとある。定番候補として個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの掲載文に「Captain Stag Safety Knife Sheath」とあり、対応する包丁の種類と刃の寸法も示されている。包丁カバーとして紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_blade",
+            "quote": "VICTORINOX(ビクトリノックス) Knife Case, 10.2 inches (26 cm), Blade Protection"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「VICTORINOX…Knife Case, 10.2 inches (26 cm)」とあり、長めの刃に合うカバーという切り口に適する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "long_blade",
+            "quote": "ZWILLING 30499-504 Twin Knife Blade Guard, For Chef's Knife, 8.3 - 10.2 inches (21 - 26 cm), Knife Cover, Knife Case, Sheath"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「ZWILLING 30499-504」とシェフナイフ向け21～26cmの刃用カバーとある。p1とは対応する刃の長さが異なり、長めの刃の選択肢になる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "outdoor_storage",
+            "quote": "P&C Knife Case, Knife Cover, Knife Case, Knife Cover, Sheath, Knife Storage, Portable, Outdoor (2-piece set (Knife + Petty))"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「Portable, Outdoor」と包丁用・ペティナイフ用の2点セットとある。屋外への持ち出しを想定したカバーとして紹介できる。掲載文には複数サイズの記述が混在するため、この組み合わせの具体的な対応寸法は断定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "outdoor_storage",
+            "quote": "Nagao Knife Case Outdoor Camping Santoku Nakiri Gyuto Deba Blade Length Up to 7.3 inches (185mm) Made in Japan"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「Nagao Knife Case Outdoor Camping」と刃渡り185mmまでの包丁用である旨が示され、屋外への持ち出しを想定したカバーとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6点はいずれも包丁用カバーとして識別でき、指定された紹介グループに収まる。p1とp4は同じZWILLING系列だが、掲載タイトルで型番と対応刃渡りがそれぞれ30499-503・14～20cm、30499-504・21～26cmと区別され、異なる長さの包丁を選ぶ際に意味のある選択肢となる。記事本文は未提出のため、記事固有の判定項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
