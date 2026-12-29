@@ -189,3 +189,18 @@ def test_direct_captcha_redirect_uses_existing_manual_browser_boundary():
             ps.fetch_amazon_item_source("B012345678", "Fixture", review_status=True)
     assert raised.value.asin is None
     browser.assert_called_once_with(A)
+
+@pytest.mark.parametrize("html,expected", [
+    ('<span id="acrCustomerReviewText" aria-label="7,370 Your Review">(7,370)</span>', 7370),
+    ('<span id="acrCustomerReviewText" aria-label="9 Your Review">(7,370)</span>', None),
+    ('<span id="acrCustomerReviewText">(7,370)</span>', None),
+    ('<span id="sellerRating" aria-label="7,370 Your Review">(7,370)</span>', None),
+    ('<span id="acrCustomerReviewText" aria-label="0 Your Review">(0)</span>', None),
+])
+def test_exact_live_item_compact_rating_count_never_infers_seller_or_zero(html, expected):
+    title = "Fixture example exact product ABC123"
+    body = f'<div id="productTitle">{title}</div><div id="feature-bullets">B012345678 exact item</div>' + html
+    with patch.object(ps.requests, "get", return_value=Mock(status_code=200,url=A,text=body)):
+        source = ps.fetch_amazon_item_source("B012345678", title, review_status=True)
+    assert source["verified"] is True
+    assert source.get("observed_review_count") == expected

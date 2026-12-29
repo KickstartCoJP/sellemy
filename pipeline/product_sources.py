@@ -249,6 +249,14 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False, includ
         count_match = re.search(r'([0-9][0-9,]*)\s*(?:個の(?:グローバル)?評価|件の(?:グローバル)?評価|件のレーティング|ratings?)', count_text, re.I)
         if count_match:
             result['observed_review_count'] = int(count_match.group(1).replace(',', ''))
+        # Current English Amazon item UI renders its exact product review
+        # node as "(7,370)" with aria-label="7,370 Your Review". Do not
+        # infer a count from unrelated seller ratings or generic text.
+        elif count_node is not None and (compact := re.fullmatch(r'\(([1-9][0-9,]*)\)', count_text)):
+            label = re.fullmatch(r'([1-9][0-9,]*)\s+(?:Your Review|ratings?)',
+                                 count_node.get('aria-label', ''), re.I)
+            if label and label.group(1).replace(',', '') == compact.group(1).replace(',', ''):
+                result['observed_review_count'] = int(compact.group(1).replace(',', ''))
         elif re.search(r'評価はまだありません|評価がまだありません|まだ評価されていません|no (?:customer )?ratings|0\s*個の(?:グローバル)?評価',review_text,re.I):
             result['observed_review_count'] = 0
         # A positive star score contradicts a zero-rating observation.
