@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2026-12-28 16:02 JST オーナー指示：商品単体の取得失敗で別企画を止める問題を修正",
+  "instruction": "通常記事の商品ページ取得失敗を商品・案件単位に隔離し、別企画は通常の枠・商品確認・独立QA・承認経路を継続する。共有供給元障害の場合は既存の待機を維持する。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1261"
+  ],
+  "allowed_paths": [
+    "pipeline/growth_recovery.py",
+    "pipeline/product_sources.py",
+    "tests/test_item_source_isolation_20261228.py",
+    "change-contracts/bu002-coo-item-source-isolation-20261228.json"
+  ],
+  "preserved_rules": [
+    "レビュー件数を含む必須根拠の取得基準と6商品、独立QA、COO承認、CEO本番反映は変更しない。",
+    "当該商品・記事の欠損根拠をゼロ、商品NG、候補不足として扱わず、元の候補・入場枠・チェックポイントを保持し、通常再試行を維持する。",
+    "別のASINかつ別案件の重なる失敗、明示的な検索・提供元障害の待機は維持。旧形式の確実な単品取得エラーも追加移行なしに扱う。",
+    "旧稿復旧・記事データ・商品リンク・枠数・設定・公開処理を変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_item_source_isolation_20261228.py"
+  ]
+}

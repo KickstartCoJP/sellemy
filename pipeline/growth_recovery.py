@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import hashlib
 import os
+import re
 import shutil
 import sys
 import tempfile
@@ -344,12 +345,51 @@ def provider_unavailable(reason: object) -> bool:
     ))
 
 
-def defer_provider(slug: str, *, role: str, reason: str) -> dict:
+def _legacy_amazon_item_asin(reason: object) -> str | None:
+    # The live state before this change has no scope field. Recognize only
+    # the exact prior item-source messages, not arbitrary ASIN mentions.
+    match = re.fullmatch(
+        r'(?:SourceTemporarilyUnavailable: )?mandatory Amazon '
+        r'(?:item redirected to unavailable source|item browser unavailable|'
+        r'review-status source unavailable|item response incomplete) for ([A-Z0-9]{10})',
+        str(reason))
+    return match.group(1) if match else None
+
+
+def _item_retry_asin(row: dict) -> str | None:
+    retry = row.get('provider_retry') or {}
+    if (row.get('source') != 'runtime' or row.get('published_commit')
+            or retry.get('role') != 'product' or not retry.get('failed_at')):
+        return None
+    if retry.get('scope') == 'item':
+        asin = retry.get('asin')
+        return asin if isinstance(asin, str) and re.fullmatch(r'[A-Z0-9]{10}', asin) else None
+    if retry.get('scope') is None:
+        return _legacy_amazon_item_asin(row.get('last_failure_reason'))
+    return None
+
+
+def _source_error_asin(error: BaseException) -> str | None:
+    from product_sources import SourceTemporarilyUnavailable
+    seen = set()
+    while error is not None and id(error) not in seen:
+        seen.add(id(error))
+        if isinstance(error, SourceTemporarilyUnavailable):
+            return error.asin or _legacy_amazon_item_asin(error)
+        error = error.__cause__
+    return None
+
+
+def defer_provider(slug: str, *, role: str, reason: str, item_asin: str | None = None) -> dict:
     state = load_job(slug)
     if state.get('status') != 'ACTIVE':
         raise ValueError('provider interruption cannot reopen terminal job')
     now = utcnow()
     state['provider_retry'] = {'role': role, 'failed_at': _iso(now)}
+    if role == 'product' and state.get('source') == 'runtime' and not state.get('published_commit'):
+        asin = item_asin or _legacy_amazon_item_asin(reason)
+        if isinstance(asin, str) and re.fullmatch(r'[A-Z0-9]{10}', asin):
+            state['provider_retry'].update(scope='item', asin=asin)
     state['next_retry_at'] = _iso(now + PROVIDER_RETRY_DELAY)
     state['last_failure_class'] = 'runtime_infrastructure'
     state['last_failure_code'] = 'PROVIDER_TEMPORARILY_UNAVAILABLE'
@@ -358,7 +398,9 @@ def defer_provider(slug: str, *, role: str, reason: str) -> dict:
     retries[role] = int(retries.get(role) or 0) + 1
     state['runtime_retries'] = retries
     saved=_save_state(state,event='PROVIDER_RETRY_DEFERRED',detail={
-        'role':role,'next_retry_at':state['next_retry_at'],'reason':reason[:500]})
+        'role':role,'next_retry_at':state['next_retry_at'],'reason':reason[:500],
+        'scope':state['provider_retry'].get('scope','role'),
+        'asin':state['provider_retry'].get('asin')})
     record_execution(slug=slug,role=role,event_type='runtime_retry',stage=role,
                      failure_class='runtime_infrastructure')
     return saved
@@ -501,7 +543,8 @@ def handle_role_failure(operation, slug, error, *, before=None, process_interrup
                     }:
                         return {'recorded':True,'stage':state.get('current_stage')}
     role=_failure_role(operation,state,error)
-    updated=defer_provider(slug,role=role,reason=f'{type(error).__name__}: {error}')
+    item_asin = _source_error_asin(error) if role == 'product' else None
+    updated=defer_provider(slug,role=role,reason=f'{type(error).__name__}: {error}',item_asin=item_asin)
     return {'role':role,'next_retry_at':updated['next_retry_at']}
 
 
@@ -679,16 +722,36 @@ def _retry_role(row: dict) -> str | None:
 def provider_wait_deadlines(rows: list[dict], *, now: datetime | None = None) -> dict[str, datetime]:
     current = now or utcnow()
     waiting = {}
+    item_failures = []
     for row in rows:
         if row.get('status') != 'ACTIVE' or not row.get('provider_retry') or _completed_writer_handoff(row):
             continue
         try:
             due = datetime.fromisoformat(row['next_retry_at'])
+            role = row['provider_retry']['role']
+            asin = _item_retry_asin(row)
+            if asin:
+                # The job's own next_retry_at still gates retries. A single
+                # failed ASIN (including repetitions across jobs) is not
+                # evidence that the Product role cannot serve other topics.
+                failed_at = datetime.fromisoformat(row['provider_retry']['failed_at'])
+                if failed_at <= current and due > current-PROVIDER_RETRY_DELAY:
+                    item_failures.append((row['slug'], asin, failed_at, due))
+                continue
             if due > current:
-                role = row['provider_retry']['role']
                 waiting[role] = max(waiting.get(role, due), due)
         except (ValueError, TypeError, KeyError):
             continue
+    # Corroborate shared item-source interruption only from separate jobs
+    # and different ASINs with overlapping failure windows. Retain the
+    # ordinary role backoff for explicit provider/search/infrastructure faults.
+    for idx, (slug, asin, failed, due) in enumerate(item_failures):
+        for other_slug, other_asin, other_failed, other_due in item_failures[idx+1:]:
+            if (slug != other_slug and asin != other_asin
+                    and abs(failed-other_failed) < PROVIDER_RETRY_DELAY):
+                deadline = max(due, other_due)
+                if deadline > current:
+                    waiting['product'] = max(waiting.get('product', deadline), deadline)
     if EXECUTION_EVENTS_PATH.is_file():
         # Only unbound events carry this marker; ordinary job retries already
         # have their authoritative next_retry_at in state.json.
@@ -713,13 +776,25 @@ def provider_wait_roles(rows: list[dict], *, now: datetime | None = None) -> set
 
 def defer_if_provider_waiting(slug: str, role: str) -> bool:
     """A later stage in the same tick must respect an existing role cooldown."""
-    due = provider_wait_deadlines(all_jobs()).get(role)
-    if due is None:
-        return False
     state = load_job(slug)
     if state.get('status') != 'ACTIVE':
         return False
+    current = utcnow()
     retry = state.get('provider_retry') or {}
+    local_item = _item_retry_asin(state) if role == 'product' else None
+    if local_item:
+        try:
+            if datetime.fromisoformat(state['next_retry_at']) > current:
+                return True
+        except (KeyError, TypeError, ValueError):
+            pass
+    due = provider_wait_deadlines(all_jobs(), now=current).get(role)
+    if due is None:
+        return False
+    if local_item:
+        # Do not replace a real item failure with a borrowed role-wide
+        # cooldown; that would erase its identity or prolong correlation.
+        return True
     if retry.get('role') == role and state.get('next_retry_at') == _iso(due):
         return True
     state['provider_retry'] = {'role': role, 'failed_at': retry.get('failed_at')}
