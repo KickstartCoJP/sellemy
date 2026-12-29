@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "9090d7eb48433a69bee62e5b9109986d6becbf1528cae17a720efe3eaf615523",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18832,
+    "member_binding_revision": 4,
+    "output_tokens": 1003,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 334,
+    "reused_product_qa": true,
+    "session_id": "01a2c116-b4ea-7ce0-ba65-640aa2ea26d7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f881c04658756b4567474b525122dc2faa86aedee8902fb2f0ce559e9a59737e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料の「Yamako 84781 Tea Bottle, Small」と本体・蓋・中蓋の素材記載から、茶筒として個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料に「デュールロイヤル ブルー 150g 保存容器」「中蓋付」とあり、茶筒として個別に紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "appearance_material",
+            "quote": "Kyoto Katsugu Japanese Paper-Covered Tea Canister Tea Container Made in Japan (Light Brown with Pale Shippo Pattern)"
+          }
+        ],
+        "reason": "掲載資料の「Japanese Paper-Covered Tea Canister」から、和紙張りの外装を切り口に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "appearance_material",
+            "quote": "Material: (Body) Tin, (Inner Lid) Polyethylene"
+          }
+        ],
+        "reason": "掲載資料の茶筒という商品名と本体・中蓋の素材記載から、素材を切り口に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tea_preparation",
+            "quote": "Convenient design with built-in sieve: The built-in sieve allows you to directly sieve matcha"
+          }
+        ],
+        "reason": "掲載資料に抹茶用の保存容器と内蔵のふるいが明記されており、茶を取り出して使う場面に沿って紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "tea_preparation",
+            "quote": "Easy Measuring with Spoon: Comes with a dedicated spoon, so you can easily scoop up tea leaves and adjust the amount."
+          }
+        ],
+        "reason": "掲載資料に茶葉用の保存容器と付属のスプーンが明記されており、茶葉をすくって使う場面に沿って紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも茶葉・抹茶の保存容器として識別でき、担当する紹介切り口にも合う。商品本体の重複を示す根拠はない。記事未提出のため、本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
