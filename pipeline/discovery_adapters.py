@@ -100,10 +100,10 @@ def _amazon_search_browser(url, limit):
  """Use isolated visible Chrome in the VM; never use a host desktop session."""
  import subprocess
  guest_script=str(Path(__file__).with_name('vm_amazon_search.py'))
- argv=['/opt/homebrew/bin/colima','ssh','--','xvfb-run','-a',
+ argv=['/opt/homebrew/bin/colima','ssh','--',
        '/home/kickstart.guest/.ai-role-playwright/bin/python',guest_script,url,str(limit)]
  try:
-  result=subprocess.run(argv,capture_output=True,text=True,timeout=45,check=False)
+  result=subprocess.run(argv,capture_output=True,text=True,timeout=65,check=False)
  except (OSError,subprocess.TimeoutExpired) as exc:
   raise AmazonSearchUnavailable(f'Amazon VM Chrome unavailable: {type(exc).__name__}') from exc
  if result.returncode:
