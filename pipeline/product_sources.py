@@ -94,12 +94,18 @@ def _fetch_item_via_browser(url):
     import json
     import subprocess
     from pathlib import Path
+    from vm_amazon_session import MANUAL_EXIT, RESTRICTED_EXIT, MANUAL_MESSAGE, RESTRICTED_MESSAGE
     script = str(Path(__file__).with_name('vm_amazon_item.py'))
-    argv = ['/opt/homebrew/bin/colima', 'ssh', '--', 'xvfb-run', '-a',
+    argv = ['/opt/homebrew/bin/colima', 'ssh', '--',
             '/home/kickstart.guest/.ai-role-playwright/bin/python', script, url]
     with _ITEM_BROWSER_LIMIT:
         try:
-            result = subprocess.run(argv, capture_output=True, text=True, timeout=40)
+            result = subprocess.run(argv, capture_output=True, text=True, timeout=65)
+            if result.returncode == MANUAL_EXIT:
+                raise SourceTemporarilyUnavailable(MANUAL_MESSAGE)
+            if result.returncode == RESTRICTED_EXIT:
+                asin = url.rsplit('/', 1)[-1]
+                raise SourceTemporarilyUnavailable(RESTRICTED_MESSAGE + ' for ' + asin, asin=asin)
             if result.returncode:
                 return None
             receipt = json.loads(result.stdout)
@@ -130,16 +136,34 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False, includ
         r'^https://www\.amazon\.co\.jp/(?:dp|gp/product)/' + re.escape(asin) + r'(?:[/?#]|$)',
         str(value or ''), re.I))
     if direct is not None and not valid_url(direct['url']):
-        if review_status and (direct['status_code'] in (403,408,429) or direct['status_code']>=500
-                or re.search(r'/ap/(?:signin|cvf)|captcha|validateCaptcha',str(direct['url']),re.I)):
-            raise SourceTemporarilyUnavailable('mandatory Amazon item redirected to unavailable source for '+asin, asin=asin)
-        return None
+        from urllib.parse import urlsplit
+        from vm_amazon_session import is_medical_url, RESTRICTED_MESSAGE
+        if is_medical_url(direct['url']):
+            if review_status:
+                raise SourceTemporarilyUnavailable(RESTRICTED_MESSAGE + ' for ' + asin, asin=asin)
+            return None
+        redirected = urlsplit(direct['url'])
+        # A normal 200 CAPTCHA redirect can be inspected by the same dedicated
+        # visible browser, where any remaining challenge must wait for an operator.
+        if (direct['status_code'] == 200 and redirected.scheme == 'https'
+                and redirected.netloc == 'www.amazon.co.jp'
+                and 'validatecaptcha' in redirected.path.lower()):
+            direct = None
+        else:
+            if review_status and (direct['status_code'] in (403,408,429) or direct['status_code']>=500
+                    or re.search(r'/ap/(?:signin|cvf)|captcha|validateCaptcha',str(direct['url']),re.I)):
+                raise SourceTemporarilyUnavailable('mandatory Amazon item redirected to unavailable source for '+asin, asin=asin)
+            return None
     usable = bool(direct and direct['status_code'] == 200 and
                   re.search(r'(?<![A-Z0-9])' + re.escape(asin) + r'(?![A-Z0-9])', direct['text'], re.I) and
                   re.search(r'id=["\']productTitle["\']', direct['text'], re.I))
     if not usable:
         try:
             direct = _fetch_item_via_browser(url)
+        except SourceTemporarilyUnavailable:
+            if review_status:
+                raise
+            return None
         except Exception as exc:
             if review_status:
                 raise SourceTemporarilyUnavailable('mandatory Amazon item browser unavailable for '+asin, asin=asin) from exc

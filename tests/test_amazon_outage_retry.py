@@ -13,7 +13,8 @@ def test_visible_chrome_uses_isolated_vm_display():
     with patch('subprocess.run', return_value=Mock(returncode=0, stdout=__import__('json').dumps(rows), stderr='')) as run:
         assert _amazon_search_browser('https://www.amazon.co.jp/s?k=test', 1) == rows
     argv = run.call_args.args[0]
-    assert argv[:5] == ['/opt/homebrew/bin/colima', 'ssh', '--', 'xvfb-run', '-a']
+    assert argv[:3] == ['/opt/homebrew/bin/colima', 'ssh', '--']
+    assert 'xvfb-run' not in argv  # dedicated session starts its own visible display once
     assert '/home/kickstart.guest/.ai-role-playwright/bin/python' in argv
     assert 'Google Chrome.app' not in ' '.join(argv)
 

@@ -1,0 +1,30 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2026-12-30 02:36 JST「一回CAPTCHA手動でやればいいんじゃねーの？」、02:40 JST「必要ですじゃねーよやれよ」",
+  "instruction": "Sellemy商品取得・検索に使う隔離Chromeの通常ブラウザセッションを維持し、明示的な手動認証が行われた場合だけ同一セッションを再利用できるよう修正する。認証画面は手動操作待ちで保持し、自動送信・再読込・別識別子での回避はしない。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1532"
+  ],
+  "allowed_paths": [
+    "pipeline/vm_amazon_session.py",
+    "pipeline/vm_amazon_item.py",
+    "pipeline/vm_amazon_search.py",
+    "pipeline/product_sources.py",
+    "pipeline/discovery_adapters.py",
+    "tests/test_amazon_outage_retry.py",
+    "tests/test_amazon_vm_session_20261230.py",
+    "change-contracts/bu002-coo-amazon-browser-session-20261230.json"
+  ],
+  "preserved_rules": [
+    "既存の独立Chrome・VM分離、Amazonの通常アクセス制限、手動認証を尊重し、自動CAPTCHA解答・資格の偽装・Cookieの転用・プロファイルの使い回し（他BU）・外部公開ポートを禁止。専用ゲスト内ループバックのみ。",
+    "商品レビュー件数の実証・商品同一性、6商品・独立QA・COO承認・CEO本番反映、既存提供元障害時の待機、既存単品取得失敗の隔離を維持。認証中は同タブを保持し、失敗を0件/候補なしとして扱わない。",
+    "医療従事者限定画面・資格確認は操作せず、明確な個別商品制限として扱う。購入可否を一般QAに追加しない。",
+    "記事データ・公開手順・他BU・アカウント・設定・枠数に変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_amazon_vm_session_20261230.py",
+    "tests/test_amazon_outage_retry.py"
+  ]
+}
