@@ -1,0 +1,31 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "unified:BU002-PDC-COLLISION-SCOPE-20261230-CORRECTED / COO-SELLEMY-PDC-CORRECTED-SCOPE-APPROVED-20261230-001",
+  "instruction": "第1段階：承認済み範囲に限定した通常刊行内のpdc HSK台帳整理。台帳整理は訂正原稿3ファイルの正確なSHA一致前は無作用。対象1ASIN/slugのみの再投入防止は原稿変更後も維持。訂正記事は別の独立QA・正式CEOレビューを経る。旧PR #1263・旧承認流用なし。",
+  "implementer": "sellemy-ops direct",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1263",
+    "COO-SELLEMY-PDC-RECALL-SCOPE-SOURCE-20261224-001",
+    "https://github.com/KickstartCoJP/sellemy/pull/1325",
+    "https://www.p-dc.com/file/common/images/pdc_info_20261221.pdf"
+  ],
+  "allowed_paths": [
+    "pipeline/publish_payload.py",
+    "pipeline/pdc_hsk_catalog_reconciliation.py",
+    "tests/test_pdc_hsk_catalog_reconciliation_20261230.py",
+    "change-contracts/bu002-pdc-hsk-catalog-runtime-20261230.json"
+  ],
+  "preserved_rules": [
+    "対象1ASIN/slugのみ。旧原稿では台帳整理無作用。新確定SHA3点を刊行前に固定し、当該刊行単位に限定。他5品15リンク保持。対象ASIN/slugの再投入は原稿変更にかかわらず拒否。",
+    "他参照保持、対象以外の行保持、冪等、既存DBトランザクション内、通常JSONと静的一覧再生成経路を維持。",
+    "本番コード・QA基準・公開枠変更は未承認で行わない。共有DB・JSON・一覧静的差分なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_pdc_hsk_catalog_reconciliation_20261230.py"
+  ],
+  "scope_review_id": "unified:BU002-PDC-COLLISION-SCOPE-20261230-CORRECTED",
+  "approved_article_sha256": "449edeb229bac4a1a10a18d72d9bdf5c46cc51896ce905ab00778c3f87b8502b",
+  "approved_payload_sha256": "41a63ea6096303c44513adcf943442c1561f3b3e517821159cd2a135d1de4db8",
+  "approved_evidence_sha256": "463c2ffac857f27a3093e346dca57866a0622adfb9dda4eef85af77735997708"
+}

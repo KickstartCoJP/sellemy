@@ -163,7 +163,7 @@ def _ensure_product_schema(connection: sqlite3.Connection) -> None:
     )''')
 
 
-def _upsert_products(payload: dict, evidence: dict) -> list[str]:
+def _upsert_products(payload: dict, evidence: dict, *, pdc_reconcile: bool = False) -> list[str]:
     now = datetime.now(timezone.utc).isoformat()
     payload_by_ref = {p['ref']: p for p in payload['products']}
     canonical_ids = []
@@ -193,6 +193,8 @@ def _upsert_products(payload: dict, evidence: dict) -> list[str]:
             connection.execute('''INSERT INTO product_articles(product_id,article_slug,category,article_title,linked_at) VALUES(?,?,?,?,?) ON CONFLICT(product_id,article_slug) DO UPDATE SET category=excluded.category,article_title=excluded.article_title,linked_at=excluded.linked_at''', (product_id, evidence['slug'], evidence['category'], payload['h1'], now))
             product['product_id'] = product_id
             canonical_ids.append(product_id)
+        from pdc_hsk_catalog_reconciliation import reconcile_db
+        reconcile_db(connection, activated=pdc_reconcile)
         connection.commit()
     return canonical_ids
 
@@ -266,7 +268,8 @@ def _reconcile_published_catalog(rows: list[dict], slugs: list[str], load_job) -
     return rows, {'updated_articles': reconciled, 'skipped': skipped}
 
 
-def _sync_products_json(payload: dict, evidence: dict, *, legacy_repair: bool = False, load_recovery_job=None) -> dict:
+def _sync_products_json(payload: dict, evidence: dict, *, legacy_repair: bool = False, load_recovery_job=None, pdc_reconcile: bool = False) -> dict:
+    from pdc_hsk_catalog_reconciliation import reconcile_json
     rows = json.loads(PRODUCTS_JSON.read_text(encoding='utf-8'))
     desired = _catalog_product_entries(payload, evidence)
     if legacy_repair:
@@ -277,6 +280,7 @@ def _sync_products_json(payload: dict, evidence: dict, *, legacy_repair: bool = 
         if load_recovery_job is not None:
             scope = json.loads((ROOT / 'config/legacy-catalog-repair-20261205.json').read_text(encoding='utf-8'))
             fresh, backfill = _reconcile_published_catalog(fresh, scope['slugs'], load_recovery_job)
+        fresh = reconcile_json(fresh, activated=pdc_reconcile)
         if fresh != rows:
             PRODUCTS_JSON.write_text(json.dumps(fresh, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         return {'reconciled_article': slug, 'replaced_rows': len(previous), 'total': len(fresh), 'backfill': backfill}
@@ -295,6 +299,7 @@ def _sync_products_json(payload: dict, evidence: dict, *, legacy_repair: bool = 
             index[entry['asin']] = len(rows)
             rows.append(entry)
             added += 1
+    rows = reconcile_json(rows, activated=pdc_reconcile)
     PRODUCTS_JSON.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return {'added': added, 'updated': updated, 'identity_backfilled': backfilled, 'total': len(rows)}
 
@@ -400,6 +405,9 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
     if job.get('current_stage') != 'PUBLISH_PENDING':
         raise RuntimeError('article is not pending publication')
     publication_review(slug, payload=payload, evidence=evidence)
+    from pdc_hsk_catalog_reconciliation import active as pdc_active, guard_incoming
+    guard_incoming(evidence)
+    pdc_reconcile = pdc_active(ROOT)
     from cover_webp import cover_display_url, cover_path
     eyecatch_path = ROOT / cover_path(slug)
     _require_article_eyecatch(eyecatch_path)
@@ -412,9 +420,9 @@ def run(slug: str, *, apply: bool, allow_existing: bool, controlled: bool = Fals
     article_path = ROOT / 'article' / evidence['category'] / f'{slug}.html'
     article_path.write_text(rendered + '\n', encoding='utf-8')
     result['articles_json'] = article_metadata
-    result['canonical_product_ids'] = _upsert_products(payload, evidence)
+    result['canonical_product_ids'] = _upsert_products(payload, evidence, pdc_reconcile=pdc_reconcile)
     result['products_json'] = _sync_products_json(payload, evidence, legacy_repair=job.get('source') == 'legacy_repair',
-                                                   load_recovery_job=load_job)
+                                                   load_recovery_job=load_job, pdc_reconcile=pdc_reconcile)
     result['top'] = _update_top()
     result['static_catalogs'] = sync_static_catalogs()
     result['sitemap'] = _update_sitemap(evidence, updated_at=article_metadata['metadata']['updated_at'])
