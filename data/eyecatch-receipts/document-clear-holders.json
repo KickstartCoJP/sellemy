@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5d628f176b7578a308350166d79b942d8ee56d80617be63d11f8fbf6729e2072",
+  "generated_at": "2027-01-01T20:47:40.606112+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7b62bcc3f7fde77e6879f397b77f67e5f163b2debd7f6e8743139877db916156",
+  "member_binding_revision": 234,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ba7e83c2616ece42a24b35eb19672276ebdf1176a7b689603a652e2e05724005",
+  "public_asset": {
+    "bytes": 114778,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7b62bcc3f7fde77e6879f397b77f67e5f163b2debd7f6e8743139877db916156",
+    "public_sha256": "f49da693f8d1be27c7ffff5e5d8cbdfab635843284bb94260ed75fc710b9de88",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 97.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T04-04-09-01a2d2a3-55c1-76e2-97a2-c06ba255ae67.jsonl",
+      "used_percent": 3.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 97.0,
+    "roll": 53,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T20:47:40.607325+00:00",
+  "summary": "家庭の机で書類を色分けしたクリアホルダーに収める場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d2a3-55c1-76e2-97a2-c06ba255ae67",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 112523,
+    "input_tokens": 118699,
+    "output_tokens": 736,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 119435,
+    "uncached_input_tokens": 6176
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_document_sorting",
+  "visual_qa": {
+    "image_sha256": "7b62bcc3f7fde77e6879f397b77f67e5f163b2debd7f6e8743139877db916156",
+    "model": "gpt-6-sol",
+    "reason": "書類をクリアホルダーに入れて整理する場面で、手やホルダーに明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
