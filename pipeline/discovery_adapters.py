@@ -107,6 +107,10 @@ def _amazon_search_browser(url, limit):
  except (OSError,subprocess.TimeoutExpired) as exc:
   raise AmazonSearchUnavailable(f'Amazon VM Chrome unavailable: {type(exc).__name__}') from exc
  if result.returncode:
+  from vm_amazon_session import validated_failure_receipt, MANUAL_MESSAGE
+  failure=validated_failure_receipt(result,url)
+  if failure and failure["kind"]=="manual_verification":
+   raise AmazonSearchUnavailable(MANUAL_MESSAGE)
   detail=(result.stderr or '').strip().splitlines()
   raise AmazonSearchUnavailable('Amazon VM Chrome unavailable: '+(detail[-1][:250] if detail else str(result.returncode)))
  try:rows=json.loads(result.stdout)

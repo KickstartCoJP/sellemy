@@ -14,7 +14,7 @@ from pathlib import Path
 import re
 import subprocess
 import time
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 from urllib.request import build_opener, ProxyHandler
 
 ROOT = Path.home() / ".ai-management-os" / "sellemy-product-browser"
@@ -30,7 +30,54 @@ class ManualVerificationRequired(RuntimeError):
 
 
 class MedicalProfessionalRestriction(RuntimeError):
-    pass
+    def __init__(self, message, observed_url=None):
+        super().__init__(message)
+        self.observed_url = observed_url
+
+
+def exact_restricted_item(request_url, observed_url):
+    """Only a verified redirect explicitly bound to the requested ASIN."""
+    if not allowed_url(request_url) or not isinstance(observed_url, str):
+        return False
+    requested = urlsplit(request_url)
+    if not re.fullmatch(r"/(?:dp|gp/product)/[A-Z0-9]{10}/?", requested.path):
+        return False
+    if not is_medical_url(observed_url):
+        return False
+    try:
+        values = parse_qs(urlsplit(observed_url).query, strict_parsing=True)
+    except ValueError:
+        return False
+    return values.get("returnUrl") == [requested.path.rstrip("/")]
+
+
+def failure_receipt(request_url, error):
+    kind = "manual_verification" if isinstance(error, ManualVerificationRequired) else "medical_restriction"
+    data = {"schema": "amazon-vm-failure/v1", "requested_url": request_url, "kind": kind}
+    if kind == "medical_restriction":
+        data["observed_url"] = error.observed_url
+    return data
+
+
+def validated_failure_receipt(result, request_url):
+    """Colima may collapse a guest exit to 1. Never trust stderr or exit alone."""
+    if not allowed_url(request_url) or result.returncode not in (1, MANUAL_EXIT, RESTRICTED_EXIT):
+        return None
+    try:
+        data = json.loads(result.stdout)
+    except (TypeError, ValueError):
+        return None
+    if not isinstance(data, dict) or data.get("schema") != "amazon-vm-failure/v1" or data.get("requested_url") != request_url:
+        return None
+    keys = {"schema", "requested_url", "kind"}
+    if (data.get("kind") == "manual_verification" and set(data) == keys
+            and result.returncode in (1, MANUAL_EXIT)):
+        return data
+    if (data.get("kind") == "medical_restriction" and set(data) == keys | {"observed_url"}
+            and result.returncode in (1, RESTRICTED_EXIT)
+            and exact_restricted_item(request_url, data.get("observed_url"))):
+        return data
+    return None
 
 
 def allowed_url(url):
@@ -174,7 +221,7 @@ def navigate(page, root, url, *, manual_open=False):
         _mark_pending(root, url)
         raise ManualVerificationRequired(MANUAL_MESSAGE)
     if is_medical_restriction(page):
-        raise MedicalProfessionalRestriction(RESTRICTED_MESSAGE)
+        raise MedicalProfessionalRestriction(RESTRICTED_MESSAGE, page.url)
     if pending.exists() and _ordinary_landing(page):
         pending.unlink()
     return response

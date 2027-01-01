@@ -5,7 +5,7 @@ import sys
 from discovery_adapters import parse_amazon_search_results
 from vm_amazon_session import (read_page, ManualVerificationRequired,
                                MedicalProfessionalRestriction, MANUAL_EXIT,
-                               RESTRICTED_EXIT)
+                               RESTRICTED_EXIT, failure_receipt)
 
 
 def main() -> int:
@@ -14,9 +14,11 @@ def main() -> int:
     try:
         page = read_page(url)
     except ManualVerificationRequired as exc:
+        print(json.dumps(failure_receipt(url, exc)))
         print(str(exc), file=sys.stderr)
         return MANUAL_EXIT
     except MedicalProfessionalRestriction as exc:
+        print(json.dumps(failure_receipt(url, exc)))
         print(str(exc), file=sys.stderr)
         return RESTRICTED_EXIT
     status = page['status_code']
