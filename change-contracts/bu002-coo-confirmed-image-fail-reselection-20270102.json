@@ -1,0 +1,11 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 03:02 JST Sellemy完全復旧指示",
+  "instruction": "画像QAで現行画像の同一商品不一致が肯定的に確定し、同一ASINの画像再取得が一時的にできない場合、保存済み検証済み他候補6件以上がある通常未審査稿のみ既存の正規Product再選定に戻す。",
+  "implementer": "COO",
+  "canonical_refs": ["https://github.com/KickstartCoJP/sellemy/pull/1546", "https://github.com/KickstartCoJP/sellemy/pull/1555"],
+  "allowed_paths": ["pipeline/growth_role_business.py","tests/test_coo_confirmed_image_fail_resume_20270102.py","change-contracts/bu002-coo-confirmed-image-fail-reselection-20270102.json"],
+  "preserved_rules": ["商品リンク取得障害のみ、UNKNOWN、医療アクセス制限、共有認証・取得待機、古い・同一性未確認画像はNGとして数えずそのまま保留。", "現行manifest/画像hash/ref/ASINと独立画像FAILの一致が必須。保存済み他候補6件未満は従来通り。公開・承認済・正式差戻し・legacy案件は対象外。既存候補を正規再選定し、独立商品・画像・本文QAと本人承認を省略しない。"]
+  ,"acceptance_tests":["tests/test_coo_confirmed_image_fail_resume_20270102.py"]
+}
