@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5a5644c4de780c9c0528e206359a670d7a3bd711a9a64b392f1570043eab45df",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18313,
+    "member_binding_revision": 4,
+    "output_tokens": 1253,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 224,
+    "reused_product_qa": true,
+    "session_id": "01a2d313-8346-74c1-8c49-632f86a32071",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b79c6a8b481599d78b76e2433647bebaa6e7f120e847d0a9ede842954b03ae0d",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Epson EPSON Photo Paper [Glossy] L Size, 100 Sheets KL100PSKR"
+          }
+        ],
+        "reason": "確認済みの掲載情報は「Epson KL100PSKR Photo Paper, Glossy, L Size」。L判の光沢写真用紙として紹介できる。人気・定番の切り口には、提示された評価4.3・レビュー2565件という観測値が対応する。掲載情報内のシートサイズ欄にはA4との食い違いがあるため、A4とは述べられない。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "EPSON 写真用紙クリスピア<高光沢>L判 50枚 KL50SCKR"
+          }
+        ],
+        "reason": "確認済みの掲載情報は「EPSON 写真用紙クリスピア<高光沢>L判 50枚 KL50SCKR」。p1とは型番・製品系列が異なるL判の写真用紙として紹介できる。人気・定番の切り口には、提示された評価4.4・レビュー2143件という観測値が対応する。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "a4_glossy",
+            "quote": "Plus IT-221GC 46064 Photo Paper, Ultra Clean Glossy Paper, A4 Form, 100 Sheets"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「Plus IT-221GC 46064 Photo Paper, Ultra Clean Glossy Paper, A4 Form, 100 Sheets」とあり、A4の光沢写真用紙として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "a4_glossy",
+            "quote": "Includes: Glossy A4 paper 100 sheets"
+          }
+        ],
+        "reason": "確認済みの掲載情報に「A-SUB Photo Paper, Ultra Clean 0.23mm, A4 Form, 100 Sheets Inkjet Printer」および「Glossy A4 paper 100 sheets」とあり、A4の光沢写真用紙として紹介できる。掲載情報には染料インク専用、水濡れを避ける旨も記載されている。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_glossy",
+            "quote": "Epson KL100SLU Photo Paper Light [Thin Glossy] L Form, 100 Sheets"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「Epson KL100SLU Photo Paper Light [Thin Glossy] L Form, 100 Sheets」、商品説明に「Thickness: 0.20mm」とあり、薄手の光沢写真用紙として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "thin_glossy",
+            "quote": "BBEST Photo Paper, Glossy Paper, A4, Thin"
+          }
+        ],
+        "reason": "確認済みの掲載タイトルに「BBEST Photo Paper, Glossy Paper, A4, Thin」とあり、薄手の光沢写真用紙として紹介できる。厚さのインチ表記は掲載情報内で食い違うため、その数値を根拠とする紹介は避ける。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも写真用紙で、提示された商品名と型番から別の商品として識別できる。p1とp5は同じEpsonのL判100枚入りだが、掲載タイトルにそれぞれ「KL100PSKR Photo Paper, Glossy」「KL100SLU Photo Paper Light [Thin Glossy]」と異なる型番・製品系列が示されており、同一商品の色・包装違いを示す証拠はない。各商品は割り当てられた紹介切り口に適合し、個別に紹介できる。記事は未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
