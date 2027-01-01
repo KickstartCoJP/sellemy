@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5fd04049fa5e215d666d82db2edfcf2a0afac11787472cbc4702250b8564cdb3",
+  "generated_at": "2027-01-01T18:59:12.782529+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c3d36ab22426b03538c170d4a67ce962f52f2365eb52be01a3397a0a5c75c7d8",
+  "member_binding_revision": 233,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6f907e4183b10cdcab2b68114ce0a75dfe57d633048ead962ffdc8215b3c603d",
+  "public_asset": {
+    "bytes": 123094,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c3d36ab22426b03538c170d4a67ce962f52f2365eb52be01a3397a0a5c75c7d8",
+    "public_sha256": "2b4f152166dba90c049b916fadee89346f039021b274982a9156aa6bb54574ed",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 100.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/29/rollout-2026-12-29T20-05-55-01a2c17a-6a94-77e0-959f-64c6ffc61222.jsonl",
+      "used_percent": 0.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 100.0,
+    "roll": 36,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T18:59:12.783820+00:00",
+  "summary": "小型テレビの設置スペースと視聴位置が伝わる生活シーン。PNG形式と1536×1024ピクセルを確認済み。",
+  "thread_id": "01a2c17a-6a94-77e0-959f-64c6ffc61222",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 139966,
+    "input_tokens": 144123,
+    "output_tokens": 871,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 144994,
+    "uncached_input_tokens": 4157
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "compact living room",
+  "visual_qa": {
+    "image_sha256": "c3d36ab22426b03538c170d4a67ce962f52f2365eb52be01a3397a0a5c75c7d8",
+    "model": "gpt-6-sol",
+    "reason": "小型テレビを室内で視聴する場面で、明確な人体の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
