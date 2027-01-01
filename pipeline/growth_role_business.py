@@ -478,6 +478,30 @@ def _refresh_replacement_price(product):
     return {k:source[k] for k in ('observed_price','candidate_price_observed_at','candidate_price_source')}
 
 
+def _near_complete_exact_item_retry(state, progress):
+    """Only a due ordinary exact item-source failure, never a shared auth gate."""
+    from datetime import datetime, timezone
+    retry = state.get('provider_retry') or {}
+    asin = retry.get('asin')
+    if (state.get('source') != 'runtime' or state.get('status') != 'ACTIVE'
+            or state.get('current_stage') != 'WRITER_PENDING' or state.get('review_id')
+            or state.get('published_commit') or retry.get('role') != 'product'
+            or retry.get('scope') != 'item' or not isinstance(asin, str)
+            or state.get('last_failure_code') != 'PROVIDER_TEMPORARILY_UNAVAILABLE'
+            or state.get('last_failure_reason') != 'SourceTemporarilyUnavailable: mandatory Amazon review-status source unavailable for ' + asin
+            or (state.get('runtime_retries') or {}).get('product', 0) < 3
+            or progress.get('fresh_in_progress') is not True
+            or progress.get('complete') is True
+            or (progress.get('discovery_trace') or {}).get('verification_complete') is not False):
+        return None
+    try:
+        if datetime.fromisoformat(state['next_retry_at']) > datetime.now(timezone.utc):
+            return None
+    except (KeyError, TypeError, ValueError):
+        return None
+    return asin
+
+
 def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prior=None,excluded=(),fresh_review_policy=False,replacement=None):
     from candidate_first import collect, materialize, materialize_replacement, InvalidGroupingOutput, GroupingBlocked
     from safety_recall import unsafe_products
@@ -518,7 +542,15 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                                exclude=excluded,prior=prior,checkpoint=save_progress if durable else None,
                                saved=progress if durable else None, require_verified_source=True,
                                recover_unverified_asins=recover_unverified_asins)
-        pool,trace=fresh.fill(),fresh.trace
+        alternate = None
+        if durable and replacement is None and len(fresh.pool) in (4, 5):
+            failed_asin = _near_complete_exact_item_retry(load_job(slug), progress)
+            if failed_asin and not (fresh.trace.get('near_complete_item_alternate_v1')):
+                from growth_recovery import defer_if_provider_waiting
+                if defer_if_provider_waiting(slug,'product'):
+                    raise GrowthRuntimeError('Product provider cooldown pending')
+                alternate = fresh.complete_from_saved_peers(failed_asin)
+        pool,trace=(alternate if alternate is not None else fresh.fill()),fresh.trace
         if len(pool) < 6:
             pool = fresh.supplement_shortage()
         topic={**topic,'review_count_policy':POLICY}

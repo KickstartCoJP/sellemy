@@ -1,0 +1,11 @@
+{
+  "schema":"kickstart-change-contract/v1",
+  "task_id":"TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref":"2027-01-02 03:02 JST Sellemy完全復旧、10件/時の承認完了目標",
+  "instruction":"繰返し同一商品取得失敗で既に4〜5商品を検証済みの旧通常候補が停止する事象を、既存保存候補内の最大2件の一度限りの正規検証で回復する。",
+  "implementer":"COO",
+  "canonical_refs":["TASK-BU002-PRODUCTION-ROUTING-20261207"],
+  "allowed_paths":["pipeline/fresh_review_count.py","pipeline/growth_role_business.py","tests/test_coo_near_complete_exact_item_alternate_20270102.py","change-contracts/bu002-coo-near-complete-exact-item-alternate-20270102.json"],
+  "preserved_rules":["通常未レビュー・未公開・既存の完了済み検索・個別ASIN取得失敗・期限経過時のみ。共有待機・認証・医療制限は回避しない。新規検索・より低いレビュー閾値・並列取得・再試行増加なし。時限エラーを恒久除外しない。6検証済み製品・既存独立QA・正式承認を維持。"],
+  "acceptance_tests":["tests/test_coo_near_complete_exact_item_alternate_20270102.py"]
+}

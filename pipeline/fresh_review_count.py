@@ -124,6 +124,73 @@ class FreshReviewPool:
             self.done_queries.add(q); self._save()
         self.searched = True
 
+    def complete_from_saved_peers(self, failed_asin):
+        """One bounded attempt to finish an already verified near-complete pool.
+
+        No new search, no renewed access to the failed item, no lower rating
+        tier, no exclusion based on unavailability. Any new source failure
+        propagates immediately through the usual provider backoff.
+        """
+        marker = 'near_complete_item_alternate_v1'
+        if (not self.require_verified_source or not self.searched
+                or len(self.pool) not in (4, 5) or self.trace.get(marker)
+                or failed_asin not in self.raw or failed_asin in self.examined
+                or not eligible_rating(self.raw[failed_asin], 100)):
+            return None
+        need = 6 - len(self.pool)
+        choices = [c for c in sorted(self.raw.values(), key=_rank)
+                   if c['asin'] != failed_asin and c['asin'] not in self.examined
+                   and eligible_rating(c, 100)
+                   and len(self.dedupe([*self.pool,c])[0]) == len(self.pool)+1]
+        if len(choices) < need:
+            return None
+        from product_sources import SourceTemporarilyUnavailable, ProductAccessRestricted
+        self.trace[marker] = {'pending_asin': failed_asin, 'attempted_asins': [],
+                              'verified_asins': [], 'status': 'attempting'}
+        self._save()
+        entry = self.trace[marker]
+        for candidate in choices[:need]:
+            asin = candidate['asin']
+            if len(self.dedupe([*self.pool,candidate])[0]) != len(self.pool)+1:
+                break
+            entry['attempted_asins'].append(asin)
+            self._save()
+            try:
+                product = self.verify(candidate, cache_only=False)
+            except ProductAccessRestricted as exc:
+                if exc.asin != asin:
+                    raise
+                self.examined.add(asin)
+                self.excluded.add(asin)
+                self.raw.pop(asin, None)
+                self.trace.setdefault('restricted_items', {})[asin] = {
+                    'requested_url': exc.request_url, 'observed_url': exc.observed_url,
+                    'reason': 'medical_professional_restriction'}
+                break
+            except SourceTemporarilyUnavailable:
+                entry['status'] = 'source_failed'
+                self._save()
+                raise
+            self.examined.add(asin)
+            if not product or not self._eligible(product) or len(self.dedupe([*self.pool,product])[0]) != len(self.pool)+1:
+                break
+            self.pool.append(product)
+            entry['verified_asins'].append(asin)
+            self._save()
+        if len(self.pool) == 6:
+            entry['status'] = 'six_verified'
+            self.trace['complete'] = self.trace['verification_complete'] = True
+            self._save()
+            return self.pool
+        entry['status'] = 'insufficient'
+        self.trace['verification_complete'] = False
+        self._save()
+        # The original source gap remains unresolved; this is not a verified
+        # inventory shortage and must not trigger another search or rejection.
+        raise SourceTemporarilyUnavailable(
+            'previous exact item source still pending after bounded alternate attempt for ' + failed_asin,
+            asin=failed_asin)
+
     def fill(self):
         if len(self.pool) >= 6 and (self.trace.get('verification_complete') is True or not self.raw):
             self.trace['complete'] = True
