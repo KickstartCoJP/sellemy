@@ -28,6 +28,11 @@ def official_confirmed(product):
                for s in product.get('sources', []) if isinstance(s, dict))
 
 
+def has_verified_excerpt_for_recovery(product):
+    from comparison_acceptance import has_verified_excerpt
+    return has_verified_excerpt(product)
+
+
 def eligible_prior(product):
     return eligible_rating(product, 0) or (
         type(product.get('review_count')) is int and product['review_count'] == 0
@@ -37,7 +42,7 @@ def eligible_prior(product):
 class FreshReviewPool:
     """Reuse one query snapshot and verified candidates; relax only on shortage."""
     def __init__(self, topic, *, search, verify, verify_unrated, dedupe, exclude=(), prior=None, checkpoint=None, saved=None,
-                 require_verified_source=False):
+                 require_verified_source=False, recover_unverified_asins=()):
         self.topic = topic
         self.verify = verify
         self.verify_unrated = verify_unrated
@@ -57,6 +62,23 @@ class FreshReviewPool:
         self.queries = qs
         self.done_queries=set(saved.get('done_queries',[]))
         self.searched = len(self.done_queries)==len(self.queries)
+        # A bounded repair of old source-interrupted snapshots. The prior
+        # optional item fetch could silently mark a rated candidate examined
+        # even when no item evidence had been obtained. Never reopen an
+        # explicit rejection, an already verified product, or a new snapshot.
+        if (self.require_verified_source and len(self.pool) < 6
+                and self.trace.get("verification_complete") is False
+                and not self.trace.get("source_failure_recheck_v1")
+                and recover_unverified_asins):
+            verified = {p['asin'] for p in prior or [] if has_verified_excerpt_for_recovery(p)}
+            restricted = set((self.trace.get("restricted_items") or {}).keys())
+            recheck = (set(recover_unverified_asins) & self.examined & set(self.raw)
+                       - self.excluded - verified - restricted)
+            recheck = {asin for asin in recheck if eligible_rating(self.raw[asin], 0)}
+            if recheck:
+                self.examined.difference_update(recheck)
+                self.trace["source_failure_recheck_v1"] = {"reopened_asins": sorted(recheck)}
+                self._save()
 
     def _eligible(self, product):
         from comparison_acceptance import has_verified_excerpt
