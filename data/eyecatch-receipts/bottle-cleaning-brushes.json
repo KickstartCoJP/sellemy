@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "effca9f9074eb43ef13a4f53d8d6c07e87ba66ec0daaec062644ff60be6e8114",
+  "generated_at": "2027-01-01T22:12:09.004522+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e97fb232f4d548ec0362fd1df0bb0166359c83b9b3654c013149adecdea05bf5",
+  "member_binding_revision": 235,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a62c8ef1b3da1773fa462f0945d85657af4e81ce0bc562c74a4426012c94f9c7",
+  "public_asset": {
+    "bytes": 127560,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e97fb232f4d548ec0362fd1df0bb0166359c83b9b3654c013149adecdea05bf5",
+    "public_sha256": "f53154641e1cfcc385b0a5c8f8d18aece68da7e3bcd7e8a72082f24b2148147e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 94.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T04-04-09-01a2d2a3-55c1-76e2-97a2-c06ba255ae67.jsonl",
+      "used_percent": 6.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 94.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T22:12:09.005755+00:00",
+  "summary": "A hand uses a bottle brush at a home kitchen sink. Verified PNG, 1536×1024.",
+  "thread_id": "01a2d34e-15c6-74b2-b4c0-715ea9238299",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 73002,
+    "input_tokens": 78750,
+    "output_tokens": 1502,
+    "reasoning_output_tokens": 418,
+    "total_tokens": 80252,
+    "uncached_input_tokens": 5748
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "e97fb232f4d548ec0362fd1df0bb0166359c83b9b3654c013149adecdea05bf5",
+    "model": "gpt-6-sol",
+    "reason": "水筒をブラシで洗う場面が記事の内容に合っており、手や道具に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
