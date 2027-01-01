@@ -311,7 +311,13 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                 recovery = queue.get('eligible')
         unfinished = queue.get('unfinished') or []
         fresh_wait = set(queue.get('provider_wait_roles', [])) & {'planning','product'}
-        if lane == 'production' and scheduled and not recovery_only and not fresh_wait:
+        # A due, already-approved image job must complete before another
+        # fresh Planner admission. Keep the existing production Designer and
+        # publication lanes separate; do not reserve or consume a fresh slot.
+        approved_image_due = bool(recovery and recovery.get('current_stage') == 'EYECATCH_PENDING')
+        if lane == 'production' and scheduled and approved_image_due:
+            result['approved_image_priority'] = recovery['slug']
+        if lane == 'production' and scheduled and not recovery_only and not fresh_wait and not approved_image_due:
             decision = execute_role('scheduler', request={'operation':'admit_scheduled'})
             result['controller_decision'] = decision
             if decision['allowed']:
