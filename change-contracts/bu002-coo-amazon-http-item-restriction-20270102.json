@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 02:33 JST HTTP商品詳細取得の復旧指示",
+  "instruction": "商品詳細のHTTP200認証画面または明示的429を取得拒否として扱い、同じ通常HTTP経路への不要な連続アクセスを抑制する。正常な商品詳細HTTP応答を確認できた場合だけ抑制を解除する。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1546",
+    "https://github.com/KickstartCoJP/sellemy/pull/1547"
+  ],
+  "allowed_paths": [
+    "pipeline/amazon_http_item_access.py",
+    "pipeline/product_sources.py",
+    "tests/test_amazon_http_item_access_20270102.py",
+    "change-contracts/bu002-coo-amazon-http-item-restriction-20270102.json"
+  ],
+  "preserved_rules": [
+    "正常なHTTP検索と正常なHTTP商品詳細の通常処理は維持する。既存の手動本人認証済みChrome経路、アカウント、Cookie、ネットワーク、商品・QA基準は変更しない。",
+    "明示的な取得制限後は30分以上、Retry-After指定時はそれ以上待機し、通常の一回の再確認のみ。認証回避を行わず、実際の商品詳細HTTP正常取得前に復旧扱いしない。個別商品の非認証403や一般503を勝手に全体制限としない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_amazon_http_item_access_20270102.py"
+  ]
+}
