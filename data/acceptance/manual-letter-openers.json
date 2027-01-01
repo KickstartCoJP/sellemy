@@ -1,0 +1,126 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "bc4b9bf471e3b36c0847c1a5cc2564ed8c59a6a1b50cd3a8b273fe0b6f233d4a",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18713,
+    "member_binding_revision": 4,
+    "output_tokens": 1140,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 283,
+    "reused_product_qa": true,
+    "session_id": "01a2d34b-beb1-72c0-aa41-edcbc4a31577",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7eb49989ffe5e21dfb22677f960edb1657b2e5ce8c71b309e59b48c3501b942e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Model Number\n‎FML01"
+          },
+          {
+            "axis_id": "popular",
+            "quote": "(2,798)"
+          }
+        ],
+        "reason": "掲載資料はMUSRODの型番FML01を金属製レターオープナーとして示す。レビュー件数も掲載されており、「人気・定番」の紹介枠で扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Model Number\n‎CLO-700C-BL"
+          },
+          {
+            "axis_id": "popular",
+            "quote": "(550)"
+          }
+        ],
+        "reason": "オートの型番CLO-700C-BLはセラミック刃の封筒開封器として識別できる。レビュー件数も掲載されており、「人気・定番」の紹介枠で扱える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_blade_material",
+            "quote": "Material: Body: ABS, Blade: Ceramic"
+          },
+          {
+            "axis_id": "compact_blade_material",
+            "quote": "【Size】Body/H 2.1 x W 1.5 x D 0.35 inches (54 x 39 x 9 mm)"
+          }
+        ],
+        "reason": "ミドリの型番49720006は小型のセラミック刃レターカッターとして識別でき、刃の素材を軸に紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_blade_material",
+            "quote": "Material: Body: ABS + AS; Blade: SK-2 steel, ball chain included"
+          }
+        ],
+        "reason": "ミドリの型番35552006はSK-2鋼の刃を持つレターカッターとして識別できる。p3とは型番と刃の素材が異なり、刃の素材を軸に紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "placement",
+            "quote": "Storage Method: Magnetic closure for storage"
+          }
+        ],
+        "reason": "ミドリの型番49735006はマグネットを使った収納方法が示されたレターカッターで、置き場所や収納方法の紹介枠に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "placement",
+            "quote": "When not in use, it can be displayed like an object"
+          },
+          {
+            "axis_id": "placement",
+            "quote": "Birdie sits on your desk or shelf"
+          }
+        ],
+        "reason": "型番D-670-YLのBirdie Paper Knifeは、使用しないときに机や棚に飾れるという掲載情報があり、置き場所の紹介枠に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも封筒を開ける道具として識別でき、担当する紹介切り口に合う。型番、刃の素材、収納方法や形状により商品を区別でき、同一商品の色・包装違いと断定できる組み合わせはない。各商品の簡潔な紹介に必要な事実がある。記事は未提出のため、本文に関する項目は判定対象外としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
