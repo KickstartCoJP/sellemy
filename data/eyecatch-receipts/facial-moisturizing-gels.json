@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "c639083a9a8f8db5950ec7a0e41ec318c61931a29ab825b0d72ebc76eef11bee",
+  "generated_at": "2027-01-01T19:13:22.706314+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "37bc7bdff8101363ee211e14bec93d928a1e160bf7171c20a2717aea8bd26fdb",
+  "member_binding_revision": 234,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1bb05bfd80f04d9c001c35e0ea530c4e4085c2aade96a367143f5af473957e54",
+  "public_asset": {
+    "bytes": 109302,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "37bc7bdff8101363ee211e14bec93d928a1e160bf7171c20a2717aea8bd26fdb",
+    "public_sha256": "2586a791eb360caa3af052c18eb7e97ea30f11eae0dd20987dd88970c4073dce",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T04-04-09-01a2d2a3-55c1-76e2-97a2-c06ba255ae67.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 32,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T19:13:22.707575+00:00",
+  "summary": "化粧水のある洗面台で保湿ジェルを頬に重ねる場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d2a3-55c1-76e2-97a2-c06ba255ae67",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 75873,
+    "input_tokens": 81951,
+    "output_tokens": 699,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 82650,
+    "uncached_input_tokens": 6078
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "skincare_vanity",
+  "visual_qa": {
+    "image_sha256": "37bc7bdff8101363ee211e14bec93d928a1e160bf7171c20a2717aea8bd26fdb",
+    "model": "gpt-6-sol",
+    "reason": "頬にジェルを重ねている様子が記事の内容に合っており、明らかな手指や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
