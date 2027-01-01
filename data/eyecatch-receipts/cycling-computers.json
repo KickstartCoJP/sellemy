@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "8531b88a0d501580da43b72494e9e218c866e7c45fc05c6b084921f157319e78",
+  "generated_at": "2027-01-01T20:49:43.923389+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ccc564d2f8e50e1721f606c49a8c1597dc5bd6ce808ef9711a8e27a940eae031",
+  "member_binding_revision": 234,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "49cf2003b407e9534bd816fa42f4b9416d65b57d7af86f14d531eb25ebefc4a6",
+  "public_asset": {
+    "bytes": 91540,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ccc564d2f8e50e1721f606c49a8c1597dc5bd6ce808ef9711a8e27a940eae031",
+    "public_sha256": "06f547db5fa099e8243da2ae73d63dd70345ecef0b05b1efcad283cbc5b2334a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T04-04-09-01a2d2a3-55c1-76e2-97a2-c06ba255ae67.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 97,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T20:49:43.924566+00:00",
+  "summary": "出発前に自転車のハンドル上のサイクルコンピューターを確認する場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d2a3-55c1-76e2-97a2-c06ba255ae67",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 130895,
+    "input_tokens": 137028,
+    "output_tokens": 786,
+    "reasoning_output_tokens": 57,
+    "total_tokens": 137814,
+    "uncached_input_tokens": 6133
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "pre_ride_gadget_scene",
+  "visual_qa": {
+    "image_sha256": "ccc564d2f8e50e1721f606c49a8c1597dc5bd6ce808ef9711a8e27a940eae031",
+    "model": "gpt-6-sol",
+    "reason": "自転車のハンドルに取り付けたサイクルコンピューターを操作しており、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

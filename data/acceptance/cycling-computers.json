@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "8531b88a0d501580da43b72494e9e218c866e7c45fc05c6b084921f157319e78",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20122,
+    "member_binding_revision": 4,
+    "output_tokens": 1046,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 153,
+    "reused_product_qa": true,
+    "session_id": "01a2d2fe-658f-7341-a501-9fbf8f741a50",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "49cf2003b407e9534bd816fa42f4b9416d65b57d7af86f14d531eb25ebefc4a6",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Cat Eye VELO9 CC-VL820 Cycle Computer Wired"
+          }
+        ],
+        "reason": "掲載情報は「VELO9 CC-VL820 Cycle Computer Wired」と本体を識別し、速度・距離・走行時間の表示を記載している。定番の切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "CAT EYE VELO WIRELESS+ CC-VT235W Velo Wireless Plus, Bicycle Speedometer"
+          }
+        ],
+        "reason": "掲載情報は「VELO WIRELESS+ CC-VT235W」を識別し、通信方式を「Analog Wireless」と記載している。p1とは型番と通信方式が異なる本体として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gps_ride_data",
+            "quote": "CooSpo BC107 bicycle speedometer can store cycling records with CooSpoRide APP"
+          }
+        ],
+        "reason": "掲載情報はCooSpo BC107を識別し、GPS測位と走行記録の保存を記載している。GPSで走行データを確認する切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "gps_ride_data",
+            "quote": "You can check the current speed, average speed, maximum speed, riding distance, cumulative distance, incline, altitude, cumulative ascent, temperature, and more on the device screen."
+          }
+        ],
+        "reason": "掲載情報はBikeveeのGPSサイクルコンピューターとして、速度・距離・勾配・高度を本体画面で確認できると記載している。GPS走行データの切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "map_navigation",
+            "quote": "The BSC300T cycle computer comes pre-installed with an open street map compatible with all Japan."
+          }
+        ],
+        "reason": "掲載情報はiGPSPORT BSC300Tを識別し、日本対応の地図がプリインストールされていると記載している。地図ナビの切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "map_navigation",
+            "quote": "CC700 Pro supports global offline downloads and 4GB storage allows multiple routes to be stored. The map is color-coded with features such as direction change instructions, street name display, map zoom, and dual viewpoint view"
+          }
+        ],
+        "reason": "掲載情報はGEOID CC700 Proを識別し、地図表示と進行方向の案内を記載している。地図ナビの切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもサイクルコンピューター本体で、割り当てられた紹介切り口に沿って紹介できる。p1の「VELO9 CC-VL820」は有線式、p2の「VELO WIRELESS+ CC-VT235W」は無線式で、同一ブランドでも型番と通信方式が異なる。GPS走行データのp3・p4、地図ナビのp5・p6も、それぞれの掲載情報に該当機能が示されている。記事は未提出のため、記事本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
