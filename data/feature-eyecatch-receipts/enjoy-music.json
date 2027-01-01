@@ -1,0 +1,49 @@
+{
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "model_reported_generation_route": "built-in_image_gen",
+  "role_id": "bu-codex-sellemy-designer",
+  "thread_id": "01a27c49-de23-7462-8fe7-220d977fae9e",
+  "member_binding_revision": 143,
+  "model": "gpt-6-astra",
+  "visual_family": "editorial_lifestyle",
+  "summary": "自然光の入る自宅で鍵盤を弾き、音楽を楽しむ穏やかな場面。PNG形式、1536×1024を確認済み。",
+  "image_sha256": "7e936c5585ee15686305f4db0a15195050e0e2ff230fc97586856cbcd05968dd",
+  "width": 1536,
+  "height": 1024,
+  "generated_at": "2026-12-17T22:08:46.467537+00:00",
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "image_generation_internal_usage_exposed": false,
+  "token_usage": {
+    "input_tokens": 184626,
+    "cached_input_tokens": 178713,
+    "cache_write_input_tokens": 0,
+    "uncached_input_tokens": 5913,
+    "output_tokens": 743,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 185369
+  },
+  "routing": {
+    "mode": "weighted_random",
+    "selected_route": "codex",
+    "codex_share": 100,
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_usage": {
+      "used_percent": 6.0,
+      "remaining_percent": 94.0,
+      "resets_at": 1797970002,
+      "window_minutes": 10080,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2026/12/16/rollout-2026-12-16T09-39-05-01a27c49-de23-7462-8fe7-220d977fae9e.jsonl"
+    },
+    "reason": "weighted_random",
+    "roll": 62,
+    "remaining_percent": 94.0,
+    "total_weight": 100,
+    "fallback_from": null,
+    "executed_route": "codex",
+    "errors_before_success": []
+  },
+  "routing_recorded_at": "2026-12-17T22:08:46.471062+00:00"
+}
