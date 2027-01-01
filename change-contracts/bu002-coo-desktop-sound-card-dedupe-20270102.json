@@ -1,0 +1,11 @@
+{
+  "schema":"kickstart-change-contract/v1",
+  "task_id":"TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref":"2027-01-02 03:02 JST Sellemy完全復旧、既存の明確重複排除指示",
+  "instruction":"既刊デスクトップPC内蔵サウンドカードと同一の再投入を企画および既存未レビュー再開時に排除する。",
+  "implementer":"COO",
+  "canonical_refs":["https://www.sellemy.jp/article/gadget/desktop-pc-sound-cards.html"],
+  "allowed_paths":["pipeline/planning_runtime.py","tests/test_coo_desktop_sound_card_dedupe_20270102.py","change-contracts/bu002-coo-desktop-sound-card-dedupe-20270102.json"],
+  "preserved_rules":["明示されたデスクトップ内蔵カードのみ。USB外付け・ノート・用途不明は抑制しない。既存承認済み・差戻し・公開済み・QA基準・商品取得・認証・HTTP変更なし。除外は承認件数にしない。"],
+  "acceptance_tests":["tests/test_coo_desktop_sound_card_dedupe_20270102.py"]
+}
