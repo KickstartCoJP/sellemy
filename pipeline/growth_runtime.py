@@ -322,7 +322,19 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
         approved_image_due = bool(recovery and recovery.get('current_stage') == 'EYECATCH_PENDING')
         if lane == 'production' and scheduled and approved_image_due:
             result['approved_image_priority'] = recovery['slug']
-        if lane == 'production' and scheduled and not recovery_only and not fresh_wait and not approved_image_due:
+        near = queue.get('near_complete_source_recovery') or {}
+        near_due = bool(recovery and not fresh_wait and near.get('slug') == recovery.get('slug')
+                        and recovery.get('current_stage') == 'WRITER_PENDING'
+                        and 4 <= near.get('verified_candidates', 0) <= 6)
+        if lane == 'production' and scheduled and near_due:
+            result['near_complete_source_priority'] = near
+        writer_resume = queue.get('interrupted_writer_recovery') or {}
+        writer_due = bool(recovery and writer_resume.get('slug') == recovery.get('slug')
+                          and recovery.get('current_stage') in {'QA_FAILED','WRITER_PENDING'})
+        if lane == 'production' and scheduled and writer_due:
+            result['interrupted_writer_priority'] = writer_resume
+        if (lane == 'production' and scheduled and not recovery_only and not fresh_wait
+                and not approved_image_due and not near_due and not writer_due):
             decision = execute_role('scheduler', request={'operation':'admit_scheduled'})
             result['controller_decision'] = decision
             if decision['allowed']:

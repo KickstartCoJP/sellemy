@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 03:02 JST Sellemy完全復旧指示",
+  "instruction": "商品取得中断の通常未審査稿のうち、独立した同一ASINの検証済み候補4件以上が残る経路を、実行可能な取得再開時に優先。既存承認・QAを省略しない。 既存6商品・画像・Product QAが有効なWriter/Reviewer初回実行中断も通常フローで優先再試行する。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1547",
+    "https://github.com/KickstartCoJP/sellemy/pull/1550"
+  ],
+  "allowed_paths": [
+    "pipeline/growth_recovery.py",
+    "pipeline/growth_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "tests/test_coo_near_complete_source_recovery_20270102.py",
+    "change-contracts/bu002-coo-near-complete-source-recovery-20270102.json"
+  ],
+  "preserved_rules": [
+    "既存画像優先・公開lane・通常Writer優先・本人承認・六商品・独立QA・認証待機を維持。新規lane、並列度、API利用、日次上限は変更しない。",
+    "取得中断から30分未満の再試行は優先対象外。同一ASIN・現存検証根拠の存在は順序付けであり承認条件を代替しない。",
+    "Writer/Reviewerは実行基盤障害の初回のみ、既存の正当な六商品根拠と画像・Product QAが全て有効な場合に限る。品質NG、差戻し、再試行済の案件の優先度は変更しない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_coo_near_complete_source_recovery_20270102.py"
+  ]
+}
