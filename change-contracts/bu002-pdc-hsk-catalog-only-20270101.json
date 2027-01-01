@@ -1,0 +1,52 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "COO-SELLEMY-PDC-ARTICLE-DEPLOYED-20270101-001 / #1543 / #1544",
+  "instruction": "安全回復の残り1品。#1544訂正記事は本番公開済み。Amazon認証待ちで次通常刊行不成立のため、既存承認済対象限定helperと既存静的一覧生成を隔離worktreeで実行した3共有成果物のみ新しい正式CEOレビューで反映。架空刊行・本番DB直書き・新規Job・公開量設定変更なし。",
+  "implementer": "sellemy-ops direct",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1543",
+    "https://github.com/KickstartCoJP/sellemy/pull/1544",
+    "https://github.com/KickstartCoJP/sellemy/pull/1263",
+    "COO-SELLEMY-PDC-RECALL-SCOPE-SOURCE-20261224-001"
+  ],
+  "allowed_paths": [
+    "data/sellemy.db",
+    "json/products.json",
+    "products.html",
+    "tests/test_pdc_hsk_catalog_only_20270101.py",
+    "change-contracts/bu002-pdc-hsk-catalog-only-20270101.json"
+  ],
+  "preserved_rules": [
+    "対象slug wash-off-face-masks / ASIN B0HGWXMHKVのみ。記事・payload・evidenceの既決裁3SHA固定、他5商品15リンク全保持。",
+    "DB全表とschema・外部キー維持、対象product及びproduct_articles各1行のみ削除、JSON対象1行、静的一覧対象1カード削除。",
+    "最新mainとのマージ可否を正式決裁前に照合。通常刊行が先行し差分衝突なら旧承認を流用せず通常経路で再照合。通常刊行を止めない。公開量・認証・QA・runtime変更なし。",
+    "新規レビューの正式CEO承認のみ本番昇格。実際の公開三面・DB・後続正常刊行を確認するまで回収案件を閉じない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_pdc_hsk_catalog_only_20270101.py"
+  ],
+  "base_commit": "bee4b05b6d3756e0c9125c0e590b4527cb1e6802",
+  "target": {
+    "slug": "wash-off-face-masks",
+    "asin": "B0HGWXMHKV",
+    "jan": "4961989609508",
+    "product_id": "AMZ-B0HGWXMHKV"
+  },
+  "article_review_id": "unified:STAGING-GH-54f316ce1247a0d4739778a2989df80c6e8ea781",
+  "runtime_review_id": "unified:STAGING-GH-60b2afc4d3ad62cfe3c5b961c5d8f9391aba9fbd",
+  "catalog_sha256": {
+    "data/sellemy.db": {
+      "before": "6979cd967734428c724dca5feff415b64c2b91a42939c7c6f8e05b685a0447d6",
+      "after": "fd83e4d6199b2e3fa6a4ffee48751c7615b8e59d781d28924338dec3c519b74e"
+    },
+    "json/products.json": {
+      "before": "d259b81f41a803cc32dbe9234e7744a8179d786f77cf64cda8037a21bda70fc1",
+      "after": "51553dbe148739bc22f44874236963d1e3023a2618eee250c11645d9841a116c"
+    },
+    "products.html": {
+      "before": "3c20d2a0978df8b7c5f2f2ced09c98d11c2945fe660a09f6aeade1dc5398ecc9",
+      "after": "c0d9507fabc9856df75991032bd85a362cbc6d4940e0ea499231a45d53865f64"
+    }
+  }
+}
