@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "cff2381ef38e58849b7e348ca8ea4e14f8b76e8bb19a11cd6df65fbc58e7ca47",
+  "generated_at": "2027-01-01T19:11:18.256794+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "81c27c0beeba7f809a3f220ee00ee4b04cac561faa6a1ac42e6c91c4837765d3",
+  "member_binding_revision": 234,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "22104013b45c47a4b5e6b6f853bcd107ba1930031c575ec2bb3f81ce93583c6a",
+  "public_asset": {
+    "bytes": 151918,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "81c27c0beeba7f809a3f220ee00ee4b04cac561faa6a1ac42e6c91c4837765d3",
+    "public_sha256": "781da5173abb9c2ce88a6a603fb0d564f71a46cc3389fbf1f1fd712e9a127381",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T04-04-09-01a2d2a3-55c1-76e2-97a2-c06ba255ae67.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 81,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T19:11:18.258549+00:00",
+  "summary": "旅行前にネックピローを準備する生活場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d2a3-55c1-76e2-97a2-c06ba255ae67",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 57291,
+    "input_tokens": 63540,
+    "output_tokens": 777,
+    "reasoning_output_tokens": 102,
+    "total_tokens": 64317,
+    "uncached_input_tokens": 6249
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_lifestyle",
+  "visual_qa": {
+    "image_sha256": "81c27c0beeba7f809a3f220ee00ee4b04cac561faa6a1ac42e6c91c4837765d3",
+    "model": "gpt-6-sol",
+    "reason": "旅行用ネックピローをスーツケースの横で手に持っており、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
