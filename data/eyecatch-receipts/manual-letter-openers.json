@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "bc4b9bf471e3b36c0847c1a5cc2564ed8c59a6a1b50cd3a8b273fe0b6f233d4a",
+  "generated_at": "2027-01-01T22:19:57.785192+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "1aebc362b1a8ffd44ad1ab02540f25a559ba2c2279ae6e6986c94d2ff61d2665",
+  "member_binding_revision": 235,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "7eb49989ffe5e21dfb22677f960edb1657b2e5ce8c71b309e59b48c3501b942e",
+  "public_asset": {
+    "bytes": 143098,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "1aebc362b1a8ffd44ad1ab02540f25a559ba2c2279ae6e6986c94d2ff61d2665",
+    "public_sha256": "c79ac17cfa62f3aed66ce6597939cfdc9bfeddbc92541abe3664564bafc2e0bf",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 93.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T07-10-40-01a2d34e-15c6-74b2-b4c0-715ea9238299.jsonl",
+      "used_percent": 7.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 93.0,
+    "roll": 34,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T22:19:57.786451+00:00",
+  "summary": "A hand opens an envelope at a home desk, with a tray nearby for storing the opener. Verified PNG, 1536×1024.",
+  "thread_id": "01a2d34e-15c6-74b2-b4c0-715ea9238299",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 57961,
+    "input_tokens": 62211,
+    "output_tokens": 712,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 62923,
+    "uncached_input_tokens": 4250
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_home_desk",
+  "visual_qa": {
+    "image_sha256": "1aebc362b1a8ffd44ad1ab02540f25a559ba2c2279ae6e6986c94d2ff61d2665",
+    "model": "gpt-6-sol",
+    "reason": "レターオープナーで封筒を開ける場面が明確で、手指や道具に明らかな形状の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
