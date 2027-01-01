@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "4b587746e86d3d99ad80631b19fed842494cd74ebd2e390d940c60fd694065d3",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20865,
+    "member_binding_revision": 4,
+    "output_tokens": 1238,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 355,
+    "reused_product_qa": true,
+    "session_id": "01a2d369-9d94-7800-b086-9d64c88bbd6c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "32b77a10468deac849cc23ebc1e7800a5df8171fab284af4e542fe7e69989e03",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「YubiKey 5C NFC」をUSB-C・NFC対応の物理セキュリティキーと明記している。認証方式も記載され、個別紹介に必要な事実がある。出典：https://www.amazon.co.jp/dp/B08DHL1YDL?th=1",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載資料は「Security Key NFC」をUSB-A・NFC対応とし、「Supports FIDO2/WebAuthn, FIDO U2F」と記載している。p1とは接続端子と記載された対応方式が異なる。出典：https://www.amazon.co.jp/dp/B0BVNPWPCN?th=1",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nano_usb",
+            "quote": "YubiKey 5C Nano is a compact physical security key that stays conveniently plugged into your USB-C port"
+          }
+        ],
+        "reason": "掲載資料は「YubiKey 5C Nano」をUSB-C端子に挿したまま使える小型の物理セキュリティキーと明記している。出典：https://www.amazon.co.jp/dp/B07HBTBJ5S?th=1",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "nano_usb",
+            "quote": "The YubiKey 5 Nano is a small physical security key that is convenient to use while inserted into a USB-A port."
+          }
+        ],
+        "reason": "掲載資料は「YubiKey 5 Nano」をUSB-A端子に挿したまま使える小型の物理セキュリティキーと明記している。p3とは接続端子が異なる。出典：https://www.amazon.co.jp/dp/B07HBDX2CM?th=1",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_nfc",
+            "quote": "Thetis Pro-C FIDO2 Security Key Pass Key Device, USB C & NFC Support"
+          }
+        ],
+        "reason": "掲載資料の製品名は「Thetis Pro-C FIDO2 Security Key」で、USB-CとNFCへの対応を明記している。出典：https://www.amazon.co.jp/dp/B0D697PVTY",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "usb_c_nfc",
+            "quote": "Idekey Security Key NFC Support FIDO2 Lv2 Pasky Certified USB Type C"
+          }
+        ],
+        "reason": "GoTrustIDの掲載資料は「Idekey Security Key」をUSB Type C・NFC対応と記載している。p5とは別ブランドの製品として識別できる。出典：https://www.amazon.co.jp/dp/B098QCXYNJ?th=1",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出の根拠情報レビュー。6商品はいずれも認証用セキュリティキーで、掲載資料から各商品の識別と担当グループへの適合を確認できる。p1とp2は接続端子と対応方式、p3とp4は接続端子が異なる。重複を示す積極的な根拠はなく、各商品を個別に紹介できる。記事本文に関する項目は未評価とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
