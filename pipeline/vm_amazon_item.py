@@ -8,7 +8,7 @@ from pathlib import Path
 
 from vm_amazon_session import (read_page, ManualVerificationRequired,
                                MedicalProfessionalRestriction, MANUAL_EXIT,
-                               RESTRICTED_EXIT)
+                               RESTRICTED_EXIT, failure_receipt)
 
 OUTPUT_DIR = Path('/Users/kickstart/Library/Application Support/Sellemy/tmp')
 
@@ -17,9 +17,11 @@ def main() -> int:
     try:
         page = read_page(sys.argv[1])
     except ManualVerificationRequired as exc:
+        print(json.dumps(failure_receipt(sys.argv[1], exc)))
         print(str(exc), file=sys.stderr)
         return MANUAL_EXIT
     except MedicalProfessionalRestriction as exc:
+        print(json.dumps(failure_receipt(sys.argv[1], exc)))
         print(str(exc), file=sys.stderr)
         return RESTRICTED_EXIT
     status = page['status_code']

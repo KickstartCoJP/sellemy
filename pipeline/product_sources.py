@@ -15,6 +15,18 @@ class SourceTemporarilyUnavailable(RuntimeError):
         self.asin = asin if re.fullmatch(r'[A-Z0-9]{10}', asin or '') else None
 
 
+class ProductAccessRestricted(SourceTemporarilyUnavailable):
+    """Exact, positive access restriction; not a transient provider failure."""
+    def __init__(self, request_url, observed_url):
+        from vm_amazon_session import exact_restricted_item, RESTRICTED_MESSAGE
+        if not exact_restricted_item(request_url, observed_url):
+            raise ValueError("Unbound item restriction")
+        asin = request_url.rstrip("/").rsplit("/", 1)[-1]
+        super().__init__(RESTRICTED_MESSAGE + " for " + asin, asin=asin)
+        self.request_url = request_url
+        self.observed_url = observed_url
+
+
 class _ItemText(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -94,19 +106,19 @@ def _fetch_item_via_browser(url):
     import json
     import subprocess
     from pathlib import Path
-    from vm_amazon_session import MANUAL_EXIT, RESTRICTED_EXIT, MANUAL_MESSAGE, RESTRICTED_MESSAGE
+    from vm_amazon_session import validated_failure_receipt, MANUAL_MESSAGE
     script = str(Path(__file__).with_name('vm_amazon_item.py'))
     argv = ['/opt/homebrew/bin/colima', 'ssh', '--',
             '/home/kickstart.guest/.ai-role-playwright/bin/python', script, url]
     with _ITEM_BROWSER_LIMIT:
         try:
             result = subprocess.run(argv, capture_output=True, text=True, timeout=65)
-            if result.returncode == MANUAL_EXIT:
-                raise SourceTemporarilyUnavailable(MANUAL_MESSAGE)
-            if result.returncode == RESTRICTED_EXIT:
-                asin = url.rsplit('/', 1)[-1]
-                raise SourceTemporarilyUnavailable(RESTRICTED_MESSAGE + ' for ' + asin, asin=asin)
             if result.returncode:
+                failure = validated_failure_receipt(result, url)
+                if failure and failure["kind"] == "manual_verification":
+                    raise SourceTemporarilyUnavailable(MANUAL_MESSAGE)
+                if failure and failure["kind"] == "medical_restriction":
+                    raise ProductAccessRestricted(url, failure["observed_url"])
                 return None
             receipt = json.loads(result.stdout)
             path = Path(receipt.get('html_path') or '')
@@ -137,10 +149,12 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False, includ
         str(value or ''), re.I))
     if direct is not None and not valid_url(direct['url']):
         from urllib.parse import urlsplit
-        from vm_amazon_session import is_medical_url, RESTRICTED_MESSAGE
+        from vm_amazon_session import is_medical_url, exact_restricted_item
         if is_medical_url(direct['url']):
             if review_status:
-                raise SourceTemporarilyUnavailable(RESTRICTED_MESSAGE + ' for ' + asin, asin=asin)
+                if exact_restricted_item(url, direct['url']):
+                    raise ProductAccessRestricted(url, direct['url'])
+                raise SourceTemporarilyUnavailable('mandatory Amazon item redirected to unavailable source for '+asin, asin=asin)
             return None
         redirected = urlsplit(direct['url'])
         # A normal 200 CAPTCHA redirect can be inspected by the same dedicated

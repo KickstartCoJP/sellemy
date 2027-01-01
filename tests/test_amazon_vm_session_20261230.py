@@ -143,7 +143,7 @@ def test_item_and_search_share_read_page_and_manual_wait(monkeypatch):
 
 def test_item_manual_verification_wait_is_shared_provider_outage():
     with patch.object(ps.requests, "get", return_value=Mock(status_code=200,url=A,text="validateCaptcha")), \
-         patch("subprocess.run", return_value=Mock(returncode=vm.MANUAL_EXIT, stdout="", stderr=vm.MANUAL_MESSAGE)):
+         patch("subprocess.run", return_value=Mock(returncode=1, stdout=json.dumps(vm.failure_receipt(A, vm.ManualVerificationRequired(vm.MANUAL_MESSAGE))), stderr="exit status 42")):
         with pytest.raises(ps.SourceTemporarilyUnavailable) as raised:
             ps.fetch_amazon_item_source("B012345678", "Fixture", review_status=True)
     assert raised.value.asin is None
@@ -152,7 +152,7 @@ def test_item_manual_verification_wait_is_shared_provider_outage():
 
 def test_professional_restriction_is_not_a_count_or_provider_wide_failure():
     with patch.object(ps.requests, "get", return_value=Mock(status_code=200,url=A,text="validateCaptcha")), \
-         patch("subprocess.run", return_value=Mock(returncode=vm.RESTRICTED_EXIT, stdout="", stderr=vm.RESTRICTED_MESSAGE)):
+         patch("subprocess.run", return_value=Mock(returncode=1, stdout=json.dumps(vm.failure_receipt(A, vm.MedicalProfessionalRestriction(vm.RESTRICTED_MESSAGE, RESTRICTED))), stderr="exit status 43")):
         with pytest.raises(ps.SourceTemporarilyUnavailable) as raised:
             ps.fetch_amazon_item_source("B012345678", "Fixture", review_status=True)
     assert raised.value.asin == "B012345678"
@@ -160,7 +160,7 @@ def test_professional_restriction_is_not_a_count_or_provider_wide_failure():
 
 
 def test_search_manual_required_is_not_zero_results():
-    with patch("subprocess.run", return_value=Mock(returncode=vm.MANUAL_EXIT, stdout="", stderr=vm.MANUAL_MESSAGE)):
+    with patch("subprocess.run", return_value=Mock(returncode=1, stdout=json.dumps(vm.failure_receipt(SEARCH, vm.ManualVerificationRequired(vm.MANUAL_MESSAGE))), stderr="exit status 42")):
         with pytest.raises(da.AmazonSearchUnavailable, match="manual verification required"):
             da._amazon_search_browser(SEARCH, 3)
 

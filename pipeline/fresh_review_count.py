@@ -91,6 +91,8 @@ class FreshReviewPool:
                                cache_only=False)
             observed_at = datetime.now(timezone.utc).isoformat()
             for p in rows:
+                if p['asin'] in self.excluded:
+                    continue
                 if type(p.get('observed_price')) is int and p['observed_price']>0:
                     p={**p,'candidate_price_observed_at':observed_at,'candidate_price_source':'amazon_jp_listing'}
                 # Preserve the best actual rated observation, not a missing one.
@@ -124,7 +126,22 @@ class FreshReviewPool:
                 if len(self.dedupe([*self.pool,candidate])[0]) != len(self.pool)+1:
                     self.examined.add(asin); self._save()
                     continue
-                product = self.verify(candidate,cache_only=False) if rated else self.verify_unrated(candidate)
+                from product_sources import ProductAccessRestricted
+                try:
+                    product = self.verify(candidate,cache_only=False) if rated else self.verify_unrated(candidate)
+                except ProductAccessRestricted as exc:
+                    if exc.asin != asin:
+                        raise
+                    # Positive exact access restriction is not a provider outage.
+                    # Persist only this topic's exclusion and original proof.
+                    self.examined.add(asin)
+                    self.excluded.add(asin)
+                    self.raw.pop(asin, None)
+                    self.trace.setdefault("restricted_items", {})[asin] = {
+                        "requested_url": exc.request_url, "observed_url": exc.observed_url,
+                        "reason": "medical_professional_restriction"}
+                    self._save()
+                    continue
                 self.examined.add(asin)
                 if product and self._eligible(product) and len(self.dedupe([*self.pool,product])[0]) == len(self.pool)+1:
                     self.pool.append(product)

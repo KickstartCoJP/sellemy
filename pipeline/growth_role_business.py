@@ -161,7 +161,7 @@ def _product_queries(topic: dict):
     return queries
 
 
-def _verified_product(candidate: dict, *, cache_only: bool) -> dict | None:
+def _verified_product(candidate: dict, *, cache_only: bool, strict_source: bool = False) -> dict | None:
     """Validate listing identity; optional evidence acquisition must not veto an item."""
     if not all(str(candidate.get(field) or '').strip() for field in ('asin','amazon_title','image_url')):
         return None
@@ -170,10 +170,15 @@ def _verified_product(candidate: dict, *, cache_only: bool) -> dict | None:
                 if isinstance(source, dict) and source.get('verified') is True
                 and str(source.get('excerpt') or '').strip()]
     if existing:return candidate
-    try:
-        source = fetch_amazon_item_source(candidate['asin'], candidate['amazon_title'])
-    except Exception:
-        source = None
+    if strict_source:
+        # Fresh admission requires a verified item page. A provider outage
+        # must not silently consume an eligible search candidate.
+        source = fetch_amazon_item_source(candidate['asin'], candidate['amazon_title'], review_status=True)
+    else:
+        try:
+            source = fetch_amazon_item_source(candidate['asin'], candidate['amazon_title'])
+        except Exception:
+            source = None
     if isinstance(source, dict) and source.get('verified') is True and str(source.get('excerpt') or '').strip():
         return {**candidate, 'brand':source.get('brand') or candidate.get('brand',''),
                 'sources':[source], 'provisional':False}
@@ -494,7 +499,8 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
             write_artifact(slug,'product-search-progress.json',{**current,**updates})
     if fresh_review_policy and not cache_only:
         from fresh_review_count import FreshReviewPool, POLICY
-        fresh = FreshReviewPool(topic,search=discover_products,verify=_verified_product,
+        fresh = FreshReviewPool(topic,search=discover_products,
+                               verify=lambda candidate, cache_only: _verified_product(candidate, cache_only=cache_only, strict_source=True),
                                verify_unrated=_verified_unrated_product,dedupe=dedupe_content_products,
                                exclude=excluded,prior=prior,checkpoint=save_progress if durable else None,
                                saved=progress if durable else None, require_verified_source=True)

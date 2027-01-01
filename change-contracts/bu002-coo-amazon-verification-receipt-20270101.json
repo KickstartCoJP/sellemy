@@ -1,0 +1,33 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-01 16:23 JST Sellemy通常記事の停止解消指示",
+  "instruction": "通常記事のAmazon商品取得で隔離VMの認証待ちと明示的な商品別アクセス制限を識別し、認証待ちを候補失格とせず、実証された限定商品のみ同じ企画の候補から除外して正規のProduct検証を継続する。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1542",
+    "https://github.com/KickstartCoJP/sellemy/pull/1532"
+  ],
+  "allowed_paths": [
+    "pipeline/vm_amazon_session.py",
+    "pipeline/vm_amazon_item.py",
+    "pipeline/vm_amazon_search.py",
+    "pipeline/product_sources.py",
+    "pipeline/discovery_adapters.py",
+    "pipeline/fresh_review_count.py",
+    "pipeline/growth_role_business.py",
+    "tests/test_amazon_vm_session_20261230.py",
+    "tests/test_amazon_failure_receipt_20270101.py",
+    "change-contracts/bu002-coo-amazon-verification-receipt-20270101.json"
+  ],
+  "preserved_rules": [
+    "同一VM隔離ブラウザ・認証画面保持。認証の自動解答、資格偽装、別識別子、Cookie転用、ログイン操作、他BUへの影響なし。",
+    "ゲスト終了値がホスト1に変わる場合も要求URLと結合した厳格な構造化receiptのみ使用。stderrの文字列、曖昧なリダイレクト、障害、未観測を商品失格や評価0と認定しない。",
+    "Fresh Productの正の限定証拠は対象ASINに限定し同一企画の除外台帳へ記録。既存検証済み候補を保全。公開済記事・グローバルNG・他企画を変更しない。",
+    "実際の6商品・独立QA・COO承認・CEO本番反映を維持。新規枠や生成計画、掲載対象、外部サービスへの問い合わせ、記事・DB・本番設定変更なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_amazon_failure_receipt_20270101.py",
+    "tests/test_amazon_vm_session_20261230.py"
+  ]
+}
