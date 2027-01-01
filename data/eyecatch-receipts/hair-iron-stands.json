@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "b8ede18d058bf6aa4390004af0c886a45a14ffe1c3f3ce7c6500b73b86a9454d",
+  "generated_at": "2027-01-01T21:50:19.615037+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "26574921bec863d39fafcd074253a0aca26253b82817d33899e9741b9248d415",
+  "member_binding_revision": 234,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "652a53560af62cab7314a0fbb31fea8f3e267df537a0257adb94306699a73e66",
+  "public_asset": {
+    "bytes": 96108,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "26574921bec863d39fafcd074253a0aca26253b82817d33899e9741b9248d415",
+    "public_sha256": "1589b6cc03f1e70737f136d3e2a88076b6ee8d917995bcfdbed1c71121aa342e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 95.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T04-04-09-01a2d2a3-55c1-76e2-97a2-c06ba255ae67.jsonl",
+      "used_percent": 5.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 95.0,
+    "roll": 44,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T21:50:19.616087+00:00",
+  "summary": "洗面台でヘアアイロンを卓上スタンドに収める場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d2a3-55c1-76e2-97a2-c06ba255ae67",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 167835,
+    "input_tokens": 174000,
+    "output_tokens": 764,
+    "reasoning_output_tokens": 42,
+    "total_tokens": 174764,
+    "uncached_input_tokens": 6165
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "vanity_placement_scene",
+  "visual_qa": {
+    "image_sha256": "26574921bec863d39fafcd074253a0aca26253b82817d33899e9741b9248d415",
+    "model": "gpt-6-sol",
+    "reason": "手やヘアアイロン、スタンドに明らかな形状の破綻はなく、記事の内容にも合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
