@@ -12,6 +12,29 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'pipeline'))
 
 
+def _interrupted_writer_ready(row):
+    # A genuine runtime interruption can leave a fully evidenced draft in
+    # QA_FAILED. Resume the normal Writer/Reviewer path once; no new QA trust.
+    retry = row.get('provider_retry') or {}
+    role = retry.get('role')
+    if (row.get('source') != 'runtime' or row.get('status') != 'ACTIVE'
+            or row.get('current_stage') not in {'QA_FAILED','WRITER_PENDING'}
+            or row.get('review_id') or row.get('published_commit')
+            or row.get('last_failure_code') != 'PROVIDER_TEMPORARILY_UNAVAILABLE'
+            or row.get('last_failure_class') != 'runtime_infrastructure'
+            or role not in {'writer','reviewer'}
+            or (row.get('runtime_retries') or {}).get(role) != 1):
+        return False
+    from growth_recovery import read_artifact
+    from comparison_acceptance import receipt_issues, verified_excerpt_issues
+    from product_image_audit import valid_image_receipt
+    evidence = read_artifact(row['slug'],'evidence.json',{}) or {}
+    image = read_artifact(row['slug'],'product-image-audit.json',{}) or {}
+    return (isinstance(evidence,dict) and not verified_excerpt_issues(evidence)
+            and not receipt_issues(evidence.get('product_acceptance') or {},evidence)
+            and valid_image_receipt(image,evidence.get('products',[])))
+
+
 def _parallel_product_ready(row, now):
     from datetime import datetime
     from growth_recovery import _retry_role, read_artifact
@@ -731,6 +754,15 @@ def main() -> None:
                 result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles': sorted(waiting)}
                 if transfers:
                     result['coo_direct_recovery'] = transfers
+                if request.get('lane') == 'production' and due and 'product' not in waiting:
+                    from growth_recovery import near_complete_source_count
+                    verified = near_complete_source_count(due)
+                    if verified >= 4:
+                        result['near_complete_source_recovery'] = {'slug': due['slug'], 'verified_candidates': verified}
+                if (request.get('lane') == 'production' and due
+                        and (due.get('provider_retry') or {}).get('role') not in waiting
+                        and _interrupted_writer_ready(due)):
+                    result['interrupted_writer_recovery'] = {'slug': due['slug']}
                 if request.get('lane') == 'production' and request.get('include_legacy_product_batch'):
                     from growth_recovery import utcnow
                     from role_stage_client import PRODUCT_BATCH_LIMIT

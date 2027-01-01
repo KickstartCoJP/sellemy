@@ -806,6 +806,60 @@ def defer_if_provider_waiting(slug: str, role: str) -> bool:
 
 
 
+def ordinary_source_hold(row: dict) -> bool:
+    """Only an unreviewed ordinary Product interruption; never a returned article."""
+    return (row.get('source') == 'runtime' and row.get('status') == 'ACTIVE'
+            and row.get('current_stage') == 'WRITER_PENDING'
+            and row.get('last_failure_code') == 'PROVIDER_TEMPORARILY_UNAVAILABLE'
+            and (row.get('provider_retry') or {}).get('role') == 'product'
+            and not row.get('review_id') and not row.get('published_commit'))
+
+
+def near_complete_source_count(row: dict, *, now: datetime | None = None) -> int:
+    """Scheduling signal only. It does not substitute for any Product or QA gate."""
+    if not ordinary_source_hold(row):
+        return 0
+    now = now or utcnow()
+    try:
+        failed = datetime.fromisoformat(row['provider_retry']['failed_at'])
+        # One promotion per cooldown: a fresh failed attempt cannot repeatedly
+        # displace fresh admissions while it has made no progress.
+        if failed > now - timedelta(minutes=30):
+            return 0
+    except (KeyError, ValueError, TypeError):
+        return 0
+    progress = product_search_progress(row['slug'])
+    if not isinstance(progress, dict):
+        return 0
+    candidates = progress.get('candidates')
+    excluded = progress.get('excluded_asins') or []
+    if not isinstance(candidates, list) or not isinstance(excluded, list):
+        return 0
+    excluded = {str(value).upper() for value in excluded}
+    seen = set()
+    for item in candidates:
+        if not isinstance(item, dict) or item.get('provisional') is True:
+            continue
+        asin = str(item.get('asin') or '').upper()
+        if not re.fullmatch(r'[A-Z0-9]{10}', asin) or asin in excluded:
+            continue
+        try:
+            if not 0 < float(item.get('rating') or 0) <= 5 or int(item.get('review_count') or 0) <= 0:
+                continue
+        except (ValueError, TypeError, OverflowError):
+            continue
+        sources = item.get('sources')
+        if not isinstance(sources, list):
+            continue
+        if any(isinstance(source, dict) and source.get('verified') is True
+               and str(source.get('excerpt') or '').strip()
+               and re.match(r'^https://www\.amazon\.co\.jp/(?:dp|gp/product)/' + re.escape(asin) + r'(?:[/?#]|$)',
+                            str(source.get('url') or ''), re.I)
+               for source in sources):
+            seen.add(asin)
+    return min(len(seen), 6)
+
+
 def eligible_job(*, now: datetime | None = None, lane: str | None = None, excluded_slugs=()) -> dict | None:
     try:
         recover_quality_transition()
@@ -868,6 +922,18 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None, exclud
     eligible.sort(key=lambda row: (priority.get(row.get('current_stage'), 9),
                                    row.get('updated_at') or row.get('created_at') or '',
                                    row.get('slug') or ''))
+    # Preserve existing stage ordering and healthy Writer/legacy priority.
+    # Only when the normal first candidate is an ordinary source hold can a
+    # due near-complete ordinary peer take its place. No unreviewed hold is
+    # closed or marked approved by this read-only scheduling signal.
+    if lane == 'production' and eligible and ordinary_source_hold(eligible[0]):
+        near = [(near_complete_source_count(row, now=current), row)
+                for row in eligible if ordinary_source_hold(row)]
+        near = [(count, row) for count, row in near if count >= 4]
+        if near:
+            return min(near, key=lambda pair: (-pair[0],
+                       pair[1].get('updated_at') or pair[1].get('created_at') or '',
+                       pair[1]['slug']))[1]
     return eligible[0] if eligible else None
 
 
