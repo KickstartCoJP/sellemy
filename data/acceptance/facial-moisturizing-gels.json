@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "c639083a9a8f8db5950ec7a0e41ec318c61931a29ab825b0d72ebc76eef11bee",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18810,
+    "member_binding_revision": 4,
+    "output_tokens": 1041,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 160,
+    "reused_product_qa": true,
+    "session_id": "01a2d2a3-0d09-7e63-a05a-f5ca0380760c",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "1bb05bfd80f04d9c001c35e0ea530c4e4085c2aade96a367143f5af473957e54",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "ナチュリエ (naturie) ハトムギ保湿ジェル (スキンコンディショニングジェル) 180g"
+          }
+        ],
+        "reason": "商品掲載文の「ナチュリエ (naturie) ハトムギ保湿ジェル」から顔の保湿用ジェルとして識別できる。メーカー資料にも「化粧水の後などにたっぷり使ってください」とある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "メディキューブ コラーゲンジェルクリーム"
+          }
+        ],
+        "reason": "確認済みの商品掲載文に「メディキューブ コラーゲンジェルクリーム」と「商品の形状 ジェル」があり、この切り口で紹介できる。効果に関する宣伝表現を推薦根拠にする必要はない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_moisturizer",
+            "quote": "麗白 ハトムギ 高保湿ジェル300G"
+          }
+        ],
+        "reason": "商品掲載文の「麗白 ハトムギ 高保湿ジェル300G」と「内容量:300ｇ」により、独立した大容量ジェルとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "large_moisturizer",
+            "quote": "顔や腕、脚、全身にはもちろん、家族みんなでの使用もOK。たっぷり使えて嬉しい300ml！お得な2個セットです。"
+          }
+        ],
+        "reason": "商品掲載文は「アロエ 97% スージングジェル 300ml ×2個セット」とし、「顔や腕、脚、全身」の使用を明記している。顔にも使える大容量ジェルであり、p3とはブランドと商品本体が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medicated",
+            "quote": "キュレル 皮脂トラブルケア保湿ジェル 120ml 医薬部外品"
+          }
+        ],
+        "reason": "商品掲載文の「キュレル 皮脂トラブルケア保湿ジェル 120ml 医薬部外品」から、薬用保湿ジェルの切り口に適合する独立商品と判断できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medicated",
+            "quote": "メラノCC 薬用 しみ対策美白ジェル 100g"
+          }
+        ],
+        "reason": "商品掲載文の「メラノCC 薬用 しみ対策美白ジェル 100g」とメーカー資料の「乳液やクリーム代わりとしてお使いいただけます」から、保湿ケアに追加する薬用ジェルとして紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は提示された商品名と出典からそれぞれ識別でき、明白な重複はない。各商品は顔用保湿ジェルという企画と割り当てられた紹介切り口に適合する。記事本文は未提出のため、本文に関する項目は評価対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
