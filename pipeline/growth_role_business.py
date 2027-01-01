@@ -684,6 +684,65 @@ def saved_product_image_audit(slug, evidence):
 
 from growth_recovery import ordinary_role_boundary
 
+def _confirmed_failed_image_replacement_ref(slug, evidence, receipt, asin):
+    """A current positive image-identity NG is independent of an item outage."""
+    from product_image_audit import image_manifest, canonical_image_url
+    state = load_job(slug)
+    if (state.get('source') != 'runtime' or state.get('status') != 'ACTIVE'
+            or state.get('current_stage') not in {'WRITER_PENDING','QA_FAILED'}
+            or state.get('published_commit') or state.get('review_id')):
+        return None
+    products = evidence.get('products') or []
+    if (not isinstance(products,list) or len(products) != 6 or not all(isinstance(p,dict) for p in products)
+            or not isinstance(receipt,dict)
+            or receipt.get('status') != 'FAIL'
+            or receipt.get('manifest_sha256') != image_manifest(products)):
+        return None
+    matched = [p for p in products if p.get('asin') == asin]
+    if len(matched) != 1:
+        return None
+    product = matched[0]; ref = product.get('ref')
+    checks_all=receipt.get('identity_checks'); images_all=receipt.get('images')
+    if not isinstance(checks_all,list) or not isinstance(images_all,list):
+        return None
+    checks = [c for c in checks_all if isinstance(c,dict) and c.get('ref') == ref]
+    images = [i for i in images_all if isinstance(i,dict) and i.get('ref') == ref]
+    if (len(checks) != 1 or len(images) != 1 or checks[0].get('verdict') != 'FAIL'
+            or not str(checks[0].get('reason') or '').strip()
+            or not re.fullmatch(r'[a-f0-9]{64}', str(checks[0].get('sha256') or ''))
+            or checks[0]['sha256'] != images[0].get('sha256')
+            or images[0].get('asin') != asin
+            or canonical_image_url(images[0].get('url') or '') != canonical_image_url(product.get('image_url') or '')):
+        return None
+    # Never turn an outage into new Product discovery. Permit this exact
+    # rejected image candidate to leave selection only with a saved complete
+    # pool of at least six other exact, already verified item identities.
+    progress = read_artifact(slug,'product-search-progress.json',{}) or {}
+    if not isinstance(progress,dict) or progress.get('complete') is not True:
+        return None
+    excluded = progress.get('excluded_asins') or []
+    candidates = progress.get('candidates')
+    if not isinstance(excluded,list) or not all(isinstance(x,str) for x in excluded) or not isinstance(candidates,list):
+        return None
+    excluded = set(excluded) | {asin}
+    verified = set()
+    for item in candidates:
+        if not isinstance(item,dict):
+            continue
+        key = str(item.get('asin') or '')
+        if (key in excluded or not re.fullmatch(r'[A-Z0-9]{10}',key)
+                or not item.get('image_url') or item.get('provisional') is True):
+            continue
+        sources=item.get('sources')
+        if not isinstance(sources,list):
+            continue
+        if any(z.get('verified') is True and str(z.get('excerpt') or '').strip()
+               and re.match(r'^https://www\.amazon\.co\.jp/(?:dp|gp/product)/'+key+r'(?:[/?#]|$)',str(z.get('url') or ''),re.I)
+               for z in sources if isinstance(z,dict)):
+            verified.add(key)
+    return ref if len(verified) >= 6 else None
+
+
 @ordinary_role_boundary('product')
 def ensure_product_images(slug):
     """Existing Product role verifies / repairs the six image dependencies before Writer."""
@@ -702,6 +761,26 @@ def ensure_product_images(slug):
     if issues and not image_defect:
         request_product_verification(slug,evidence,[],'; '.join(issues),integrity=True)
         raise GrowthRuntimeError('Product evidence integrity must be repaired before image audit')
+    # If the already-confirmed current image NG survived a previous exact
+    # item refresh outage, do not spend another visual QA call or refetch the
+    # same broken item. The regular Product rejection path selects a new set.
+    state = load_job(slug)
+    retry = state.get('provider_retry') or {}
+    from growth_recovery import utcnow
+    try:
+        due = not state.get('next_retry_at') or datetime.fromisoformat(state['next_retry_at']) <= utcnow()
+    except (ValueError,TypeError):
+        due = False
+    prior = read_artifact(slug,'product-image-audit.json',{}) or {}
+    if retry.get('role') == 'product' and retry.get('scope') == 'item' and due:
+        failed_ref = _confirmed_failed_image_replacement_ref(slug,evidence,prior,retry.get('asin'))
+        if failed_ref:
+            state=record_review_product_rejection(slug,evidence,[failed_ref],
+                'Confirmed exact image identity mismatch; prior exact item image refresh unavailable: '+json.dumps(prior,ensure_ascii=False),
+                quality_failure='PRODUCT_IMAGE_MISMATCH')
+            if state.get('status')=='FAILED':
+                raise GrowthRuntimeError('product image quality limit reached for '+slug)
+            return
     try:
         receipt=audit_remote_product_images(products,resolve_similar=True)
         write_artifact(slug,'product-image-audit.json',receipt)
@@ -726,7 +805,23 @@ def ensure_product_images(slug):
         for product in products:
             item=product
             if product.get('ref') in refs:
-                source=fetch_amazon_item_source(product['asin'],product['amazon_title'],include_image=True,review_status=True)
+                from product_sources import SourceTemporarilyUnavailable, ProductAccessRestricted
+                try:
+                    source=fetch_amazon_item_source(product['asin'],product['amazon_title'],include_image=True,review_status=True)
+                except SourceTemporarilyUnavailable as exc:
+                    # Scope-specific source failure alone must never reject a
+                    # product. Only a bound, positive independent image FAIL
+                    # can exclude this same candidate. Preserve the real outage
+                    # and existing cooldown after recording that separate NG.
+                    failed_ref = (_confirmed_failed_image_replacement_ref(slug,evidence,receipt,exc.asin)
+                                  if not isinstance(exc,ProductAccessRestricted) and exc.asin == product['asin'] else None)
+                    if failed_ref:
+                        state=record_review_product_rejection(slug,evidence,[failed_ref],
+                            'Confirmed exact image mismatch; exact item image refresh unavailable: '+json.dumps(receipt,ensure_ascii=False),
+                            quality_failure='PRODUCT_IMAGE_MISMATCH')
+                        if state.get('status')=='ACTIVE':
+                            defer_provider(slug,role='product',reason=f'{type(exc).__name__}: {exc}',item_asin=exc.asin)
+                    raise
                 if source and source.get('verified') is True and source.get('image_url'):
                     item={**product,'image_url':source['image_url']}
             refreshed.append(item)
