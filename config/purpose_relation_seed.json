@@ -1367,46 +1367,6 @@
       "rationale": "slug/title semantic match: smart-locks"
     },
     {
-      "feature_id": "PH-MUSIC",
-      "feature_title": "音楽を楽しむ",
-      "article_id": "best-high-quality-earphones-6-picks",
-      "slug": "best-high-quality-earphones-6-picks",
-      "article_title": "音楽好き必見！高音質イヤホン6選",
-      "relation_type": "core",
-      "confidence": 0.92,
-      "rationale": "slug/title semantic match: earphones"
-    },
-    {
-      "feature_id": "PH-MUSIC",
-      "feature_title": "音楽を楽しむ",
-      "article_id": "wireless-speakers-6-picks",
-      "slug": "wireless-speakers-6-picks",
-      "article_title": "気軽に高音質！ワイヤレススピーカー6選",
-      "relation_type": "core",
-      "confidence": 0.92,
-      "rationale": "slug/title semantic match: wireless-speakers"
-    },
-    {
-      "feature_id": "PH-MUSIC",
-      "feature_title": "音楽を楽しむ",
-      "article_id": "noise-cancelling-earbuds-6-picks",
-      "slug": "noise-cancelling-earbuds-6-picks",
-      "article_title": "集中したい時間に選びたい、ノイズキャンセリングイヤホン6選",
-      "relation_type": "core",
-      "confidence": 0.92,
-      "rationale": "slug/title semantic match: earbuds"
-    },
-    {
-      "feature_id": "PH-MUSIC",
-      "feature_title": "音楽を楽しむ",
-      "article_id": "bone-conduction-earphones-6-picks",
-      "slug": "bone-conduction-earphones-6-picks",
-      "article_title": "耳を塞がない！骨伝導イヤホン6選",
-      "relation_type": "core",
-      "confidence": 0.92,
-      "rationale": "slug/title semantic match: earphones"
-    },
-    {
       "feature_id": "PH-HOME-RELAX",
       "feature_title": "おうちでリラックスする",
       "article_id": "foot-massagers-for-summer-relaxation-6-picks",
@@ -2405,6 +2365,69 @@
       "relation_type": "supporting",
       "confidence": 0.76,
       "rationale": "設置環境に合う冷暖房機を選ぶ記事で、暑い日の室内の温度調整にも寄与する。ただし夏の暑さだけを目的とした比較ではない。"
+    },
+    {
+      "feature_id": "PH-MUSIC",
+      "feature_title": "音楽を楽しむ",
+      "article_id": "best-high-quality-earphones-6-picks",
+      "slug": "best-high-quality-earphones-6-picks",
+      "article_title": "音楽好き必見！高音質イヤホン6選",
+      "relation_type": "core",
+      "confidence": 0.94,
+      "rationale": "音楽鑑賞のために高音質イヤホンを選ぶ記事で、特集の目的に直接応える。ノイズキャンセリングイヤホン記事とは、音質を重視する選択課題で区別できる。"
+    },
+    {
+      "feature_id": "PH-MUSIC",
+      "feature_title": "音楽を楽しむ",
+      "article_id": "wireless-speakers-6-picks",
+      "slug": "wireless-speakers-6-picks",
+      "article_title": "気軽に高音質！ワイヤレススピーカー5選",
+      "relation_type": "core",
+      "confidence": 0.95,
+      "rationale": "家や外で音楽を流すワイヤレススピーカーを比較する記事で、音楽を楽しむ目的に直接応える。個人で装着して聴くイヤホン記事とは利用方法が異なる。"
+    },
+    {
+      "feature_id": "PH-MUSIC",
+      "feature_title": "音楽を楽しむ",
+      "article_id": "noise-cancelling-earbuds-6-picks",
+      "slug": "noise-cancelling-earbuds-6-picks",
+      "article_title": "ノイズキャンセリングイヤホン6選｜通勤の聴き方と会議の切り替えで選ぶ",
+      "relation_type": "core",
+      "confidence": 0.83,
+      "rationale": "通勤中の聴き方に合わせてANC使用時の再生時間や外音取り込みを選ぶ記事で、音楽鑑賞に直接寄与する。会議への切り替えも扱うため、音楽用途だけの記事ではない。"
+    },
+    {
+      "feature_id": "PH-MUSIC",
+      "feature_title": "音楽を楽しむ",
+      "slug": "home-record-players",
+      "article_id": "home-record-players",
+      "article_title": "夜にヘッドホンでレコードを聴けるプレーヤー6選",
+      "relation_type": "core",
+      "confidence": 0.97,
+      "rationale": "夜にヘッドホンでレコードを聴くため、手持ちのヘッドホンへ音を送れるプレーヤーを選ぶ記事で、特集の目的に直接応える。",
+      "source": "independent_semantic_qa"
+    },
+    {
+      "feature_id": "PH-MUSIC",
+      "feature_title": "音楽を楽しむ",
+      "slug": "home-portable-musical-keyboards",
+      "article_id": "home-portable-musical-keyboards",
+      "article_title": "家庭用キーボード6選｜ミニ鍵盤・61鍵・88鍵は何が違う？",
+      "relation_type": "core",
+      "confidence": 0.9,
+      "rationale": "家庭で曲を弾くために、練習する音域や設置幅に合う鍵盤を選ぶ記事で、音楽を楽しむ目的に直接応える。音楽を聴く機器の記事とは行動と購入対象が異なる。",
+      "source": "independent_semantic_qa"
+    },
+    {
+      "feature_id": "PH-MUSIC",
+      "feature_title": "音楽を楽しむ",
+      "slug": "smart-speakers-6-picks",
+      "article_id": "smart-speakers-6-picks",
+      "article_title": "Alexaが使えるスマートスピーカー6選。机・リビング・持ち運びで選ぶ",
+      "relation_type": "supporting",
+      "confidence": 0.86,
+      "rationale": "リビングで使う場合に普段の音楽サービスへの対応を確認する記事で、自宅で音楽を聴く用途に寄与する。主題は置き場所に合うAlexa対応スマートスピーカーの選択。",
+      "source": "independent_semantic_qa"
     }
   ],
   "orphans": [
