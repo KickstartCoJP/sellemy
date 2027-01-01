@@ -1,0 +1,11 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-01 16:23 JST Sellemy通常記事停止解消指示",
+  "instruction": "旧取得障害で候補情報を取得できず検証済み印だけ残った通常記事の候補を、明示失格・既存検証済みを保全しながら一度だけ正規検証へ戻す。",
+  "implementer": "COO",
+  "canonical_refs": ["https://github.com/KickstartCoJP/sellemy/pull/1546"],
+  "allowed_paths": ["pipeline/fresh_review_count.py", "pipeline/growth_role_business.py", "tests/test_amazon_resume_snapshot_20270101.py", "change-contracts/bu002-coo-amazon-resume-snapshot-20270101.json"],
+  "preserved_rules": ["通常runtimeの明示的なProduct取得保留、未公開、6商品未満、検証未完に限定する。既存検証済み、明示的候補除外、既知アクセス制限、NGを再開しない。", "旧候補は一回限りの再検証。商品選定、重複、独立QA、公開承認、商品データ変更は既存の正規経路。認証障害を解消したとは扱わない。"],
+  "acceptance_tests": ["tests/test_amazon_resume_snapshot_20270101.py"]
+}

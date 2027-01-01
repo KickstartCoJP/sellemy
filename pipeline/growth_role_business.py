@@ -499,11 +499,25 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
             write_artifact(slug,'product-search-progress.json',{**current,**updates})
     if fresh_review_policy and not cache_only:
         from fresh_review_count import FreshReviewPool, POLICY
+        recover_unverified_asins = set()
+        if durable and progress.get('discovery_trace', {}).get('verification_complete') is False:
+            state = load_job(slug)
+            retry = state.get('provider_retry') or {}
+            if (state.get('source') == 'runtime' and not state.get('published_commit')
+                    and state.get('status') == 'ACTIVE'
+                    and state.get('current_stage') == 'WRITER_PENDING'
+                    and state.get('last_failure_code') == 'PROVIDER_TEMPORARILY_UNAVAILABLE'
+                    and retry.get('role') == 'product'):
+                from product_candidate_registry import is_ng
+                recover_unverified_asins = {
+                    p['asin'] for p in progress.get('raw_candidates', [])
+                    if p.get('asin') and not is_ng(p['asin'])}
         fresh = FreshReviewPool(topic,search=discover_products,
                                verify=lambda candidate, cache_only: _verified_product(candidate, cache_only=cache_only, strict_source=True),
                                verify_unrated=_verified_unrated_product,dedupe=dedupe_content_products,
                                exclude=excluded,prior=prior,checkpoint=save_progress if durable else None,
-                               saved=progress if durable else None, require_verified_source=True)
+                               saved=progress if durable else None, require_verified_source=True,
+                               recover_unverified_asins=recover_unverified_asins)
         pool,trace=fresh.fill(),fresh.trace
         if len(pool) < 6:
             pool = fresh.supplement_shortage()
