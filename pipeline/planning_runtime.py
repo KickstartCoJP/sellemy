@@ -189,6 +189,17 @@ def planning_purchase_key(record: dict, value: str) -> str:
             return '家庭用nas'
     if key in {'pc用kvmスイッチ', 'パソコン用kvmスイッチ'}:
         return 'kvmスイッチ'
+    # Verified recurrence: the pre-existing desktop internal card article
+    # covers both PCIe and legacy PCI, while external USB cards are separate.
+    if key in {'デスクトップpc用サウンドカード', 'デスクトップpc用内蔵サウンドカード',
+               'pc用サウンドカード', 'パソコン用サウンドカード'}:
+        context = _normalize(' '.join(str(record.get(k) or '') for k in ('query', 'intent_key')))
+        if not re.search(r'外付け|usb|external|ノート|laptop', context):
+            if key in {'デスクトップpc用サウンドカード', 'デスクトップpc用内蔵サウンドカード'}:
+                return 'デスクトップpc用内蔵サウンドカード'
+            if (re.search(r'デスクトップ|desktop', context)
+                    and re.search(r'内蔵|増設|pcie|pci|internal', context)):
+                return 'デスクトップpc用内蔵サウンドカード'
     if key == 'usbマイク':
         intent = unicodedata.normalize("NFKC", str(record.get('query') or '')).lower()
         if re.search(r'パソコン|(?<![a-z0-9])pc(?![a-z0-9])', intent) and not re.search(
@@ -205,14 +216,14 @@ def _same_purchase_intent(candidate: dict, prior: dict) -> bool:
 
 
 def confirmed_published_purchase_conflict(candidate: dict) -> dict | None:
-    """Pre-resume safety for the two live COO-confirmed synonym families.
+    """Pre-resume safety for the live COO-confirmed synonym families.
 
     Never infer a duplicate from similar keywords, partially overlapping axes,
     or a historical job alone. A currently published exact canonical peer is
     required; the caller preserves all already-reviewed/published jobs.
     """
     key = planning_purchase_key(candidate, str(candidate.get('product_theme') or ''))
-    if key not in {'家庭用nas', 'kvmスイッチ'}:
+    if key not in {'家庭用nas', 'kvmスイッチ', 'デスクトップpc用内蔵サウンドカード'}:
         return None
     from growth_recovery import load_job
     for row in json.loads(ARTICLES.read_text(encoding='utf-8')):
