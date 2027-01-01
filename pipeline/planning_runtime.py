@@ -178,6 +178,17 @@ def planning_purchase_key(record: dict, value: str) -> str:
             'ネイル用接着剤', 'ネイルグルー',
         }:
             return 'ネイルチップ用接着剤'
+    # Verified Jan 1-2 recurrence: the six NAS products and purchase
+    # decision were identical to the published home NAS article. Require
+    # explicit household context for a generic NAS label; retain specialist
+    # enterprise/rackmount/NAS-drive/backup accessory intents.
+    if key in {'nas', 'nasネットワーク接続ストレージ', 'nasネットワーク対応ストレージ'}:
+        context = _normalize(' '.join(str(record.get(k) or '') for k in ('query', 'intent_key')))
+        if (re.search(r'家庭|自宅|home', context)
+                and not re.search(r'業務|法人|企業|ラックマウント|enterprise|rackmount', context)):
+            return '家庭用nas'
+    if key in {'pc用kvmスイッチ', 'パソコン用kvmスイッチ'}:
+        return 'kvmスイッチ'
     if key == 'usbマイク':
         intent = unicodedata.normalize("NFKC", str(record.get('query') or '')).lower()
         if re.search(r'パソコン|(?<![a-z0-9])pc(?![a-z0-9])', intent) and not re.search(
@@ -191,6 +202,31 @@ def _same_purchase_intent(candidate: dict, prior: dict) -> bool:
     theme = planning_purchase_key(candidate, str(candidate.get('product_theme') or ''))
     old_theme = planning_purchase_key(prior, str(prior.get('product_theme') or ''))
     return bool(theme and old_theme and theme == old_theme)
+
+
+def confirmed_published_purchase_conflict(candidate: dict) -> dict | None:
+    """Pre-resume safety for the two live COO-confirmed synonym families.
+
+    Never infer a duplicate from similar keywords, partially overlapping axes,
+    or a historical job alone. A currently published exact canonical peer is
+    required; the caller preserves all already-reviewed/published jobs.
+    """
+    key = planning_purchase_key(candidate, str(candidate.get('product_theme') or ''))
+    if key not in {'家庭用nas', 'kvmスイッチ'}:
+        return None
+    from growth_recovery import load_job
+    for row in json.loads(ARTICLES.read_text(encoding='utf-8')):
+        if row.get('slug') == candidate.get('slug') or row.get('category') != candidate.get('category'):
+            continue
+        if planning_purchase_key(row, product_theme(row)) != key:
+            continue
+        try:
+            prior = load_job(row['slug'])
+        except (FileNotFoundError, ValueError, KeyError):
+            continue
+        if prior.get('current_stage') == 'PUBLISHED' and prior.get('published_commit'):
+            return {'slug': row['slug'], 'purchase_key': key}
+    return None
 
 
 def _active_topic_intents() -> list[dict]:

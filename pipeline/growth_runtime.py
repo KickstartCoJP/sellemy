@@ -95,6 +95,11 @@ def _execute_job(slug: str, result: dict, *, cache_only: bool = False, lane: str
                 if reviewer_receipt.get('review_passed') is not True:
                     raise GrowthRuntimeError('reviewer omitted pass receipt')
                 continue
+            if action == 'duplicate_discarded':
+                result['status'] = 'confirmed_duplicate_discarded_before_product'
+                result['duplicate_reason'] = inspected.get('reason')
+                result['published'] = False
+                return None
             if action in {'coo_review','ceo_review'}:
                 result['status'] = 'awaiting_coo_final_review' if action == 'coo_review' else 'awaiting_chatgpt_final_review'
                 result['published'] = False
@@ -383,6 +388,12 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                     result['status'] = 'recovery_deferred'
                     return result
             raise
+        if commit is None and result.get('status') == 'confirmed_duplicate_discarded_before_product':
+            decision = result.get('controller_decision') or {}
+            if not result.get('recovery_mode') and publish and scheduled and decision.get('allowed'):
+                result['recovery_schedule'] = execute_role('scheduler', request={
+                    'operation': 'reschedule_after_failure', 'failed_slot': decision['slot']})
+            return result
         if commit is None and result.get('status') in {'planning_research_hold','provider_deferred'}:
             return result
         if commit is None and result.get('status') in {'awaiting_coo_final_review','awaiting_chatgpt_final_review','ready_for_publication'}:
