@@ -34,6 +34,20 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
                                  request_product_reselection, product_search_progress)
     state = load_job(slug)
     retry = (state.get('provider_retry') or {}).get('role')
+    if (state.get('current_stage') == 'DISCARDED'
+            and str(state.get('discard_reason') or '').startswith('confirmed_published_purchase_conflict:')):
+        return {'slug':slug,'action':'duplicate_discarded','reason':state['discard_reason']}
+    if (state.get('source') == 'runtime' and state.get('status') == 'ACTIVE'
+            and state.get('current_stage') in {'WRITER_PENDING','QA_FAILED'}
+            and not state.get('review_id') and not state.get('published_commit')):
+        from planning_runtime import confirmed_published_purchase_conflict
+        conflict = confirmed_published_purchase_conflict(read_artifact(slug,'topic.json',{}) or {})
+        if conflict:
+            from growth_recovery import discard
+            reason = 'confirmed_published_purchase_conflict:' + conflict['slug'] + ':' + conflict['purchase_key']
+            # Normal discard event; no article, QA receipt or published data changes.
+            discard(slug, reason)
+            return {'slug':slug,'action':'duplicate_discarded','reason':reason}
     if (state.get('current_stage') == 'QA_FAILED'
             and state.get('legacy_writer_recovery_sha256')):
         return {'slug':slug,'action':'reviewer'}

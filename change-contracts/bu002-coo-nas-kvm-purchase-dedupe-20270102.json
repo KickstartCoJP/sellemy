@@ -1,0 +1,11 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 03:02 JST Sellemy完全復旧、既存の明確重複排除指示",
+  "instruction": "実際に再発した家庭用NAS・PC用KVMスイッチの同一購入目的を企画時に正規化し、既に投入済みの明確な未レビュー重複もProduct再試行前に排除する。",
+  "implementer": "COO",
+  "canonical_refs": ["https://www.sellemy.jp/article/gadget/home-network-attached-storage.html", "https://www.sellemy.jp/article/gadget/kvm-switches-for-computers.html"],
+  "allowed_paths": ["pipeline/planning_runtime.py", "pipeline/role_stage_exec.py", "pipeline/growth_runtime.py", "tests/test_coo_nas_kvm_dedupe_20270102.py", "change-contracts/bu002-coo-nas-kvm-purchase-dedupe-20270102.json"],
+  "preserved_rules": ["家庭用NASの同義語は家庭・自宅の明示がある場合のみ、法人用・ラックマウント・HDD等別の用途は抑制しない。KVMスイッチの確認済み同義語だけを加える。", "Product再試行前の除外は既刊がPUBLISHEDかつcommitあり、未レビュー・未公開のruntime Active案件、確認済み2購入目的に限る。既存レビュー、差戻し、公開済み記事、商品・QA・承認・認証・HTTP検索に変更なし。除外を承認・公開と計上しない。"],
+  "acceptance_tests": ["tests/test_coo_nas_kvm_dedupe_20270102.py"]
+}
