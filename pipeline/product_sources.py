@@ -140,8 +140,10 @@ def fetch_amazon_item_source(asin, listing_title, *, review_status=False, includ
         return None
     url = f'https://www.amazon.co.jp/dp/{asin}'
     try:
-        response = requests.get(url, timeout=20, headers={'User-Agent': 'Mozilla/5.0'})
-        direct = {'url': response.url, 'status_code': response.status_code, 'text': response.text}
+        from amazon_http_item_access import get_item
+        response = get_item(url, requests.get, timeout=20, headers={'User-Agent': 'Mozilla/5.0'})
+        direct = ({'url': response.url, 'status_code': response.status_code, 'text': response.text}
+                  if response is not None else None)
     except requests.RequestException:
         direct = None
     valid_url = lambda value: bool(re.match(
