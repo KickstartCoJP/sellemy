@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "0e219a983930ccb2f62542254df0840ab56aa8c2d8be69315046df6fc5498eec",
+  "generated_at": "2027-01-01T19:47:50.887316+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "26cf62be9bab97a25baf666190e259c46c399e417fd9717f8d0cc051b254cbff",
+  "member_binding_revision": 234,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "cbb695c5524bc99afbee9b8d1886fbcfb5c1ec4508a19d92afd46402693a625b",
+  "public_asset": {
+    "bytes": 134090,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "26cf62be9bab97a25baf666190e259c46c399e417fd9717f8d0cc051b254cbff",
+    "public_sha256": "3f70901c961310f9fd49c153b60dd5464d2cd42cb56a8880d0559b500722c645",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 99.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T04-04-09-01a2d2a3-55c1-76e2-97a2-c06ba255ae67.jsonl",
+      "used_percent": 1.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 99.0,
+    "roll": 99,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-01T19:47:50.888495+00:00",
+  "summary": "家庭の収納場所で救急箱の仕切りに手当用品を整理する場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d2a3-55c1-76e2-97a2-c06ba255ae67",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 94238,
+    "input_tokens": 100291,
+    "output_tokens": 729,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 101020,
+    "uncached_input_tokens": 6053
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home_organization",
+  "visual_qa": {
+    "image_sha256": "26cf62be9bab97a25baf666190e259c46c399e417fd9717f8d0cc051b254cbff",
+    "model": "gpt-6-sol",
+    "reason": "開いた救急箱に薬や応急手当用品が整理されており、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

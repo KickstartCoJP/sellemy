@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "0e219a983930ccb2f62542254df0840ab56aa8c2d8be69315046df6fc5498eec",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19244,
+    "member_binding_revision": 4,
+    "output_tokens": 1000,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 260,
+    "reused_product_qa": true,
+    "session_id": "01a2d29b-4ebc-7903-9440-ec850c5ecb17",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "cbb695c5524bc99afbee9b8d1886fbcfb5c1ec4508a19d92afd46402693a625b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「First Aid Bag」とあり、家庭で使う救急用品の収納バッグとして紹介できる。収納ポケットについても「many pockets inside」と記載されている。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報の「MUJI Polypropylene First Aid Kit White Gray KG0WYA4S」から、型番のある救急箱として識別できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_storage",
+            "quote": "First Aid Bag FIRST AID S (First Aid) 7.1 x 5.0 x 2.2 inches (18 x 12.5 x 5.5 cm)"
+          }
+        ],
+        "reason": "掲載情報に「First Aid Bag FIRST AID S」および「18 x 12.5 x 5.5 cm」とあり、小さめのバッグにまとめる切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "compact_storage",
+            "quote": "Medico First Aid Box S Ivory W 6.5 x D 4.3 x H 4.7 inches (16.5 x 11 x 12 cm) 640748"
+          }
+        ],
+        "reason": "掲載情報に「Medico First Aid Box S」「16.5 x 11 x 12 cm」「640748」とあり、小さめの箱として紹介できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "divided_storage",
+            "quote": "RYOHIN Lab Medicine Box, 2-Tier, Divider, Handle"
+          }
+        ],
+        "reason": "掲載情報に「2-Tier, Divider」とあり、仕切りで小物を分ける切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "divided_storage",
+            "quote": "Keep small items tidy in the shallow tray."
+          }
+        ],
+        "reason": "掲載情報に型番640793と「Keep small items tidy in the shallow tray」とあり、トレーで小物を分ける切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも家庭用救急用品を収納するバッグまたは箱で、割り当てられた紹介切り口に適合する。p4とp6は同じメディコ系列だが、掲載情報ではp4が型番640748のSサイズで「without dividers」、p6が型番640793で「shallow tray」を備える別の構造・寸法の商品として識別できる。記事は未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
