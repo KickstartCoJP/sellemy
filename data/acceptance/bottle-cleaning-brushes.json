@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "effca9f9074eb43ef13a4f53d8d6c07e87ba66ec0daaec062644ff60be6e8114",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19883,
+    "member_binding_revision": 4,
+    "output_tokens": 1085,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 246,
+    "reused_product_qa": true,
+    "session_id": "01a2d33e-1b79-7772-bb6d-47e53e83211a",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a62c8ef1b3da1773fa462f0945d85657af4e81ce0bc562c74a4426012c94f9c7",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はCoralpearlの大小2本セットのボトルブラシと示す。長さと毛径の異なる2本という構成を紹介できる。人気・定番の切り口には観測された評価・レビュー件数もある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報はUervotonの長柄シリコン製ボトルブラシと示す。p1とはブランドとブラシ素材・構成が異なる。人気・定番の切り口には観測された評価・レビュー件数もある。抗菌性や耐熱性は推薦根拠に含めない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sponge_head",
+            "quote": "Product Information: Main unit with sponge: 1 piece, Replacement sponge: 1 piece"
+          }
+        ],
+        "reason": "掲載情報は3Mのボトル用スポンジ本体と交換スポンジ1個のセットと示す。交換品だけの掲載ではなく、スポンジで洗う切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "sponge_head",
+            "quote": "象印 ボトル用スポンジ 水筒用 お手入れグッズ MB-AA01-J"
+          }
+        ],
+        "reason": "掲載情報は象印の型番MB-AA01-Jのボトル用スポンジと示す。スポンジで洗う切り口に合い、p3とはブランド・型番が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_head",
+            "quote": "当店のシリコンブラシの毛は柔らかく耐久性があります"
+          }
+        ],
+        "reason": "掲載情報はddLUCKのシリコン製瓶ブラシと示し、ブラシの毛にも言及している。ブラシ毛で洗う切り口に合う。安全性や洗浄効果の宣伝文句は推薦根拠に含めない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brush_head",
+            "quote": "仕様・混率 : 柄：ステンレス　毛：ポリプロピレン"
+          }
+        ],
+        "reason": "掲載情報は無印良品の型番15252701のボトル用ブラシと示し、毛材をポリプロピレンと記載している。ブラシ毛で洗う切り口に合い、p5とはブランド・毛材が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事なしの根拠レビュー。6商品はいずれもボトル洗い用の本体で、掲載情報から異なる商品として識別できる。各商品は割り当てられた紹介切り口に合い、確認できた形状・素材・セット内容を使って個別に紹介できる。販売文中の抗菌性、傷つきにくさ、洗浄性能などは検証済みの効果として扱わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
