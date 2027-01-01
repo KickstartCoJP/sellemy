@@ -1,0 +1,48 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "COO-SELLEMY-PDC-RUNTIME-DEPLOYED-20270101-001 / unified:BU002-PDC-COLLISION-SCOPE-20261230-CORRECTED",
+  "instruction": "第2段階。旧PR #1263の指定ロット限定稿を廃し、メーカー全製造ロット対象の訂正済み安全原稿の固定3SHAのみ反映。対象の推薦・3購入リンク除去、残り5商品15導線保持。旧6品QAはGit履歴に保存し現行版から除外。次の通常刊行の承認済み#1543で対象限定台帳整理を実施し公開三面/DB/後続刊行を照合。",
+  "implementer": "sellemy-ops direct",
+  "canonical_refs": [
+    "https://github.com/KickstartCoJP/sellemy/pull/1263",
+    "COO-SELLEMY-PDC-RECALL-SCOPE-SOURCE-20261224-001",
+    "https://github.com/KickstartCoJP/sellemy/pull/1543",
+    "https://www.p-dc.com/file/common/images/pdc_info_20261221.pdf",
+    "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13094"
+  ],
+  "allowed_paths": [
+    "article/beauty/wash-off-face-masks.html",
+    "data/payloads/wash-off-face-masks.json",
+    "data/evidence/wash-off-face-masks.json",
+    "data/acceptance/wash-off-face-masks.json",
+    "tests/test_pdc_hsk_corrected_article_20270101.py",
+    "change-contracts/bu002-pdc-hsk-corrected-article-20270101.json"
+  ],
+  "preserved_rules": [
+    "同一URL、他5品15リンク（大関含む）、画像、比較グループ整合、通常刊行維持。",
+    "共有DB/JSON/一覧を静的変更しない。承認済#1543の3SHA限定の通常刊行経路で対象1行・対象DB紐付けのみ処理。",
+    "旧承認と旧6品QAを再利用しない。新稿は独立QA・正式CEO決裁後のみ公開。"
+  ],
+  "acceptance_tests": [
+    "tests/test_pdc_hsk_corrected_article_20270101.py"
+  ],
+  "supersedes_review_id": "unified:STAGING-GH-e0686bb5a997e375d6a064f4ef59b8e1ea81d9bb",
+  "supersession_owner_message_id": "SELLEMY-CTO-PDC-EXISTING-CORRECTED-CARD-20261230-001",
+  "supersession_correction_message_id": "COO-SELLEMY-PDC-RECALL-SCOPE-SOURCE-20261224-001",
+  "supersession_reason": "メーカー公式PDFはJAN4961989609508の全製造ロットを自主回収。旧ロット限定文は訂正必須。旧PRは既に未merge閉鎖・明示取下げ済み。新稿は独立QA・別決裁。",
+  "prior_withdrawal_message_id": "CEO-REVIEW-WITHDRAWAL-c5ef6b6002d5f8fc910ac89f7ce00d7f09a08742a34f1f333b1a8693a3cad95d",
+  "old_contract_sha256": "a1c459bd2a5cb18b7c681e23950e2d538e3d4c4ce27fb05aeeb489034592bbca",
+  "runtime_review_id": "unified:STAGING-GH-60b2afc4d3ad62cfe3c5b961c5d8f9391aba9fbd",
+  "runtime_deployed_sha": "5af4914ace3528739155e790bd9defc3e953f684",
+  "safety_evidence": {
+    "article_sha256": "449edeb229bac4a1a10a18d72d9bdf5c46cc51896ce905ab00778c3f87b8502b",
+    "payload_sha256": "41a63ea6096303c44513adcf943442c1561f3b3e517821159cd2a135d1de4db8",
+    "evidence_sha256": "463c2ffac857f27a3093e346dca57866a0622adfb9dda4eef85af77735997708",
+    "manufacturer_pdf_sha256": "553990fb7afc4f30fe3459533a336d8ed78eeb4d1975aaa4777f3b62d7a6d8ee",
+    "jan": "4961989609508",
+    "asin": "B0HGWXMHKV",
+    "manufacturer_scope": "全製造ロット",
+    "pmda_scope": "届出上の出荷25ロット（メーカー回収範囲を限定しない）"
+  }
+}
