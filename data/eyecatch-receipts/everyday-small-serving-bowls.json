@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "89490673a57dde7cfe4b9d2d0c59e072cb824a6df0bdd7cdc7aa3f5299917c5f",
+  "generated_at": "2027-01-02T06:40:32.024009+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "e702391f2047072b811079b4d4f49c1f61d53701bbcf61092d09f16c5f63317f",
+  "member_binding_revision": 237,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "19e534401d012eaafa430afced1ffd63a863bea0976ef169a95da1133a3e5fbd",
+  "public_asset": {
+    "bytes": 124686,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "e702391f2047072b811079b4d4f49c1f61d53701bbcf61092d09f16c5f63317f",
+    "public_sha256": "1ebd4094a187753f635f27e3363c8febc8d37e312e6a1ccbbbbafbc4728cca39",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T14-47-01-01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 89,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T06:40:32.025096+00:00",
+  "summary": "普段の食卓で小鉢に副菜を盛る場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 81035,
+    "input_tokens": 85378,
+    "output_tokens": 775,
+    "reasoning_output_tokens": 25,
+    "total_tokens": 86153,
+    "uncached_input_tokens": 4343
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial dining scene",
+  "visual_qa": {
+    "image_sha256": "e702391f2047072b811079b4d4f49c1f61d53701bbcf61092d09f16c5f63317f",
+    "model": "gpt-6-sol",
+    "reason": "小鉢に料理を盛り付ける食卓の場面で、手指や器に明らかな形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
