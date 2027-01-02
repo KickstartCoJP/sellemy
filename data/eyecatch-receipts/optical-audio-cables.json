@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "464b6f6c73d2267ec19b070036197c2a1bdf65b1e9027478a33cc59e0d10e554",
+  "generated_at": "2027-01-02T05:02:58.695668+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c653a3b3353c6bdf90d2997d8696726f309bf1d7d6deb9a2dc29ee212409cd3c",
+  "member_binding_revision": 236,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "468af612a768e6fdf9039489679b09459ef3797b1be8b06ece7df17f8c4cc79e",
+  "public_asset": {
+    "bytes": 100934,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c653a3b3353c6bdf90d2997d8696726f309bf1d7d6deb9a2dc29ee212409cd3c",
+    "public_sha256": "369a1e3acc22cab4561b4b2425ab5c75fbb8e5885e593bf7427a32c2d74c7d1a",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 76.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T07-10-40-01a2d34e-15c6-74b2-b4c0-715ea9238299.jsonl",
+      "used_percent": 24.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 76.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T05:02:58.697380+00:00",
+  "summary": "角型TOSLINKとMini TOSLINKの端子を、接続前のリビングの一場面で示した1536x1024 PNG。",
+  "thread_id": "01a2d4c6-9298-7ed0-bdd9-5a76ec633b07",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 118992,
+    "input_tokens": 149295,
+    "output_tokens": 936,
+    "reasoning_output_tokens": 120,
+    "total_tokens": 150231,
+    "uncached_input_tokens": 30303
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living editorial",
+  "visual_qa": {
+    "image_sha256": "c653a3b3353c6bdf90d2997d8696726f309bf1d7d6deb9a2dc29ee212409cd3c",
+    "model": "gpt-6-sol",
+    "reason": "光デジタル音声端子と2種類のケーブル端子が写っており、手や物体に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

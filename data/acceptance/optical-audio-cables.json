@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "464b6f6c73d2267ec19b070036197c2a1bdf65b1e9027478a33cc59e0d10e554",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 21433,
+    "member_binding_revision": 4,
+    "output_tokens": 1090,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 301,
+    "reused_product_qa": true,
+    "session_id": "01a2d4be-3f66-7790-976b-e58214c8e30b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "468af612a768e6fdf9039489679b09459ef3797b1be8b06ece7df17f8c4cc79e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "EMKの角型TOSLINKケーブル。掲載タイトルに「EMK Optical Digital Audio Optical Cable SPDIF OPTICAL TOSLINK Toslink Square」とあり、定番の角型接続を探す読者に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "EMKの片側L型TOSLINKケーブル。掲載情報に「One-Sided L-Shaped Optical Digital Cable」とあり、p1とは端子の構造が異なる。設置スペースに応じた選択肢として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mini_toslink",
+            "quote": "EMK Optical Digital Cable Convert Square Round Mini TOSLINK 3.5mm Mini Toslink Audio Optical Cable"
+          }
+        ],
+        "reason": "EMKの角型とMini TOSLINKをつなぐケーブル。掲載タイトルに「Convert Square Round Mini TOSLINK 3.5mm」とあり、割当先の端子形状に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "mini_toslink",
+            "quote": "RAWAUX 24K Gold-Plated Toslink to Mini Toslink Optical Digital Cable"
+          }
+        ],
+        "reason": "RAWAUXのTOSLINKとMini TOSLINKをつなぐケーブル。掲載情報に「RAWAUX 24K Gold-Plated Toslink to Mini Toslink Optical Digital Cable」とあり、p3とは別ブランドの商品として識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "standard_toslink",
+            "quote": "Compatible with devices featuring Toslink / S/PDIF (square optical terminals)"
+          }
+        ],
+        "reason": "BENFEIの角型TOSLINKケーブル。掲載情報に「Compatible with devices featuring Toslink / S/PDIF (square optical terminals)」とあり、角型端子同士をつなぐ用途に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "standard_toslink",
+            "quote": "Ideal for devices with optical cable connectors (rectangular)"
+          }
+        ],
+        "reason": "VANAUXの角型TOSLINKケーブル。掲載情報に「devices with optical cable connectors (rectangular)」とあり、割当先の用途に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のEvidence審査。6件はいずれも光デジタル音声ケーブルとして識別でき、各紹介切り口に2件ずつ適合する。p1とp2は同じEMKだが、掲載情報に通常の角型ケーブルと片側L型ケーブルという構造上の違いがある。ほかに同一商品の色・包装違いと示す根拠はない。各商品の端子や用途を根拠に紹介できる。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
