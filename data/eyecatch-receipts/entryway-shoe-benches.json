@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "fe20585b80c5c1b3da466005d87b3ba3663330e273ed47f7cb56f0187ceb2340",
+  "generated_at": "2027-01-02T14:02:24.120301+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "914fc81d1fa7a33bd2675bdbf857cc10e5bafaac052a23ea0fecfa5fb6c8e8d4",
+  "member_binding_revision": 240,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "e8f91b8753187918ead6beb08853960e2abbd2c15b0bbb781c83aa49aaaacedb",
+  "public_asset": {
+    "bytes": 133536,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "914fc81d1fa7a33bd2675bdbf857cc10e5bafaac052a23ea0fecfa5fb6c8e8d4",
+    "public_sha256": "f01d223af25438caed99c57f8d27b4a273c842a8b16eaa40b959682aebf8766b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 68.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T20-01-42-01a2d60f-fdaf-7dd2-9dfe-832cc10d2c2a.jsonl",
+      "used_percent": 32.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 68.0,
+    "roll": 18,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T14:02:24.121630+00:00",
+  "summary": "1536x1024 PNG showing a person seated on an entryway bench while putting on shoes, with shoe storage and walkway visible.",
+  "thread_id": "01a2d6b4-a2ec-7af0-8fbf-dbb68ba26732",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 66341,
+    "input_tokens": 98065,
+    "output_tokens": 739,
+    "reasoning_output_tokens": 130,
+    "total_tokens": 98804,
+    "uncached_input_tokens": 31724
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "914fc81d1fa7a33bd2675bdbf857cc10e5bafaac052a23ea0fecfa5fb6c8e8d4",
+    "model": "gpt-6-sol",
+    "reason": "玄関のベンチに座って靴を履く場面で、明らかな人体や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
