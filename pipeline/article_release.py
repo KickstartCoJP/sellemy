@@ -60,79 +60,164 @@ def _write_pin(path: Path, value: dict) -> None:
             os.unlink(name)
 
 
+_PR_FIELDS = "number,headRefName,headRefOid,state,mergeCommit,baseRefName,isCrossRepository"
+
+
+def _check_pr(pr: dict, pinned: dict, base: str, branch: str) -> str:
+    if (pr.get("baseRefName") != "main" or pr.get("isCrossRepository") is not False
+            or pr.get("headRefName") != branch):
+        raise ArticleReleaseError("publication PR target changed")
+    head = pr.get("headRefOid")
+    if pinned.get(head) != base:
+        raise ArticleReleaseError("publication PR head was not pinned for this base")
+    return head
+
+
 def _versioned_pr(root: Path, slug: str, candidate: str, base: str, *,
                   review_id: str, state_dir: Path, actor: str) -> tuple[str, dict]:
-    """Durably pin approved content; reuse its one branch across transient retries.
+    """Reuse the exact candidate on the same base; retire only our stale PR.
 
-    The caller holds PublishGate. Only a candidate pinned before push can be
-    reused or replaced. A remote branch with an unrecognized head fails closed.
+    The caller holds PublishGate. A fresh base needs a fresh publication unit
+    and a new branch to satisfy the existing pre-push gate, never a force push.
+    No replacement is opened until every known old PR is conclusively retired.
     """
     paths = _version_paths(slug)
     blobs = _blobs(root, candidate, paths)
     identity = {"review_id": review_id, "slug": slug, "actor": actor, "blobs": blobs}
     key = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()
-    branch = f"article-release/{slug}-v{key[:24]}"
     file = state_dir / f"{key}.json"
     if file.exists():
         try:
             pin = json.loads(file.read_text())
         except (OSError, ValueError) as exc:
             raise ArticleReleaseError("publication pin unreadable; refusing a replacement") from exc
-        if pin.get("identity") != identity or not isinstance(pin.get("candidates"), dict):
+        if (pin.get("identity") != identity or not isinstance(pin.get("candidates"), dict)
+                or not isinstance(pin.get("bases"), dict)):
             raise ArticleReleaseError("publication pin identity changed")
     else:
-        pin = {"identity": identity, "candidates": {}}
-    # Record the candidate before any remote mutation, so an interrupted
-    # push/create can be distinguished from an unrecognized remote head.
+        pin = {"identity": identity, "candidates": {}, "bases": {}}
+    def branch_for(revision):
+        return f"article-release/{slug}-v{key[:24]}-b{revision[:16]}"
     pin["candidates"][candidate] = base
+    pin["bases"].setdefault(base, {"branch": branch_for(base)})
     _write_pin(file, pin)
-    prs = _gh(root, "pr", "list", "--repo", REPO, "--head", branch, "--state", "all",
-              "--limit", "10", "--json", "number,headRefOid,state,mergeCommit,baseRefName,isCrossRepository")
-    if not isinstance(prs, list) or len(prs) > 1:
-        raise ArticleReleaseError("publication version has ambiguous PR history")
-    pr = prs[0] if prs else None
-    if pr:
-        if pr.get("baseRefName") != "main" or pr.get("isCrossRepository") is not False:
-            raise ArticleReleaseError("publication PR target changed")
-        prior = pr.get("headRefOid")
-        if prior not in pin["candidates"]:
-            raise ArticleReleaseError("publication PR head was not pinned")
-        if pr.get("state") == "MERGED":
-            return prior, pr
-        if pr.get("state") != "OPEN":
-            raise ArticleReleaseError("publication version PR was closed; not reopened")
-    ref = f"refs/heads/{branch}"
-    rows = _run(root, "git", "ls-remote", "--heads", "origin", ref).stdout.splitlines()
-    if len(rows) > 1:
-        raise ArticleReleaseError("publication branch identity ambiguous")
-    remote = rows[0].split()[0] if rows else None
-    if remote:
-        if remote not in pin["candidates"] or (pr and remote != prior):
-            raise ArticleReleaseError("publication branch head was not pinned")
-        _run(root, "git", "fetch", "origin", ref, "--quiet")
-        if (_run(root, "git", "rev-parse", remote + "^").stdout.strip() != pin["candidates"][remote]
-                or _blobs(root, remote, paths) != blobs):
-            raise ArticleReleaseError("pinned publication artifact changed")
-        if pin["candidates"][remote] == base:
-            candidate = remote  # resume exact prior candidate (including its HTML)
-        else:
-            # A genuine main advance requires rebasing shared catalog data.
-            # Keep the same PR; CAS permits replacing only our known old head.
-            _run(root, "git", "push", f"--force-with-lease={ref}:{remote}",
-                 "origin", f"{candidate}:{ref}")
-    else:
+
+    # Observe the complete history of this pinned version before changing any
+    # branch. A previously merged PR takes precedence over another attempt.
+    observed = {}
+    merged = []
+    for revision, entry in pin["bases"].items():
+        branch = entry.get("branch")
+        if not re.fullmatch(r"[0-9a-f]{40}", revision) or branch != branch_for(revision):
+            raise ArticleReleaseError("publication base pin invalid")
+        if revision != base and _run(root, "git", "merge-base", "--is-ancestor",
+                                      revision, base, check=False).returncode:
+            raise ArticleReleaseError("publication main history changed unexpectedly")
+        prs = _gh(root, "pr", "list", "--repo", REPO, "--head", branch, "--state", "all",
+                  "--limit", "10", "--json", _PR_FIELDS)
+        if not isinstance(prs, list) or len(prs) > 1:
+            raise ArticleReleaseError("publication version has ambiguous PR history")
+        pr = prs[0] if prs else None
+        known = entry.get("pr_number")
+        if pr is None and known is None and entry.get("create_requested") and revision != base:
+            # A create response could have been lost just before main advanced.
+            # Verify the exact old branch via the REST listing as well before
+            # creating any replacement; never infer absence from a transport error.
+            owner = REPO.split("/", 1)[0]
+            rest = _gh(root, "api", "-X", "GET", f"repos/{REPO}/pulls",
+                       "-f", "state=all", "-f", f"head={owner}:{branch}", "-f", "per_page=10")
+            if not isinstance(rest, list) or len(rest) > 1:
+                raise ArticleReleaseError("publication old PR lookup ambiguous")
+            if rest:
+                pr = _gh(root, "pr", "view", str(rest[0]["number"]), "--repo", REPO, "--json", _PR_FIELDS)
+        if known is not None:
+            if not pr:
+                pr = _gh(root, "pr", "view", str(known), "--repo", REPO, "--json", _PR_FIELDS)
+            if pr.get("number") != known:
+                raise ArticleReleaseError("publication PR number changed")
         if pr:
+            head = _check_pr(pr, pin["candidates"], revision, branch)
+            entry["pr_number"] = int(pr["number"])
+            _write_pin(file, pin)
+            if pr.get("state") == "MERGED":
+                merged.append((head, pr))
+                continue
+            if pr.get("state") == "CLOSED":
+                expected = {"number": pr["number"], "head": head}
+                if (revision == base or entry.get("close_intent") != expected
+                        or pr.get("mergeCommit")):
+                    raise ArticleReleaseError("publication version PR was closed; not reopened")
+                continue
+            if pr.get("state") != "OPEN":
+                raise ArticleReleaseError("publication PR state unknown")
+        ref = f"refs/heads/{branch}"
+        rows = _run(root, "git", "ls-remote", "--heads", "origin", ref).stdout.splitlines()
+        if len(rows) > 1:
+            raise ArticleReleaseError("publication branch identity ambiguous")
+        remote = rows[0].split()[0] if rows else None
+        if remote:
+            if pin["candidates"].get(remote) != revision or (pr and remote != head):
+                raise ArticleReleaseError("publication branch head was not pinned")
+            _run(root, "git", "fetch", "origin", ref, "--quiet")
+            if (_run(root, "git", "rev-parse", remote + "^").stdout.strip() != revision
+                    or _blobs(root, remote, paths) != blobs):
+                raise ArticleReleaseError("pinned publication artifact changed")
+        elif pr:
             raise ArticleReleaseError("open publication PR lost its branch")
-        _run(root, "git", "push", "origin", f"{candidate}:{ref}")
+        observed[revision] = (pr, remote)
+    if len(merged) > 1:
+        raise ArticleReleaseError("multiple merged releases for the same version")
+    if merged:
+        if any(pr for pr, _ in observed.values()):
+            raise ArticleReleaseError("merged version has an unexpected open PR")
+        return merged[0]
+    if sum(bool(pr) for pr, _ in observed.values()) > 1:
+        raise ArticleReleaseError("multiple active PRs for the same version")
+
+    # Real main advance: close only the exact obsolete, locally pinned PR.
+    # Persist close intent first, so a lost response can be reconciled later.
+    # Never force-push shared DB/catalog changes across the existing gate.
+    for revision, (pr, remote) in observed.items():
+        if revision == base or not pr:
+            continue
+        number = int(pr["number"])
+        fresh = _gh(root, "pr", "view", str(number), "--repo", REPO, "--json", _PR_FIELDS)
+        if _check_pr(fresh, pin["candidates"], revision, branch_for(revision)) != remote:
+            raise ArticleReleaseError("obsolete publication PR changed")
+        if fresh.get("state") == "MERGED":
+            return remote, fresh
+        if fresh.get("state") != "OPEN":
+            raise ArticleReleaseError("obsolete publication PR no longer open")
+        pin["bases"][revision]["close_intent"] = {"number": number, "head": remote}
+        _write_pin(file, pin)
+        _run(root, GH, "pr", "close", str(number), "--repo", REPO)
+        closed = _gh(root, "pr", "view", str(number), "--repo", REPO, "--json", _PR_FIELDS)
+        if _check_pr(closed, pin["candidates"], revision, branch_for(revision)) != remote:
+            raise ArticleReleaseError("obsolete publication PR changed during retirement")
+        if closed.get("state") == "MERGED":
+            return remote, closed
+        if closed.get("state") != "CLOSED" or closed.get("mergeCommit"):
+            raise ArticleReleaseError("obsolete publication PR retirement not confirmed")
+
+    branch = branch_for(base)
+    pr, remote = observed[base]
+    if remote:
+        candidate = remote  # Same base: reuse exact original HTML and candidate.
+    else:
+        _run(root, "git", "push", "origin", f"{candidate}:refs/heads/{branch}")
     if not pr:
+        # If creation response is lost, the exact branch remains the only
+        # permitted retry target and GitHub admits at most one open PR for it.
+        pin["bases"][base]["create_requested"] = True
+        _write_pin(file, pin)
         _run(root, GH, "pr", "create", "--repo", REPO, "--base", "main",
              "--head", branch, "--title", f"{actor}承認済み記事の公開：{slug}",
              "--body", f"{actor}による当該版の公開承認・品質検査を通過した記事のみを公開。対象：{slug}。")
-    pr = _gh(root, "pr", "view", branch, "--repo", REPO,
-             "--json", "number,headRefOid,state,mergeCommit,baseRefName,isCrossRepository")
-    if (pr.get("headRefOid") != candidate or pr.get("state") not in {"OPEN", "MERGED"}
-            or pr.get("baseRefName") != "main" or pr.get("isCrossRepository") is not False):
+    pr = _gh(root, "pr", "view", branch, "--repo", REPO, "--json", _PR_FIELDS)
+    if _check_pr(pr, pin["candidates"], base, branch) != candidate or pr.get("state") not in {"OPEN", "MERGED"}:
         raise ArticleReleaseError("publication PR changed during preparation")
+    pin["bases"][base]["pr_number"] = int(pr["number"])
+    _write_pin(file, pin)
     return candidate, pr
 
 

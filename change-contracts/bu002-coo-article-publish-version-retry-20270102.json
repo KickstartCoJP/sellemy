@@ -2,7 +2,7 @@
   "schema": "kickstart-change-contract/v1",
   "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
   "instruction_ref": "2027-01-02 CEO指示：Sellemy完全復旧、個別事例でなく汎用的対応",
-  "instruction": "通常記事の公開PRを同一正式承認版で一本化。CI待機・通信中断・本当のmain進行を区別し、既存PRと正確な候補を再開する。既にmerge済みの版は実機証跡を再確認し二重公開しない。",
+  "instruction": "通常記事の公開PRを同一正式承認版で一本化。CI待機・通信中断では同一基点の既存PRと正確な候補を再開。真の基点進行時は旧候補の閉鎖を確定してから新基点の公開単位を作る。既merge版は実機証跡を再確認し二重公開しない。",
   "implementer": "COO",
   "canonical_refs": [
     "TASK-BU002-PRODUCTION-ROUTING-20261207"
@@ -15,7 +15,7 @@
     "change-contracts/bu002-coo-article-publish-version-retry-20270102.json"
   ],
   "preserved_rules": [
-    "既存の承認・独立QA・公開ロック・change-contract CI・exact SHA merge・本番読戻しを維持。承認IDと正確なpayload/evidence/acceptance/eyecatch/webpのblobで版を固定。候補SHAを事前保存。現在のmainと同じ基点なら既存候補を再開、真のmain進行時のみ既知の自分の候補headへCASで同じPRを更新。未知のhead、別target、閉鎖PRは操作しない。merge済みはmain祖先と全記事版実ファイル・HTML一致を検証。過去PRのclose、追加外部サービス、新規配送、本番設定変更なし。"
+    "既存の承認・独立QA・公開ロック・change-contract CI・exact SHA merge・本番読戻しを維持。承認IDと正確なpayload/evidence/acceptance/eyecatch/webpのblobで版を固定し候補SHA、基点、PR番号を事前/取得時に保存。同基点は既存候補を再開。真のmain進行時のみ同一版の既知旧基点PRをhead/target照合し閉鎖意図保存、CLOSEDかつ未merge読戻し後に新基点1PRを作る。force push・既存契約回避なし。未知のhead、別target、外部閉鎖PR、未確認閉鎖は停止。merge済みはmain祖先と全記事版実ファイル・HTML一致を検証。過去の未管理PRには触れない。追加外部サービス、新規配送、本番設定変更なし。"
   ],
   "acceptance_tests": [
     "tests/test_article_release_version.py",
