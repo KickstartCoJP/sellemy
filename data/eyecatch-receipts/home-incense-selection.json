@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "4934412e91712ba8a54f90c9cf92fb13c6c0881686a7e4f8aa20f33c37d2f9f1",
+  "generated_at": "2027-01-02T11:03:02.360013+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7a52b3a1e1b6fa06b692c2b5cd6cfcb71e2c42d58ff67d7e7e49c060ae1d9a12",
+  "member_binding_revision": 239,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "72f6aef14d738096a2d3a3fd871ac097061907940d6452d8f90d5c6b01abc72d",
+  "public_asset": {
+    "bytes": 99528,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7a52b3a1e1b6fa06b692c2b5cd6cfcb71e2c42d58ff67d7e7e49c060ae1d9a12",
+    "public_sha256": "de178bce8c3dbd6a6397a4a20b761bf5ed982b97a038a6aa86ad5544b28bc8da",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T18-11-43-01a2d5ab-4de8-7332-adc3-c95dd774a9bc.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 12,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T11:03:02.361567+00:00",
+  "summary": "1536x1024 PNG verified. A hand arranges an unlit incense stick in a ceramic holder, with a cone nearby in a calm home setting.",
+  "thread_id": "01a2d60f-fdaf-7dd2-9dfe-832cc10d2c2a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 74043,
+    "input_tokens": 81452,
+    "output_tokens": 1220,
+    "reasoning_output_tokens": 256,
+    "total_tokens": 82672,
+    "uncached_input_tokens": 7409
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home editorial",
+  "visual_qa": {
+    "image_sha256": "7a52b3a1e1b6fa06b692c2b5cd6cfcb71e2c42d58ff67d7e7e49c060ae1d9a12",
+    "model": "gpt-6-sol",
+    "reason": "手や腕に明らかな形の異常はなく、室内のお香とお香立てが記事の内容に合っています。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
