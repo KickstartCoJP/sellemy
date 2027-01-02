@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "37208247c77315f10df06d9476faf752f586b6096a0845ff90c41d9da3ebd6c9",
+  "generated_at": "2027-01-02T03:02:23.942700+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "50a121eb2ca11007e35847daba443ed4b776b116dd6de53163d04da8e1791a5e",
+  "member_binding_revision": 235,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "3ccda61e48ed7d1977d077d688c1162dd11e97b19744ce039585ff75b78371c7",
+  "public_asset": {
+    "bytes": 130100,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "50a121eb2ca11007e35847daba443ed4b776b116dd6de53163d04da8e1791a5e",
+    "public_sha256": "3406ccb20a39af0754e5ca7a480e515f6607fe835f408fa5862f620b18294e08",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 84.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T07-10-40-01a2d34e-15c6-74b2-b4c0-715ea9238299.jsonl",
+      "used_percent": 16.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 84.0,
+    "roll": 22,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T03:02:23.943806+00:00",
+  "summary": "A hand picks a nail part from one organizer at a home manicure workspace. Verified PNG, 1536×1024.",
+  "thread_id": "01a2d34e-15c6-74b2-b4c0-715ea9238299",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 121725,
+    "input_tokens": 126056,
+    "output_tokens": 741,
+    "reasoning_output_tokens": 34,
+    "total_tokens": 126797,
+    "uncached_input_tokens": 4331
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_beauty_workspace",
+  "visual_qa": {
+    "image_sha256": "50a121eb2ca11007e35847daba443ed4b776b116dd6de53163d04da8e1791a5e",
+    "model": "gpt-6-sol",
+    "reason": "ネイルパーツを小分けにしたケースとピンセットが写っており、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
