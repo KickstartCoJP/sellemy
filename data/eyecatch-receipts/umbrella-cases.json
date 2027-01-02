@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "35fedfd2b6f9219d240eaeb983fb63b8ccde39287c0243f7b01e9da83dda18a5",
+  "generated_at": "2027-01-02T05:47:54.702986+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "7e8a25c35f94f2358d775bf0e6439d1bc0e20ea204e2190cef2abcccc634c8e7",
+  "member_binding_revision": 237,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "1c1efa76c5dd6369a8234f91126e123f420e2915c919594ec7928ce7cfaeae69",
+  "public_asset": {
+    "bytes": 152878,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "7e8a25c35f94f2358d775bf0e6439d1bc0e20ea204e2190cef2abcccc634c8e7",
+    "public_sha256": "4455e29e52d666788f88ea59eca807e066c00283c6c385c5864be00dae7c5988",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 74.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T14-01-53-01a2d4c6-9298-7ed0-bdd9-5a76ec633b07.jsonl",
+      "used_percent": 26.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 74.0,
+    "roll": 69,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T05:47:54.704319+00:00",
+  "summary": "雨の日の玄関で、折りたたみ傘をケースに収める場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 56132,
+    "input_tokens": 60824,
+    "output_tokens": 1098,
+    "reasoning_output_tokens": 152,
+    "total_tokens": 61922,
+    "uncached_input_tokens": 4692
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "7e8a25c35f94f2358d775bf0e6439d1bc0e20ea204e2190cef2abcccc634c8e7",
+    "model": "gpt-6-sol",
+    "reason": "傘をケースに入れる場面で記事の内容に合っており、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
