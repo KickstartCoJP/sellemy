@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "66fcf8fe3a07836b6ef8f815610457277534a598c14a340b92cfa49f8ed05857",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22391,
+    "member_binding_revision": 4,
+    "output_tokens": 1399,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 262,
+    "reused_product_qa": true,
+    "session_id": "01a2d51c-2417-72b3-8de3-067d3f994818",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "b48408c9cfbb865d5147f4b0a801dd522ed8a8cee0bdfc496dc1e672b2d775f2",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Brand Bmax\nOperating System Windows 11 Home\nCPU Model Celeron J3355\nPersonal computer design type Mini PC"
+          }
+        ],
+        "reason": "確認済み掲載情報に「Brand Bmax」「CPU Model Celeron J3355」「Personal computer design type Mini PC」とあり、デスクトップPCとして識別できる。評価情報もあり、「人気・定番」の切り口で小型PCとして紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "【8 GB Memory + 256 GB Storage | High-Performance Jasper Lake N4500 Processor】"
+          },
+          {
+            "axis_id": "popular",
+            "quote": "Personal computer design type Mini PC"
+          }
+        ],
+        "reason": "確認済み掲載情報に「Intel N4500 processor」「8 GB Memory」「Personal computer design type Mini PC」とあり、p1とは異なる構成の小型デスクトップPCとして紹介できる。評価情報もある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "refurbished_16gb_512gb",
+            "quote": "【整備済み品】DellデスクトップOptiPlex 3020/7020/9020SFF Corei7 CD/DVD内蔵 | windows11 デスクトップ&MS Office2024Home & Business搭載 初期設定済/WIFI 6/Bluetooth4.2/DP/VGA/USB3.1/4KHD対応/180日保証（メモリ16GB+SSD512GB）"
+          }
+        ],
+        "reason": "確認済み掲載情報に整備済みのDell OptiPlex 3020/7020/9020 SFF、16GB、SSD 512GBとある。出荷される系列内の具体的な型番は特定できないため、記事で一つの型番に断定せず紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "refurbished_16gb_512gb",
+            "quote": "【整備済み品】DellデスクトップOptiPlex3060SFFCorei5 8500デスクトップPC 16GB+SSD512GB"
+          }
+        ],
+        "reason": "確認済み掲載情報に整備済みのDell OptiPlex 3060 SFF、Core i5-8500、16GB、SSD 512GBとあり、指定された切り口に合う。p3の掲載系列とは異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "space_saving_forms",
+            "quote": "【Compact DM Enclosure for Space-Saving Setup】 Features a compact DM (Desktop Mini) enclosure. Easy to install in limited desk space, ideal for office PCs or home work environments."
+          }
+        ],
+        "reason": "確認済み掲載情報にHP EliteDeskの整備済みデスクトップPC、Core i5-8500T、DM筐体とある。限られた設置スペースで使う小型PCとして紹介できる。掲載名の「EliteDesk Pro/EliteDesk DM」から正確な型番は断定しない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "space_saving_forms",
+            "quote": "【Amazon.co.jp限定】Lenovo A105 AIO F0JS004BJP デスクトップpc 23.8インチ"
+          },
+          {
+            "axis_id": "space_saving_forms",
+            "quote": "パーソナルコンピュータ設計タイプ オールインワン"
+          }
+        ],
+        "reason": "確認済み掲載情報にLenovo A105 AIO F0JS004BJP、23.8インチ、オールインワンとあり、一体型デスクトップPCとして識別できる。p5とは設置形態が異なり、同じ切り口で紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事本文のない根拠情報のみの審査。6商品はいずれもデスクトップPCで、提示された3つの紹介切り口に各2商品が適合する。p1とp2は掲載情報上のCPU構成が異なり、p3とp4は記載されたOptiPlex系列とCPU構成が異なる。同一商品である積極的な根拠はない。各商品の形態や構成に基づく紹介が可能。掲載情報中の性能・安全性に関する宣伝表現を検証済みの実性能として扱うものではない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
