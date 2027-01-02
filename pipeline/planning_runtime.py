@@ -280,14 +280,17 @@ def _context() -> dict:
     retry_themes = next_themes()
     articles = json.loads(ARTICLES.read_text(encoding='utf-8'))
     themes = [product_theme(row) for row in articles]
+    # Expose the complete used product vocabulary before proposal generation,
+    # not only the recent portfolio score window. Active topics are included.
+    used = list(dict.fromkeys([*themes, *[str(row.get('product_theme') or '') for row in _active_topic_intents()]]))
     return {
         'today': date.today().isoformat(), 'allowed_categories': list(CATEGORIES),
         'exploration_seeds': json.loads(SEEDS.read_text(encoding='utf-8'))['categories'],
         'existing_article_count': len(articles),
-        'existing_article_themes': list(dict.fromkeys(themes[-RECENT_PORTFOLIO_WINDOW:])),
+        'existing_article_themes': [x for x in used if x],
         'portfolio': _portfolio_signals(articles),
         'amazon_search_recovery_themes': retry_themes,
-        'instruction': 'Product theme is product class; reject any already-used product class regardless of search intent, audience or angle. The complete historical deduplication list is enforced by rank_candidates after generation; the prompt includes only recent themes to avoid re-sending the entire portfolio. Prioritize re-evaluating the provided historical Amazon access-failure recovery themes as newly viable topics, regenerating complete current-schema proposals and rejecting any stale or duplicate intent through normal Planning QA. These historical failures were infrastructure errors, not quality rejections. Continue exploring fresh intents, respect the full article duplicate guard, and diversify across categories.',
+        'instruction': 'Product theme is product class; reject any already-used product class regardless of search intent, audience or angle. The full used product-class list includes all catalog and active job themes; choose a new purchase class rather than paraphrasing an existing one. The independent semantic screen after generation checks relevant actual purchase evidence across the full inventory in addition to exact rank guards. Prioritize re-evaluating the provided historical Amazon access-failure recovery themes as newly viable topics, regenerating complete current-schema proposals and rejecting any stale or duplicate intent through normal Planning QA. These historical failures were infrastructure errors, not quality rejections. Continue exploring fresh intents, respect the full article duplicate guard, and diversify across categories.',
     }
 
 

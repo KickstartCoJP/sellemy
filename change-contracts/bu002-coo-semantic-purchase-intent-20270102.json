@@ -1,0 +1,26 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 12:54 JST CEO直接指示：個別案件でなく汎用的な対応",
+  "instruction": "個別の表記追加による改修をやめ、通常記事の新規・補充企画を全既刊・制作中の商品購入目的から横断選定し、言い換えを既存の商品取得前ゲートで止める。既に着手した未レビュー旧案件は既刊実物との確定重複だけWriter前で止める。 新規企画は商品選定後に既刊との実商品重複がある場合のみ再検査する。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "TASK-BU002-PRODUCTION-ROUTING-20261207",
+    "TASK-BU002-SEARCH-DEMAND-PLANNING-20261209"
+  ],
+  "allowed_paths": [
+    "pipeline/planning_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "pipeline/semantic_purchase_intent.py",
+    "tests/test_semantic_purchase_intent.py",
+    "tests/test_planning_and_selection.py",
+    "change-contracts/bu002-coo-semantic-purchase-intent-20270102.json"
+  ],
+  "preserved_rules": [
+    "個別商品名辞書追加なし。企画生成に全使用済テーマ、全既刊・制作中を横断検索し、同義語・上位分類は候補検索だけに使う。意味判定は実際の先行資料、原文引用、別判定の一致が必須。曖昧・障害を重複否認にしない。旧未レビュー案件は既刊公開commitと現物2ASIN以上一致を追加条件、既存承認・差戻し・公開済は変更しない。新規外部API・モデル・キュー・追加課金・設定変更なし。既存ローカル推論と既存企画・補充・QA・商品取得・承認を維持。商品取得障害と承認件数は別。 初回候補の表記揺れ・親分類検索は判定根拠にしない。選定後の既刊2ASIN以上一致は実物の照合候補に限定し、意味判定の再確認が必須。"
+  ],
+  "acceptance_tests": [
+    "tests/test_semantic_purchase_intent.py",
+    "tests/test_planning_and_selection.py"
+  ]
+}

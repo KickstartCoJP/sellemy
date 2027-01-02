@@ -96,13 +96,14 @@ class ContinuousPlanningTests(unittest.TestCase):
             ]
             articles.write_text(json.dumps(rows, ensure_ascii=False))
             seeds = Path(tmp) / 'seeds.json'; seeds.write_text('{"categories": {}}')
-            with patch.object(planning_runtime, 'ARTICLES', articles), patch.object(planning_runtime, 'SEEDS', seeds):
+            with patch.object(planning_runtime, 'ARTICLES', articles), patch.object(planning_runtime, 'SEEDS', seeds), patch.object(planning_runtime, '_active_topic_intents', return_value=[]):
                 context = planning_runtime._context()
         self.assertNotIn('existing_articles', context)
         self.assertNotIn('existing_slugs', context)
         self.assertNotIn('recent_articles', context)
         self.assertIn('existing_article_themes', context)
         self.assertTrue(all('タイトル' not in x for x in context['existing_article_themes']))
+        self.assertEqual(len(context['existing_article_themes']), 320)
         self.assertLess(len(json.dumps(context, ensure_ascii=False)), 30000)
 
     def test_ranking_rejects_existing_intent_and_balances_categories(self):
