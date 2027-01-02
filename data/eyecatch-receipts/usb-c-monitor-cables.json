@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "016d52337570e2541b7d441bb6ce3d311df344cf382868f4435c3f8cfb78b693",
+  "generated_at": "2027-01-02T10:48:04.853477+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "a28c22128c0aa2564880c00cb5d4793c9307037e2a6f42f6b1da2f135f99e054",
+  "member_binding_revision": 238,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "614a99616664e09f89d05de23d1af3c499b03a51ce408a7ba77e7051b3e404f8",
+  "public_asset": {
+    "bytes": 110956,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "a28c22128c0aa2564880c00cb5d4793c9307037e2a6f42f6b1da2f135f99e054",
+    "public_sha256": "596c59b76acef5181360f24504169feee18bb592d330e86662820b04758b4a74",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 70.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T18-11-43-01a2d5ab-4de8-7332-adc3-c95dd774a9bc.jsonl",
+      "used_percent": 30.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 70.0,
+    "roll": 52,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T10:48:04.854665+00:00",
+  "summary": "USB-C端子とモニターまでのケーブルの取り回しを示す机上の場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d5ab-4de8-7332-adc3-c95dd774a9bc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 204823,
+    "input_tokens": 213908,
+    "output_tokens": 1496,
+    "reasoning_output_tokens": 75,
+    "total_tokens": 215404,
+    "uncached_input_tokens": 9085
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern desk connection scene",
+  "visual_qa": {
+    "image_sha256": "a28c22128c0aa2564880c00cb5d4793c9307037e2a6f42f6b1da2f135f99e054",
+    "model": "gpt-6-sol",
+    "reason": "手に持ったUSB-Cケーブル、ノートPCの接続口、外部モニターが自然に写っており、明らかな形状や人体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

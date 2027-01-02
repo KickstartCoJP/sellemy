@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "016d52337570e2541b7d441bb6ce3d311df344cf382868f4435c3f8cfb78b693",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20869,
+    "member_binding_revision": 4,
+    "output_tokens": 1258,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 370,
+    "reused_product_qa": true,
+    "session_id": "01a2d5fe-3d03-7dd0-8ed8-93879939347b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "614a99616664e09f89d05de23d1af3c499b03a51ce408a7ba77e7051b3e404f8",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazon Basics USB-C to USB-C 4 High-Speed Charging Cable, 40Gbps 8K Video, 240W"
+          }
+        ],
+        "reason": "Amazon BasicsのUSB-C 4ケーブルとして識別できる。掲載情報は映像出力対応を明記し、購入者の評価件数も観測されているため、定番候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "UGREEN USB C Cable, 240W, 4K/60Hz Video Output, USB 3.2, Gen2/10Gbps"
+          }
+        ],
+        "reason": "UGREENのUSB-C映像出力ケーブルとして識別できる。掲載情報に4K/60Hz映像出力の記載があり、購入者の評価件数も観測されている。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "routing_shape",
+            "quote": "UGREEN Innovative L-Shaped Design: The USB 3.1 C-C cable is an innovative L-shaped design"
+          }
+        ],
+        "reason": "UGREENの90度端子を備えた映像出力対応ケーブルとして識別でき、端子周辺の配線スペースを考える切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "routing_shape",
+            "quote": "4.9 inches (12.4 cm) / Neat Portable: The short USB C cable 4.9 inches (12.4 cm) is convenient for connecting to a power bank."
+          }
+        ],
+        "reason": "aceyoonの短いUSB-Cケーブルとして識別できる。掲載情報は12.4cmの長さと映像出力対応を明記しており、近接した機器間の配線を考える切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "8k_video",
+            "quote": "BENFEI Silicone USB-C Monitor Cable 3.3FT, 8K@60Hz 4K@240Hz"
+          }
+        ],
+        "reason": "BENFEIのシリコン製USB-Cモニターケーブルとして識別できる。掲載情報に8K@60Hz映像出力の記載がある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "8k_video",
+            "quote": "Type-C Cable, USB-C Cable, 240 W, PD Charging, 40 Gbps, Fast Data Transfer, 8K Video Output, Video Data Transfer, 3.3 ft (1 m)"
+          }
+        ],
+        "reason": "掲載情報にdeowayブランドとUSB-Cケーブルの商品種別があり、8K映像出力の記載もある。型番の欠落だけで商品不適合や重複とは判断できない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれもUSB-C映像出力ケーブルとして掲載され、各紹介切り口に沿って紹介できる。明白な重複や商品カテゴリの不一致を示す根拠はない。p2とp3は同ブランドだが、p3にはL字形状という識別できる特徴がある。記事は未提出のため、記事本文に関する項目は判定対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
