@@ -1,0 +1,11 @@
+{
+ "schema":"kickstart-change-contract/v1",
+ "task_id":"TASK-BU002-PRODUCTION-ROUTING-20261207",
+ "instruction_ref":"2026-12-18 17:20〜17:34 JST COOリンク同一性・QA修正・事後抜き打ち、2027-01-02 完全復旧",
+ "instruction":"既存の楽天・Yahoo検索導線で商品名・色・型番・数値を切断しない。QAは生成器とは独立に実際の検索先と承認済み見出しを照合する。",
+ "implementer":"COO",
+ "canonical_refs":["https://www.sellemy.jp/article/dailygoods/rice-bowls.html","https://www.sellemy.jp/article/beauty/beard-care-oils.html"],
+ "allowed_paths":["pipeline/renderer.py","pipeline/qa.py","tests/test_coo_affiliate_search_identity_20270102.py","change-contracts/bu002-coo-affiliate-search-identity-20270102.json"],
+ "preserved_rules":["AmazonのASIN/商品ID/タグと既存楽天・Yahooアフィリエイト設定を保持。本文、商品構成、画像、商品取得、独立QA、安全ルールを変更しない。検索リンクは検索でありSKU到達・在庫を保証しない。既刊・承認済み記事の書き換え・再生成・公開を行わない。"],
+ "acceptance_tests":["tests/test_coo_affiliate_search_identity_20270102.py"]
+}
