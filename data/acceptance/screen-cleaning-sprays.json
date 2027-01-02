@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "5e808fa3b9115778071976c5355cf112d8aa1409ac00a1c9f9e41ac41476a1f5",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20004,
+    "member_binding_revision": 4,
+    "output_tokens": 1172,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 314,
+    "reused_product_qa": true,
+    "session_id": "01a2d661-e72b-7020-a176-f977765d1cd2",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "9ea1658470ded87929bb4687e00c572dc8053509a7bdb8ec3b5e7d453ad67b62",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報に「クリーニングスプレー、マイクロファイバークロス」とあり、レンズと画面向けのキットとして識別できる。人気・定番の紹介切り口には、提示された評価4.3、レビュー3793件の観測値を利用できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Amazon掲載情報の「Cleaning Spray Liquid (for LCD) Stain Remover 100ml CD-SP4」から、液晶用のスプレーとして識別できる。提示された評価4.1、レビュー345件は人気・定番の紹介切り口に利用できる。掲載情報には特殊コーティング面に使えない旨の制限もある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lens_and_screen",
+            "quote": "A convenient cleaning cloth set for camera lenses, LCD screens, and cleaning glasses"
+          }
+        ],
+        "reason": "Amazon掲載情報に「a convenient cleaning cloth set for camera lenses, LCD screens, and cleaning glasses」とあり、レンズ・眼鏡と画面を扱うキットとして紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lens_and_screen",
+            "quote": "15ml cleaner designed for the most sensitive glasses and lenses"
+          }
+        ],
+        "reason": "Amazon掲載情報に「15ml cleaner designed for the most sensitive glasses and lenses」とあり、眼鏡・レンズ向けのスプレー液として紹介できる。p6の一体型キットとは掲載された商品形態が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "screen_focused",
+            "quote": "Clew Multi for Mac, 3.4 fl oz (100 ml), MacBook, iMac, LCD"
+          }
+        ],
+        "reason": "Amazon掲載情報に「Clew Multi for Mac, 3.4 fl oz (100 ml), MacBook, iMac, LCD」とあり、画面の手入れを中心に紹介できるクリーナーとして識別できる。除菌効果や特定画面への適合は、この審査で立証済みとは扱わない。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "screen_focused",
+            "quote": "This LCD screen cleaner features an integrated spray and microfiber design"
+          }
+        ],
+        "reason": "Amazon掲載情報に「integrated spray and microfiber design」とあり、画面向けのスプレー・クロス一体型クリーナーとして紹介できる。p4の15mlクリーニング液と同一商品であることを示す証拠はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも画面用クリーニングスプレーまたはスプレーを含むキットとして紹介でき、指定された各グループに適合する。p4は15mlのクリーニング液、p6はスプレーとクロスを一体化したキットであり、同一商品の色・包装違いを示す証拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
