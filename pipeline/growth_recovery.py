@@ -294,31 +294,14 @@ def recover_legacy_failed_jobs() -> list[str]:
     """
     recovered = []
     for row in all_jobs():
-        if row.get('status') not in {'ACTIVE', 'FAILED'} or row.get('current_stage') in {'STATE_HOLD', 'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'EYECATCH_PENDING', 'PUBLISH_PENDING', 'CEO_EDIT_QA_PENDING'}:
+        # This legacy migration is only a FAILED-job cleanup. An ACTIVE
+        # unfinished selection is not a schema violation, regardless of
+        # whether it has a complete selection receipt yet.
+        if row.get('status') != 'FAILED' or row.get('current_stage') in {'STATE_HOLD', 'CHAT_REVIEW_PENDING', 'COO_REVIEW_PENDING', 'EYECATCH_PENDING', 'PUBLISH_PENDING', 'CEO_EDIT_QA_PENDING'}:
             continue
-        # Approved legacy published articles are being repaired using their
-        # original evidence and current independent QA; never discard this
-        # explicitly admitted repair solely for pre-axis Planning metadata.
-        if row.get('provider_retry') or row.get('source') == 'legacy_repair' or row.get('published_commit'):
-            # A live published article cannot be discarded by legacy schema migration.
-            continue
-        # A current candidate-first grouping hold deliberately has no
-        # completed axis selection. It is not pre-axis legacy work. Keep the
-        # exact blocked receipt and checkpoint rather than silently discarding
-        # it in the legacy migration scan.
-        if (row.get('source') == 'runtime' and row.get('status') == 'ACTIVE'
-                and row.get('current_stage') == 'PRODUCT_HOLD'
-                and row.get('last_failure_code') == 'PLANNER_GROUPING_NOT_READY'):
-            # A damaged hold receipt is also not evidence of legacy
-            # selection. Only the separate strict recovery gate may resume it.
+        if row.get('provider_retry') or row.get('source') == 'legacy_repair' or row.get('published_commit') or row.get('review_id'):
             continue
         selection = read_artifact(row['slug'], 'selection.json', {}) or {}
-        if row.get('source')=='runtime' and row.get('status')=='ACTIVE' and row.get('current_stage') in {'WRITER_PENDING','QA_FAILED'}:
-            topic=read_artifact(row['slug'],'topic.json',{}) or {}
-            progress=product_search_progress(row['slug'])
-            evidence=read_artifact(row['slug'],'evidence.json',{}) or {}
-            if topic.get('candidate_first') is True and (not isinstance(progress,dict) or 'commit_pending' in progress or progress.get('fresh_in_progress') or not isinstance(evidence,dict) or not evidence.get('products')):
-                continue
         axes=selection.get('axes') or []
         flat=(selection.get('method')=='candidate_first_v1' and selection.get('grouping_mode')=='standard'
               and len(axes)==1 and axes[0].get('axis_id')=='popular' and len(axes[0].get('products') or [])==6)
@@ -937,6 +920,15 @@ def eligible_job(*, now: datetime | None = None, lane: str | None = None, exclud
     # due near-complete ordinary peer take its place. No unreviewed hold is
     # closed or marked approved by this read-only scheduling signal.
     if lane == 'production' and eligible and ordinary_source_hold(eligible[0]):
+        # The explicitly restored current-plan checkpoint must be given its
+        # first due Product continuation rather than starve behind repeated
+        # older source failures. Existing healthy Writer/QA/image ordering
+        # above is unchanged and actual failed providers keep normal backoff.
+        from grouping_full_restoration import ready_recovery_count
+        restored=[(ready_recovery_count(row),row) for row in eligible]
+        restored=[(n,row) for n,row in restored if n]
+        if restored:
+            return min(restored,key=lambda pair:(-pair[0],pair[1].get('updated_at') or '',pair[1]['slug']))[1]
         near = [(near_complete_source_count(row, now=current), row)
                 for row in eligible if ordinary_source_hold(row)]
         near = [(count, row) for count, row in near if count >= 4]

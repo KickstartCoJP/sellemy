@@ -803,6 +803,11 @@ def main() -> None:
                 result = {'eligible': due, 'unfinished': unfinished, 'provider_wait_roles': sorted(waiting)}
                 if transfers:
                     result['coo_direct_recovery'] = transfers
+                if request.get('lane') == 'production' and due and not ({'planning','product'} & waiting):
+                    from grouping_full_restoration import ready_recovery_count
+                    recovery_count=ready_recovery_count(due)
+                    if recovery_count:
+                        result['grouping_recovery_due']={'slug':due['slug'],'verified_candidates':recovery_count-1}
                 if request.get('lane') == 'production' and due and 'product' not in waiting:
                     from growth_recovery import near_complete_source_count
                     verified = near_complete_source_count(due)
@@ -852,7 +857,9 @@ def main() -> None:
                           'recovered_provider_holds':recover_provider_holds()}
                 if request.get('resume_grouping_snapshot') is True:
                     try:
+                        from grouping_full_restoration import restore_all
                         from grouping_snapshot_recovery import recover_one
+                        result['grouping_full_restoration']=restore_all()
                         result['grouping_snapshot_recovery']=recover_one()
                     except Exception as exc:
                         # Optional pre-admission repair must not interrupt the
