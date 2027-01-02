@@ -207,3 +207,55 @@ def test_external_provider_not_permitted(monkeypatch):
     monkeypatch.setenv('SELLEMY_LOCAL_LLM_ENDPOINT','https://example.com/api/chat')
     with pytest.raises(s.IntentScreenError,match='local provider'):
         s._call('test',{})
+
+
+@pytest.mark.parametrize("candidate_theme,prior_theme,product_names,expect_hold",[
+    ("布製収納ポーチ","収納ポーチ",["布製収納ポーチ A","布製収納ポーチ B","透明ケース C","金属箱 D","収納袋 E","箱 F"],True),
+    ("布製収納ポーチ","収納ポーチ",["布製収納ポーチ A","透明ケース B","透明ケース C","金属箱 D","収納袋 E","箱 F"],False),
+    ("電動掃除用ブラシ","掃除用ブラシ",["手動掃除ブラシ A","手動掃除ブラシ B","手動ブラシ C","手動ブラシ D","手動ブラシ E","手動ブラシ F"],False),
+    ("洗濯機","洗濯機用排水ホース",["洗濯機排水ホース A","洗濯機排水ホース B","洗濯機排水ホース C","洗濯機排水ホース D","洗濯機排水ホース E","洗濯機排水ホース F"],False),
+    ("オーディオ用光伝送機","オーディオ機器",["光伝送機 A","光伝送機 B","アナログ機器 C","機器 D","機器 E","機器 F"],False),
+    ("卓上電気加熱容器","調理器具",["卓上電気加熱容器 A","卓上電気加熱容器 B","鍋 C","鍋 D","容器 E","容器 F"],True),
+])
+def test_concrete_scope_evidence_only_withholds_initial_distinct(monkeypatch,candidate_theme,prior_theme,product_names,expect_hold):
+    a=topic('fixture-shape',candidate_theme)
+    a['query']=candidate_theme+'を購入したい'
+    peer={'slug':'fixture-legacy','source':'catalog','catalog_status':'published','category':'dailygoods',
+          'theme':prior_theme,'title':prior_theme+'の比較','summary':'商品例','query':'','axes':[],'discovery':[]}
+    html=('<html>'+''.join(f'<h3>{name}</h3><p>商品説明</p>' for name in product_names)+'</html>').encode()
+    monkeypatch.setattr(s,'_published_bytes',lambda r: html)
+    monkeypatch.setattr(s.Retrieval,'published_evidence_peers',lambda *args:[peer])
+    calls=[]
+    def call(prompt,schema):
+        calls.append(prompt.split('\n',1)[0])
+        if '同義語だけ' in prompt:
+            return {'results':[{'id':1,'aliases':[candidate_theme],'parent_classes':[]}]},{'model':'fixture'}
+        assert '独立企画QA' in prompt
+        return {'results':[{'id':1,'verdict':'distinct','match_ref':0,'quote':'','reason':'initial distinct'}]},{'model':'fixture'}
+    passed,held=s.screen([a],[peer],call=call)
+    if expect_hold:
+        assert not passed and held[0]['reasons']==['semantic_uncertain']
+        receipt=held[0]['purchase_intent_receipt']
+        assert receipt['incumbent_slug']==peer['slug'] and receipt['scope_guard']['artifact_sha256']
+        assert len(receipt['scope_guard']['matches'])>=2
+        assert receipt['quote'] in product_names
+    else:
+        assert len(passed)==1 and not held
+    assert len(calls)==2
+
+
+def test_scope_guard_does_not_reclassify_old_selected_products(monkeypatch):
+    subject={'id':1,'selected_products':[{'asin':'B000000001'}],'nearby':[]}
+    class NoLookup:
+        def published_evidence_peers(self,*a):pytest.fail('old selected product route changed')
+    assert s._scope_guard([subject],{1:('distinct',{},None)},NoLookup())=={}
+
+def test_scope_evidence_changed_during_readback_is_not_a_decision(monkeypatch):
+    subject={'theme':'布製収納ポーチ'}
+    peer={'slug':'fixture-legacy','source':'catalog','catalog_status':'published','category':'dailygoods','theme':'収納ポーチ','title':'収納ポーチの比較'}
+    raw=('<html>'+''.join(f'<h3>布製収納ポーチ {i}</h3><p>商品説明</p>' for i in range(6))+'</html>').encode()
+    reads=iter([raw,raw+b'changed'])
+    monkeypatch.setattr(s,'_published_bytes',lambda r:next(reads))
+    rt=s.Retrieval([peer])
+    with pytest.raises(s.IntentSnapshotChanged,match='scope incumbent changed'):
+        s._concrete_scope_risk(subject,peer,rt)

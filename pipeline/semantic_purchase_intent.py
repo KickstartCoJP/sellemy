@@ -24,6 +24,7 @@ VERSION = 'purchase-intent-semantic/v1'
 MAX_NEIGHBORS = 40
 MAX_EXPANDED_NEIGHBORS = 8
 MAX_DETAIL_NEIGHBORS = 12
+MAX_SCOPE_EVIDENCE_PEERS = 5
 MAX_TEXT = 220
 GENERIC_EN = set('a an the for and of to with selection choices picks comparison best top home use daily product products'.split())
 
@@ -104,6 +105,7 @@ def _fields(row):
 class Retrieval:
     def __init__(self,inventory):
         self.rows=inventory
+        self.row_index={r['slug']:i for i,r in enumerate(inventory)}
         self.features=[([_grams(x) for x in _fields(r) if x],_english(r['slug'])) for r in inventory]
         self.df=collections.Counter()
         for groups,en in self.features:
@@ -115,6 +117,20 @@ class Retrieval:
         if not a or not b or not a&b:return 0.0
         w=lambda x:self.weight.get(x,self.default)
         return sum(map(w,a&b))/(sum(map(w,a))*sum(map(w,b)))**.5
+
+    def published_evidence_peers(self, subject, neighbors):
+        groups=[_grams(x) for x in [subject['theme'],subject['query'],subject['purchase_goal'],*subject['discovery']] if x]
+        en=_english(subject['slug'])
+        scored=[]
+        for row in neighbors:
+            if row.get('source')!='catalog' or row.get('catalog_status')!='published':
+                continue
+            fg,fe=self.features[self.row_index[row['slug']]]
+            jp=max((self._similar(x,y) for x in groups for y in fg),default=0)
+            score=max(jp,self._similar(en,fe))
+            if score>0:
+                scored.append((score,row['slug'],row))
+        return [x[2] for x in sorted(scored,key=lambda x:(-x[0],x[1]))[:MAX_SCOPE_EVIDENCE_PEERS]]
 
     def rank(self,candidate,aliases=()):
         c=_candidate(candidate)
@@ -209,6 +225,95 @@ def _validated_results(value,count,keys):
     return found
 
 
+
+def _six_product_cards(peer):
+    """Actual published article evidence, not a catalog title or model alias."""
+    from bs4 import BeautifulSoup
+    raw=_published_bytes(peer)
+    if not raw or len(raw)>400000:return [],None
+    try:soup=BeautifulSoup(raw,'html.parser')
+    except (ValueError,OSError):return [],None
+    heads=soup.select('h3')
+    if len(heads)!=6:return [],None
+    cards=[]
+    for i,h in enumerate(heads,1):
+        desc=h.find_next_sibling('p')
+        cards.append({'ref':i,'name':h.get_text(' ',strip=True),'description':desc.get_text(' ',strip=True)[:220] if desc else ''})
+    if any(not c['name'] for c in cards) or len({c['name'] for c in cards})!=6:return [],None
+    return cards,hashlib.sha256(raw).hexdigest()
+
+
+def _weighted_coverage(required, observed, retrieval):
+    weight=lambda x:retrieval.weight.get(x,retrieval.default)
+    return sum(map(weight,required&observed))/sum(map(weight,required)) if required else 0.0
+
+
+def _concrete_scope_risk(subject, peer, retrieval):
+    """Find concrete evidence contradicting title-only novelty, never a denial.
+
+    For a narrower named form, the incumbent title covers the shared part
+    while at least two real product names cover the otherwise missing form.
+    Alternatively, two real products explicitly contain the candidate type
+    under a different heading. The entire candidate name already being a
+    substring of the prior heading is NOT evidence: it can be an accessory
+    or a genuinely narrower prior type. No semantic conclusion follows
+    from a shared word, catalog label, or one product alone.
+    """
+    required=_grams(subject['theme'])
+    prior=_grams(peer.get('theme'))|_grams(peer.get('title'))
+    if len(required)<3:return None
+    title_cov=_weighted_coverage(required,prior,retrieval)
+    if title_cov>=.95:
+        return None
+    cards,artifact_sha=_six_product_cards(peer)
+    if not cards:return None
+    residual=required-prior
+    scored=[]
+    for card in cards:
+        name=_grams(card['name'])
+        detail=name|_grams(card['description'])
+        scored.append({'ref':card['ref'],'exact_quote':card['name'],
+                       'full_coverage':_weighted_coverage(required,detail,retrieval),
+                       'title_coverage':_weighted_coverage(required,name,retrieval),
+                       'residual_title_coverage':_weighted_coverage(residual,name,retrieval)})
+    partial=[x for x in scored if x['residual_title_coverage']>=.4]
+    full=[x for x in scored if x['full_coverage']>=.9]
+    if (.45<=title_cov<.95 and len(residual)>=2 and len(partial)>=2
+            and max(x['full_coverage'] for x in scored)>=.7):
+        method='shared_scope_concrete_form'
+        matched=partial
+    elif len(full)>=2 and max(x['title_coverage'] for x in full)>=.8:
+        method='concrete_product_type_under_other_heading'
+        matched=full
+    else:
+        return None
+    if hashlib.sha256(_published_bytes(peer)).hexdigest()!=artifact_sha:
+        raise IntentSnapshotChanged('scope incumbent changed during review')
+    return {'incumbent':peer,'method':method,'artifact_sha256':artifact_sha,
+            'prior_title_coverage':round(title_cov,6),'candidate_theme':subject['theme'],
+            'matches':[{**x,**{k:round(v,6) for k,v in x.items() if isinstance(v,float)}} for x in matched]}
+
+
+def _scope_guard(records, prelim, retrieval):
+    """Only downgrade contradictory fresh distinct decisions to uncertainty.
+
+    The initial semantic decision and its independent confirmation remain
+    unchanged for clear duplicates. This inexpensive check uses the actual
+    six product headings; no extra model calls, provider or alias dictionary.
+    """
+    proofs={}
+    for record in records:
+        i=record['id']
+        if prelim[i][0]!='distinct' or record.get('selected_products'):
+            continue
+        for peer in retrieval.published_evidence_peers(record,record['nearby']):
+            proof=_concrete_scope_risk(record,peer,retrieval)
+            if proof:
+                proofs[i]=proof
+                break
+    return proofs
+
+
 def screen(candidates,inventory=None,*,call=None,priority_peers=()):
     """Return passes and separate dispositions. Only two agreeing semantic
     findings with a valid exact incumbent quote count as clear duplicates."""
@@ -267,6 +372,12 @@ def screen(candidates,inventory=None,*,call=None,priority_peers=()):
                 confirmations.append({'id':i,'candidate':{k:v for k,v in record.items() if k!='nearby'},'incumbent':{**incumbent,**_published_detail(incumbent,record)},
                                       'initial_reason':d['reason'],'initial_quote':d['quote']})
         prelim[i]=(verdict,d,incumbent)
+    scope_proofs=_scope_guard(records,prelim,retrieval)
+    for i,proof in scope_proofs.items():
+        _,old,_=prelim[i]
+        incumbent=proof['incumbent']
+        prelim[i]=('uncertain',{**old,'quote':proof['matches'][0]['exact_quote'],
+                     'reason':'初回distinctに対し、既刊の具体的な複数商品に候補型の根拠が見つかったため、新規性を確定せず企画を保留。形状・用途の一致を否認として確定したものではない。'},incumbent)
     confirmed={};meta3={}
     if confirmations:
         verify_schema=_obj({'results':_array(_obj({'id':_INT,'verdict':_VERDICT,'reason':_STR}),len(confirmations))})
@@ -294,6 +405,8 @@ def screen(candidates,inventory=None,*,call=None,priority_peers=()):
                  'incumbent_slug':incumbent['slug'] if incumbent else None,'incumbent_detail_sha256':incumbent.get('detail_sha256') if incumbent else None,'reason':d['reason'],
                  'quote':d['quote'],'confirmation':confirmation,
                  'models':[m.get('model') for m in (meta1,meta2,meta3) if m.get('model')]}
+        if i in scope_proofs:
+            receipt['scope_guard']={k:v for k,v in scope_proofs[i].items() if k!='incumbent'}
         if verdict=='distinct':
             passed.append({**row,'purchase_intent_receipt':receipt})
         else:
