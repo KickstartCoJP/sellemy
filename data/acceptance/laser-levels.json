@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "68e1b424f03361d89ed19e60b837fde4cd8e4da7bb6cc27282c9beb49d18e18d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 22641,
+    "member_binding_revision": 4,
+    "output_tokens": 1179,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 377,
+    "reused_product_qa": true,
+    "session_id": "01a2d48b-26ca-7d21-8f0e-feaf20383f9f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3e01af381fa3f79089d72e90091623d741c52bf19e21a69466b8036d16c7936b",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "PREXISOのレーザー墨出し器。掲載情報に縦・横・クロスの照射モードがあり、観測レビュー数は2142件。「人気・定番」の候補として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "LASGOO LG-3D。掲載情報は3×360°、水平1本・垂直2本の構成を示し、観測レビュー数は1331件。「人気・定番」の候補として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "full_coverage",
+            "quote": "上部360水平ラインは天井の施工に適しており、下部360水平ラインはフロアタイルの敷設に使用され"
+          }
+        ],
+        "reason": "LASGOO LG-4D。掲載情報は4×360°と、天井向けの上部水平ライン・床向けの下部水平ラインを示している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "full_coverage",
+            "quote": "4方向360度の計16ラインが室内空間をくまなくカバーします"
+          }
+        ],
+        "reason": "Eliklivのレーザー墨出し器。掲載タイトルと説明冒頭は4方向360度・16ラインを示す。一方、同じ説明に「5ライン」という矛盾があるため、ライン構成を超える詳細は断定できないが、商品や切り口の不適合を示すものではない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brightness_control",
+            "quote": "Adjust laser brightness across 4 levels to suit ambient lighting and specific task needs."
+          }
+        ],
+        "reason": "CIGMAN CM-G16。掲載情報に4段階の明るさ調整が明記され、割り当てられた切り口に合う。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "brightness_control",
+            "quote": "レーザーの明るさは、Vボタンを長押しすると弱くなり、Hボタンを長押しすると強くなります。"
+          }
+        ],
+        "reason": "Seesiiの5ライン式レーザー墨出し器。掲載情報にボタン長押しによる明るさ調整が明記され、割り当てられた切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれもレーザー墨出し器で、提示された3つの紹介切り口に各2商品が適合する。p2のLG-3Dとp3のLG-4Dは掲載情報上、型番と照射構成が異なる。明白な重複や対象外の商品は確認されない。記事は未提出のため、本文に関する項目は未評価としてfalseにした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
