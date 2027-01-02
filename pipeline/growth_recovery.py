@@ -302,6 +302,16 @@ def recover_legacy_failed_jobs() -> list[str]:
         if row.get('provider_retry') or row.get('source') == 'legacy_repair' or row.get('published_commit'):
             # A live published article cannot be discarded by legacy schema migration.
             continue
+        # A current candidate-first grouping hold deliberately has no
+        # completed axis selection. It is not pre-axis legacy work. Keep the
+        # exact blocked receipt and checkpoint rather than silently discarding
+        # it in the legacy migration scan.
+        if (row.get('source') == 'runtime' and row.get('status') == 'ACTIVE'
+                and row.get('current_stage') == 'PRODUCT_HOLD'
+                and row.get('last_failure_code') == 'PLANNER_GROUPING_NOT_READY'):
+            # A damaged hold receipt is also not evidence of legacy
+            # selection. Only the separate strict recovery gate may resume it.
+            continue
         selection = read_artifact(row['slug'], 'selection.json', {}) or {}
         if row.get('source')=='runtime' and row.get('status')=='ACTIVE' and row.get('current_stage') in {'WRITER_PENDING','QA_FAILED'}:
             topic=read_artifact(row['slug'],'topic.json',{}) or {}

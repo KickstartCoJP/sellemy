@@ -1,0 +1,151 @@
+"""Bounded ordinary pre-Writer recovery of wrongly discarded grouping holds.
+
+No product requests here. One exact five-product checkpoint can re-enter
+the existing production lane only after current full-inventory intent QA.
+The Product role then verifies at most its one saved rated peer.
+"""
+from datetime import datetime, timedelta, timezone
+from comparison_acceptance import digest, has_verified_excerpt
+from fresh_review_count import eligible_rating, POLICY, eligible_prior
+from growth_recovery import (all_jobs, load_job, read_artifact, write_artifact,
+                             _save_state, _iso, provider_wait_roles)
+from growth_role_business import dedupe_content_products
+
+MARKER = 'grouping_snapshot_recovery_v1'
+MIGRATION_REASON = 'Superseded by current three-axis Planning specification'
+
+
+def _candidate(state):
+    if (state.get('source') != 'runtime' or state.get('review_id')
+            or state.get('published_commit') or state.get('provider_retry')
+            or state.get('last_failure_code') != 'PLANNER_GROUPING_NOT_READY'):
+        return None
+    current_hold = (state.get('status'), state.get('current_stage')) == ('ACTIVE','PRODUCT_HOLD')
+    wrong_discard = ((state.get('status'), state.get('current_stage')) == ('DISCARDED','DISCARDED')
+                     and state.get('discard_reason') == MIGRATION_REASON)
+    if not (current_hold or wrong_discard):
+        return None
+    slug = state['slug']
+    topic = read_artifact(slug,'topic.json',{}) or {}
+    progress = read_artifact(slug,'product-search-progress.json',{}) or {}
+    hold = read_artifact(slug,'product-hold.json',{}) or {}
+    evidence = read_artifact(slug,'evidence.json',{}) or {}
+    if (not topic.get('candidate_first') or topic.get('review_count_policy') != POLICY
+            or progress.get('fresh_in_progress') is not True or progress.get('complete') is True
+            or progress.get('commit_pending') or evidence.get('products')
+            or read_artifact(slug,'payload.json',{}) or read_artifact(slug,'ceo-review-decision.json',{})
+            or hold.get('missing_verified_product_evidence')
+            or hold.get('shortage') is not True or not hold.get('excluded_asins')
+            or hold.get('reason') != state.get('last_failure_reason')):
+        return None
+    marker=progress.get(MARKER)
+    if marker:
+        original={k:v for k,v in progress.items() if k!=MARKER}
+        if (marker.get('status') not in ('admitted','intent_unavailable') or marker.get('old_state')!=state
+                or marker.get('snapshot_sha256')!=digest(original)
+                or marker.get('hold_sha256')!=digest(hold)):
+            return None
+        if marker.get('status')=='intent_unavailable':
+            try:
+                if datetime.fromisoformat(marker['retry_after']) > datetime.now(timezone.utc):
+                    return None
+            except (KeyError,ValueError,TypeError):
+                return None
+        # Crash after persisting intent but before updating state, or a
+        # transient intent failure: revalidate against the current universe.
+    products=progress.get('candidates') or []
+    trace=progress.get('discovery_trace') or {}
+    if (digest(products)!=hold.get('pool_sha256') or trace.get('verification_complete') is not True
+            or trace.get('grouping_saved_peer_final_pass_v1')):
+        return None
+    from product_candidate_registry import is_ng
+    rejected=set(hold['excluded_asins'])
+    excluded=set(progress.get('excluded_asins') or []) | rejected
+    retained=[p for p in products if p.get('asin') not in excluded and not is_ng(p['asin'])]
+    if (len(retained)!=5 or len(dedupe_content_products(retained)[0])!=5
+            or not all(eligible_prior(p) and has_verified_excerpt(p) for p in retained)):
+        return None
+    seen=set(trace.get('examined_asins') or []) | excluded
+    peers=[p for p in progress.get('raw_candidates',[]) if p.get('asin') not in seen
+           and eligible_rating(p,0) and not is_ng(p['asin'])
+           and len(dedupe_content_products([*retained,p])[0])==6]
+    required_queries=set(list(dict.fromkeys([topic['product_theme'].strip(),*topic.get('discovery_queries',[])]))[:3])
+    if not peers or not required_queries.issubset(progress.get('done_queries') or []):
+        return None
+    return {'state':state,'topic':topic,'progress':progress,'hold':hold,
+            'retained_count':5,'candidate_count':len(peers),
+            'selected': [{'asin':p['asin'],'title':str(p.get('amazon_title') or '')[:160]} for p in retained]}
+
+
+def recover_one():
+    rows=all_jobs()
+    from unified_article_review import coo_returned_slugs
+    formal_returns=coo_returned_slugs(rows)
+    rows=[r for r in rows if r['slug'] not in formal_returns]
+    if provider_wait_roles(rows) & {'planning','product'}:
+        return {'status':'provider_wait'}
+    # Do not displace an article already ready for review/image/Writer, nor
+    # admit a second outstanding special recovery. Other normal jobs proceed.
+    for row in rows:
+        if row.get('status')!='ACTIVE' or row.get('source')!='runtime':
+            continue
+        stage=row.get('current_stage')
+        if stage in ('COO_REVIEW_PENDING','EYECATCH_PENDING','QA_FAILED'):
+            return {'status':'ready_work_priority'}
+        if stage=='WRITER_PENDING':
+            progress=read_artifact(row['slug'],'product-search-progress.json',{}) or {}
+            if progress.get(MARKER) or (read_artifact(row['slug'],'evidence.json',{}) or {}).get('products'):
+                return {'status':'ready_work_priority'}
+    from semantic_purchase_intent import screen, snapshot, validate_receipt, IntentScreenError
+    inventory=snapshot()
+    cataloged={r['slug'] for r in inventory if r.get('source')=='catalog'}
+    candidates=[]
+    for row in rows:
+        if row['slug'] in cataloged:
+            continue
+        try:
+            c=_candidate(row)
+        except (ValueError,KeyError,TypeError,AttributeError):
+            continue
+        if c:candidates.append(c)
+    if not candidates:
+        return {'status':'no_candidate'}
+    c=max(candidates,key=lambda x:(x['state'].get('updated_at',''),x['state']['slug']))
+    old,topic,progress,hold=(c[k] for k in ('state','topic','progress','hold'))
+    slug=old['slug']
+    failure=None
+    try:
+        checked, dispositions=screen([{**topic,'intent_selected_products':c['selected']}],inventory)
+        if checked:
+            validate_receipt(checked[0])
+        elif snapshot()!=inventory or not dispositions:
+            failure='intent inventory changed or response incomplete'
+    except IntentScreenError as exc:
+        checked,dispositions=[],[]
+        failure=str(exc)
+    # CAS before any mutation: exact same job and evidence that was screened.
+    if (load_job(slug)!=old or read_artifact(slug,'topic.json',{})!=topic
+            or read_artifact(slug,'product-search-progress.json',{})!=progress
+            or read_artifact(slug,'product-hold.json',{})!=hold):
+        return {'status':'stale','slug':slug}
+    receipt={'old_state':old,'hold_sha256':digest(hold),'snapshot_sha256':digest({k:v for k,v in progress.items() if k!=MARKER}),
+             'excluded_asins':hold['excluded_asins'],'intent':(checked or dispositions or [{}])[0].get('purchase_intent_receipt'),
+             'prior_discard':old.get('discard_reason'),'at':_iso()}
+    if failure:
+        # Do not repeatedly call a failed intent provider between normal
+        # ticks. This diagnostic does not reopen the old job.
+        write_artifact(slug,'product-search-progress.json',{**progress,MARKER:{**receipt,'status':'intent_unavailable',
+            'retry_after':(datetime.now(timezone.utc)+timedelta(minutes=5)).isoformat(),'reason':failure[:500]}})
+        return {'status':'intent_unavailable','slug':slug}
+    if not checked:
+        # Record once; no status/decision change and no product work.
+        write_artifact(slug,'product-search-progress.json',{**progress,MARKER:{**receipt,'status':'not_admitted'}})
+        return {'status':'not_admitted','slug':slug}
+    # Only now re-enter the existing Product stage; no new search, task,
+    # worker, slot, or approval. Preserve the old hold receipt for audit.
+    write_artifact(slug,'topic.json',checked[0])
+    write_artifact(slug,'product-search-progress.json',{**progress,MARKER:{**receipt,'status':'admitted'}})
+    state={**old,'status':'ACTIVE','current_stage':'WRITER_PENDING','next_retry_at':_iso(),
+           'discard_reason':None,'last_failure_code':'GROUPING_SNAPSHOT_REOPENED'}
+    _save_state(state,event='GROUPING_SNAPSHOT_REOPENED',detail={'intent':receipt['intent'],'hold_sha256':receipt['hold_sha256']})
+    return {'status':'admitted','slug':slug,'verified':5}

@@ -850,6 +850,14 @@ def main() -> None:
             else:
                 result = {'recovered_legacy_failed': recover_legacy_failed_jobs(),
                           'recovered_provider_holds':recover_provider_holds()}
+                if request.get('resume_grouping_snapshot') is True:
+                    try:
+                        from grouping_snapshot_recovery import recover_one
+                        result['grouping_snapshot_recovery']=recover_one()
+                    except Exception as exc:
+                        # Optional pre-admission repair must not interrupt the
+                        # ordinary lane or an already-authorized publication.
+                        result['grouping_snapshot_recovery']={'status':'recovery_error','reason':str(exc)[:500]}
         elif args.role == 'report':
             from growth_role_business import _write_json
             path = Path(request['path']).resolve()

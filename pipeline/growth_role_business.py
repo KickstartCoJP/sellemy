@@ -506,6 +506,7 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
     from candidate_first import collect, materialize, materialize_replacement, InvalidGroupingOutput, GroupingBlocked
     from safety_recall import unsafe_products
     fresh = None
+    bounded_grouping_resume = False
     slug=topic['slug']
     progress=read_artifact(slug,'product-search-progress.json',{}) or {}
     durable=progress.get('fresh_in_progress') is True
@@ -543,7 +544,19 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                                saved=progress if durable else None, require_verified_source=True,
                                recover_unverified_asins=recover_unverified_asins)
         alternate = None
-        if durable and replacement is None and len(fresh.pool) in (4, 5):
+        snapshot_resume = progress.get('grouping_snapshot_recovery_v1') or {}
+        final_peer = fresh.trace.get('grouping_saved_peer_final_pass_v1') or {}
+        if durable and replacement is None and (snapshot_resume or final_peer.get('status') == 'started'):
+            bounded_grouping_resume = True
+            rejected = snapshot_resume.get('excluded_asins') or final_peer.get('excluded_asins') or []
+            alternate = fresh.final_grouping_saved_peers(rejected)
+            if alternate is None:
+                alternate = [p for p in fresh.pool if p['asin'] not in set(rejected)]
+                # A malformed/later-stage receipt must not let an old
+                # rejected selection through as a new complete set.
+                if len(alternate) >= 6:
+                    raise GrowthRuntimeError('bounded grouping checkpoint cannot be resumed safely')
+        if not bounded_grouping_resume and durable and replacement is None and len(fresh.pool) in (4, 5):
             failed_asin = _near_complete_exact_item_retry(load_job(slug), progress)
             if failed_asin and not (fresh.trace.get('near_complete_item_alternate_v1')):
                 from growth_recovery import defer_if_provider_waiting
@@ -551,7 +564,7 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                     raise GrowthRuntimeError('Product provider cooldown pending')
                 alternate = fresh.complete_from_saved_peers(failed_asin)
         pool,trace=(alternate if alternate is not None else fresh.fill()),fresh.trace
-        if len(pool) < 6:
+        if len(pool) < 6 and not bounded_grouping_resume:
             pool = fresh.supplement_shortage()
         topic={**topic,'review_count_policy':POLICY}
     else:
@@ -572,7 +585,10 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
         raise error
     remaining=pool
     rejected_for_repair=set(excluded)
-    for attempt in range(3):
+    final_grouping_pass = False
+    for attempt in range(4):
+        if (bounded_grouping_resume and attempt > 0) or (attempt == 3 and not final_grouping_pass):
+            break
         # Retain the Planner output on technical interruption during Product QA.
         saved=read_artifact(slug,'product-search-progress.json',{}) or {} if durable else {}
         from comparison_acceptance import digest
@@ -597,7 +613,7 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                       'excluded_asins': sorted(exc.rejected_asins), 'shortage':exc.shortage}
             probes[0].update(grouping_block=detail, grouping_pool_sha256=digest(remaining))
             exc.viability_probes = probes
-            if (fresh is not None and replacement is None and exc.shortage
+            if (not bounded_grouping_resume and fresh is not None and replacement is None and exc.shortage
                     and exc.rejected_asins and attempt < 2):
                 rejected_for_repair.update(exc.rejected_asins)
                 remaining = fresh.reject(exc.rejected_asins)
@@ -606,6 +622,16 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                 if len(remaining) >= 6 and digest(remaining) != pool_revision:
                     continue
                 detail['candidate_count'] = len(remaining)
+            elif (not bounded_grouping_resume and fresh is not None and replacement is None and durable
+                  and exc.shortage and exc.rejected_asins and attempt == 2):
+                repaired = fresh.final_grouping_saved_peers(exc.rejected_asins)
+                if repaired is not None:
+                    remaining = repaired
+                    rejected_for_repair.update(exc.rejected_asins)
+                    if len(remaining) >= 6 and digest(remaining) != pool_revision:
+                        final_grouping_pass = True
+                        continue
+                    detail['candidate_count'] = len(remaining)
             if durable and replacement is None and not cache_only:
                 from growth_recovery import hold_fresh_grouping
                 hold_fresh_grouping(slug, detail, digest(remaining))
@@ -635,7 +661,7 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
             rejected={f['asin'] for f in flags}
             if not rejected & {p['asin'] for p in remaining}:
                 raise ProductSelectionError('product safety check did not supply exact candidates')
-            if fresh is not None and attempt == 2:
+            if fresh is not None and (bounded_grouping_resume or attempt >= 2):
                 break
             rejected_for_repair.update(rejected)
             remaining=fresh.reject(rejected) if fresh is not None else [p for p in remaining if p['asin'] not in rejected]
@@ -664,7 +690,7 @@ def _select_candidate_first_topic(topic,feedback,*,cache_only,provider=None,prio
                              acceptance={'reasons':issues})
             err=ProductSelectionError('; '.join(issues));err.viability_probes=probes
             raise err
-        if fresh is not None and attempt == 2:
+        if fresh is not None and (bounded_grouping_resume or attempt >= 2):
             break
         rejected_for_repair.update(rejected)
         remaining=fresh.reject(rejected) if fresh is not None else [p for p in remaining if p['asin'] not in rejected]

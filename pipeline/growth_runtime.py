@@ -227,7 +227,8 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                 result['status'] = 'skipped_by_controller'
                 return result
         if publish:
-            result.update(execute_role('recovery'))
+            result.update(execute_role('recovery',request={'resume_grouping_snapshot':True})
+                          if lane=='production' and not cache_only else execute_role('recovery'))
             if lane != 'production':
                 reconciled = execute_role('already_published').get('slugs', [])
                 if reconciled:
