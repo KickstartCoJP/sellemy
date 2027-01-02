@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "503ad327243292ec6cf5175a6f3b1c2ec8384e0315466cbb573ff9b81aae58d3",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18906,
+    "member_binding_revision": 4,
+    "output_tokens": 1211,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 304,
+    "reused_product_qa": true,
+    "session_id": "01a2d673-8d4a-7dc0-9381-6cba77f08535",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "850fc61d7fc9c99e10e6d8cd759c46f2a7877a742c0ad987ecd58218aac9aa37",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Confectionery Palette Knife, L-Shaped, Set of 3, Blade Length"
+          }
+        ],
+        "reason": "掲載情報はLEGERMのL字型3本セットを示し、刃の長さが約15・20・25cmと記載されている。菓子作り向けの商品として紹介でき、レビュー数の記録もある。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Includes the most common 6, 8, and 10-inch straight spatulas"
+          }
+        ],
+        "reason": "掲載情報はLEGERMの4本セットを示し、4インチの段差付きと6・8・10インチのストレート形状という構成が明記されている。p1とはセット内の形状構成が異なり、レビュー数の記録もある。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "offset_shape",
+            "quote": "There is a step at the base of the blade and the handle is raised higher."
+          }
+        ],
+        "reason": "掲載情報はLEGERMのL字型3本セットを示し、刃の長さが約10・15・20cmと記載されている。p1とは長さの構成と柄の記述が異なり、段差のある形状で選ぶ切り口に合う。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "offset_shape",
+            "quote": "Kai Corporation KAI Crank Knife, 10.6 inches (27 cm), Clean Finish for Cake Making, Kai House Select DL6273"
+          }
+        ],
+        "reason": "掲載タイトルで貝印のクランクナイフ、Kai House Select DL6273と識別できる。ケーキ作り向けで、段差のある形状から選ぶ切り口に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handle_material",
+            "quote": "Materials: Tip: Stainless steel, Handle: Polypropylene (heat-resistant temperature: 230°F (110°C))"
+          }
+        ],
+        "reason": "掲載情報は貝印のパレットナイフで、刃先がステンレス、柄がポリプロピレンと明記している。柄の素材を見て単品を選ぶ切り口に合い、p4とは商品名と記載された形状が異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handle_material",
+            "quote": "Material: Stainless steel, natural wood"
+          }
+        ],
+        "reason": "掲載タイトルでTramontina 21162/197の木柄パレットナイフと識別でき、素材欄にもステンレスと天然木の記載がある。柄の素材を見て単品を選ぶ切り口に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "掲載情報から、菓子作りに使うパレットナイフとして6商品それぞれを紹介できる。セット構成、形状、型番、柄の素材に識別可能な違いがあり、同一商品の色・包装・数量違いと断定できる組み合わせはない。各商品は割り当てられた紹介切り口に適合する。記事本文は未提出のため、文章に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}

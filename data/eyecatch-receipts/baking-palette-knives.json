@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "503ad327243292ec6cf5175a6f3b1c2ec8384e0315466cbb573ff9b81aae58d3",
+  "generated_at": "2027-01-02T13:02:11.818030+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "082fe40852a8c800d5b46d0363d999fb9448bf62cb3b6d93281dfb5e39504ae1",
+  "member_binding_revision": 239,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "850fc61d7fc9c99e10e6d8cd759c46f2a7877a742c0ad987ecd58218aac9aa37",
+  "public_asset": {
+    "bytes": 87838,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "082fe40852a8c800d5b46d0363d999fb9448bf62cb3b6d93281dfb5e39504ae1",
+    "public_sha256": "44dc400bdc25b9c8be6ad95d16cb654710cc7b05d15a836eefb03ffe469b6b50",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T20-01-42-01a2d60f-fdaf-7dd2-9dfe-832cc10d2c2a.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 52,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T13:02:11.819157+00:00",
+  "summary": "Verified 1536x1024 PNG showing one offset palette knife spreading cream on a homemade cake.",
+  "thread_id": "01a2d60f-fdaf-7dd2-9dfe-832cc10d2c2a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 162974,
+    "input_tokens": 168943,
+    "output_tokens": 633,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 169576,
+    "uncached_input_tokens": 5969
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home baking editorial",
+  "visual_qa": {
+    "image_sha256": "082fe40852a8c800d5b46d0363d999fb9448bf62cb3b6d93281dfb5e39504ae1",
+    "model": "gpt-6-sol",
+    "reason": "A hand holds a palette knife while frosting a cake; the visible anatomy and objects appear coherent and match the article topic.",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
