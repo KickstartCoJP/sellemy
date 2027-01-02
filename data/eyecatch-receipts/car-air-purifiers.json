@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "409079487b1bd6ac7bc443f511d00c42d0d661d527b5df819b02ae81d2d1a31d",
+  "generated_at": "2027-01-02T05:19:02.355983+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "2629a66ab6959d57ee8d238395bae286718b54bf60d13587752d6922c3621377",
+  "member_binding_revision": 236,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "40068253cb1a9182fcb2866d3d3b6c246738dace789b0d38b23f54d3fb0a996c",
+  "public_asset": {
+    "bytes": 159384,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "2629a66ab6959d57ee8d238395bae286718b54bf60d13587752d6922c3621377",
+    "public_sha256": "b3f1c8de64b805ab9897a6fa675e8c731cec5209f7e763c2906bfbf9ab983e9e",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 74.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T14-01-53-01a2d4c6-9298-7ed0-bdd9-5a76ec633b07.jsonl",
+      "used_percent": 26.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 74.0,
+    "roll": 40,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T05:19:02.357253+00:00",
+  "summary": "車内のカップホルダーへの設置場所とUSB給電を示す一場面。PNG形式、1536x1024を確認済み。",
+  "thread_id": "01a2d4c6-9298-7ed0-bdd9-5a76ec633b07",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 131683,
+    "input_tokens": 137729,
+    "output_tokens": 676,
+    "reasoning_output_tokens": 13,
+    "total_tokens": 138405,
+    "uncached_input_tokens": 6046
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "in-car editorial lifestyle",
+  "visual_qa": {
+    "image_sha256": "2629a66ab6959d57ee8d238395bae286718b54bf60d13587752d6922c3621377",
+    "model": "gpt-6-sol",
+    "reason": "車のカップホルダーに設置された空気清浄機と電源ケーブルが見え、手や車内の形状にも明らかな破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

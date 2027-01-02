@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "409079487b1bd6ac7bc443f511d00c42d0d661d527b5df819b02ae81d2d1a31d",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19443,
+    "member_binding_revision": 4,
+    "output_tokens": 1070,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 310,
+    "reused_product_qa": true,
+    "session_id": "01a2d4c3-ea37-7fe3-b32d-dee605842462",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "40068253cb1a9182fcb2866d3d3b6c246738dace789b0d38b23f54d3fb0a996c",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Sharp IG-MX15-B Plasmacluster Ion Generator For Cars, Cup Holder Type, Maximum Concentration NEXT (50000), Deodorizing, Black"
+          }
+        ],
+        "reason": "掲載タイトルは車載用カップ型イオン発生機「IG-MX15-B」を示す。車内用として個別に紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Sharp IG-KC15-BB Plasmacluster Ion Generator For Cars, Cup Holder Type, High Concentration 25000, Deodorizing, Black"
+          }
+        ],
+        "reason": "掲載タイトルは車載用カップ型イオン発生機「IG-KC15-BB」を示す。p1とは型番と掲載上のシリーズ表示が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "filter_type",
+            "quote": "Accessories: Integrated dust collector/deodorizing filter, washable deodorizing filter, car adapter, mounting belt, cable clip"
+          }
+        ],
+        "reason": "掲載情報は車載用フィルタータイプの本体「IG-HCF15-B」を示し、付属品欄にもフィルターを記載している。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "filter_type",
+            "quote": "Equipped with a high-performance compact TPA filter\nIdeal for use in private spaces such as cars, cafes, and working spaces"
+          }
+        ],
+        "reason": "掲載情報は車内利用を挙げる「Airdog Mini Portable」の本体とTPAフィルターを示す。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "car_adapter_power",
+            "quote": "Power source: Car adapter (DC12V)"
+          }
+        ],
+        "reason": "販売者名を除いた掲載タイトルでシャープの車載対応イオン発生機「IG-LC15-B」と識別でき、掲載情報にカーアダプター給電が明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "car_adapter_power",
+            "quote": "カーアダプター"
+          }
+        ],
+        "reason": "掲載タイトルは車載用イオン発生機「IG-FC15-B」を示し、商品説明にカーアダプターが記載されている。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件は掲載情報で型番または商品名を識別でき、車内で使うイオン発生機またはフィルター付き空気清浄機として各紹介切り口に適合する。色・販売者・セット内容だけによる重複を示す根拠はない。記事は未提出のため、本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
