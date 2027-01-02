@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "7172d4d6ba76efbbd17cee62f7926d1e5effeecd96d42abac0ff48e337438174",
+  "generated_at": "2027-01-02T09:12:42.511600+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "c7c94988c8c06feed1607ae5f78394e8b2a414e0c8040e619cf61378dccff07b",
+  "member_binding_revision": 238,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "a3df7c809620891d054c7c3988e0547c61b0bf1ef1d8b48810ca4ce30ccd29f5",
+  "public_asset": {
+    "bytes": 130562,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "c7c94988c8c06feed1607ae5f78394e8b2a414e0c8040e619cf61378dccff07b",
+    "public_sha256": "22699eeba229000c7b971ea4e54ba9cd651d650bdeb512f7e49bacd98752c97d",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T14-47-01-01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 0,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T09:12:42.512981+00:00",
+  "summary": "収納棚に合う折りたたみコンテナを収める生活場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d5ab-4de8-7332-adc3-c95dd774a9bc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 76408,
+    "input_tokens": 83423,
+    "output_tokens": 1294,
+    "reasoning_output_tokens": 165,
+    "total_tokens": 84717,
+    "uncached_input_tokens": 7015
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home storage",
+  "visual_qa": {
+    "image_sha256": "c7c94988c8c06feed1607ae5f78394e8b2a414e0c8040e619cf61378dccff07b",
+    "model": "gpt-6-sol",
+    "reason": "折りたたみコンテナを棚に収納する場面が写っており、見える手やコンテナの形に明らかな異常はない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}

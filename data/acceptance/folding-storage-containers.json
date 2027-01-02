@@ -1,0 +1,104 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "7172d4d6ba76efbbd17cee62f7926d1e5effeecd96d42abac0ff48e337438174",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20086,
+    "member_binding_revision": 4,
+    "output_tokens": 1079,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 196,
+    "reused_product_qa": true,
+    "session_id": "01a2d5a2-713d-7643-9431-19e73a9ca1fc",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a3df7c809620891d054c7c3988e0547c61b0bf1ef1d8b48810ca4ce30ccd29f5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「4-Tier Garment Case Storage Box, Folding, With Casters」とあり、折りたたみ式の4段収納ケースとして識別できる。レビュー数も記録されており、人気・定番の紹介枠で扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載情報に「Thin Folding Container, Monotone Color, 50L with Locking Lid, TR-C50B-A-MONO」とあり、型番のある折りたたみコンテナとして識別できる。レビュー数も記録されており、人気・定番の紹介枠で扱える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handles",
+            "quote": "Yamazen YTCF-3P(IV) Anywhere Storage Box, Foldable, Set of 3, Handles"
+          }
+        ],
+        "reason": "掲載タイトルに「Yamazen YTCF-3P(IV) Anywhere Storage Box, Foldable, Set of 3, Handles」とあり、取っ手付きの折りたたみ収納ボックスとして識別できる。3個セットという販売単位を別商品数には算入していない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handles",
+            "quote": "Captain Stag Folding Container Basket, Handy Container with Handle"
+          }
+        ],
+        "reason": "掲載タイトルに「Captain Stag Folding Container Basket, Handy Container with Handle」とあり、持ち手付きの折りたたみコンテナとして識別できる。タイトルには複数サイズが併記されているため、特定サイズの仕様は確定事項として扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lidded_20l",
+            "quote": "Danbo Thin Folding Container, 5.3 gal (20 L), with Lid, No Lock, TR-SC20-A-DNB"
+          }
+        ],
+        "reason": "掲載タイトルに「Danbo Thin Folding Container, 5.3 gal (20 L), with Lid, No Lock, TR-SC20-A-DNB」とあり、フタ付き20Lの折りたたみコンテナとして識別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "lidded_20l",
+            "quote": "TRUSCO TR-SC20-OD α Folding Container with Lid, 6.5 gal (20 L)"
+          },
+          {
+            "axis_id": "lidded_20l",
+            "quote": "With slide lock lid."
+          }
+        ],
+        "reason": "掲載タイトルに「TR-SC20-OD α Folding Container with Lid, 6.5 gal (20 L)」とあり、フタ付き20Lの折りたたみコンテナとして識別できる。掲載説明には「With slide lock lid」とある。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも折りたたみ収納用品で、指定グループに沿って紹介できる。p5とp6は同じTRUSCOの20L製品だが、掲載情報ではp5はロックなし、p6はスライドロック付きであり、色だけの違いとは判断しない。記事本文がないため、本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
