@@ -334,8 +334,13 @@ def run(*, publish: bool, cache_only: bool = False, report_path: Path | None = R
                           and recovery.get('current_stage') in {'QA_FAILED','WRITER_PENDING'})
         if lane == 'production' and scheduled and writer_due:
             result['interrupted_writer_priority'] = writer_resume
+        restored=queue.get('grouping_recovery_due') or {}
+        restored_due=bool(recovery and not fresh_wait and restored.get('slug')==recovery.get('slug')
+                          and recovery.get('current_stage')=='WRITER_PENDING')
+        if lane=='production' and scheduled and restored_due:
+            result['grouping_recovery_priority']=restored
         if (lane == 'production' and scheduled and not recovery_only and not fresh_wait
-                and not approved_image_due and not near_due and not writer_due):
+                and not approved_image_due and not near_due and not writer_due and not restored_due):
             decision = execute_role('scheduler', request={'operation':'admit_scheduled'})
             result['controller_decision'] = decision
             if decision['allowed']:

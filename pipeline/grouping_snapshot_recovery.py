@@ -32,7 +32,7 @@ def _candidate(state):
     evidence = read_artifact(slug,'evidence.json',{}) or {}
     if (not topic.get('candidate_first') or topic.get('review_count_policy') != POLICY
             or progress.get('fresh_in_progress') is not True or progress.get('complete') is True
-            or progress.get('commit_pending') or evidence.get('products')
+            or progress.get('commit_pending') or progress.get('grouping_full_recovery_v1') or evidence.get('products')
             or read_artifact(slug,'payload.json',{}) or read_artifact(slug,'ceo-review-decision.json',{})
             or hold.get('missing_verified_product_evidence')
             or hold.get('shortage') is not True or not hold.get('excluded_asins')
@@ -86,6 +86,7 @@ def recover_one():
         return {'status':'provider_wait'}
     # Do not displace an article already ready for review/image/Writer, nor
     # admit a second outstanding special recovery. Other normal jobs proceed.
+    outstanding=0
     for row in rows:
         if row.get('status')!='ACTIVE' or row.get('source')!='runtime':
             continue
@@ -94,8 +95,17 @@ def recover_one():
             return {'status':'ready_work_priority'}
         if stage=='WRITER_PENDING':
             progress=read_artifact(row['slug'],'product-search-progress.json',{}) or {}
-            if progress.get(MARKER) or (read_artifact(row['slug'],'evidence.json',{}) or {}).get('products'):
+            if (read_artifact(row['slug'],'evidence.json',{}) or {}).get('products'):
                 return {'status':'ready_work_priority'}
+            if progress.get(MARKER) or progress.get('grouping_full_recovery_v1'):
+                outstanding+=1
+                retry=row.get('provider_retry') or {}
+                try:
+                    waiting=retry.get('scope')=='item' and datetime.fromisoformat(row['next_retry_at'])>datetime.now(timezone.utc)
+                except (KeyError,ValueError,TypeError):
+                    waiting=False
+                if not waiting:return {'status':'ready_work_priority'}
+    if outstanding>=3:return {'status':'bounded_recovery_queue_full'}
     from semantic_purchase_intent import screen, snapshot, validate_receipt, IntentScreenError
     inventory=snapshot()
     cataloged={r['slug'] for r in inventory if r.get('source')=='catalog'}
@@ -105,14 +115,24 @@ def recover_one():
             continue
         try:
             c=_candidate(row)
+            if c:
+                c['mode']='saved_peer'
+            else:
+                from grouping_full_restoration import full_candidate
+                c=full_candidate(row)
+                if c:c['mode']='full'
         except (ValueError,KeyError,TypeError,AttributeError):
             continue
         if c:candidates.append(c)
     if not candidates:
         return {'status':'no_candidate'}
-    c=max(candidates,key=lambda x:(x['state'].get('updated_at',''),x['state']['slug']))
+    c=max(candidates,key=lambda x:(x.get('retained_count',0),x.get('mode')=='saved_peer',
+                                   x['state'].get('updated_at',''),x['state']['slug']))
     old,topic,progress,hold=(c[k] for k in ('state','topic','progress','hold'))
     slug=old['slug']
+    full=c.get('mode')=='full'
+    from grouping_full_restoration import ADMISSION,prepare_full_progress
+    marker_key=ADMISSION if full else MARKER
     failure=None
     try:
         checked, dispositions=screen([{**topic,'intent_selected_products':c['selected']}],inventory)
@@ -128,24 +148,26 @@ def recover_one():
             or read_artifact(slug,'product-search-progress.json',{})!=progress
             or read_artifact(slug,'product-hold.json',{})!=hold):
         return {'status':'stale','slug':slug}
-    receipt={'old_state':old,'hold_sha256':digest(hold),'snapshot_sha256':digest({k:v for k,v in progress.items() if k!=MARKER}),
-             'excluded_asins':hold['excluded_asins'],'intent':(checked or dispositions or [{}])[0].get('purchase_intent_receipt'),
+    receipt={'old_state':old,'hold_sha256':digest(hold),'snapshot_sha256':digest(c.get('original_progress') if full else {k:v for k,v in progress.items() if k!=MARKER}),
+             'excluded_asins':c['excluded'] if full else hold['excluded_asins'],'intent':(checked or dispositions or [{}])[0].get('purchase_intent_receipt'),
              'prior_discard':old.get('discard_reason'),'at':_iso()}
+    baseline=c.get('original_progress') if full else progress
     if failure:
         # Do not repeatedly call a failed intent provider between normal
         # ticks. This diagnostic does not reopen the old job.
-        write_artifact(slug,'product-search-progress.json',{**progress,MARKER:{**receipt,'status':'intent_unavailable',
+        write_artifact(slug,'product-search-progress.json',{**baseline,marker_key:{**receipt,'status':'intent_unavailable',
             'retry_after':(datetime.now(timezone.utc)+timedelta(minutes=5)).isoformat(),'reason':failure[:500]}})
         return {'status':'intent_unavailable','slug':slug}
     if not checked:
         # Record once; no status/decision change and no product work.
-        write_artifact(slug,'product-search-progress.json',{**progress,MARKER:{**receipt,'status':'not_admitted'}})
+        write_artifact(slug,'product-search-progress.json',{**baseline,marker_key:{**receipt,'status':'not_admitted'}})
         return {'status':'not_admitted','slug':slug}
     # Only now re-enter the existing Product stage; no new search, task,
     # worker, slot, or approval. Preserve the old hold receipt for audit.
+    prepared=prepare_full_progress(c,receipt) if full else {**progress,MARKER:{**receipt,'status':'admitted'}}
     write_artifact(slug,'topic.json',checked[0])
-    write_artifact(slug,'product-search-progress.json',{**progress,MARKER:{**receipt,'status':'admitted'}})
+    write_artifact(slug,'product-search-progress.json',prepared)
     state={**old,'status':'ACTIVE','current_stage':'WRITER_PENDING','next_retry_at':_iso(),
            'discard_reason':None,'last_failure_code':'GROUPING_SNAPSHOT_REOPENED'}
     _save_state(state,event='GROUPING_SNAPSHOT_REOPENED',detail={'intent':receipt['intent'],'hold_sha256':receipt['hold_sha256']})
-    return {'status':'admitted','slug':slug,'verified':5}
+    return {'status':'admitted','slug':slug,'verified':c['retained_count']}
