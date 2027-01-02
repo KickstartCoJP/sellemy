@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "652875fbe0060118c1055eee91957aa22b100b3031423c3d595e3f197d23aa6c",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 23648,
+    "member_binding_revision": 4,
+    "output_tokens": 1298,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 335,
+    "reused_product_qa": true,
+    "session_id": "01a2d5bf-119d-7a51-9e86-3645560141d1",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "6206878bedae8de535144c9ef1f1767c965eb8406f03b5b2c49276839579d95e",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Mini 4Kとして識別できるカメラ付きドローン。掲載資料には「4K Ultra HD & 3-Axis Gimbal」とあり、定番モデルを探す読者に紹介できる。出典：https://www.amazon.co.jp/dp/B0CXJDDJ9X?th=1",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "Mini 3として識別でき、p1のMini 4Kやp4のMini 3 Proとは異なる商品名で掲載されている。掲載資料の「DJI Mini 3 (DJI RC Included) Mini Camera Drone with 3-Axis Mechanical」に基づき、付属送信機も含めて紹介できる。出典：https://www.amazon.co.jp/dp/B0BL3NZT5D?th=1",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vertical_shooting",
+            "quote": "Supports vertical photo and video shooting for SNS."
+          }
+        ],
+        "reason": "Potensic ATOM 2として識別できるカメラ付きドローン。掲載資料が縦向きの写真・動画撮影への対応を明記している。出典：https://www.amazon.co.jp/dp/B0DYNW7KZB?th=1",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "vertical_shooting",
+            "quote": "再設計されたDJI Mini 3 Proは、縦向き撮影機能を搭載し、ジンバルは90°回転し"
+          }
+        ],
+        "reason": "DJI Mini 3 Proとして識別でき、Mini 3とは商品名と掲載された機能が異なる。縦向き撮影への対応が明記されている。出典：https://www.amazon.co.jp/dp/B09WDC1S17",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_telephoto_cameras",
+            "quote": "DJI Air 3 is equipped with two cameras, allowing you to shoot at different focal lengths"
+          }
+        ],
+        "reason": "DJI Air 3として識別できるカメラ付きドローン。掲載資料は異なる焦点距離で撮影できる2つのカメラを明記しており、割り当てられた切り口に合う。出典：https://www.amazon.co.jp/dp/B07FRWP5HX?th=1",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wide_telephoto_cameras",
+            "quote": "The wide-angle panorama allows you to see a wide landscape at a glance, and the medium telephoto panorama lets you capture the finest details."
+          }
+        ],
+        "reason": "DJI Air 3Sとして識別でき、p5のAir 3とは異なる世代名で掲載されている。掲載資料は広角と中望遠の撮影に言及している。出典：https://www.amazon.co.jp/dp/B07FVZFFXD?th=1",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "記事未提出のため根拠情報のみを審査した。6商品は掲載情報上、それぞれMini 4K、Mini 3、ATOM 2、Mini 3 Pro、Air 3、Air 3Sとして識別でき、カメラ付きドローンというテーマと割り当てられた紹介切り口に合う。色やセット内容だけによる重複を示す積極的な根拠はない。各商品を事実に基づいて個別に紹介できる。記事本文に関する項目は未審査。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
