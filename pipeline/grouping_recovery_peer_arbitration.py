@@ -40,7 +40,19 @@ def reciprocal_pairs(candidates, inventory):
                'peer_restoration_sha256':digest(other['restoration']),
                'candidate_blocked_marker_sha256':digest(m),'peer_blocked_marker_sha256':digest(om),
                'shared_verified_asins':shared}
-        result.append({**c,'arbitration':proof})
+        # When both exact reciprocal snapshots already contain a complete
+        # verified complement, use that evidence before asking Product for
+        # another paid or remote retrieval. The full semantic screen still
+        # sees the union and all other catalog/active intents.
+        from grouping_verified_peer_pool import verified_union
+        combo=verified_union(c['progress'],c['hold'],other['progress'],other['hold'])
+        if combo:
+            result.append({**c,'arbitration':proof,'mode':'shared_pool',
+                           'original_progress':c['progress'],'shared_pool':combo,
+                           'retained_count':len(combo['pool']),
+                           'selected':[{'asin':x['asin'],'title':str(x.get('amazon_title') or '')[:160]} for x in combo['pool']]})
+        else:
+            result.append({**c,'arbitration':proof})
     return result
 
 
