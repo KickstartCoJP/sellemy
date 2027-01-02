@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "d80f05e2b7ebceb3a0c343f970121b593dd52f073b341de41e77b58bc381380f",
+  "generated_at": "2027-01-02T12:20:48.657436+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "419245c2f6dfa5539fcb17314aedff8ebab53e46b960c01f9097a83bf99f8b5b",
+  "member_binding_revision": 239,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "d0f9d4fca44241160e3372a2f65440a39733183d31f2f6f6bcd1ca3f1ad8863c",
+  "public_asset": {
+    "bytes": 182262,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "419245c2f6dfa5539fcb17314aedff8ebab53e46b960c01f9097a83bf99f8b5b",
+    "public_sha256": "1c930bf3932b66a8a030de3161f63493e71e4c709837e0025aa9526addb76617",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T20-01-42-01a2d60f-fdaf-7dd2-9dfe-832cc10d2c2a.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 99,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T12:20:48.658717+00:00",
+  "summary": "Verified 1536x1024 PNG showing one planted container being positioned on a drainage tray in a narrow terrace space.",
+  "thread_id": "01a2d60f-fdaf-7dd2-9dfe-832cc10d2c2a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 109558,
+    "input_tokens": 115415,
+    "output_tokens": 602,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 116017,
+    "uncached_input_tokens": 5857
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home terrace placement editorial",
+  "visual_qa": {
+    "image_sha256": "419245c2f6dfa5539fcb17314aedff8ebab53e46b960c01f9097a83bf99f8b5b",
+    "model": "gpt-6-sol",
+    "reason": "ベランダでプランターを置く場面が記事のテーマに合っており、手足や物の形に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
