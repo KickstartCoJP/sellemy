@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "1087a236e1815d779b8e3ed595437e68c9fff885e77a0dfaf036ea05133a6dcd",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20120,
+    "member_binding_revision": 4,
+    "output_tokens": 1182,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 289,
+    "reused_product_qa": true,
+    "session_id": "01a2d6c6-e7d2-7083-b373-c168566ae74b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "550759ff5628201568a200bb0e5fb9c1bfc0f9182e816fc40b0ed45c6f94a8f3",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SurLuster Car Wash Shampoo 1000, Neutral, Foaming, Compatible with All Paint Colors, Suitable for Coated Cars, 1L, for Car Body and Tires, No Compound, S-30"
+          }
+        ],
+        "reason": "掲載タイトルと商品情報でS-30のカーシャンプー1000と識別できる。レビュー数18023件が記録され、定番を探す切り口で紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "SurLuster Car Washing Shampoo (No - Compound) Wax Shampoo, model: S-31"
+          }
+        ],
+        "reason": "掲載タイトルと商品情報でS-31のワックスシャンプーと識別でき、S-30とは商品系列と用途上の特徴が異なる。レビュー数3710件が記録され、定番を探す切り口で紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "targeted_cleaning",
+            "quote": "Special Feature Contains a compound, weak alkaline"
+          }
+        ],
+        "reason": "掲載タイトルと商品情報でS-32のクリーナーシャンプーと識別できる。コンパウンド入り・弱アルカリ性という記載が、汚れに合わせて選ぶ切り口を支える。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "targeted_cleaning",
+            "quote": "[DETAIL ARTIST] KEEP Acidic Shampoo, Acidic Ingredients Effective Against White Mineral Stains, Car Shampoo, Large Capacity, 16.9 fl oz (500 ml), Car Wash, Citrus Scent, Detail Artist Keep"
+          }
+        ],
+        "reason": "掲載タイトルと商品情報でDETAIL ARTISTのKEEP酸性シャンプーと識別できる。酸性シャンプーとして汚れに合わせて選ぶ切り口に適合する。ミネラル汚れへの効果は掲載文の宣伝表現だけで実証されたものとして扱わない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_washing",
+            "quote": "Foam Car Washing: Can be used with snow foam lance."
+          }
+        ],
+        "reason": "掲載タイトルと商品情報でDETAIL ARTISTのLUFT中性シャンプーと識別でき、KEEPとは別の商品である。スノーフォームランスで使用できるとの記載が、泡洗車の道具に合わせる切り口を支える。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "foam_washing",
+            "quote": "High foaming car shampoo developed specifically for foam guns. Compatible with a variety of foam guns!"
+          }
+        ],
+        "reason": "掲載タイトルと商品情報でS-160のマジックフォームシャンプーと識別できる。フォームガン向けという記載が、泡洗車の道具に合わせる切り口を支える。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6商品は掲載タイトルと商品情報からそれぞれ識別でき、洗車用シャンプーとして各紹介切り口に適合する。商品同士の重複を示す根拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
