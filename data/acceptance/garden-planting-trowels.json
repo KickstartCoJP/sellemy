@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3a84106f0ed9d86b2b273de01892b780968cdd4e6a871d15e42cdeeea0068750",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 18915,
+    "member_binding_revision": 4,
+    "output_tokens": 1187,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 304,
+    "reused_product_qa": true,
+    "session_id": "01a2d636-fb85-78a0-a696-31bbbeecfcdb",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "7eeb4471334ee3a2947798794578445d5c47b1163117954538f49a69bd3284f1",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "千吉の太型スコップ。掲載資料は「Type: Thick」「Blade Shoulder Width: Approx. 3.2 inches (80 mm)」と記載し、細い移植タイプのp4と形状を区別できる（https://www.amazon.co.jp/dp/B003EIEHRC?th=1）。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "高儀のステンレス製スコップ。掲載資料は「Style Coordinated scoop」と幅80 mmを記載し、移植ゴテのp3とは用途を示す商品区分と幅が異なる（https://www.amazon.co.jp/dp/B013JO3RU8?th=1）。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_transplant",
+            "quote": "Item dimensions L x W x H 38 x 60 x 288 mm"
+          }
+        ],
+        "reason": "高儀の移植ゴテ。掲載資料は寸法を「38 x 60 x 288 mm」と記載しており、移植向けの細身タイプとして紹介できる（https://www.amazon.co.jp/dp/B013JO3OVU?th=1）。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "narrow_transplant",
+            "quote": "Thin, Transplant Type"
+          }
+        ],
+        "reason": "千吉の細い移植タイプ。掲載資料の商品名は「Thin, Transplant Type」、刃の肩幅は約70 mmと記載され、太型のp1とは形状が異なる（https://www.amazon.co.jp/dp/B003VUT34A?th=1）。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handling_features",
+            "quote": "土止め付きで土がこぼれにくく、たくさんすくえる(PAT.P)"
+          }
+        ],
+        "reason": "高儀の土止め付きスコップ。掲載資料は「土止め付き」と記載しており、土のすくい方に着目した切り口に合う（https://www.amazon.co.jp/dp/B07L98SW3C）。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handling_features",
+            "quote": "Senkichi SGT-19PW Horaku Transplanting Iron with Power Grip"
+          }
+        ],
+        "reason": "千吉のパワーグリップ付き移植ゴテ。掲載資料は「SGT-19PW Horaku Transplanting Iron with Power Grip」と記載しており、握り方に着目した切り口に合う（https://www.amazon.co.jp/dp/B079YNGQJJ?th=1）。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品はいずれも園芸用のスコップ・移植ゴテとして企画に適合する。掲載資料には、太・細、スコップ・移植ゴテ、土止め、パワーグリップといった識別可能な違いがあり、色や包装だけで区別した商品は確認されない。各商品を割り当てられた切り口で簡潔に紹介できる。記事は未提出のため、記事本文に関する判定は行わない。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
