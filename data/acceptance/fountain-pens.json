@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "6073410e4a1c0497dd7c0938a120d0907e0d33e213c832676975207f4afe441b",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19322,
+    "member_binding_revision": 4,
+    "output_tokens": 1128,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 189,
+    "reused_product_qa": true,
+    "session_id": "01a2d532-4df6-72f1-bc0f-f92d47b0f9a4",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "f090418dc7fbf67044245eb535420b9cdd7430ba6e9712e79edcfad0d3b5162a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "It includes a high-quality fountain pen body, ink converter, 12 blue ink cartridges, 12 black ink cartridges, and a gift box"
+          }
+        ],
+        "reason": "掲載タイトルはWordsworth & Blackの極細ペン先の万年筆セットを示し、取得済みの商品情報には本体、コンバーター、インクカートリッジの同梱が記載されている。セット内容を踏まえた紹介ができる。レビュー数は取得時点で10,242件。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "The body has a hexagonal shape like a pencil, making it easy to hold and less likely to roll. The gentle triangular grip fits comfortably in your fingers"
+          }
+        ],
+        "reason": "掲載タイトルはPILOT kakunoのF（細字）、型番FKA1SRNCFを示す。取得済みの商品情報には六角形の軸と三角形のグリップが記載され、初めて使う人に向けた形状の紹介ができる。レビュー数は取得時点で5,034件。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fine_nib",
+            "quote": "Platinum Fountain Pen, Plaisir Fine Point, Blue PGB-1000#56-2"
+          }
+        ],
+        "reason": "掲載タイトルと取得済みの商品情報が、プラチナ万年筆プレジールの細字、型番PGB-1000#56-2を示す。細字を選ぶグループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "fine_nib",
+            "quote": "PILOT FCO3SRBF Cocoon Fountain Pen, Fine Point, Black Ink"
+          }
+        ],
+        "reason": "掲載タイトルと取得済みの商品情報が、PILOT cocoonの細字、型番FCO3SRBFを示す。細字の万年筆として紹介でき、p2のkakunoとは商品系列が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medium_nib",
+            "quote": "Wordsworth & Black Bamboo Fountain Pen Set, Medium Point (M)"
+          }
+        ],
+        "reason": "掲載タイトルと取得済みの商品情報が、Wordsworth & Blackの竹製の中字万年筆セットを示す。中字を選ぶグループに適合し、p1の極細ペン先のセットとは本体の記載とペン先の太さが異なる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "medium_nib",
+            "quote": "Platinum Fountain Pen Procyon Fountain Pen M Medium Nib\nProduct Number: PNS-5000 50-3"
+          }
+        ],
+        "reason": "掲載タイトルと取得済みの商品情報が、プラチナ万年筆プロシオンの中字、型番PNS-5000 50-3を示す。中字を選ぶグループに適合し、p3のプレジールとは商品系列が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠のみの審査。6商品はいずれも万年筆本体で、掲載タイトルと取得済みの商品情報から異なる商品系列・仕様を識別できる。各商品は指定された紹介グループに適合し、確認できた事実に基づく簡潔な紹介が可能。記事本文がないため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
