@@ -168,6 +168,18 @@ def _topic_tokens(value: str) -> set[str]:
 def planning_purchase_key(record: dict, value: str) -> str:
     """Apply the same evidence-backed purchase key at each Planning gate."""
     key = theme_dedupe_key(value)
+    # Jan 2: fresh generic travel-plug and daily face-towel proposals repeated
+    # the published purchase decisions despite different theme labels. Match
+    # only the observed broad proposal signature, not specialized subuses.
+    if key in {'海外用変換プラグ', 'フェイスタオル'}:
+        query = _normalize(str(record.get('query') or ''))
+        discovery = {_normalize(text) for text in (record.get('discovery_queries') or []) if isinstance(text, str)}
+        if (key == '海外用変換プラグ' and query == '海外旅行用の変換プラグを購入したい'
+                and discovery == {'海外用変換プラグ', '旅行用変換プラグ'}):
+            return '旅行用変換プラグ'
+        if (key == 'フェイスタオル' and query == '日常使いするフェイスタオルを購入したい'
+                and discovery == {'フェイスタオル', '洗顔タオル'}):
+            return '洗顔用タオル'
     if key == 'ネイル用接着剤':
         query = _normalize(str(record.get('query') or ''))
         discovery = {_normalize(text) for text in (record.get('discovery_queries') or []) if isinstance(text, str)}
