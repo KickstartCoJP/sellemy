@@ -1,0 +1,25 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 19:10:59 JST CEO本人指示「全部復旧しろ」および汎用重複対策",
+  "instruction": "復帰した未レビュー・未公開の現行企画が相互に同じ購入目的として停止する場合のみ、証跡一致した代表1件を通常経路で再照合する。両方の候補を復活させたり片方を誤って破棄したりしない。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "TASK-BU002-PRODUCTION-ROUTING-20261207",
+    "TASK-BU002-SEARCH-DEMAND-PLANNING-20261209"
+  ],
+  "allowed_paths": [
+    "pipeline/grouping_full_restoration.py",
+    "pipeline/grouping_snapshot_recovery.py",
+    "pipeline/grouping_recovery_peer_arbitration.py",
+    "pipeline/semantic_purchase_intent.py",
+    "tests/test_coo_grouping_peer_arbitration.py",
+    "change-contracts/bu002-coo-grouping-recovery-peer-arbitration-20270102.json"
+  ],
+  "preserved_rules": [
+    "両者が実際の誤破棄復帰済且つACTIVE/PRODUCT_HOLD、同テーマ・同カテゴリ、相互意味照合結果、確認済み適格商品2点以上共通を必須とし、証跡の多い代表1件だけ選ぶ。既刊・正式レビュー・他の制作中候補は除外しない。代表と相手の正本状態・復帰・商品・保留・企画証跡SHAをCAS、全企画スナップショットと再照合を維持。問題ない場合のみ既存Productへ1件、既存独立QAと承認必須。曖昧、既刊重複、途中変更は両方保留、完了数に含めない。不要な新規検索、追加ワーカー・API・枠・設定・外部配送なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_coo_grouping_peer_arbitration.py"
+  ]
+}

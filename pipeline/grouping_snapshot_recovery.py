@@ -15,7 +15,7 @@ MARKER = 'grouping_snapshot_recovery_v1'
 MIGRATION_REASON = 'Superseded by current three-axis Planning specification'
 
 
-def _candidate(state):
+def _candidate(state,*,allow_not_admitted=False):
     if (state.get('source') != 'runtime' or state.get('review_id')
             or state.get('published_commit') or state.get('provider_retry')
             or state.get('last_failure_code') != 'PLANNER_GROUPING_NOT_READY'):
@@ -41,10 +41,16 @@ def _candidate(state):
     marker=progress.get(MARKER)
     if marker:
         original={k:v for k,v in progress.items() if k!=MARKER}
-        if (marker.get('status') not in ('admitted','intent_unavailable') or marker.get('old_state')!=state
+        if (marker.get('status') not in (('admitted','intent_unavailable','not_admitted') if allow_not_admitted else ('admitted','intent_unavailable')) or marker.get('old_state')!=state
                 or marker.get('snapshot_sha256')!=digest(original)
                 or marker.get('hold_sha256')!=digest(hold)):
             return None
+        if marker.get('status')=='not_admitted':
+            if marker.get('arbitration_attempt'):
+                return None
+            try:
+                if marker.get('arbitration_retry_after') and datetime.fromisoformat(marker['arbitration_retry_after'])>datetime.now(timezone.utc):return None
+            except (ValueError,TypeError):return None
         if marker.get('status')=='intent_unavailable':
             try:
                 if datetime.fromisoformat(marker['retry_after']) > datetime.now(timezone.utc):
@@ -73,7 +79,7 @@ def _candidate(state):
     if not peers or not required_queries.issubset(progress.get('done_queries') or []):
         return None
     return {'state':state,'topic':topic,'progress':progress,'hold':hold,
-            'retained_count':5,'candidate_count':len(peers),
+            'retained_count':5,'candidate_count':len(peers),'blocked_marker':marker if marker and marker.get('status')=='not_admitted' else None,
             'selected': [{'asin':p['asin'],'title':str(p.get('amazon_title') or '')[:160]} for p in retained]}
 
 
@@ -109,7 +115,7 @@ def recover_one():
     from semantic_purchase_intent import screen, snapshot, validate_receipt, IntentScreenError
     inventory=snapshot()
     cataloged={r['slug'] for r in inventory if r.get('source')=='catalog'}
-    candidates=[]
+    candidates=[]; blocked_candidates=[]
     for row in rows:
         if row['slug'] in cataloged:
             continue
@@ -124,9 +130,25 @@ def recover_one():
         except (ValueError,KeyError,TypeError,AttributeError):
             continue
         if c:candidates.append(c)
+        elif ((row.get('status'),row.get('current_stage'))==('ACTIVE','PRODUCT_HOLD')
+              and row.get('source')=='runtime'
+              and (read_artifact(row['slug'],'grouping-full-restoration.json',{}) or {}).get('schema')=='grouping-full-restoration/v1'):
+            try:
+                blocked=_candidate(row,allow_not_admitted=True)
+                if blocked:blocked['mode']='saved_peer'
+                else:
+                    from grouping_full_restoration import full_candidate
+                    blocked=full_candidate(row,allow_not_admitted=True)
+                    if blocked:blocked['mode']='full'
+                if blocked and blocked.get('blocked_marker'):
+                    blocked['restoration']=read_artifact(row['slug'],'grouping-full-restoration.json',{}) or {}
+                    blocked_candidates.append(blocked)
+            except (ValueError,KeyError,TypeError,AttributeError):continue
+    from grouping_recovery_peer_arbitration import reciprocal_pairs
+    candidates.extend(reciprocal_pairs(blocked_candidates,inventory))
     if not candidates:
         return {'status':'no_candidate'}
-    c=max(candidates,key=lambda x:(x.get('retained_count',0),x.get('mode')=='saved_peer',
+    c=max(candidates,key=lambda x:(x.get('retained_count',0),bool(x.get('arbitration')),x.get('mode')=='saved_peer',
                                    x['state'].get('updated_at',''),x['state']['slug']))
     old,topic,progress,hold=(c[k] for k in ('state','topic','progress','hold'))
     slug=old['slug']
@@ -134,8 +156,12 @@ def recover_one():
     from grouping_full_restoration import ADMISSION,prepare_full_progress
     marker_key=ADMISSION if full else MARKER
     failure=None
+    arbitration=c.get('arbitration')
     try:
-        checked, dispositions=screen([{**topic,'intent_selected_products':c['selected']}],inventory)
+        if arbitration:
+            checked,dispositions=screen([{**topic,'intent_selected_products':c['selected']}],inventory,arbitration=arbitration)
+        else:
+            checked,dispositions=screen([{**topic,'intent_selected_products':c['selected']}],inventory)
         if checked:
             validate_receipt(checked[0])
         elif snapshot()!=inventory or not dispositions:
@@ -148,10 +174,26 @@ def recover_one():
             or read_artifact(slug,'product-search-progress.json',{})!=progress
             or read_artifact(slug,'product-hold.json',{})!=hold):
         return {'status':'stale','slug':slug}
+    if arbitration:
+        from grouping_recovery_peer_arbitration import peer_unchanged
+        if not peer_unchanged(arbitration,load_job,read_artifact) or snapshot()!=inventory:
+            return {'status':'stale','slug':slug}
     receipt={'old_state':old,'hold_sha256':digest(hold),'snapshot_sha256':digest(c.get('original_progress') if full else {k:v for k,v in progress.items() if k!=MARKER}),
              'excluded_asins':c['excluded'] if full else hold['excluded_asins'],'intent':(checked or dispositions or [{}])[0].get('purchase_intent_receipt'),
              'prior_discard':old.get('discard_reason'),'at':_iso()}
     baseline=c.get('original_progress') if full else progress
+    if arbitration:
+        receipt['peer_arbitration']=arbitration
+        if failure or not checked:
+            # Preserve both original holds and the reciprocal proof. Do not
+            # issue repeated evaluations for the same completed arbitration.
+            blocked=dict(c['blocked_marker'])
+            if failure:
+                blocked['arbitration_retry_after']=(datetime.now(timezone.utc)+timedelta(minutes=5)).isoformat()
+            else:
+                blocked['arbitration_attempt']={'at':_iso(),'proof':arbitration,'result':receipt['intent']}
+            write_artifact(slug,'product-search-progress.json',{**progress,marker_key:blocked})
+            return {'status':'intent_unavailable' if failure else 'not_admitted','slug':slug}
     if failure:
         # Do not repeatedly call a failed intent provider between normal
         # ticks. This diagnostic does not reopen the old job.
