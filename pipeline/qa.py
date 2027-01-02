@@ -152,25 +152,70 @@ class _CardLinkReader(HTMLParser):
             self._divs.pop()
 
 
+def _shop_search_identity(href):
+    """Decode the actual nested destination independently of renderer."""
+    from urllib.parse import urlsplit, parse_qs, unquote
+    try:
+        outer = urlsplit(href)
+        if outer.scheme != 'https' or outer.fragment:
+            return None
+        args = parse_qs(outer.query, strict_parsing=True, keep_blank_values=True)
+        if (outer.netloc == 'hb.afl.rakuten.co.jp'
+                and outer.path == '/hgc/47664979.04b12aff.4766497a.9509b1ad/'
+                and set(args) == {'pc'} and len(args['pc']) == 1):
+            inner = urlsplit(args['pc'][0])
+            prefix = '/search/mall/'
+            if (inner.scheme == 'https' and inner.netloc == 'search.rakuten.co.jp'
+                    and inner.path.startswith(prefix) and inner.path.endswith('/')
+                    and not inner.query and not inner.fragment):
+                return ('rakuten', unquote(inner.path[len(prefix):-1]))
+        elif (outer.netloc == 'ck.jp.ap.valuecommerce.com' and outer.path == '/servlet/referral'
+                and set(args) == {'sid', 'pid', 'vc_url'} and args['sid'] == ['2770133']
+                and args['pid'] == ['891600365'] and len(args['vc_url']) == 1):
+            inner = urlsplit(args['vc_url'][0])
+            if (inner.scheme == 'https' and inner.netloc == 'shopping.yahoo.co.jp'
+                    and inner.path == '/search' and not inner.fragment):
+                query = parse_qs(inner.query, strict_parsing=True, keep_blank_values=True)
+                if set(query) == {'p'} and len(query['p']) == 1:
+                    return ('yahoo', query['p'][0])
+    except (TypeError, ValueError, AttributeError):
+        return None
+    return None
+
+
 def product_card_links_match(html, payload, evidence):
-    # Check the links in each card, not global counts: swapping two correct
-    # Amazon URLs previously passed. Rakuten and Yahoo are labeled shop searches,
-    # so compare their lookup strings, not the stores' first results.
-    from renderer import _affiliate_links, _external_search_key
+    # Decode the actual card destinations against approved identity, not the
+    # link generator's own output: a generator bug must fail this QA check.
+    from affiliate_config import amazon_url
     by_ref = {row['ref']: row for row in evidence['products']}
-    expected = []
+    expected, allowed = [], {}
     for article_product in payload['products']:
         evidence_product = by_ref.get(article_product['ref'])
         if evidence_product is None:
             return False
         asin = evidence_product['asin']
-        search_key = _external_search_key(article_product, evidence_product)
-        expected.extend((asin, evidence_product['product_id'], target) for target in
-                        _affiliate_links(search_key, asin, evidence.get('amazon_tag', '')))
+        product_id = evidence_product['product_id']
+        title = ' '.join(article_product['h3'].split())
+        if not title:
+            return False
+        allowed[(asin, product_id)] = amazon_url(asin)
+        expected.extend((asin, product_id, store, value) for store, value in (
+            ('amazon', amazon_url(asin)), ('rakuten', title), ('yahoo', title)))
     reader = _CardLinkReader()
     reader.feed(html)
     reader.close()
-    return len(expected) == 18 and Counter(reader.links) == Counter(expected)
+    actual = []
+    for asin, product_id, href in reader.links:
+        if (asin, product_id) not in allowed:
+            return False
+        if href == allowed[(asin, product_id)]:
+            identity = ('amazon', href)
+        else:
+            identity = _shop_search_identity(href)
+        if identity is None:
+            return False
+        actual.append((asin, product_id, *identity))
+    return len(expected) == 18 and Counter(actual) == Counter(expected)
 
 
 def run_qa(html: str, payload: dict, evidence: dict, *, acceptance: dict | None = None, require_semantic_acceptance: bool = True, image_audit: dict | None = None, require_product_image_audit: bool | None = None) -> dict:

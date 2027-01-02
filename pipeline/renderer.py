@@ -15,18 +15,18 @@ YAH = 'https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=2770133&pid=89160
 
 
 def _external_search_key(product_payload: dict, product_evidence: dict) -> str:
-    brand = str(product_evidence.get('brand') or '').replace('のストアを表示', '').replace('ブランド:', '').replace('ブランド：', '').strip(' ：:')
-    name = str(product_payload.get('h3') or '').strip()
-    key = f'{brand} {name}'.strip()
-    key = ''.join(ch if (ch.isalnum() or '\u3040' <= ch <= '\u30ff' or '\u3400' <= ch <= '\u9fff') else ' ' for ch in key)
-    return ' '.join(key.split())[:40].strip()
+    # The independently reviewed heading is the product identity shown to
+    # readers. Do not prepend a second or conflicting marketplace brand or
+    # discard part of a model, size, color, or fragrance.
+    return ' '.join(str(product_payload.get('h3') or '').split())
 
 
 def _affiliate_links(search_key: str, asin: str, amazon_tag: str):
     amazon_link = amazon_url(asin)
-    rakuten_url = RAK + urllib.parse.quote('https://search.rakuten.co.jp/search/mall/' + search_key + '/', safe='')
-    yahoo_url = YAH + urllib.parse.quote('https://shopping.yahoo.co.jp/search?p=' + search_key, safe='')
-    return amazon_link, rakuten_url, yahoo_url
+    rakuten_target = 'https://search.rakuten.co.jp/search/mall/' + urllib.parse.quote(search_key, safe='') + '/'
+    yahoo_target = 'https://shopping.yahoo.co.jp/search?' + urllib.parse.urlencode({'p': search_key})
+    return (amazon_link, RAK + urllib.parse.quote(rakuten_target, safe=''),
+            YAH + urllib.parse.quote(yahoo_target, safe=''))
 
 
 def _render_card(product_payload: dict, product_evidence: dict, amazon_tag: str) -> str:
