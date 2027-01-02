@@ -1,0 +1,392 @@
+{
+  "amazon_tag": "sellemy-22",
+  "canonical_url": "https://www.sellemy.jp/article/dailygoods/car-wash-shampoos.html",
+  "category": "dailygoods",
+  "comparison_axes": [
+    {
+      "id": "popular",
+      "keywords": [
+        "人気・定番"
+      ],
+      "label": "人気・定番"
+    },
+    {
+      "id": "targeted_cleaning",
+      "keywords": [
+        "気になる汚れに合わせて選ぶ"
+      ],
+      "label": "気になる汚れに合わせて選ぶ"
+    },
+    {
+      "id": "foam_washing",
+      "keywords": [
+        "泡洗車の道具に合わせて選ぶ"
+      ],
+      "label": "泡洗車の道具に合わせて選ぶ"
+    }
+  ],
+  "eyecatch_image": "https://www.sellemy.jp/img/car-wash-shampoos/car-wash-shampoos.png",
+  "product_acceptance": {
+    "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+    "evidence_sha256": "1087a236e1815d779b8e3ed595437e68c9fff885e77a0dfaf036ea05133a6dcd",
+    "metadata": {
+      "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 6528,
+      "input_tokens": 20120,
+      "member_binding_revision": 4,
+      "output_tokens": 1182,
+      "reasoning_effort": "medium",
+      "reasoning_output_tokens": 289,
+      "session_id": "01a2d6c6-e7d2-7083-b373-c168566ae74b",
+      "session_persisted": false,
+      "surface": "bu-codex-sellemy-reviewer"
+    },
+    "payload_sha256": null,
+    "review": {
+      "buying_guidance": false,
+      "claims_grounded": false,
+      "complete_comparison": false,
+      "distinct_products": true,
+      "duplicate_pair_checks": [],
+      "editorial_voice_appropriate": false,
+      "internal_qa_leak_absent": false,
+      "meaningful_comparison": true,
+      "needs_product_reselection": false,
+      "products": [
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "SurLuster Car Wash Shampoo 1000, Neutral, Foaming, Compatible with All Paint Colors, Suitable for Coated Cars, 1L, for Car Body and Tires, No Compound, S-30"
+            }
+          ],
+          "reason": "掲載タイトルと商品情報でS-30のカーシャンプー1000と識別できる。レビュー数18023件が記録され、定番を探す切り口で紹介できる。",
+          "ref": "p1",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "popular",
+              "quote": "SurLuster Car Washing Shampoo (No - Compound) Wax Shampoo, model: S-31"
+            }
+          ],
+          "reason": "掲載タイトルと商品情報でS-31のワックスシャンプーと識別でき、S-30とは商品系列と用途上の特徴が異なる。レビュー数3710件が記録され、定番を探す切り口で紹介できる。",
+          "ref": "p2",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "targeted_cleaning",
+              "quote": "Special Feature Contains a compound, weak alkaline"
+            }
+          ],
+          "reason": "掲載タイトルと商品情報でS-32のクリーナーシャンプーと識別できる。コンパウンド入り・弱アルカリ性という記載が、汚れに合わせて選ぶ切り口を支える。",
+          "ref": "p3",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "targeted_cleaning",
+              "quote": "[DETAIL ARTIST] KEEP Acidic Shampoo, Acidic Ingredients Effective Against White Mineral Stains, Car Shampoo, Large Capacity, 16.9 fl oz (500 ml), Car Wash, Citrus Scent, Detail Artist Keep"
+            }
+          ],
+          "reason": "掲載タイトルと商品情報でDETAIL ARTISTのKEEP酸性シャンプーと識別できる。酸性シャンプーとして汚れに合わせて選ぶ切り口に適合する。ミネラル汚れへの効果は掲載文の宣伝表現だけで実証されたものとして扱わない。",
+          "ref": "p4",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "foam_washing",
+              "quote": "Foam Car Washing: Can be used with snow foam lance."
+            }
+          ],
+          "reason": "掲載タイトルと商品情報でDETAIL ARTISTのLUFT中性シャンプーと識別でき、KEEPとは別の商品である。スノーフォームランスで使用できるとの記載が、泡洗車の道具に合わせる切り口を支える。",
+          "ref": "p5",
+          "topic_fit": true
+        },
+        {
+          "adequate_facts": true,
+          "axis_support": [
+            {
+              "axis_id": "foam_washing",
+              "quote": "High foaming car shampoo developed specifically for foam guns. Compatible with a variety of foam guns!"
+            }
+          ],
+          "reason": "掲載タイトルと商品情報でS-160のマジックフォームシャンプーと識別できる。フォームガン向けという記載が、泡洗車の道具に合わせる切り口を支える。",
+          "ref": "p6",
+          "topic_fit": true
+        }
+      ],
+      "reader_decision_outsourcing_absent": false,
+      "reason": "根拠情報のみの審査。6商品は掲載タイトルと商品情報からそれぞれ識別でき、洗車用シャンプーとして各紹介切り口に適合する。商品同士の重複を示す根拠はない。記事は未提出のため、記事本文に関する判定項目はfalseとした。",
+      "recommendation_conclusion": false,
+      "status": "ACCEPTED",
+      "sufficient_evidence": true
+    },
+    "reviewer": "independent_responses_review"
+  },
+  "products": [
+    {
+      "amazon_title": "SurLuster(シュアラスター) カーシャンプー1000 洗車 中性 泡立ち 全塗装色対応 コーティング車対応 1L 車 ボディ タイヤ ノーコンパウンド S-30",
+      "asin": "B002Y06MOC",
+      "brand": "Surluster",
+      "candidate_price_observed_at": "2027-01-02T14:18:58.973627+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61lpOlkIsoL._AC_UL320_.jpg",
+      "observed_price": 698,
+      "product_id": "AMZ-B002Y06MOC",
+      "provisional": false,
+      "rating": 4.3,
+      "ref": "p1",
+      "review_count": 18023,
+      "search_key": "Surluster (シュアラスター) カーシャンプー1000 洗車 中性 泡立ち",
+      "selection_reason": "SurLuster(シュアラスター) カーシャンプー1000 洗車 中性 泡立ち 全塗装色対応 コーティング車対応 1L 車 ボディ タイヤ ノーコンパウンド S-30",
+      "sources": [
+        {
+          "brand": "Surluster",
+          "excerpt": "SurLuster Car Wash Shampoo 1000, Neutral, Foaming, Compatible with All Paint Colors, Suitable for Coated Cars, 1L, for Car Body and Tires, No Compound, S-30\nAbout this item\nCreamy foam that washes off dirt; does not remove wax\nTarget details: Supports all colors (fits all body)\nVolume: 1000 ml. Estimated use for approximately 20 medium-sized cars\nAbrasive Particles: No Compound Liquid Properties: Neutral\nDo not leave the liquid on for a long time as it may cause stains or damage the paint. Do not use it when the sun is out or when the body is hot › See more product details\nBrand Surluster\nItem Form Liquid\nScent Unscented\nSpecific Uses For Product Car\nMaterial Feature No\nItem Volume 1000 Milliliters\nUnit Count 1 Count\nSurface Recommendation Car paint surface\nSpecial Feature PH Neutral\nNumber of Items 1 See more\nVisit the SurLuster(シュアラスター) Store",
+          "has_observed_rating": true,
+          "http_status": 200,
+          "observed_review_count": 18023,
+          "source_type": "marketplace_item",
+          "title": "SurLuster Car Wash Shampoo 1000, Neutral, Foaming, Compatible with All Paint Colors, Suitable for Coated Cars, 1L, for Car Body and Tires, No Compound, S-30",
+          "url": "https://www.amazon.co.jp/dp/B002Y06MOC?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "SurLuster(シュアラスター) ワックスシャンプー 撥水 中性 ボディ 艶 ノーコンパウンド 全塗装色 時短洗車 カーシャンプー 850ml S-31",
+      "asin": "B002Y08L9G",
+      "brand": "Surluster",
+      "candidate_price_observed_at": "2027-01-02T14:18:58.973627+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "popular",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61yGRcjCNqL._AC_UL320_.jpg",
+      "observed_price": 724,
+      "product_id": "AMZ-B002Y08L9G",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p2",
+      "review_count": 3710,
+      "search_key": "Surluster (シュアラスター) ワックスシャンプー 撥水 中性 ボディ 艶",
+      "selection_reason": "SurLuster(シュアラスター) ワックスシャンプー 撥水 中性 ボディ 艶 ノーコンパウンド 全塗装色 時短洗車 カーシャンプー 850ml S-31",
+      "sources": [
+        {
+          "brand": "Surluster",
+          "excerpt": "SurLuster Car Washing Shampoo (No - Compound) Wax Shampoo, model: S-31\nAbout this item\nSimply washing instantly makes it water repellent, and it lasts for a long time\ncar shampoo\nWax Shampoo › See more product details\nBrand Surluster\nItem Form Liquid\nScent floral\nSpecific Uses For Product Car\nMaterial Feature Natural\nItem Volume 850 Milliliters\nUnit Count 1.0 Count\nSurface Recommendation Water\nSpecial Feature PH Neutral\nNumber of Items 1 See more\nVisit the SurLuster(シュアラスター) Store",
+          "has_observed_rating": true,
+          "http_status": 200,
+          "observed_review_count": 3710,
+          "source_type": "marketplace_item",
+          "title": "SurLuster Car Washing Shampoo (No - Compound) Wax Shampoo, model: S-31",
+          "url": "https://www.amazon.co.jp/dp/B002Y08L9G",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "SurLuster(シュアラスター) クリーナーシャンプー 900mL 洗車 水アカや虫汚れや鳥ふん コンパウンド入り 弱アルカリ性 車 カーシャンプー 全塗装色 脱脂 S-32",
+      "asin": "B00BQQQ58S",
+      "brand": "Surluster",
+      "candidate_price_observed_at": "2027-01-02T14:18:58.973627+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "targeted_cleaning",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61LZ8+gUpgL._AC_UL320_.jpg",
+      "observed_price": 649,
+      "product_id": "AMZ-B00BQQQ58S",
+      "provisional": false,
+      "rating": 4.0,
+      "ref": "p3",
+      "review_count": 1219,
+      "search_key": "Surluster (シュアラスター) クリーナーシャンプー 900mL 洗車 水ア",
+      "selection_reason": "SurLuster(シュアラスター) クリーナーシャンプー 900mL 洗車 水アカや虫汚れや鳥ふん コンパウンド入り 弱アルカリ性 車 カーシャンプー 全塗装色 脱脂 S-32",
+      "sources": [
+        {
+          "brand": "Surluster",
+          "excerpt": "SurLuster S-32 Cleaner Shampoo, 30.4 fl oz (900 ml), Car Wash, Water Residue, Insect Dirt, Bird Dropping, Compound, Weak Alkaline, Car Shampoo, All Paint Colors, Degreaser\nAbout this item\nClean your car as well as wash your car\ncar shampoo\nCleaner Shampoo › See more product details\nBrand Surluster\nItem Form Liquid\nSpecific Uses For Product Car\nMaterial Feature Eco-Friendly\nItem Volume 900 Milliliters\nUnit Count 900.0 Milliliters\nSurface Recommendation Mirror\nSpecial Feature Contains a compound, weak alkaline\nNumber of Items 1\nItem Weight 1.02 Kilograms See more\nVisit the SurLuster(シュアラスター) Store",
+          "has_observed_rating": true,
+          "http_status": 200,
+          "observed_review_count": 1219,
+          "source_type": "marketplace_item",
+          "title": "SurLuster S-32 Cleaner Shampoo, 30.4 fl oz (900 ml), Car Wash, Water Residue, Insect Dirt, Bird Dropping, Compound, Weak Alkaline, Car Shampoo, All Paint Colors, Degreaser",
+          "url": "https://www.amazon.co.jp/dp/B00BQQQ58S?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【DETAIL ARTIST】 KEEP 酸性シャンプー『酸性成分が白いミネラル汚れに効果的』 カーシャンプー 大容量 500ml 洗車 シトラスの香り ディテールアーティスト キープ",
+      "asin": "B0C9Q9HWTY",
+      "brand": "DETAIL ARTIST",
+      "candidate_price_observed_at": "2027-01-02T14:18:59.942222+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "targeted_cleaning",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/5113k4RfyOL._AC_UL320_.jpg",
+      "observed_price": 2780,
+      "product_id": "AMZ-B0C9Q9HWTY",
+      "provisional": false,
+      "rating": 4.4,
+      "ref": "p4",
+      "review_count": 789,
+      "search_key": "DETAIL ARTIST KEEP 酸性シャンプー『酸性成分が白いミネラル汚れに効果的』",
+      "selection_reason": "【DETAIL ARTIST】 KEEP 酸性シャンプー『酸性成分が白いミネラル汚れに効果的』 カーシャンプー 大容量 500ml 洗車 シトラスの香り ディテールアーティスト キープ",
+      "sources": [
+        {
+          "brand": "DETAIL ARTIST",
+          "excerpt": "[DETAIL ARTIST] KEEP Acidic Shampoo, Acidic Ingredients Effective Against White Mineral Stains, Car Shampoo, Large Capacity, 16.9 fl oz (500 ml), Car Wash, Citrus Scent, Detail Artist Keep\nAbout this item\n✔ Diluted 30 times, Pre-Wash shows a PH of 4.0. Acidic shampoos are more effective against mineral stains compared to neutral shampoos. Using Pre-Wash aids in the removal of ionic deposits during contact wash\n✔ Contact wash diluted 300 times with a pH of 5.5. It prevents the adhesion of ion deposits and removes accumulated dirt from the coating layer, restoring the original water repellency\n☑ The acidic cleaning components dissolve excess oil on the body surface into the water. This effect allows for a different approach than general degreasers, enabling degreasing of the surface and achieving a refreshing sensation after application. It is perfect for post-polishing car washing\n☑ It uses ingredients that are less likely to stain even at high temperatures, making it easy to use for outdoor car washing. Acidic ingredients mitigate minerals in the water, reducing their residue on the body › See more product details\nBrand DETAIL ARTIST\nItem Form Liquid\nScent Citrus\nSpecific Uses For Product Automotive Exterior\nMaterial Feature Scented\nUnit Count 500.0 Milliliters\nSurface Recommendation Body\nNumber of Items 1\nItem Weight 490 g\nContains Liquid Contents No See more\nVisit the DETAIL ARTIST Store",
+          "has_observed_rating": true,
+          "http_status": 200,
+          "observed_review_count": 789,
+          "source_type": "marketplace_item",
+          "title": "[DETAIL ARTIST] KEEP Acidic Shampoo, Acidic Ingredients Effective Against White Mineral Stains, Car Shampoo, Large Capacity, 16.9 fl oz (500 ml), Car Wash, Citrus Scent, Detail Artist Keep",
+          "url": "https://www.amazon.co.jp/dp/B0C9Q9HWTY?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "【DETAIL ARTIST】LUFT 中性シャンプー 「車全体を包み込む芳醇な香りのカーシャンプー」 カーシャンプー 洗車 潤滑性 潤滑層 濃密泡 大容量 500ml ディテールアーティスト ルフト",
+      "asin": "B0C7K8KCHG",
+      "brand": "DETAIL ARTIST",
+      "candidate_price_observed_at": "2027-01-02T14:18:58.973627+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "foam_washing",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/415a4N+8o+L._AC_UL320_.jpg",
+      "observed_price": 2480,
+      "product_id": "AMZ-B0C7K8KCHG",
+      "provisional": false,
+      "rating": 4.5,
+      "ref": "p5",
+      "review_count": 727,
+      "search_key": "DETAIL ARTIST LUFT 中性シャンプー 「車全体を包み込む芳醇な香りのカーシャ",
+      "selection_reason": "Foam Car Washing: Can be used with snow foam lance. Professional car wash can be done at home › See more product details",
+      "sources": [
+        {
+          "brand": "DETAIL ARTIST",
+          "excerpt": "[DETAIL ARTIST] LUFT Neutral Shampoo, Car Shampoo, Aromatic Scent, Car Wash, Lubricating, Lubricating Layer, Thick Foam, Large Capacity, 16.9 fl oz (500 ml), Detail Artist, Foot\nAbout this item\nUltra Foam: Fluffy foam and lubricating prevents scratches for the ultimate car washing experience. Unique formula makes it difficult for bubbles to fade in the bucket\nFragrance: Uses Bloom No. 84. Envelop your car in a good scent when you wash your car\n(Cost Performance) Dilute up to 500 times with a bucket. This one bottle allows you to wash your car for 1 year\nFoam Car Washing: Can be used with snow foam lance. Professional car wash can be done at home › See more product details\nBrand DETAIL ARTIST\nItem Form Liquid\nScent Bloom No. 64\nSpecific Uses For Product Car\nMaterial Feature Scented\nUnit Count 500.0 Milliliters\nSpecial Feature PH Neutral\nNumber of Items 1\nItem Weight 510 g\nContains Liquid Contents No See more\nVisit the DETAIL ARTIST Store",
+          "has_observed_rating": true,
+          "http_status": 200,
+          "observed_review_count": 727,
+          "source_type": "marketplace_item",
+          "title": "[DETAIL ARTIST] LUFT Neutral Shampoo, Car Shampoo, Aromatic Scent, Car Wash, Lubricating, Lubricating Layer, Thick Foam, Large Capacity, 16.9 fl oz (500 ml), Detail Artist, Foot",
+          "url": "https://www.amazon.co.jp/dp/B0C7K8KCHG?th=1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "amazon_title": "SurLuster(シュアラスター) マジックフォーム シャンプー 【フォームガン専用シャンプー】800mL 高圧洗浄機 洗車 中性 泡立ち 全塗装色対応 コーティング車対応 車 ボディ タイヤ ノーコンパウンド ユーカリの香り S-160",
+      "asin": "B0DXZ92M6H",
+      "brand": "Surluster",
+      "candidate_price_observed_at": "2027-01-02T14:18:58.973627+00:00",
+      "candidate_price_source": "amazon_jp_listing",
+      "discovery_axis_id": "foam_washing",
+      "discovery_score": 1,
+      "image_url": "https://m.media-amazon.com/images/I/61BGY16-4IL._AC_UL320_.jpg",
+      "observed_price": 1273,
+      "product_id": "AMZ-B0DXZ92M6H",
+      "provisional": false,
+      "rating": 4.2,
+      "ref": "p6",
+      "review_count": 481,
+      "search_key": "Surluster (シュアラスター) マジックフォーム シャンプー 800mL 高",
+      "selection_reason": "SurLuster(シュアラスター) マジックフォーム シャンプー 【フォームガン専用シャンプー】800mL 高圧洗浄機 洗車 中性 泡立ち 全塗装色対応 コーティング車対応 車 ボディ タイヤ ノーコンパウンド ユーカリの香り S-160",
+      "sources": [
+        {
+          "brand": "Surluster",
+          "excerpt": "SurLuster Magic Foam Shampoo, 27.6 fl oz (800 ml), High Pressure Washer, Car Wash, Neutral, Foam, Compatible with All Paint Colors, Coating Cars, Cars, Body, Tires, No Compound, Eucalyptus Scent S-160\nAbout this item\nHigh foaming car shampoo developed specifically for foam guns. Compatible with a variety of foam guns!\nNo compound and can be used in any car. Compatible with coated vehicles\nThe foam has a high adhesion so it does not fall out, and the foam sheds out, making rinsing easy\nPrevents stains and water spots from drying\nIngredients: Anion surfactant, fragrance, anti-rust agent › See more product details\nBrand Surluster\nItem Form Liquid\nScent Eucalyptus\nSpecific Uses For Product Automotive Exterior\nUnit Count 1.0 本\nNumber of Items 1\nItem Weight 921 g\nContains Liquid Contents No\nManufacturer SurLuster(シュアラスター) See more\nVisit the SurLuster(シュアラスター) Store",
+          "has_observed_rating": true,
+          "http_status": 200,
+          "observed_review_count": 481,
+          "source_type": "marketplace_item",
+          "title": "SurLuster Magic Foam Shampoo, 27.6 fl oz (800 ml), High Pressure Washer, Car Wash, Neutral, Foam, Compatible with All Paint Colors, Coating Cars, Cars, Body, Tires, No Compound, Eucalyptus Scent S-160",
+          "url": "https://www.amazon.co.jp/dp/B0DXZ92M6H?th=1",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "axes": [
+      {
+        "axis_id": "popular",
+        "products": [
+          {
+            "anchor": null,
+            "asin": "B002Y06MOC",
+            "reason": "SurLuster(シュアラスター) カーシャンプー1000 洗車 中性 泡立ち 全塗装色対応 コーティング車対応 1L 車 ボディ タイヤ ノーコンパウンド S-30"
+          },
+          {
+            "anchor": null,
+            "asin": "B002Y08L9G",
+            "reason": "SurLuster(シュアラスター) ワックスシャンプー 撥水 中性 ボディ 艶 ノーコンパウンド 全塗装色 時短洗車 カーシャンプー 850ml S-31"
+          }
+        ]
+      },
+      {
+        "axis_id": "targeted_cleaning",
+        "products": [
+          {
+            "anchor": {
+              "quote": "SurLuster(シュアラスター) クリーナーシャンプー 900mL 洗車 水アカや虫汚れや鳥ふん コンパウンド入り 弱アルカリ性 車 カーシャンプー 全塗装色 脱脂 S-32",
+              "source_url": "https://www.amazon.co.jp/dp/B00BQQQ58S"
+            },
+            "asin": "B00BQQQ58S",
+            "reason": "SurLuster(シュアラスター) クリーナーシャンプー 900mL 洗車 水アカや虫汚れや鳥ふん コンパウンド入り 弱アルカリ性 車 カーシャンプー 全塗装色 脱脂 S-32"
+          },
+          {
+            "anchor": {
+              "quote": "【DETAIL ARTIST】 KEEP 酸性シャンプー『酸性成分が白いミネラル汚れに効果的』 カーシャンプー 大容量 500ml 洗車 シトラスの香り ディテールアーティスト キープ",
+              "source_url": "https://www.amazon.co.jp/dp/B0C9Q9HWTY"
+            },
+            "asin": "B0C9Q9HWTY",
+            "reason": "【DETAIL ARTIST】 KEEP 酸性シャンプー『酸性成分が白いミネラル汚れに効果的』 カーシャンプー 大容量 500ml 洗車 シトラスの香り ディテールアーティスト キープ"
+          }
+        ]
+      },
+      {
+        "axis_id": "foam_washing",
+        "products": [
+          {
+            "anchor": {
+              "quote": "Foam Car Washing: Can be used with snow foam lance. Professional car wash can be done at home › See more product details",
+              "source_url": "https://www.amazon.co.jp/dp/B0C7K8KCHG?th=1"
+            },
+            "asin": "B0C7K8KCHG",
+            "reason": "Foam Car Washing: Can be used with snow foam lance. Professional car wash can be done at home › See more product details"
+          },
+          {
+            "anchor": {
+              "quote": "SurLuster(シュアラスター) マジックフォーム シャンプー 【フォームガン専用シャンプー】800mL 高圧洗浄機 洗車 中性 泡立ち 全塗装色対応 コーティング車対応 車 ボディ タイヤ ノーコンパウンド ユーカリの香り S-160",
+              "source_url": "https://www.amazon.co.jp/dp/B0DXZ92M6H"
+            },
+            "asin": "B0DXZ92M6H",
+            "reason": "SurLuster(シュアラスター) マジックフォーム シャンプー 【フォームガン専用シャンプー】800mL 高圧洗浄機 洗車 中性 泡立ち 全塗装色対応 コーティング車対応 車 ボディ タイヤ ノーコンパウンド ユーカリの香り S-160"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 16,
+    "grouping_mode": "features",
+    "method": "candidate_first_v1",
+    "planner_grouping_version": 1
+  },
+  "slug": "car-wash-shampoos"
+}
