@@ -180,6 +180,16 @@ def planning_purchase_key(record: dict, value: str) -> str:
         if (key == 'フェイスタオル' and query == '日常使いするフェイスタオルを購入したい'
                 and discovery == {'フェイスタオル', '洗顔タオル'}):
             return '洗顔用タオル'
+    # Jan 2: the generic leave-in treatment proposal completed QA with
+    # five unambiguous hair milks and one ambiguous formulation. Its broad
+    # purchase decision already exists under the same generic product class.
+    # Do not collapse dedicated oils, rinsed treatments, or specialist uses.
+    if key == '洗い流さないヘアトリートメント':
+        query = _normalize(str(record.get('query') or ''))
+        discovery = {_normalize(text) for text in (record.get('discovery_queries') or []) if isinstance(text, str)}
+        if (query == '洗い流さないトリートメントを購入する前に自分に合う製品を知りたい'
+                and discovery == {'洗い流さないトリートメント', 'アウトバストリートメント'}):
+            return '洗い流さないトリートメント'
     if key == 'ネイル用接着剤':
         query = _normalize(str(record.get('query') or ''))
         discovery = {_normalize(text) for text in (record.get('discovery_queries') or []) if isinstance(text, str)}

@@ -1,0 +1,23 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 03:02 JST Sellemy完全復旧、既存の明確重複排除指示",
+  "instruction": "実際に否認された洗い流さないヘアトリートメントの一般比較企画を、既刊・制作中の同じ購入目的と照合する共通企画ゲートで除外する。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "https://www.sellemy.jp/article/beauty/hair-milk.html",
+    "https://www.sellemy.jp/article/beauty/leave-in-hair-milks.html",
+    "https://www.sellemy.jp/article/beauty/leave-in-hair-treatments-6-picks.html"
+  ],
+  "allowed_paths": [
+    "pipeline/planning_runtime.py",
+    "tests/test_coo_leave_in_hair_intent_20270102.py",
+    "change-contracts/bu002-coo-leave-in-hair-intent-20270102.json"
+  ],
+  "preserved_rules": [
+    "実際の一般比較のクエリ・商品テーマ・探索語セット一致のみ。洗い流す製品・オイル・ヘアミルク・熱保護など別目的の候補を一律抑制しない。既存承認・差戻し・公開・再開判定・QA・商品取得・認証・HTTP変更なし。除外を承認件数にしない。"
+  ],
+  "acceptance_tests": [
+    "tests/test_coo_leave_in_hair_intent_20270102.py"
+  ]
+}
