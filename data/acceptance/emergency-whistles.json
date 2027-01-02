@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "2899982c093ae3f2bc0581eb77f957b60f830c72ad01a410624b8dfbee6b7ca3",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19994,
+    "member_binding_revision": 4,
+    "output_tokens": 1190,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 376,
+    "reused_product_qa": true,
+    "session_id": "01a2d567-f725-7102-85aa-4722d62c2e4b",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "a79a6f1874f24a8c16016f92c566994284b55c81414754498d669a0e370a29e5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「コクヨ 防災 防犯 救助笛 ツインウェーブ オフホワイト AMDRK-WS1-2」から対象商品を識別できる。観測されたレビュー数は1418件で、「人気・定番」の紹介対象として扱える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "掲載名「パズデザイン(Pazdesign) レスキューホイッスルII - ルミ(蓄光) PAC-328」から対象商品を識別できる。観測されたレビュー数は187件で、「人気・定番」の紹介対象として扱える。抜粋内のASINは指定ASINと異なるため、抜粋内のASINをこの商品の識別根拠には用いない。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "neck_strap",
+            "quote": "各ホイッスルにはキーリングとストラップが付属しており、首掛けや鍵への装着が簡単で安心して使えます。"
+          }
+        ],
+        "reason": "掲載名に「ストラップ付き」とあり、商品抜粋にも首掛けへの使用が記載されている。音量や安全性に関する宣伝文句を推薦根拠にする必要はない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "neck_strap",
+            "quote": "Set Contents: Whistle x 1 + neck strap included"
+          }
+        ],
+        "reason": "掲載名で緊急用笛と特定でき、付属のネックストラップが割り当て先に合う。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bag_or_keys",
+            "quote": "Small and lightweight, so you can attach it to your bag or key holder"
+          }
+        ],
+        "reason": "掲載名でコモライフの緊急用ホイッスルと特定でき、商品抜粋にバッグやキーホルダーへの取り付けが明記されている。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "bag_or_keys",
+            "quote": "付属コンポーネント キーリング"
+          }
+        ],
+        "reason": "掲載名でTISURの緊急用ホイッスルと特定でき、キーリング付きであることが割り当て先に合う。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも緊急用ホイッスルで、掲載名と確認済みの商品情報からそれぞれ識別できる。割り当てられた各紹介切り口に2件ずつ適合し、個別の商品紹介に必要な情報がある。提示資料に、同一商品の色・包装違いなどと判断できる根拠はない。記事は未提出のため、記事本文に関する項目は未評価としてfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
