@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "66fcf8fe3a07836b6ef8f815610457277534a598c14a340b92cfa49f8ed05857",
+  "generated_at": "2027-01-02T06:46:51.619406+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "4ce0ade47786aca1640f0061f0e9ce6f7153f649177139882060398c7181d8f7",
+  "member_binding_revision": 237,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "b48408c9cfbb865d5147f4b0a801dd522ed8a8cee0bdfc496dc1e672b2d775f2",
+  "public_asset": {
+    "bytes": 142470,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "4ce0ade47786aca1640f0061f0e9ce6f7153f649177139882060398c7181d8f7",
+    "public_sha256": "b9374eb31db60faf58cf8dfa896672a2099e651e7c7eb0ebe4305eff4a21229b",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T14-47-01-01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 5,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T06:46:51.620600+00:00",
+  "summary": "自宅の机でデスクトップ本体とモニターの設置スペースを確かめる場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 94003,
+    "input_tokens": 98332,
+    "output_tokens": 796,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 99128,
+    "uncached_input_tokens": 4329
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial home workspace",
+  "visual_qa": {
+    "image_sha256": "4ce0ade47786aca1640f0061f0e9ce6f7153f649177139882060398c7181d8f7",
+    "model": "gpt-6-sol",
+    "reason": "デスクトップパソコンのある自宅の机が描かれ、手足や機器に明らかな破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
