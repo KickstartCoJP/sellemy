@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "5e808fa3b9115778071976c5355cf112d8aa1409ac00a1c9f9e41ac41476a1f5",
+  "generated_at": "2027-01-02T12:44:17.479399+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ffa568614b5fcecf1ec95318c8a12db613fab235fa39704851cb1bebd464048b",
+  "member_binding_revision": 239,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "9ea1658470ded87929bb4687e00c572dc8053509a7bdb8ec3b5e7d453ad67b62",
+  "public_asset": {
+    "bytes": 103268,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ffa568614b5fcecf1ec95318c8a12db613fab235fa39704851cb1bebd464048b",
+    "public_sha256": "506adef60054d7f1f22cc04b4b910e9cbafe14f09dfa7c1e263c30c5e9cb5251",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 69.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T20-01-42-01a2d60f-fdaf-7dd2-9dfe-832cc10d2c2a.jsonl",
+      "used_percent": 31.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 69.0,
+    "roll": 78,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T12:44:17.480515+00:00",
+  "summary": "Verified 1536x1024 PNG showing a cloth wiping an off laptop screen, with one unbranded cleaning spray nearby.",
+  "thread_id": "01a2d60f-fdaf-7dd2-9dfe-832cc10d2c2a",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 145071,
+    "input_tokens": 151049,
+    "output_tokens": 653,
+    "reasoning_output_tokens": 14,
+    "total_tokens": 151702,
+    "uncached_input_tokens": 5978
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "home desk care editorial",
+  "visual_qa": {
+    "image_sha256": "ffa568614b5fcecf1ec95318c8a12db613fab235fa39704851cb1bebd464048b",
+    "model": "gpt-6-sol",
+    "reason": "スプレーボトルの横で布を使って液晶画面を拭いており、手や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
