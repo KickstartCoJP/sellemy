@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "53f850d8d3b710ee1c3c69290454c53367b82876e1f6987f2bc3c748ddc5c236",
+  "generated_at": "2027-01-02T06:17:54.301216+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "51b261f481d48696ad2aadfd65eb3cb12eb8f563b7bb6a53ede14cd5a3ab6056",
+  "member_binding_revision": 237,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "730717c6238132bdf332a862c6177c4dfa6413089d194666229b6ad9b6c27487",
+  "public_asset": {
+    "bytes": 64980,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "51b261f481d48696ad2aadfd65eb3cb12eb8f563b7bb6a53ede14cd5a3ab6056",
+    "public_sha256": "b403095cdc9b227cdac61b14056de2d21a750c4cd0e3f759736d8cb3a51f37ff",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 73.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T14-47-01-01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f.jsonl",
+      "used_percent": 27.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 73.0,
+    "roll": 15,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T06:17:54.302389+00:00",
+  "summary": "自宅の机で書類に蛍光ペンを引く場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 67975,
+    "input_tokens": 72366,
+    "output_tokens": 798,
+    "reasoning_output_tokens": 71,
+    "total_tokens": 73164,
+    "uncached_input_tokens": 4391
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial desk scene",
+  "visual_qa": {
+    "image_sha256": "51b261f481d48696ad2aadfd65eb3cb12eb8f563b7bb6a53ede14cd5a3ab6056",
+    "model": "gpt-6-sol",
+    "reason": "蛍光ペンで書類に線を引く場面で、手指や物の形に明らかな異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
