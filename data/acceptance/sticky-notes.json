@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "e43a13fe9ed9db55a64a28dc194753110b1ec5eb0c21265f32fa8481b980a353",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19393,
+    "member_binding_revision": 4,
+    "output_tokens": 1038,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 169,
+    "reused_product_qa": true,
+    "session_id": "01a2d492-78b8-7572-9494-038fa3aa1f46",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "3451688820ce0e4090799a18d2362b1a73abe60d0cc3742f7ce0db4e5c6a0330",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Amazon Basics Self-Stick Notes, Square, Strong Adhesion, Approximately 3.0 x 3.0 inches (75 x 75 mm), 100 Sheets x 5 Pads (Total 500 Sheets), Yellow, Standard Size"
+          }
+        ],
+        "reason": "Amazon掲載情報に「Square」「75 x 75 mm」「100 Sheets x 5 Pads」とあり、定番の正方形付箋として紹介できる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "3M Post-it Sticky Notes, Large Notebook, Cube, Pastel Color, 75x75mm, 450 Sheets"
+          }
+        ],
+        "reason": "Amazon掲載情報に「75x75mm, 450 Sheets」とあり、正方形のキューブ型付箋として識別できる。p4の細幅型、p6の75×127 mm型とは寸法が異なる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_memos",
+            "quote": "3M 500-6SSAN-AM Post-it Sticky Notes, Strong Adhesive, Thin, Neon Color, 3.0 x 1.0 inches (75 x 25 mm), 90 Sheets x 6 Pads"
+          }
+        ],
+        "reason": "Amazon掲載情報に「500-6SSAN-AM」「75 x 25 mm」「Strong Adhesive」とあり、短いメモ向けの細幅付箋として紹介できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "short_memos",
+            "quote": "3M Post-it Sticky Notes, Thin, Super Value Sticky Notes, Cube, Pastel Color, 3.0 x 1.0 inches (75 x 25 mm), 450 Sheets, CP-13SE"
+          }
+        ],
+        "reason": "Amazon掲載情報に「75 x 25 mm」「450 Sheets, CP-13SE」とあり、細幅のキューブ型付箋として紹介できる。p3とは掲載上の型番と粘着タイプが異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "room_for_messages",
+            "quote": "【Standard square size】Ideal for long message notes, TODO lists, information organization, and brainstorming"
+          }
+        ],
+        "reason": "Amazon掲載情報に「654-6SSAN-AM」「75 x 75 mm」とあり、伝言を書ける正方形の付箋として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "room_for_messages",
+            "quote": "【Large size for ample writing】Ideal for detailed messages, records, postings, or inventory management"
+          }
+        ],
+        "reason": "Amazon掲載情報に「655-5SSAP」「75 x 127 mm」とあり、広めの紙面に伝言を書く付箋として紹介できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "根拠情報のみの審査。6点はいずれも付箋本体で、掲載タイトルと取得済みの商品情報から形状・寸法・粘着タイプなどを識別できる。各商品は指定された紹介切り口に適合し、個別に紹介できる。記事本文は未提出のため、記事に関する判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
