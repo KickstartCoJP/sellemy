@@ -1,0 +1,100 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "3dc36801baab633b9e73ca90c5aacaf9b95a6c7ce8c8d8ae984422ea626a8423",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19778,
+    "member_binding_revision": 4,
+    "output_tokens": 1096,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 311,
+    "reused_product_qa": true,
+    "session_id": "01a2d647-d746-73c1-91e6-dadea33bb48f",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "2963b518aac32fd300f7f985d3b292a2b88285023a4d21279e6eee2fcc8503f0",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報は「土佐龍 サクラ洗濯板 小 SS-1001」と記載し、小型の木製洗濯板として識別できる。p2とは掲載された寸法と商品名が異なる。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [],
+        "reason": "確認済みの商品掲載情報は「洗濯板 ミニ 山桜 木製 日本製 約15×7.5×1.5cm」と記載し、小物や部分洗い向けの洗濯板として紹介できる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handheld",
+            "quote": "竹製 取っ手付き"
+          }
+        ],
+        "reason": "確認済みの商品名の「竹製 取っ手付き」から、手で支えて使う形の洗濯板として担当グループに合う。耐久性や洗浄性能の宣伝文句を裏付けられた性能とは扱わない。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "handheld",
+            "quote": "Hemoton Plastic Hand Held Household Wash Board White Small 45.5cm X 18.5cm"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報は「Hemoton Plastic Hand Held Household Wash Board White Small 45.5cm X 18.5cm」と記載し、手持ち式の洗濯板として識別できる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hanging_storage",
+            "quote": "引っかけ収納 壁掛け フック穴"
+          }
+        ],
+        "reason": "確認済みの商品名に「引っかけ収納 壁掛け フック穴」とあり、掛けて収納できる形の洗濯板として紹介できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hanging_storage",
+            "quote": "使用後は水ですすいで乾かし、持ち手の開口部を利用して掛けて保管できます。"
+          }
+        ],
+        "reason": "確認済みの商品掲載情報はPP製のミニ洗濯板と記載し、「持ち手の開口部を利用して掛けて保管できます」と明示している。p5と同一商品であることを示す情報はない。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも洗濯板で、提示された商品名・寸法・材質・形状などから各商品の識別と担当グループへの適合を確認できる。明白な重複や無関係な商品は示されていない。各商品を事実に沿って簡潔に紹介できる。記事本文は未提出のため、記事のみを対象とする判定項目はfalseとした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
