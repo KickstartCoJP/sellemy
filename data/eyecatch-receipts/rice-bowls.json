@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "3e5d816dc8d8c8248d2faa84dbf8b7e8e71d94ca60ad569ce0994586dc8a9b53",
+  "generated_at": "2027-01-02T00:38:41.821945+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "27acf5bd5967d46e6795956014498d018a41b6b43edf6bed5fdec638379af7c2",
+  "member_binding_revision": 235,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "24e02ebe3d533c7c4a78c35dbb371bbd0ebd2ae774c21cc428e86d533e43e8bf",
+  "public_asset": {
+    "bytes": 110264,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "27acf5bd5967d46e6795956014498d018a41b6b43edf6bed5fdec638379af7c2",
+    "public_sha256": "ed08faf32fae7d2ca79ec4d1b87417c4a28650e4cf79750115a3607b93800948",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 88.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T07-10-40-01a2d34e-15c6-74b2-b4c0-715ea9238299.jsonl",
+      "used_percent": 12.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 88.0,
+    "roll": 91,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T00:38:41.823085+00:00",
+  "summary": "A hand holds a rice bowl at a home breakfast table. Verified PNG, 1536×1024.",
+  "thread_id": "01a2d34e-15c6-74b2-b4c0-715ea9238299",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 96141,
+    "input_tokens": 100373,
+    "output_tokens": 712,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 101085,
+    "uncached_input_tokens": 4232
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_home_dining",
+  "visual_qa": {
+    "image_sha256": "27acf5bd5967d46e6795956014498d018a41b6b43edf6bed5fdec638379af7c2",
+    "model": "gpt-6-sol",
+    "reason": "ご飯茶碗を手に持つ場面が自然に描かれており、明らかな手指の異常や物体の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
