@@ -115,11 +115,16 @@ def recover_one():
     from semantic_purchase_intent import screen, snapshot, validate_receipt, IntentScreenError
     inventory=snapshot()
     cataloged={r['slug'] for r in inventory if r.get('source')=='catalog'}
+    from grouping_verified_peer_pool import candidate_from_admitted, prepare as prepare_shared_pool, MARKER as SHARED_MARKER
     candidates=[]; blocked_candidates=[]
     for row in rows:
         if row['slug'] in cataloged:
             continue
         try:
+            c=candidate_from_admitted(row,load_job,read_artifact,inventory)
+            if c:
+                candidates.append(c)
+                continue
             c=_candidate(row)
             if c:
                 c['mode']='saved_peer'
@@ -152,7 +157,8 @@ def recover_one():
                                    x['state'].get('updated_at',''),x['state']['slug']))
     old,topic,progress,hold=(c[k] for k in ('state','topic','progress','hold'))
     slug=old['slug']
-    full=c.get('mode')=='full'
+    shared_pool=c.get('mode')=='shared_pool'
+    full=c.get('mode')=='full' or shared_pool
     from grouping_full_restoration import ADMISSION,prepare_full_progress
     marker_key=ADMISSION if full else MARKER
     failure=None
@@ -179,11 +185,19 @@ def recover_one():
         if not peer_unchanged(arbitration,load_job,read_artifact) or snapshot()!=inventory:
             return {'status':'stale','slug':slug}
     receipt={'old_state':old,'hold_sha256':digest(hold),'snapshot_sha256':digest(c.get('original_progress') if full else {k:v for k,v in progress.items() if k!=MARKER}),
-             'excluded_asins':c['excluded'] if full else hold['excluded_asins'],'intent':(checked or dispositions or [{}])[0].get('purchase_intent_receipt'),
+             'excluded_asins':c['shared_pool']['excluded'] if shared_pool else (c['excluded'] if full else hold['excluded_asins']),'intent':(checked or dispositions or [{}])[0].get('purchase_intent_receipt'),
              'prior_discard':old.get('discard_reason'),'at':_iso()}
     baseline=c.get('original_progress') if full else progress
     if arbitration:
         receipt['peer_arbitration']=arbitration
+        if shared_pool and not c.get('blocked_marker') and (failure or not checked):
+            # Preserve both states and original verified evidence. Only a
+            # temporary semantic failure may retry; never loop a negative.
+            proof={'status':'intent_unavailable' if failure else 'not_admitted','at':_iso(),
+                   'peer_arbitration':arbitration,'intent':receipt['intent']}
+            if failure:proof['retry_after']=(datetime.now(timezone.utc)+timedelta(minutes=5)).isoformat()
+            write_artifact(slug,'product-search-progress.json',{**progress,SHARED_MARKER:proof})
+            return {'status':proof['status'],'slug':slug}
         if failure or not checked:
             # Preserve both original holds and the reciprocal proof. Do not
             # issue repeated evaluations for the same completed arbitration.
@@ -206,7 +220,7 @@ def recover_one():
         return {'status':'not_admitted','slug':slug}
     # Only now re-enter the existing Product stage; no new search, task,
     # worker, slot, or approval. Preserve the old hold receipt for audit.
-    prepared=prepare_full_progress(c,receipt) if full else {**progress,MARKER:{**receipt,'status':'admitted'}}
+    prepared=prepare_shared_pool(c,receipt,read_artifact,write_artifact) if shared_pool else (prepare_full_progress(c,receipt) if full else {**progress,MARKER:{**receipt,'status':'admitted'}})
     write_artifact(slug,'topic.json',checked[0])
     write_artifact(slug,'product-search-progress.json',prepared)
     state={**old,'status':'ACTIVE','current_stage':'WRITER_PENDING','next_retry_at':_iso(),

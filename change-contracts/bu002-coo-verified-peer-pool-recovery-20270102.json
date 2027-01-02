@@ -1,0 +1,24 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 19:10:59 JST CEO本人指示「全部復旧しろ」および既存商品証跡再利用",
+  "instruction": "相互重複が正規に照合済みの復帰候補の確認済み補完商品を代表1件だけへ再利用し、6点揃うときに新規取得を不要にする。",
+  "implementer": "COO",
+  "canonical_refs": [
+    "TASK-BU002-PRODUCTION-ROUTING-20261207",
+    "TASK-BU002-SEARCH-DEMAND-PLANNING-20261209"
+  ],
+  "allowed_paths": [
+    "pipeline/grouping_verified_peer_pool.py",
+    "pipeline/grouping_recovery_peer_arbitration.py",
+    "pipeline/grouping_snapshot_recovery.py",
+    "tests/test_coo_verified_peer_pool.py",
+    "change-contracts/bu002-coo-verified-peer-pool-recovery-20270102.json"
+  ],
+  "preserved_rules": [
+    "#1605の厳格な相互証跡、同テーマ・同カテゴリ、未レビュー/未公開、原本状態と相手証跡のCAS、全企画の意味照合を維持。両方のNG・不一致・制限ASINを除外し、既存確認済み正確な商品6点以上と同一商品重複排除を満たしたときだけ代表を選ぶ。原本進捗と相手は保全、単一既存Product/独立QA・安全・画像・COO審査を省略しない。既刊同目的、不明、途中変更、6点未満は進めない。新規ワーカー・枠・課金API・設定変更・外部配送なし。"
+  ],
+  "acceptance_tests": [
+    "tests/test_coo_verified_peer_pool.py"
+  ]
+}
