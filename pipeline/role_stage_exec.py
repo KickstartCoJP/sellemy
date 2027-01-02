@@ -50,7 +50,7 @@ def _parallel_product_ready(row, now):
     return (read_artifact(row['slug'], 'legacy-repair.json', {}) or {}).get('phase') == 'regular_repair'
 
 
-def _inspect(slug: str, *, cache_only: bool) -> dict:
+def _inspect(slug: str, *, cache_only: bool, semantic_screen: bool = False) -> dict:
     from growth_role_business import GrowthRuntimeError, _reselect_products
     from comparison_acceptance import VERSION, product_issues
     from growth_recovery import (load_job, read_artifact, write_artifact, set_stage,
@@ -169,6 +169,13 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
         return {**details, 'action': 'product'}
     stage = state.get('current_stage')
     if stage in {'WRITER_PENDING', 'QA_FAILED'}:
+        if semantic_screen and not cache_only:
+            from semantic_purchase_intent import screen_unreviewed_ready
+            conflict=screen_unreviewed_ready(slug,state,topic,evidence)
+            if conflict:
+                from growth_recovery import discard
+                discard(slug,conflict)
+                return {'slug':slug,'action':'duplicate_discarded','reason':conflict}
         from growth_role_business import product_image_audit_required, saved_product_image_audit
         if product_image_audit_required(slug) and not saved_product_image_audit(slug,evidence):
             return {**details,'action':'product'}
@@ -194,7 +201,7 @@ def _inspect(slug: str, *, cache_only: bool) -> dict:
     raise GrowthRuntimeError(f'non-retryable recovery state for {slug}: {stage}')
 
 
-def _plan(*, provided: list | None, exclude: list[str]) -> dict:
+def _plan(*, provided: list | None, exclude: list[str], semantic_screen: bool = False) -> dict:
     from planning_runtime import discover_candidates, rank_candidates, planning_purchase_key
     from growth_recovery import NoFreshTheme, STATE_ROOT, state_path, _append_jsonl, utcnow
     from analytics_feedback import load_feedback
@@ -215,6 +222,8 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
                 at=datetime.fromisoformat(event.get('at',''))
                 if at < cutoff or not event.get('slug'):
                     continue
+                if event.get('status')=='PLANNING_SEMANTIC_UNCERTAIN':
+                    continue
                 if event.get('status')=='PLANNING_REJECTED':
                     advisory_slugs.add(event['slug'])
                     if event.get('product_theme'):
@@ -231,6 +240,7 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
     # provider produces new themes. Existing role timeout remains the bound.
     # One selected theme still owns exactly one scheduled job.
     malformed_refill_used=False
+    semantic_batches=0
     while True:
         source=provided if provided is not None else discover_candidates(
             candidate_first=True,excluded_slugs=rejected_slugs,
@@ -258,6 +268,25 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
                 rejections.append({'slug':c['slug'],'product_theme':c.get('product_theme',''),'reasons':reasons})
             else:
                 candidates.append(c)
+        if semantic_screen and candidates:
+            semantic_batches+=1
+            from planning_runtime import PlanningError
+            from semantic_purchase_intent import screen, IntentScreenError
+            try:
+                candidates, semantic_dispositions = screen(candidates)
+            except IntentScreenError as exc:
+                # Runtime/transport failures are not a duplicate decision.
+                raise PlanningError(str(exc)) from exc
+            for row in semantic_dispositions:
+                if row['reasons']==['semantic_uncertain']:
+                    _append_jsonl(STATE_ROOT/'fresh-topic-attempts.jsonl',{
+                        'at':utcnow().isoformat(),'status':'PLANNING_SEMANTIC_UNCERTAIN',**row})
+                    # Replenish another candidate without writing a terminal
+                    # denial or carrying an uncertain exclusion into tomorrow.
+                    rejected_slugs.add(row['slug'])
+                    rejected_themes.add(row['product_theme'])
+                else:
+                    rejections.append(row)
         for row in rejections:
             _append_jsonl(STATE_ROOT/'fresh-topic-attempts.jsonl',{
                 'at':utcnow().isoformat(),'status':'PLANNING_REJECTED',**row})
@@ -269,6 +298,8 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
                     'candidate_slugs':[c['slug'] for c in candidates]}
         if provided is not None:
             raise NoFreshTheme('supplied planning candidates contain no eligible unattempted theme')
+        if semantic_screen and semantic_batches>=2:
+            raise NoFreshTheme('two semantic planning batches contained no clearly novel topic')
         novel=False
         for row in source:
             slug=row.get('slug')
@@ -282,7 +313,7 @@ def _plan(*, provided: list | None, exclude: list[str]) -> dict:
 
 
 def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
-                admission: dict | None) -> dict:
+                admission: dict | None, intent_screen_required: bool = False) -> dict:
     from growth_role_business import (_git, select_viable_topic,
                                       select_six, build_evidence)
     from analytics_feedback import load_feedback
@@ -294,6 +325,24 @@ def _create_job(*, cache_only: bool, candidates: list, provider: dict | None,
     # One candidate per 15-minute role. Record the attempt before external
     # search/QA calls so a hard timeout still leaves a usable diagnostic.
     candidate = candidates[0]
+    if intent_screen_required and not cache_only:
+        from planning_runtime import PlanningError
+        from semantic_purchase_intent import validate_receipt, IntentScreenError, IntentSnapshotChanged, screen
+        try:
+            try:
+                validate_receipt(candidate)
+            except IntentSnapshotChanged:
+                # A concurrent catalog/admission update is not a terminal
+                # rejection. Recheck the selected candidate once, before any
+                # external product request or durable job creation.
+                checked,dispositions=screen([candidate])
+                if not checked:
+                    raise IntentScreenError('fresh candidate no longer clearly novel')
+                candidate=checked[0]
+                candidates=[candidate]
+                validate_receipt(candidate)
+        except IntentScreenError as exc:
+            raise PlanningError(str(exc)) from exc
     checkpointed = candidate.get('candidate_first') is True and not cache_only
     if checkpointed:
         from comparison_acceptance import blocked
@@ -644,7 +693,7 @@ def main() -> None:
                 result = {'slug': args.slug, 'action': 'attempted' if run else 'skipped',
                           'stage': current['current_stage'], 'updated_at': current['updated_at']}
         elif args.role == 'inspect':
-            result = _inspect(args.slug, cache_only=args.cache_only)
+            result = _inspect(args.slug, cache_only=args.cache_only, semantic_screen=True)
         elif args.role == 'designer':
             from role_execution_publish import designer
             result = designer(args.slug)
@@ -661,7 +710,7 @@ def main() -> None:
             result = _ceo_reconcile(published=request.get('publish', False))
         elif args.role == 'planning':
             result = _plan(provided=request.get('planning_candidates'),
-                           exclude=request.get('exclude') or [])
+                           exclude=request.get('exclude') or [], semantic_screen=True)
         elif args.role == 'planning_commit':
             result = _commit_planning(args.slug, provider=request.get('provider'),
                                       admission=request.get('admission'))
@@ -699,7 +748,7 @@ def main() -> None:
             result = _create_job(cache_only=args.cache_only,
                                  candidates=request['candidates'],
                                  provider=request.get('provider'),
-                                 admission=request.get('admission'))
+                                 admission=request.get('admission'), intent_screen_required=True)
         elif args.role == 'legacy_admit':
             from legacy_article_recovery import import_one
             result = import_one()
