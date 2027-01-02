@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "86b15a61d374137bfc9a1617a70057366962587f56e1c8edc611bb666451bad2",
+  "generated_at": "2027-01-02T07:25:02.607109+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "62cf7fd8f894f4204fd84a9ec2c1c7aa1ab7b956029c94d1f2d033b3bba6672c",
+  "member_binding_revision": 237,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "4cbb0d08cf2208be14ee5e81f4ba0f581bedf59dac2278109455e8b4ae08ca5a",
+  "public_asset": {
+    "bytes": 97674,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "62cf7fd8f894f4204fd84a9ec2c1c7aa1ab7b956029c94d1f2d033b3bba6672c",
+    "public_sha256": "050511671d8afad1047e4b843d47e2b219ff8a94f3158550e7c5c7f7a248e0c3",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T14-47-01-01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 26,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T07:25:02.608554+00:00",
+  "summary": "洗面台で歯磨きコップを水切りする場面。PNG形式と1536x1024の寸法を確認済み。",
+  "thread_id": "01a2d4ef-e2bd-7fd0-b32a-dbcc4f4c366f",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119972,
+    "input_tokens": 124300,
+    "output_tokens": 774,
+    "reasoning_output_tokens": 24,
+    "total_tokens": 125074,
+    "uncached_input_tokens": 4328
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial washbasin scene",
+  "visual_qa": {
+    "image_sha256": "62cf7fd8f894f4204fd84a9ec2c1c7aa1ab7b956029c94d1f2d033b3bba6672c",
+    "model": "gpt-6-sol",
+    "reason": "洗面台で歯磨きコップを水切りラックに置く場面が自然に描かれており、明らかな形状や手の異常は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
