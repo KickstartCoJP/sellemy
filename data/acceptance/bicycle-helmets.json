@@ -1,0 +1,110 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "ca99d6c88ca92c52857798dad052d57d33a0572ac46e371643ecba37cdfc1dd1",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 20740,
+    "member_binding_revision": 4,
+    "output_tokens": 990,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 174,
+    "reused_product_qa": true,
+    "session_id": "01a2d655-d22f-72a2-88f4-12686c9a91a7",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "e8934627094b05a3d76f465aca8705ad25c147d4c4f0b89a0e30985f9323c9f5",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "observed_review_count: 1879; JCF公認モデルです。"
+          }
+        ],
+        "reason": "掲載名の「自転車ヘルメット RECT」とメーカー資料の「JCF公認モデルです。」から商品を識別できる。掲載情報のレビュー数1879件も「人気・定番」での発見を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "observed_review_count: 2336; This product is a JCF recommended item"
+          }
+        ],
+        "reason": "掲載名の「Canvas Urban Bicycle Helmet」でp1のRECTとは別系列と識別できる。掲載情報のレビュー数2336件と「JCF recommended item」が紹介の根拠になる。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hat_style",
+            "quote": "A cap type helmet that can be worn every day"
+          }
+        ],
+        "reason": "掲載名に自転車用のキャップ型ヘルメットと型番「SOP-AH」があり、メーカー資料にも「SOP-AH」と記載される。帽子型グループに適合する。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "hat_style",
+            "quote": "Hugcap Women's Bicycle Helmet, SG Standard, Hat Type"
+          }
+        ],
+        "reason": "掲載名の「Hugcap」と「Hat Type」で帽子型の自転車用ヘルメットと識別できる。p3のSOP-AHと同一商品と示す根拠はない。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "removable_visor",
+            "quote": "Magnetically attached goggles and sunshade are built-in, allowing for easy attachment/removal"
+          }
+        ],
+        "reason": "掲載名はROCKBROSの自転車用ヘルメットを示し、掲載説明は磁石で着脱するゴーグルとサンシェードを明記する。メーカー資料にも「着脱可能なサングラスとサンバイザー」とある。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "removable_visor",
+            "quote": "Comes with a removable visor for sun protection"
+          }
+        ],
+        "reason": "掲載名の「Co-Goods Bicycle Helmet, SG Standard Compliant」と「Detachable Visor」から、着脱式バイザー付きの自転車用ヘルメットと識別できる。p5とはブランドと掲載上の構成が異なる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6件はいずれも自転車用ヘルメットで、提示された商品名・型番・機能から各グループに沿って紹介できる。p1のRECTとp2のCanvas Urbanは別系列と識別でき、同一商品の色やセット違いと示す根拠はない。記事は未提出のため、記事本文に関する項目は判定対象外とした。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
