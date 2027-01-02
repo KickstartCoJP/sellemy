@@ -128,6 +128,7 @@ class GenericArticleUpdateTests(unittest.TestCase):
               patch.object(business.subprocess,'check_output',return_value=status),
               patch.object(business.subprocess,'run',side_effect=lambda argv,**kwargs: calls.append(argv)),
               patch.object(business,'_git',side_effect=lambda *args: 'a'*40 if args[:2]==('rev-parse','HEAD') or args[:2]==('rev-parse','origin/main') else ''),
+              patch.object(business,'load_job',return_value={'review_id':'approved-version-one'}),
               patch('article_release.release',return_value='a'*40),
               patch.object(business,'verify_production_deploy')):
             self.assertEqual(business._publish(self.slug,self.category,update=False),'a'*40)
@@ -176,6 +177,7 @@ class GenericArticleUpdateTests(unittest.TestCase):
               patch.object(business.subprocess,'check_output',side_effect=command),
               patch.object(business.subprocess,'run',side_effect=subprocess_run),
               patch.object(business,'_git',side_effect=git),
+              patch.object(business,'load_job',return_value={'review_id':'approved-version-one'}),
               patch('article_release.release',return_value='a'*40),
               patch.object(business,'verify_production_deploy') as verify):
             self.assertEqual(business._publish(self.slug,self.category,update=True),'a'*40)

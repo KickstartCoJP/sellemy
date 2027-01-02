@@ -1011,20 +1011,29 @@ def _publish(slug: str, category: str, *, update: bool = False) -> str:
     try:
         if approved.get('reviewer_role') == 'coo':
             publication_review(slug, payload=payload, evidence=evidence)
-            deployed_commit = release(ROOT, slug, head, reviewer_role='coo')
+            deployed_commit = release(ROOT, slug, head, reviewer_role='coo', review_id=load_job(slug)['review_id'], state_dir=job_dir(slug)/'release-intents')
         else:
-            deployed_commit = release(ROOT, slug, head)
+            deployed_commit = release(ROOT, slug, head, review_id=load_job(slug)['review_id'], state_dir=job_dir(slug)/'release-intents')
     except ArticleReleaseError as exc:
         raise PublishRaceError(str(exc), candidate_commit=head) from exc
-    if deployed_commit != _git('rev-parse', 'origin/main') or _git('status', '--porcelain'):
+    origin_head = _git('rev-parse', 'origin/main')
+    if _git('rev-parse', 'HEAD') != origin_head or _git('status', '--porcelain'):
         raise GrowthRuntimeError('post-push verification failed: HEAD/origin/main/clean mismatch')
+    if deployed_commit != origin_head:
+        # A merge may have succeeded before a transport interruption or another
+        # release. Do not publish this approved version a second time; verify
+        # that this exact article artifact is still on current main.
+        ancestor = subprocess.run(['git','merge-base','--is-ancestor',deployed_commit,origin_head],
+                                  cwd=ROOT,check=False).returncode == 0
+        if not ancestor or _git('rev-parse', f'{deployed_commit}:{article_file}') != _git('rev-parse', f'{origin_head}:{article_file}'):
+            raise GrowthRuntimeError('merged article version changed before read-back')
     try:
-        if update:
+        if update or deployed_commit != origin_head:
             import hashlib
-            article_file = ROOT / 'article' / category / f'{slug}.html'
+            article_path = ROOT / article_file
             verify_production_deploy(
-                slug, category, deployed_commit,
-                expected_html_sha256=hashlib.sha256(article_file.read_bytes()).hexdigest())
+                slug, category, origin_head,
+                expected_html_sha256=hashlib.sha256(article_path.read_bytes()).hexdigest())
         else:
             verify_production_deploy(slug, category, deployed_commit)
     except ProductionDeployError as exc:
@@ -1117,9 +1126,9 @@ def _existing_publish_commit(slug: str, category: str) -> str | None:
         from article_release import ArticleReleaseError, release
         try:
             if approved.get('reviewer_role') == 'coo':
-                deployed_commit = release(ROOT, slug, commit, reviewer_role='coo')
+                deployed_commit = release(ROOT, slug, commit, reviewer_role='coo', review_id=load_job(slug)['review_id'], state_dir=job_dir(slug)/'release-intents')
             else:
-                deployed_commit = release(ROOT, slug, commit)
+                deployed_commit = release(ROOT, slug, commit, review_id=load_job(slug)['review_id'], state_dir=job_dir(slug)/'release-intents')
             verify_production_deploy(slug, category, deployed_commit)
             return deployed_commit
         except (ArticleReleaseError, ProductionDeployError):
