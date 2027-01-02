@@ -1,0 +1,27 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001",
+  "instruction_ref": "CEO-CHAT-20261201-PURPOSE-FULL-E2E-REPAIR",
+  "instruction": "Prevent recurrence of the confirmed sitemap append conflict in the existing Purpose staging build: insert only new Purpose URLs at the existing themes index anchor, preserving current article URLs, lastmod and bytes. Independent regression exercises the actual Purpose and Growth writer functions from the same base (PH-MUSIC #1559/#1564 historical fixture and current main). No other behavior change.",
+  "implementer": "sellemy-purpose-ops",
+  "canonical_refs": [
+    "60 特集構造",
+    "change-contracts/20261201-purpose-full-e2e-runtime.json",
+    "WATCHDOG-PURPOSE-SITEMAP-RUNTIME-RECURRENCE-20270102-001",
+    "TASK-BU002-PURPOSE-PRODUCTION-IMPLEMENT-20261007-001 seq29/47"
+  ],
+  "allowed_paths": [
+    "change-contracts/20270102-purpose-sitemap-runtime-anchor.json",
+    "pipeline/purpose_feature_runtime.py",
+    "tests/test_purpose_sitemap_merge.py"
+  ],
+  "preserved_rules": [
+    "Existing published sitemap URLs, order, lastmod and unrelated bytes unchanged",
+    "Purpose production-only; Growth writer, publication schedule, feature relation QA and CEO approval gates unchanged",
+    "No published feature regeneration or production data changes before approval",
+    "Reject malformed, duplicate or unrecognized/non-interior anchor rather than append at tail"
+  ],
+  "acceptance_tests": [
+    "tests/test_purpose_sitemap_merge.py"
+  ]
+}

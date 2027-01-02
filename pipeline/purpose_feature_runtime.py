@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import html
 import json
+import re
 import shutil
 import sqlite3
 from datetime import datetime
@@ -171,27 +172,60 @@ def _ensure_top_link() -> None:
 
 
 def _ensure_sitemap_urls(urls: list[str]) -> None:
-    text = SITEMAP.read_text(encoding='utf-8')
-    marker = '</urlset>'
-    if marker not in text:
-        raise ValueError('sitemap.xml has no closing urlset tag')
-    today = datetime.now().date().isoformat()
-    blocks=[]
-    for url in urls:
-        if f'<loc>{url}</loc>' in text:
-            continue
-        blocks.append(
-            '  <url>\n'
-            f'    <loc>{url}</loc>\n'
-            f'    <lastmod>{today}</lastmod>\n'
-            '  </url>'
-        )
-    if not blocks:
-        return
-    insertion='\n'.join(blocks) + '\n'
-    text=text.replace(marker, insertion + marker, 1)
-    SITEMAP.write_text(text, encoding='utf-8')
+    """Insert Purpose URLs at the stable themes index, not the Growth append tail."""
+    raw = SITEMAP.read_bytes()
+    ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError as exc:
+        raise ValueError('invalid sitemap.xml') from exc
+    if root.tag != ns + 'urlset':
+        raise ValueError('sitemap.xml urlset namespace mismatch')
+    locs = []
+    for item in root:
+        values = item.findall(ns + 'loc')
+        if item.tag != ns + 'url' or len(values) != 1 or not values[0].text:
+            raise ValueError('sitemap.xml has invalid URL entry')
+        locs.append(values[0].text)
+    if len(locs) != len(set(locs)):
+        raise ValueError('sitemap.xml has duplicate URLs')
 
+    # Never rebuild XML or move existing entries: the index URL is a stable
+    # interior insertion point, independent of normal article appends.
+    index_url = f'{BASE}/themes/'
+    pattern = re.compile(
+        rb'(?m)^  <url>(?P<eol>\r?\n)    <loc>' + re.escape(index_url.encode('utf-8'))
+        + rb'</loc>(?P=eol)(?:    <lastmod>[^<\r\n]+</lastmod>(?P=eol))?  </url>(?P=eol)'
+    )
+    anchors = list(pattern.finditer(raw))
+    if locs.count(index_url) != 1 or len(anchors) != 1:
+        raise ValueError('sitemap.xml has no unique, recognized themes index anchor')
+    anchor = anchors[0]
+    if not re.search(rb'(?m)^  <url>\r?\n', raw[anchor.end():]):
+        raise ValueError('sitemap.xml themes anchor is at the article append boundary')
+
+    existing = set(locs)
+    missing = []
+    for url in urls:
+        if url != index_url and not re.fullmatch(
+            re.escape(index_url) + r'[a-z0-9]+(?:-[a-z0-9]+)*\.html', url
+        ):
+            raise ValueError(f'not a Purpose sitemap URL: {url}')
+        if url not in existing:
+            missing.append(url)
+            existing.add(url)
+    if not missing:
+        return
+
+    eol = anchor.group('eol')
+    today = datetime.now().date().isoformat()
+    insertion = b''.join(
+        eol.join(line.encode('utf-8') for line in (
+            '  <url>', f'    <loc>{url}</loc>', f'    <lastmod>{today}</lastmod>', '  </url>', ''
+        ))
+        for url in missing
+    )
+    SITEMAP.write_bytes(raw[:anchor.end()] + insertion + raw[anchor.end():])
 
 def _ensure_css() -> None:
     css = ROOT / 'css' / 'style.css'
