@@ -1,0 +1,118 @@
+{
+  "contract_version": "4dd81384a821dcd0c246d787cec40e96e72ebed5954b579984a16ece33aa739f",
+  "evidence_sha256": "86b15a61d374137bfc9a1617a70057366962587f56e1c8edc611bb666451bad2",
+  "metadata": {
+    "brief_path": "/Users/kickstart/sellemy-prod-growth-20261016/.runtime/sellemy-codex/bu-codex-sellemy-reviewer-brief.md",
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 6528,
+    "input_tokens": 19879,
+    "member_binding_revision": 4,
+    "output_tokens": 1313,
+    "reasoning_effort": "medium",
+    "reasoning_output_tokens": 381,
+    "reused_product_qa": true,
+    "session_id": "01a2d53f-c899-7c80-ad51-d2d9355c7cb5",
+    "session_persisted": false,
+    "surface": "bu-codex-sellemy-reviewer"
+  },
+  "payload_sha256": "4cbb0d08cf2208be14ee5e81f4ba0f581bedf59dac2278109455e8b4ae08ca5a",
+  "review": {
+    "buying_guidance": false,
+    "claims_grounded": false,
+    "complete_comparison": false,
+    "distinct_products": true,
+    "duplicate_pair_checks": [],
+    "editorial_voice_appropriate": false,
+    "internal_qa_leak_absent": false,
+    "meaningful_comparison": true,
+    "needs_product_reselection": false,
+    "products": [
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "Yamazaki Tower Film Hook, Magnet Tumbler, White, Tower"
+          }
+        ],
+        "reason": "掲載情報の「Yamazaki Tower Film Hook, Magnet Tumbler」と「Volume: 200 mL」から商品を識別できる。評価4.4、レビュー5779件の観測値が人気・定番の紹介切り口を支える。",
+        "ref": "p1",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "popular",
+            "quote": "OKA PLYS base WILL Plastic Tumbler, Green (Toothbrush Cup, Rinse Cup, Water Cut)"
+          }
+        ],
+        "reason": "掲載情報の「PLYS base WILL Plastic Tumbler」と「Toothbrush Cup, Rinse Cup」から用途と商品を識別できる。評価4.4、レビュー996件の観測値が人気・定番の紹介切り口を支える。",
+        "ref": "p2",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wall_storage",
+            "quote": "SANEI PW6810-W4 Toothpaste Cup, Magnetic Cup, Suction Cup, Attaches to Wall"
+          }
+        ],
+        "reason": "掲載情報に型番「PW6810-W4」と「Suction Cup, Attaches to Wall」があり、壁面収納用の歯磨きコップとして識別できる。",
+        "ref": "p3",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "wall_storage",
+            "quote": "Yamazaki 1752 Film Sheet, Washroom, Under Cabinet, Magnetic Tumbler, Black"
+          }
+        ],
+        "reason": "掲載情報の「1752 Film Sheet」「Under Cabinet」「Magnetic Tumbler」から、フィルムシートで取り付けるコップとして識別できる。p1のフィルムフック式とは取付方式が異なる。",
+        "ref": "p4",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_care",
+            "quote": "歯磨きコップなどにも使いやすいサイズ。"
+          },
+          {
+            "axis_id": "dishwasher_care",
+            "quote": "特徴 アルコール消毒対応, 冷凍庫対応, 壊れにくい, 電子レンジ対応, 食洗機対応"
+          }
+        ],
+        "reason": "掲載情報に型番「PM103_250」、歯磨きコップとしての用途、「食洗機 対応」が明記されている。持ち手付きのマグカップ型であることも区別できる。",
+        "ref": "p5",
+        "topic_fit": true
+      },
+      {
+        "adequate_facts": true,
+        "axis_support": [
+          {
+            "axis_id": "dishwasher_care",
+            "quote": "Three Snow 新越ワークス 水が切れる うがいカップ II 1個 ステンレス コップ"
+          },
+          {
+            "axis_id": "dishwasher_care",
+            "quote": "お手入れ方法:食洗機使用可"
+          }
+        ],
+        "reason": "掲載情報の「水が切れる うがいカップ II」と「お手入れ方法:食洗機使用可」から、用途とグループへの適合を確認できる。",
+        "ref": "p6",
+        "topic_fit": true
+      }
+    ],
+    "reader_decision_outsourcing_absent": false,
+    "reason": "6商品は歯磨き・うがい用コップとして紹介でき、各グループへの適合も提示された掲載情報で確認できる。p1とp4は同じtower系列だが、掲載情報はそれぞれ「Film Hook」と「Film Sheet」「Under Cabinet」という異なる取付方式を示しており、色やASINだけを根拠に別商品と判断していない。記事は未提出のため、記事本文に関する項目は評価対象外。",
+    "recommendation_conclusion": false,
+    "status": "ACCEPTED",
+    "sufficient_evidence": true
+  },
+  "reviewer": "independent_responses_review"
+}
