@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "651ff21223cd8235f4ab7c1974cb72e64b2a25f61e698f1c78ba8adc89264cef",
+  "generated_at": "2027-01-02T00:18:43.186092+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d58855008eb6f4cfd562da74adfd09b1bc0f1e981f27f280ab438d90bcfcea9f",
+  "member_binding_revision": 235,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "c619e2086b73e75c83308b6542a2f2cdb577034f292f95c7d82ecc6626aa2c4d",
+  "public_asset": {
+    "bytes": 116592,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d58855008eb6f4cfd562da74adfd09b1bc0f1e981f27f280ab438d90bcfcea9f",
+    "public_sha256": "f4c16410d7552285294e25998705b8714dcc0758e474dc02faa89eaf326d8fc4",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 90.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T07-10-40-01a2d34e-15c6-74b2-b4c0-715ea9238299.jsonl",
+      "used_percent": 10.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 90.0,
+    "roll": 92,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T00:18:43.187286+00:00",
+  "summary": "An everyday beard care scene at a home vanity. Verified PNG, 1536×1024.",
+  "thread_id": "01a2d34e-15c6-74b2-b4c0-715ea9238299",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 83508,
+    "input_tokens": 87722,
+    "output_tokens": 697,
+    "reasoning_output_tokens": 7,
+    "total_tokens": 88419,
+    "uncached_input_tokens": 4214
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_beauty_vanity",
+  "visual_qa": {
+    "image_sha256": "d58855008eb6f4cfd562da74adfd09b1bc0f1e981f27f280ab438d90bcfcea9f",
+    "model": "gpt-6-sol",
+    "reason": "ひげに手を当てる人物とオイルのボトルが写っており、明らかな手指の異常や形状の破綻は見られません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
