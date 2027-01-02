@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "63b6c3bb3d46be239e5fb6e8b182b6916456e67d092b21f0d514f6ce820bdeb7",
+  "generated_at": "2027-01-02T10:02:04.032513+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "d6ffda55e403ae601c12a5b3c55a2cb1a131f72162ea267202425a098bc2528c",
+  "member_binding_revision": 238,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "ba23d889d0e78fd9706733d58c48da017b238389db903bd19219c751997c2317",
+  "public_asset": {
+    "bytes": 176490,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "d6ffda55e403ae601c12a5b3c55a2cb1a131f72162ea267202425a098bc2528c",
+    "public_sha256": "61c51bd6cf68426158eda8339d1971622b90b87468a0ce33f8068a04e8d840ac",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 71.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T18-11-43-01a2d5ab-4de8-7332-adc3-c95dd774a9bc.jsonl",
+      "used_percent": 29.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 71.0,
+    "roll": 30,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T10:02:04.033799+00:00",
+  "summary": "家庭の通路で荷物を平台車に載せて運ぶ場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d5ab-4de8-7332-adc3-c95dd774a9bc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 80846,
+    "input_tokens": 87051,
+    "output_tokens": 823,
+    "reasoning_output_tokens": 44,
+    "total_tokens": 87874,
+    "uncached_input_tokens": 6205
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "lived-in home transport scene",
+  "visual_qa": {
+    "image_sha256": "d6ffda55e403ae601c12a5b3c55a2cb1a131f72162ea267202425a098bc2528c",
+    "model": "gpt-6-sol",
+    "reason": "室内で段ボール箱を平台車に載せて運ぶ場面で、手足や台車に明らかな形状の異常は見られない。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
