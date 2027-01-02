@@ -132,7 +132,7 @@ class Retrieval:
                 scored.append((score,row['slug'],row))
         return [x[2] for x in sorted(scored,key=lambda x:(-x[0],x[1]))[:MAX_SCOPE_EVIDENCE_PEERS]]
 
-    def rank(self,candidate,aliases=()):
+    def rank(self,candidate,aliases=(),*,equivalent_active_peer=None):
         c=_candidate(candidate)
         original=[c['theme'],c['query'],c['purchase_goal'],*c['discovery']]
         groups=[_grams(x) for x in original if x]
@@ -141,7 +141,7 @@ class Retrieval:
         expanded_en=[_english(x) for x in aliases]
         scores=[]
         for i,(r,(fg,fe)) in enumerate(zip(self.rows,self.features)):
-            if r['slug']==c['slug']:continue
+            if r['slug']==c['slug'] or r['slug']==equivalent_active_peer:continue
             jp=max((self._similar(x,y) for x in groups for y in fg),default=0)
             base=max(jp,self._similar(en,fe))
             aug=max(base,max((self._similar(x,y) for x in expanded for y in fg),default=0),
@@ -314,12 +314,25 @@ def _scope_guard(records, prelim, retrieval):
     return proofs
 
 
-def screen(candidates,inventory=None,*,call=None,priority_peers=()):
+def screen(candidates,inventory=None,*,call=None,priority_peers=(),arbitration=None):
     """Return passes and separate dispositions. Only two agreeing semantic
     findings with a valid exact incumbent quote count as clear duplicates."""
     if not candidates:return [],[]
     if len(candidates)>16:raise IntentScreenError('unbounded candidate batch')
     inventory=snapshot() if inventory is None else inventory
+    peer_slug=None
+    if arbitration is not None:
+        if len(candidates)!=1 or not isinstance(arbitration,dict):
+            raise IntentScreenError('invalid recovery peer arbitration')
+        subject=candidates[0]
+        peer_slug=arbitration.get('peer_slug')
+        peer=next((r for r in inventory if r['slug']==peer_slug),None)
+        shared=set(arbitration.get('shared_verified_asins') or [])
+        if (not peer or peer.get('source')!='active' or peer_slug==subject['slug']
+                or peer.get('theme')!=subject.get('product_theme') or peer.get('category')!=subject.get('category')
+                or _digest(peer)!=arbitration.get('peer_inventory_sha256') or len(shared)<2
+                or not shared.issubset({p['asin'] for p in subject.get('intent_selected_products') or []})):
+            raise IntentScreenError('invalid exact recovery peer evidence')
     call=call or _call
     subjects=[{'id':i+1,**_candidate(row)} for i,row in enumerate(candidates)]
     count=len(subjects)
@@ -338,10 +351,10 @@ def screen(candidates,inventory=None,*,call=None,priority_peers=()):
         parents=ex[subject['id']]['parent_classes']
         if not isinstance(parents,list) or len(parents)>3 or any(not isinstance(x,str) or not x.strip() or len(x)>80 for x in parents):
             raise IntentScreenError('invalid semantic retrieval parent classes')
-        neighbors=retrieval.rank(row,[*aliases,*parents])
+        neighbors=retrieval.rank(row,[*aliases,*parents],equivalent_active_peer=peer_slug)
         # Actual shared-product peers from the existing catalog are retrieval
         # evidence only; no decision follows from the ASIN overlap alone.
-        pinned=[n for slug in priority_peers[:8] for n in inventory if n['slug']==slug and n['slug']!=row['slug']]
+        pinned=[n for slug in priority_peers[:8] for n in inventory if n['slug']==slug and n['slug']!=row['slug'] and n['slug']!=peer_slug]
         pinned_slugs={n['slug'] for n in pinned}
         neighbors=pinned+[n for n in neighbors if n['slug'] not in pinned_slugs]
         records.append({**subject,'nearby':[{'ref':i+1,**n,**(_published_detail(n,subject) if i<MAX_DETAIL_NEIGHBORS else {})} for i,n in enumerate(neighbors)]})
@@ -405,6 +418,7 @@ def screen(candidates,inventory=None,*,call=None,priority_peers=()):
                  'incumbent_slug':incumbent['slug'] if incumbent else None,'incumbent_detail_sha256':incumbent.get('detail_sha256') if incumbent else None,'reason':d['reason'],
                  'quote':d['quote'],'confirmation':confirmation,
                  'models':[m.get('model') for m in (meta1,meta2,meta3) if m.get('model')]}
+        if arbitration is not None:receipt['coalesced_active_peer']=arbitration
         if i in scope_proofs:
             receipt['scope_guard']={k:v for k,v in scope_proofs[i].items() if k!='incumbent'}
         if verdict=='distinct':

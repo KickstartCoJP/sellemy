@@ -83,7 +83,7 @@ def restore_all(*,dry_run=False):
     return {'restored':len(restored),'skipped':skipped,'slugs':restored}
 
 
-def full_candidate(row):
+def full_candidate(row,*,allow_not_admitted=False):
     """One controlled current Product evaluation for a restored exact hold."""
     slug=row['slug']
     if ((row.get('status'),row.get('current_stage'))!=('ACTIVE','PRODUCT_HOLD')
@@ -114,6 +114,12 @@ def full_candidate(row):
                 if datetime.fromisoformat(marker['retry_after'])>datetime.now(timezone.utc):return None
             except (ValueError,KeyError,TypeError):return None
             progress={k:v for k,v in current.items() if k!=ADMISSION}
+        elif marker.get('status')=='not_admitted' and allow_not_admitted:
+            if marker.get('arbitration_attempt'):return None
+            try:
+                if marker.get('arbitration_retry_after') and datetime.fromisoformat(marker['arbitration_retry_after'])>datetime.now(timezone.utc):return None
+            except (ValueError,TypeError):return None
+            progress={k:v for k,v in current.items() if k!=ADMISSION}
         else:return None
     else:progress=current
     if digest(progress)!=report.get('progress_sha256'):return None
@@ -123,7 +129,7 @@ def full_candidate(row):
               and not is_ng(p['asin']) and eligible_prior(p) and has_verified_excerpt(p)]
     retained=dedupe_content_products(retained)[0][:6]
     return {'state':row,'topic':topic,'progress':current,'original_progress':progress,'hold':hold,'retained':retained,
-            'excluded':sorted(excluded),'retained_count':len(retained),
+            'excluded':sorted(excluded),'retained_count':len(retained),'blocked_marker':marker if marker and marker.get('status')=='not_admitted' else None,
             'selected':[{'asin':p['asin'],'title':str(p.get('amazon_title') or '')[:160]} for p in retained]}
 
 
