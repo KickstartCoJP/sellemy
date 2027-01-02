@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "652875fbe0060118c1055eee91957aa22b100b3031423c3d595e3f197d23aa6c",
+  "generated_at": "2027-01-02T09:53:03.358840+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "ea70ba800074383544a4c05a0556da67ba0da48a55c4d3f61f801db80a889373",
+  "member_binding_revision": 238,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "6206878bedae8de535144c9ef1f1767c965eb8406f03b5b2c49276839579d95e",
+  "public_asset": {
+    "bytes": 110534,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "ea70ba800074383544a4c05a0556da67ba0da48a55c4d3f61f801db80a889373",
+    "public_sha256": "f9648c41ec03f7775727c7b297e0727e1a52434bb36232706730c977a89e9fd7",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 72.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T18-11-43-01a2d5ab-4de8-7332-adc3-c95dd774a9bc.jsonl",
+      "used_percent": 28.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 72.0,
+    "roll": 57,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T09:53:03.360176+00:00",
+  "summary": "撮影したい風景を見ながらカメラ付きドローンを準備する場面。PNG形式、1536×1024を確認済み。",
+  "thread_id": "01a2d5ab-4de8-7332-adc3-c95dd774a9bc",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 62044,
+    "input_tokens": 68283,
+    "output_tokens": 981,
+    "reasoning_output_tokens": 85,
+    "total_tokens": 69264,
+    "uncached_input_tokens": 6239
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "modern living preparation scene",
+  "visual_qa": {
+    "image_sha256": "ea70ba800074383544a4c05a0556da67ba0da48a55c4d3f61f801db80a889373",
+    "model": "gpt-6-sol",
+    "reason": "人物の手やドローンに明らかな形状の破綻はなく、カメラ付きドローンの選び方という記事内容にも合っている。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
