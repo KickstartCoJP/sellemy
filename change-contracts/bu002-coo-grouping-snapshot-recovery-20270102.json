@@ -1,0 +1,22 @@
+{
+  "schema": "kickstart-change-contract/v1",
+  "task_id": "TASK-BU002-PRODUCTION-ROUTING-20261207",
+  "instruction_ref": "2027-01-02 CEO指示：Sellemy完全復旧、個別対応ではなく汎用修正、承認完了10件/時",
+  "instruction": "現行の企画商品選定保留を旧三軸移行処理で誤破棄しない。候補が不足した場合、同一取得済み検索スナップショット内の有効で未検証の候補だけを限定再利用する。過去の誤破棄を一括復活せず、正確な証跡と現行の全企画照合で独立した購入判断が確認できた5商品揃いの未レビュー案件だけを既存Product経路へ1件ずつ復帰する。",
+  "implementer": "COO",
+  "canonical_refs": ["TASK-BU002-PRODUCTION-ROUTING-20261207", "TASK-BU002-SEARCH-DEMAND-PLANNING-20261209"],
+  "allowed_paths": [
+    "pipeline/fresh_review_count.py",
+    "pipeline/growth_recovery.py",
+    "pipeline/growth_role_business.py",
+    "pipeline/growth_runtime.py",
+    "pipeline/role_stage_exec.py",
+    "pipeline/grouping_snapshot_recovery.py",
+    "tests/test_coo_grouping_hold_lifecycle.py",
+    "change-contracts/bu002-coo-grouping-snapshot-recovery-20270102.json"
+  ],
+  "preserved_rules": [
+    "現行PRODUCT_HOLDは旧仕様と混同しない。新規は通常3回を維持し、最後の正確な却下商品を同じ取得済み候補の最大2商品で補える場合のみ一度追加。旧案件は5点の正確な確認済み証跡と台帳SHA・未レビュー・未公開、既存の全企画意味照合でdistinctを確認したもの1件ずつ。既存検索・同一選定基準・星4以上・商品根拠・安全・独立QA・通常COO審査を必須とする。外部検索追加、候補の無根拠な採用、同一商品の色容量だけの水増し、重複企画復活、追加ワーカー・課金API・新規Task、正式差戻し済・承認済・公開済変更なし。既存の画像・Writer準備済・提供元停止を優先し、技術失敗は通常の再試行・同じ候補のみ、保留・復帰を承認完了と数えない。"
+  ],
+  "acceptance_tests": ["tests/test_coo_grouping_hold_lifecycle.py"]
+}

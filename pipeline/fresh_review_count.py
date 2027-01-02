@@ -244,6 +244,83 @@ class FreshReviewPool:
         self._save()
         return self.pool
 
+    def final_grouping_saved_peers(self, asins):
+        """One bounded repair from the same saved search, resumable by ASIN.
+
+        Never open a new search, relax ratings, or try a different peer after
+        an incomplete mandatory source. A started checkpoint is resumed
+        only for its exact unverified choices.
+        """
+        key = 'grouping_saved_peer_final_pass_v1'
+        rejected = set(asins)
+        if not self.require_verified_source or not self.searched or not rejected:
+            return None
+        from product_candidate_registry import is_ng
+        entry = self.trace.get(key)
+        if entry:
+            if entry.get('status') != 'started' or set(entry.get('excluded_asins',[])) != rejected:
+                return self.pool if entry.get('status') == 'six_verified' and set(entry.get('excluded_asins',[])) == rejected else None
+            chosen = entry.get('chosen_asins') or []
+            verified = set(entry.get('verified_asins') or [])
+            if not 1 <= len(chosen) <= 2 or not verified.issubset(chosen):
+                return None
+            if not verified.issubset({p['asin'] for p in self.pool}):
+                return None
+            if any(asin not in self.raw or asin in self.examined | self.excluded or is_ng(asin)
+                   for asin in chosen if asin not in verified):
+                return None
+            choices = [self.raw[asin] for asin in chosen if asin not in verified]
+        else:
+            retained = [p for p in self.pool if p['asin'] not in rejected]
+            need = max(0, 6 - len(retained))
+            if not need or need > 2 or (len(retained) == len(self.pool) and not rejected.issubset(self.excluded)):
+                return None
+            choices = []
+            for candidate in sorted(self.raw.values(), key=_rank):
+                if (candidate['asin'] in self.examined | self.excluded | rejected
+                        or not eligible_rating(candidate, 0) or is_ng(candidate['asin'])):
+                    continue
+                if len(self.dedupe([*retained, *choices, candidate])[0]) == len(retained)+len(choices)+1:
+                    choices.append(candidate)
+                    if len(choices) == need:
+                        break
+            if len(choices) != need:
+                return None
+            entry = {'excluded_asins': sorted(rejected), 'chosen_asins': [p['asin'] for p in choices],
+                     'verified_asins': [], 'status': 'started'}
+            self.trace[key] = entry
+            self.pool = retained
+            self.examined.update(rejected)
+            self.excluded.update(rejected)
+            self.trace['verification_complete'] = False
+            self._save()
+        from product_sources import ProductAccessRestricted
+        for candidate in choices:
+            asin = candidate['asin']
+            try:
+                product = self.verify(candidate, cache_only=False)
+            except ProductAccessRestricted as exc:
+                if exc.asin != asin:
+                    raise
+                self.examined.add(asin)
+                self.excluded.add(asin)
+                self.raw.pop(asin, None)
+                self.trace.setdefault('restricted_items', {})[asin] = {
+                    'requested_url': exc.request_url, 'observed_url': exc.observed_url,
+                    'reason': 'medical_professional_restriction'}
+                break
+            self.examined.add(asin)
+            if not product or not self._eligible(product) or len(self.dedupe([*self.pool,product])[0]) != len(self.pool)+1:
+                break
+            self.pool.append(product)
+            entry['verified_asins'].append(asin)
+            self._save()
+        entry['status'] = 'six_verified' if len(self.pool) >= 6 else 'insufficient'
+        self.trace['complete'] = len(self.pool) >= 6
+        self.trace['verification_complete'] = True
+        self._save()
+        return self.pool
+
     def reject(self, asins):
         self.examined.update(asins)
         self.excluded.update(asins)
