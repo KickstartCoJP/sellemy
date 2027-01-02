@@ -1,0 +1,66 @@
+{
+  "evidence_sha256": "397926e8854ff9c822ffc52de8fb2be9e0f9c3b8722a4301f932274074190be2",
+  "generated_at": "2027-01-02T01:08:32.807269+00:00",
+  "generation_method": "codex_cli_imagegen",
+  "generation_route": "built-in_image_gen",
+  "generation_route_attestation": "codex_rollout_extension",
+  "height": 1024,
+  "image_generation_internal_usage_exposed": false,
+  "image_sha256": "42b066e836fdd51cfdd9a857bed22ec5e20cfe91cce99f47e3675416e6fe6d31",
+  "member_binding_revision": 235,
+  "model": "gpt-6-sol",
+  "model_reported_generation_route": "built-in_image_gen",
+  "payload_sha256": "bdcc9f239e4215b37ff32d0309142b873affaeb203f78c37ffd4d2ec95bb6e09",
+  "public_asset": {
+    "bytes": 95856,
+    "format": "webp",
+    "height": 1024,
+    "master_sha256": "42b066e836fdd51cfdd9a857bed22ec5e20cfe91cce99f47e3675416e6fe6d31",
+    "public_sha256": "4f8b3012461c0f1e32f756b5f6b1f8362b0b12a524fc5b3d93e07fda7315f85f",
+    "quality": 82,
+    "width": 1536
+  },
+  "role_id": "bu-codex-sellemy-designer",
+  "routing": {
+    "api_share": 0,
+    "codex_reserve_percent": 20.0,
+    "codex_share": 100,
+    "codex_usage": {
+      "remaining_percent": 87.0,
+      "resets_at": 1799431432,
+      "source": "/Users/kickstart/.local/share/kickstart-codex/BU-002/designer/bu-codex-sellemy-designer/sessions/2027/01/02/rollout-2027-01-02T07-10-40-01a2d34e-15c6-74b2-b4c0-715ea9238299.jsonl",
+      "used_percent": 13.0,
+      "window_minutes": 10080
+    },
+    "errors_before_success": [],
+    "executed_route": "codex",
+    "fallback_from": null,
+    "mode": "weighted_random",
+    "reason": "weighted_random",
+    "remaining_percent": 87.0,
+    "roll": 64,
+    "selected_route": "codex",
+    "total_weight": 100
+  },
+  "routing_recorded_at": "2027-01-02T01:08:32.808368+00:00",
+  "summary": "A skincare liquid is transferred into a pump bottle at a home vanity. Verified PNG, 1536×1024.",
+  "thread_id": "01a2d34e-15c6-74b2-b4c0-715ea9238299",
+  "token_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 108964,
+    "input_tokens": 113286,
+    "output_tokens": 742,
+    "reasoning_output_tokens": 26,
+    "total_tokens": 114028,
+    "uncached_input_tokens": 4322
+  },
+  "token_usage_source": "codex_rollout.turn_token_usage",
+  "visual_family": "editorial_beauty_vanity",
+  "visual_qa": {
+    "image_sha256": "42b066e836fdd51cfdd9a857bed22ec5e20cfe91cce99f47e3675416e6fe6d31",
+    "model": "gpt-6-sol",
+    "reason": "詰め替えパウチから漏斗を使って容器に液体を注ぐ場面で、手や容器に明らかな形状の破綻はありません。",
+    "verdict": "PASS"
+  },
+  "width": 1536
+}
